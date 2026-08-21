@@ -16,3 +16,216 @@ This is a WAVE-LEVEL saturation (other areas' finders hold the 20 slots), not a 
 spawn. The two briefs were fully written and are reproduced in this file so the split is
 auditable and re-runnable. **I ran all eighteen axes myself.** A retry is attempted later in
 the run and its outcome is recorded below.
+
+---
+---
+
+# ══ PART 2 — THE FINISHER RUN (2026-08-21, ~18:00–19:00) ══
+**Model: Opus (lead, named explicitly on this run).**
+**Sub-agents: 2, both Opus, one level deep, both forbidden to spawn children — declared below.**
+
+## What I inherited, and what the task brief got wrong about it
+
+I was told `05_news.md` was thin with five open items. **It is not thin — it is 94 KB, and by the
+time it died it had CLOSED three of the five and half-closed a fourth.** Reading the file before
+re-running the work saved the whole news leg. Stated plainly because the next finisher will face
+the same temptation:
+
+| Task brief's open item | Actual state on disk | Where |
+|---|---|---|
+| 1. The Middlesex s.319 by-law NUMBER | ⭐⭐ **CLOSED — By-law No. 5576**, and it is a **COUNTY** by-law, which flips the answer for seven municipalities. **By-law No. 5577** (s.361 charity rebate) fell out of the same sentence. | `05_news.md:559–654` |
+| 2. Did London enact an updated deferral after March 2025? | ⭐ **CLOSED — NO.** Council was asked to take no further action; only the mandatory s.319 deferral is in place, **and it still cannot pay out** (the assessment change it is keyed to is not occurring). It also **corrected Phase A's citation**: the "two people enrolled / $4,400" figures are **a member of the public's submission**, not the City's report. | `05_news.md:8–133` |
+| 3. What runs at TVCC Strathroy | **STILL OPEN** — address/phone confirmed current, an **unpublished 2024 move recovered from Wayback**, and a verified absence at TVCC's own-site grain. **→ delegated to Opus sub-agent A this run.** | `05_news.md:844–917` |
+| 4. London's appealable "eligibility for special needs housing" | ⭐⭐ **CLOSED** — found in the **Housing Division Notices**, with the reviewable-decision list, **the criteria (which live on a FORM, not a page)**, the appeal route and its timelines. ⚠ A **stale companion document sits beside it on the same page and will misdirect.** | `05_news.md:269–400` |
+| 5. The psycho-vocational route for Middlesex residents | **PARTIALLY CLOSED, and it corrected the brief's own number**: the 13.7-year figure is **2023**; the current figures are **156 of 201 after 10.36 years**. ⚠ **Quoting 13.7 as the current state is now wrong.** Whether a *Middlesex* OW client can be referred is **unsettled** — the County's eScribe full-text POST search returns **one** record and it is the City's own report. | `05_news.md:202–268` |
+
+**So my run did not re-do the news leg.** It did the two things nobody had: **the eighteen-axis
+table** and **the axes no file in this area had ever touched.**
+
+## Sub-agents — DECLARED (per the brief: what I asked, model named, what came back)
+
+⚠ **Context:** the previous `08_axes` lead's two Opus spawns were **refused by the harness**
+(*"Concurrent subagent limit reached… 20 subagents at once"*) — a wave-level saturation, recorded
+honestly in Part 1 of this file. **My two spawns were accepted.**
+
+1. **Sub-agent A — `07_browser_sub_tvcc2.md`, model named `opus`, one level deep, no children.**
+   Asked: resume the dead TVCC sub-agent **exactly at its live lead** — rebuild the ~346 archived
+   PDFs (Drupal `/media/<N>/download` HEAD-scan **and** Wayback CDX, both), download and grep every
+   one for `strathroy`/`Albert St`/`N7G`/`245-0999`, recover the **Drupal-403 unpublished node
+   `/resource/abs-locations`** (ABS = Autism & Behavioural Services) from Wayback, and fall back to
+   annual reports, board minutes, OAP/AccessOAP provider lists and the **old standalone
+   `tyketalk.com` Wayback site**. Told: if still unpublished, write a verified absence at a stated
+   grain and say the closing move is a call to **519-245-0999** — **do not manufacture a service
+   list by inference.**
+2. **Sub-agent B — `08_axes_sub_b.md`, model named `opus`, one level deep, no children.**
+   Asked: (a) read the **North Middlesex** and **Lucan Biddulph** Community Guides in full —
+   ⭐ *"a community guide is exactly where an unpublished fee-assistance line hides"* — and
+   establish whether either is a **Middlesex Supports** service provider and under what local name;
+   (b) ⚠ **decode `middlesex.ca`'s ROT13-obfuscated emails in the live DOM** (a text scrape
+   silently records `@email`), recovering the real Human Services / Middlesex Supports /
+   accessibility addresses; (c) verify **Elgin-Oxford Legal Clinic's three-Nation catchment from
+   the CLINIC'S side** — the one item Part 1 of this file explicitly declared unfinished.
+
+**Both wrote their files early and re-saved, as instructed** — confirmed on disk during the run
+(`07_browser_sub_tvcc2.md` and `08_axes_sub_b.md` both present and growing before either returned).
+**Returns are recorded at the end of this file.** ⚠ Per the brief's rule, delegated work
+**outlives the agent waiting for it**: if either return is thin, **the file on disk is the record**,
+not the summary.
+
+## My own leg — every source, including the empty ones
+
+### ⭐ THE INSTRUMENT THIS RUN CONTRIBUTES TO THE WAVE — the e-Laws REST API
+`ontario.ca/laws/...` is a **React shell**. `curl` returns **HTTP 200 / 19,557 bytes for the
+French Language Services Act and 19,558 for a completely different regulation** — near-identical
+bodies, no law in either, and a keyword grep against them returns a **false absence**. This is a
+fifth measured variant of the blocked-200 and the most dangerous, because the surface is a
+*primary legal source*.
+**Solution, per the brief's "a JS-only search box is a REST endpoint you have not found yet":**
+pulled `/laws/static/js/main.ff30c9b4.js` (1,633,955 bytes) and read the base out of the bundle —
+`bi="https://www.ontario.ca/laws/api/v2/legislation"`.
+- `…/en/doc-search/statute/<id>` → **full consolidated statute** + `comments.consolidationPeriod`
+- `…/en/doc-search/regulation/<id>` → **full consolidated regulation**
+- `…/en/act-reg/regulation?title=<act>&sort=title` → **every regulation made under an act**
+⚠ **Shapes established EMPIRICALLY, as the brief requires for an undocumented endpoint:**
+`/en/statute/<id>`, `/en/act/<id>`, `/en/doc/<id>`, `/en/doc-search/<id>/statute` and
+`/en/doc-search/act/<id>` **all return well-formed 404 JSON**; only `/en/doc-search/statute/<id>`
+works. `?volume=1|2` → 404 (the whole act is volume 0).
+**Cost: zero WebSearch. This turned "check the regulation" from a blocked task into two calls.**
+
+### Sources loaded, by axis
+**Axis 2 (francophone).** `ontario.ca/laws/statute/90f32` and `/laws/regulation/930398` → **200,
+JS shell, no content (recorded as a block, not an absence)** · e-Laws API: FLSA statute (30,370
+chars of text, consolidation **2026-01-01**), **O. Reg. 272/25** (the operative designated-areas
+table), **O. Reg. 407/94** (the pre-2026 route, still consolidated and agreeing), **O. Reg.
+398/93** (63,850 chars, **enumerated, not grepped for the area name**), plus the regulations-under-
+act listing that revealed 272/25 exists at all — ⚠ *nothing on the rendered page names it* ·
+`carrefourfemmes.on.ca` **200/16,349 b** · `laribambelle.ca` **200/49,975 b** + `/sitemap.xml`
+(32 URLs) + `/noncs-de-programme` + `/politique-daccessibilite`.
+**EMPTY / FAILED:** `reseaufemmes.on.ca`, `www.reseaufemmes.on.ca`, `reseaufemmes.ca` — **DNS does
+not resolve** (⚠ per the brief, *when a domain probe fails the next step is a REGISTRY, not another
+domain probe* — I did the registry leg first, which is how the body is evidenced at all, but I did
+**not** chase a successor and that is a named gap) · `alsupport.ca` / `www.alsupport.ca` — **DNS
+does not resolve**; Assisted Living Southwestern Ontario's real domain is **not established** ·
+`laribambelle.ca/enonces-de-programme` — **404 with 36,732 bytes of chrome** (the real slug is
+`/noncs-de-programme`; **only the sitemap gives it**) · `/london`, `/centres/london`,
+`/centres-on-y-va/london-sarnia` — **200 but JS-populated: static body is chrome + footer only, so
+the nine centre addresses were NOT recovered.**
+
+**Axis 17 (military).** `cafconnection.ca/London.aspx` → **200, 301s to
+`cfmws.ca/southwestern-ontario/`** (⚠ *a carried `cafconnection.ca` URL is a legacy redirect*) ·
+`cfmws.ca/sitemap.xml` → **8,636 URLs, the basis of the network-grain absence** ·
+`…/military-family-resource-centre` and `/contact-us` → 200 · the National Child and Youth
+Disability Reimbursement Program page → 200, read in full.
+**EMPTY / FAILED:** `…/support-services/families/children-youth/families-with-children-youth-with-disabilities`
+→ **404 with 24,664 bytes** (real slug is `…/families-with-special-needs`) ·
+`…/southwestern-ontario/locations` → **404 with 24,627 bytes** ·
+⚠⚠ `swomfrc.ca` and `www.swomfrc.ca` → **200 / 581 bytes, `<title>This site is under
+development</title>`, body is an iframe to `searchvity.com`** — **a parked domain serving an ad
+page. NEVER SHIP THIS URL.** (Its **email** `programs@swomfrc.ca` is published first-party on the
+live CFMWS page and is good — the domain resolves for mail and not for web. Both halves ship.)
+
+**Axis 16 (service dogs).** `autismdogservices.ca/services/` (**`modified` 2026-08-19 — two days
+before this sweep**), `/about/` (35,281 b), `wp-json` (51 pages), `wp-sitemap.xml`
+(*"dynamically generated on August 21, 2026"*) · `nsd.on.ca/programs/autism/` (21,447 b) +
+`wp-json` (44 pages) · `dogguides.com/programs/autism-assistance/` (44,379 b) + `wp-json`.
+**EMPTY / FAILED:** `autismdogservices.ca/apply/` → **404 carrying 115,906 bytes — the largest
+chrome-bearing 404 measured in this wave** · `nsd.on.ca/how-to-apply/` → 404 (14,566 b) ·
+`dogguides.com/programs/` → 404 (24,031 b). ⭐ **All three working paths came from `wp-json`,
+exactly as the brief predicts.**
+
+**Axis 13 (registries).** `vulnerablepersonsregistry.ca` → **200, partner list enumerated** ·
+`opp.ca` → 200 (**not swept — named gap**) · `strathroy-caradoc.ca` → 200 (**not swept — named gap**).
+
+**Axis 11 / 4 / 14 (own-site legs over an enumerated provider set).**
+`cll.on.ca/sitemap.xml` → **125 URLs, complete Squarespace sitemap**; `/community-services` (52,900 b);
+`/fee-for-service` (46,260 b) · `huttonhouse.com/sitemap.xml` → **38 URLs** ·
+`healthunit.com/wp-json/wp/v2/pages` ×3 pages → **256 pages with `modified` dates**;
+`/sexual-health/sexual-health-resources/` (*last updated July 14, 2026*) · `ilcla.ca` → whole site.
+**EMPTY / FAILED:** `cll.on.ca/wp-json/...` → **404 (36,151 b)** — it is Squarespace, not
+WordPress · `huttonhouse.com/wp-json/...` → **404 (185,032 b)** · `ilcla.ca/wp-json/...` → 404 ·
+`www.ilclondon.ca`, `www.neighbourhoodlegal.ca` → **DNS does not resolve** (both were my guesses;
+the real hosts are `ilcla.ca` and `nlslm.com`) ·
+⚠⚠ **`communitylivinglondon.ca` → 200 but the body is `window.location.href="/lander?…"` — a
+PARKED-DOMAIN LANDER.** The live org is at **`cll.on.ca`**. **Do not ship
+`communitylivinglondon.ca`.** ·
+⚠ **`ilcla.ca` → 200 but REDIRECTS to `ilcla-website.wixsite.com/ilcla`** — the org's own domain
+forwards to a **Wix free-tier subdomain**. **Store `ilcla.ca`, never the `wixsite.com` URL.**
+
+### WebSearch used: **ONE**
+`service dog organization London Ontario Middlesex training autism assistance dog **Ontario**`
+(the mandatory "Ontario" suffix applied). Used only to establish the **provider set**; every fact
+shipped came from an own-site leg afterwards.
+⚠ **A trap worth recording:** the search result that named **London** was a **HYDRO ONE BLOG**, not
+the organisation. The first-party confirmation came from ADS's `/services/` page, and the two are
+only *consistent*, not the same evidence. **Had I stopped at the search result I would have shipped
+a third-party claim as a catchment.**
+
+### **"I ran out of search": NO.** I used one WebSearch of the ~200-call agent-tree ceiling, deliberately, because every other route was direct URL probing, sitemap enumeration, `wp-json`, or a REST endpoint found by inspection. ⚠ **The ceiling is shared with my two sub-agents**, so the tree's total is theirs plus one.
+
+## Repo pre-check — greps run against `data/` before anything was flagged
+| grep | `local_resources.csv` | `programs.csv` | verdict |
+|---|---|---|---|
+| `ribambelle` | 0 | 0 | NEW |
+| `swomfrc` / `Support Our Troops` / `Autism Dog` / `National Service Dogs` / `Dog Guides` / `Social Sexual` / `Community Living London` / `Hutton House` / `Assisted Living Southwestern` | 0 | 0 | NEW |
+| `carrefour` | **1** | 0 | ⚠ **NOT a duplicate** — the hit is `loc_csviamonde_specialed` (Conseil scolaire Viamonde, **Hamilton territory**), matching on the word inside French prose. Different body entirely. |
+| `CFMWS` / `military family` | **1** | 0 | ⚠ **NOT a duplicate, and it is the informative one** — `loc_borden_mfrc`, **"Borden Family Resource Centre (CFB Borden MFRC)"**, from the Simcoe onboarding. **Different corporation, different community.** ⭐ **But note the contrast that makes this run's absence sharper: Borden is one of the fourteen MFRC communities that DOES publish a `support-to-families-with-special-needs` page. The carried Borden row and a future London row would therefore differ in exactly the way the CFMWS sitemap predicts.** |
+| `vulnerable person` | 0 | **9** | ⚠ carried as *programs* (York, Toronto, Tay). **London's is an AUTISM registry — do not flatten it into this pattern**, per `01_municipal.md`'s own caution. |
+| `Independent Living Centre` | 0 | **1** | `prog_direct_funding` — the **provincial** Direct Funding programme is carried; **ILCLA is its LOCAL DOOR** and is a `loc_` row, not a duplicate. |
+| `French Language Services` | **5** | 1 | ⚠ carried in other areas' rows. **No London/Middlesex FLSA row exists**, and **no row anywhere cites O. Reg. 272/25** — which, since the Act's Schedule was repealed 2026-01-01, means **any carried row citing "the Schedule to the FLSA" is now citing a repealed provision.** ⚠ **Flagged as a possible cross-area defect; NOT asserted as one — I did not read the five rows.** `git log --oneline -- data/local_resources.csv` is the guard a verifier should run first. |
+
+## Verified absences I am asserting — each with GRAIN · METHOD · SOURCE
+1. **SWOMFRC publishes no special-needs page.** *Grain:* the CFMWS platform, **whole network**.
+   *Method:* full sitemap enumeration (8,636 URLs) + per-community comparison — **not** a keyword
+   search for this area. *Source:* `cfmws.ca/sitemap.xml`, 2026-08-21. ⚠ **Absence of PUBLICATION,
+   not of service** — I did not phone 519-660-5366.
+2. **Neither London nor any Middlesex municipality participates in `vulnerablepersonsregistry.ca`.**
+   *Grain:* **that platform**, not "this area". *Method:* the platform's own enumerated partner
+   list. *Source:* `vulnerablepersonsregistry.ca`, 2026-08-21. ⚠ **Does not settle** an
+   OPP-detachment or fire-service registry; those own-site legs were not run.
+3. **The Middlesex-London Health Unit has no disability-keyed sexual-health service.**
+   *Grain:* MLHU's own site, whole-site. *Method:* 256 pages enumerated via `wp-json`, then the
+   sexual-health hub and resources page read. *Source:* `healthunit.com`, 2026-08-21.
+   ⚠ **"No programme keyed to disability", NOT "no help available"** — its clinics are universal.
+4. **No London/Middlesex body publishes DTC-form or RDSP-opening help.** *Grain:* the enumerated
+   provider set (ILCLA whole site · NLSLM 35 pages · CLL 125 URLs · Hutton House 38 URLs · MLHU 256
+   pages). *Method:* own-site leg, each enumerated. ⚠ **The DTC itself is federal and reachable;
+   the gap is local human help with the form.** ⚠ **LDSA runs a therapy bursary and was NOT swept.**
+5. **The eight Middlesex municipalities are outside the FLSA designated area.** *Grain:* statutory.
+   *Method:* the operative regulation, read in full. *Source:* **O. Reg. 272/25, Table item 14**,
+   consolidation period 2026-01-01. ⚠ **This is a RIGHT, not an availability** — a regional
+   designated agency may serve them anyway, and Carrefour des Femmes explicitly names
+   "London-Middlesex". **Both halves ship.**
+
+⛔ ⚠ **THE RECALL LOSS, STATED RATHER THAN ABSORBED.** The 211 family is out of bounds by owner
+decision. That instrument's measured value was **discovery BY NEED** — it reached bodies whose
+disability hook sits only in eligibility prose (37% of records in one area, **76%** in another).
+**Three of my axes are directly weakened by it and each says so in its own row: the
+fee-for-service layer (4), sexuality and relationships (11), and DTC/RDSP help (14).** A private
+ABA practice, a small agency's relationships class, or a seasonal DTC clinic is exactly the record
+that index carried and that no register, sitemap or REST endpoint available to me will surface.
+
+## Named gaps — ranked follow-up list (these are HOLES, not absences)
+1. **SOAHAC** (`soahac.on.ca`) — a JS-shell 200 with zero extractable hrefs; `sitemap_index.xml`
+   301s. An Aboriginal Health Access Centre with **London and Chippewa sites** — a certain provider
+   surface for this population, **still blocked**. Ranked first by the previous lead and I agree.
+2. **Assisted Living Southwestern Ontario** — FLSA-designated *"only in respect of the Central Y
+   Supportive Housing program"*, i.e. **supportive housing for this population with a legal
+   carve-out**, and its real domain is not established.
+3. **London Down Syndrome Association** — runs a **therapy bursary**; the likeliest body in this
+   area to also help with a DTC form (axis 14's best remaining lead).
+4. **Middlesex OPP detachment + Strathroy-Caradoc Police Service** own-site legs (axis 13).
+5. **Atlohsa's 21 relevant pages** — sitemap-enumerated, only three read (axis 1).
+6. **La ribambelle's nine centre addresses** — JS-populated, not in the static HTML (axis 2).
+7. **Local service-dog FUNDING and HANDLER SUPPORT** — the half of axis 16 I did not sweep.
+8. **Eight axis-11 providers** not swept: Middlesex Community Living · Crest · Quad County ·
+   ANOVA · Women's Rural Resource Centre of Strathroy & Area · Regional HIV/AIDS Connection ·
+   London Family Court Clinic · Atlohsa.
+9. **CFMWS's adjacent national programmes** — National Inclusion Support Process, Support to Sports
+   Participation Grant, Assistive Equipment Grants, National Medical Travel Assistance, Soldier On.
+10. **Réseau-femmes du Sud-Ouest de l'Ontario** — FLSA-designated, DNS dead, **no successor
+    registry check done**.
+
+## Tool-call count and duration
+Approximately **45 tool calls** on my own leg (excluding the two sub-agent trees), over roughly
+one hour. **1 WebSearch.** Helper files namespaced under the session scratchpad, never bare `/tmp`
+for anything shared.

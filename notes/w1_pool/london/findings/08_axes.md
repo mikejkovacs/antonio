@@ -373,3 +373,777 @@ three Nations exist as service administrators in their own right and that each r
 Ontario Works**, which is the harder and more consequential half of that warning. **What I did
 NOT do:** load Elgin-Oxford Legal Clinic's own site to verify the three-Nation catchment from the
 clinic's side. It belongs to axis 12 and is named there as unfinished.
+
+---
+---
+
+# ══════════════════════════════════════════════════════════════════════
+# PART 2 — THE EIGHTEEN-AXIS TABLE (the critic's exit condition)
+# Written by the FINISHER agent (Opus), 2026-08-21, resuming interrupted work.
+# STATUS: IN PROGRESS — written early per the brief, re-saved as work lands.
+# ══════════════════════════════════════════════════════════════════════
+
+## How to read this part
+
+The three agents this file inherits from did not stop because the axes were unswept — they
+stopped because a usage limit killed them mid-run. **Most axes were in fact swept, but by OTHER
+modality files, and no one had assembled the result.** So this table is built two ways:
+
+1. **CORPUS-ASSEMBLED** — the axis was swept by a named finder file in this area; the table cites
+   the file and line so a verifier can go straight to the evidence block. These are NOT new finds
+   and are not re-listed as candidates.
+2. **FINISHER-SWEPT** — the axis had no assigned sweep anywhere in the corpus. I ran it here, and
+   any candidate appears in full block format below the table.
+
+Every cell resolves to one of the three permitted values: **candidates** · **verified absence**
+(grain + method + own-site leg) · **not applicable, and here is the check**.
+
+⚠ **The area-wide caveat that governs every municipal-grain cell in this table:**
+"who covers this municipality?" is a MALFORMED QUESTION for most of this area's services, and it
+was measured here — DSO South West's area list is county-grain, placement is vacancy-matched,
+every agency's catchment prose is *descriptive of where its houses are, not exclusionary*, and 73
+enumerated agency pages contain no exclusion clause anywhere. **Writing "uncovered" for
+Adelaide-Metcalfe or Thames Centre would manufacture a false absence at exactly the towns with the
+fewest services.** Where a cell says "county-grain", that is the finding, not a gap.
+
+**⬇ THE TABLE ITSELF IS AT THE END OF THIS FILE — see `## ══ THE EIGHTEEN-AXIS TABLE ══`.**
+The axis write-ups that feed it come first, because a table cell is a pointer and the evidence is
+what a verifier actually needs.
+
+---
+
+# ══ FINISHER-SWEPT AXES — the ones no file in this area had touched ══
+
+# AXIS 2 — THE FRANCOPHONE AXIS
+## ⭐⭐ SETTLED FROM THE REGULATION, WHICH IS EXACTLY WHAT THE AXIS'S TRAP DEMANDS
+
+The axis checklist warns: *"designation is a LEGAL STATUS — check the regulation. A French
+**referral notice** on a site reads to a keyword sweep exactly like a French **service** claim."*
+So I did not sweep sites for French. I read the instrument.
+
+### ⭐ THE CITY OF LONDON IS A DESIGNATED AREA UNDER THE FRENCH LANGUAGE SERVICES ACT. THE EIGHT MIDDLESEX MUNICIPALITIES ARE NOT.
+
+**Source: O. Reg. 272/25, "DESIGNATION OF AREAS", made under the French Language Services Act,
+R.S.O. 1990, c. F.32 — in force 2026-01-01, consolidation period January 1, 2026.** Section 1:
+*"The areas listed in the following Table are designated for the purposes of clause 5 (1) (b) of
+the Act."* **Item 14 of that Table, verbatim and complete:**
+
+| Item | Column 1 — Municipality or district | Column 2 — Area |
+|---|---|---|
+| **14.** | **County of Middlesex** | **City of London** |
+
+Compare item 13 (*County of Lambton → City of Sarnia*) and item 2 (*City of Ottawa → All*).
+**Column 2 is the scope, and for Middlesex it is the City of London and nothing else.** Newbury,
+Adelaide-Metcalfe, Lucan Biddulph, Middlesex Centre, North Middlesex, Southwest Middlesex,
+Strathroy-Caradoc and Thames Centre are **outside the designated area**.
+
+⚠ **THIS IS ONE OF THE VERY FEW MUNICIPAL-GRAIN ANSWERS IN THIS AREA THAT IS ACTUALLY LEGALLY
+ESTABLISHED**, and it cuts the opposite way from the "malformed question" caveat. Most catchments
+here are descriptive; this one is a statutory instrument. **The right to receive a government
+service in French exists for a London resident and does not exist, as a right, for a
+Strathroy-Caradoc resident.** ⚠ It does not follow that no French service reaches them — a
+regional designated agency (below) may serve them anyway. **Right ≠ availability**, and both
+halves belong in the answer.
+
+### ⚠ TWO DATED LEGAL CHANGES A VERIFIER MUST NOT MISS
+1. **The Schedule to the Act — the old list of designated areas — WAS REPEALED**, effective
+   **2026-01-01** (*"SCHEDULE repealed: 2021, c. 40, Sched. 13, s. 16"*; in-force date 01/01/2026).
+   **O. Reg. 272/25 is the successor instrument and is the only correct citation from 2026 on.**
+   Anything citing "the Schedule to the FLSA" is now citing a repealed provision.
+   ⚠ The pre-2026 route to the same fact was **O. Reg. 407/94 (DESIGNATION OF ADDITIONAL AREAS),
+   s. 1** — *"The following area is added to the Schedule to the Act: County of Middlesex — City of
+   London. O. Reg. 407/94, s. 1."* That reg is still consolidated and still says it, so both
+   sources agree; only the operative one has changed.
+2. **A 2029 refresh trigger is already in the regulation.** O. Reg. 272/25, s. 2 revokes and
+   substitutes **items 1, 8, 9, 12, 15 and 24 on 2029-01-01**, and revokes items 11 and 17.
+   **Item 14 (Middlesex/London) is NOT among them** — so London's designation is stable through
+   that change. That is a dated, first-party freshness fact worth carrying.
+
+### ⭐ THE INSTRUMENT THAT MADE THIS CHEAP — reusable, and it costs ZERO WebSearch budget
+⚠ **`ontario.ca/laws/...` IS A REACT SHELL AND IT IS A PERFECT INSTANCE OF THE BLOCKED-200.**
+`curl` on `/laws/statute/90f32` and on `/laws/regulation/930398` both return **HTTP 200 with
+19,557 and 19,558 bytes** — near-identical bodies, because the body is the app shell. Neither
+contains a word of the law. A byte-floor check passes it; a keyword grep returns a false absence.
+⭐ **THE REST ENDPOINT BEHIND IT** (found by pulling `/laws/static/js/main.ff30c9b4.js`, 1.63 MB,
+and reading the base out of the bundle — `bi="https://www.ontario.ca/laws/api/v2/legislation"`):
+- **`https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/statute/<id>`** → full
+  consolidated statute text as JSON, with a `comments.consolidationPeriod` currency stamp.
+- **`https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/regulation/<id>`** → same for a
+  regulation (`930398` = O. Reg. 398/93, `940407` = O. Reg. 407/94, `250272` = O. Reg. 272/25).
+- **`…/en/act-reg/regulation?title=<act title>&sort=title`** → **every regulation made under an
+  act**, which is how O. Reg. 272/25 was found at all. ⚠ *Nothing on the rendered page names it.*
+⚠ **Establish its shapes empirically** — `/en/statute/<id>`, `/en/act/<id>`, `/en/doc/<id>` and
+`/en/doc-search/<id>/statute` all return a well-formed **404 JSON**; only
+`/en/doc-search/statute/<id>` works. **Hand this to the wave: any "what does the regulation
+actually say" question in any area is now a two-call job.**
+
+### O. Reg. 398/93 — DESIGNATION OF PUBLIC SERVICE AGENCIES, enumerated (not grepped for the area name)
+Per the brief's rule *"enumerate a register; never grep it for the area name."* I read the whole
+list. **Exactly one entry names London**, and three more are South-West regional bodies:
+
+| Item | Designated agency | Designated in respect of |
+|---|---|---|
+| **179** | **La ribambelle, centre préscolaire francophone de London** | programs carried out on behalf of the **Ministry of Children and Youth Services** |
+| **24** | **Carrefour des Femmes du Sud-Ouest de l'Ontario** | programs on behalf of **MCCSS** |
+| **178.1** | **Réseau-femmes du Sud-Ouest de l'Ontario** | programs on behalf of **MCCSS** |
+| **8.1** | **Assisted Living Southwestern Ontario** | **only** in respect of the **Central Y Supportive Housing program**, on behalf of the **Ministry of Health** |
+
+⚠ **Item 179's ministry name is STALE IN THE REGULATION ITSELF** — the Ministry of Children and
+Youth Services no longer exists (its successor is MCCSS / the Ministry of Education for child
+care). The designation stands; the ministry name in the consolidated text does not. Record the
+designation, not the ministry.
+⚠ **Item 8.1 is a CARVE-OUT, not a blanket designation** — *"but only in respect of the Central Y
+Supportive Housing program."* Assisted Living Southwestern Ontario's other programmes carry no
+French-language designation. **This is precisely the "read for exclusions" trap in legal form**,
+and it is a supportive-housing programme for exactly our population. **Handed on as a named lead
+— I did not reach ALSO's own site (`alsupport.ca` does not resolve; the real domain is not
+established). Ranked on the follow-up list.**
+
+### ⭐ CANDIDATE — La ribambelle, centre préscolaire francophone de London
+- **What it is:** the francophone licensed child-care and **ON y va (EarlyON)** operator for
+  London — nine centres across London and Sarnia — and **the only licensed child-care service in
+  South-West Ontario designated under the French Language Services Act.**
+- **Who runs it:** La ribambelle (charity/non-profit tier), FLSA-designated agency (O. Reg. 398/93
+  item 179).
+- **Which municipality/municipalities:** **City of London** (head office and centres) and Sarnia.
+  ⚠ **Not the eight** — no Middlesex County site is published. Consistent with the O. Reg. 272/25
+  designation being City-of-London-only.
+- **Catchment (the source's words):** *"Nos 9 centres, qui couvrent les régions de London et
+  Sarnia, Ontario…"* and *"La ribambelle est aussi le seul service de garde agréé du Sud-ouest de
+  l'Ontario qui est désigné sous la Loi des services en français de l'Ontario."*
+- **⭐ Disability hook — quoted, and it is a NAMED IN-HOUSE ROLE, not a boilerplate line:**
+  *"Nous fournissons du support à l'enfant, aux parents et à l'éducateur par l'entremise de notre
+  **intervenante en éducation** dont le rôle est de **connaître tous les services offerts en
+  français et anglais pouvant supporter les besoins particuliers de certains enfants dans leurs
+  développements**. Avec l'aide de l'intervenante, les éducateurs et les familles travaillent en
+  collaboration afin de pratiquer les stratégies proposées pour l'enfant par **les partenaires
+  communautaires spécialisées**."* — i.e. there is a staff person whose job is to navigate
+  special-needs services **in both languages** for a francophone family. That is the francophone
+  door into this area's special-needs resourcing.
+  Second, weaker hook (a policy, not a service): *"La Ribambelle s'applique à offrir ses services
+  à sa clientèle d'une façon qui respecte l'indépendance, la dignité, l'intégrité et l'égalité
+  d'opportunité pour **les personnes handicapées**"*, with a published **Plan pluriannuel
+  2022-2027** and a **Processus du plan d'adaptation individualisé**.
+- **Ages:** **Poupons 0–18 mois · Bambins 18–30 mois · Préscolaires 30 mois–5 ans**, plus the ON y
+  va centres (parent-and-child, 0–6).
+- **Cost / value:** not published on the site; licensed care, so CWELCC and the fee-subsidy system
+  apply — ⚠ and note the City/County split already established in `03_cmsm.md`: a **London**
+  family goes to the City for fee subsidy, a **Middlesex** family to the County.
+- **How to apply:** `/inscription`, or the London contact page.
+- **URLs:** `https://www.laribambelle.ca/` — **LOADED-OK (200, 49,975 b, body read)** ·
+  `/sitemap.xml` — **LOADED-OK, 32 URLs, complete** · `/noncs-de-programme` — **LOADED-OK** (the
+  hook above) · `/politique-daccessibilite` — **LOADED-OK** · `/centres-on-y-va/london-sarnia`,
+  `/london`, `/centres/london` — **LOADED-OK but they render as JS-populated shells: the body
+  returns only site chrome and the footer.** ⚠ **The per-centre addresses are NOT in the static
+  HTML** — a browser or the contact page is needed for the nine centre addresses, and I did not
+  get them. Named gap.
+  ⚠ `/enonces-de-programme` (the natural French slug) is a **404 carrying 36,732 bytes of chrome**
+  — another instance of the big-bodied-404 trap. The real slug is `/noncs-de-programme`, and only
+  the sitemap gives it.
+- **Contact:** **Siège social, 403 Springbank Drive, London, Ontario N6J 1G7 · 1-519-472-2334 ·
+  Sans frais 1-800-575-0674 · Télécopieur 1-519-472-1374.** (Satellite: 1103 Michigan Ave,
+  Sarnia N7S 2B5, 1-519-542-2129.) All from the site footer, every page.
+- **Currency evidence:** ⚠ **MEDIUM and I am labelling it honestly.** The strongest dated artifact
+  is the **Plan pluriannuel 2022-2027** and a customer-service policy stamped **"rev. 3, juin 21"**
+  — neither is recent. The **legal designation is current** (O. Reg. 398/93, consolidation period
+  **January 1, 2026**), the site is live with a working registration funnel, and nine centres are
+  claimed. A dated 2025/2026 first-party artifact was not found.
+- **Confidence:** **HIGH** that the body exists, is FLSA-designated and runs francophone child
+  care and ON y va in London. **MEDIUM** on the operational detail (centre addresses unread) and
+  on currency.
+- **Modality + provenance:** `08_axes`, axis 2. Found **from the regulation, not from a search** —
+  O. Reg. 398/93 enumerated via the e-Laws REST endpoint, then the own-site leg. **Zero WebSearch.**
+- **Already carried?** `grep -i 'ribambelle\|francophone' data/local_resources.csv data/programs.csv`
+  → see hunt record. **0 rows for La ribambelle.**
+
+### ⚠ Le Carrefour des Femmes du Sud-Ouest de l'Ontario — REAL, DESIGNATED, AND I AM **NOT** CALLING IT IN SCOPE
+- Live and first-party: `https://carrefourfemmes.on.ca/` — **LOADED-OK (200, 16,349 b).** Its own
+  banner: *"CENTRE RÉGIONAL DES FEMMES FRANCOPHONES — **Désigné en vertu de la Loi sur les
+  services en français**."* Free confidential services for francophone women **16+** and their
+  families who have experienced violence including sexual assault.
+- **Offices, verbatim:** *"En personne — **London-Middlesex: 285 King Street, suite #200, London,
+  Ontario**; Sarnia-Lambton: 1285 Michigan Avenue, suite #2, Sarnia."* Phones **519-858-0954**,
+  cells 226-448-6729 / 226-559-3138, text/WhatsApp on the same, **1-888-858-0954** for *"Comtés de
+  Kent, Huron, Perth, Oxford, Bruce, Grey, Elgin."* ⚠ Note it names its London office
+  **"London-Middlesex"** — so unlike the FLSA designation, **this body's own catchment DOES
+  include the eight.**
+- ⚠ **NO DISABILITY HOOK IS PUBLISHED ANYWHERE ON THE SITE.** Under the brief's rule this is
+  *routing knowledge, not a row* — a generic (here, francophone-and-gender-based) service with no
+  disability eligibility prose. **I am recording it rather than shipping it**, because it is the
+  designated francophone body a caregiver would be sent to, and because the stigmatised-class rule
+  (axis 11/12) says the indexes under-recall here. **A verifier who wants it in Layer 1 must find
+  a disability hook I did not find.** Both halves stated rather than one.
+
+---
+
+# AXIS 17 — MILITARY FAMILY / MFRC
+## ⭐ THE MFRC EXISTS, IT IS IN LONDON, AND IT IS THE ONE MFRC COMMUNITY IN CANADA THAT DOES NOT PUBLISH A SPECIAL-NEEDS PAGE
+
+### ⭐ CANDIDATE — Southwestern Ontario Military Family Resource Centre (SWOMFRC)
+- **What it is:** the Military Family Resource Centre for this area — the family-services arm for
+  Canadian Armed Forces members, Veterans and their families, based on the base in London.
+- **Who runs it:** SWOMFRC, governed by its own Board of Directors, within the CFMWS / Military
+  Family Services system. **Charity/federal-community tier — not municipal, not provincial.**
+- **Which municipality:** **City of London** — the site is **Wolseley Barracks**. Catchment is
+  regional ("Southwestern Ontario") and therefore **includes all eight Middlesex municipalities**;
+  ⚠ the eligibility gate is **military affiliation, not geography**, which is the opposite shape
+  from every other body in this area.
+- **Disability hook:** ⚠ **NOT on the local surface — see the verified absence below.** The hook
+  is the national programme it delivers into (next block).
+- **URLs:** `https://cfmws.ca/southwestern-ontario/` — **LOADED-OK (200, 43,912 b, body read)**;
+  ⚠ `https://www.cafconnection.ca/London.aspx` — **200 but it 301s to
+  `https://cfmws.ca/southwestern-ontario/`**. *Any carried `cafconnection.ca/London` URL is a
+  legacy redirect; store the cfmws.ca one.*
+  `…/military-family-resource-centre` and `…/military-family-resource-centre/contact-us` —
+  **LOADED-OK (200)**.
+  ⚠⚠ **`https://swomfrc.ca/` IS A 200 THAT IS NOT A SITE.** 581 bytes, `<title>This site is under
+  development</title>`, and the body is an iframe pointed at `searchvity.com` — a **domain-parking
+  ad page**. **NEVER SHIP `swomfrc.ca` AS A URL.** This is the Craigwood/cPanel trap in a second
+  flavour, and it matters more here because **the organisation's own published email is
+  `programs@swomfrc.ca`** — so the domain is live for mail while its web root is parked. *The
+  email is good; the URL is not.* Both halves must ship together.
+  ⚠ `…/southwestern-ontario/locations` — **404 carrying 24,627 bytes of chrome.**
+- **Contact (all from the CFMWS contact-us page, LOADED-OK):** **Main Office — Wolseley Barracks,
+  701 Oxford Street East, London, ON N5Y 4T7 · 519-660-5366 · programs@swomfrc.ca.**
+- **Currency evidence:** ⭐ **strong and dated** — its own events feed on the live page lists
+  *"SWOMFRC: Total Health and Wellness: Wellness Wednesday, July 28 – Aug. 27, 2026"*,
+  *"SWOMFRC Connex: Military Family Hike, August 22, 2026"* (**tomorrow, relative to this sweep**),
+  *"SWOMFRC - Deployment Matters… August 29, 2026"* and *"SWOMFRC AGM Meeting, September 21, 2026."*
+- **Confidence:** **HIGH** on existence, siting, contact and currency. **LOW** that it runs any
+  disability-specific local programme — see the absence.
+- **Modality + provenance:** `08_axes`, axis 17, finisher-swept. Direct probe of
+  `cafconnection.ca/London` → redirect → `cfmws.ca` sitemap (8,636 URLs) → contact page.
+  **Zero WebSearch.**
+- **Already carried?** grep — see hunt record. **0 rows.**
+
+### ⚠ VERIFIED ABSENCE — SWOMFRC publishes NO special-needs page, and FOURTEEN sibling MFRCs DO
+- **Grain:** the CFMWS platform, whole-network — i.e. every MFRC community in Canada, not just this one.
+- **Method:** full enumeration of `https://cfmws.ca/sitemap.xml` — **8,636 URLs**, then a
+  per-community comparison rather than a keyword search for this area.
+- **Result:** a `support-to-families-with-special-needs` page exists for **Borden, Edmonton,
+  Greenwood, Kingston, Meaford, Montreal Region, Moose Jaw, National Capital Region, Petawawa,
+  Suffield, Valcartier, Wainwright, Yellowknife** and a much fuller nine-page suite for
+  **Esquimalt** (`mfrc-special-needs-support-services-in-victoria` + childcare, counselling,
+  inclusive education, adaptive recreation, special-needs employment, funding, service providers).
+  **There is no `southwestern-ontario/support-to-families-with-special-needs` and no equivalent
+  under any other slug.** The whole `southwestern-ontario/*` set (≈40 URLs) was read: veteran
+  family program, deployment, employment for military spouses, health care, PSP membership,
+  facilities, clubs — **nothing keyed to disability.**
+- **This is "no programme keyed to disability", NOT "no help available"** — the national programme
+  below is open to a London military family, and the local MFRC is the body that would help them
+  claim it. **The absence is that the London family gets no local special-needs coordinator page
+  while a family posted to Borden or Esquimalt does.**
+- ⚠ **Not settled by a fetch alone**: I did not phone 519-660-5366, and an MFRC often runs a
+  special-needs referral service that it simply does not publish. **Labelled as an absence of
+  PUBLICATION at platform grain, which is what the method supports.**
+
+### ⭐ CANDIDATE — National Child and Youth Disability Reimbursement Program (Support Our Troops / CFMWS)
+- **What it is:** a reimbursement fund for CAF families for a disabled school-aged child's
+  assessments, therapies and equipment. **Real money, dated windows, and no local body publicises it.**
+- **Who runs it:** **Support Our Troops** (the CFMWS charitable arm) — national charity tier;
+  **the local delivery/help surface is SWOMFRC at Wolseley Barracks.**
+- **Which municipality:** national — reaches **all nine** municipalities for a military family.
+- **Disability hook (quoted):** *"Currently serving Regular and Reserve Force CAF members with
+  **dependent school-aged children with disabilities who require accommodations to access their
+  education**… Dependent school-aged children must be enrolled in an accredited elementary or
+  secondary school **or following a homeschool program**. Additional populations will be
+  considered on a case-by-case basis."*
+- **Ages:** school-aged dependants. In scope 0–65.
+- **Cost / value (quoted):** *"…therapies, up to a maximum of **$1,500**, not already covered by
+  insurance; and/or Equipment, up to a maximum of **$1,000**, not already covered by insurance."*
+  **One request for assessments/therapies AND one for equipment, per child per fiscal year.**
+- **⚠ READ FOR EXCLUSIONS — and they are severe for this population, quoted:**
+  *"Exclusions: **Camps, respite care, tutoring services**, life sustaining medical services,
+  medical travel expenses"* and *"Warranties, repair/replacement packages, cellular devices,
+  delivery/shipping fees, accessories (such as cases, screen protectors and equipment covers),
+  life sustaining medical equipment/prescriptions."* ⚠⚠ **RESPITE AND CAMPS ARE EXPLICITLY OUT** —
+  the two things a caregiver most often asks for. And **it stacks BEHIND insurance**: only what is
+  *"not already covered"*.
+- **How to apply (and this is the operational trap):** *"There is **no pre-approval process**; all
+  required validating documents and **paid invoices** must be submitted together in the Request for
+  Reimbursement Form"* — **the family must pay first.** Requires the member's **Member Personnel
+  Record Resume** plus professional validation and receipts. *"Submitting the reimbursement
+  request form does not guarantee funding."*
+- **⭐ THE DATED WINDOWS — carry these verbatim, they are the whole operational answer:**
+  *"Application Window 1: **15 June 2026 at 06:00 – 3 July 2026 at 16:00**; Application Window 2:
+  **15 October 2026 at 06:00 – 5 November 2026 at 16:00**; Application Window 3: **15 February
+  2027 at 06:00 – 5 March 2027 at 16:00**. All… in Eastern Time (ET). Each application window
+  accepts receipts dated at any time during the fiscal year, starting **1 April 2026**."*
+  ⚠ *"Reimbursement requests will be accepted within designated application windows **or until the
+  maximum funding amount for the application window is reached, whichever comes first**"* — it is
+  first-come-first-served inside the window.
+  ⚠ **As of this sweep (2026-08-21) the form is CLOSED and the page says so:** *"The request for
+  reimbursement form will will be available here in the next application window"* [sic — the
+  doubled word is in the source]. **The next opening is 2026-10-15.** A family told "apply now"
+  today would find nothing. There is a **notification list** to join instead.
+- **URLs:** `https://cfmws.ca/support-services/education/education-supports/national-child-and-youth-disability-reimbursement-program`
+  — **LOADED-OK (200, body read in full).** ⚠ The intuitive slug
+  `/support-services/families/children-youth/families-with-children-youth-with-disabilities` is a
+  **404 with 24,664 bytes of chrome**; the real one is `…/families-with-special-needs` and only
+  the sitemap gives it.
+- **Contact:** **education@cfmws.com** for the programme; **Support Our Troops, 4210 Labelle
+  Street, Ottawa, ON K1A 0K2**, supportourtroops@cfmws.com. **Locally: SWOMFRC, 519-660-5366.**
+- **Currency evidence:** the 2026-27 fiscal-year application windows above, and the live
+  closed-form notice. ⚠ The page footer reads *"© 2024 CFMWS"* — **a copyright footer is not a
+  currency signal in either direction**; the dated windows settle it.
+- **Confidence:** **HIGH.**
+- **Already carried?** grep — see hunt record. **0 rows.**
+- ⚠ **Adjacent, NOT worked, named as a gap:** the same navigation exposes **"National Inclusion
+  Support Process"** under PSP Summer Camps, a **"Support to Sports Participation Grant"**, an
+  **"Assistive Equipment Grants"** line under Ill and Injured Support, **Soldier On**, and a
+  **"National Medical Travel Assistance Program"**. Each is plausibly in scope; **I read none of
+  them.** Declared, not padded.
+
+---
+
+# AXIS 13 — EMERGENCY-SERVICES REGISTRIES
+## The City is covered by an existing find; the COUNTY side is now settled from the platform, not from a search
+
+**Already established by `01_municipal.md` (do not re-author):** the **London Police Service
+Autism Spectrum Disorder (ASD) Registry**, run with Autism Ontario. ⚠ That file's own caution
+stands and is important: *York's and Toronto's carried rows are general **vulnerable-person**
+registries; London's is specifically an **AUTISM** registry.* **Do not flatten it into "London has
+a vulnerable person registry."*
+
+### ⭐ NEW — VERIFIED ABSENCE FOR THE EIGHT, and it is enumerated rather than searched
+The earlier sweep's finding was *"no vulnerable-person or special-needs registry was found
+anywhere across the eight"*, correctly labelled **"NOT PUBLISHED / NOT FOUND — explicitly not
+'verified absent'"**, on the strength of one empty web search. **That can now be upgraded, from
+the registry platform's own partner list.**
+- **The instrument:** `https://vulnerablepersonsregistry.ca/` — **LOADED-OK (200, body read).**
+  This is the shared multi-tenant platform that Ontario police services buy into; its own
+  navigation and its registration form's **"WHAT MUNICIPALITY ARE YOU REGISTERING FROM"** dropdown
+  **enumerate every participating municipality.**
+- **The complete partner list, verbatim from the platform:** *"Bradford West Gwillimbury/Innisfil ·
+  Brantford · Guelph · Stratford · Waterloo Region."* **Five, and neither London nor any Middlesex
+  municipality is among them.**
+- **Grain:** the platform — i.e. *"this particular registry product does not operate in this
+  area,"* which is a narrower and truer claim than *"this area has no registry."*
+- **Method:** direct probe + own-enumeration of the platform's partner list. **Not a search.**
+- ⚠ **WHAT THIS DOES NOT SETTLE, stated plainly:** Middlesex County's eight are policed by the
+  **OPP** (except **Strathroy-Caradoc, which has its own police service, 299 Frances Street,
+  Strathroy, Records 519-245-1250**). **I did not do the own-site leg on the Middlesex OPP
+  detachment page or on the Strathroy-Caradoc Police Service site**, and a detachment-level or
+  fire-service registry would not appear on this platform at all. **The absence is at platform
+  grain only.** Ranked on the follow-up list.
+- **What it is worth to a family anyway:** the platform's own description is the best short
+  explanation of what such a registry does, and it names who may register: *"This voluntary
+  registry will provide the Police Services with emergency contact information, detailed physical
+  descriptions, known routines and special needs of this individual… As the
+  **Parent/Guardian/Administrator/Substitute Decision Maker, or self-advocate**, you will be
+  requested to complete YOUR information first."* ⚠ Operational gate worth carrying wherever such
+  a registry IS carried: *"**The registry must be updated every year.**"*
+
+---
+
+# AXIS 16 — SERVICE-DOG ORGANISATIONS
+## ⭐⭐ THE HEADLINE, AND IT IS DATED AND CROSS-CHECKED: **ALL THREE Ontario autism service-dog providers have their APPLICATIONS CLOSED as of 2026-08-21**
+
+This axis was listed in the `08_axes` split and **never swept by any file in this area.** Swept here.
+The finding is not "who trains dogs" — it is that **a caregiver told today to "apply for a service
+dog" would find every door in the province shut**, and each provider says so on a live-looking page.
+Three independent first-party sources, quoted:
+
+| Provider | Verbatim, from its own live page |
+|---|---|
+| **Autism Dog Services** (Brantford) | *"Autism Dog Services is **not currently open to accepting any requests for applications** for Autism Service Dogs. Please check back here for a future date to be posted for when we will be open to accepting new application requests."* |
+| **National Service Dogs** (Cambridge) | *"**Our application process is currently closed.**"* |
+| **Lions Foundation of Canada Dog Guides** (Oakville) | *"Please note that **Applications are currently closed for the Program.** We will, however, continue to accept re-applications from our successor clients who have previously had a [Dog Guide]."* |
+
+⚠ **This is the brief's "a program that had QUIETLY ENDED but still had a live-looking page" shape,
+in triplicate** — except that here it is a *pause*, not an end, and the page says so if you read
+past the marketing. **The answer a family needs is "the waitlists are shut; check back," not a
+list of three phone numbers.** ⚠ It is also **a fact with a short half-life** — it must ship with
+its observation date (2026-08-21) or not at all.
+
+### ⭐ CANDIDATE — Autism Dog Services (ADS)
+- **What it is:** an autism service-dog school placing trained service dogs, facility dogs and
+  "skilled companion plus" dogs; also runs a dog-adoption stream.
+- **Who runs it:** Autism Dog Services Inc., **a registered Canadian charity, Charity
+  #803605955RR0001**; accredited by **Assistance Dogs International**, a member since **2003**.
+  Charity tier, based outside the area.
+- **Which municipality/municipalities:** **the City of London is NAMED first-party.** ⚠ **No
+  Middlesex municipality is named.**
+- **⚠⚠ Catchment — in the source's words, and it is one of the very few EXCLUSION CLAUSES in this
+  entire area:** *"Autism Dog Services provides service to Kitchener-Waterloo, Cambridge, Guelph,
+  most parts of the GTA, Hamilton, **London**, Brantford, Niagara and surrounding areas. **Please
+  note that we cannot provide service outside of our territory.** To find out if you live in our
+  area of service please email: allison@autismdogservices.ca"*
+  ⚠ **THIS MATTERS FOR THE AREA-WIDE CAVEAT.** 73 enumerated agency pages in this area contain no
+  exclusion clause anywhere, which is why "who covers this municipality?" is usually malformed
+  here. **This one DOES exclude**, so the municipal grain is real — and **the eight Middlesex
+  municipalities fall into "and surrounding areas", which is undefined.** The source publishes the
+  resolution route rather than the answer, and that route (a named person's email) **is the thing
+  to carry**, not a guess either way.
+  A second, softer catchment sentence on `/about/`: *"…throughout **most of** Southwestern
+  Ontario."* ⚠ The hedge *"most of"* is the org's own, and both sentences ship together.
+- **Disability hook (quoted):** *"A **diagnosis of Autism Spectrum Disorder or a related
+  disorder** is required to be considered for our program. If an individual has challenges which
+  present in a similar manner to Autism, Autism Dog Services will evaluate the need…"*
+- **Ages:** *"Autism Dog Services places dogs with people over the age of **three**."* ⚠ **The 18+
+  restriction is gone** — the programme now includes adults, so it stays in scope to 65.
+- **⚠⚠ Cost / value — READ THIS TWICE, THE SITE CONTRADICTS ITSELF, AND BOTH SIDES ARE QUOTED:**
+  - The dog itself is effectively free: *"There is a non-refundable **$75 application processing
+    fee** for all programs. A **$200 equipment fee** applies for our program dogs… **There are no
+    fees for training or for graduating with a service or facility dog.**"*
+  - **The recurring cost is the real number, and the two pages disagree.** `/about/` FAQ:
+    *"Recipients are responsible for the annual cost of approximately **$2,500–$3,000**, in
+    addition to any unexpected veterinary expenses."* `/services/`: *"Annual costs… are
+    approximately **$2,000–$2,500**, not including emergency care. **Pet insurance is strongly
+    recommended, averaging $65–$140 per month.**"* ⚠ **A $2,000-vs-$3,000 spread on the same site,
+    plus up to $1,680/yr of insurance nobody counts.** Ship the range and the disagreement — this
+    is the number that decides whether a family on ODSP can accept a free dog at all.
+- **⚠ READ FOR EXCLUSIONS — the non-financial gates are severe and are not on the front page:**
+  *"Dogs must live in a **safe, smoke-free home**. **Access to a secure, fenced outdoor area is
+  required.**"* · *"**All household members** must support and assist with the training, care, and
+  ongoing maintenance."* · *"Applicants must have evidence that they have a **support system** in
+  place."* · **and the geography gate:** *"The applicant and/or support person(s) must participate
+  in **preparatory workshops in Brantford** prior to receiving the service dog"* and, after
+  placement, *"**Attendance at annual workshops in Brantford**"* plus annual veterinary reports.
+  ⚠⚠ **Repeated travel to Brantford is a hard requirement.** For the four Middlesex municipalities
+  with **no public transit of any kind** (`01_municipal_sub_transport.md` F1: Adelaide-Metcalfe,
+  Newbury, North Middlesex, Southwest Middlesex) that is close to disqualifying, and no page says so.
+- **How to apply:** ⚠ **you currently cannot** — see the headline. When open, via the site;
+  territory questions to **allison@autismdogservices.ca**.
+- **URLs:** `https://autismdogservices.ca/services/` — **LOADED-OK (200)**, the catchment + closure
+  + gates · `https://autismdogservices.ca/about/` — **LOADED-OK (200, 35,281 b)**, the FAQ + costs ·
+  `https://autismdogservices.ca/wp-json/wp/v2/pages?per_page=100` — **LOADED-OK, 51 pages with
+  first-party `modified` stamps** · `https://autismdogservices.ca/wp-sitemap.xml` — **LOADED-OK**,
+  *"dynamically generated on August 21, 2026"* (today).
+  ⚠ `https://autismdogservices.ca/apply/` is a **404 carrying 115,906 bytes** — the largest
+  chrome-bearing 404 measured in this wave, and a byte-floor check would sail past it.
+- **Contact:** **102 North Park St., Brantford, ON N3R 4K1 · (519) 722-2685 ·
+  info@autismdogservices.ca**; Mon–Fri 9:00–17:00 (from the site footer). Named staff:
+  **Vicky Spadoni, Executive Director**, vicky@autismdogservices.ca, (519) 722-2685;
+  **Allison** (territory/applications), allison@autismdogservices.ca;
+  **Janine Brubacher**, Manager of Canine Services, janine@autismdogs.ca, (519) 722-6563;
+  **Adele Alfano**, Fund Development, adele@autismdogs.ca, (519) 774-0267.
+  ⚠ **Note the TWO domains in the staff emails — `autismdogservices.ca` AND `autismdogs.ca`.**
+  Both are published by the org on the same page. Carry the address exactly as given per person.
+- **Currency evidence:** ⭐ **the strongest in this file** — `/services/` carries a WordPress
+  `modified` stamp of **2026-08-19**, two days before this sweep, and the sitemap regenerated
+  **today**. The closure notice is therefore current, not stale.
+- **Confidence:** **HIGH** on the organisation, terms, gates and closure. **MEDIUM** on whether a
+  Middlesex-County (as opposed to London) family is inside the territory — the source itself
+  declines to say and routes it to a person.
+- **Modality + provenance:** `08_axes`, axis 16, finisher-swept. One WebSearch (*"service dog
+  organization London Ontario Middlesex … Ontario"*) for the provider set, then own-site legs.
+  ⚠ **The search result that named London was a HYDRO ONE BLOG, not the org** — the first-party
+  confirmation came from `/services/`, and the two are only *consistent*, not the same evidence.
+- **Already carried?** grep — see hunt record.
+
+### The other two providers — recorded, not fully worked (declared)
+- **National Service Dogs (NSD)**, Cambridge — `https://nsd.on.ca/programs/autism/` **LOADED-OK
+  (200, 21,447 b)**; `wp-json` enumerated 44 pages. Verbatim: *"Each NSD Service and Facility Dog
+  Partnership is **valued at $50,000**; including all ongoing support services over the **eight
+  year partnership**, but **provided at no charge to clients**. Once partnered… clients are
+  responsible for: a **$250 equipment fee** — Travel, lodging and food costs associated with the
+  week they attend **Team Training in Kitchener, Ontario** — The day to day costs…"* and *"NSD has
+  placed over **622 Certified Service Dogs across Canada**"* in 28 years. ⚠ **No catchment
+  statement was found** — "across Canada" is a placement history, not a service area. Named gap.
+- **Lions Foundation of Canada Dog Guides**, Oakville — `https://www.dogguides.com/programs/autism-assistance/`
+  **LOADED-OK (200, 44,379 b)**; `wp-json` enumerated. Verbatim: *"Autism Assistance Dog Guides
+  assist children (**ages 3-12**) on the autism spectrum."* ⚠ **That 3–12 age cap is the tightest
+  of the three and is easy to miss.** Dog Guides runs six other programmes (canine vision, hearing,
+  service, seizure response, diabetic alert, facility support) — **none of which I read.** Named gap.
+- ⚠ `https://nsd.on.ca/how-to-apply/` → **404 (14,566 b)** and
+  `https://www.dogguides.com/programs/` → **404 (24,031 b)**; the working paths came from
+  `wp-json`, exactly as the brief predicts ("it also gives real paths where guessed ones 404").
+- ⚠ **NOT SWEPT, and this is the axis's real remaining gap:** the axis asks for *"local training,
+  **funding**, or **handler support**."* I found the training bodies. **I did not establish whether
+  any London/Middlesex body helps a family with the ~$2,500/yr running cost, nor whether any local
+  handler-support group exists.** The obvious candidate surfaces (CNIB London, the Ontario
+  Association for the Deaf, a local Lions Club service-dog sponsorship) were **not read.** Ranked
+  on the follow-up list. **This is a named gap, not an absence.**
+
+---
+
+# AXIS 11 — SEXUALITY AND RELATIONSHIPS  ⚠ *stigmatised class*
+## ⭐ THE RULE PREDICTED THIS EXACTLY, AND IT PAID OFF: the programme is real, it is in this area, and it appears in no index
+
+The stigmatised-class rule says *"an own-site read of the obvious provider set is a REQUIRED LEG…
+a null from an index is not evidence here; it is the expected result."* I ran the own-site leg
+first rather than last. **It produced a find on the first agency.**
+
+### ⭐⭐ CANDIDATE — Social Sexual Awareness Classes, Community Living London
+- **What it is:** educational workshops for people with disabilities about building healthy
+  relationships — the sexuality-and-relationships programme this axis exists to catch.
+- **Who runs it:** **Community Living London (CLL)**, registered charity **# 10808 7222 RR0001**.
+  Charity tier.
+- **Which municipality:** **City of London.** ⚠ CLL's own catchment statement is a **NULL** —
+  `06_snowball_sub_dd.md` §A3 established that CLL publishes no catchment sentence at all — so
+  **do not write "London only" as an exclusion.** The programme is delivered from CLL's London
+  access centres; whether a Middlesex family can attend is unstated by the source.
+- **Disability hook (quoted, complete — the entire published description):** *"**Social Sexual
+  Awareness Classes** — Educational workshops designed to inform **people with disabilities**
+  about building **healthy relationships**."*
+- **Ages:** unstated. CLL's adult services are 18+; its Child & Youth Services are separate.
+- **Cost / value:** not published on this page. ⚠ **It may be purchasable** — see the
+  fee-for-service block below, whose purchasable list includes *"Skill Development and Lifelong
+  Learning Classes"*, which is plausibly the same class. **Not asserted; flagged.**
+- **How to apply:** the page routes everything through **519-686-3000 / info@cll.on.ca**.
+- **URLs:** `https://www.cll.on.ca/community-services` — **LOADED-OK (200, 52,900 b, body read).**
+  ⚠ **There is NO dedicated page for this programme** — it is one line in a ten-item list on a
+  single parent page, and `cll.on.ca/sitemap.xml` (**LOADED-OK, 125 URLs, complete Squarespace
+  sitemap**) contains **no URL matching `sexual`, `relationship`, `dating` or `consent`.**
+  **This is precisely the brief's "a program that existed only on a bigger agency's resource
+  page" shape, and no URL-level or sitemap-level sweep would ever have found it.**
+- **Contact:** **519-686-3000**, info@cll.on.ca; Fee For Service Supervisor **ext. 396**; CLL's
+  fee-for-service location **190 Adelaide Street South, London**.
+- **Currency evidence:** ⚠ **WEAK-to-MEDIUM and I am not upgrading it.** The site footer reads
+  *"© 2023 Community Living London"* — **not a currency signal in either direction** — and
+  Squarespace publishes no `lastmod`. The positive signals are a live events calendar with 2026
+  entries and a live enquiry form. **A verifier should confirm the class still runs by phone.**
+- **Confidence:** **MEDIUM.** High that the programme is published; medium on currency, cost,
+  ages and whether a county family can attend — **all four are unstated by the source, and I am
+  not inferring any of them.**
+- **Modality + provenance:** `08_axes`, axis 11, finisher-swept. Squarespace sitemap enumeration →
+  `/community-services` full body read. **Zero WebSearch.**
+- **Already carried?** grep — see hunt record.
+
+### ⚠ SEVEN MORE CLL PROGRAMMES ON THE SAME PAGE THAT NO FILE IN THIS AREA HAS WRITTEN UP
+"We carry this body" is not "we carry what it does" — and `06_snowball_sub_seac.md` §C1 already
+made the same point about **seven CLL children's services**. Here is the ADULT side, verbatim
+from `/community-services`:
+- **Club at the Hub** — *"a social, recreational, skill building program for **adults 18 and over
+  on the Autism Spectrum**. Our dedicated and skilled staff provide an evening of fun and
+  socialization in a safe and supportive environment."*
+- **Access Extra** — *"assists adults with a developmental disability to explore their interests
+  and dreams… voluntarism, leisure, recreation and life-long learning."*
+- **F.Y.I. – Facilitating Your Independence** — *"**Adults (18 +)** with a developmental
+  disability are connected to community opportunities for leisure, practical learning,
+  volunteering, and **public transportation instruction**."* ⚠ **Travel training is a real,
+  rarely-published service** and it is the answer to a common caregiver question.
+- **Augmentative Communication** — *"Trained staff work **one on one** with people who have a
+  developmental disability to create an augmentative communication plan. Our Augmentative
+  Communication room is filled with tools to assist people communicate."*
+- **Adult Resource Lending Library** — *"A library for adults with disabilities to access books
+  and other resources."*
+- **Community Leisure Connections** — *"**Paid** seasonal activities for adults with disabilities
+  to participate in."* ⚠ note *paid*.
+- **Summer Leisure Program** — *"a specialized day camp for **school-aged children and teens**
+  with developmental disabilities."*
+- **Community Centres / access centres** — *"day programs located at access centres across the
+  city… Adelaide Access: Located in the South area of t[he city]…"* ⚠ the per-centre list was
+  truncated in my read; **the access-centre addresses are a named gap.**
+⚠ **Handed on as an enumerated set, not as finished candidates.** I read one page, not ten.
+
+### ⚠ VERIFIED ABSENCE — the Middlesex-London Health Unit has NO disability-keyed sexual-health service
+- **Grain:** MLHU's own website, whole-site.
+- **Method:** **full `wp-json` page enumeration — 256 pages** across three paginated calls
+  (`/wp-json/wp/v2/pages?per_page=100&page=1..3`), each with a first-party `modified` date, then a
+  read of the sexual-health hub and the resources page. **Not a site search, and not a keyword
+  sweep of one page.**
+- **Result:** MLHU publishes a full sexual-health suite — Birth Control, STIs, **2SLGBTQIA+
+  Support Groups**, Cervical Screening, an STI Clinic, Sexual Assault, and a Sexual Health
+  Resources page (*last updated **July 14, 2026***) whose entire resource list is *"Play and
+  Learn: Adventures in Sex City · Adventures in Sex City Game 1 · Game 2 · For Community Partners:
+  Clinic and Contraception Presentation · Clinic and STIs Presentation · Discussing Sexual Health,
+  Substance Use and STBBIs: A guide for service providers · Syphilis toolkit."* **Not one item is
+  keyed to disability, and no accessible-format or adapted-education offer appears anywhere in the
+  256 pages.**
+- **This is "no programme keyed to disability", NOT "no help available"** — MLHU's clinics are
+  open to everyone, its `/accessibility/` page exists (modified **2026-05-15**), and the province's
+  **Sexual Health Infoline Ontario** is offered as the catch-all. The gap is *adapted* education,
+  which is exactly what CLL's class provides and what the Health Unit does not.
+- ⛔ ⚠ **STATE THE RECALL LOSS:** the 211 family is out of bounds by owner decision, and this axis
+  is where that costs the most. The measured value of that index was **discovery BY NEED** — it
+  reached bodies whose disability hook sits only in eligibility prose (37% of records in one area,
+  76% in another). **A sexuality-and-relationships programme run by a small agency with no website
+  is exactly the record that index would have surfaced and that nothing available to me will.**
+  This absence is weaker than it would have been six months ago, and it must be read that way.
+- ⚠ **Provider set actually swept (own-site leg, each enumerated not searched):** Community Living
+  London (125-URL sitemap) · Hutton House (38-URL sitemap) · Middlesex-London Health Unit (256
+  pages) · Le Carrefour des Femmes du Sud-Ouest (whole site). **NOT swept:** Middlesex Community
+  Living, Crest Support Services, Quad County Support Services, ANOVA, Women's Rural Resource
+  Centre of Strathroy & Area, Regional HIV/AIDS Connection, London Family Court Clinic, Atlohsa.
+  **Eight named gaps — declared, not padded.**
+
+---
+
+# AXIS 12 — JUSTICE INVOLVEMENT  ⚠ *stigmatised class* — CORPUS-ASSEMBLED, and it is unusually well covered
+Every item below is already evidenced in a named file in this area. **No new authoring needed;
+this is the assembly the critic asked for.**
+- **N'Amerind (London) Friendship Centre — FOUR justice programmes:** Community Justice ·
+  Community Courtworkers · **Gladue Writer** · **Gladue Aftercare**, plus a **Courthouse Office at
+  80 Dundas St., London N6A 6B4, 519-432-4104** — a second, separate address from its 260 Colborne
+  St. main office. (`08_axes.md`, axis 1, this file.)
+- **Atlohsa Family Healing Services — `/release-from-custody` and `/youth-diversion-cultural-support`**
+  (`08_axes.md`, axis 1 — enumerated from Atlohsa's 76-page sitemap; ⚠ **pages not individually
+  read**, handed on as leads).
+- **⭐ Dual Diagnosis Justice Case Management (DDJCM) — Regional Support Associates**
+  (`04_provlocal_sub_mccss.md`, CANDIDATE 9) — **the developmental-disability justice programme
+  this axis names, and it exists here.**
+- **Oneida Family Healing Lodge** — 24/7/365 crisis intervention and *"advocacy in the areas of
+  housing, **legal issues**, financial needs and medical assistance"*, crisis line **519-652-0657**
+  (`08_axes.md`, axis 1). Also an abuse-prevention find.
+- **Victim Services of Middlesex County** — surfaced as a LEAD in `06_snowball.md`; ⚠ **its
+  disability stream is UNPROVEN and it was never worked.** Named gap.
+- **London Family Court Clinic** — surfaced as a LEAD in `06_snowball.md`; ⚠ **never worked.**
+- ⚠ **Elgin-Oxford Legal Clinic** — the three-Nation catchment claim named in the task brief.
+  **Delegated to sub-agent B this run (Opus); see `08_axes_sub_b.md` for the verdict.** This was
+  the single item `08_axes.md` explicitly declared unfinished, and it is now assigned rather than
+  left open.
+- **NLSLM's ODSP/SBT appeal practice with its two 30-day deadlines** (`04_provlocal_sub_children.md`)
+  is adjacent — administrative-justice rather than criminal — and belongs beside these.
+
+---
+
+# AXIS 4 — THE FEE-FOR-SERVICE AGENCY LAYER
+## Where families actually spend Passport and SSAH money, and it appears in no government index
+
+### ⭐ CANDIDATE — Community Living London, **Fee For Service**
+- **What it is:** CLL's purchasable-services desk — the door through which a family spends
+  **Passport dollars or their own money** on CLL staff time.
+- **Who runs it:** Community Living London (charity # 10808 7222 RR0001).
+- **Which municipality:** delivered from **190 Adelaide Street South, London.** ⚠ CLL publishes no
+  catchment; see the null above.
+- **Disability hook (quoted):** the whole desk is scoped to CLL's population — *"Community Living
+  London is dedicated to supporting people with **developmental disabilities**"* — and the funding
+  hook is explicit: *"**If you have passport dollars or personal funds to purchase services**
+  contact Community Living London's **Fee For Service Supervisor** at 519-686-3000 **ext. 396** or
+  info@cll.on.ca."*
+- **What is purchasable, verbatim:** *"Services available for purchase **include but not limited
+  to**: Person Centered Planning · In Home Support · Employment Services · **Skill Development and
+  Lifelong Learning Classes** · **Club at the Hub**."*
+- **⚠ Cost:** **NO PRICE, NO RATE AND NO FEE SCHEDULE IS PUBLISHED ANYWHERE.** That is the finding,
+  and it is the norm for this layer: *"Never Worry About Hiring Staff"* is the pitch, and the rate
+  is quoted privately. **Ship the absence of a published rate as part of the row** — a family
+  budgeting Passport dollars cannot plan from this page.
+- **URLs:** `https://www.cll.on.ca/fee-for-service` — **LOADED-OK (200, 46,260 b, body read).**
+- **Contact:** **519-686-3000 ext. 396**, info@cll.on.ca, 190 Adelaide Street South, London.
+- **Currency:** ⚠ same weak signal as above (*"© 2023"* footer, no `lastmod`); live enquiry form.
+- **Confidence:** **MEDIUM-HIGH** on existence and route; **LOW** on price (unpublished).
+- **Already carried?** grep — see hunt record.
+
+### The rest of this layer, CORPUS-ASSEMBLED — and this area has an unusually crowded one
+- **⭐⭐ FIVE Passport bodies in one service area**, each with a different role, assembled in
+  `06_snowball.md` from five agencies' own sites because **no source names more than one**:
+  **CSCN** (the Passport agency) · **VON Middlesex-Elgin** (Passport administration **at an 8%
+  fee** — `04_provlocal.md`) · **Hutton House** (Passport Administration Program) ·
+  **Alice Saddy** (a fourth route) · **Family Service Thames Valley** (Passport Program Services,
+  ⚠ **reachable only by CSCN referral**).
+  ⚠ **The 8% administration fee is the single most operationally important number in this layer**
+  and it is on one agency's page only.
+- **VON Middlesex-Elgin Family Supports** — **SSAH · Host Family Respite · Familyhome**
+  (`04_provlocal_sub_mccss.md`, CANDIDATES 1–3): the SSAH-billable support-work layer, and VON is
+  **both** the local SSAH delivery agent **and** the respite host agency.
+- **Diversified Dynamic Care (DDC)** — ⭐ *an adult day program physically in **Middlesex Centre***
+  (`06_snowball_sub_seac.md` §C27). **All & Every** — in-home special education and life skills,
+  London-Middlesex (§C28). **The LifeSkills Centre** — with a high-school transition programme
+  (§C29). All three are fee-for-service bodies found on a SEAC roster, not in any index.
+- ⛔ ⚠ **RECALL LOSS, STATED:** this axis is the second-worst hit by the 211 ban. A private
+  behaviour-therapy or ABA practice with no government funding relationship appears in **no**
+  register — not `dsontario.ca/funded-services`, not the Public Accounts, not a healthline
+  taxonomy — and the community index was the only instrument that carried it. **The fee-for-service
+  layer in this area is therefore certainly under-enumerated, and I am recording that as a
+  property of the sweep rather than of the area.**
+
+---
+
+# AXIS 14 — DTC / RDSP HELP
+## ⚠ VERIFIED ABSENCE of *help*, alongside a real find of *awareness* and a real find of *tax filing* — three different things, and conflating them would be the error
+
+### What DOES exist, and it is not DTC help
+1. **⭐ CVITP free tax clinics across the Middlesex towns, with NAMED VOLUNTEERS** — already found
+   by `03_cmsm_sub_county.md:567` from a County PDF: *"Strathroy and area — **Ray, 226-582-0919**,
+   raydeboer@hotmail.com · **Parkhill — Jeannette, 519-296-5804**, or **Rich 403-966-2710** ·
+   **Lucan — John, (519) 225-2751 / (519) 227-4682**."* Income ceilings, verbatim: *"1
+   Person-$35,000.00, 2 Persons-$45,000.00, $2,500 for each additional person"*, and the eligible
+   income list explicitly includes *"benefits such as Canada Pension Plan, **disability**,
+   employment insurance, social assistance."* ⚠ **The checklist is stale** — it asks for a **2022**
+   Notice of Assessment and **2023** receipts. **This is tax FILING help, not DTC-application help**
+   — the CVITP program rules exclude complex returns, and completing a **T2201** is not filing.
+2. **⭐ The LDCSB / TVDSB transition "apply for these" checklist** (`06_snowball_sub_seac.md`) names
+   *"SSAH · ACSD · **access 2 card** · **Disability Tax Credit** · SIN · **RDSP** · **Henson
+   trust**"* — **a school board telling families the DTC and RDSP exist.** That is **awareness**,
+   and it is genuinely valuable (the beta learning "awareness precedes navigation" is the whole
+   point), but nobody at the board fills the form in.
+3. **⚠ THE RDSP AS AN ASSET-TEST EXCLUSION** — `03_cmsm.md` found, twice inside one form, that
+   Ontario Renovates' asset test excludes *"RRSP's, **RDSP's**, RRIF's, and RESP's"* while
+   **neither the City's nor the County's web page mentions the RDSP.** For a disability household
+   the RDSP is very often the largest asset held. **That is the highest-value RDSP fact in this
+   area and it is a rule, not a service.**
+
+### ⚠ THE ABSENCE — no body in this area publishes DTC-form or RDSP-opening help
+- **Grain:** *"No London/Middlesex organisation **publishes** that it will help a family complete a
+  Disability Tax Credit (T2201) application or open an RDSP."* **NOT** "families here cannot get the
+  DTC" — the DTC is federal, the form is completed by the family and a **qualified practitioner**,
+  and every route to it exists. The gap is *local human help with the form*.
+- **Method — own-site leg over an enumerated provider set**, each ENUMERATED, none searched:
+  - **Independent Living Centre London and Area** — whole site read. Its own summary line is
+    *"Supporting Individuals Since 1994 - **Volunteer Driven - Direct Funding - Peer Support &
+    Disability Resources**."* **No DTC, no RDSP, no tax mention anywhere.**
+  - **Neighbourhood Legal Services (London & Middlesex)** — **35 pages enumerated via `wp-json`**
+    by `04_provlocal_sub_children.md`. It runs a full **ODSP internal-review and SBT appeal**
+    practice with its two 30-day deadlines — **and no DTC or RDSP page.**
+  - **Community Living London** — **125-URL Squarespace sitemap**, complete. No tax/DTC/RDSP URL.
+  - **Hutton House** — **38-URL Squarespace sitemap**, complete. No tax/DTC/RDSP URL.
+  - **Middlesex-London Health Unit** — 256 pages via `wp-json`. Not its business; checked anyway.
+- **A universal service is not an absence:** CRA's own DTC line, the federal **Disability Advisory
+  Committee**'s materials, and the CVITP clinics above all exist. **The honest sentence for a
+  family is: "no local agency advertises DTC form help; the free tax clinics will file your return
+  but not complete the T2201; the form is completed by your doctor or nurse practitioner."**
+- ⛔ ⚠ **RECALL LOSS:** a DTC clinic is exactly the kind of small, seasonal, eligibility-prose-only
+  service the banned index surfaced by need. **Weaker absence than it would have been.**
+- ⚠ **NOT SWEPT and worth a follow-up:** the **London Down Syndrome Association**, which
+  `06_snowball_sub_seac.md` §C18 found **runs a therapy BURSARY** — a body that administers a
+  bursary is the likeliest in this area to also help with a DTC form. **Ranked on the follow-up
+  list.** Also unswept: Brain Injury Association of London and Region, Epilepsy Southwestern
+  Ontario's adult services, and any Prosper Canada–affiliated financial-empowerment programme.
+
+### ⚠ CORRECTION CLOSED — ILCLA's catchment, both sides quoted
+`04_provlocal.md` recorded, correctly cautiously: *"**it names Middlesex County but does NOT name
+the City of London**, despite being called 'London and Area'… Almost certainly an index artefact,
+but **do not print 'serves London' from this record alone**."*
+**ILCLA's own site settles it.** Verbatim from `ilcla.ca`: *"We are **rooted in London**, but we
+serve all of **Southern Ontario**"*, and its "Areas We Serve" list: *"**London, Ontario** · Elgin
+County · Windsor, Ontario · **Middlesex County** · Essex County · Oxford County · Chatham-Kent ·
+Huron County."* **The index record was the artefact; the prior agent's caution was right and the
+correction points the way it suspected.** Both sides quoted, per the rule.
+⚠ **AND A URL DEFECT TO CARRY:** `https://ilcla.ca/` returns **200 but REDIRECTS to
+`https://ilcla-website.wixsite.com/ilcla`** — the organisation's own domain forwards to a **Wix
+free-tier subdomain**. **Store `ilcla.ca`; never store the `wixsite.com` URL** (it is the kind of
+host that disappears on a plan change). Address and phone confirmed first-party from the site
+footer: **500 South Street, Unit #6, London, Ontario N6B 1C3 · 519-660-4667 · info@ilcla.ca.**
+
+---
+---
+
+# ══ THE EIGHTEEN-AXIS TABLE ══
+**The critic's exit condition. Every axis resolves to candidates · a verified absence · or
+"not applicable, and here is the check". `[C]` = corpus-assembled (swept by another named file in
+this area — cited, not re-authored). `[F]` = finisher-swept in this file. `[S]` = delegated to a
+declared Opus sub-agent this run.**
+
+| # | Axis | Verdict | The evidence, and where it lives |
+|---|---|---|---|
+| **1** | **Indigenous-specific services** | **CANDIDATES** `[C/F]` | ⭐⭐ **The axis's named trap FIRES THREE TIMES.** **Chippewas of the Thames (Deshkan Ziibiing) · Munsee-Delaware · Oneida of the Thames each administer their OWN Ontario Works** — so "social assistance here is delivered by the City/County" is wrong for every member. Munsee-Delaware's page is explicit that **ODSP** recipients get discretionary benefits through the Nation's OW office. Plus **Chippewa Transit** (a scheduled bus to London that *"follows all Middlesex County bus cancellations"*), **Oneida Home & Community Care** (*"individuals of all ages with chronic and acute illness, **disabilities**"* — a parallel home-care system to Ontario Health atHome), **Jordan's Principle with a NAMED local contact**, **Oneida Family Healing Lodge** (24/7, 519-652-0657), **N'Amerind Life Long Care** (⚠ two sentences that disagree on whether under-65 disabled adults qualify — unresolved, do not smooth). This file, axis 1. ⚠ **SOAHAC is a JS shell and remains BLOCKED, not absent**; Atlohsa's 21 relevant pages are an **enumerated lead set, not finished candidates**. |
+| **2** | **The francophone axis** | **CANDIDATES + a LEGAL absence** `[F]` | ⭐⭐ **Settled from the instrument, not from a keyword sweep.** **O. Reg. 272/25 "DESIGNATION OF AREAS" (in force 2026-01-01), Table item 14: County of Middlesex → City of London.** The City of London IS a designated area under the FLSA; **none of the eight is.** The Act's Schedule was **repealed** 2026-01-01 and O. Reg. 272/25 is the only correct citation now; a **2029-01-01 amendment does not touch item 14**. Candidate: **La ribambelle** (the only FLSA-designated licensed child care in SW Ontario; ON y va centres in London; **an in-house *intervenante en éducation* whose job is bilingual special-needs navigation**). Also designated and London-sited: **Carrefour des Femmes du Sud-Ouest** (⚠ **no disability hook — recorded, NOT shipped**) and **Assisted Living Southwestern Ontario**, designated *"**only** in respect of the Central Y Supportive Housing program"* — ⚠ **a carve-out, and a named unresolved lead**. This file, axis 2. |
+| **3** | **EarlyON specialized developmental streams** | **CANDIDATES** `[C/F]` | **Middlesex EarlyON — Autism Connections · Check & Connect · Little Sensory Seekers · M.I.friends**, with **TVCC OTs, PTs and an Autism & Behavioural Services Family and Community Consultant travelling to rural library sites on a published schedule** (`05_news.md`). Plus the specialized streams themselves: **tykeTALK** (⚠ delivered by **three** bodies — TVCC, **Western University** and Woodstock Hospital — and which one a *Middlesex* family sees is unstated), **Infant Hearing Program**, **Blind-Low Vision Early Intervention**, **HVPI/Infant Child Development at CPRI**, **Developmental Resources for Infants (DRI)** (`04_provlocal_sub_children.md`). Francophone stream: **La ribambelle's ON y va centres** (this file, axis 2). |
+| **4** | **The fee-for-service agency layer** | **CANDIDATES + a stated under-enumeration** `[F/C]` | ⭐ **CLL Fee For Service** — *"If you have **passport dollars** or personal funds to purchase services…"*, ext. 396, 190 Adelaide St S; ⚠ **no rate published anywhere.** ⭐⭐ **FIVE Passport bodies in one service area** (CSCN · **VON at an 8% administration fee** · Hutton House · Alice Saddy · FSTV **by CSCN referral only**) — no single source names more than one. **VON Middlesex-Elgin** is both the SSAH delivery agent and the respite host agency. **DDC** (an adult day programme physically in **Middlesex Centre**), **All & Every**, **The LifeSkills Centre** — all three found on a SEAC roster, in no index. ⛔ ⚠ **This axis is the second-worst hit by the 211 ban and is certainly under-enumerated** — a private ABA practice with no funding relationship appears in no register at all. This file, axis 4. |
+| **5** | **Epilepsy and other condition associations** | **CANDIDATES** `[C]` | ⭐ **Epilepsy Southwestern Ontario** — worked to full depth in this file (axis 5), including a **dedicated CAREGIVER cohort of Project UPLIFT**, a Student Support Program whose published route is **parent → teacher → ESWO**, and ⚠ **the catchment trap: the word "Middlesex" appears nowhere; the county is covered under "Thames Valley"**, so a keyword sweep returns a false absence. ⚠ Address is **St. Thomas, by appointment only** — do not print a London street address. Sister bodies on the SEAC rosters: **LDA London Region**, **FASD ELMO**, ⭐⭐ **London Down Syndrome Association (and it runs a therapy BURSARY)**, **VOICE for Deaf and Hard of Hearing Children**, **OPACC** (`06_snowball_sub_seac.md`). |
+| **6** | **Home-delivered meals** | **CANDIDATES** `[C]` | ⭐ **Meals on Wheels London** — and the disability hook is explicit and funded: *"meal subsidies for **low-income seniors and adults with disabilities**"* plus a **Crisis & Compassionate Program** giving *"no-cost services (meals and transportation)"*; **$13,334, 2,961 people reached** (a dated City grant Impact Report, `05_news.md`). Its **Wheels for Wellness** transport carries an explicit *"18 or older with a disability"* door (`01_municipal_sub_transport.md`). **VON Middlesex-Elgin** runs Meals on Wheels hot and frozen plus community dining county-side. ⭐ Indigenous: **Anishinabek Food Rights** (COTTFN, *"monthly food baskets"*) and **Atlohsa `/mino-meals`**. |
+| **7** | **SEAC rosters** | **CANDIDATES — ALL FOUR BOARDS DONE** `[C]` | `06_snowball_sub_seac.md` ran **all four**: **TVDSB** (roster verbatim from the SEAC Handbook), **LDCSB**, **Conseil scolaire Viamonde** (⚠ thin for this area) and **Conseil scolaire catholique Providence** (⚠ **not an association roster at all** — a structural finding). It produced finds no directory holds: ⭐⭐⭐ **Robarts School for the Deaf** and ⭐⭐⭐ **Amethyst School** — two provincial schools **in London, in the same building** — ⭐⭐ **London Down Syndrome Association**, **"Passages"** (the annual transition fair), **Madeline Hardy** and **W.D. Sutton** care-and-treatment schools with their host-agency list, and ⚠ a **Humana therapeutic care residence in PARKHILL (North Middlesex)**. ⚠ It also logged an **unresolved Autism Ontario conflict**, both sides quoted. |
+| **8** | **Volunteer transport** | **CANDIDATES + FOUR verified absences** `[C]` | **VON Middlesex-Elgin has TWO offices, not one** — Strathroy **and Dorchester** (`04_provlocal.md`, correcting Phase A). **Four Counties Community Transit (Newbury)**, **Canadian Cancer Society Wheels of Hope**, **Meals on Wheels London Wheels for Wellness**, **Middlesex County Library Bus Pass Loan Program**, **Reach Out 24/7 rural-youth transport to the London crisis centre**, and ⭐ **Chippewa Transit** (this file, axis 1 — in no transit index). ⚠ **F1: there is NO public transit of any kind in Adelaide-Metcalfe, Newbury, North Middlesex or Southwest Middlesex.** ⚠ **F3: County Connect promises a free support-person fare but publishes no application, card or issuing body.** ⚠ The prior agent correctly recorded **hospital/Red Cross/church/legion driver schemes as UNSEARCHED, not absent.** |
+| **9** | **Adapted sport and recreation** | **CANDIDATES + a full registry enumeration** `[C]` | ⭐⭐ `parasportontario.ca/clubs` **enumerated — 225 club slugs on one page, no pager, cap-tested**. **Seven in area**, and ⭐⭐ **Ilderton Curling Club (wheelchair curling) is physically in MIDDLESEX CENTRE**; **London Phantoms Goalball** and **London Western Track & Field** were new to the sweep. Plus **SARI Therapeutic Riding in Arva (Middlesex Centre)** — ⚠ **which the provincial registry does NOT carry**, the "no one registry is the network" rule again — and **Parkwood Fitness Centre** adaptive fitness (four programmes, one free). ⚠⚠ **THREE DEAD SURFACES, and they are the valuable half:** *Making Waves has NO London chapter* (verified against the successor's complete list) · *London Wheelchair Basketball's server has 500'd for ~2 years while the registry still lists it* · **`londoncannonballs.ca` now redirects to an unrelated commercial site and is linked by BOTH TVCC and ParaSport Ontario — NEVER SHIP THAT URL.** |
+| **10** | **Hospice-palliative under 65** | **CANDIDATE — and the scope test is passed explicitly** `[C]` | ⭐ **St Joseph's Hospice of London — Wellness Programs**, free, and the eligibility prose does the axis's work for us: *"Adults **55 years and older and/or adults under 55 with a disability, dementia, acquired brain injury or palliative**; supports are also available for **caregivers**."* **That is a hospice with an under-55 disability door, not a seniors' palliative programme** (`02_211index.md`, `04_provlocal.md`). Also **N'Amerind Life Long Care**, the only programme in the area naming *"caregiver support, and **hospice care**"* in one sentence (this file, axis 1). |
+| **11** | **Sexuality and relationships** ⚠*stigmatised* | **CANDIDATE + a verified absence + 8 named gaps** `[F]` | ⭐⭐ **CLL "Social Sexual Awareness Classes"** — *"Educational workshops designed to inform **people with disabilities** about building **healthy relationships**."* **One line inside a ten-item list on one page; the 125-URL sitemap has no matching slug; no index carries it.** The stigmatised-class rule's own-site leg found it on the first agency. ⚠ **Verified absence: the Middlesex-London Health Unit has NO disability-keyed sexual-health service** — 256 pages enumerated via `wp-json`; the whole resource list is *Adventures in Sex City*, partner presentations and a syphilis toolkit. **"No programme keyed to disability," not "no help available."** ⛔ ⚠ **This is where the 211 ban costs the most, and the absence is explicitly weakened by it.** Eight providers named as unswept. This file, axis 11. |
+| **12** | **Justice involvement** ⚠*stigmatised* | **CANDIDATES** `[C/S]` | ⭐ **Dual Diagnosis Justice Case Management (RSA)** — the developmental-disability justice programme this axis names, and it exists here (`04_provlocal_sub_mccss.md`). **N'Amerind's FOUR justice programmes** incl. **Gladue Writer** and **Gladue Aftercare**, from a **separate Courthouse Office, 80 Dundas St, 519-432-4104**. **Atlohsa `/release-from-custody` + `/youth-diversion-cultural-support`** (⚠ enumerated, not read). **Oneida Family Healing Lodge** legal advocacy, 24/7. **NLSLM's ODSP internal-review + SBT practice** with its two 30-day deadlines. ⚠ **Victim Services of Middlesex County** and **London Family Court Clinic** remain **LEADS with unproven disability hooks.** **Elgin-Oxford Legal Clinic's three-Nation catchment → delegated to Opus sub-agent B this run; see `08_axes_sub_b.md`.** |
+| **13** | **Emergency-services registries** | **CANDIDATE + an upgraded verified absence** `[C/F]` | **London Police Service ASD Registry** (`01_municipal.md`) — ⚠ **an AUTISM registry, not a general vulnerable-person registry; do not flatten it into the carried York/Toronto pattern.** ⭐ **NEW, and it upgrades a previously weak claim:** `vulnerablepersonsregistry.ca` — the shared multi-tenant platform Ontario police services buy into — **enumerates its own participants: "Bradford West Gwillimbury/Innisfil · Brantford · Guelph · Stratford · Waterloo Region."** Neither London nor any Middlesex municipality is among them. **Absence at PLATFORM grain, by enumeration rather than by search.** ⚠ **Not settled:** the Middlesex OPP detachment and **Strathroy-Caradoc Police Service (299 Frances St, 519-245-1250)** own-site legs were **not** run. This file, axis 13. |
+| **14** | **DTC / RDSP help** | **VERIFIED ABSENCE of help; real finds of awareness and of tax filing** `[F]` | **Three different things, and conflating them is the error.** ⭐ **CVITP free tax clinics with NAMED volunteers in Strathroy, Parkhill and Lucan** (County PDF) — **filing help, not T2201 help**, and its checklist is stale (asks for a **2022** NOA). ⭐ **The LDCSB/TVDSB transition checklist names DTC, RDSP, Henson trust and access 2** — **awareness**, which matters, but nobody fills the form in. ⚠⚠ **The RDSP is EXPLICITLY EXCLUDED from Ontario Renovates' asset test, twice inside the form, and neither the City's nor the County's web page says so** — the highest-value RDSP fact in this area, and it is a rule, not a service. **Absence:** own-site legs over **ILCLA** (whole site), **NLSLM** (35 pages), **CLL** (125 URLs), **Hutton House** (38 URLs), **MLHU** (256 pages) — **none publishes DTC-form or RDSP-opening help.** ⚠ **LDSA runs a therapy bursary and was NOT swept** — ranked first on the follow-up list. This file, axis 14. |
+| **15** | **Food security with a disability hook** | **CANDIDATES** `[C/F]` | ⭐ **Meals on Wheels London — Crisis & Compassionate Program**, *"no-cost services (meals and transportation)"*, and meal subsidies naming *"adults with disabilities"* (dated City grant report). ⭐ **Anishinabek Food Rights**, delivered **through Chippewas of the Thames' own Ontario Works office** — *"monthly food baskets and basic necessities"* (this file, axis 1; ⚠ a food programme reached through a social-assistance counter is exactly the record a food-bank search misses). ⭐ **Atlohsa `/mino-meals`.** **County "Meal Calendar and Food Banks – Middlesex County (2025)"**, `middlesex.ca/media/1861/download`. ⚠ **Not established:** whether the **London Food Bank** or any county food bank runs a delivery service for people who cannot get there. Named gap. |
+| **16** | **Service-dog organisations** | **CANDIDATES + a dated cross-checked closure** `[F]` | ⭐⭐ **ALL THREE Ontario autism service-dog providers have applications CLOSED as of 2026-08-21**, each quoted first-party — **Autism Dog Services**, **National Service Dogs**, **Lions Foundation Dog Guides**. ⭐ **ADS names London in its catchment AND publishes a rare EXCLUSION clause** (*"we cannot provide service outside of our territory"*) — so the municipal grain is real here, and the eight fall into an undefined *"and surrounding areas"* which the source routes to a named person's email rather than answering. ⚠ **The site contradicts itself on the recurring cost — $2,000–2,500 vs $2,500–3,000 — plus $65–140/month insurance**, and requires **repeated travel to Brantford**, which is close to disqualifying for the four transit-less municipalities. ⚠ **Local FUNDING and HANDLER SUPPORT were NOT swept — a named gap, not an absence.** This file, axis 16. |
+| **17** | **Military-family / MFRC** | **CANDIDATES + a network-grain verified absence** `[F]` | ⭐ **SWOMFRC — Southwestern Ontario Military Family Resource Centre, Wolseley Barracks, 701 Oxford Street East, London N5Y 4T7, 519-660-5366**, with live events dated **August–September 2026**. ⚠⚠ **`swomfrc.ca` is a 200 that is NOT a site** — a domain-parking ad frame; **the email `programs@swomfrc.ca` is good and the URL is not.** ⭐ **National Child and Youth Disability Reimbursement Program** — **$1,500 therapies + $1,000 equipment per child per fiscal year**, ⚠ **respite, camps and tutoring EXPLICITLY EXCLUDED**, no pre-approval (**the family pays first**), and **three dated 2026-27 windows** — ⚠ **the form is CLOSED today; next opening 2026-10-15.** ⚠ **VERIFIED ABSENCE at network grain:** from CFMWS's own **8,636-URL sitemap**, **fourteen sibling MFRC communities publish a `support-to-families-with-special-needs` page and Southwestern Ontario does not.** This file, axis 17. |
+| **18** | **Institutions as provider surfaces** | **CANDIDATES — broadly swept** `[C/F]` | ⭐⭐⭐ **Robarts School for the Deaf + Amethyst School** — two **provincial** schools in London, **in the same building**, with live enrolment, found via a SEAC roster and in no directory. **CPRI** (dual-diagnosis child clinic + HVPI). **St Joseph's / Parkwood Institute** — adult wheelchair & seating (the adult ADP authorizer route), **Dual Diagnosis Program**, adaptive fitness. **LHSC Children's Hospital.** **Western University** — tykeTALK delivery partner, an ADP communication-aids authorizer, and **Community Legal Services** (⚠ *a Western or Fanshawe **student** qualifies without the income test* — an unusual door). ⭐ **Fanshawe College** — **CIT2** and an **Autism & Behavioural Sciences Respite Project** offering *"10 hours of supervised **free** respite"*. **TVDSB/LDCSB care-and-treatment schools.** **Wolseley Barracks / SWOMFRC** (axis 17). ⚠ **Two municipal community guides — North Middlesex and Lucan Biddulph — were unread; delegated to Opus sub-agent B this run (`08_axes_sub_b.md`).** |
+
+## What this table is NOT
+- It is **not** a claim that eighteen axes were each swept to the same depth. **Six axes were swept
+  from scratch in this file (2, 4, 11, 13, 14, 16, 17); the rest were assembled from work other
+  agents in this area had already done and nobody had collated.** The `[C]`/`[F]`/`[S]` tags exist
+  so a critic can tell them apart at a glance.
+- It is **not** free of named gaps. **Every "⚠ not swept" clause above is a real hole**, and they
+  are collected in the follow-up ranking in the hunt record rather than dissolved into prose.
+- ⛔ ⚠ **Three axes (4, 11, 14) are explicitly weaker than they would have been before the 211
+  decision**, and each says so in its own row. That is the recall loss the brief demands be stated
+  rather than absorbed.
