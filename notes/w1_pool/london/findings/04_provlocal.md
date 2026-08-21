@@ -97,15 +97,54 @@ class: Adelaide-Metcalfe · Lucan Biddulph · Newbury · North Middlesex.**
 - **Already carried?** `grep -i` on `data/local_resources.csv` / `data/programs.csv`: **no ADP
   vendor rows and no London/Middlesex vendor of any kind.** ADP itself is carried as a programme.
 
-### ⚠ ADP AUTHORIZERS — the register the province does NOT publish
-- Ontario publishes **vendor** registries as open data. It publishes **no authorizer list** — for
-  any device class. This is a real answer, not a failed search: the 13 CKAN packages are vendors
-  only, and the `assistive-devices-application-management-adam-system` package (the ADP's own
-  application system) carries **zero resources**.
-- Consequence for a family: **the authorizer is found through the clinical route, not a directory**
-  — an ADP-registered OT/PT for mobility and seating, an audiologist for hearing, a designated
-  clinic for communication and visual aids. See §A2 below for the London-area clinics that hold
-  those designations.
+### ⚠ ADP AUTHORIZERS — and a correction to my OWN first finding
+**I first wrote that Ontario publishes no authorizer list for any device class. That is wrong for
+exactly one class, and I only found it by reading the `Device` column of every file rather than
+counting rows.** Both sides, plainly:
+- **What I wrote first:** "Ontario publishes vendor registries as open data. It publishes **no
+  authorizer list** — for any device class."
+- **What the data actually says:** twelve of the thirteen CSVs carry only device-type values
+  (`Ambulation Aids`, `Seating`, `Wheelchairs (Manual)`, `Wheelchairs (Power)`, `Hearing Aids`,
+  `Home Oxygen`, `Orthotic Devices`, …). **The `communication_aids` file does NOT — its `Device`
+  column holds exactly two values: `Communication Aids (Clinics)` (43 rows province-wide) and
+  `Communication Aids (Individual Authorizers)` (45 rows province-wide).**
+- **Corrected finding: Ontario publishes an ADP AUTHORIZER register for ONE device class —
+  communication aids — and it is hidden inside a dataset titled "vendors."**
+
+**The London-area communication-aid authorizers and clinics, in full (there are no others in the
+service area, and none in Middlesex County):**
+
+| body | role | address | phone |
+|---|---|---|---|
+| **Thames Valley Children's Centre** | **Clinic** AND **Individual Authorizer** | 779 Base Line Rd E, London | **519-685-8680** |
+| **Star Computer Services** | **Clinic** AND **Individual Authorizer** | 5760 Colonel Talbot Rd, London | 519-430-8305 |
+| **The University of Western Ontario** | **Individual Authorizer** only | 1201 Western Rd, Elborn College Room 1231, London | 519-661-2021 |
+
+TVCC's own record corroborates it: its **Augmentative Communication** service states "**Assistive
+Devices Program – Authorized vendor of government-subsidized assistive devices**" and gives
+**519-685-8700 ext 53478 · acs@tvcc.on.ca** with the eligibility written per stream (Face-to-Face
+Communication; Face-to-Face – Access; Writing) and "**Referral required**" — non-clients "fill out
+[the] questionnaire together with [a] community therapist * families should call if they don't have
+a community therapist" (`southwesthealthline.ca/displayService.aspx?id=191768`, last completely
+updated **December 3, 2025**).
+
+**For the other twelve classes the original finding stands:** no authorizer register is published,
+and `assistive-devices-application-management-adam-system` (the ADP's own application system, which
+is where such a register would live) carries **zero resources**. The authorizer is reached through
+the clinical route — **TVCC/SAMS for children's seating, Parkwood Institute for adults' (§I), an
+audiologist for hearing.**
+
+**Named London vendors for the thin classes** (useful because these are the classes with ZERO
+county presence): limb prosthetics — Forest City Prosthetics, Hamilton Prosthetics & Orthotics of
+London, London Prosthetics Co., Southwestern Prosthetics and Orthotics · orthotic braces — Creative
+Orthotic Solutions, Custom Orthotics of London, + the two above · home oxygen — Breathe Easy,
+London Home Respiratory, Medigas, Vitalaire, Western ProResp · lymphedema garments/pumps —
+Coulter's Pharmacy, McNiece TENS, Yurek Home Healthcare · **TTY — a SINGLE vendor in the entire
+service area: Canadian Hearing Services, 301 Oxford St W Unit 4, 866-518-0000** (see §H) · cochlear
+replacement processors — Connect Hearing London Byron, London Audiology Consultants (×2), **London
+Health Sciences Centre University Campus Cochlear Implant Program**, UWO · visual aids — Access
+Vision Communications, Star Computer Services, and three optometrists including one at St. Joseph's
+Ivey Eye Institute.
 
 ---
 

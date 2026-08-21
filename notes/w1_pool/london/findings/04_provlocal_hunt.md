@@ -254,3 +254,53 @@ Both **Opus (claude-opus-5), named explicitly on the spawn**; both **one level d
    towns**. Output: `notes/w1_pool/london/findings/04_provlocal_sub_children.md`.
 
 Returns from both are summarised at the end of this file once received.
+
+---
+
+## ⚠ SELF-CORRECTION LOGGED (added after the first pass)
+I initially recorded, in §A of the findings file, that **"Ontario publishes no ADP authorizer list
+— for any device class."** That is wrong for one class and I corrected it in place. The error came
+from counting ROWS per file and reading the `City` column, without reading the `Device` column's
+distinct values. **Twelve of the thirteen files carry device types; `communication_aids` carries
+`Communication Aids (Clinics)` (43) and `Communication Aids (Individual Authorizers)` (45).**
+Ontario therefore publishes an authorizer register for communication aids **inside a dataset titled
+"vendors"**, and a keyword search for "authorizer" on data.ontario.ca would never find it.
+**Method note for the next area: on any open-data register, enumerate the distinct values of EVERY
+column, not just the one you came for.**
+
+Corrected finding is in §A; the un-corrected claim survives nowhere in the findings file.
+
+---
+
+## Additional registers driven after the first save
+- `southwesthealthline.ca/listServices.aspx?id=10448` (Financial Assistance for People with
+  Disabilities) — **8 in-area, 24 outside-but-serving**, enumerated in full.
+- `…id=10286` (Hearing Aids and Communication Devices) — **31 in-area, 1 outside**.
+- `…id=10707` (Employment Assistance for People with Disabilities) — **14 in-area, 6 outside**.
+- `…id=11020` (Prosthetics and Orthotics) — **6 in-area, 1 outside**.
+- `…id=10321` (Transportation – Non-Accessible and Volunteer) — **9 in-area, 1 outside**.
+- `alphaListing.aspx?filter=T&region=London` — used to find TVCC's own agency record (id 14803).
+- Records pulled in full: 134727 (VON Passport), 14064 (MCCSS West Region), 11984 (Canadian Hearing
+  Services London), 12903 (Easter Seals London), 13253 (ILCLA), 14630 (Parkwood Adult Wheelchair
+  and Seating), 51926 (LEADS Strathroy), 14803 (TVCC agency), 191768 (TVCC Augmentative
+  Communication).
+- `sjhc.london.on.ca/areas-of-care/rehabilitation/wheelchair-and-seating-program/what-to-expect` —
+  LOADED-OK, gave the "process takes several months" line.
+- ⚠ `southwesthealthline.ca/searchResults.aspx?search=…` → **404.** The platform's keyword search is
+  a **postback form** (`advancedSearch.aspx` with `__VIEWSTATE`, `__EVENTVALIDATION`,
+  `ctl00$ContentPlaceHolder1$txtCommunityFilter` and `radCategories`), not a GET. **It also carries
+  a per-COMMUNITY filter** which I did not exercise — noted as the cheapest next step for whoever
+  wants a per-municipality enumeration of this index. **No result cap was observed on any node.**
+- **WebSearch: 2 total** (the Employment Ontario SSM; the adult ADP seating authorizer). Both were
+  used only to identify a body I then verified first-party. **I did not run out of search.**
+
+## Second attempt at the TVCC-Strathroy question, and why it is still open
+I re-checked the Strathroy site against a **second, independent index**: TVCC's own agency record on
+the Ontario Health atHome directory (`displayService.aspx?id=14803`, last completely updated
+**January 22, 2026**). It lists eleven named programmes (Adaptive Technology · Augmentative
+Communication · Autism and Behavioural Services · Early Years · Family and Community Services ·
+Foundational Family Services · PABICOP · School Therapy Services · Seating and Mobility ·
+tykeTALK), gives the address as **779 Base Line Rd E only**, and states Area Served as
+"Southwestern Ontario". **Neither TVCC's own site nor the regional directory attributes any
+programme to the Strathroy site.** Two independent sources, same silence — so this is a genuine
+publication gap, not a failed search, and it needs a phone call to **519-245-0999**.
