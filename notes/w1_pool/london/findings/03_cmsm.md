@@ -1228,3 +1228,159 @@ hands at the door; 48 hours' notice; max 3 stops; 24 hours' cancellation or you 
 mileage; over five hours from pickup to drop-off is billed as a four-way ride; *"Staff are instructed
 never to lift or move a client"*; and the anaesthetic rule — *"the client MUST have a caregiver
 present during the ride. A ride request will not be accepted unless this is confirmed."***
+
+---
+
+## SILO 4 — FINAL VERDICT: **London really is the outlier, and the evidence is built to carry that**
+
+**There is NO City of London residential-care / domiciliary-hostel per-diem subsidy.** That makes
+London the only one of the six covered service managers without this programme, so the claim was
+held to a correspondingly high bar and met it:
+- **A 14-phrase alias sweep with positive controls**, over london.ca and the full eScribe corpus:
+  `domiciliary hostel` **1** hit and `Residential Services Homes` **2** — ⚠ **all three are the
+  PROVINCIAL Homelessness Prevention Programme guideline, not a London programme** ·
+  `residential care subsidy` **0** · `Residential Care Facilities Subsidy` **0** · `comfort
+  allowance` **0** · `boarding home` **0** · `Habitat Services` **0**. **Positive controls were run
+  to prove the search itself works** — which is what distinguishes this from a failed query.
+- **`by-laws/informal-residential-care-facility-law-cp-21` is licensing, not money** (see above):
+  $750 operator licence, Director of Municipal Compliance, and a definition that **expressly
+  excludes** anything *"funded or licensed by the federal or provincial government"* including the
+  **Homes for Special Care Act**.
+
+**⚠ AND THE USEFUL HALF OF THE ANSWER IS WHAT LONDON FUNDS INSTEAD.** Not a per-diem paid to a
+boarding home, but the **"housing with supports model of care"** — **nine named agency providers**,
+which is the same structure as the supportive-housing directory in silo 2: **you reach it by being
+a client of the agency, not by applying for a subsidy.** So for a family asking "who pays for my
+adult son to live in a supported setting in London?", the answer is **not** "a per-diem you apply
+for" (as it would be in Hamilton or Toronto) — it is **"get connected to Alice Saddy, Dale Brain
+Injury Services, Participation House London or Indwell."** **A verifier importing the Hamilton row
+shape into London would model a programme that does not exist here.**
+
+---
+
+## SILO 6 (continued) — DEARNESS, AND ⚠ **THE AGE BOUND IS SETTLED AT 55**
+
+### ⚠ Dearness Adult Day Program & Wellness Centre — the scope call, and it goes a third way
+**The brief flagged the lower age bound as the thing that decides whether this programme is in scope
+at all. It is SETTLED: the minimum age is 55.** Source: **the City of London's own referral listing
+on Caredove** (`caredove.com/cityoflondon/service/detail/sid/886`, LOADED-OK), verbatim:
+> *"Eligibility Criteria — Other Criteria: **Minimum Age: 55 yrs**"* ·
+> *"Criteria: **Individuals who have difficulty accessing other social programs in the community.**"*
+
+**SCOPE VERDICT: it is NOT seniors-only (not 65+), and it is NOT open to adults generally. Against
+our 0–65 population it is IN SCOPE ONLY FOR AGES 55–65.** **An adult of 30 or 45 with a
+developmental disability, an acquired brain injury or MS cannot use it.** That is a third answer,
+different from both hypotheses the task carried, and it is the one a family needs — because the
+page's prose (*"individuals… physical frailty, **disability** or chronic illness"*) and the Ontario
+Health atHome listing (*"Older adults **and adults with disabilities**"*) both read as though any
+disabled adult qualifies. **Read the age, not the label — and here the label was the generous one.**
+**Confidence MEDIUM-HIGH:** it is a numeric bound on the City's own listing, which is the strongest
+published statement in existence — but **that listing is demonstrably stale** (it still says
+*"Referral through South West CCAC"*, a body dissolved in 2021, and its **$10/day fee has since
+risen to $15**), so an age bound could have moved too. **Nothing on london.ca states any age.**
+
+**⚠ THE FEE — FOUND, AND IT IS ON NO CITY WEB PAGE.** london.ca says only *"Visit here for… fee
+schedule"* — and **that link points to the Ontario Health atHome directory listing**, which the City
+therefore designates as its own fee schedule. Verbatim (listing *"last completely updated on **July
+8, 2026**"*): *"**Fees: $15 per day * additional $15 fee for transportation**"* and *"Services for an
+additional fee: **hair care · foot care · bathing**."*
+**So: $15/day, +$15/day if you need the door-to-door transport, and hair care, foot care and bathing
+are extra.** The City's own Caredove listing's *"$10 per day"* is superseded. **Confidence HIGH on
+$15** (July 2026, and it is the source the City itself points to).
+**What the $15 buys, from london.ca:** *"the program fee includes **assistance with personal care**,
+all recreational programming and a **three course meal lunch**."* Mon–Fri **10:45 a.m.–4:00 p.m.**,
+**30 participants per day**, wheelchair accessible, smoke- and scent-free. **710 Southdale Rd E,
+London N6E 1R8 · 519-661-0400 ext. 8273 · aowens@london.ca** · Manager of Community Life **Cheryl
+Gilmour, ext. 8271**. **Apply through Ontario Health atHome**, not the City. Area served *"London
+and area"*. Includes **Snoezelen therapy**.
+**⚠ It is explicitly a CAREGIVER-RESPITE programme as well as a client programme**, in the City's own
+words: *"Many clients… live with **caregivers who are working**, others with **caregivers who need
+some relief**."* CARF three-year accreditation, 2025, covering the ADP by name.
+
+**⚠ A METHOD CORRECTION I ASKED FOR AND GOT — my Committee-of-Management hypothesis was WRONG, and
+the City says so in writing.** I told the sub-agent the fee schedule and admission criteria would go
+to the Dearness Home Committee of Management annually. They do not. The City's orientation report,
+verbatim: *"**Whilst not falling under the purview of the Committee of Management**, an Adult Day
+program (30 participants per day) also operates out of the building at 710 Southdale"*, and *"**The
+Committee of Management is only authorized to deal with matters that fall under the FLTCA**"* — and
+the ADP is not an FLTCA-regulated service, so it is outside that committee's mandate **by law**.
+**Verified empirically as well:** all **32** DHCM meetings (Feb 2019 → June 2026) enumerated via the
+eScribe `MeetingsCalendarView.aspx/PastMeetings` JSON endpoint, **all 60 agenda/minutes PDFs
+downloaded (65 MB)**, full text extracted, and the corpus regex-swept for `years of age | age of NN |
+$NN per day | daily rate | fee schedule | admission criteri` and every occurrence of "Adult Day" →
+**zero age bounds, zero fees, zero admission criteria.** *Grain:* all 60 published DHCM documents
+2019–2026. *Method:* full download + full-text extraction + regex sweep. *Source:*
+pub-london.escribemeetings.com. **Recording the disproof so nobody spends the calls again.**
+
+### Dearness Home — 243 beds, and ⚠ **only TWO respite beds**
+**710 Southdale Road East, London N6E 1R8 · 519-661-0400.** A **Part IX municipal home**; the City is
+the **licensee** under the *Fixing Long-Term Care Act, 2021* — **this is the City acting as an
+operator, not in its CMSM role.** From the City's own orientation report: *"Reopened in July 2005
+with **243 Beds – 241 long term, 2 short term / respite** · Basic beds (shared room) - 108 · Private
+beds - 135 · 342 employees"*; redeveloped under a 2002 MOHLTC agreement at *"a capital cost of $40
+million"*; originally opened **June 1954**.
+**⚠ TWO respite beds in a 243-bed home is the story, not a footnote.** Anyone told "Dearness has
+respite" should be told the number.
+- **Secure dementia unit: yes.** Six **Gentle Persuasive Approach** coaches on staff.
+- **⚠ You cannot apply to the home — admission is through Ontario Health atHome.** Both independent
+  listings say so; the City's own Caredove listing is stale, still naming *"South West CCAC"*.
+  ⚠ **An eligibility divergence worth carrying:** the Ontario Health atHome listing says *"**Adults**
+  who need long-term care"* (no age floor — correct in law; Ontario LTC is 18+), while **the City's
+  own listing says "Minimum Age: 65 yrs."** **Carry the healthline wording as the law and note that
+  the City's own listing says 65+, because that is what a caller will be told.** A person under 65
+  who needs long-term care is placed through Ontario Health atHome regardless.
+- **Rate Reduction: YES, and basic-rate-only** — *"Rates set by the Ontario Ministry of Long-Term
+  Care * **subsidies for basic rates may be available** for eligible applicants."* (Same shape as
+  Strathmere's, where the Ministry bulletin spells out the annual re-application.)
+- **Rates as published on the City's listing** (⚠ treat as indicative-as-published; the ministry
+  adjusts each July 1 and the listing names the ministry by its former title): Private
+  **$2,438.81/month** · Semi-private **$2,066.21** · Basic **$1,731.62**.
+- **⚠ THE COMPLAINT LADDER, IN FULL — this is what a family actually needs and it is published:**
+  ask for your **Registered Nurse** first → **Administrator Leslie Hancock, 519-661-0400 ext. 8260**
+  or **DearnessConcerns@london.ca** → **Ministry of Long-Term Care ACTION LINE, 1-866-434-0144**, or
+  in writing to the Director, Long-Term Care Inspections Branch, 438 University Ave, 8th Fl,
+  Toronto M7A 1N3. Inspections are *"most often **unannounced**"*.
+- **Ask for the SOCIAL WORKER when a family is struggling with admission** — *"Social work at
+  Dearness Home includes **advocacy on behalf of the resident and their family**… support and
+  guidance **through admissions and adjustment**."*
+- Disability-relevant spaces, quoted: a **Snoezelen Room** (*"multi-sensory environment… can help
+  **reduce anxiety and agitation**"*) · a **Mobii magic interactive surface** (*"enhancing
+  accessibility"*) · a **Quiet Space** *"designed to support our Indigenous Residents for
+  smudging"* · a 24/7 Cozy Corner Library with London Public Library *"accessible communication
+  resources"*. Physiotherapy and occupational therapy on site.
+- ⚠ **A separate, under-documented City service surfaced in the same corpus and is flagged rather
+  than worked: Dearness runs a community "Homemakers Program" — "currently 42 recipients of
+  service".** It appears on the Ontario Health atHome listing and nowhere on london.ca.
+
+---
+
+# ⚠ WHAT REMAINS UNSETTLED (named, not papered over)
+1. **The Middlesex County s.319 by-law NUMBER.** The substance is settled (see silo 5) — only the
+   citation is missing. **I took the last shot myself and it failed for a reason worth recording:**
+   the County's sitemap exposes **only five by-laws** (`/laws/05682…`, `06874`, `07193`, `07264`,
+   `07270` — smoking, transport fees, highways, procedure, procurement), i.e. it publishes a curated
+   handful, not a register. And **the eScribe portal's corpus starts in 2022** — I applied the City
+   sub-agent's POST search to `pub-middlesexcounty.escribemeetings.com` (**it works there too**;
+   control `budget` = **572** hits) and got `"low-income seniors"` **0** · `"tax deferral"` **0** ·
+   `"low income persons with disabilities"` **0** · `"section 319"` **0**, while `"tax relief"` = 10
+   and `deferral` = 40, all agenda packages from 2022 onward. **A by-law passed in or shortly after
+   1998 is simply outside the portal's window.** Closing it needs the County Clerk.
+2. **Whether the City's psycho-vocational assessment → ODSP pathway is available to a MIDDLESEX
+   resident.** The report describes the London CMSM, which formally includes Middlesex; the delivery
+   unit is the City's Life Stabilization division. **Do not assert it either way** — tell a Middlesex
+   family to ask their County caseworker for it by name.
+3. **The City's per-item discretionary maximums.** A genuine non-publication, not a search failure —
+   the City's own words: *"subject to funding and frequency limits"*, *"in accordance with the
+   current budget available and any contract agreements and rates in effect"*.
+4. **The County's discretionary-benefit item list**, by five independent negative routes. **The
+   honest answer is a phone number, not an absence** — and specifically for **medical
+   transportation**, which is a provincial *mandatory* benefit for ODSP recipients and therefore
+   almost certainly exists unpublished.
+5. **London's "eligibility for special needs housing"** — a determination the City says you can
+   appeal, described on no page. Criteria unpublished. **The Housing Division Notices (HDNs) index on
+   london.ca is where it will be.**
+6. **What else runs at TVCC's Strathroy site** beyond tykeTALK, and whether tykeTALK still runs there
+   in 2026. One call to 519-245-0999.
+7. **All Kids Belong's published age range** (secondary sources say birth to 12; conspicuously absent
+   from the annual report's AKB section while stated for its other programmes).
+8. **Whether London enacted an updated tax-deferral programme** after the March 2025 report.
