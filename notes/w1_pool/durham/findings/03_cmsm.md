@@ -1031,3 +1031,36 @@ units of measure (single and double occupancy), so the two are not necessarily i
 and "has provided a safe and supportive environment to **more than 300 unique individuals**. The
 occupancy rate has been **at or near capacity since opening**."
 Engagement surface: `https://yourvoice.durham.ca/helpaddresshomelessness`.
+
+### Emergency shelters — the Region's own designation statement, and ONE medical-needs stream
+`https://www.durham.ca/living-here/housing-and-homelessness/homelessness-supports/shelters-warming-centres-and-cooling-locations/`
+— LOADED-OK (200, 27,311 b; a genuinely small durham.ca page, and its content is present).
+- ⭐ **The Region's role, verbatim and worth carrying:** "The Region of Durham is **legislated by
+  the province of Ontario as a Service System Manager for Housing and Homelessness** and
+  **designated by the federal government as the Community Entity**." (That second designation —
+  Reaching Home Community Entity — is not stated anywhere else I read.)
+- ⭐ **The only medical/disability stream in the Durham shelter set, quoted:** **Cornerstone**,
+  133 Simcoe St S, Oshawa, 905-433-0254 / 1-844-433-0254, **40 beds** — criteria: "Single men,
+  men with children, couples with children, **seniors with extraordinary medical needs that
+  cannot be accommodated in an emergency shelter**, no pets."
+- **The rest of the published set:** CFOC – Doors of Compassion, 158 Harwood Ave S, Ajax
+  (intake 365-885-3018, site 905-619-2670, **17 beds**, co-ed) · CFOC – Doors of Compassion,
+  Sales Pavilion at Ajax Plaza, 27 Station St (intake 365-885-5174, site 289-923-2360) ·
+  **Durham Youth Services**, 905-239-9477, **10 beds**, **ages 16–24** · CFOC – Doors of
+  Compassion **1635 Dundas Shelter**, Whitby (intake 365-885-3173) · **Muslim Welfare Centre**,
+  905-665-0424 / 1-866-666-1115, **45 beds**, "Single women, single women with children (boys
+  under 12)".
+- ⚠ **Every shelter's criteria line ends "no pets", and NONE of them says anything about service
+  animals.** Under the AODA a service animal is not a pet, so the published criteria are almost
+  certainly not the operative rule — but the Region publishes nothing either way. **This is an
+  unpublished-policy gap, NOT a verified absence**, and it is exactly the kind of line that would
+  stop a blind or assistance-dog-using person from calling. Flag for a verifier to phone.
+- ⚠ **Two placeholders on a live page:** "Warming Centres — **Information to be provided Winter
+  2026**", and the Cooling Locations panel is empty. Cooling locations matter to this population
+  (heat intolerance with MS, spinal-cord injury, many medications). **Nothing to carry today;
+  re-check seasonally rather than recording an absence.**
+- **Also on the page:** the gender-based-violence route — "Call **Victim Services at
+  905-721-4226**" or Ontario Works in Whitby at 905-666-6239 during business hours; and the fact
+  that "**Shelter programs also act as Community Access Points** to our By-Name List and
+  Coordinated Access System."
+- **Confidence:** high on what is published.
