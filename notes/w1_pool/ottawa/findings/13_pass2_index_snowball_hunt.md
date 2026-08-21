@@ -204,3 +204,66 @@ venue", and its `confidence` is already `high` with disposition `SHIP`** — bec
 SEAC/CCES rosters. So `02_211index`'s self-reported casualty was covered by another modality and
 the consolidation captured it. **Recorded as a third-time re-confirmation, not as a new find** —
 the cheap check came first, not last.
+
+## 211north.ca — the client-variation test, and the recipe pass 1 could not find
+
+Pass 1 recorded `211north.ca` as *"403, Cloudflare block. Worked around entirely via the browser
+MCP tools."* **The browser was never necessary**, and the brief's own rule found it:
+
+| client | result |
+|---|---|
+| default `curl --compressed` | **403**, 1,851b |
+| `curl` + browser UA + `Accept` / `Accept-Language` / `Sec-Fetch-Mode: navigate` / `Upgrade-Insecure-Requests` | **200, 10,993b — full body** |
+| `https://r.jina.ai/https://211north.ca/` | **200 carrying `Warning: Target URL returned error 403: Forbidden`** — a proxy 200 wrapping an upstream failure. **A seventh measured misleading-200 variant for the register's list.** |
+| `https://r.jina.ai/https://211ontario.ca/` (earlier, unrelated) | **429 `RateLimitTriggeredError: Per IP rate limit exceeded`** — a CLIENT-side rate limit, not a host block. Do not record 211ontario as proxy-blocked on this evidence. |
+
+**The search is a plain GET, so the autocomplete widget that defeated pass 1 never has to be
+touched.** Parameters read off the homepage form markup: `sa` · `searchLocation` · `latitude` ·
+`longitude` · `topicPath` · `sd` · `ss` · `exct` · `l` · **`pg`**.
+
+⚠ **`pg` is the page parameter and it is the ONLY one.** I tested `p=2`, `page=2`, `start=25` and
+`from=25`: **all four return HTTP 200 with a full-looking 25-record page that is silently page 1
+again.** Only `pg=2` advances (verified by the first record's name changing). That is a textbook
+silent-failure bug — four wrong guesses all look like success — and it is why this is written
+down rather than left as tacit knowledge.
+
+Working call for reuse:
+`https://211north.ca/results/?sa=in&searchLocation=Ottawa%2C+ON&latitude=45.4215&longitude=-75.6972&topicPath=<TP>&sd=25&ss=string&exct=0&l=en&pg=<N>`
+
+**Node ids are published nowhere.** I recovered them by iterating `topicPath` 25–52 and reading
+each response's `<title>`, which names the node. **The Disabilities branch is topicPath 33–42**
+(33 Employment · 34 Developmental · 35 Assistive Devices · 36 Home Repairs · 37 Associations ·
+38 ODSP · 39 Learning Disabilities · 40 Physical · 41 Parking Permits · 42 Transportation).
+Record markup is `<div class="record-list-row" data-id="<8-digit id>">`, and **the ids are the
+same 8-digit space as 211ontario.ca** — the shared-backend finding re-confirmed from a third
+angle. Record pages are `211north.ca/record/<id>/` and carry Description, **Eligibility**,
+Application Process, Documents Required, Fees, Service Area(s), Languages, Hours and a dated
+**"Last Verified On"**.
+
+**Cap testing:** every one of the ten nodes terminated naturally — a short final page, then zero.
+Page counts 1,3,2,1,3,1,1,7,1,1; record counts 21, 58, 48, 6, 59, 10, 0, 154, 6, 17. Nothing
+round, nothing repeating. **No cap was hit on this platform's topic search at sd=25.**
+
+## Additional verified non-absences
+
+4. **211north node 39 (Learning Disabilities) returns ZERO Ottawa records.** **NOT an absence.**
+   Checked the sister index's same node first, per the rule: **champlainhealthline node 10728
+   carries 5 in-region records**, and the register already holds **LDAO-C (O119) at three
+   modalities**. Filing artifact on this skin. Same shape as the empty Indigenous Friendship
+   Centres node in Part 4 — **two independent instances of an empty node that means nothing**,
+   which is itself worth carrying forward as a pattern.
+
+## Revised tool-call count and runtime
+
+Approximately **70 tool calls** by me directly, almost all `curl`/`python` batched inside `Bash`
+(the 41 taxonomy-node pulls, ~50 record-detail reads, ~28 own-site probes and the 28-value
+`topicPath` scan were roughly a dozen Bash calls, not two hundred). Plus the two sub-agent trees.
+**WebSearch calls by me: ZERO.**
+
+## I ran out of search — NO.
+
+**I did not run out of search, because I did not use it.** Zero WebSearch calls. The mandatory
+line, stated affirmatively: a fresh 200-call budget was granted for this pass and **none of it
+was spent by the parent agent**; both indexes yielded entirely to direct URL probing and taxonomy
+enumeration. My two sub-agents were each capped at 40 calls and report their own counts and their
+own ran-out lines in their hunt records.
