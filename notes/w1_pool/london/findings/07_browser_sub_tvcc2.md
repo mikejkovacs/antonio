@@ -136,9 +136,13 @@ so `/maps-and-directions` is the **newer** of the two sources, which strengthens
 services run there" — services demonstrably run there (§a.1). The absent thing is the **list**.
 
 **METHOD (all of it, and all of it empty on this specific question):**
-1. **Live site, full body sweep, not slug sweep** — 272 sitemap URLs + a link-frontier crawl of 44 more =
-   **316 live pages fetched and their bodies grepped**. Exactly **one** page contains the string "Strathroy":
-   `/maps-and-directions`, and it carries address + phone only.
+1. **Live site, full body sweep, not slug sweep — AND THE CRAWL CONVERGED.** 272 sitemap URLs, then a
+   link-frontier crawl of 44 more (wave 1), then a second frontier wave off all of those (36 more, wave 2)
+   whose own frontier produced nothing new: **339 live pages fetched and their bodies grepped.** Exactly
+   **one** page contains the string "Strathroy": `/maps-and-directions`, and it carries address + phone only.
+   ⚠ Wave 2 mattered — it pulled in `/service/specialty-clinics`, `/program/core-clinical-services`,
+   `/augmentative-communication-service` and 5 `/test-acs-*` pages that the sitemap **and** wave 1 both
+   missed. A one-wave frontier crawl of this site is not an enumeration.
 2. **Document layer, both routes the brief prescribes.** Drupal `/media/<N>` HEAD-scan **N = 1…2,600**: 151
    media entities exist (all N ≤ 151), `/media/<N>/download` is **not enabled** (404 for every N), and only
    **3 of the 151 are PDFs** — the rest are photos and YouTube oEmbeds. **On this Drupal site the media layer
@@ -257,8 +261,8 @@ per the instruction to lead with direct URL probing, CDX and the media-layer sca
 | Thing | Count |
 |---|---|
 | Live sitemap URLs (`/sitemap.xml`, `?page=1..5`) | **272** (predecessor reported 1,632 incl. `/fr/`; the live sitemap serves 272 today, all English) |
-| Link-frontier URLs found on those pages but **NOT in the sitemap** | **58** (44 fetchable on-site) |
-| **Live pages fetched and body-grepped** | **316** |
+| Link-frontier URLs found on those pages but **NOT in the sitemap** | **58** wave 1 (44 fetchable on-site) + **36** wave 2 |
+| **Live pages fetched and body-grepped** | **339** (272 sitemap + 44 frontier wave 1 + 36 wave 2; **wave 3 frontier was empty → converged**) |
 | Document links harvested from those bodies | 142 (134 first-party PDFs) |
 | **Live PDFs downloaded + full-text grepped** | **134 / 134** (0 extraction errors) |
 | Wayback-archived PDF captures listed via CDX | **423** (412 with usable status) |

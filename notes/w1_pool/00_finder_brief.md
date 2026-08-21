@@ -151,11 +151,23 @@ JavaScript accordion on another page. Before you write an absence:
   zero is well-formed, plausible and wrong, and it **transfers unchanged to other municipalities'
   eSCRIBE portals** — so it is not one site's quirk. Use the POST. A zero from the GET form is
   not evidence of anything.
+- ⚠ **`london.ca` IS UA-GATED, NOT BROWSER-ONLY (corrected 2026-08-21).** A plain
+  `curl -A '<Chrome UA>'` returns the full body. An earlier brief of mine said the site was
+  effectively browser-only, which over-hardened it and would have sent agents to a browser for
+  work a header solves. **The general form: when a host is UA-gated, the fix is a HEADER, not a
+  browser** — try the cheap client first.
 - ⭐ **DRUPAL MUNICIPAL SITEMAPS HIDE THE ENTIRE DOCUMENT LAYER.** A sitemap enumerates pages and
   omits files. **HEAD-scanning `/media/<N>/download` indexed 2,460 files including 485 PDFs in
   about two minutes** and produced three of one sweep's best findings. Where the numbers live —
   fee schedules, application forms, policies, staff reports — is precisely the layer the sitemap
-  does not list.
+  does not list. ⚠ **BUT IT IS NOT UNIVERSAL, measured 2026-08-21: on one Drupal host the
+  `/media/` route had DOWNLOAD DISABLED** (151 entities, 3 PDFs) **and the real documents sat at
+  legacy `/sites/default/files/` paths linked from page bodies.** **Run BOTH** — the media route
+  and a body-link harvest — and never conclude a document layer is thin from one of them.
+- ⭐ **e-Laws HAS A REST ENDPOINT behind its React shell**:
+  `/laws/api/v2/legislation/en/doc-search/statute|regulation/<id>`. "Check the regulation" is now
+  a two-call job at zero search cost — which matters because designation, scope and repeal dates
+  have decided several rows in this wave.
 - ⚠ **`search.ottawa.ca/svc/v1/Search` is CAPPED AT 100 while reporting `"totalResults": 969`**
   (`number`>10 → 503; `start`>90 → 503), and **the 503 reads like end-of-list**. The endpoint is
   still the best way into that site — but page it carefully and never read its 503 as exhaustion.

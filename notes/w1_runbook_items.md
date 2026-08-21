@@ -1923,3 +1923,67 @@ families it is for.
   parses, validates and enumerates one page is indistinguishable from a small site. Combined with
   item 76 (a Drupal sitemap omits the whole document layer), the conclusion is blunt: **a Drupal
   sitemap is not an enumeration of anything.**
+
+## 112. ⚠ A SITE EXISTING IS NOT EVERY SERVICE RUNNING THERE — TVCC Strathroy, answered
+
+The area's highest-value open item is closed, and **the answer is more useful than "yes"**:
+
+- **tykeTALK RUNS at 114 Albert St** — confirmed twice (a live flyer naming Strathroy, plus a
+  **deleted healthline record recovered from Wayback** carrying the full service record: free,
+  MCCSS-funded, birth-to-school-entry, Middlesex catchment, wheelchair accessible, feeding and
+  swallowing work, and ⭐ **a French speech-language pathologist — availability WITHOUT
+  designation**, in municipalities that are not FLSA-designated).
+- **Early Years OT and PT** — named on the June 2026 org chart.
+- ⛔ **Autism & Behavioural Services does NOT.** Its unpublished locations page (Drupal 403 →
+  Wayback) enumerates **nine sites and Strathroy is absent.** Those families travel to London or
+  St. Thomas.
+
+**"TVCC has a Strathroy site" is true and would mislead every autism family in Middlesex County.**
+The rule: **when a body has multiple sites, the service list is PER SITE.** Establish which
+services run where before writing a row that names a location — and a deleted record in Wayback
+can carry the service detail the live site never published.
+
+## 113. ⚠ TWO CORRECTIONS TO INSTRUMENTS I HARDENED INTO THE BRIEF
+
+- **`london.ca` is UA-GATED, not browser-only.** A plain `curl -A '<Chrome UA>'` returns the full
+  body. I wrote "effectively browser-only" after the earlier retry-rule refutation, and
+  **over-corrected**: the first finding (retries do not work) was right; the conclusion (use a
+  browser) was more expensive than necessary. **When a host is UA-gated the fix is a HEADER.**
+- **The Drupal `/media/<N>/download` rule is NOT universal.** On one Drupal host the media route
+  had **download disabled** — 151 entities, 3 PDFs — while the real documents sat at legacy
+  **`/sites/default/files/`** paths linked from page bodies. **Run both.**
+
+Both were promoted by me on a single area's measurement and both needed a second area to bound.
+**The pattern is worth naming: an instrument measured once is a hypothesis; the brief should say
+where it was measured**, so the next agent knows whether it has been tested on their terrain.
+
+⭐ **And a genuinely new instrument from the same run: e-Laws has a REST endpoint** behind its
+React shell — `/laws/api/v2/legislation/en/doc-search/statute|regulation/<id>`. Designation,
+scope and repeal dates have decided several rows in this wave, and "check the regulation" is now
+two calls at zero search cost.
+
+## 114. ⚠ A NUMBER I REPORTED UPWARD WAS STALE — 13.7 years is 2023
+
+I reported that a City committee report showed **155 of 230 psycho-vocational assessments leading
+to an ODSP grant after an average 13.7 YEARS on Ontario Works.** **That is the 2023 figure.** The
+current report gives **156 of 201, after an average 10.36 years.**
+
+Still a devastating number, and the correction cuts the right way — but it is the wave's own
+"timestamp the diff" rule applied to a committee report: **a figure quoted from a staff report
+carries the report's date, and there is usually a newer one.**
+
+## 115. THE CORPUS WAS LESS BLIND THAN THE FINDERS THOUGHT — a collation failure, not a sweep failure
+
+London's finisher reports that of eighteen axes, **twelve had already been swept by other finder
+files and nobody had collated them.** Only **six** were genuinely untouched.
+
+**That is a different defect from the one the axis rule was built for.** Toronto's four blind axes
+were genuinely unswept. Here the work existed and was invisible — spread across modality files
+with no index. The finisher's fix is the right one and should be standard: **tag every axis row
+with its provenance** — corpus-assembled, finisher-swept, or delegated — **so the critic can see
+DEPTH per axis**, not merely that a cell is filled.
+
+⚠ **And the recall loss from the 211 stop is stated per-axis rather than once**, with the
+sharpest evidence yet that it costs something real: **North Middlesex devotes a full guide page
+to 211, and Elgin-Oxford Legal Clinic lists it FIRST on its Links page.** The families and the
+agencies both treat it as the front door.
