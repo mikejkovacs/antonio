@@ -353,3 +353,55 @@ v1.14 says delegated work outlives the agent waiting for it and must be re-check
 W1 adds the other half: **a sub-agent's finding is a CANDIDATE, not a verified fact**, and the
 parent is the first verifier. A search-snippet finding promoted straight into a parent's output
 file is how a lead becomes a row without anyone deciding it should.
+
+## 26. ⚠ TEXT EXTRACTION READS HTML COMMENTS; A BROWSER DOM CANNOT. This explains a whole class of false positives
+
+**Measured in Ottawa, and it is the most generally useful finding of the wave so far** because
+it explains a disagreement rather than merely recording one.
+
+Phase A read OC Transpo's page through text extraction and found a banner: *"Customer Service
+Centres are closed until further notice starting April 8."* That banner governs the only
+in-person channel for setting up a discounted transit pass, so it mattered. A browser finder
+then found the centres **open**, with published hours.
+
+**Both were reading the same page correctly.** The banner is **dead code inside an unrendered
+HTML comment** (`<!-- … covid-19-closure … -->`). A text extractor (`r.jina.ai`, most scrapers,
+`curl` piped through a converter) walks the raw HTML and returns comment contents as text; a
+browser's DOM **cannot** — a comment node has no rendered text. So:
+
+> **A fact that appears ONLY in text-extracted output and not in a browser is a candidate for
+> being commented-out dead code, not a live claim.** And the reverse is the accordion trap
+> already in the runbook: a fact that appears only in a browser is behind JS.
+
+This is a *both-directions* rule and the runbook currently carries only one direction. A
+stale banner read as live is exactly how a row tells a family a service is closed when it is
+open — the same harm shape as the Fair Pass "ENDED on August 31" defect, arriving by a
+different route.
+
+## 27. The WAF asymmetry can run the OTHER WAY — a browser blocked where curl succeeds
+
+`octranspo.com` **403s a real browser session persistently (Azure App Gateway) while `curl`
+succeeds** — the inverse of the usual pattern, and the inverse of what Phase A measured for the
+same host from a different client. The runbook's standing advice ("if the shell is blocked, try
+the browser") is one-directional and this is the counter-example.
+
+**The rule: the block is a property of the CLIENT FINGERPRINT, not of the host**, so when one
+client fails, try the *other* — in both directions — and record which one worked rather than
+recording the host as blocked.
+
+## 28. ⚠ TWO FINDERS CITED TWO DIFFERENT FLSA DESIGNATION REGULATIONS — unreconciled, for the critic
+
+`08_axes_a` read **O. Reg. 398/93** and derived the designated Ottawa disability agencies from
+its schedule. `07_browser` read **O. Reg. 272/25, in force January 2026**, and concluded Ottawa
+is **fully designated**.
+
+Both quote a real instrument. They may be consistent (a designation regulation superseded by a
+newer one, with agency-level designations still live under their own schedule) or one may be
+stale — **and this pass is not going to settle it by asserting.** It is logged as a
+CONTRADICTION in the register and handed to the critic, which is what the register's
+contradiction column exists for.
+
+Standing rule this reinforces: **when two finders cite two instruments, the newer one does not
+automatically win** — designation regulations layer, and "fully designated" and "designated for
+these programmes" are different claims with different consequences for what a francophone
+family can insist on.
