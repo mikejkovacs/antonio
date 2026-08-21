@@ -197,3 +197,41 @@ Two intra-area collisions were also flagged and are harmless for the opposite re
 **Grassie** (Grimsby and West Lincoln) and **Glendale** (St. Catharines and Niagara-on-the-Lake)
 both resolve to the same slice, so the matcher sees one claimant. Worth recording so the next
 reader does not re-litigate them.
+
+## 16. ⚠ The home-care router is SUFFIX-SENSITIVE, and it can be WRONG — triangulate it
+
+Two more measurements on the same instrument, both from Durham, and together they change how
+it should be used:
+
+1. **It is suffix-sensitive, not FSA-level.** Inside `L0K`, one arbitrary suffix returns North
+   Simcoe Muskoka while Beaverton's *real* code returns Central East. So a made-up suffix on a
+   real FSA does not merely fail — **it can return a confident wrong answer**. Every probe must
+   use a full code taken from a page you loaded.
+2. **The router's own table has errors.** Cannington (`L0E1E0`) and Sunderland (`L0C1H0`), both
+   in Brock Township, return **Central**; every other line of evidence says Central East.
+   Triangulated rather than accepted: Central East Healthline publishes "Durham West" and
+   "Durham North East" sub-regions, Central Healthline holds no Durham at all, there is no
+   Central office anywhere near Durham, and the neighbouring Durham code `L0E1T0` (Zephyr)
+   returns Central East correctly. And a real in-use code (`L1T0R3`, Grandview Kids HQ) **404s**
+   — a 404 means "not in my table", never "no region".
+
+**The rule: the router is the strongest single instrument and it is not sufficient alone.**
+Corroborate against the region's own office list and the healthline's own sub-region names
+before writing a boundary, and say which pieces of evidence agree. R1's Burlington correction
+did exactly this (router + region page + office address); it should be the standing method,
+not that one case's diligence.
+
+## 17. A Passport agency can sit OUTSIDE the area it serves, and one DSO region can hold three
+
+**Measured in Durham.** Durham's Passport agency is **Canopy Support Services in Peterborough**
+— not in Durham at all. And DSO Central East contains **three** different Passport agencies
+(YSSN for York, Catulpa for Simcoe, Canopy for Durham).
+
+The runbook's Phase B note says a new local area in a different DSO/Passport region has no
+Passport agency modelled yet. W1 sharpens it: **the Passport agency is not derivable from the
+DSO region, and it is not necessarily located in the area.** Look it up on the province's own
+agency table, per area, every time.
+
+Ottawa is the second instance in this wave — March of Dimes Canada Eastern Region, reached
+only after DSO Eastern Region transfers the file. **A two-hop route is a fact a family needs
+stated**, not an implementation detail.
