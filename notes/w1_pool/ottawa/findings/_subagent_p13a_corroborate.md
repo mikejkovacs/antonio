@@ -454,3 +454,540 @@ Method note: a second witness must be a DIFFERENT KIND from the pass-1 finder's 
   ungated split. Flag the 2022 `modified` date as the one soft spot.
 
 ---
+### O210 — Spinal Cord Injury Ontario, Champlain Area Office (Ottawa)
+- **Verdict:** CORROBORATED-WITH-CORRECTION (the correction is the office's NAME)
+- **Second witness:** **the organisation's OWN live site** (pass 1 had only the healthline record).
+  `https://www.sciontario.org/contact-us/` → HTTP 200, 91,079 bytes — but the office addresses are in
+  an accordion and the rendered text lists only region *names*. The addresses live one level down:
+  `https://www.sciontario.org/contact-us/regions/` → **HTTP 200, 87,303 bytes**, found by enumerating
+  `https://www.sciontario.org/page-sitemap.xml` (200, 22,394 bytes) rather than by searching.
+  Verbatim from SCIO's own page: *"**Ottawa** / Office address: **211 Bronson Avenue, Unit 241 /
+  Ottawa, ON K1R 6H5** / Email: **ottawa@sciontario.org** / Phone: 1-877-422-1112 / Fax: 613-688-0373"*.
+  I also loaded the referral route the healthline record names: `https://sciontario.org/referral` → 200,
+  83,647 bytes, **redirecting to** `https://www.sciontario.org/services/new-client-referral/`.
+- **What it adds or changes:**
+  1. **NAME — correction, both sides quoted.** Register: *"Spinal Cord Injury Ontario — **Champlain
+     Area Office** (Ottawa)"*, taken from healthline's *"Spinal Cord Injury Ontario - Champlain Area
+     Office"*. SCIO's own site calls the region simply **"Ottawa"** — "Champlain" appears **nowhere** on
+     its regions page (I checked: `Bronson` occurs once, `Ottawa` twice, `Champlain` zero times). Title
+     the row **"Ottawa"** and keep "Champlain Area Office" as an alias, not the headline, or a family
+     phoning and asking for "the Champlain office" will confuse the person answering.
+  2. **EMAIL — correction.** Register: *"info@sciontario.org"*, which is SCIO's **provincial** inbox
+     (the regions page shows it against **Toronto**). The Ottawa office's own address is
+     **ottawa@sciontario.org**. healthline independently gives the same local address for both service
+     navigation coordinators. Use the local one.
+  3. **ADDRESS confirmed to the unit** from a second, first-party source: 211 Bronson Avenue, Unit 241,
+     K1R 6H5. (healthline adds the building name *"The Bronson Centre"*, which SCIO's own page omits —
+     keep it, it is how the building is signed.)
+  4. **NEW — Ottawa is one of the few SCIO regions with a real local office.** Reading the whole regions
+     list: **Kingston, London, Mississauga Halton, Sudbury and Waterloo Wellington are all "c/o 520
+     Sutherland Drive, Toronto"**; Peterborough and Thunder Bay are PO boxes. Only Barrie, Hamilton,
+     **Ottawa**, Sault Ste. Marie and Toronto have street addresses. So an Ottawa family gets a staffed
+     local office where most of the province does not — worth saying in the row, and it also explains
+     why the project's existing rows are Hamilton and Barrie.
+  5. **ROUTE — the register says only "phone/email".** Both witnesses give a real self-referral route:
+     healthline *"Health Care Professional or **Self referral** at https://sciontario.org/referral"*;
+     the live redirect resolves that to `https://www.sciontario.org/services/new-client-referral/`.
+     Self-referral is explicit — high-value.
+  6. **HOOK confirmed verbatim** from healthline (the pass-1 side, re-read directly): *"Persons 16 years
+     and older who have a physical disability that affects their mobility and their families"*, and the
+     service description *"Assists people with spinal cord injury (injuries) **and other physical
+     disabilities**"* — which independently supports the project's existing SCIO rows' note that "you do
+     not necessarily need a spinal cord injury". Fees *"None"*. Named local staff: Angela Clair
+     (Francophone services) and Chris Bourne, Service Navigation Coordinators; Brett Babcock, Peer
+     Support Coordinator. French: *"French reception, programs and publications"*.
+- **Currency evidence:** healthline *"last completely updated on **February 9, 2026**"*; SCIO's own
+  `page-sitemap.xml` shows the site is actively maintained (Ottawa-specific pages carry lastmod
+  **2025-10-16**), and `sciontario.org/referral` still resolves live to a current intake page.
+- **Notes for the verifier:** ship. Rename to "Ottawa", swap in ottawa@sciontario.org, add the
+  self-referral URL.
+
+---
+
+### O247 — South-East Ottawa CHC, Community Support Services bundle (incl. LunchAbility)
+- **Verdict:** CORROBORATED-WITH-CORRECTION
+- **Second witness:** **index records** (pass 1 was first-party seochc.on.ca only, and the register row
+  records `urls = not stated`). Two separate healthline records, reached by walking the
+  `rptRegionalServices` run of taxonomy nodes 10883 (community support) and 10428 (fitness/recreation):
+  • `https://www.champlainhealthline.ca/displayService.aspx?id=**210211**` (SEOCHC – Bank St –
+    Community Support Services) → **HTTP 200, 17,951 bytes**.
+  • `https://www.champlainhealthline.ca/displayService.aspx?id=**211669**` (SEOCHC – **LunchAbility**) →
+    **HTTP 200, 17,164 bytes**.
+  • (Also `id=210216`, the Caregiver Supports child record, exists — not fetched.)
+- **What it adds or changes:**
+  1. 🔴 **LunchAbility's age band is 18–59, and the register does not have it.** healthline 211669
+     eligibility, verbatim: *"**Adults 18-59 years old with a physical disability** * seniors 60 years
+     and over"*. The register's O247 hook is the bundle-level *"Seniors aged 60+ or adults aged 18+ with
+     a physical disability who are living at home"*. For **our** population (0–65) this is the decisive
+     fact: LunchAbility's working-age stream **stops at 59**, and a 62-year-old with a physical
+     disability enters through the seniors door instead. Both sides quoted.
+  2. **HOOK — the two sides differ on one word.** Register (first-party): *"adults aged 18+ with a
+     **physical** disability"*. healthline 210211 (bundle level): *"Older adults 60 years and older, and
+     **adults with disabilities 18 years and older**"* — no "physical". The child record 211669 *does*
+     say physical. So the **bundle** may be broader than the **LunchAbility** stream. Worth one
+     sentence in the row rather than a single flat eligibility line.
+  3. **COST — register says "not stated".** Bundle: *"**Minimum user fees are charged for services not
+     offered by volunteers**"*. LunchAbility: *"**Set fees * includes cost of the activity and a meal or
+     snack**"*.
+  4. **ROUTE — a booking channel the register does not carry.** healthline 210211: *"Call for more
+     information * **or book a phone call by visiting: www.caredove.com/champlaincss**"* plus *"To find
+     which Community Health and Resource Centre serves a specific area, click here"* — i.e. there is a
+     region-wide **Caredove** booking front end for Champlain community support services, and a
+     which-CHRC-serves-me lookup. That is a routing fact worth more than the row itself.
+     LunchAbility's own route: *"**Call to register and be added to the mailing list**"*.
+  5. **What LunchAbility actually is**, verbatim, and it is better than the register's one-liner:
+     *"Recreational program for adults with physical disabilities * **outings one afternoon or evening
+     per month** * participants are responsible to arrange their transportation to and from the outing *
+     **all activities accessible by Para Transpo** * provides an inclusive and adaptive environment *
+     all outings include **an accessible environment, attendant care and volunteer support**"*.
+     Attendant care is included — that is the thing a family needs to know.
+  6. **ADDRESS — completion.** Register: *"1355 Bank St Suite 600, Ottawa"*, no postal code. healthline
+     (both records): *"1355 Bank St, Suite 600 / Ottawa, ON / **K1H 8K7**"*, intersection *"Bank St and
+     Riverside Dr"*.
+  7. Adds ED **Kelli Tonner** (613-737-7195 ext 2407, kellit@seochc.on.ca), fax 613-739-8199, hours
+     *"Mon-Fri 8:30am-12noon, 1pm-4:30pm"* (note the **midday closure** — the register's row implies a
+     continuous day), and *"English * French * Interpretive Services"*. The bundle list is confirmed
+     and slightly wider than the register's: *"caregiver support | friendly visiting | Handy Helpers |
+     Home Help Directory | LunchAbility | nursing foot care clinics | Snow go Assist | transportation to
+     medical appointments | The Grocery Bus | Volunteer Program"*.
+  8. ⚠ Note on the phone numbers: the register's **1-844-726-5115** does not appear on either healthline
+     record, which give **613-737-5115** only. Not a contradiction (the toll-free is plausibly the
+     Access CSS line) but the toll-free is single-sourced.
+- **Currency evidence:** healthline 210211 *"last completely updated on **April 28, 2026**"*; healthline
+  211669 *"last completely updated on **March 12, 2026**"*. Two dated records six weeks apart — this is
+  now the strongest currency in the O247 chain (the register recorded *"not stated beyond current live
+  page content"*).
+- **Notes for the verifier:** ship. Carry the 18–59 band on LunchAbility explicitly, the midday closure,
+  the Caredove booking URL, and "attendant care included".
+
+---
+
+### O285 — Ottawa West Community Support (OWCS)
+- **Verdict:** CORROBORATED-WITH-CORRECTION — **and the second witness answers the exact question the
+  register flagged as unresolved.**
+- **Second witness:** an **index record** (pass 1 was first-party `owcs.ca` only):
+  `https://www.champlainhealthline.ca/displayService.aspx?id=**208774**` → **HTTP 200, 19,944 bytes**.
+  (A sibling record `id=209304`, "OWCS – Assisted Living Services for High Risk Seniors", also exists in
+  taxonomy node 402596 — a **different, seniors-only** service; do not merge it into this row.)
+- **What it adds or changes:**
+  1. ✅ **THE REGISTER'S OPEN QUESTION IS ANSWERED.** The register flags *"medium on … catchment boundary
+     (a separate 'Service Boundaries' page referenced but not loaded)"*. healthline's eligibility field,
+     verbatim: *"Adults aged 55 years and older, and persons with physical disabilities who wish to
+     maintain in their own homes or apartments **and live in the area served** * **Adult Day Program and
+     Foot Care is open to all City of Ottawa residents** * **Respite, Personal Support and Homemaking
+     programs have an extended catchment area**"*. So the tight west-central boundary the register
+     describes is the *default*, and **the respite programme — the very thing the register's row is
+     about — explicitly runs on a wider catchment**. A verifier who ships the narrow boundary onto the
+     respite row will wrongly exclude families.
+  2. **AGE — correction.** Register: *"age restriction not stated"*. healthline: *"**Adults aged 55
+     years and older**, and persons with physical disabilities…"* — a 55 floor on the *seniors* stream,
+     with the disability stream ungated. Read as an OR, not an AND; both sides quoted.
+  3. 🔴 **The register frames O285 as "private-pay Home Support/PSW respite". The index shows a much
+     larger, partly SUBSIDISED bundle**, verbatim: *"Personal care/respite care/homemaking by trained
+     Home Support and Personal Support Workers | Assisted living services | **Adult Day Program**:
+     transportation available as resources permit | **Snow Go Program: low-income seniors and people
+     with disabilities can apply to receive financial assistance** | **Wheels to Meals / Congregate
+     Dining** … | Foot care | **Aging in Place: specific Ottawa Community Housing Buildings**"*. Fees:
+     *"Set fees for **some** services"* — not uniformly private-pay.
+  4. 🔴 **NEW AND HIGH-VALUE — the Snow Go Assist proof-of-eligibility list, which is an
+     ODSP/CPP-D-keyed financial gate stated in full**, verbatim: *"Participants must provide proof of
+     active enrollment in one or more of the following programs …: **GIS** … * **ODSP (Ontario
+     Disability Support Program)** * **Canada Pension Plan Disability Benefit** * **Ontario Works** plus
+     proof of disability and/or senior (60 years and older) * **Essential Health and Social Supports**
+     plus proof of disability and/or senior * **Home Help** plus proof of disability and/or senior *
+     Low income senior or person with a disability (proof may be required) * **Special Circumstances may
+     be considered**"*, and the purpose test *"must be for the purpose of ensuring mobility * must be
+     **physically unable to clear snow** from their private driveway and/or walkway **due to their own
+     disability** * must lack resources (people and/or financial)"*. This is exactly the
+     "income-based-with-a-disability-hook" shape the brief says is in scope, documented to the
+     proof-of-enrolment level.
+  5. Adds info@owcs.ca, fax 613-728-3718, ED **Jennifer Lalonde** (ext 236), Senior Manager Client
+     Services **Amy Bevilacqua** (ext 263), administration hours *"Mon-Fri 8:30am-4pm"* (distinct from
+     the 24/7 service the register quotes), intersection *"Parkdale Ave and Wellington St W"*, and
+     *"English * French"*.
+- **Currency evidence:** healthline *"last completely updated on **July 2, 2026**"* — seven weeks before
+  this pass. (The register's evidence was *"live own-site service page with an active online-payment
+  mechanism"*, which is weaker.)
+- **Notes for the verifier:** ship, but **rewrite the framing**: OWCS is a full community-support agency
+  with a subsidised Snow Go stream, not a private-pay respite vendor, and its respite catchment is
+  explicitly wider than its general one.
+
+---
+
+### O299 — Meals on Wheels Ottawa / La Popote roulante
+- **Verdict:** CORROBORATED-WITH-CORRECTION — **and the correction is on the register's headline claim.**
+- **Second witness:** an **index record** (pass 1 was first-party `mealsonwheels-ottawa.org` only):
+  `https://www.champlainhealthline.ca/displayService.aspx?id=**209217**` → **HTTP 200, 17,270 bytes**,
+  reached by enumerating taxonomy nodes **10107** (Meal Delivery Services, 200/24,660 bytes) and
+  **10901** (Frozen Meals, 200/21,180 bytes) — the record is in the `rptRegionalServices` run of both.
+- **What it adds or changes:**
+  1. 🔴 **THE REGISTER'S HEADLINE CLAIM IS CONTRADICTED.** Register: *"the disability clause carries **no
+     stated age floor**"*, and `ages = No age floor for the disability-eligibility clauses`. healthline
+     eligibility, verbatim: *"Adults aged 60 years and older * **adults 18 years and older with a
+     disability** * adults 18 years and older who are recovering from illness"*. There **is** a floor,
+     and it is **18**. Both sides quoted. The register's reading probably came from the org's own FAQ
+     phrasing; the index states the gate. This matters because the register explicitly proposed O299 as
+     *"the PRIMARY citywide record"* on the strength of the no-floor reading.
+  2. **ADDRESS — new.** The register carries **no address at all**. healthline: *"**670 Albert St /
+     Ottawa, ON K1R 6L2**"*, intersection *"Albert St and Empress Ave"*, wheelchair accessible.
+  3. **FEES — the two sides disagree in the cents, both quoted.** Register: *"frozen meals **$53.12**
+     for seven entrées … individual frozen items **$3.65–$9.30**"*. healthline: *"Hot meal $8.60 *
+     TimeSaver frozen meal **$9.35** * TimeSaver soup $5.25 * Apetito entrées $8 * Apetito soups and
+     desserts $3.65 * **Apetito Frozen package $53.15**"*. Hot meal $8.60 agrees exactly. The frozen
+     package differs by three cents and the top individual item by five — consistent with a price change
+     between the two reads, not with either being wrong. Take the org's own live page for money.
+  4. **NEW service facts:** *"**Saturday deliveries available**"* and *"service on a **short-term or
+     long-term** basis"* — neither is in the register, and both matter to a caregiver arranging cover.
+  5. **NEW — French-language status.** *"English * **French - Designated Agency under the French
+     Language Services Act**"*. The register carries the French name (*La Popote roulante*) but not the
+     designation, which is a legal service guarantee, not a translation.
+  6. Adds service@mealsonwheels-ottawa.org, fax 613-232-3029, ED **Baudouin St-Cyr**, Volunteer
+     Coordinator Jessica Neil, Client Coordinator **Meredith Woods** (meredith@…) — the client
+     coordinator is the right first call. Hours confirmed verbatim: *"Mon-Thu 8:30am-3:30pm * Fri
+     8:30am-2:30pm"*.
+  7. **Context the register asked for.** It notes O299 overlaps the CRC-bundle programmes. Node 10107's
+     in-region run settles the picture: Ottawa has **at least five** Meals-on-Wheels operators —
+     *Meals on Wheels - Ottawa* (209217, citywide), *Eastern Ottawa Resource Centre – Orleans* (209176),
+     *Rural Ottawa South Support Services* (208397), *Western Ottawa Community Resource Centre – Kanata*
+     (209322), and *Jewish Family Services of Ottawa – **Kosher** Meals on Wheels* (208765). The WOCRC
+     record (209322, updated **2026-08-18**) confirms the zone pattern: *"Home delivered hot and frozen
+     meals service * **Kosher meals available**"*, eligibility *"Older adults and people living with
+     disabilities"*, Area Served *"Kanata and area"*. So the register's instinct — O299 as the citywide
+     primary with zone operators alongside — is right, and now enumerated.
+- **Currency evidence:** healthline *"last completely updated on **March 2, 2026**"*, plus the register's
+  own live fee table and active online application form.
+- **Notes for the verifier:** ship, **but change `ages` to 18+** and add the 670 Albert St address, the
+  Saturday deliveries, and the French Language Services Act designation.
+
+---
+
+### O313 — Western Ottawa Community Resource Centre (WOCRC) Transportation
+- **Verdict:** CORROBORATED-WITH-CORRECTION
+- **Second witness:** an **index record** (pass 1 was first-party `wocrc.ca` only), and it is the most
+  recently verified record in my whole set:
+  `https://www.champlainhealthline.ca/displayService.aspx?id=**209276**` → **HTTP 200, 16,832 bytes** —
+  the **dedicated Transportation child record**, found by reading the "Services and Programs" links out
+  of the parent record `id=209318` rather than by searching. Parent records also loaded:
+  `id=211375` (WOCRC agency) → 200, 19,028 bytes; `id=209318` (Kanata CSS Program) → 200, 17,708 bytes.
+- **What it adds or changes:**
+  1. **AGE — correction.** Register: *"not explicitly gated by age — 'seniors and adults' framing, **no
+     numeric floor found**"*. healthline 209276 eligibility, verbatim: *"**Older adults (55 years or
+     older)** and adults with physical disabilities living in the catchment area"*. The **55** floor
+     applies to the seniors stream; the disability stream is ungated. Both sides quoted. (Sibling
+     records disagree slightly among themselves: 209318 says *"Adults 55 years and older and adults with
+     disabilities"* — **"disabilities"**, not "physical disabilities". Worth a note; the transportation
+     record is the one that governs this row.)
+  2. **CATCHMENT — a real narrowing the register misses.** Register: *"West Ottawa incl. Bells Corners,
+     **Barrhaven**, Kanata, Carp, West Carleton, Goulbourn"*. healthline 211375 eligibility, verbatim:
+     *"Residents of **Kanata, Goulbourn, West Carleton (and Nepean for the community support program)**"*
+     — i.e. Nepean (which contains Barrhaven and Bells Corners) is in **only for the community support
+     programme**, and 209276's own Area Served reads *"Ottawa and area"* while 209318's reads *"Kanata
+     and area"*. The register's Barrhaven/Bells Corners claim is not contradicted but it is **not
+     corroborated either**, and the index suggests it is conditional. Flagging rather than deciding —
+     this needs the wocrc.ca "postal-code bands" page the register cites, read directly.
+  3. **The register's own key quote is NOT reproduced by the second witness.** Register (from wocrc.ca):
+     *"accessible transportation for seniors and adults living with physical disabilities... available
+     to individuals who are **able to transfer safely and independently into a vehicle**"*. healthline
+     209276's description is only *"Non-emergency transportation to medical and non-medical appointments
+     in suburban and rural areas"*. The transfer-independence condition is **single-sourced** to the
+     org's own page. It is the single most consequential eligibility fact in the row (it excludes
+     wheelchair users who cannot transfer), so it should be re-read on wocrc.ca before shipping rather
+     than treated as corroborated.
+  4. **FEES — the index does not corroborate the register's published table**, saying only *"Set fees *
+     **Vary by distance**"*. The structure (distance-banded) agrees; the numbers are single-sourced.
+  5. **ROUTE confirmed verbatim including the extension:** healthline lists the phone as
+     *"**613-591-3686 option 3**"* — matching the register exactly — and *"Call * **pre-booking
+     required**"*.
+  6. Adds info@wocrc.ca, fax 613-591-2501, ED **Leigh Couture**, address *"2 MacNeil Court, Kanata, ON
+     **K2L 4H7**"* (register had no address), intersection *"Castlefrank Rd and Hazeldean Rd"*, and the
+     unusual **evening and Saturday** opening: *"Mon, Thu, Fri 8:30am-4:30pm * **Tue, Wed 8:30am-8:30pm
+     * Sat 8:30am-1:30pm**"*. A family that can only call after work can reach this agency — that is
+     worth a sentence.
+  7. **Context:** the WOCRC parent record enumerates the whole bundle this transport sits in — *"Adult
+     Day Program | Diners' Club | caregiver support | Home Help and Home Maintenance Program | Telephone
+     Reassurance | **Meals on Wheels/Frozen meals** | friendly visiting | **transportation to medical
+     and non-medical appointments** | foot care clinics | social programs | **Snow Go Assist**"* — plus
+     children/youth programmes (EarlyON, The ZONE, Queerios youth drop-in, Toys on Tour) and a Violence
+     Against Women programme. Several of these are separate shippable rows.
+- **Currency evidence:** healthline 209276 *"last completely updated on **August 18, 2026**"* — **three
+  days before this pass**. The sibling meals record 209322 is dated the same day. This is the freshest
+  dated artifact in my set.
+- **Notes for the verifier:** ship. Add the 55 floor, the K2L 4H7 address and the evening/Saturday
+  hours; **re-read wocrc.ca for the transfer-independence clause and the postal-code bands** before
+  committing the catchment and the fee table, both of which remain single-sourced.
+
+---
+
+### O322 — Special Olympics Ontario, Greater Ottawa
+- **Verdict:** CORROBORATED-WITH-CORRECTION
+- **Second witness:** an **index record** (pass 1 read the chapter's own site via r.jina.ai):
+  `https://www.champlainhealthline.ca/displayService.aspx?id=**211660**` → **HTTP 200, 17,027 bytes**,
+  found in the `rptRegionalServices` run of node 10428 (Fitness, Recreation and Social Programs for
+  People with Disabilities).
+- **What it adds or changes:**
+  1. **ADDRESS — completion, and it confirms the register's cross-check.** Register: *"P.O. Box 23119,
+     Ottawa"* with no postal code, noted as *"matches CECCE guide's independently-sourced address"*.
+     healthline: *"c/o Special Olympics Ontario, Greater Ottawa / **PO Box 23119 / Ottawa, ON K2A 4E2**"*.
+     Third independent agreement, now with the postal code.
+  2. 🔴 **NEW — the chapter has its own e-mail domain, and the register has no e-mail at all.** healthline
+     lists **programs.chair@specialolympicsottawa.ca**, **athlete_registrar@specialolympicsottawa.ca**
+     and **secretary@specialolympicsottawa.ca** — note the domain is `specialolympicsottawa.ca`, which is
+     *different from* the `ottawa.specialolympicsontario.ca` web host the register carries. A family
+     with no phone answer (see below) needs these.
+  3. 🔴 **NEW — there are no office hours.** Verbatim: *"**No set office hours * call or leave a
+     message**"*, and the only phone numbers are Special Olympics Ontario's **Toronto** head office
+     (416-447-8326; toll-free 1-888-333-5515; fax 416-447-6336). The register carries **no phone at
+     all**. So the honest routing advice is: e-mail the Athlete Registrar; the provincial line is a
+     switchboard, not the chapter.
+  4. **ROUTE — the two witnesses describe different front doors, both quoted.** Register: *"Online via
+     linked **CrowdChange** registration portal, or mail-in form+waiver+cheque; Fall/Winter 2026-27
+     **lottery deadline 2026-08-31**"*. healthline: *"**Contact the Athlete Registrar to confirm space
+     availability** and fill out the Athlete Registration Package on the website"*. These are
+     compatible — availability check first, then the portal — but the register's row omits the
+     availability step, which is the step that actually gates entry.
+  5. **AGES — the index is broader than the register's programme bands.** Register lists *"Active Start
+     2-6, FUNdamentals 7-12, Youth Multisport 13-21, core sport programs 13+"*. healthline eligibility:
+     *"**Children and adults** with an intellectual disability. Participants must agree to observe and
+     abide by the Special Olympics Canada Sports Rules and the Special Olympics Ontario Code of
+     Conduct."* Keep the register's bands (more useful) and add the code-of-conduct condition, which is
+     a real admission requirement.
+  6. **CATCHMENT confirmed and tightened:** healthline Area Served *"**Ottawa (City of)**"*, Location
+     *"Ottawa"* — consistent with the register's "city-wide". Note node 10428's in-region run also holds
+     **Special Olympics Ontario – Arnprior (210524), – Pembroke (210522), – Renfrew (210521)**, i.e. the
+     neighbouring chapters are separate records; Greater Ottawa is genuinely the Ottawa one.
+  7. **FEES:** *"Registration fees"* — corroborates "fee-based" but gives no amount. The register's
+     Passport-funding note (*org "does not facilitate funding or claims"*) is **single-sourced**; the
+     index says nothing about it.
+- **Currency evidence:** healthline *"last completely updated on **October 27, 2025**"*. The register's
+  own evidence (a forward-dated **2026-08-31** registration deadline for the Fall/Winter 2026-27 season)
+  is the stronger of the two and remains good.
+- **Notes for the verifier:** ship. Add the `specialolympicsottawa.ca` e-mail addresses, the "no set
+  office hours" fact, and the availability-check step ahead of the portal.
+
+---
+
+### O260 — Odawa Native Friendship Centre, Life Long Care (LLC) program
+- **Verdict:** CORROBORATED-WITH-CORRECTION
+- **Second witness:** two, of two different kinds, neither being Odawa's own site (which is what pass 1
+  read).
+  (a) **A first-party membership register:** the Ontario Federation of Indigenous Friendship Centres'
+  own record — `https://ofifc.org/friendship-centre/odawa-native-friendship-centre-ottawa/` → **HTTP
+  200, 184,065 bytes**. (OFIFC's `/friendship-centres/` map page is client-rendered and yielded nothing
+  to curl — 200, 168,033 bytes with no centre names in the text — so the per-centre URL was the way in.)
+  (b) **An index record:** `https://211north.ca/record/68973970/` → **HTTP 200, 10,412 bytes**.
+- **What it adds or changes:**
+  1. ✅ **The register's catchment quote is confirmed word for word by OFIFC**, verbatim: *"The centre
+     serves the Indigenous community in the **Ottawa-Carleton Region of Eastern Ontario and surrounding
+     communities**."* Address and phone match to the digit: *"**815 St. Laurent Blvd., Ottawa, Ontario
+     K1K 3A7** / Phone: **(613) 722-3811**"*.
+  2. ✅ **"Life Long Care Program" is listed by OFIFC as one of Odawa's programmes** — so the programme's
+     existence no longer rests on Odawa's own page. OFIFC's full list also shows **thirteen** programmes,
+     of which the register carries one: *"Akwe:go; Akwe:go - Wasa-Nabin Student Nutrition Program;
+     Alternative Secondary School Program; Indigenous Courtwork Program; Indigenous Community Justice
+     Program; Cultural Resource Coordinator; Healing and Wellness Coordinator Program; Indigenous
+     Healthy Babies Healthy Children Program; Healthy Living Program; Kizhaay Anishinaabe Niin Program;
+     **Life Long Care Program**; Reaching Home Program; Wasa-Nabin; Indigenous Friendship Centre
+     Program"*. Several (Healthy Babies Healthy Children, Akwe:go, Wasa-Nabin) are plausibly in scope
+     and are not in the register.
+  3. 🔴 **NEW AND IMPORTANT — non-Indigenous access.** 211 record, verbatim: *"**Primarily for Indigenous
+     people living in Ottawa, but anyone is eligible for most programs.**"* Neither the register nor
+     Odawa's own page says this. It changes who we would route here.
+  4. **FEES — the two sides disagree, both quoted.** Register: *"Free except Home Maintenance and Repair
+     (Odawa arranges, client pays contractor)"*. 211: *"Service - **Fees vary according to program**"*.
+     Not necessarily a contradiction (the 211 record is agency-level, the register's is LLC-level) but
+     "free" should not be stated flatly at agency level.
+  5. **The register's flagged ambiguity is NOT resolved and I could not resolve it.** It notes the LLC
+     target group says *"of all ages"* while 3 of 9 component services say *"for the frail elderly"*.
+     OFIFC's page describes programmes but not eligibility; the 211 agency record does not break out LLC.
+     A WebSearch summary of the LLC page repeats the *"chronically ill, cognitively impaired, physically
+     disabled, frail and elderly urban Indigenous people **of all ages**"* target-group line and adds
+     that the programme *launched in 1996* and employs *an Administrator and Coordinator* — consistent
+     with the register but from the same page, so not an independent witness. **The
+     working-age-adult question stands open for the verifier.**
+  6. Adds fax **(613) 722-4667**, the incorporation date *"incorporated on **August 19, 1975**"* and
+     OFIFC membership *"**October 25, 1975**"*, languages *"Cree, English, French, Ojibwe"*, application
+     *"Call for information, drop-in or visit website"*, *"No documents required"*.
+- **Currency evidence:** the OFIFC record page carries a datestamp of **2025-08-11T12:01:21-04:00**; the
+  register's own evidence (a live LLC detail page with named current staff, hours table, read
+  2026-08-21) remains the stronger one. Two dated artifacts, one first-party-federation and one
+  first-party.
+- **Notes for the verifier:** ship. Add "anyone is eligible for most programs", soften "free", and keep
+  the working-age-vs-frail-elderly caveat visible — I could not close it.
+
+---
+
+### O283 — CHEO-embedded developmental playgroups inside EarlyON sites
+- **Verdict:** CORROBORATED-WITH-CORRECTION on the **Mothercraft** instance (the one the register graded
+  *medium* and could not load); the WOCRC instance remains **single-sourced**.
+- **Second witness:** the third-party listing that **403'd to pass 1's WebFetch loaded fine to me** —
+  the block was a property of the client, not the host. `curl -sL --compressed` with a browser
+  User-Agent:
+  `https://ottawacapitalregion.macaronikid.com/events/636d0db686104e04e9c4e6e9/mothercraft-ottawa-earlyon-drop-in-playgroups-with-cheo`
+  → **HTTP 200, 5,820 bytes**, real body.
+- **What it adds or changes:**
+  1. ✅ **The register's disability-hook quote is confirmed verbatim, and from a DIFFERENT operator than
+     the one it came from.** Macaroni Kid, quoting the Mothercraft session: *"This playgroup is for
+     **clients of CHEO, families waiting for CHEO services or families who have concerns about their
+     child's development**. **A CHEO staff will be present to answer questions and provide resources.**"*
+     The register took that wording from **WOCRC**. The same sentence appearing under **Mothercraft**
+     tells us it is **CHEO's standard programme description**, not one centre's copy — which is the
+     evidence that the *pattern* the register hypothesised is real.
+  2. 🔴 **LOCATION — the register has none for the Mothercraft instance; it now has one, and it is not
+     Mothercraft's own address.** Verbatim: *"**Farley Mowat Public School: 75 Waterbridge Dr - Look for
+     the EarlyON Sign**"*. A family sent to "Mothercraft Ottawa" would go to the wrong place.
+  3. 🔴 **DAY/TIME — new.** *"**THURSDAYS from 10:00 am to 11:30 am**"*. (The register has Tuesdays for
+     the WOCRC/CHEO Play and Learn instance and nothing for Mothercraft.) So the two instances run on
+     **different days** — Tuesday at WOCRC Kanata, Thursday at Farley Mowat — which is exactly the sort
+     of detail that makes a row usable.
+  4. **CONTACT — new and specific.** *"To inform us of a cancelation or for more information contact
+     **earlyonyva@mothercraft.com** or call **613-728-1839 ext 0**"*. The register carries only CHEO
+     613-831-5112.
+  5. **CROSS-LINK the register misses.** CHEO's own Access Team page (loaded for O172, 200/43,567 bytes)
+     names **Pinecrest-Queensway CHC** as the lead for First Words and lists **Ottawa Public Health**,
+     **Pinecrest-Queensway CHC** and the **Youth Services Bureau of Ottawa** among its SmartStart Hub
+     partner agencies. If we are modelling "CHEO reaching into community sites", those three are the
+     other doors, and none is in this candidate.
+- **Currency evidence:** ⚠ **weak, and weaker than the register assumed.** The Macaroni Kid page carries
+  no visible publication date, but its add-to-calendar link embeds `dates=20221124T150000Z%2F20221124T163000Z`
+  — i.e. the listing was created for a session on **24 November 2022** and has been recurring ever
+  since. The register recorded `currency_evidence = none cited`; I could not improve on that for either
+  instance. **Neither instance has a dated first-party artifact.**
+- **Notes for the verifier:** the *pattern* is now two-source and the Mothercraft instance has a real
+  address, day, time and contact. But **currency is unproven on both instances** and a drop-in playgroup
+  is exactly the kind of thing that quietly stops. Recommend a phone confirmation to 613-728-1839 and
+  613-831-5112 before shipping, or ship the CHEO-staff-attends *pattern* with a "call to confirm the
+  current schedule" instruction rather than fixed days.
+
+---
+
+### O107 — Horizons Behaviour Consulting, Summer Camp
+- **Verdict:** CORROBORATED-WITH-CORRECTION — **and the correction closes the door on most families.**
+- **Second witness:** a **dated first-party artifact from an independent agency**: Service Coordination
+  Support (SCS) — the host of **Developmental Services Ontario Eastern Region** — publishes an annual
+  Ottawa specialised-camp list. `https://scsonline.ca/2026/02/27/summer-camps-list-2026/` → **HTTP 200,
+  23,888 bytes**, headed *"Summer Camps List 2026 / **Friday February 27th, 2026** / Community /
+  Mackenzie Braithwaite"*. Pass 1 had only a curl of Horizons' own homepage.
+  I also loaded the camp's own detail page, which pass 1 never reached:
+  `https://horizonsbehaviourconsulting.com/group/` → **HTTP 200, 26,136 bytes** (found via
+  `sitemap_index.xml` → `page-sitemap.xml`, lastmod **2026-08-13**).
+- **What it adds or changes:**
+  1. 🔴 **THE CAMP IS CLOSED TO NEW FAMILIES. Both witnesses say so, independently.**
+     SCS's list, verbatim: *"**Horizons Behaviour Consulting Summer Camp** – **for current clients**"*.
+     Horizons' own camp page, verbatim: *"To ensure the best possible experience, **our camp is offered
+     only to current clients**. Since our team already knows your child and what helps them thrive, we
+     can personalize activities, supports, and goals… Interested in joining our services? Please fill
+     out our registration form and we'll be in touch."* The register's row says nothing about this. As
+     written it would send a caregiver to a camp they cannot enrol in — the route is **become a Horizons
+     client first**, which is a different and much larger ask.
+  2. **AGES — register says "not confirmed". SCS bounds it:** Horizons' camp is listed under **"Programs
+     for ages 5-7"** and **"Programs for ages 8-10"** and **not** under 0-4, 11-13 or 14-17+. So roughly
+     **5–10**, per an independent agency's own categorisation.
+  3. **COST — register says "not confirmed". Now confirmed, with the funding hook:** *"The cost of camp
+     is **$800 per week**, and it is **covered by the Ontario Autism Program (OAP)**."* The OAP link is
+     the single most valuable fact here — it converts an $800/week private camp into something a family
+     with OAP funding can actually use, and it ties this row to a programme we already carry.
+  4. **SCHEDULE — new:** *"Our camp operates **Monday to Friday, from 9am to 4pm**, spanning from **July
+     2nd to August 23rd**."* ⚠ The dates carry **no year** and July 2–August 23 does not align to a
+     Mon–Fri span in 2026; treat the date range as carried-over copy and the **SCS February 2026 listing
+     as the currency anchor**, not this sentence.
+  5. **STAFFING — the disability hook the register inferred from the word "ABA" is now explicit:**
+     *"Our team of counselors is composed of highly trained and experienced individuals, including an
+     instructor therapists, all of whom are **supervised by a Board Certified Behavior Analyst
+     (BCBA)**"*, and *"an environment where **children of all abilities** can thrive"*.
+  6. **ORG background:** *"founded in **2018 by Matt Derkach**"*; Horizons provides *"both in-home and
+     in-centre ABA services to Ottawa and surrounding regions"*.
+  7. ⚠ **Absence, with the grain and method named:** Horizons has **no champlainhealthline record**.
+     Method: I enumerated the `rptRegionalServices` runs of 16 healthline taxonomy nodes (10471, 402596,
+     10164, 10136, 10882, 10883, 10707, 10448, 10428, 10116, 10295, 10296, 10120, 10276, 10929, 10107,
+     10901) and grepped all of them for "horizons" — zero hits, in-region **or** in the `rptOtherServices`
+     run. That is a verified absence **at the grain of the Champlain healthline taxonomy only**; it says
+     nothing about 211, and I did not reach a 211 record for Horizons.
+- **Currency evidence:** **SCS's list is dated Friday 27 February 2026** and is maintained by the DSOER
+  host agency — a genuine dated third-party artifact, which is what the register lacked (it recorded
+  *"page structure and content live-loaded 2026-08-21; specific dated artifact not extracted"*).
+  Horizons' `page-sitemap.xml` lastmod **2026-08-13** independently shows the site is actively edited.
+- **Notes for the verifier:** ship **only with the "current clients only" gate stated up front**, the
+  5–10 age band, the $800/week price and the OAP coverage. Without the gate this row is actively
+  misleading. The SCS camps list itself is a better artifact than this single camp — see below.
+
+---
+
+## Genuinely new things I tripped over
+
+Repo greps run against `data/local_resources.csv` and `data/programs.csv`, and against the frozen
+register `notes/w1_pool/ottawa/ottawa_pool.csv`, before flagging anything:
+
+| thing | `data/` hits | `ottawa_pool.csv` hits |
+|---|---|---|
+| Groupe Action | 0 | 0 |
+| The Portia Learning Centre | 0 | 0 |
+| Meal Prep Ottawa | 0 | 0 |
+| SmartStart (concept) | **14** | **0** |
+| Service Coordination Support | 0 | 2 |
+| 1Call1Click | 0 | 1 |
+| Olde Forge / Rural Ottawa South / Eastern Ottawa Resource / Montfort Renaissance / Good Companions | 0 | 2–6 each |
+
+1. **🔴 Ottawa's SmartStart Hub is missing from the register even though the project carries SmartStart
+   Hub rows for two other areas.** `grep -i smartstart data/` returns **14 hits**, including two
+   dedicated program rows — `prog_erinoak_smartstart_hub` ("SmartStart Hub — ErinoakKids") and
+   `prog_hamilton_smartstart_hub` ("SmartStart Hub — Hamilton (Hamilton Health Sciences)"). The
+   established pattern is **one SmartStart Hub row per area**. Ottawa's hub is the CHEO Access Team
+   (its own page's H1: *"Access Team — delivering SmartStart Hub services"*), and **the register's O172
+   never uses the words "SmartStart"** — so shipping the register as-is would leave Ottawa the only
+   covered area without a findable SmartStart Hub. **Catchment checked**: the two carried rows are Peel
+   and Hamilton, neither covering Ottawa. This is a naming/pattern gap, not a duplicate.
+
+2. **Service Coordination Support (SCS) "Summer Camps List 2026"** —
+   `https://scsonline.ca/2026/02/27/summer-camps-list-2026/`, 200/23,888 bytes, dated **2026-02-27**.
+   A curated, age-banded (0-4 / 5-7 / 8-10 / 11-13 / 14-17+) Ottawa list of **~30 specialised camps**
+   with per-camp qualifiers ("for current clients", "must be registered with Ontario Autism Program",
+   "overnight camp", "for current clients"). Names in it that I did not see in the register include
+   **Destiny's Way, Empowered Academy, Family Harmonies Familiales, Learn2ABA, Second Nature School,
+   The CORE Learning Centre, The Ottawa Rotary Home Children's Summer Day Camp, Camp Sonshine Cove,
+   CHEO Autism School Support Transition Camp, Child in Mind (Drama Explorers; Self-Regulation and
+   Social Skills), ChildrenAtRisk Camp Kaleidoscope, Crossroads Children's Mental Health Therapeutic
+   Day Camp, LDAOC Sunshine Day Camp, Lotus Centre for Special Music Education, Main Street Community
+   Services, Partners in Parenting iCAN, Saunders Farm, Sonshine SPARK, Tamir Summer Adventure Camp,
+   ABA Connections, Carleton University CDCC Arts Camp**. The register's own 02_211index hunt recorded
+   that the camps taxonomy node held "63 records … almost entirely generic day-camp providers with no
+   disability hook" — **this single dated page is a better camps source than that node**, and SCS
+   (the DSOER host) is the obvious standing source for this axis. `grep` shows SCS appears twice in the
+   register but this list is not among the candidates. **Strong recommendation: hand this URL to a
+   camps-specific pass.**
+
+3. **Groupe Action — Outreach Attendant Care Program** (healthline `id=208775`, in the in-region run of
+   node 10883). **Zero hits in `data/` and zero in the register.** A francophone attendant-care
+   provider in Ottawa is directly in scope and directly parallel to O075/O076, both of which are
+   shipping. Not fetched in detail — flagged as a lead with its record id.
+
+4. **The Portia Learning Centre — Ottawa East and Central and Ottawa West** (healthline `id=211585`, node
+   10136 children and youth). **Zero hits in `data/` and zero in the register.** Node 10728 is
+   "learning disabilities"; a named learning centre with two Ottawa catchment areas is worth a look.
+
+5. **A Champlain-wide booking front end nobody has recorded: `www.caredove.com/champlaincss`**, given as
+   the application route on SEOCHC's healthline record, together with a *"find which Community Health
+   and Resource Centre serves a specific area"* lookup. If that lookup is a public postal-code tool it
+   is a routing asset for the whole CHRC/Snow-Go pattern the register found six times over.
+
+6. **`1Call1Click.ca`** — named on CHEO's own Access Team page as the door for *"mental health,
+   substance use health and addiction services"* for children, youth and families, i.e. **explicitly not
+   the Access Team**. One hit in the register, zero in `data/`.
+
+7. **CHEO's SmartStart Hub partner list** (from the Access Team page) names Ottawa bodies worth checking
+   as separate candidates: **Ottawa Public Health**, **Pinecrest-Queensway CHC** (named lead for First
+   Words), **Youth Services Bureau of Ottawa**. Plus out-of-area partners that establish the Eastern
+   Ontario network shape.
+
+8. **The Ottawa Meals-on-Wheels operator set is five, not one** — see O299 §7 for the record ids,
+   including **Jewish Family Services of Ottawa – Kosher Meals on Wheels** (`id=208765`), which is a
+   distinct dietary-access service.
+
+9. **Method finding, not an entity: two "independent indexes" in this register are frequently ONE
+   dataset.** `211central.ca/record/68972585/` (the ODSP record pass 1 used for O162) and
+   `champlainhealthline.ca/displayService.aspx?id=212537` carry **verbatim-identical** service
+   descriptions and eligibility prose; likewise `211north.ca/record/68973970/` and
+   `cneo-nceo.ca/record/68973970/` for Odawa **share a record id**, and `211ontario.ca/service/92492087/`
+   and `211north.ca/record/92492119/` are the same Miracle League record on two regional skins. Several
+   register rows claim "two-index corroboration" (O075 and O076 say so explicitly). **That is one
+   witness, published twice.** It does not invalidate those rows — I found genuine second witnesses for
+   both — but the verifier should stop counting 211 skins as independent.

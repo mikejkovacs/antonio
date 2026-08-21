@@ -3,11 +3,34 @@
 # (Adelaide-Metcalfe, Lucan Biddulph, Middlesex Centre, Newbury, North Middlesex,
 #  Southwest Middlesex, Strathroy-Caradoc, Thames Centre)
 # Agent: Opus (claude-opus-5). No sub-agents spawned (forbidden by task).
-STATUS: IN PROGRESS — started 2026-08-21. Written early per the brief; re-saved continuously.
+STATUS: **COMPLETE** 2026-08-21. Written early per the brief and re-saved ~12 times as work proceeded.
+30 candidates, 4 verified absences, 4 WebSearch calls used of ~35, did not run out of search.
 
-⚠ THIS IS A SEED SET, NOT AN ENUMERATION. Measured this week: no MCCSS transfer-payment-agency
-register is published, and all 21 relevant data.ontario.ca datasets carry ZERO resources.
-Method used is stated in the hunt record at the bottom of this file.
+⚠ **THE BRIEF'S PREMISE IS WRONG AND THAT IS THE HEADLINE.** I was told no MCCSS
+transfer-payment-agency register is published, so this would be a SEED SET. **There is a
+register.** `https://www.dsontario.ca/funded-services` publishes DSO's own list of
+ministry-funded partner agencies **by region and by county**, revised **2026-03-23**, with a
+sub-heading that reads literally `London– Middlesex:` and **19 agencies** under it. It is inside
+collapsed accordions, which is presumably why it has read as absent — but the full text ships in
+the HTML and `curl` enumerates it. **§1 below is an ENUMERATION of the MCCSS adult-DS provider
+set for this area, not a seed set.** What it does NOT settle is which of the nine municipalities
+each agency serves; that took the own-site leg, and the answers are non-uniform and often
+narrower than the agency names imply.
+
+**CANDIDATE INDEX (30)** — 1–5 VON Middlesex-Elgin (SSAH · Host Family Respite · Familyhome ·
+Passport supports · Overnight/Weekend Respite) · 6 CSCN urgent line · 7 REACH OUT crisis line ·
+8 Regional Support Associates (CNSC South West) · 9 Dual Diagnosis Justice Case Management ·
+10 Enhanced Community Response · 11 Enhanced Specialized Services (In-Home/Safe Space/Treatment)
+· 12 Complex Support Coordination · 13 Health Care Facilitation · 14 **Middlesex Community
+Living** (Strathroy) · 15 **Crest Support Services** (Lucan) · 16 **Quad County Support
+Services** (Wardsville) · 17 **Salvation Army London Village Respite** (the only county-wide
+one) · 18 Community Living London Respite · 19 Hutton House "Day Break" · 20 **St. Joseph's
+Parkwood Dual Diagnosis Program** · 21 **CPRI DDBAC** · 22 Kids Country Club (PTDCO) ·
+23 Bluewater Respite · 24 Merrymount · 25 **VON Strathroy day programme + 3 overnight respite
+beds** · 26 VON Dorchester day programme · 27 **Four Counties Health Services, Newbury** ·
+28 Craigwiel Gardens (Ailsa Craig) · 29 Dale Brain Injury Services · 30 New Frontiers Support
+Services. Plus 3 extension-not-new flags: **Karis** (London = its South District), **Goodwill
+Ontario Great Lakes**, **Recreational Respite**.
 
 ## 1. Repo pre-check results (per candidate)
 (filled in below)
@@ -1337,3 +1360,337 @@ domain guess instead of a page.
   **Day Respite and Adult Day Program**, and **Overnight Respite Services** — all at
   **620 Colborne St, Unit 101, London, ON N6B 3R9, 519-660-6635**; info@phsscommunity.com;
   footer "© 2025 PHSS". **Already carried?** No (the Toronto/Markham rows are different orgs).
+
+---
+## §1e DAY PROGRAMS & COMMUNITY PARTICIPATION — ⚠ THE COUNTY ONES EXIST AND THEY RUN ON **ONTARIO HEALTH atHOME**, NOT MCCSS
+Enumerated from Healthline node **10347 "Adult Day Programs", region=London** (12 records, all
+read) and node **10883 "Community Support Services", region=London**, plus node **10296
+"Independent Living Supports"**. Each individual record below was opened; the fees, ages and
+areas-served are quoted from the record, not from the listing line.
+
+### ⭐⭐ CANDIDATE 25 — **VON Middlesex-Elgin, Middlesex-STRATHROY Office — Adult Day Program + 3 overnight respite beds**
+🔑 **VON has TWO county offices I did not know about from von.ca — Strathroy and Dorchester.**
+That materially changes the catchment caveat I raised earlier.
+- **Address:** **274 Head St N, Strathroy, ON N7G 4L7** (Head St N & Kittridge Ave E) ·
+  **519-245-3170** · Wheelchair accessible · Admin Mon–Fri 8am–4pm · Program Supervisor
+  **Meghan Lee**.
+- **Catchment (source's words):** **"Area Served: Strathroy ; Adelaide-Metcalfe (Rural
+  Middlesex) and area"** — ⚠ **the ONLY source in this entire sweep that names
+  Adelaide-Metcalfe.**
+- **Disability hook (quoted eligibility):** "**Older adults and adults with disabilities, who
+  need physical, social, or emotional supports** \* Ontario Health atHome care coordinators
+  assess the needs of applicants" — **not seniors-only, so in scope**, but mixed-population.
+- **🔑 THREE OVERNIGHT RESPITE BEDS, quoted:** "**Three overnight respite beds available for
+  registered clients (four times per month)** \* **Snoezelen room** used by day program and
+  overnight respite clients". Service details flag: Overnight Respite · Meal · Medication
+  Assistance · Mobility Assistance · Incontinence · **Secured Environment** · Transportation.
+- **Cost:** "**Set fee per day \* additional fee for transportation and bathing**" (amount not
+  published in this record).
+- **How to apply:** "**Contact the Ontario Health atHome South West area**" — ⚠ **not DSO.**
+- **Currency:** record "last completely updated on **September 24, 2025**".
+- **URL:** `https://www.southwesthealthline.ca/displayService.aspx?id=10848` **LOADED-OK** (200,
+  19,400 b). **Already carried?** No.
+
+### ⭐ CANDIDATE 26 — **VON Middlesex-Elgin, Middlesex-DORCHESTER Office — Adult Day Program**
+- **Address:** **Dorchester Community Centre, 2066 Dorchester Rd, Dorchester, ON N0L 1G2** ·
+  **519-268-7028**. **Dorchester is in THAMES CENTRE** — another of the eight.
+- **URL:** `…displayService.aspx?id=10847` (listed; record not individually opened — flagged).
+- **Confidence:** MEDIUM (listing-level only). **Already carried?** No.
+
+### ⭐⭐ CANDIDATE 27 — **Four Counties Health Services — Community Support Services — Adult Day Away Program (NEWBURY)**
+🔑 **A programme physically in Newbury — the hardest municipality in this area to serve — with a
+published $13/day fee.**
+- **Address:** **1824 Concession Dr, Newbury, ON N0L 1Z0** (Middlesex County St 14 & County St
+  11); the record's own Location field says **"Southwest Middlesex"**. **519-693-4441 ext 2443**
+  (ext 2478 for the parent Community Support Services). Wheelchair accessible.
+- **Hours:** **Wed and Thu 10am–3pm** only.
+- **Catchment (source's words):** "**Area Served: Chatham-Kent ; Elgin County ; Lambton County ;
+  Middlesex County and area**" — county-wide, and it straddles the Chatham-Kent line, which is
+  relevant to Phase A's unresolved Newbury/Erie-St-Clair question.
+- **Disability hook (quoted eligibility):** "**Older adults and adults with disabilities, who
+  need physical, social, or emotional supports** \* care coordinators assess the needs of
+  applicants." Mixed population; in scope but not disability-only.
+- **Cost:** **"$13 per day \* additional fee for transportation"**; "Whirlpool bath available for
+  an additional fee"; "Wheelchair accessible, door-to-door service for an additional fee".
+- **What you get:** "friendship and leisure activities · personal care · counseling · exercise
+  program · outings and recreational activities weather permitting · blood pressure checks and
+  weight monitoring"; "**caregivers are given respite**, support information and appropriate
+  agency referral"; "Hot meals with supervision".
+- **How to apply:** "**Contact Ontario Health atHome South West area**". Coordinator **Amanda
+  Starling, amanda.starling@mha.tvh.ca** (⚠ note the `@mha.tvh.ca` domain — Four Counties is
+  part of the **Middlesex Hospital Alliance / Thames Valley** family).
+- **Currency:** record "last completely updated on **October 21, 2025**".
+- **URL:** `…displayService.aspx?id=11125` **LOADED-OK** (200, 19,372 b). **Already carried?** No.
+
+### ⭐ CANDIDATE 28 — **Craigwiel Gardens — Adult Day Programs (AILSA CRAIG)**
+- **Address:** **221 Ailsa Craig Main St, RR 1, Ailsa Craig, ON N0M 1A0** — **North Middlesex** —
+  **519-293-3215**. Two records: the general Adult Day Programs and an **"Alzheimer's and
+  Special Needs Program"**.
+- **Confidence:** MEDIUM (listing-level; individual records not opened). ⚠ The "Alzheimer's"
+  framing means the **eligibility must be read before shipping** — it may be seniors-only, which
+  is out of scope. **Named gap.** **Already carried?** No.
+
+### ⭐ CANDIDATE 29 — **Dale Brain Injury Services — Group Services** (ABI, self-referral accepted)
+- **What it is:** "Group programming for **adults with an acquired brain injury** … social,
+  recreational, wellness, skill building, exercise, and therapeutic activities \* services
+  available on a **short-term, transitional, or life-long basis**." Named site: "**Nigel and
+  Rhonda Gilby Centre for New Tomorrows** – London-based adult day program for adults with an
+  acquired brain injury \* **Life After Stroke** specialized day program \* variety of group
+  services offered **five days a week with occasional evening and weekend activities**".
+- **Disability hook (quoted eligibility, and it is a demanding one — read it before referring):**
+  "**Adults 18 years and older with an acquired brain injury** \* must be **medically stable** \*
+  must [have] identified rehabilitation or quality of life goals \* must have needs that can be
+  address[ed] through group programming \* must have demonstrated **ability to learn and/or
+  benefit from staff interventions** \* must be able to appropriately contribute, participate,
+  and benefit in a group services setting \* must meet **at least one** of the following:
+  potential to improve through the rehabilitation process · **caregiver requires respite** ·
+  requires support to maintain or increase quality of life"
+  🔑 **"caregiver requires respite" is an explicit qualifying route** — that is exactly the kind
+  of clause a family never finds.
+- **🔑 SELF-REFERRAL, with a county-specific number:** "Accepts referrals from Ontario Health
+  atHome care coordinators and hospitals. **Self-referrals** and referrals from physicians and
+  other professionals not associated with a hospital: Call for services in the following
+  counties: **London Middlesex: 519-673-6617**; Oxford 1-888-866-7518; Grey Bruce 1-833-659-5491;
+  Huron Perth 1-844-482-7800; Elgin 1-888-866-7527."
+- **Address:** 345 Saskatoon St, London, ON N5W 4R4 · 519-668-0023 (ext 1126 group services) ·
+  Mon–Fri 10am–4pm · Manager of Group Services **Kim Hathaway, ext 342, kimk@daleservices.on.ca**.
+- **Cost:** "Set fees" (amount not published). **Area Served: "London and area."**
+- **Languages:** English \* French, interpretation on request.
+- **URL:** `…displayService.aspx?id=12042` **LOADED-OK** (200, 18,713 b). **Already carried?** No.
+
+### 🔑 A ROUTING NUMBER WORTH A ROW OF ITS OWN
+**519-673-6617** appears as (a) the phone for "**London Middlesex Community Support Services
+Network**" (listed on nodes 10347, 10883 AND 10296) and (b) Dale Brain Injury Services' own
+**London-Middlesex self-referral line**. It looks like a **shared community-support-services
+intake line for London and Middlesex**. I did not confirm what sits behind it. **High-value
+open lead.**
+
+### ⚠⚠ A TRAP: THE SALVATION ARMY LONDON VILLAGE HAS **TWO** ADULT DAY PROGRAMS AND ONLY ONE IS IN SCOPE
+Both sides quoted, because collapsing them would send a 30-year-old with a developmental
+disability into a dementia programme:
+- **IN SCOPE** — the **Respite Program's Adult Day Program** (record 14414): "Offered weekdays
+  for **adults who have graduated high school**…"; population "**Children and adults 5 years and
+  older with a developmental disability**"; phone **519-455-4810**; supervisors Ray Boersma /
+  Kara Walls.
+- **OUT OF SCOPE** — a separate **Adult Day Program** (record 10784): "social/recreational
+  supports in a group setting for **older adults with Alzheimer's disease or related dementia,
+  frail elderly and/or chronic illness**"; eligibility "**Older adults and people with
+  dementia**"; **$15 per day**; phone **519-455-5177**; Program Director Sherry Rowland,
+  supervisors Suzanne Bowen / Katelyn Rozenveld; apply via **Ontario Health atHome**.
+  ⚠ Its description does say "**inclusive programming with adults with a developmental
+  disability**" — i.e. the two programmes share activities — but the **eligibility line is the
+  filter, and it is dementia/older adults.** Same campus, same address, different phone,
+  different funder route, different population.
+
+### Other bodies surfaced on node 10883 (Community Support Services, region=London) worth routing to other modalities
+Not written up here because they are not MCCSS adult-DS bodies, but they are real, in-area and
+disability-relevant, and no other finder may reach them:
+- **Cheshire Independent Living Services — 1111 Elias St, Unit 2, London, ON N5W 5L1,
+  519-439-4246 ext 310.** 🔑 **This RESOLVES an open question in our own data.** A Hamilton note
+  in `local_resources.csv` records that "Cheshire Independent Living Services" is **NOT** an
+  alias of Thrive Group and that the claim was unevidenced. **That rejection was correct — and
+  the reason is that Cheshire is a LONDON organisation.** Both sides quoted: our note says the
+  alias "is NOT evidenced — the org's own WordPress search API returns an empty array for it";
+  the Healthline shows a live London body of that exact name at an Elias St address.
+  **Action: keep the Hamilton rejection, and author Cheshire as a London body.**
+- **Alzheimer Society Southwest Partners – Middlesex Office** (435 Windermere Rd, 519-680-2404)
+  — likely 65+, check.
+- **BGC London** (184 Horton St E, 519-434-9114) · **Canadian Hearing Services – London Region**
+  (301 Oxford St W Unit 4, 1-866-518-0000) · **London InterCommunity Health Centre** (659 Dundas
+  St, 519-660-0874) · **Meals on Wheels London** (356 Queens Ave, 519-660-1430).
+- **McCormick Care Group / McCormick Dementia Services** and **Dearness Home** — **seniors/
+  dementia, OUT OF SCOPE per the brief**, noted so nobody re-sweeps them.
+
+### ⭐ CANDIDATE 30 — **New Frontiers Support Services — London Middlesex**
+- **What it is:** "**Residential supports including group living and semi-independent living
+  options** \* recreational activities \* level and duration of support varies according to
+  personal needs." Own site: "**Founded in 1990**, we promote, encourage and support persons
+  with disabilities by offering programs and services such as **residential support, employment
+  training, recreational programs, training in daily living skills, life management, educational
+  and social integration programs, counselling and support in individual development**…"
+- **Catchment (source's words):** **"Area Served: London."** ⚠ Despite the corporate name
+  "London Middlesex", the index record scopes the SERVICE to London.
+- **Disability hook (quoted):** "**Eligibility / Target Population: Adults with a developmental
+  disability.**"
+- **How to apply:** "**Call Developmental Services Ontario South West Region at
+  1-855-437-6797.**"
+- **Contact:** **557 Southdale Rd E, Suite 100, London, ON N6E 1A2** · **519-439-8000** ·
+  charitable BN **135633147RR0001**.
+- **URLs:** `https://www.nfss.ca/` **LOADED-OK** (200, 27,516 b — thin brochure site: Home /
+  Who We Are / Guiding Principles / Contact Us, **no services page**) ·
+  `https://www.southwesthealthline.ca/displayService.aspx?id=13885` **LOADED-OK** (200, 15,735 b,
+  "last completely updated on **February 19, 2026**"). ⚠ `newfrontiers.on.ca`,
+  `newfrontiers.ca`, `newfrontierssupportservices.ca` **all fail to resolve** — the domain is
+  **nfss.ca**.
+- **⚠ A NAME COLLISION A VERIFIER MUST CHECK, both sides quoted:** the NFSS record names
+  "**Michelle Palmer - Executive Director**" and the search index surfaces
+  **michelle.palmer@nfss.ca**; **Community Living London's own contact page** also names
+  "**Michelle Palmer, Executive Director, michelle.palmer@cll.on.ca**". Two agencies, one
+  Executive Director name, two different email domains. This is either (a) a genuine shared
+  executive / shared-services arrangement — plausible, since CLL's own finance contact is
+  `Raid.Nazzali@myCTS.ca`, a third-party back office — or (b) a stale index record. **Do not
+  print an ED name for either agency until this is settled.**
+- **Confidence:** **HIGH** on existence/eligibility/route; **MEDIUM** on leadership and on
+  whether it serves the county.
+- **Already carried?** No.
+
+---
+## OPEN ITEMS — named gaps, not unfinished work
+1. **Crest Support Services' own catchment sentence.** I quoted its four service communities
+   (Ilderton, Ailsa Craig, Granton, Lucan) but it never states a catchment boundary. Phone
+   519-227-6766.
+2. **The first-party St. Joseph's / Parkwood Dual Diagnosis page.** I have the Healthline record
+   (updated 2026-08-20) but never loaded `sjhc.london.on.ca`. One fetch closes it.
+3. **CPRI's own site** (`cpri.ca`) — same: index-only.
+4. **RSA's London satellite office address.** The Healthline record says a London satellite
+   exists; neither source gives its address.
+5. **What sits behind 519-673-6617** ("London Middlesex Community Support Services Network" /
+   Dale's London-Middlesex self-referral line). Record `displayService.aspx?id=192067` exists
+   and I did not open it.
+6. **Craigwiel Gardens (Ailsa Craig) eligibility** — may be seniors/dementia-only, i.e. out of
+   scope. Record `id=11810` / `11811` not opened.
+7. **VON Middlesex-Dorchester Adult Day Program** record (`id=10847`) not opened — fees, ages
+   and area-served unread.
+8. **Middlesex Community Living's real email.** Its own page renders the obfuscation placeholder;
+   a 211 record gives `mclgeneral@middlesexcl.on.ca` (second-party).
+9. **Quad County's real email** — same placeholder problem, no second source found.
+10. **Quad County's catchment.** Genuinely unpublished. Also: the other four members of
+    "**Southwest Collaborative Communities**" are unidentified — that five-agency list is a
+    small register worth enumerating.
+11. **Merrymount Family Support and Crisis Centre's disability hook** — indexed under children's
+    respite, name is generic. Read eligibility before shipping.
+12. **Bluewater Respite** — a wholly new body; nothing but an index line and a phone.
+13. **The Michelle Palmer double-ED question** (above).
+14. **Whether VON's four named communities (Elgin/London/Strathroy/Thames Centre) are a service
+    boundary or an office list.** The Strathroy office record naming **Adelaide-Metcalfe**
+    suggests the latter, but it is not settled.
+15. **Register agencies I did not open a site for at all:** Goodwill Industries Ontario Great
+    Lakes (London), Leads Employment Services London, St. Leonard's Community Services, CNIB
+    Ontario Division, Forward House of London. All four of the first are **employment/vocational**
+    and belong to the employment modality; **Goodwill and CNIB are already carried under other
+    areas** (`prog_goodwill_pathways` Hamilton; 79 CNIB mentions in `programs.csv`) and are
+    **extension candidates, not new orgs**.
+
+---
+## HUNT RECORD
+
+### Tool-call count and shape
+**≈68 tool calls** over one continuous run on 2026-08-21. Roughly: 3 file reads, 12 file
+writes/appends to the deliverable, ~45 `curl`/Bash fetch batches (each batch containing 1–6
+URLs, so **~110 distinct URL fetches**), 5 repo `grep`/python passes, **4 WebSearch calls**.
+**No sub-agents spawned** (forbidden by my task, and I did not).
+
+### WebSearch budget
+**I used 4 of my ~35 allowance.** Every one carried "Ontario". They were:
+1. `"Middlesex Community Living" Strathroy Ontario developmental services website` — returned
+   the domain `middlesexcl.on.ca` plus 211/familyinfo records. **Decisive** — my six domain
+   guesses had all failed.
+2. `"Participation House Support Services" "London" Ontario developmental disabilities website`
+   — returned `phsscommunity.com`, `humanacs.org`, `fdalondon.ca` and the southwesthealthline
+   taxonomy node `id=10295`, which is what opened the whole Healthline enumeration route.
+3. `"Salvation Army" "London Village" Ontario respite developmental disabilities program` —
+   returned `salvationarmyvillage.ca` and `informationlondon.ca/Services/Display/14414`.
+4. `"New Frontiers Support Services" London Middlesex Ontario developmental services` —
+   returned `nfss.ca` and healthline record 13885.
+
+**I did not run out of search.**
+
+### Every source I ran, including the empty ones
+**Registers enumerated in full (never grepped for the area name):**
+- `https://www.respiteservices.com/index.html` — 200, 5,357 b, LOADED-OK. **16 host communities
+  enumerated.** London/Middlesex absent.
+- `https://www.dsontario.ca/funded-services` — 200, 18,336 b, LOADED-OK, revised 2026-03-23.
+  **All 10 DSO regions and ~250 agency names enumerated.** The London–Middlesex sub-list has 19.
+- `https://www.community-networks.ca/network-regions/` — 200, 51,042 b, LOADED-OK. **All 8 CNSC
+  accountability agencies enumerated.**
+- South West Healthline taxonomy: `listCategories.aspx?id=10014` (People with Disabilities, 22
+  child nodes) and `id=402553` (Respite Care, 10 child nodes) — **both enumerated**; then nodes
+  **10295, 10276, 10929, 10273, 10882, 10883, 10296, 10347** each fetched with
+  **`&region=London`** and read in full, plus the unscoped (area-served) variant of 10295 for
+  comparison.
+- Sitemaps enumerated: `von.ca/sitemap.xml` · `cscn.ca/sitemap.xml` + `pages-sitemap.xml` ·
+  `middlesexcl.on.ca/wp-sitemap-posts-page-1.xml` · `crestsupportservices.com/pages-sitemap.xml` ·
+  `quadcounty.ca/page-sitemap.xml` · `alicesaddy.com/sitemap.xml` · `cll.on.ca/sitemap.xml` ·
+  `huttonhouse.com/sitemap.xml` · `larchelondon.ca/page-sitemap.xml` · `forwardhouse.ca/page-
+  sitemap.xml` · `humanacs.org/sitemap.xml` · `fstv.ca/page-sitemap.xml` ·
+  `regionalsupport.on.ca/wp-sitemap.xml`.
+- **WordPress REST used instead of site search (cost 0 WebSearch):**
+  `regionalsupport.on.ca/wp-json/wp/v2/pages?per_page=100&_fields=slug,modified,content` — 200,
+  223,441 b, **37 pages with `modified` dates**, which is how I dated RSA's content precisely.
+- **Wayback CDX:** `web.archive.org/cdx/search/cdx?url=respiteservices.com*&filter=original:.*(middlesex|elgin|southwest).*`
+  — 48 URLs, 2008-09-11 → **2024-07-19**. This is what **refuted my own first absence claim**
+  before it left the file.
+
+**Wayback pages read (all LOADED-OK):** `LondonMiddlesex/index.aspx` ArticleIDs **1142** (welcome),
+**1147** (site map), **1399** (About Us — Access Facilitators), **1402** (Respite Options, capture
+2024-04-20), **1403** (Community Respite Partners), **1407** (Contact Us → **VON**), **1411**
+(SSAH → **VON**), **1414&agencyId=100263** (VON partner record), **2688** (respitecourse.ca).
+
+**Empty / failed / blocked, recorded per the brief:**
+| URL | Result | What I did |
+|---|---|---|
+| `https://www.communitylivinglondon.ca/` | **200 with a 114-byte body** — parked stub | used `cll.on.ca` |
+| `https://middlesexcl.on.ca/purchase-services-and-programs/` | **200, 5,290 b, chrome only** | content is on `/support-services/` |
+| `https://crestsupportservices.ca/` | **HTTP 525** (Cloudflare TLS handshake failure) | live site is `crestsupportservices.com` |
+| `http://regionalsupport.on.ca/eng/` | **curl 28, timeout** | — |
+| `https://regionalsupport.on.ca/eng/` | **404 with a 111,832-byte body** (a full themed 404) | root `https://www.regionalsupport.on.ca/` is 200 |
+| `https://www.salvationarmy.ca/londonvillage/` | **404, 29,958 b** | `salvationarmyvillage.ca` |
+| `https://www.von.ca/en/site/middlesex-elgin` | 301 → `von.ca/en/locations/middlesex-elgin`, 200 | old path still works |
+| `https://von.ca/en/locations/607/services` | **HTTP 400** (the numeric-id path in VON's own HTML) | services reached via `/en/service-categories/…` |
+| `https://www.dsontario.ca/sitemap.xml` | **404 carrying a 5,947-byte HTML page** | enumerated from page links |
+| `https://www.cscn.ca/member-profiles_p_first-chunk-sitemap.xml` | 200 but **zero `<loc>` entries** | — |
+| `community-networks.ca` `wp-sitemap-posts-page-1.xml` and `-contact-1.xml` | **200s returning IDENTICAL lists** — a misconfigured sitemap | used homepage nav |
+| `https://www.networksofspecializedcare.com/` | curl 000, no DNS | — |
+| Non-resolving domain guesses (curl 000): `middlesexcl.ca`, `middlesexcommunityliving.ca`, `mclonline.ca`, `larchelondon.org`, `larchelondon.com`, `newfrontiers.on.ca`, `newfrontiers.ca`, `newfrontierssupportservices.ca`, `phssla.com`, `phsupportservices.ca`, `participationhouselondon.ca`, `humanacommunityservices.ca`, `humanacs.ca`, `humana.on.ca`, `familyservicethamesvalley.com`, `familyservicethamesvalley.ca`, `fsthamesvalley.com`, `goodwill.on.ca`, `londonvillage.ca`, `salvationarmylondonvillage.ca`, `londonvillage.salvationarmy.ca`, `salvationarmylondon.ca`, `rsaonline.ca`, `rsa.on.ca`, `regionalsupportassociates.ca`, `southwestnetwork.ca` | all **curl 000** | resolved 4 of them by WebSearch, the rest are simply not domains |
+| `https://www.salvationarmyvillage.ca/services` | **200, 29,421 b but JS-rendered** — curl returns nav + footer only | used `informationlondon.ca/Services/Display/14414/` |
+| `https://larchelondon.ca/our-homes-and-programs/` | 200 but **renders L'Arche CAPE BRETON's content** — a live cross-community bug | did not use it |
+
+### New blocked/empty-200 variants for the shared trap list
+Phase A recorded a fifth variant (a middlesex.ca 200 carrying "Page not found"). **This pass adds
+three more:**
+6. **A 200 with a 114-byte body** — a parked domain that looks like a redirect target
+   (`communitylivinglondon.ca`).
+7. **A 404 carrying a 111,832-byte fully-themed page** — larger than most real pages, so a
+   size-based sanity check reads it as success (`regionalsupport.on.ca/eng/`).
+8. **HTTP 525 (Cloudflare "SSL handshake failed")** on `crestsupportservices.ca` — distinct from
+   both a 403 bot-block and a dead domain, and the org is very much alive on another TLD.
+Plus a content trap: **the email-obfuscation placeholder `[email protected]`** rendered as
+literal text by two agency sites (Middlesex Community Living, Quad County). It is the same class
+as Phase A's middlesex.ca ROT13 finding — **a text scrape silently records a fake address.**
+
+### Verified absences — grain, method, source
+1. **No London/Middlesex host agency on the respiteservices.com closure notice.**
+   Grain: the province-wide host network at the community grain the notice uses.
+   Method: full enumeration of all 16 rows. Source: `respiteservices.com/index.html`, 2026-08-21.
+   ⚠ **Correctly scoped**: this is NOT "London/Middlesex was never on the registry" — Wayback
+   proves a LondonMiddlesex sub-site ran to 2024-07-19. The absence is in the SUCCESSOR list.
+2. **VON does not offer In-home Adult Respite in Middlesex-Elgin.**
+   Grain: VON's per-programme service-location list at VON's own branch grain.
+   Method: read the full 8-branch list on `von.ca/en/von-care/home-adult-respite`.
+   Source: that page, 200, 13,145 b, 2026-08-21. Strengthened by the fact that Middlesex-Elgin
+   IS present on five sibling programmes' lists.
+3. **No named DD crisis-response agency (Griffin/LCSN or Peel-Crisis-Capacity analogue) for
+   London–Middlesex.**
+   Grain: DSO's published ministry-funded partner list, at the DSO-region/county grain.
+   Method: full 10-region enumeration of `dsontario.ca/funded-services`.
+   Source: that page, revised 2026-03-23. Contrast leg: Peel's list DOES name "Peel Crisis
+   Capacity Network" and a CAMH Dual Diagnosis Program.
+   ⚠ **Stated the second way:** a family is not without help — CSCN's urgent line
+   (1-877-480-2726), REACH OUT (519-433-2023), RSA's ECR and ESS, and St. Joseph's Dual
+   Diagnosis Program all exist. **"No programme keyed to X" ≠ "no help available."**
+4. **"Community Living Strathroy-Caradoc" / "Community Living Middlesex" / "Community Living
+   North Middlesex" / "Community Living Central Middlesex" do not exist.**
+   Grain: the DSO ministry-funded agency register for London–Middlesex, plus the Healthline
+   "Community Living Services" node scoped to London and Middlesex (10 records, read in full).
+   Method: two independent full enumerations. Sources: `dsontario.ca/funded-services`
+   (2026-03-23) and `southwesthealthline.ca/listServices.aspx?id=10882&region=London` (© 2026).
+   The county body is **Middlesex Community Living**.
+
+### Things I did NOT do, so nobody assumes otherwise
+- I did not phone anyone.
+- I did not use a browser; everything is `curl --compressed` with a browser User-Agent, plus
+  Wayback and WordPress REST. Two sites (salvationarmyvillage.ca services, and CNSC's contact
+  filter) are JS-rendered and I worked round them via indexes rather than rendering them.
+- I did not open `sjhc.london.on.ca`, `cpri.ca`, `daleservices.on.ca`, `informationlondon.ca`'s
+  full taxonomy, or five of the register's employment agencies.
+- **I did not run out of search.**

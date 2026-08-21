@@ -131,3 +131,208 @@ Own site = `https://kagitamikam.com` (`kagitamikam.ca` 301s to it). WordPress.
   *"Welcome to gignul.ca — This Web page is parked by SiberName.com Web Hosting."*
   **The domain has been a registrar park page for at least nine years.**
 - → the own-site leg is IMPOSSIBLE at that domain; continued at third-party depth (below).
+
+### 3.5 Gignul, continued — the real own site, found without a domain guess
+- `WebSearch` #1: `"Gignul" Non-Profit Housing Corporation Ottawa Ontario website` → surfaced
+  **`gignulhousing.org`**, which the register did not have.
+- `http://www.gignulhousing.org/` — **LOADED-OK** (6,706 b). An old IIS **iframe frameset**; the
+  body carries only the mission statement, and **`grep 'href='` on the root returns nothing** — the
+  nav lives in the iframe. `sitemap.xml` and `wp-json` both return the IIS 404 page (not WordPress).
+- `http://www.gignulhousing.org/menu.html` — **LOADED-OK** (24,311 b) → the **complete 21-item site
+  enumeration**: index · info · board · staff · maintenance · jobs · news · links · contactus ·
+  madewan-place · mad-dev · gallery-Gignul · gallery-madawan-lodge · gallery-madawan-place ·
+  Gignul_Newsletters · Madewan_Newsletters · and 5 PDFs (Tenant Handbook, Gignul + Madawan housing
+  applications, 2 consent forms).
+- Read `info.html`, `madewan-place.html`, `mad-dev.html`, `contactus.html`, `news.html` — all
+  **LOADED-OK**. Pulled all three PDFs. `Gignul_Tenant_Handbook.pdf` extracted cleanly (25 pp,
+  40,066 chars) → **0 hits** for disab / accessib / modif / wheelchair / mobility / barrier / adapt
+  / ODSP / medical.
+- **BLOCK, unresolved:** `Gignul_Housing_Application_Updated.pdf` (4 pp) and
+  `Madawan_Housing_Application.pdf` (3 pp) are **scanned images** — pypdf extracts 3 and 2 characters
+  respectively. `r.jina.ai` (which OCRs PDFs) returned **HTTP 429 "Per IP rate limit exceeded"**.
+  Not retried further because the same shared IP was needed for the ottawa.ca leg. **Named residual.**
+- Third-party currency leg: `https://www.champlainhealthline.ca/displayservice.aspx?id=212154` —
+  **LOADED-OK**, *"This information was last completely updated on **July 20, 2026**"*. Adds ED
+  **Marc Maracle**, Tenant Relations Officers **Dolores Peltier-Corkey** (ext 224) and **Tony
+  Cruickshank** (ext 229), staff emails on a `gignul.org` domain (which **times out**), and
+  *"Accessibility: **Not Wheelchair Accessible**"* for the office itself.
+- Madawan Place (1043 Cummings Ave, 28 units) read in full — eligibility is Indigenous
+  self-declaration + MMAH income limits, **no disability provision**; funded by **FIMUR via Ontario
+  Aboriginal Housing Services (OAHS)**; City of Ottawa rent-supplements 9 of the 28 units.
+
+### 3.6 INPHC — own-site leg impossible
+- `inphc.ca`, `inuithousing.ca` NXDOMAIN. `WebSearch` #2 (`"Inuit Non-Profit Housing Corporation"
+  Ottawa Ontario housing`) surfaced only 211/healthline/opengovca/Facebook records — **no own domain**.
+- `https://www.champlainhealthline.ca/displayService.aspx?id=212303` — **LOADED-OK**, *"last
+  completely updated on **April 15, 2026**"*. Note the record carries **no Website field at all**
+  (Gignul's does) — corroborating that INPHC has no site. Full quotes in the findings file.
+
+---
+
+## GAP 4 — FASD and rare disease
+
+### 4.1 Route in (no search spent)
+Domain probes: `fasdontario.ca` 200 · `raredisorders.ca` 200 · `cheo.on.ca` 200 · `fasdone.ca` NXDOMAIN.
+
+### 4.2 FASD ONE — `wp-json` page enumeration beat the site's own navigation
+- `https://fasdontario.ca/wp-json/wp/v2/pages?per_page=100&_fields=link,title,modified` — **LOADED-OK**,
+  full page list with `modified` dates. Picked the three freshest relevant pages off it rather than
+  crawling: **Assessment Services** (2026-01-12), **Support Groups** (2025-11-17), **FASD Committees**
+  (2025-11-17). All three **LOADED-OK**.
+- Assessment Services is organised **by region**; the *Eastern Ontario* block is CHEO and quotes the
+  full FASD Assessment Clinic eligibility. Support Groups gave **FASD Group of Ottawa** and
+  **Wabano FASD Support Group**. Committees gave the **Ottawa FASD Coalition** chair + email.
+
+### 4.3 CHEO — first-party verification
+- `https://www.cheo.on.ca/` LOADED-OK. eSolutions/iCreate CMS: `sitemap.xml` **404s**, `wp-json`
+  returns an HTML error page — neither route works. **The A-Z clinic directory rendered inside every
+  page's nav is the enumeration** — I read it off the served HTML.
+- `.../access-team.aspx` **LOADED-OK** → its own links revealed **two** FASD pages:
+  `/fasd-worker-program.aspx` and `/fetal-alcohol-spectrum-disorder.aspx`, both **LOADED-OK**.
+  (Neither was reachable from the FASD ONE page, which links only the Access Team.)
+- `.../genetics-clinic.aspx` **404** (the nav labels it "Genetics Clinic" but the slug differs);
+  `.../metabolics-clinic.aspx` **LOADED-OK** and is where the rare-disease/IMD surface lives.
+- **Declared as NOT swept:** the CHEO A-Z carries many further in-scope-shaped entries this pass did
+  not open — Neurodevelopmental Disorders Diagnostic Clinic, Complex Care Program, Coordinated
+  Service Planning, Extensive Needs Service, Down Syndrome Clinic, Rett syndrome, Clinic for
+  Augmentative Communication, Development and Rehabilitation, Children's Treatment Centre,
+  School Support Program, Autism Services (Foundational Family Services / caregiver support),
+  Family-Managed Home Care, Nunavut Program, Neonatal Follow-up Clinic. **Handed to the parent.**
+
+### 4.4 ABLE2 — the delivery agent
+- `https://able2.org/wp-json/wp/v2/search?search=fetal` **LOADED-OK** → the FARP page + 2026 event
+  records. `wp-json/wp/v2/pages?per_page=100` **LOADED-OK** → FARP `modified` **2026-01-08**.
+- `https://www.able2.org/programs/fetal-alcohol-resource-program/` **LOADED-OK** (30,941 b), read in
+  full. Corroborates CHEO line-for-line.
+
+### 4.5 The sister index, and how the funded-directory enumeration was actually obtained
+- `WebSearch` #3 surfaced **`fasdinfotsaf.ca`** (the Ontario government's FASD site, ex-Health Nexus).
+- `https://www.fasdinfotsaf.ca/services-directory/` **404** (guessed path). Recovered the real path
+  from the footer nav: `/service-provider/` — **LOADED-OK**, but the directory is a **JetEngine JS
+  widget** showing *"Showing 1 - 10 of 95 Results"*. **A capped view, not an enumeration.**
+- Got round it without a browser: `wp-json/wp/v2/types` **LOADED-OK** → custom post type
+  **`service-provider`** → `wp-json/wp/v2/service-provider?per_page=100` **LOADED-OK, all 95
+  records in one call**. Titles listed in full and scanned for Ottawa. (`meta` comes back empty —
+  JetEngine fields are not REST-exposed — so I have titles, not addresses. The absence is asserted
+  on titles, which name their region in this dataset's convention.)
+- `WebSearch` #4 (`"Ottawa Young Parents Outreach" Ontario FASD Cathryn Fortier`) placed Ottawa Young
+  Parents at **St. Mary's Home**. `stmaryshome.com/wp-json/wp/v2/pages?per_page=100` **LOADED-OK**
+  (27 pages, complete) and `wp-json/.../search?search=FASD` → **`[]`**. So the Coalition is
+  unpublished on its host org's site.
+
+### 4.6 CORD
+- `https://www.raredisorders.ca/` **LOADED-OK**; `sitemap.xml` **404**; no `wp-json` (static site).
+  Enumerated the whole site from the nav (34 URLs). `/contact` **LOADED-OK** — carries the
+  disqualifying first-party sentence quoted in the findings file.
+- `/membership/affiliate-member-list` **LOADED-OK (200) but the list is JS-only** — the served HTML
+  is 31,584 b of which only 1,148 b is text, all nav chrome. **Recorded as JS-only; not settled.**
+  **→ parent's browser: `https://www.raredisorders.ca/membership/affiliate-member-list`** is the one
+  page that could still yield an Ottawa-based rare-disease family organisation.
+
+---
+
+## GAP 5 — EarlyON
+
+### 5.1 ottawa.ca is BLOCKED for this client — three variants tried, all failed
+- Default `curl --compressed`: **HTTP 200 carrying an Incapsula interstitial** — *"Request
+  unsuccessful. Incapsula incident ID: 1023000052426899056-…"*, 1,055 b. **A textbook blocked-200:
+  the status says success and the body is a block.**
+- `curl` with a **full browser header set** (Chrome 126 UA + Accept + Accept-Language +
+  Sec-Fetch-* + sec-ch-ua trio + Upgrade-Insecure-Requests): **same Incapsula 200**, 1,059 b.
+- `https://r.jina.ai/https://ottawa.ca/...`: 200 but **empty markdown** with *"This page contains
+  iframe that are currently hidden"*.
+- **ottawa.ca blocks datacentre egress on this path.** Not recorded as dead. **The City's own EarlyON
+  operator/location list is therefore UNVERIFIED first-party and is handed to the parent's browser:**
+  `https://ottawa.ca/en/family-and-social-services/children-and-families/earlyon-child-and-family-centres`
+
+### 5.2 How the 24-operator enumeration was obtained instead
+1. `data.ontario.ca` CKAN `package_search?q=EarlyON` and `q=child care centres` — **LOADED-OK, both
+   empty of an EarlyON location dataset** (65 child-care packages, none is EarlyON sites). Recorded
+   as a checked-and-empty route.
+2. ArcGIS Online search: `q=owner:Ottawa AND earlyon` → **0**. `q=earlyon ottawa` → **6**, of which
+   two matter: the City's own `Early_ON_Neighbourhoods` (service-planning **boundaries**, not sites)
+   and **`EarlyON_Update`** (`services5.arcgis.com/J9ly9mqFE8PFT61a/.../EarlyON_Update/FeatureServer`).
+3. `FeatureServer/0/query?where=1=1&outFields=*&resultRecordCount=500` — **LOADED-OK, 104 features**,
+   fields `Name, Category, Type, Status, Address`. Grouped → **24 distinct operators**.
+   Category: Mainstream 88 / Francophone 11 / Indigenous 5. Status: No Change 78 / **Old Location 14**
+   / New Location 12.
+- **⚠ CURRENCY CAVEAT, stated plainly:** this layer is owned by `jdimayug_uottawa`, i.e. **a uOttawa
+  account, not the City**, and carries no publication date. It is **STRONG for the operator set**
+  (operator names are stable) and **WEAK for site-level currency** — and the CRCOC finding
+  (two EarlyON centres closed; City EOI May 2026) independently proves site-level staleness. I used
+  it only to derive the provider set, then did the own-site leg per provider. Per the brief, a
+  registry settles existence, not currency.
+
+### 5.3 Per-operator technique and what blocked
+- Primary tool: **`wp-json/wp/v2/search?search=<term>&per_page=30`** per host, for six terms —
+  `CHEO`, `First Words`, `infant development`, `special needs`, `resource consultant`,
+  `développement`. Costs **zero** WebSearch budget and searches posts + pages + custom types at once.
+  Worked on: cscvanier.com, mothercraft.com, afchildrensservices.ca, seochc.on.ca, crcoc.ca,
+  lacoccinelle.ca, wocrc.ca, carlingtonchc.com, ocsb.ca, able2.org, wabano.com, stmaryshome.com.
+- **Failed with a WAF that rewrites `wp-json` to the full page HTML** (a variant of the brief's
+  blocked-200): pqchc.com, centretownchc.org, ruralfamilyconnections.ca, ocdsb.ca, parentresource.ca.
+  Fallback `?s=<term>` also fails on the Wix hosts (search is client-side).
+- **Wix page-map extraction** (the trick that cracked the OAC members page) recovered site trees for
+  pqchc.com (73 pages) and centretownchc.org (63) where search would not run; cityviewcentre.ca
+  returned **0 page-map entries** (different Wix build) so it was walked by hand.
+- Blocks NOT got round, all named in the findings table: `nrocrc.org` **403 to both curl variants**;
+  `swchc.on.ca` **TLS cert name mismatch**; `grandirensemble.ca` **redirect loop (>50)**;
+  `globalchildcare.org` **114-byte stub**; Centrepointe Child Care **no resolving domain**;
+  `centretownchc.org` **JS-only**.
+
+### 5.4 Empty results, recorded as the brief requires
+La Coccinelle (0 hits on all six terms) · Carlington CHC (0 on CHEO/First Words/infant development) ·
+City View Centre (generic "inclusive" only) · OCSB (school news only) · Andrew Fleck (no CHEO stream,
+though it runs CISS and hosts First Words) · Rural Family Connections (no CHEO stream; OPH nurse +
+First Words referral only) · Parent Preschool Resource Centre (development-literate generalist, no
+specialised stream) · Mothercraft (**the register's O283 Mothercraft leg is NOT corroborated on
+Mothercraft's own site** — its only CHEO mention is a 2021 news post about injury data).
+
+---
+
+## Verified absences asserted in this run (grain · method · date) — consolidated
+1. Kagita Mikam — disability program/stream/accommodation on its own published surface · full page
+   walk + complete `wp-json` page (15) and media enumeration + pypdf on both policy PDFs · 2026-08-21.
+2. Tewegan Housing — disability stream/unit type/eligibility on its own site · live probe ×3 clients
+   (all 500) + complete Wayback read of the last healthy capture of every content page · 2026-08-21.
+3. Gignul — disability unit type/fund/eligibility on its published surface · full 21-item own-site
+   enumeration + 25-page handbook text-extraction (0 keyword hits) + a 2026-07-20-dated healthline
+   record · 2026-08-21 · **residual: two scanned-image application PDFs unread (jina OCR 429)**.
+4. INPHC — same grain · no own site exists (2 NXDOMAIN + a healthline record with no Website field);
+   settled on the 2026-04-15-dated healthline record · 2026-08-21.
+5. OAC membership — no member beyond the register's O260–O273 · two independent extractions from
+   `/our-members` (logo alts + the embedded 264-entry Wix page map) cross-read against
+   `/indigenous-orgs-businesses` · 2026-08-21.
+6. Ottawa FASD caregiver support group in the **provincial funded directory** — complete 95-record
+   `wp-json` custom-post-type enumeration of `fasdinfotsaf.ca` · 2026-08-21 · **explicitly qualified
+   by the sister index (FASD ONE lists two Ottawa groups), so this is NOT "no group exists."**
+7. CORD as a local family-service body — its own contact page says it provides no clinical services
+   and cannot make referrals; whole 34-URL static site enumerated from the nav · 2026-08-21 ·
+   **residual: the affiliate-member list is JS-only.**
+
+## Repo negative-claim timestamps (the brief's one-line guard)
+```
+git log --oneline -1 -- notes/w1_pool/ottawa/ottawa_pool.csv
+git log --oneline -1 -- data/local_resources.csv
+git log --oneline -1 -- data/programs.csv
+```
+(run below; the register was read at 396 rows, ids O001–O396, on 2026-08-21)
+
+## Sub-agents
+**None spawned** — my task forbade it.
+
+## Budget and honesty lines
+- **WebSearch calls used: 4 of my 35 cap** (Gignul domain · INPHC domain · Ottawa FASD
+  Coalition/Group · Ottawa Young Parents). Every other lead came from direct URL probing,
+  `sitemap.xml`, `wp-json` (pages / media / search / **types → custom post type**), Wayback CDX,
+  ArcGIS REST, CKAN, and Wix page-map extraction. Every English search carried "Ontario".
+- **Approximate tool calls: ~60.** Run length: one continuous session.
+- **"I ran out of search": NO.** I finished with 31 of 35 WebSearch calls unspent. The sweep was
+  **not** truncated by budget. It was limited in six named places by **client-side blocks**
+  (ottawa.ca Incapsula · nrocrc.org 403 · swchc.on.ca TLS · grandirensemble.ca redirect loop ·
+  globalchildcare.org stub · Centrepointe no domain), in two by **JS-only rendering**
+  (centretownchc.org; CORD's affiliate list), and in one by an **OCR rate limit** (Gignul's scanned
+  application forms). All nine are named with URLs for the parent's browser.
+29a97a9 Ottawa candidate register: 396 rows frozen from 554 extracted records
+268670f W1: three Simcoe municipalities had no home-care door at all — closed
+4e8bb65 York accessible parking: grain closed across all nine municipalities, roll-up shipped
