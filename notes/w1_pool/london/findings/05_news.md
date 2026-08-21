@@ -449,3 +449,107 @@ not expected before 2027."*
 average income for a single household on the waitlist is **$1091.27 per year**, 30% of this amount
 provides for **$327.38/month** to go towards rent."* $327.38 is 30% of $1,091.27 **per month**, so
 "per year" is a typo for per month. Quote the $327.38/month figure, not the annual one.
+
+---
+
+## ⭐⭐ THE BEST NEW CANDIDATE IN THIS MODALITY — Middlesex EarlyON's disability stream, found only in a LIBRARY BOARD agenda
+
+Nobody looks for autism services in a library board package. That is where they are.
+
+### Middlesex EarlyON — Autism Connections · Check & Connect · Little Sensory Seekers · M.I.friends
+
+- **What it is:** the County of Middlesex's EarlyON Child and Family Centre programme, **operated by
+  the Middlesex County Library**, which runs a named disability stream: an autism drop-in, quarterly
+  developmental-screening clinics with direct referral into TVCC, a sensory room, an
+  emotional-regulation lending resource, and standing in-person clinics staffed by **TVCC
+  occupational therapists, physiotherapists and Autism & Behavioural Services consultants** and by
+  **tykeTALK speech-language pathologists**.
+- **Who runs it:** **Middlesex County Library** (an upper-tier County service — the County's own
+  "Who Does What?" page lists Library as a County responsibility), funded by the **County of
+  Middlesex**, delivering under the **County of Middlesex Child Care and Early Years Service System
+  Plan (CCEYSSP)**. Municipal / upper-tier.
+- **Which municipalities — named, and this is the rural-reach point:** **Strathroy** (Strathroy-Caradoc)
+  · **Glencoe** (Southwest Middlesex) · **Parkhill** (North Middlesex) · **Lucan** (Lucan Biddulph) ·
+  **Ilderton** and **Komoka** (Middlesex Centre) · **Dorchester** and **River Heights** (Thames
+  Centre). ⚠ **Not London** — this is the County's own programme for the eight, and the two
+  municipalities with no named site are **Adelaide-Metcalfe and Newbury**.
+- **Catchment:** "families across the region" — the County of Middlesex.
+- **Disability hook — four separate ones, all quoted:**
+  > "**Autism Connections is an EarlyON drop-in program specifically designed for children under six
+  > years of age with autism and their caregivers.** In this inclusive setting, children will have
+  > the opportunity to engage in structured play, fostering social interaction and communication…
+  > The program **will be co-facilitated with a Family and Community Consultant from TVCC's Autism &
+  > Behavioural Services**."
+  > "**Check & Connect clinics** … held quarterly to ensure timely developmental screenings … During
+  > the most recent Check & Connect clinics, **160 developmental screens were completed. Additionally,
+  > 12 referrals were made to various specialized services, including TVCC, Vanier, Tyke Talk, Family
+  > Provider, and the MI Friends program.**"
+  > "**M.I.friends Program:** … a self-directed resource to **support emotional self-regulation for
+  > children aged 3 and older**. It includes a comfort toy (Poppy), along with videos, activities,
+  > and parent resources to help children manage big feelings. **A total of 19 families have accessed
+  > the program this year.**"
+  > "Our **Little Sensory Seekers** program, featuring the **Sensory Light Room**… **We welcomed 160
+  > children and 143 caregivers into the space.**"
+  And the standing partner clinics, verbatim from the Q1 partner list:
+  > "Speech & Language Development with **TykeTALK** · Car Seat Safety with London Health Sciences ·
+  > **Occupational Therapy with TVCC** · **Physiotherapy with TVCC** · Oral Health with
+  > Middlesex-London Health Unit · **Autism & Behavioral Services with TVCC** · Infant Care with West
+  > Elgin Community Health Centre"
+  The published May 2026 calendar puts names and dates on it: *"A Family Community Consultant from
+  TVCC will be available during our regular Play & Learn sessions to answer your questions about
+  Autism & Behavioural Services, **including Foundational Family Services**"*; *"A tykeTALK Speech
+  Language Pathologist **from Western** along with an OT will be available…"* — with
+  **"tykeTALK and OT"** dated **May 4 at Lucan** and **May 5 at Komoka**, and **Check & Connect**
+  dated May 1, 11, 25, 26.
+- **Ages:** **Autism Connections: under 6.** M.I.friends: **3 and older**. Check & Connect / Play &
+  Learn / Baby Time: birth to school age. Ready Set Learn / Kinder Connect: pre-kindergarten.
+- **Cost:** free, drop-in (Ready Set Learn is registered — "43 families are registered… across four
+  locations: Strathroy, Ilderton, Komoka, and Dorchester").
+- **How to apply:** drop in at the named library/site. Programme descriptions at
+  `library.middlesex.ca/events`; locations at `library.middlesex.ca/locations` (both cited on the
+  County's own calendar page).
+- **URLs:** `https://pub-middlesexcounty.escribemeetings.com/FileStream.ashx?DocumentId=18227` —
+  **LOADED-OK**, 6,389,643 bytes, 46 pages: *"Agenda – FullPackage Library Board_May26_2026.pdf"*,
+  Middlesex County Library Board, **May 26, 2026**, containing the EarlyON Quarter 1 2026 report and
+  the **May 2026 Middlesex EarlyON Program Calendar**. Earlier editions at DocumentIds **17647**
+  (2026-03-24), **15249 / 15269 / 15021** (2025-05-27), **9774** (2023-09-26), **6314** (2022-09-27).
+- **Currency evidence — as strong as it gets.** A Q1-2026 report tabled 2026-05-26, naming programmes
+  running in April and scheduled for **June, August and October**, with a dated May 2026 calendar.
+- **Confidence: HIGH.**
+- **Modality + provenance:** eSCRIBE POST full-text search on `pub-middlesexcounty` for the rare
+  single tokens `tykeTALK` (4 hits, **all four on the Library Board**) and `autism` (5 hits, 3 on the
+  Library Board) → the May 2026 package → pypdf extraction.
+- **Already carried?** `grep -i` on `data/`: `Middlesex County Library` **0** · `Autism Connections`
+  **0** · `Check & Connect` **0** · `Sensory Seeker` **0** · `M.I. friends` / `MI Friends` **0** ·
+  `Vanier` **0** · `Four Counties Family Health` **0**. `EarlyON` appears 6× in each file but for
+  other areas. **The London-side mirror (City Family Centres) is already written up by the municipal
+  modality at `01_municipal.md:405`; this is the Middlesex-side programme and it is new.**
+
+**⚠ Why this is a find and not a nice-to-have.** Phase A established that four of the eight Middlesex
+municipalities are touched by no transit route at all. This is a service that **brings a TVCC
+occupational therapist, physiotherapist and autism consultant into Glencoe, Parkhill, Lucan,
+Ilderton, Komoka, Dorchester and Strathroy on a published schedule** — i.e. the rural family does
+not have to get to Base Line Road in London. It is the practical answer to "how does my child see
+TVCC if I can't drive to London?", and it exists on no page a caregiver would search.
+
+**Two named individuals a caregiver could be given:** **Katie Powell, Speech-Language Pathologist,
+tykeTALK** (led the January virtual session) and **Kevin Krista, Child & Family Therapist, Vanier**
+(March session on attachment and early emotional development). Also **Joanne Stier, Registered
+Dietitian, Four Counties Family Health Team** (infant nutrition).
+
+**Phrasing that survives its date:** *"As of the Library Board's Q1 2026 report (2026-05-26),
+Middlesex EarlyON runs an autism drop-in for under-sixes co-facilitated with TVCC, quarterly
+developmental-screening clinics that refer directly into TVCC and tykeTALK, and standing TVCC
+OT/PT/autism and tykeTALK clinics at its rural sites."*
+
+### Two smaller things in the same package, worth a verifier's minute
+- **County funding expanded EarlyON hours:** *"With the support of funding from the County of
+  Middlesex, EarlyON has successfully extended program hours to include **evenings and weekends**…
+  This funding enabled the hiring of a temporary part-time EarlyON Facilitator…"* — **Evening
+  Explorers** launched Jan–Mar 2026 in **Glencoe and Parkhill**, extended in April to **Lucan and
+  River Heights**; **Weekend Explorers** introduced in **Ilderton**; **Kinder Connect** monthly
+  evenings at **six** locations. *"a total of 24 evening or weekend programs have been offered
+  between January and March, resulting in 195 child visits."* ⚠ The staffing is described as
+  **temporary/casual**, so this is a dated refresh trigger, not a permanent structure.
+- **Ready Set Learn Lending Kits and the Social Emotional Learning for Families kit** — borrowable
+  from the County Library (26 and 32 families respectively in Q1 2026).
