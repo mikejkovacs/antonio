@@ -255,6 +255,82 @@ files. A `?page=` node that the sitemap cannot see but the register already cove
 useful: it says the sitemap gap has been partly compensated by other modalities.
 
 
+### UPGRADE of register **O060** — the accessible-taxi mandate, now READ. A bare LEAD becomes a fully-evidenced entitlement set.
+
+**What we carry (O060, verbatim):** *"Taxi, Limousine and Private Transportation Companies
+(wheelchair-accessible-taxi mandate) … kind: **lead** … disability_hook: **none stated — not read by
+finder**; described only as 'licensing regime, not a disability program on its face' … urls: **not
+stated** … route: **not stated** … confidence: **low** … rationale: **Not read this pass**."*
+
+**What the source says.** I read it. **`ottawa.ca/en/living-ottawa/laws-licences-and-permits/laws/laws-z/vehicle-hire-law-no-2016-272`
+— LOADED-OK via `r.jina.ai`, 21,201 words of by-law text** (the full consolidated
+Vehicle-for-Hire By-law 2016-272, as amended by 2018-162). It is not merely a licensing regime; it
+is a **set of enforceable, family-facing rights for a disabled passenger**, and the operational
+detail is exactly the layer this project keeps finding missing. Quoted:
+
+- **Priority dispatch and NO SURCHARGE — s.45.** *"No licensed accessible taxicab driver shall fail
+  to provide accessible taxicab service **on a priority basis** to any person with a disability who
+  requests such service, provided that: 1. the person … **is registered with Para Transpo or with a
+  community support agency** and provides proof of such registration; and, 2. **the fare for the
+  trip shall be the amount shown on the taxi meter.**"* — a **named eligibility credential** (the
+  Para Transpo registration the family may already hold) and a **fare guarantee**.
+- **What the driver must actually do — s.41.** *"bring the accessible taxicab as close as lawfully
+  possible to the **building's accessible entrance** … notify the person of the arrival including
+  **ringing a residence and waiting at least three (3) minutes** … support and carry items …
+  carefully fasten the passenger seat belt … **secure the person's mobility aids** … politely
+  inquire and address the person's needs … **request and wait for paramedic services** if the person
+  develops a need for medical attention during the trip if a friend or family member is not present."*
+- **Scent accommodation — s.42.** *"No licensed accessible taxicab driver shall **wear or use
+  artificial scents** in the accessible taxicab whether or not the accessible taxicab is in service."*
+- **Return trips — s.43.** Must *"pre-arrange or pre-book return trips … when so requested"*, and
+  **"failure … shall be deemed as a refusal to provide accessible taxicab service."**
+- **Wheelchair fit — s.46.** The vehicle must be *"configured at all times to transport a minimum of
+  one standard motorized wheelchair or scooter **without having to reconfigure vehicle equipment or
+  remove passenger seats**."*
+- **Service animals — s.47(7) and s.49(9).** No driver may *"refuse to provide taxicab service … to
+  … a person with a disability **when accompanied by a service animal**"*; the by-law's own passenger
+  charter lists the right to *"**Be accompanied by a service animal**"*. s.49 permits refusal only
+  where the animal *"is not a service animal"*.
+- **Minimum supply — s.72.** Brokers with fleets over 250 taxicabs must keep *"a minimum of **three
+  (3) on-demand accessible taxicabs** … in service at all times"* (two, for smaller fleets), and
+  **trips run under a service agreement do not count toward that minimum** — i.e. Para Transpo
+  contract work cannot be used to satisfy the on-demand floor.
+- **THE COMPLAINT ROUTE, which is the part a caregiver can act on — s.74 and s.75.** *"No licensed
+  taxicab broker shall fail to notify the **Chief License Inspector, within twenty-four (24) hours**,
+  of any incident where there is reasonable cause to believe that a licensed accessible taxicab
+  driver **has refused to provide accessible taxicab service**"*; and s.61 deems a plate holder to
+  have failed *"when one or more of the … drivers … fails to provide accessible taxicab service on
+  **more than one occasion within a six (6) month period**."*
+
+- **Disability hook:** the whole of Part I s.41–47 and s.61/72/74/75 is keyed to *"a person with a
+  disability"* and to the defined terms *"accessible taxicab"*, *"request for accessible taxicab
+  service"* and *"Accessible Priority List"* (*"the list of eligible persons maintained by the Chief
+  License Inspector"*).
+- **Ages:** not age-gated.
+- **Cost:** metered fare only — the by-law forbids a premium (s.45(2)).
+- **How to apply / use:** be registered with **Para Transpo or a community support agency**, carry
+  proof, request accessible service from a licensed broker; escalate a refusal to the **Chief
+  License Inspector** via **3-1-1**.
+- **Currency evidence:** the consolidated by-law page carries its amending by-law inline
+  (**"(By-law No. 2018-162)"** against the service-animal definition), and the by-law number/date
+  are the artefact. ⚠ No "last consolidated" date is printed — recorded as a gap.
+- **Confidence:** **HIGH** on the provisions (primary legal text, quoted); **MEDIUM** on
+  currency, because the page prints no consolidation date and the register's own O040/O114/O115
+  work shows the Para Transpo taxi contract expired **31 January 2026** with no published successor.
+- **Modality + provenance:** the resumed `ottawa.ca` nav crawl —
+  `living-ottawa/laws-licences-and-permits/laws/laws-z/…`, a branch **no service-directory modality
+  would ever reach**, and one the disability-keyword density flagged (31 hits in 21,201 words).
+- **Already carried?** **No.** `grep -i 'accessible taxi\|2016-272\|vehicle.for.hire' data/` → **0
+  in both CSVs.** In the register it is **O060 and only as an unread LEAD**; the one findings-file
+  mention (`12_pass2_angles.md`) is about the *Para Transpo taxi contractor*, a different question.
+  **Recommend O060 be upgraded from LEAD to a candidate row with the sections above.**
+
+**Two more by-law pages from the same branch, flagged not worked:**
+`…/laws-z/rental-housing-property-management-law-law-no` (2,907 w — the primary text behind §A2's
+Tenant Support Registry, useful as its second witness) and `…/laws-z/animal-care-and-control-law-no-2003-077`
+(8,904 w — carries service-animal provisions). Neither is in the pass-1+2 corpus.
+
+
 ---
 
 ## B. CORRECTION — register **O226** rules out a Huntington chapter that demonstrably operates in Ottawa
