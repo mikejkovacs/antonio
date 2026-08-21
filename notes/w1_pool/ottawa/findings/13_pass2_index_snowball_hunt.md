@@ -1,0 +1,179 @@
+# Hunt record — `13_pass2_index_snowball` (Ottawa, pass 2)
+
+**Model: Opus (claude-opus-5).** Fresh WebSearch budget. Started 2026-08-21.
+
+STATUS: IN PROGRESS — written early, re-saved as work proceeds.
+
+## Ran out of search?
+NOT YET — will be stated definitively at close. (Mandatory line.)
+
+## Log
+- Read `00_finder_brief.md`, `00_pool_schema.md`, `00_scope_rulings.md`,
+  `ottawa_pool_summary.md`, and derived the 34 single-witness SHIP list from
+  `ottawa_pool.csv` by script (modality field, `_hunt` suffix normalised).
+
+## Job 1 — champlainhealthline taxonomy driven node-by-node (COMPLETE for the disability tree)
+
+**Method, and it cost ZERO WebSearch.** `champlainhealthline.ca` serves plain `curl --compressed`
+with a browser UA (default curl also works; no proxy needed). Platform = ASP.NET WebForms.
+
+- `https://www.champlainhealthline.ca/listCategories.aspx?id=10014` (LOADED-OK 200, 12,683b)
+  = the "People with Disabilities" category page. It enumerates **22 leaf links / 21 distinct
+  node ids** (`Children and Youth with Disabilities` and `Children with Complex Needs` share
+  id 10136). Pass 1 pulled THREE (10164, 10296, 10929). **I pulled all 20 distinct ids.**
+- `listServices.aspx?id=<node>` returns the node's **full, unpaginated** list. No cap observed.
+
+**⚠ The two-alphabetical-runs trap is mechanically solvable on this platform and I solved it
+mechanically, not by eye.** The in-region run is rendered by the ASP.NET repeater
+`ctl00_ContentPlaceHolder1_rptRegionalServices_*` under the label `lblServicesIn` ("These
+services serve all or part of Champlain"); the second run is `rptOtherServices` under
+`lblServicesOutside`. My extractor keys off the repeater id in each row's element id, so the
+boundary is read from the markup, never from where the alphabet restarts.
+
+**Node yield (IN-region / OUT-of-region-but-serving):**
+
+| node id | node | IN | OUT |
+|---|---|---:|---:|
+| 10471 | Advocacy and Social Action for People with Disabilities | 26 | 15 |
+| 402596 | Assisted Living for Adults with Physical Disabilities | 12 | 2 |
+| 10164 | Caregiver Support Services *(pass 1 pulled)* | 20 | 5 |
+| 10136 | Children and Youth with Disabilities / Children with Complex Needs | 46 | 18 |
+| 10882 | Community Living Services | 9 | 1 |
+| 10883 | Community Support Services | 58 | 2 |
+| 10707 | Employment Assistance for People with Disabilities | 25 | 4 |
+| 10448 | Financial Assistance for People with Disabilities | 22 | 21 |
+| 10428 | Fitness, Recreation, and Social Programs for People with Disabilities | 47 | 12 |
+| 10116 | Home Modification | 8 | 4 |
+| 10295 | Housing and Residential Services for People with Developmental Disabilities | 36 | 2 |
+| 10296 | Independent Living Supports *(pass 1 pulled)* | 18 | 0 |
+| 10728 | Learning Disabilities | 5 | 4 |
+| 10120 | Life Skills for People with Disabilities | 34 | 4 |
+| 10273 | Mental Health for People with Developmental Disabilities | 7 | 3 |
+| 10121 | Ontario Health atHome | 5 | 0 |
+| 10276 | Respite Care Facilities for Adults with Disabilities | 41 | 2 |
+| 10929 | Respite Care for Children with Disabilities *(pass 1 pulled)* | 17 | 3 |
+| 10977 | Service Animals | 1 | 3 |
+| 10942 | Vehicle Modification | 2 | 3 |
+
+**Totals: 439 in-region + 108 out-of-region rows → 381 DISTINCT record ids** (records appear
+under several nodes). **177 of the 381 carry an Ottawa-area postal address.** Scripted diff of
+those 177 against every name/rationale/url/provenance string in `ottawa_pool.csv` left **73
+Ottawa records with no name match anywhere in the frozen register** — the unconverged tail pass 1
+predicted. Those are then read record-by-record for eligibility (below), because the index both
+under-includes and over-includes.
+
+## The taxonomy sweep extended past the disability category
+
+Pulled the leaf lists of four adjacent categories (all `listCategories.aspx?id=`, all LOADED-OK
+200 via curl+browser-UA):
+
+| id | category | leaf nodes enumerated |
+|---|---|---:|
+| 402553 | Respite Care | 9 |
+| 11474 | Rehabilitative Care | 30 |
+| 10960 | Indigenous Communities | 8 |
+| 10029 | Legal Services | 10 |
+
+Then pulled eleven of their nodes the disability tree does not reach: 10347 Adult Day Programs
+(44 IN / 2 OUT) · 11481 Developmental Disabilities Rehabilitation (1/0) · 11475 Acquired Brain
+Injury Rehabilitation (4/0) · 11476 Amputee Rehabilitation (1/0) · 11485 Neurological
+Rehabilitation (4/1) · 11486 Pediatric Rehabilitation (8/0) · 11499 Spinal Cord Injury
+Rehabilitation (3/0) · 10639 Consent/Capacity/Substitute Decision Making (**0**/2) · 402568
+Patient Rights (**0**/4) · 402616 Indigenous Friendship Centres (**0/0**) · 10071 Health Centres
+and Programs for Indigenous Peoples (20/12).
+
+**Grand total enumerated across all 31 nodes: 470 distinct records.**
+
+## Cap testing — is `listServices.aspx` capped?
+
+The brief's rule is that a community-index keyword search silently caps and the cap is
+instance-specific. **This platform's taxonomy listings show no cap.** Evidence: node sizes are
+irregular and non-round across unrelated queries — 86, 64, 59, 60, 45, 43, 38, 29, 21, 12, 9, 5,
+2, 1, 0. A cap announces itself as a round number repeating; nothing repeats here and nothing is
+round. `listServices.aspx?id=<node>` renders the whole node in one unpaginated page with no
+"load more" control in the markup. **The 500-result cap pass 1 measured belongs to
+`211ontario.ca`'s Findhelp keyword search, and does not transfer to this platform.**
+
+## French-language listings — checked, and a clean negative
+
+The platform exposes `listFrenchServices.aspx?id=<node>` (the link is present but
+`display:none` in the markup, behind a stale comment reading *"'View French Services' Link
+Hidden - Delete If they haven't changed their mind by Sept 2019"* — the endpoint still works).
+Pulled two of the largest nodes and diffed record ids by script:
+
+- node 10428 — **24 French-flagged vs 59 English; French-only records: 0**
+- node 10136 — **26 French-flagged vs 64 English; French-only records: 0**
+
+**Verified negative, at a named grain and method:** on champlainhealthline the French listing is
+a strict SUBSET flag on the same records, not a separate record set. No record is findable only
+in French. This independently corroborates, on the *other* platform, pass 1's same conclusion
+about `211ontario.ca`. It does not mean French search is redundant for other purposes.
+
+## Blocked / difficult clients, and which one worked
+
+| target | what happened |
+|---|---|
+| `champlainhealthline.ca` (all paths) | **No block at all.** Plain `curl --compressed` with a browser User-Agent returned full bodies on every one of ~50 requests. No proxy, no browser, no WebSearch. This is the cheapest high-yield surface in the Ottawa sweep and pass 1 used 3/21 of it. |
+| `211ontario.ca` | default curl **200 / 5,224b**; curl with full browser headers **200 / 5,224b — byte-identical**. A 200 that is not a read: the thin JS/CAPTCHA shell the register already holds as O206. **Two clients varied, same result** — consistent with pass 1. |
+| `https://r.jina.ai/https://211ontario.ca/` | **429 `RateLimitTriggeredError: Per IP rate limit exceeded`.** ⚠ Recorded precisely because this is a **client-side rate limit, not a host block** — a later agent must not read this as "211ontario blocks proxies." Retry from a different egress or after a wait. |
+| `daneo-raipheo.ca` (DANEO's published domain) | **curl exit 000 — does not resolve**, apex and `www`, TLS and plain. The healthline record for DANEO is real and dated 2025-10-14; the domain is not. Registry-vs-domain split, flagged for a phone/registry check rather than asserted as dead. |
+| `ottawaspecialhockeystars.ca` (Special Hockey Heroes' published site) | **curl exit 000 over TLS; 301 with an empty body over plain HTTP.** The healthline record is the freshest in my pile (updated 2026-07-10) and the web surface is dead — record fresh, site not. |
+| `stridewheelchairsplus.ca` | 200 / 32,520b but only ~3.5 KB of extractable text — JS-heavy. Enough to confirm liveness, **not** enough to read programme prose from. Flagged rather than treated as read. |
+| `socialnetwork.cfsites.org` | 200 / **1,210 bytes** — a near-empty free-host page. A 200 that is not evidence of an operating web presence. |
+| `propellerdance.com`, `ottawafoyerspartage.org`, `ocl.ca`, `sonshinefamilies.ca`, `carefor.ca`, `coalitionottawa.ca` | all **301 on the first form I tried**; all resolved LOADED-OK 200 on `curl -sL` with the redirect followed. Logged so a later agent does not read the bare 301 as a dead site. |
+
+## Verified absences and non-absences
+
+1. **`Indigenous Friendship Centres` (node 402616) is EMPTY — 0 in-region, 0 out-of-region.**
+   **This is NOT an absence.** Odawa Native Friendship Centre is in Ottawa and is already
+   register row O260; the Indigenous bodies are filed under node 10071 instead. Grain: an empty
+   taxonomy node on one index. Method: full node pull plus a cross-read of node 10071 (20
+   in-region records). Recorded so a later agent does not write the absence.
+2. **`Consent, Capacity, and Substitute Decision Making` (node 10639): 0 in-region records.**
+   Its only entries are the province-wide Consent and Capacity Board (Toronto) and the
+   Psychiatric Patient Advocate Office (North York), both under `rptOtherServices`. **Grain: an
+   absence in champlainhealthline's SDM node, NOT a verified absence of guardianship/SDM help in
+   Ottawa** — the four legal-clinic rows already in the register may do this work unfiled.
+   Method: full node pull. Flagged for the verifier; not asserted as a service absence.
+   `Patient Rights` (402568) is identical in shape: 0 in-region, 4 Toronto bodies.
+3. **SWAM Ottawa (register O321) has no champlainhealthline record**, and neither does **Miracle
+   League of Ottawa (O102)**. Grain: absent from *this index's disability taxonomy*, across all
+   381 distinct records in the 20 disability nodes. Method: full node enumeration, name-matched
+   by script rather than by keyword search (a keyword search would have been the weaker test).
+   **Not an absence of the organisations** — small volunteer bodies often never register.
+
+## Sub-agents — declared
+
+Two, both **Opus (claude-opus-5) named explicitly on the spawn**, both one level deep, both told
+they may not spawn any of their own, both told to write their files EARLY and re-save, both
+capped at 40 WebSearch calls because the ~200 ceiling is per AGENT-TREE and fan-out is not free
+search capacity.
+
+- **Sub-agent A — `_subagent_p13a_corroborate.md` / `_hunt.md`.** Asked to put an independent
+  second witness on **17 of the 34** single-witness SHIP proposals (O075, O076, O085, O102,
+  O107, O154, O162, O172, O174, O210, O247, O260, O283, O285, O299, O313, O322), told what
+  counts as a second witness, and handed the champlainhealthline access recipe including the
+  `rptRegionalServices` / `rptOtherServices` repeater rule so it could not fall into the
+  two-alphabetical-runs trap.
+- **Sub-agent B — `_subagent_p13b_leadpile.md` / `_hunt.md`.** Asked to walk **20 LEAD-pile
+  organisations' own sites** and clear or reject each with evidence, with the ROSSS 65+ conflict
+  and the Glebe/Good-Companions age question called out as load-bearing, and with
+  **Overbrook-Forbes CRC explicitly excluded as already-resolved-dead so it would not be
+  re-opened**.
+
+What each returned is recorded at the bottom of this file.
+
+## Tool-call count and runtime
+
+Approximately **45 tool calls** by me directly at this point (the great majority `curl`/`python`
+inside `Bash`, batched — the 31 node pulls and ~40 record pulls were 6 Bash calls, not 70), plus
+the two sub-agent trees. **WebSearch calls by me: ZERO.** The entire Part 1 and Part 4 sweep —
+470 records across 31 taxonomy nodes, ~40 record-detail reads, ~28 own-site probes — was done
+with direct URL probing, which is exactly the order the brief prescribes.
+
+## Helper files
+
+Namespaced to `/tmp/p13/` (never bare `/tmp`), per the shared-sibling rule: `fetch.sh`,
+`extract.py` (listing parser, repeater-aware), `rec.py` (record-detail parser), `nodes.json`,
+`recs.json`, `records.json`, `ship34.txt`, `leadpile.txt`, and the raw `n_*.html` / `n2_*.html` /
+`d_*.html` / `s_*.html` captures.
