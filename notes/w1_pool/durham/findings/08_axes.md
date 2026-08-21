@@ -440,3 +440,548 @@ This is the brief's *"check a routing page's DESTINATION, not that it 200s"* rul
   ADVANCE registration and that families do not know exists**, and the local fact worth verifying
   is whether **Durham's 9-1-1 PSAP (run by DRPS Communications) is T9-1-1-enabled**. **Unsettled —
   I did not confirm the Durham PSAP's status.** Flagged rather than assumed.
+
+---
+---
+
+# ⬛ ROUND 2 — the sweep RESUMED after a usage limit terminated round 1
+
+Everything above this line is round 1 (parent: axes 1, 4, 13). A usage limit killed the parent
+and **both** sub-agents mid-run; the files survived because the write-early rule held. This
+section (a) closes the items round 1 flagged as unsettled, (b) folds in the two sub-agent files,
+(c) sweeps the axes nobody reached, and (d) ends with **the eighteen-axis table**, which is the
+critic's exit condition. Round-2 sub-agents are declared in `08_axes_hunt.md`.
+
+---
+
+# ⭐ CLOSING ROUND 1's OPEN ITEM — **is Durham's 9-1-1 PSAP T9-1-1-enabled?** (§C6)
+
+Round 1 flagged this as *"Unsettled — I did not confirm the Durham PSAP's status"*, and it is the
+sharpest item on the emergency-registries axis because **T9-1-1 requires ADVANCE registration with
+your wireless carrier and families do not know it exists.**
+
+## What I established, and it is a genuine two-sided conflict — so both sides are quoted
+
+**Side 1 — the national operator says Ontario is covered.** `textwith911.ca` (run by the CWTA),
+`/en/service-availability/`, read through `wp-json/wp/v2/pages/8` (**LOADED-OK**; the site's
+complete page set is 30 pages, `x-wp-total: 30`, so this is an enumeration, not a sample):
+> *"**Ontario** — Text with 9-1-1 is available **province-wide in Ontario, where Enhanced 9-1-1 is
+> deployed and available**."*
+⚠ **Currency is the weak leg on this side: the page's WP `modified` is 2023-04-11**, and the
+qualifier *"where Enhanced 9-1-1 is deployed"* is doing real work — it is a conditional, not a
+flat assertion. There is **no per-PSAP list for Ontario** on the site (only Alberta and BC have
+municipality-level detail pages; I enumerated all 30 pages to establish that).
+
+**Side 2 — DRPS's own dated release says texting is NOT available.** `drps.ca`
+`/news/posts/durham-regional-police-service-launches-next-generation-9-1-1/` — **LOADED-OK**
+(HTTP 200, 10,160 bytes, real body), dated **Jun 25, 2026 — two months before this sweep**:
+> *"The Durham Regional Police Service (DRPS), **the primary public safety answering point
+> (P-PSAP) for Durham Region**, is proud to announce the launch of Next Generation 9-1-1
+> (NG9-1-1)… Residents are reminded that there is no change in how they contact 9-1-1 and that
+> **voice calling is currently the only way to reach 9-1-1**. The new network is designed to
+> support additional capabilities in the future, including **real-time text communication with
+> emergency services**… **These features are not yet available and will be introduced in future
+> phases.**"*
+Also from the release, useful for the row's currency leg: *"The Ontario government has provided
+**over $3.7 million since 2022** to support Durham Regional Police's transition to NG9-1-1"*, and
+the CRTC deadline *"requiring all emergency services to adopt the network by the **end of March
+2027**."*
+
+## The disposition — **PARTIALLY SETTLED, and the residual is named**
+The two statements are about **two different services** and are reconcilable, but I am not going
+to launder my own reconciliation as evidence, so here is the split:
+- **Legacy T9-1-1** (the deaf/deafened/hard-of-hearing/speech-impaired service) **begins with a
+  voice call** — the caller dials 9-1-1, does not speak, and the call-taker's console shows a
+  registration flag and switches to SMS. On that mechanism, DRPS's sentence *"voice calling is
+  currently the only way to reach 9-1-1"* is **literally consistent with T9-1-1 being live**.
+- **NG9-1-1 native real-time text** (no registration, text 9-1-1 directly) is **confirmed NOT
+  live at Durham's PSAP** by DRPS's own dated release. That half is settled hard.
+
+## ⚠⚠ THE FINDING THAT MATTERS MORE THAN THE ANSWER — **nobody in Durham publishes T9-1-1**
+Method: enumeration, not keyword guessing.
+- **`drps.ca/sitemap.xml` — LOADED-OK, 886 `<loc>`, filtered locally on
+  `text|911|9-1-1|tty|deaf|hard-of-hearing|accessib|disab|special-need`.** Exactly four hits, and
+  **not one is a T9-1-1 page**: a news item about nuisance 9-1-1 calls, the NG9-1-1 release, the
+  `9-1-1 Communications` unit page, and `/accessibility/`. **DRPS publishes no T9-1-1 page.**
+  (`drps.ca/search/?q=…` is a JS shell — 8,724 bytes for *every* query including a nonsense one —
+  so the sitemap IS the enumeration here. Platform: Umbraco + GovStack, same stack as `lh.ca`.)
+- **`durham.ca` — the Region's own `/living-here/emergency-services/when-to-call-911/`,
+  `/living-here/accessibility/` and `/living-here/accessibility/accessibility-across-the-region/`
+  were each fetched and regex-scanned for `text with 9|t9-1-1|textwith911|TTY|deaf|hard of
+  hearing`. ⭐ ZERO HITS ON ALL THREE.** The Region's own "When to Call 911" page carries **no
+  deaf/HoH route at all**.
+- **The only accessibility route either body publishes is a TTY line**, on the DRPS 9-1-1
+  Communications page (**LOADED-OK**, 13,435 bytes), verbatim: *"**TTY: 905-436-6642**"* — printed
+  without explanation between the VoIP guidance and the misdial guidance.
+- **Where a Durham family is actually told about T9-1-1 today: a municipal fire page.** Round 1
+  found it on **Oshawa's** *"Emergency Planning and Accessibility"* page. **Neither the police
+  service that runs the PSAP nor the Region mentions it.**
+
+**Row guidance:** carry T9-1-1 as **routing knowledge with a Durham-specific caveat** — registration
+is through the **wireless carrier**, not DRPS; the national operator asserts province-wide Ontario
+availability (2023 page); **DRPS states native texting is not yet live and gives TTY 905-436-6642
+as its published accessible route**. ⚠ **Do not tell a Durham family they can text 9-1-1.**
+⚠ **Do not record this as an absence either** — a WebSearch surfaced a DRPS record on a 211 host
+that appears to discuss T9-1-1 registration; **that host is banned as a discovery instrument and I
+did not open it**, so the first-party question is closed only as far as DRPS's own estate goes.
+**One phone call to 1-888-579-1520 press 0 settles it completely.**
+
+---
+
+# AXIS 3 — EarlyON SPECIALIZED DEVELOPMENTAL STREAMS → **1 CANDIDATE (new) + the rest already covered by two sibling files**
+
+**What the pool already has, so I did not re-walk it:** `04_provlocal.md` worked the **Special
+Needs Resourcing (SNR)** layer to a high standard — the four SNR agencies (**CDBS** run by the
+Region itself, **RFECY**, **Grandview Preschool Outreach**, **Surrey Place Blind-Low Vision**),
+the quoted line *"SNR agencies' staff also regularly visit **EarlyON** sites in Durham Region to
+meet with parents to talk about their child's development or behaviour"*, and the
+**Oak Valley Health vs Surrey Place** Blind-Low-Vision delivery discrepancy (both sides quoted,
+correctly left unresolved). `02_211index_smartstart_subagent.md` worked the SmartStart Hub and
+the 8 MCCSS formal partners. **Neither modelled the programme below**, which is named in both
+files only as a partner's NAME.
+
+### D1. ⭐ Infant & Child Development (ICD) Program — Region of Durham Health Department
+- **What it is:** A free **home-visiting** developmental service — a consultant comes to the
+  family's home, assesses, coaches the parent, and builds a written plan, from birth to school entry.
+- **Who runs it:** **The Regional Municipality of Durham, Health Department** — municipal/regional
+  tier, delivered directly by the Region, not contracted out. It is one of the **8 MCCSS-designated
+  formal partners of Grandview Kids' SmartStart Hub** (named in `02_211index_smartstart_subagent.md`
+  as *"Healthy Baby, Healthy Child and Infant and Child Development"*).
+- **Which municipalities:** all eight — the Region delivers it region-wide.
+- **Catchment (source's words, from the referral form):** *"We help families with children that:
+  Have a developmental concern · **Live in Durham Region**."*
+- **Disability hook — quoted, and it is the eligibility itself:** *"a free home visiting program
+  available to families who **have concerns about their child's development**"*; the family service
+  plan's *"Areas of focus may include helping your child: **Care for themselves** (e.g., dressing,
+  eating) · **Communicate with others** · **Move their body** (fine and gross motor movements) ·
+  **Play and socialize** · **Regulate emotions**."* Services include *"**Occupational therapy
+  consultation**"* and *"Support your child's development through **informal and formal
+  assessments**."*
+- ⭐ **Read for exclusions as well as inclusion — and the finding is that there is NO diagnosis
+  gate.** Nothing on the page or the referral form requires a diagnosis, a referral source, or a
+  waitlist position; the only two criteria published are *"a developmental concern"* and Durham
+  residency. **That is unusually open and is the operational fact a family needs.**
+- **Ages:** *"children between the ages of **birth to school entry**"* (page); *"from birth to when
+  they start school"* (referral form).
+- **Cost:** *"There is **no cost** involved. This is a **free and voluntary** program. You can make
+  a request to **end service at any time**."*
+- **How to apply:** ⭐ **self-referral is explicitly allowed** — the referral form's "Referred by"
+  block is optional and the page's own route is *"Submit a referral"*. Form goes by **fax
+  905-666-6232** or **mail P.O. Box 730 – 605 Rossland Road East, Whitby, ON L1N 0B2**.
+- **URLs:**
+  - `https://www.durham.ca/health-and-wellness/babies-and-toddlers/infant-child-development-program/`
+    — **LOADED-OK** (200, 128,500 bytes, 422 text lines, full body incl. every accordion — Umbraco
+    ships collapsed accordions in the served HTML, per the task's own tip)
+  - `https://www.durham.ca/media/lzebsskf/icd-flyer.pdf` — **LOADED-OK** (200, 218,416 bytes, 1 page)
+  - `https://www.durham.ca/media/pd3aismc/icds-referral-form.pdf` — **LOADED-OK** (200, 199,488 bytes)
+  - `https://www.ontario.ca/page/infant-child-development-program` — the provincial parent, linked
+    from the page (the local delivery agent is the candidate; the provincial programme is carried)
+- ⚠⚠ **CONTACT CONFLICT — THREE DIFFERENT NUMBERS FOR THE SAME EXTENSION, all first-party, both
+  sides (all three) quoted, per the corrections rule:**
+  | source | number published |
+  |---|---|
+  | the web page's "Contact us" block | *"Telephone (within regional limits): **311 extension 3203**"* |
+  | `icd-flyer.pdf` | *"Phone: **1-800-841-2729 ext. 3203**"* |
+  | `icds-referral-form.pdf` | *"For more information call: … at **905-668-7711 ext 3203**"* |
+  Extension **3203** and fax **905-666-6232** are consistent across all three; the trunk number is
+  not. ⚠ **And the postal code differs too:** the web page's contact block says *"605 Rossland
+  Road East, Whitby, Ontario **L1N 6A3**"* while both PDFs say *"605 Rossland Rd. E., Whitby ON
+  **L1N 0B2**"*. **Do not pick one — carry 905-668-7711 ext 3203 (the referral form's, the most
+  operational artifact) and flag the rest.**
+- **Other contacts:** `ICD@durham.ca` · client-feedback line **905-668-7711 ext. 2971** ·
+  `icd@durham.ca` · Durham Health Connection Line **905-668-2020 / 1-800-841-2729** ·
+  vanity URL **durham.ca/infantdevelopment**.
+- **Currency evidence — dated, first-party, and strong:** the flyer's PDF metadata reads
+  `/Title: Infant and Child Development Program`, `/Author: Durham Region Health Department`,
+  **`/ModDate: 2025-10-23`** (created 2024-11-21; the visible artwork is stamped *"Nov. 2024"*);
+  the referral form's metadata reads **`/ModDate: 2025-10-23`**, created 2025-01-29. **Two
+  separate documents re-saved on the same day ten months ago** — a maintained document set, not
+  an abandoned page. Site footer *"© 2026 The Regional Municipality of Durham"*.
+- **Confidence:** **HIGH** — first-party municipal page plus two dated first-party PDFs.
+- **Modality + provenance:** axis sweep → `durham.ca/sitemap.xml` (**LOADED-OK, 2,409 `<loc>`**),
+  filtered locally on `911|accessib|deaf|transport|volunteer|meals|earlyon|infant`; then the page's
+  `/media/<hash>/` document layer, which the sitemap does not list. **No WebSearch spent.**
+- **Already carried?** `grep -i 'Infant and Child Development\|Infant Child Development\|ICDP'` over
+  `data/local_resources.csv data/programs.csv` → **0 hits. NEW.** In the pool the *name* appears in
+  four files, always as a partner-list entry; **the programme, its eligibility, its cost, its
+  self-referral route and its contact layer appear nowhere.** This is the
+  "we carry the body ≠ we carry what it does" case again, one level down.
+
+---
+# AXIS 17 — MILITARY-FAMILY / MFRC → **NOT "not applicable". 2 CANDIDATES, and Durham is NAMED in the catchment.**
+
+The axis text says *"where there is a base or a Military Family Resource Centre in or near the
+area."* The obvious answer for Durham is "no base, N/A" — **and it is wrong.**
+
+## ⭐ The catchment sentence, verbatim and first-party, which settles the axis
+`https://www.cfmws.ca/toronto/welcome-to-toronto/about-the-greater-toronto-area` — **LOADED-OK**
+(HTTP 200, 230,293 bytes, 755 text lines, full body read):
+> *"The area of responsibility for the **Toronto MFRC** spans the Greater Toronto Area and
+> includes the City of Toronto and the **Regions of Halton, Peel, York, and Durham**."*
+
+And its own CAF-community list on the same page names a unit that parades **in Durham**:
+> *"Our CAF community includes: 4th Canadian Division Headquarters · 32 Canadian Brigade Group
+> Headquarters · … · Queen's York Rangers · 48th Highlanders of Canada · … · **The Ontario
+> Regiment (33 CBG)** · Her Majesty's Canadian Ship York · The Canadian Forces College …"*
+⚠ **Quote-integrity note:** the page writes *"The Ontario Regiment (**33** CBG)"*. The Ontario
+Regiment (RCAC) parades from the **Oshawa Armoury** and sits in **32** CBG. I am recording the
+source's text as published and flagging the bracket as probably a typo — **not** correcting it
+silently, and **not** building anything on it. The regiment's Oshawa connection is separately
+corroborated by `ontr.ca` **301-ing to `tankmuseum.ca`** (the Ontario Regiment Museum, Oshawa —
+**HTTP 200, 39,272 bytes**); `ontarioregiment.ca` **does not resolve (DNS failure)** and that is
+a failed guess of mine, recorded so nobody reads it as an absence.
+
+### ⚠ INSTRUMENT NOTE — the whole CAF family-services estate RELOCATED DOMAIN
+`cafconnection.ca` (the domain every older reference uses) now **301s to `cfmws.ca`**, and
+`torontomfrc.ca` **301s to `cfmws.ca/toronto`**. Per the brief's relaunch rule, **a 404 on any
+`cafconnection.ca` deep link means "URL moved", never "programme ended."** Verified:
+`cafconnection.ca/Toronto/Home.aspx` → **200, final `https://cfmws.ca/Toronto/`, 42,632 bytes**.
+The Simcoe row we already carry (`loc_borden_mfrc`) uses `cfmws.ca` URLs, so it is unaffected.
+
+### E1. ⭐ Toronto Military Family Resource Centre (Toronto MFRC) — **serving Durham**
+- **What it is:** The Military and Veteran Family Services Program delivery body for the whole
+  GTA — the door a CAF or Veteran family in Durham uses for family services, and the local access
+  point for the national disability money below.
+- **Who runs it:** *"a community-based, **non-profit charitable organization** charged, under a
+  **Memorandum of Understanding with the Department of National Defence**, with the delivery of the
+  Military and Veteran Family Services Program."* (Charity tier, federally mandated.)
+- **Which municipalities:** **all eight** — Durham Region is named in the area of responsibility.
+  The centre itself is in **Toronto** → this is a body **serving the area from outside it**, which
+  the finder brief puts explicitly in scope.
+- **Catchment:** the quoted sentence above.
+- **Disability hook — quoted, from CFMWS's own dedicated page:** *"**Families with Children & Youth
+  with Disabilities** — We recognize the challenges of the military lifestyle can be greatly
+  **amplified for families with children with disabilities and/or illness**. To learn about programs
+  and services designed to help mitigate related impacts, please see below."* Its named supports
+  are the **SOT National Tutoring Reimbursement Program**, the **SOT Child & Youth Disability
+  Reimbursement Program** (E2), the **SOT National Camps Reimbursement Program**, and *"The Guide
+  to Working with Military-Connected Children and Youth."*
+- **Who it covers, verbatim:** *"Our CAF community includes **Regular and Reserve Force members,
+  Veterans, Defence Team civilian employees, and their families**."* ⭐ **Reserve and Veteran
+  families are explicitly in** — which is the whole reason this reaches Durham, where the presence
+  is a reserve unit rather than a base.
+- **Ages:** family-wide; the disability stream is child-and-youth.
+- **Cost:** not published for the centre's services (MFRC family services are free to the CAF
+  community); the reimbursement programmes are money **to** the family.
+- **How to apply:** contact the centre directly (below), or `education@cfmws.com` for the
+  disability/education streams.
+- **URLs:**
+  - `https://www.cfmws.ca/toronto/welcome-to-toronto/about-the-greater-toronto-area` — **LOADED-OK**
+  - `https://www.cfmws.ca/toronto/toronto-mfrc` — **LOADED-OK** (the MOU sentence, hours, contact)
+  - `https://www.cfmws.ca/support-services/families/children-youth/families-with-special-needs` —
+    **LOADED-OK** (232,308 bytes; the disability hook). ⚠ Its `<title>` still reads *"Families with
+    children with **special needs**"* while the H1 reads *"Families with Children & Youth with
+    **Disabilities**"* — a half-finished rename, worth knowing when matching the page later.
+  - `https://www.cafconnection.ca/Toronto/Home.aspx` — **200 via redirect to `cfmws.ca/Toronto/`**
+- **Contact:** *"We are located at **5 Yukon Lane, Toronto, Ontario, M3K 0A1**."* ·
+  **`info@torontomfrc.ca`** · **416-633-6200 ext. 4311** · *"Hours of operations: **Monday to
+  Friday 8:00 am – 4:00 pm**."* (All from `/toronto/toronto-mfrc`.)
+- **Currency evidence:** site footer **"© 2026 CFMWS"**; the E2 programme on the same estate
+  publishes **FY2026-27 application windows** (below) — a dated, forward-looking artifact.
+- **Confidence:** **HIGH.**
+- **Modality + provenance:** axis sweep → `cafconnection.ca` redirect chain → `cfmws.ca/toronto`
+  → the GTA catchment page. **No WebSearch spent.**
+- **Already carried?** `grep -ic 'MFRC\|Military Family\|Support Our Troops\|cafconnection\|cfmws'`
+  → `local_resources.csv` **1**, `programs.csv` **0**. The single hit is **`loc_borden_mfrc`**, whose
+  `service_area` is **`Essa|Barrie|Springwater|New Tecumseth|Innisfil|Clearview|Adjala-Tosorontio`**
+  — **Simcoe only, no Durham municipality.** ⭐ **So the axis is genuinely open in Durham and the
+  Toronto MFRC is NEW.** (Both sides quoted: our row's `service_area` field above vs the Toronto
+  MFRC's own "Regions of Halton, Peel, York, and Durham".)
+
+### E2. ⭐⭐ SOT **National Child and Youth Disability Reimbursement Program** — real money, dated windows, and it excludes exactly what a family would assume it covers
+- **What it is:** A reimbursement grant for assessments/therapies and equipment that a CAF
+  member's school-aged disabled child needs in order to access their education.
+- **Who runs it:** **Support Our Troops** (the CAF's official charity, administered by CFMWS) —
+  charity tier, national, reached in Durham through E1.
+- ⚠ **URL REPOINT, found in passing and worth carrying:** the CFMWS path
+  `/support-services/education/education-supports/national-child-and-youth-disability-reimbursement-program`
+  **301s to `https://www.supportourtroops.ca/Get-Support/Special-Needs-Grant`** — a different host
+  AND a different programme name ("Special Needs Grant"). Anyone matching on the old name will not
+  find the destination page. **LOADED-OK** (200, 52,537 bytes, 184 text lines).
+- **Disability hook — verbatim eligibility:** *"Currently serving **Regular and Reserve Force** CAF
+  members with **dependent school-aged children with disabilities who require accommodations to
+  access their education**. Dependent school-aged children must be enrolled in an accredited
+  elementary or secondary school **or following a homeschool program**. Additional populations will
+  be considered on a **case-by-case basis**."*
+- **Cost / value — quoted:** *"financial reimbursement (**up to a total of $2,500 per applicant per
+  fiscal year**) for assessments/therapies and/or equipment"*, split as *"Assessments/therapies, up
+  to a maximum of **$1,500**, **not already covered by insurance**; and/or Equipment, up to a
+  maximum of **$1,000**, not already covered by insurance."*
+- ⚠⚠ **READ FOR EXCLUSIONS — and this is the half that decides whether a family wastes an
+  application. Verbatim:** *"Exclusions: **Camps, respite care, tutoring services**, life
+  sustaining medical services, medical travel expenses · Warranties, repair/replacement packages,
+  **cellular devices**, delivery/shipping fees, **accessories (such as cases, screen protectors and
+  equipment covers)**, life sustaining medical equipment/prescriptions."* **Camps, respite and
+  tutoring — the three things a caregiver would most expect — are all out** (camps and tutoring
+  have their own separate SOT programmes; respite has none).
+- ⚠ **And the funding caveat is on the page, verbatim:** *"This program is **entirely funded by
+  charitable donations, submissions are accepted only while funding is available**… until the
+  maximum funding amount for the application window is reached, whichever comes first."* and
+  *"Submitting the reimbursement request form **does not guarantee funding**."* **Never answer this
+  as an entitlement.**
+- **How to apply — ⭐ THE DEADLINES ARE THE ROW.** No pre-approval; receipts and the Request for
+  Reimbursement Form go in together, inside a window. Verbatim, all times **ET**:
+  | window | opens | closes |
+  |---|---|---|
+  | 1 | **15 June 2026, 06:00** | **3 July 2026, 16:00** |
+  | 2 | **15 October 2026, 06:00** | **5 November 2026, 16:00** |
+  | 3 | **15 February 2027, 06:00** | **5 March 2027, 16:00** |
+  *"Each application window accepts receipts dated at any time during the fiscal year, starting
+  **1 April 2026**. You may submit assessment/therapy receipts in one application window and
+  equipment receipts in a different application window."* Submissions must include *"A current copy
+  of the member's **Member Personnel Record Resume**"* plus professional validation and paid
+  receipts. One request per category per child per fiscal year.
+- **Contact:** **`education@cfmws.com`**.
+- **Currency evidence:** **the FY2026-27 window table itself** — as of today (2026-08-21) window 1
+  has closed and **window 2 opens 15 October 2026**. That is a dated, forward-looking first-party
+  artifact, the strongest currency leg available.
+- **Confidence:** **HIGH.**
+- **Already carried?** **NEW** — `grep -i 'Support Our Troops'` → 0 hits in both CSVs.
+- **Two siblings named on the same page, NOT worked (leads, honestly labelled):** *"SOT National
+  **Tutoring** Reimbursement Program"* and *"SOT National **Camps** Reimbursement Program"*. Both
+  are almost certainly in scope for a Durham CAF family with a disabled child (camps and tutoring
+  being precisely what E2 excludes). **I did not load either page. LEADS, not finds.**
+
+## What is NOT here, stated at its grain
+There is **no Canadian Armed Forces base and no MFRC located in Durham Region.** Grain: the CFMWS
+community selector plus the Toronto MFRC's own area-of-responsibility page, which assigns Durham
+to Toronto rather than to any Durham-based centre. **Method:** first-party enumeration of the
+`cfmws.ca` community estate. **This is "no MFRC in the area", NOT "no military-family help
+available"** — Durham families are covered, by a Toronto-based centre that names them.
+
+---
+# AXIS 6 — HOME-DELIVERED MEALS → **1 CANDIDATE + an honest "no disability-keyed stream" reading**
+# AXIS 8 — VOLUNTEER TRANSPORT → **1 CANDIDATE + ⭐ A REFUTATION OF THE POOL'S OWN "SUSPENDED" RECORD**
+
+Both axes are owned by the same body, so they are written together. **Community Care Durham (CCD)
+is Durham's community-support backbone**; `02_211index.md` surfaced it from the index and called
+it *"the region's community-support backbone, entirely absent from `data/`"* — **but it never ran
+the own-site leg**, and the brief is explicit that an index record is STRONG for existence and
+**WEAK for currency**. I ran the own-site leg. It changes the answer.
+
+### ⚠ INSTRUMENT — how to read CCD's site at all, because three separate traps sit on it
+1. `https://communitycaredurham.on.ca/` and `www.` → **403 (Cloudflare), 2,114 bytes.** Not dead.
+2. ⭐ **The brief's tip pays off exactly: "a WAF that blocks page routes often leaves
+   `wp-content/uploads/` open."** It does — a 1,451,599-byte PDF at
+   `/wp-content/uploads/2026/07/Volunteer-Board-of-Directors-v5.pdf` returns **200 to plain curl**
+   while the page routes 403. **The whole document layer is reachable when the site is not.**
+3. `https://r.jina.ai/https://www.communitycaredurham.on.ca/…` clears the WAF (**200**). Used for
+   the page bodies.
+4. ⚠⚠ **AND THE `wp-json` IS THE BRIEF'S NAMED "raw shortcodes" TRAP, live:**
+   `wp-json/wp/v2/pages?slug=transportation` returns **HTTP 200 with a `content.rendered` that is
+   pure WPBakery shortcode** — `[vc_row type="in_container" … ][nectar_btn size="large" …]` — i.e.
+   **a 200 carrying no prose at all.** Anyone reading the REST body as content records an empty
+   programme. **The REST layer is correct for `modified` dates and useless for content here; the
+   rendered page is the source.** (The `_fields=id,slug,link,modified` call IS reliable and is what
+   I used to enumerate.)
+5. ⚠ **A different org shares the acronym:** `cdcd.org` → **200, but `<title>Home | Community
+   Development Council Durham | CDCD Ajax`** — **Community *Development* Council Durham**, a
+   different body. `cdcd.org` without `www` returns **HTTP 500**. Do not conflate the two.
+
+### ⭐ THE PROGRAMME LIST, first-party — "we carry this body" is not "we carry what it does"
+`wp-json/wp/v2/pages?per_page=100&_fields=id,slug,link,modified` (via `r.jina.ai`, **200**) returned
+**100 pages with `modified` dates** — the enumeration, at zero WebSearch cost. The service set:
+**Adult Day Program** (2026-08-12) · **Assisted Living / Supportive Housing** (2026-06-23) ·
+**Transportation** (2026-07-31) · **Personal Support** · **In-Home Respite (Caregiver Relief)**
+(2026-06-23) · **Health & Wellness** · **Exercise & Falls Prevention Classes** (2026-08-17) ·
+**Foot Care Clinics** · **Friendly Visiting** · **Telephone Reassurance** · **Meals on Wheels**
+(2026-06-23) + **Frozen Meals order-online** · **Community Food Box** · **Mobile Food Market**
+(2026-06-12) · **Home At Last (HAL)** (2026-01-08) · **Luncheon Out** · **WeConnect** mental
+health (2026-07-23) with **RISE**, **support groups**, **social wellness groups**, **workshops**,
+**self-development series** · **Community Care Resource Nurse**.
+**The healthline organisation record `displayService.aspx?id=50417` (LOADED-OK, 21,007 bytes)
+independently corroborates the same list and adds the fact nobody in the pool had —
+⭐ EIGHT OFFICE LOCATIONS, one per municipality:** *"office locations in **Ajax, Pickering, Brock,
+Clarington, Oshawa, Whitby, Scugog and Uxbridge**."*
+
+### F1. ⭐⭐ Community Care Durham — TRANSPORTATION (Volunteer Driver + Assisted Transportation)
+- **What it is:** Two priced ride services — a **volunteer-driver** service in the volunteer's own
+  car, and an **Assisted Transportation** service where a **PSW** drives an accessible CCD van and
+  stays with the client through the appointment.
+- **Who runs it:** Community Care Durham, a *"multi-service registered charitable organization"*.
+- **Which municipalities:** all eight (offices in all eight, per the healthline record).
+- **Catchment (source's words):** *"Rides can take place **within Durham Region, to neighbouring
+  communities, or across the Greater Toronto Area**."* Fact sheet: *"Program Locations: Durham Region."*
+- ⭐ **Disability hook — and it is the EXACT shape the 211 ban costs us, so quote it in full:**
+  *"Must be a resident of Durham Region, 18 years old or older, and **unable to use public
+  transportation due to needs related to aging, physical and/or mental health, with no other
+  transportation assistance available**."* **That hook lives ONLY in eligibility prose** — the
+  service's name, classification and tags say "transportation", nothing about disability. It is a
+  textbook member of the 76%-of-records class named in `08_axes_hunt.md`.
+  Volunteer-driver tier: *"for clients who can transfer in and out of a vehicle independently or
+  with light assistance. **Volunteers will load a walker.**"* Assisted tier: *"for clients who
+  **require the assistance of a Personal Support Worker** … and have **mobility or other related
+  challenges**"*, eligible where the client needs *"Physical assistance from their residence to the
+  vehicle … **Support for cognitive conditions that may affect safe travel or appointment
+  navigation** … Personal care assistance during their appointment."*
+- ⚠⚠ **READ FOR EXCLUSIONS — five of them, all quoted, and they decide who is actually served:**
+  - *"This service is **only available for OHIP-funded medical appointments**"* (Assisted tier; the
+    fact sheet widens it to *"OHIP-covered medical **and dental** appointments"* — ⚠ **a
+    discrepancy between CCD's own web page and its own fact sheet; both sides quoted**).
+  - *"The Transportation service does **not** include … Personal assistance with entering or exiting
+    the vehicle beyond light support (**i.e., no lifting or transferring of clients**) · Medical care
+    or supervision during transport · Help with personal care needs · Escorting clients or staying
+    with them during appointments · Carrying parcels into client's homes · **Entering client private
+    residences, apartment buildings, or facilities**."*
+  - *"Clients must have a pathway from their door to the vehicle that is safe … and **free from ice
+    and snow during winter months**. If the walkway, ramp, or entryway are unsafe … **the drive will
+    be cancelled**."* ⭐ This directly connects to the pool's snow-clearing findings for the three
+    rural townships — **a family with no windrow help can lose the ride too.**
+  - *"**A Transportation Eligibility Assessment** by CCD's Intake department determines eligibility…
+    If Transportation Services have not been used for **one year or more**, a **Re-Assessment** must
+    be completed."* — i.e. **it is not open-access; there is a gate.**
+  - Assisted tier: *"All rides must be booked … with **at least 14 business days' notice**."*
+- **Ages:** ⚠⚠ **THREE DIFFERENT AGE FLOORS ACROSS CCD'S OWN ESTATE — all three quoted:**
+  | source | age |
+  |---|---|
+  | CCD homepage + About, first-party | *"support services for individuals **over the age of 16** and their caregivers"* |
+  | **Transportation** Fact Sheet (Aug 1 2026) header | *"Transportation — Seniors and Adults (**18 +**)"*, and eligibility *"**18 years old or older**"* |
+  | **Meals on Wheels** Fact Sheet (Apr 6 2026) header | *"Meals on Wheels — Seniors and Adults (**16 +**)"* |
+  **The floor is per-service, not per-organisation, and the corporate line is wrong for
+  Transportation.** This matters: a 16- or 17-year-old in Durham can get a meal and cannot get a
+  ride. **Do not ship "CCD serves 16+" as a blanket statement.**
+- **Cost / value — published, current:** Volunteer Driver **"$16.00 minimum / $0.63 per km"**, fee
+  *"doubled when the length of the appointment exceeds three (3) hours"*, extra stops *"$2.00 flat
+  fee (2 stop maximum, no longer than 15 minutes total)"*, client pays parking. Assisted
+  Transportation, *"**Effective April 1, 2026**"*: **up to 3 h = $42.00 + $0.63/km · 3–5 h = $84.00
+  + $0.63/km · over 5 h = additional $42.00/hour**. ⭐ *"**One family member or friend is welcome to
+  ride along with you at no additional cost**"*, and *"If a client is unable to travel alone, they
+  must travel with a companion **at no extra cost**."*
+- **How to apply:** telephone intake **1-888-255-6680**, or the online route
+  **`https://search.caredove.com/service/23898/request`** ("Request Telephone Intake Appointment").
+  ⭐ **CCD intakes through Caredove**, a fact worth carrying — it is a booking platform, not CCD's
+  own site, and it is where the actual request goes.
+- **URLs:**
+  - `https://www.communitycaredurham.on.ca/services/transportation/` — **403 to curl; LOADED-OK via
+    `r.jina.ai` (200, 24,205 bytes, full prose read)**; WP `modified` **2026-07-31**
+  - `https://www.communitycaredurham.on.ca/wp-content/uploads/2026/07/Transportation-Fact-Sheet-Aug1-2026.pdf`
+    — **LOADED-OK direct to curl (200, 398,111 bytes, 5 pages, extracted with pypdf)**
+  - `…/wp-content/uploads/2026/03/Fact-Sheets-Assisted-Transportation-March-12-2026-1.pdf` —
+    **LOADED-OK (200, 373,620 bytes, 4 pages)**
+  - `https://www.centraleasthealthline.ca/displayService.aspx?id=50417` — **LOADED-OK** (org record)
+  - `https://search.caredove.com/service/23898/request` — referenced, **not loaded by me**
+- **Contact:** **1-888-255-6680** (contact centre) · **905-668-6223** · fax 905-668-7190 ·
+  `whitby@communitycaredurham.on.ca` · **20 Sunray St, Whitby, ON L1N 8Y3**, *"Wheelchair
+  Accessible"*, *"Mon-Fri 8:30am-4:30pm"*; **Jennifer Hammond, Interim CEO**; **Laura Andricciola,
+  Director, Community Wellness Services, 905-668-8567** (all from the healthline org record, which
+  is the only place the named-staff layer appears).
+- **Currency evidence — the strongest in this file:** the fact sheet is **named**
+  `Transportation-Fact-Sheet-Aug1-2026.pdf` and its **PDF `/ModDate` is `D:20260731204725`** —
+  i.e. re-saved **21 days before this sweep**; the Assisted fact sheet's `/CreationDate` is
+  `D:20260312153443Z` and it prints a fee change *"Effective April 1, 2026"*.
+- **Confidence:** **HIGH.**
+
+### ⭐⭐ F1b. THE REFUTATION — the pool's "Assisted Transportation is quietly suspended" is NOT true today
+`02_211index.md` recorded this as one of its three most valuable finds, and it was a good catch at
+the time. **Both sides, per the corrections rule:**
+- **What the index says** (records `72611408 / 72490707 / 80361706 / 80361707 / 80361708`, stamp
+  *"Last Updated On April 19, 2026"*), verbatim: *"The Assisted Transportation Service is
+  **currently closed to new requests as it has reached full program capacity**. All existing
+  appointments will be honoured as scheduled. At this time, agency anticipates beginning to
+  schedule new requests in the **Spring of 2026**."* The finder correctly flagged that the stated
+  reopening window had passed and asked for a first-party check.
+- **What CCD's own live estate says** (`/services/transportation/`, WP `modified` **2026-07-31**;
+  fact sheet re-saved **2026-07-31**): **there is no suspension notice anywhere on the page**, the
+  service is described in the present tense, a **current fee schedule effective 1 April 2026** is
+  published, and a **live Caredove intake link** is offered for it.
+- **Disposition:** the index record is **STALE**, exactly as the brief predicts a registry will be
+  ("STRONG for existence, **WEAK for currency**"). ⭐ **Ship the service as OPEN**, sourced to the
+  first-party page and the Aug-1-2026 fact sheet, **not** to the index. ⚠ **Honest residual:** CCD
+  publishes no "we have reopened" notice either, so this is an argument from the absence of a
+  notice plus a fresh fact sheet — **strong, not conclusive.** One call to 1-888-255-6680 closes it.
+- **Already carried?** `grep -i 'Community Care Durham'` → **0 hits in `data/`. NEW.**
+
+### F2. Community Care Durham — MEALS ON WHEELS (hot + frozen), delivered by volunteers
+- **What it is:** Home delivery of hot and frozen meals by a volunteer, *"Along with your meal(s),
+  each delivery includes a **quick and caring check on your well-being**."*
+- **Which municipalities:** all eight. ⭐ **A rural routing fact nobody had:** *"Please note:
+  **Brock Township delivers hot meals on Wednesdays only**."* Everywhere else, *"Hot Meals are
+  available **Monday to Friday** and are delivered between **11 a.m. and 1 p.m.**"*
+- **Ages:** *"Meals on Wheels — Seniors and Adults (**16 +**)"* — **explicitly NOT seniors-only**,
+  which is precisely the test this axis asks for.
+- ⚠⚠ **DISABILITY HOOK — THE HONEST ANSWER IS THAT THERE ISN'T ONE, and that is the finding.**
+  The web page says, verbatim: *"**You don't need to meet any requirements to get started.** Call
+  us today to learn more!"* The fact sheet's Eligibility section lists only *"Individuals must
+  provide **daytime emergency contact information** to receive hot meals"* and *"Individuals must
+  register for one of our **payment options**."* ⚠ **Those two statements are in tension with each
+  other and both are first-party — quoted here rather than reconciled.** There is **no disability
+  eligibility clause and no homebound clause**; the only limitation is *"Clients must be at home to
+  receive delivery."*
+  **So the axis's own test — "where there is a disability (not seniors-only) stream" — returns:
+  no disability-keyed stream, but ALSO not seniors-only, and no gate at all.** Per the brief's
+  universal-service rule this is **"no programme keyed to disability", NOT "no help available"** —
+  the help is real, purchasable and open to a 16-year-old.
+- **Cost / value, published:** **Hot meals $12.00** *"include 4 oz of protein, entrée, soup, bun,
+  and dessert"*. **Frozen: $9.00 per entrée, $3.50 per side**; packages **$63.00** (7 entrées) ·
+  **$62.50** (5 entrées + 5 sides) · **$80.50** (7 entrées + 5 sides) · **$80.00** (5 entrées + 10
+  sides). ⭐ **"Delivery (no charge) — Meals are delivered by one of our friendly volunteers at no
+  charge."** Diets: *"regular, **Halal**, vegetarian, low sodium, **gluten free**, **minced
+  pureed** and more"* — ⭐ **minced/pureed is a dysphagia texture and is the closest thing to a
+  disability accommodation the programme publishes.**
+- **How to apply:** *"To be able to order Meals on Wheels you must **first be a registered client
+  with CCD**"* → **1-888-255-6680** or `https://search.caredove.com/service/23895/request`
+  (⚠ **a different Caredove service id from Transportation's 23898**). Then the online order form.
+  *"Place your orders by **noon on Wednesdays** to receive your meals the following week."*
+  Cancellations need **two business days'** notice or a charge may apply.
+- **URLs:** `…/services/meals-on-wheels/` — **403 to curl; LOADED-OK via `r.jina.ai` (200, 22,534
+  bytes)**, WP `modified` **2026-06-23** · `…/wp-content/uploads/2026/04/COM_DOC_MOW-Fact-Sheet-2026-04-06.pdf`
+  — **LOADED-OK direct (200, 174,250 bytes, 2 pages, pypdf)**, `/ModDate: D:20260406145720`.
+- **Currency evidence:** the fact sheet's own filename and ModDate, **2026-04-06**.
+- **Confidence:** **HIGH** on the service; **HIGH** on the "no disability hook" reading, because I
+  read the eligibility section rather than inferring from the name.
+- **Related, not worked by me:** the fact sheet's own "Related Services" line points at
+  **`communitycaredurham.on.ca/services/community-food-box/`**, and the page set also carries a
+  **Mobile Food Market** (`modified` 2026-06-12). **Both belong to the food-security axis and are
+  handed to `08_axes_sub_stigma2` rather than double-authored here.**
+
+### F3. VERIFIED ABSENCE (grain-named, and honestly downgraded) — no SECOND home-delivered-meals provider surfaced for Durham
+- **Grain:** the **Central East Healthline's A–Z organisation listing** for both Durham region
+  slugs, letter **M** — *"Meals on Wheels" is how such a provider names itself.*
+- ⭐ **Method — an ENUMERATION instrument, not a keyword search, and worth recording for the next
+  area:** `centraleasthealthline.ca/alphaListing.aspx?filter=<A-Z>&region=<slug>` returns a full
+  alphabetical organisation list per region with **no keyword cap at all** — the brief's
+  "identify the platform, then establish ITS cap" problem simply does not arise. **Durham West
+  letter M = 86 records; Durham North East letter M = 66 records**, both read in full.
+- **Result:** **not one organisation in either list is named "Meals on Wheels" or any variant.**
+  The transport-adjacent bodies that did appear (**Medics Mobility · Mobility Medical
+  Transportation · MedicVan Patient Transfer Services · Medigas – Durham Region**) are private
+  patient-transfer/oxygen vendors, not meal or volunteer-driver programmes.
+- ⚠⚠ **DOWNGRADE, stated not absorbed:** this is an absence at the grain of *"no organisation
+  whose NAME begins with M is a Durham meals provider"*. It does **not** exclude a meals programme
+  run **inside** another organisation under a different name — which is exactly what CCD's own
+  Meals on Wheels is (it sits under **C**). **And this is the axis where the 211 ban bites
+  hardest**: a church, legion or seniors' centre running a delivered-meal round with a
+  "cannot leave the home" clause is reachable by NEED and by nothing else. **Treat F3 as a weak
+  absence and say so on any row.**
+- ⭐ **AND ONE MORE INSTRUMENT WARNING, measured on this very platform today:** the brief's
+  "two alphabetical runs under one heading" trap is **live on the healthline's service-node pages**.
+  `listServices.aspx?id=10719&region=DurhamWest` (Community Meals) renders
+  `Good Shepherd… → OneChurch.to… → Salvation Army – Durham Region – Whitby → Toronto-Teesdale`,
+  then **restarts alphabetically** at `Calvin Presbyterian Church`. **The restart is the
+  located-in / serves-from-outside boundary.** Reading it as one list inflates the in-area count.
+
+---
+# AXIS 7 — SEAC ROSTERS → **ALREADY SWEPT TO THE BAR BY `06_snowball_sub_seac`; I went one level deeper and the member associations are worked**
+
+My round-1 assignment said *"one level DEEPER into the member associations."* Re-reading that file
+first (the brief's rule about not re-running a completed leg), **all four boards' committees are
+done to the required standard and every member association has been dispositioned**:
+- **DDSB SEAC** — 7 associations + the board's own Reg. 464/97 composition rule quoted, plus the
+  by-law *"associations must be **no fee for services**. For profit or fee-based organizations are
+  not eligible"* — ⭐ **which is itself a filter that makes the roster a curated free-services list.**
+- **DCDSB SEAC** — 7 associations, and the file's own cross-board observation that **DDSB seats
+  parent associations while DCDSB seats service providers**, so the two rosters are materially
+  different lists and both are worth carrying.
+- **Viamonde CCÉS and Csc MonAvenir CCÉS** — **verified absence of any Durham-serving body on
+  either**, established independently on each board (Viamonde from a dated adopted-minutes PDF of
+  2026-04-07; MonAvenir from a page `modified` 2026-08-12). That is the axis's export-grade finding.
+- One level down, the associations themselves were then worked by the same file and by
+  `06_snowball.md`: **DDSA**'s programme set and its Izzy Salangsang Sibling Scholarship,
+  **Autism Ontario – Durham**'s named chapter address (independently corroborated twice — from the
+  DDSB roster and from `durham-autism.org`), **LDADR**'s two-conflicting-phone defect, **OPVIC**
+  and **VOICE** as new bodies, **Sawubona Africentric Circle of Support** as a top find, and the
+  **Grandview Kids Family Advisory Council** as new.
+**Disposition: axis COVERED, by a sibling file, to the bar. I add nothing and I re-walked nothing.**
+The one residual I note: **DDSB SEAC's own page says it may seat up to 12 associations and "is
+looking to expand"** — so **the roster is UNDER-FULL and its silence is not evidence a body does
+not exist.** That caveat belongs on any absence derived from a SEAC roster.
