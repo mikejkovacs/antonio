@@ -926,3 +926,106 @@ Homes Inc.** · municipal non-profits in **Fort Erie**, **Niagara Falls**, **Tho
 names **St Catharines Mainstream Non-Profit Housing Project** ($3,791,954) and **Welland District
 Association For Community Living Non-Profit Housing Corp** ($178,573), and **neither appears on the
 Region's contact list.** Two sources, two different sets — flagged, not reconciled.
+
+---
+
+# ⚠ SELF-CORRECTION MID-RUN — the A-Z index IS server-side, and it found things the silo walk did not
+
+I recorded earlier in this run that `/main/Service.aspx?footer=1` (A-Z Topics) carried no
+server-side list. **That was wrong, and the cause was my own extractor.** My link regex required
+`href="…"` with double quotes. The A-Z page emits **single-quoted `href='…'`** (170 of them) and
+**uppercase `<A HREF=`** (204). My double-quoted regex saw 37 links — all site chrome — and I
+concluded the list was client-side. A quote-agnostic, case-insensitive regex returns **172 entries**.
+
+**Both sides quoted, per the correction rule:** my earlier note said "the A-Z index is NOT usable as
+a server-side enumeration"; the corrected measurement is **172 entries, ~150 of them real service
+links, fully server-rendered**. (My sibling agent hit the same trap on the same host and reported
+6-vs-155; independent reproduction.) **Propagate this to the other W1 areas: a double-quote-only
+href regex silently under-enumerates on this CMS, and the failure looks exactly like a JS-rendered
+page.**
+
+### What the A-Z index surfaced that the silo walk did NOT
+
+**Two MORE broken links, both advertised as top tasks:**
+- **`/social-services/employment-skills.aspx`** — labelled "**Education and Job Skills** — Work with
+  your casemanager to create a plan for education and job skills training" on
+  `/social-services/default.aspx`, and "Employment Programs" in the A-Z. **Returns the 404 body.**
+- **`/health/castle.aspx`** — "**CASTLE Program**" in the A-Z. **Returns the 404 body.**
+Together with `/social-services/emergency-assistance.aspx`, that is **three broken links on the
+Region's social-services surface, two of them front-page top tasks.** A family clicking "Emergency
+Assistance" or "Education and Job Skills" from the Region's social-assistance page lands on a 404.
+**Recorded as defects, NOT as programme absences** — Emergency Assistance and OW employment supports
+both exist provincially and Niagara Region is the delivery agent.
+
+**The A-Z labels the pages better than the pages label themselves.** `/living/seniors/community-programs.aspx`
+is indexed as "**Adult Day Services**" and `/living/seniors/t-roy-adams-centre.aspx` as
+"**Dementia care**" — labels that do not appear in the page titles. The A-Z index is therefore a
+**synonym map**, useful beyond enumeration.
+
+**The seven named LTC homes** are each an A-Z entry with its own path
+(`/living/seniors/long-term-care/homes/<name>/default.aspx`): **Deer Park Villa · Gilmore Lodge ·
+Linhaven · Meadows of Dorchester · Northland Pointe · Rapelje Lodge · Woodlands of Sunset**, plus
+the **T. Roy Adams Centre** for dementia care. (Sub-agent 2 worked this silo — see its section.)
+
+### ⭐ Niagara Gatekeepers — HIGH, and it is the kind of number a caregiver keeps
+`/living/seniors/gatekeepers.aspx` — LOADED-OK (200, 12,816 B). Not reachable from any social-
+services or housing page; found only via the A-Z index.
+- **What it is, verbatim:** "a phone line that **anyone in the community can call** to help connect
+  at-risk older adults with programs and services… Referrals are made by the Niagara Gatekeeper
+  program to the most appropriate partner agency."
+- **How to reach it, verbatim:** "**Call 905-684-0968** if you know of a senior who may need the
+  help of an agency. **The line is open 8:30 a.m. - 8:30 p.m., 365 days a year. Calls are free.**"
+  "**All information is kept confidential and callers may remain anonymous.**"
+  "**Seniors looking for support may also call themselves.**"
+- **Who refers, verbatim:** "bank tellers, pharmacists, apartment managers, emergency services
+  personnel, **family members and neighbours**."
+- **Its published warning-sign list is a disability-relevant screen in all but name:** "Difficulty
+  communicating, including **confusion, memory loss**… Deteriorating home conditions, including
+  **extreme neglect or disrepair… excessive clutter**… Deteriorating health such as **difficulty
+  seeing, speaking or hearing, poor mobility or balance, recent falls**… **Decreased ability to
+  handle money or pay bills**… **Neglect or abuse (emotional, financial, sexual or physical),
+  isolation, wandering**"
+- **Partner agencies, verbatim:** "Home and Community Care Support Services Hamilton Niagara
+  Haldimand Brant · **Alzheimer Society of Niagara** · **Niagara Region Seniors Community
+  Programs** · **Niagara Region Mental Health Program**" — the last two are **Region-operated**,
+  and independently corroborate sub-agent 2's finding of a Region-run mental-health service.
+- **⚠ AGE:** the page says "older adults" / "seniors" and never states a number. Sub-agent 2
+  measured Seniors Community Programs at **55+**, which would put **55–65 inside our population**.
+  **Do not publish an age for Gatekeepers without settling it.** Also ⚠ the partner list still names
+  "**Home and Community Care Support Services HNHB**", a body renamed **Ontario Health atHome** —
+  the page is stale on that name.
+- **Confidence: HIGH** on the line, hours and referral rule; **MEDIUM** on scope for our population
+  pending the age question. **Already carried?** `grep -i 'Gatekeeper'` → 3 hits in `programs.csv`,
+  none of them Niagara (different programmes using the same ordinary word). **NEW.**
+
+### ⭐⭐ Niagara Prosperity Initiative — and one funded project HELPS PEOPLE APPLY FOR ODSP
+`/social-services/niagara-prosperity-initiative/projects.aspx` — LOADED-OK (200, 17,487 B). Found
+only via the A-Z index; it is not linked from the social-assistance landing page.
+- **What it is, verbatim:** "Niagara Region established the Niagara Prosperity Initiative in 2008,
+  providing an **annual investment to support poverty reduction and prevention activities**", funding
+  partnerships of two or more organisations under the **Niagara Poverty Reduction Strategy**.
+- **⭐ The find — Project 2 of the 2025–2027 cycle, verbatim:**
+  > "**Regional Essential Access to Connected Healthcare (REACH) Niagara** — Project name: Program
+  > for Addiction Treatment and Healthcare (PATH)… REACH staff will: Facilitate access to REACH
+  > primary care clinics, case management support, culturally informed peer led services… **Help
+  > clients complete an Ontario Disability Support Program application package and engage with
+  > Niagara Community Legal Clinic for appeals**"
+  **A Region-funded service whose published job includes filling in the ODSP application and routing
+  the appeal to the legal clinic.** That is the single hardest task in this whole landscape for a
+  family, it is funded through 2027, and it is on a page reachable only from an A-Z index.
+  `grep` → **REACH Niagara 0 hits · Niagara Community Legal Clinic 0 hits. Both NEW**, and the legal
+  clinic is a standing Layer 1 body type we carry for other areas.
+- **The other four 2025–2027 projects**, each naming its lead: **Niagara Peninsula Aboriginal Area
+  Management Board** (Kowaamjigewin — Indigenous youth employment) · **Gateway** (Intensive Outreach
+  Team — "clinical therapy and support to individuals struggling with acute mental health issues and
+  addictions referred through Niagara's **Situation Tables**… collaborate with homeless, mental
+  health **and developmental teams**, and the Niagara Assertive Street Outreach Team") ·
+  **Workforce Collective** (Bridges to Prosperity, with Prosper Canada — financial empowerment) ·
+  **Birchway Niagara** (After Care Support, with **Gillian's Place** — post-shelter support for
+  survivors of domestic violence and their children, including "**Financial assistance · Medical and
+  mental health services · Quality child care and after-school programs**").
+  `grep` → Birchway 0 · Workforce Collective 0 · NPAAMB 0 · Prosperity Initiative 0. **All NEW.**
+- **Currency:** the cycle is explicitly labelled **"2025 - 2027 projects"** — a dated, forward-dated
+  first-party artifact, which is strong currency evidence.
+- **Confidence: HIGH** for the funding and the project descriptions (the funder's own page).
+  **MEDIUM** for each project's intake route — the page names no phone number for any of them.

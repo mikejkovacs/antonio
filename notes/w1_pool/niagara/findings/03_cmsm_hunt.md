@@ -6,15 +6,30 @@ Direct URL probing and link-walking of `niagararegion.ca`, silo by silo, plus PD
 two open-data registers. **Zero WebSearch calls by me.** Every page was read for its BODY; nothing
 was recorded from a status code.
 
-### The false-200 detector, established FIRST (before any finding was recorded)
-| probe | code | bytes | md5 | title |
-|---|---|---|---|---|
-| `/zzzz-definitely-not-a-page.aspx` | 200 | 9,913 | `7003258b711c0a9350d5dc76062e88d7` | Page not Found - 404 Error |
-| `/qqqq-also-not-here.aspx` | 200 | 9,913 | `7003258b711c0a9350d5dc76062e88d7` | Page not Found - 404 Error |
-| `/main/ServiceList.aspx` | 200 | 9,913 | `16ebe1e71df0621f168c1b3a25738671` | Page not Found - 404 Error |
-| `/sitemap.aspx`, `/main/sitemap.aspx`, `/sitemap/default.aspx` | 200 | 9,913 | `16ebe1e71df0621f168c1b3a25738671` | Page not Found - 404 Error |
-Two unrelated wrong paths → byte-identical bodies. Every URL in the findings file was checked
-against those two hashes AND read for the content I came for.
+### The false-200 detector — ⚠ CORRECTED MID-RUN, and the correction matters
+| probe | code | bytes | `<title>` |
+|---|---|---|---|
+| `/zzzz-definitely-not-a-page.aspx` | 200 | **9,913** | Page not Found - 404 Error |
+| `/qqqq-also-not-here.aspx` | 200 | **9,913** | Page not Found - 404 Error |
+| `/main/ServiceList.aspx`, `/sitemap.aspx`, `/main/sitemap.aspx`, `/sitemap/default.aspx`, `/social-services/emergency-assistance.aspx` | 200 | **9,913** | Page not Found - 404 Error |
+
+**⚠ md5 IS NOT A STABLE DETECTOR ON THIS HOST, and I initially recorded it as one.** My sibling
+agent flagged it; I reproduced it directly. Every `niagararegion.ca` page — including the 404 body —
+embeds the **server clock down to the minute** in an HTML comment:
+`<!-- var serverCurrentMO = 08; var serverCurrentDD = 21; var serverCurrentYYYY = 2026;
+var serverCurrentDOW = 'Fri'; var serverCurrentHH = 14; var serverCurrentMM = 23; ... //-->`
+Measured: the SAME wrong path returned md5 `7003258b…` at `MM = 23`, `16ebe1e7…` at a later minute
+and `2b8761a4…` at `MM = 42`. A `diff` of two 404 bodies from different minutes shows **exactly one
+differing line — the clock comment.**
+
+**Correction to my own earlier note in this file:** the two md5s I first recorded as "two different
+false-200 variants" are **the same variant sampled in two different minutes**, not two variants.
+Both sides quoted, per the correction rule.
+
+**What IS stable, and what I actually relied on:** (a) the **byte length 9,913**, identical across
+every 404 in this run; (b) the **`<title>Page not Found - 404 Error</title>`** string; (c) the
+**paired-probe test** — two different wrong paths fetched together produce bodies that differ in
+nothing but the clock line. Use the title test. **Do not cache a 404 md5 on this host.**
 
 ### ⚠ The coordinator's NAV-ONLY PARTIAL RENDER check — applied, and how
 Every page I recorded as LOADED-OK is **verified by the presence of the specific content I quoted
@@ -38,7 +53,7 @@ in this pass** — I never asserted "the section contains exactly N pages."
 | `/robots.txt` | **200, 1,106 B, REAL.** Section names harvested. The way in. |
 | `/sitemap.xml` | **FAKE** — 404 body under 200 (Phase A finding, re-confirmed) |
 | `/sitemap.aspx`, `/main/sitemap.aspx`, `/sitemap/default.aspx` | all 404 bodies |
-| `/main/Service.aspx?footer=1` (A-Z Topics) | **200, 23,985 B, but the list is CLIENT-SIDE.** 37 hrefs total, all of them site chrome. Tried `?letter=D`, `?L=D`, `?alpha=D` — **all three returned the byte-identical 23,985 B page** (md5 `bbc064f685b7b8cf489b4829307b9cec`), i.e. the parameter is ignored and the A-Z content never arrives server-side. No JSON endpoint found in the inline JS (the only inline script sets `serverCurrentMO/DD/YYYY/DOW/HH/MM` and `globalDevice`). **The A-Z index is NOT usable as a server-side enumeration.** |
+| `/main/Service.aspx?footer=1` (A-Z Topics) | **200, 23,985 B. ⚠ I FIRST RECORDED THIS AS CLIENT-SIDE. THAT WAS WRONG — see the self-correction below.** It IS server-rendered: **172 entries**, ~150 real service links. The `?letter=`/`?L=`/`?alpha=` parameters ARE ignored (all three return the same 23,985 B body) — but the full list is already in the default page. |
 | `/search/default.aspx?q=disability` | **200, 11,701 B, but zero results server-side** — the body contains only the heading "Search niagararegion.ca" and site chrome. Site search is client-side. `robots.txt` also disallows `/search/`. **No server-side site search is available on this host.** |
 | Link-walking from section landing pages | **This is what worked.** Every finding came from it. |
 
@@ -155,3 +170,32 @@ about a shipped row is made here.
    document.** *Source:* the document itself.
    ⚠ This is an absence of PUBLICATION, not of ENTITLEMENT. Thorold is one of the Region's twelve
    and the Region's eligibility is region-wide.
+
+## ⚠ SELF-CORRECTION — my extractor under-enumerated, and the failure looked like a JS-rendered page
+My link regex required **double-quoted** `href="…"`. `niagararegion.ca` emits **single-quoted
+`href='…'`** and **uppercase `<A HREF=`**. Measured on `/main/Service.aspx?footer=1`:
+- double-quoted `href="…"` → **37** links (site chrome only) → I wrongly concluded "client-side"
+- single-quoted `href='…'` → **170**
+- uppercase `<A HREF` → **204**
+- quote-agnostic, case-insensitive → **172 unique entries**, ~150 of them real service links.
+
+A sibling agent hit the identical trap on the same host (6 vs 155) — independent reproduction.
+**Propagate: on this CMS a double-quote-only href regex silently under-enumerates, and the symptom
+is indistinguishable from a JavaScript-rendered list.** Re-running the A-Z with the fixed regex
+found three things the silo walk had missed: `/living/seniors/gatekeepers.aspx`,
+`/social-services/niagara-prosperity-initiative/projects.aspx`, and two further broken top-task
+links. **Corrected before the file was finalised; the earlier absence claim is withdrawn above.**
+
+## Broken links found on the Region's own social-services surface (all 404 bodies under HTTP 200)
+| URL | how it is advertised | where from |
+|---|---|---|
+| `/social-services/emergency-assistance.aspx` | "**Emergency Assistance** — Financial help in a crisis or emergency for those not receiving social assistance" | top task on `/social-services/default.aspx` |
+| `/social-services/employment-skills.aspx` | "**Education and Job Skills** — Work with your casemanager to create a plan…" / "Employment Programs" | top task on `/social-services/default.aspx` AND the A-Z index |
+| `/health/castle.aspx` | "**CASTLE Program**" | the A-Z index |
+**Recorded as defects, not as programme absences.**
+
+## Additional URLs (third pass, from the corrected A-Z enumeration)
+- `/living/seniors/gatekeepers.aspx` — LOADED-OK, 12,816 B — the 905-684-0968 line, 8:30–20:30, 365 days
+- `/social-services/niagara-prosperity-initiative/projects.aspx` — LOADED-OK, 17,487 B — the 2025–2027 project list incl. REACH Niagara's ODSP-application help
+- `/health/castle.aspx` — **404 body**
+- `/social-services/employment-skills.aspx` — **404 body**
