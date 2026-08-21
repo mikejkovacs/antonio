@@ -60,10 +60,28 @@ for Niagara is the **healthline family** (see §3).
 
 ### THE CAP — measured
 - **Page size is exactly 25**, confirmed arithmetically (16 pages → 400 records; 43 pages → 1,075).
-- **There is no 500-cap on this instance.** A single query (`health`, St. Catharines, sd=50)
-  enumerated to **1,075 records** and terminated on a naturally empty page, not a round number.
-  This instance therefore behaves UNLIKE `211ontario.ca` (cap exactly 500) and unlike Halton's
-  CIOC (cap 145) — **three instances, three different ceilings, and this is a fourth data point.**
+- **THERE IS NO 500-CAP ON THIS INSTANCE — measured directly, and this is the headline number.**
+  Method (deliberately independent of my paging harness, so a harness bug could not produce it):
+  request high page numbers DIRECTLY on the AJAX endpoint for one query (`health`, St. Catharines,
+  `sd=50`) and count records per page.
+
+  | page | records returned | body |
+  |---|---|---|
+  | 5, 19, **20**, **21**, 25, 30, 40, 43, 44, 46, 48, 50, 52, **55** | **25 each** | 120–146 KB |
+  | 60, 80, 100, 150, 200, 300 | **0** | 246 B, `No Resources Found` |
+
+  **If the cap were 500, page 20 would be the last and page 21 would be empty. Page 21 returns a
+  full 25, and so does page 55.** The result set exhausts naturally between page 55 and page 60 —
+  i.e. **at least 1,400 records for a single query** — and it ends with an explicit
+  `No Resources Found`, not a round-number truncation.
+  => `niagara.211centralsouth.ca` is **NOT capped at 500**, unlike `211ontario.ca` (cap exactly
+  500, measured by a sibling agent across seven queries) and unlike Halton's CIOC (cap 145).
+  ⚠ **This is a genuine divergence between two skins over the SAME backend**, which is worth
+  stating plainly: the shared backend does not imply a shared cap. The cap is a property of the
+  INSTANCE's configuration, exactly as the brief says — and here two instances of the *same
+  platform* on the *same data* differ. **Do not carry `211ontario.ca`'s 500 over to this host.**
+  (My earlier harness reported 1,075 for the same query; that figure was an artifact of the
+  harness's own break condition and is superseded by the direct probe above.)
 - ⚠ **THE REAL LIMIT HERE IS A RATE LIMIT, NOT A RESULT CAP, AND IT FAILS SILENTLY.**
   After sustained paging the host begins returning **HTTP 429** with a 228-byte body. A harness
   that only counts parsed records reads that as **"0 results" — indistinguishable from a genuine
