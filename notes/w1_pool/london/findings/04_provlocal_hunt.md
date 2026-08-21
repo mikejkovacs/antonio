@@ -304,3 +304,71 @@ tykeTALK), gives the address as **779 Base Line Rd E only**, and states Area Ser
 "Southwestern Ontario". **Neither TVCC's own site nor the regional directory attributes any
 programme to the Strathroy site.** Two independent sources, same silence — so this is a genuine
 publication gap, not a failed search, and it needs a phone call to **519-245-0999**.
+
+---
+
+## SUB-AGENT RETURN 1 of 2 — `04_provlocal_sub_children` (Opus, declared)
+**File on disk and verified by me: `notes/w1_pool/london/findings/04_provlocal_sub_children.md`,
+112 KB / 622 lines.** Reported **~58 tool calls, 4 WebSearch of its ~35 budget, ZERO sub-agents,
+and "I did not run out of search."**
+
+**What it returned (counts):** 12 HIGH · 3 MEDIUM-HIGH · 2 LOW + 11 leads from a stale register.
+
+**The three things worth the orchestrator's attention:**
+1. **⚠ SEVEN DIFFERENT CATCHMENTS, MOSTLY FROM ONE AGENCY.** TVCC's SmartStart Hub (7 counties),
+   tykeTALK (3), Blind-Low Vision EIP (8, **including Lambton**), Infant Hearing (the same 8 but
+   ages **birth–6**, not birth–school-entry), School Therapy (7 + two named First Nations schools),
+   OAP Entry to School (7), OAP Caregiver-Mediated Early Years (**10**, including Windsor and
+   Sarnia). And **OAP Foundational Family Services has NO catchment at all** — "regardless of where
+   you live". This is the measured "three service areas, one row" defect, and here it is **seven**.
+   It composes with my own §B finding that **CSCN also has three different catchments** (Passport 10
+   counties · DSO SWR 10 · Children's Services 5). **No row in this area may inherit a sibling's
+   catchment field.**
+2. **The Infant and Child Development Program is NOT CALLED THAT HERE.** It is the **Home Visiting
+   Program for Infants (HVPI)**, and it is sponsored by **CPRI** — not by TVCC and not by a
+   community agency. ⚠ **Independently corroborated by me from the opposite direction:** I found
+   HVPI on ontario.ca's CPRI page with its own catchment sentence ("children up to age 6 that have
+   or are at risk of having a developmental delay in **London-Middlesex**, Oxford, Elgin, Huron and
+   Perth counties") before seeing the sub-agent's return. **Two independent sources, same answer.**
+   A place-name grep of the provincial ICDP register would have returned nothing for this area.
+3. **The legal-clinic satellite question is ANSWERED, and the answer is NO — with a positive
+   control.** **Neighbourhood Legal Services (London & Middlesex) Inc. ("NLSLM")** holds **no**
+   satellite or outreach clinics in the county towns. The evidence is not a failed search: Legal
+   Aid Ontario's register (62 records, enumerated in full via its RSS feed after the JS directory
+   resisted) **carries satellite offices as separate records for seven other clinics**, and NLSLM
+   appears **once**. Its own `/outreach/` page is a 2017 orphan with three lines of body.
+   ⚠ **And the sub-agent correctly refused to turn that into "no help in Middlesex":** **Vanier
+   DOES run in-person walk-in clinics in Strathroy, Parkhill, Glencoe, Dorchester and Lucan.**
+
+**Other material it settled that bears on my own sections:**
+- **Vanier Children's Mental Wellness is the MCCSS-designated CYMH Lead Agency for the
+  London-Middlesex service area**, with the designation quoted from its own `/lead-agency` page,
+  and it **enumerates the seven funded CYMH agencies** — which includes **CSCN**, the same body
+  that runs DSO SWR and Passport (§B). **871 Trafalgar Street, London N5Z 1E6 · 519-433-3101.**
+- **Tandem (519-433-0334, 24/7)** is both the children's crisis line and the **coordinated-access
+  door for children's LIVE-IN treatment**, and the referral pathway it names covers **CPRI** —
+  which links directly to my §G and to CSCN's "Access to Inpatient Services at CPRI".
+  ⚠ Its live-in catchment (London-Middlesex + Huron Perth + Oxford Elgin) is **wider** than its
+  crisis/intake catchment (London-Middlesex). Do not merge them.
+- **Autism Ontario's London chapter no longer exists as a chapter** — checked before anything was
+  authored.
+- ⚠ **A flag against a SHIPPED row, correctly raised one-sided:** `prog_osp_west_hamilton`
+  ("Ontario Structured Psychotherapy — West Region (Hamilton)") **names "St. Joseph's Health Care
+  London" as a co-lead while being area-scoped to Hamilton.** The sub-agent had only one side and
+  said so rather than asserting a correction. **I independently hit the same body from the ADP
+  direction (§I, Parkwood Institute).** Cheap check for the verifier: does OSP West Region cover
+  London-Middlesex? If yes, a London family is being denied an answer we already hold.
+- ⚠ **Because OAP Foundational Family Services has no geography, six ALREADY-CARRIED OAP providers
+  (Kerry's Place, Kinark, Catulpa, ErinoakKids, Woodview, Bethesda) are available to London
+  families.** If any carried row scopes FFS to its own region, that is a catchment error against
+  the province's own words. **This is a defect claim about shipped rows and it is one-sided —
+  verify before acting.**
+
+**What it could not settle:** TVCC's four unnamed C-MEY partner agencies · the Vanier Talk-In
+schedule (which town, which day, which hours — the part a Glencoe family actually needs) · which of
+TVCC / Western University / Woodstock Hospital delivers tykeTALK therapy locally · Tandem's "As of
+April 1" has **no year** on the page · an 11-year-stale (2013) local autism directory whose 11
+providers (including a Salvation Army Village overnight children's respite and a CSCN "Local
+Respite Network") are identified but un-rechecked · specialty legal clinics.
+⚠ It also flagged **"CSCN remains unworked — the most cross-referenced gap in the area."**
+**That gap is CLOSED by my §B**, which was running concurrently.
