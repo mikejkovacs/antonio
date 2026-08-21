@@ -267,3 +267,66 @@ line, stated affirmatively: a fresh 200-call budget was granted for this pass an
 was spent by the parent agent**; both indexes yielded entirely to direct URL probing and taxonomy
 enumeration. My two sub-agents were each capped at 40 calls and report their own counts and their
 own ran-out lines in their hunt records.
+
+---
+
+## Sub-agent returns — declared
+
+### Sub-agent B (Opus, `claude-opus-5`, named explicitly) — the LEAD-pile walk
+**Files on disk: `_subagent_p13b_leadpile.md` (76,721b) and `_subagent_p13b_leadpile_hunt.md`
+(15,436b).** Reported **~57 tool calls, 2 WebSearch calls against a 40 cap, and explicitly NOT
+out of search — "the sweep is converged, not truncated."** Nothing committed or staged by it.
+
+**Verdicts on 20 assigned ids (18 blocks; O020+O315 and O017+O316 are paired):
+17 CLEARED-TO-CANDIDATE · 2 REJECTED · 1 STILL-UNSETTLED.**
+
+- **CLEARED:** O170 Tamir · O087 Causeway · O079 OILRC · O091 Neil Squire · O208 CCRW ·
+  O020+O315 ROSSS · O017+O316 The Good Companions · O013 The Glebe Centre · O212 Pathways to
+  Independence · O209 CNIB Ottawa Hub · O214 DEEN · O256 ACCESSCSS · O243 Le P'tit Bonheur ·
+  O205 Orleans-Cumberland CRC · O259 VHA Health & Home Support.
+- **REJECTED:** O213 Autism Ontario Ottawa CLC · O258 Parkinson Canada Eastern Ontario.
+- **STILL-UNSETTLED:** O257 DANEO — **which independently matches my own result**: the
+  organisation is real and named on a dated registry record, and its published domain does not
+  resolve. Two agents, two methods, same answer.
+
+**Both load-bearing age questions came back IN SCOPE, and both refute a listing:**
+- **O315 ROSSS — there is NO 65 floor.** Found via `page-sitemap.xml` (modified 2026-07-15), from
+  ROSSS's own "Are You Eligible?" heading: *"Services are available to seniors 55+, and adults
+  with disabilities."* **The 211 record's "minimum age 65 years" is refuted** — the disability
+  route is an OR with no age floor. The real gate is functional, not age: drivers *"are not
+  permitted to lift or transfer clients."* This settles scope ruling #4 in
+  `00_scope_rulings.md`, which had been filed PHONE.
+- **O013 Glebe / O017 Good Companions — NEITHER is seniors-only.** Good Companions publishes it
+  in one line: *"Community Support Services are available to seniors aged 55+ **and adults with a
+  physical disability age 18 or older**."* The Glebe Centre's own relaunched site: *"These
+  community programs are available to older adults **and adults with physical disabilities**"*,
+  with four streams naming disability or 18+, including LTC admission at 18+.
+
+**Its three most consequential dispositions:**
+1. **O259 VHA Health & Home Support — nearly lost to a title.** Its one index record reads
+   "…for Seniors" with eligibility "Older adults"; its own site (**`vhaottawa.ca` — NOT `vha.ca`,
+   which is a different Toronto organisation**) says it is *"the only provider of subsidized
+   Attendant Outreach Services in the greater Ottawa area"*, free, for adults and seniors with
+   irreversible physical challenges — plus **RITE**, a free 18+ health-and-benefits **navigation**
+   service with self-referral. A navigation service is the closest thing in this pool to what
+   this project itself does.
+2. **O013 Glebe — pass 1's "unresolved" was a CLIENT problem, and one worth recording:**
+   Cloudflare blocks curl **and `r.jina.ai`** — the challenge page names `cZone: 'r.jina.ai'`, so
+   the proxy is unusable against this host — but it clears in Chrome. The site had also
+   relaunched, so old URLs 404 as *moved*, per the brief's rule.
+3. **O256 ACCESSCSS — not a service organisation but the single front door for Community Support
+   Services across Ottawa and Eastern Ontario**, with published self-referral and caregiver-
+   referral rules. Three agencies in its own pile route their intake through it.
+
+**Two namesake traps it caught, both of which would have produced a wrong row:**
+`pathwaystoindependence.org` is a **California** charity — Pathways to Independence is
+`pathwaysind.com`; and a **different** "Le P'tit Bonheur" (Patro d'Ottawa's camp) **closed in
+January 2024** per Radio-Canada and must not be merged with the live City programme.
+
+**Independent convergence with my own work, unprompted:** B reached the same
+champlainhealthline record for **O087 Causeway**, dated 2026-06-03, and quoted the same
+eligibility sentence I did in Part 8 — arriving at it through a Chrome render of the SPA while I
+came through the index. Two modalities, one answer.
+
+**Spin-off leads it hands on:** EORC · SFOA · AISO · Shepherds of Good Hope · Autism Ontario
+East Region.
