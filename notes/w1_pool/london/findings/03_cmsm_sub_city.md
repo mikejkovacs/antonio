@@ -208,3 +208,287 @@ Separate program from discretionary benefits; City of London (single-tier, so th
 - **Employment Services Transformation:** OW employment services have moved into Employment Ontario. Named community employment providers on the page include **Hutton House** and **Leads Employment Services** — both disability-specialist employment agencies in London — plus Pathways Employment Help Centre, Goodwill Industries Career Centre, WIL Employment Solutions, Youth Opportunities Unlimited (YOU), London Training Centre, Collège Boréal, Fanshawe Community Employment Services, Nokee Kwe, ATN.
 - Drop-box / front-counter locations (8): Citi Plaza 355 Wellington St Suite 248 · South London Community Centre 1119 Jalna Blvd · Northland Mall 107-1275 Highbury Ave · Westmount Shopping Centre 785 Wonderland Rd S · East London Office 1-1835 Dundas St · Glen Cairn Resource Centre 244 Adelaide St S · **LUSO Community Services 1193 Oxford** · Canada Games Aquatic Centre 1045 Wonderland Rd N.
 - Redirect noted: `https://london.ca/application/application-social-services` → **HTTP 301** (redirects; not a content page).
+
+---
+
+### A1.9 — ESCALATION TO eSCRIBE: the annual Ontario Works Participant and Service Delivery Profile
+**How I got in (reusable method, worth recording).** The eScribe portal has NO working GET search URL (`/SearchResult.aspx?SearchText=…` → **404**). But there is an undocumented full-text document search behind `POST https://pub-london.escribemeetings.com/GetSearchData.asmx/GetSearchMeetingData`, form-encoded. It **must be POST** — the identical query as GET returns `{"iTotalRecords":0}` silently (a false negative that would have made me report a verified absence wrongly). Required params, discovered by walking its `Missing parameter:` 500s one at a time:
+`searchText · filterbyMeetingTypeIds · filterbyMeetingTypeNames · filterByDate · filterByMeetingDocumentTypes · filterByExtensions · filterByLanguage · includeConflicts · includeComments · sEcho · iDisplayStart · iDisplayLength`
+All filters may be empty strings; `includeConflicts`/`includeComments` must be `true`/`false`. Double-quoting the searchText gives a **phrase** search (`discretionary benefits` → 1,296 hits OR-matched; `"discretionary benefits"` → **27** hits). Results carry `FileStream.ashx?DocumentId=<n>` links. Helper scripts left at the scratchpad as `ess.py` / `es_search.sh`.
+
+**The document that carries the operational layer:** *2023 Ontario Works Participant and Service Delivery Profile*, Report to **Community and Protective Services Committee**, **December 2, 2024**. Prepared by **Jeannette Castillo, Manager, Ontario Works**; Submitted by **Tim Smuck, Director, Life Stabilization**; Recommended by **Kevin Dickins, Deputy City Manager, Social and Health Development**.
+Source PDF: `https://pub-london.escribemeetings.com/FileStream.ashx?DocumentId=112924` — **LOADED-OK** (application/pdf, 10,416,869 bytes, 213 pages; report at pp. 168–182 of the merged package). Prior years in the same series (all on eScribe): 2022 profile → CPSC Oct 24 2023; 2021 → CPSC Nov 29 2022; 2020 → CPSC May 11 2021; 2019 → CPSC Dec 1 2020; 2018 → CPSC May 28 2019.
+
+#### ⚠ THE CMSM SCOPE SENTENCE — the City states it in its own words
+> "**The City of London is the Consolidated Municipal Service Manager (CMSM) responsible for administering the Ontario Works program for London and Middlesex on behalf of the Ministry of Children, Community and Social Services (MCCSS).**"
+> "Data referenced from MCCSS is reflective of the **London CMSM which includes the City of London and County of Middlesex**."
+
+**Note the asymmetry this creates and carry it precisely: the City is CMSM for London AND Middlesex for the Ontario Works PROGRAM, but its DISCRETIONARY BENEFITS pot is restricted to Londoners.** Those two facts are both true and are easy to conflate. A Middlesex resident's OW file is administered under the London CMSM; their discretionary benefits are not.
+
+#### ⚠ THE DISCRETIONARY BENEFITS FUNDING FORMULA — and it counts ODSP cases
+> "**Discretionary Benefits for social assistance recipients is funded at $10 per case per month with caseload equaling the sum of the average monthly Ontario Works caseload and the average monthly ODSP caseload within the delivery partner's geographic area.**"
+
+This is the provincial envelope (the O.Reg. 136/98 cap), and it independently confirms the ODSP answer from the funding side: **the province funds London's discretionary benefits on a caseload base that explicitly includes the ODSP caseload.** That is the structural reason ODSP recipients are eligible. Also note the two other OW envelopes described: "Basic Financial Assistance is fully funded by the province… Program Delivery funding… Cost sharing… split 50/50 between the ministry and the City of London."
+
+#### ⚠ THE ITEM LIST — the fullest enumeration that exists anywhere, verbatim
+> "**The Discretionary Benefits program helps with items and services related to health, safety, and physical well-being to those in receipt of Ontario Works, ODSP and low-income Londoners who meet established income eligibility criteria. Services include emergency dental, dentures, eyeglasses, beds, appliances, moving costs, baby needs (cribs/car set/stroller) and utility assistance for those who have exhausted the Housing Stability Bank or other programs. Discretionary Benefits also aids with the cost of funerals, ensuring individuals without financial means receive quality end-of-life services.**"
+
+Two items here appear NOWHERE on london.ca and are genuine additions:
+- **"baby needs (cribs/car set [sic — car seat]/stroller)"** — an unpublished discretionary category.
+- **"utility assistance for those who have exhausted the Housing Stability Bank or other programs"** — this SETTLES the utility-arrears question and, critically, **names the sequencing: the Housing Stability Bank is tried FIRST, discretionary benefits is the backstop.** That is a routing fact of real value: sending a family straight to Discretionary Benefits for a hydro arrear is the wrong first call.
+
+And one more, from the purchase-voucher paragraph — **PROSTHETICS ARE IN SCOPE after all**:
+> "The Purchase Voucher system allows an individual to obtain a product from a vendor without a financial exchange. Once the individual has received their item(s), the vendor submits the signed purchase voucher to the City for payment. **The top categories for purchase vouchers include dentures, eyeglasses, appliances/beds, and prosthetics.**"
+
+**So "prosthetics" is not merely eligible — it is one of the FOUR TOP purchase-voucher categories by volume in London.** It appears in no council policy and on no web page. This is the single most consequential correction to §A1.6, and it is directly on our population.
+
+#### Volumes actually delivered in 2023 (all verbatim from the report's tables)
+| Table 15 – Emergency Dental Program | 2023 |
+|---|---|
+| # of individual client dental services | 2,301 |
+| # of procedures completed | 10,938 |
+| # of full dentures | 704 |
+| # of partial dentures | 583 |
+(Table 15's own footnotes cite "Social Services Portal: Purchase Voucher Report 2023" and "**Accerta Annual Summary Report 2023**" — i.e. **the emergency dental benefit is claims-administered by Accerta**, the same administrator used for provincial dental programs. Not stated on any City web page.)
+
+| Table 16 – Purchase Vouchers by Income Stream | 2023 |
+|---|---|
+| Non-Social Assistance Recipients (LICO after tax) | 460 |
+| **ODSP Clients** | **1,893** |
+| Ontario Works Clients | 2,263 |
+(⚠ **ODSP clients are 41% of all purchase vouchers issued — nearly as many as OW clients.** The strongest possible evidence that this is a real, heavily used ODSP-facing benefit, not a technicality.)
+
+| Table 17 – Funerals by Income Stream | 2023 |
+|---|---|
+| Non-Social Assistance Recipients (LICO after tax) | 199 |
+| Ontario Works and ODSP Clients | 119 |
+| Warrants to Bury (provincially legislated) – included in above counts | 61 |
+> "Funeral coverage includes **funeral service, burial or cremation and interment as chosen by the next of kin**."
+
+#### Adjacent, and highly relevant to our population — the psycho-vocational assessment pathway
+The same report documents a City-run route from OW onto ODSP that families never hear about:
+> "Psycho-vocational assessments to provide insight into barriers to employment and/or learning success. · Linking clients to additional professional and specialized services and supports, person directed planning and employment supports through **Developmental Supports Ontario (DSO)** including assistance in moving toward ODSP supports."
+> "In 2023, **230 individuals had a psycho-vocational assessment completed by a qualified Psychologist**. As outlined in Table 13, **155 individuals were successfully granted eligibility for the Ontario Disability [Support] Program (ODSP) as a result of the assessment findings**. Of those granted ODSP, 216 were eligible for **Developmental Services Ontario (DSO)** supports… **The average length of time these individuals were in receipt of Ontario Works prior to grant was 13.7 years.**"
+
+| Table 13 – Psycho-Vocational Assessment Outcomes | 2023 |
+|---|---|
+| Total Assessments Completed | 230 |
+| ODSP Granted | 155 |
+| Average # of years on OW prior to ODSP grant | 13.73 years |
+| DSO Eligible | 216 |
+| In Appeal / Pending Decision | 6 |
+| Denied / Withdrawn | 5 |
+| OW File Closed / Lost Contact | 1 |
+
+**Carry this. A City of London Ontario Works caseworker can arrange a free psycho-vocational assessment by a qualified psychologist, and in 2023 that assessment converted to an ODSP grant in 67% of cases — for people who had averaged 13.7 years on OW first.** For an undiagnosed adult with a learning or developmental disability stuck on OW, this is the highest-leverage thing on the City's entire menu, and it is published nowhere except this committee report. Ask the Ontario Works caseworker for a psycho-vocational assessment. Confidence HIGH (City's own numbers); currency Dec 2024 reporting on 2023.
+Also: "Life Stabilization also supported **959 individuals and/or families in obtaining an increased level of financial stability through ODSP**" in 2023.
+Also: the City became **Service System Manager for integrated employment services** ("London Regional Employment Services (LRES)") effective **January 1, 2024** — announced March 2023 by the Ministry of Labour, Immigration, Training & Skills Development. So the City holds TWO system-manager mandates.
+
+**REVISED verdict on the brief's item checklist, after eScribe:**
+- **prosthetics → ✅ IN SCOPE** (top-4 voucher category) — upgraded from "NOT EVIDENCED".
+- **utility arrears → ✅ IN SCOPE**, but second in line after the Housing Stability Bank — upgraded from "PROBABLE".
+- **baby needs (crib / car seat / stroller) → ✅ IN SCOPE** — a category the brief did not even ask about.
+- **medical transportation · ADP co-payment top-up · diabetic and surgical supplies · hearing aids · wheelchair repairs · incontinence supplies · orthotics → still NOT EVIDENCED** after reading the council policy, the service page, three application PDFs and the annual profile report. See the verified-absence note in the hunt log.
+- **Per-item dollar maximums: STILL NOT PUBLISHED ANYWHERE.** The annual profile reports volumes, not rates. I consider this a genuine non-publication rather than a search failure — see the hunt log for grain/method/source.
+
+---
+
+## ASSIGNMENT 3 — the City's housing silo, in service-manager terms
+
+### A3.1 — HOUSING ACCESS CENTRE + the centralized RGI registry
+URLs, both **LOADED-OK**, both footer-dated **"Last modified: Tuesday, August 11, 2026"** (10 days old — excellent currency):
+- https://london.ca/living-london/community-services/homeless-prevention-housing/community-housing (HTTP 200, 211,069 b)
+- https://london.ca/living-london/community-services/homeless-prevention-housing/community-housing/frequently-asked (HTTP 200, 220,441 b — this is the substantive one, ~16K of prose)
+
+**⚠ THE MIDDLESEX SENTENCE — the City side confirms it serves the County, verbatim:**
+> "**The Housing Access Centre, part of Housing Stability Services at the City of London, connects eligible households with community housing in London and Middlesex County.**"
+> "There is a high demand for community housing in **London and Middlesex County**."
+Repeated on the FAQ: "Household Income Limits in **London and Middlesex**".
+**So housing and discretionary benefits diverge: the Housing Access Centre IS the single door for the whole CMSM area including the eight Middlesex municipalities; discretionary benefits is not.** Confidence HIGH.
+And you need not already live here: "**Do you have to be living in the City of London to apply for RGI/community housing? No.** You can apply for community housing in the City of London while living outside the city. If you would like to apply to live in RGI/community housing outside of London, you will need to contact the local community housing agency in that city/town to apply — **housing applications are not transferrable within municipalities**."
+
+**Contact / apply:** Housing Access Centre, **355 Wellington Street (Citi Plaza), Second Floor, Suite 248**, Monday–Friday 8:30 a.m.–4:30 p.m. · **hac@london.ca** · **519-661-4663** (phone hours Mon–Fri 9 a.m.–4 p.m., closed statutory holidays). Online application plus a **Building Selection Form**; a paper form is mailed on request ("If you require an application form, let us know and we'll mail it to you"). There is a **Community Housing Application Checklist**, an **Online Application Tutorial Video**, an **Eligibility Video** and a **Waitlist Video**, each with a French version.
+⚠ **Incomplete applications are rejected outright, not held:** "the Housing Access Centre stopped accepting incomplete applications at the end of November 2022. Beginning December 1, 2022, if you submit an incomplete application, it will be returned to you in its entirety with a checklist explaining what is missing." "**You will not be added to the waitlists for your chosen buildings until we have submitted a complete application for your household.**"
+⚠ **ID rule that trips people up:** "the Housing Access Centre requires identification which proves that the applicant and all household members have status in Canada. **We do not accept driver's license, Ontario Photo Cards, health cards and some other forms of ID.**"
+
+**Eligibility (verbatim, complete):**
+> "To be eligible for community housing, applicants must be: **16 years of age or older and be able to live independently** · Each household member must have eligible status in Canada, such as Canadian citizen, permanent resident, refugee or refugee claimant · No member of the household has a deportation order, departure or exclusion order under immigration Act · No household member owes arrears for rent or damages to any Ontario community housing unit, unless a repayment agreement is in place and being maintained · Income below household income limits for our community"
+⚠ **"…and be able to live independently"** is a real and under-appreciated barrier for our population. Note it alongside the age floor of **16**.
+⚠ **You must have income to qualify:** "**I do not have an income - am I eligible for RGI/community housing? No.** Individuals who are 16 years or older who apply for RGI/community housing must be in receipt of income to qualify… **You will be asked to apply for Ontario Works social assistance if you do not qualify for any other source of income.**"
+Home ownership: "you may be eligible… however you must agree to **sell your home or property within six months** of moving into a RGI/community housing unit. A **Divestment Form** must be signed."
+
+**THE WAIT — the City's own words, and it refuses to estimate:**
+> "**Most applicants wait several years for housing, and some households may wait longer than 10 years.** City staff cannot predict how long you will wait and **cannot provide a more specific wait time if you call about your application.**"
+> "Community housing is **not** emergency housing. If you are experiencing homelessness, are at risk of homelessness, or are living in an unsafe situation, contact **Coordinated Access at 519-661-4663**."
+Staying active: "An **annual update will be mailed to you every two years** to request updated information." (sic — the City's own sentence is self-contradictory; carry as-published.)
+
+**⚠ THE ONE-OFFER RULE — quoted in full because it is the highest-stakes rule in the whole silo:**
+> "As a result of changes to the **Housing Services Act, 2011 O. Reg 367/11 under Section 32.2 and 38, effective January 1, 2021, applicants will only receive ONE offer of RGI housing. If you do not accept this offer, you will be removed from the centralized community housing waitlist.** This rule applies to all applicants on the centralized community housing waitlist. It is critical that you keep your contact information and Building Selection form updated. Please review your options carefully and **select only buildings and communities that you wish to live in.** You may update your building selections at any time."
+And the 48-hour clock that precedes it: "The housing providers will contact you directly **by phone** when you reach the top of the waitlist… **You will have 48 hours to respond. If you cannot be reached within 48 hours, the provider will contact the next person on the list.**"
+**Practical consequence for a family: after a wait that can exceed ten years, a missed voicemail can end the application. Keep the phone number current with HAC and answer unknown numbers.**
+
+**Rent:** "RGI rent is based on approximately **30% of your household gross monthly income**. Additional charges may apply depending on whether utilities are included. **If you are receiving assistance from Ontario Works or the Ontario Disability Support Program, your rent is based on a pre-determined rent scale.**" ← the ODSP-specific rent rule.
+**Where the units are:** "Community housing units are available in publicly-owned community housing (**London Middlesex Community Housing**), in certain **co-operative housing, non-profit housing and some private market buildings**."
+**Rent Supplement (RS) units:** "Some housing options on the Building Selection forms are noted as 'RS'. These units are in **privately owned buildings**. Tenants in Rent Supplement units are required to pay their RGI portion of rent to the private landlord and the City of London provides the rent supplement portion to cover the remainder of the rent."
+**Affordable ≠ community housing:** "The affordable housing projects in the city are building[s] that have received funding from the City of London… available to the general public at a **low-end average market rate**. To apply for these buildings, **you must apply directly through the property manager of the building. The HAC does not maintain a waitlist for affordable housing buildings.**"
+
+#### ⚠ THE DISABILITY HOOK IN THE RGI SILO — what exists, and what does NOT
+The brief asked whether there is a disability / medical / accessibility priority. **Read carefully, because the answer is mixed and the honest answer is more useful than a hopeful one.**
+
+**(a) There is NO disability, medical or accessibility SPECIAL PRIORITY.** The City's published Special Priority categories are exactly two, both statutory:
+> "**I am a survivor of domestic violence** - is there any housing support available? Yes, if you have left an abusive relationship in the past 3 months or are still living with the abuser, you might be eligible for **Special Priority Status**." (Request for Special Priority Form)
+> "**I am a survivor of human trafficking**… you might be eligible for **Special Priority Status-Human Trafficking**." (Request for special priority (human trafficking) form)
+No third category appears. **Verified absence, stated with its grain:** across the community-housing page and its full FAQ (both re-read in full, both dated 2026-08-11), the strings "disab", "accessib", "medical priority" and "special needs" were checked; the ONLY priority categories published are DV and human trafficking.
+**(b) The local URGENT status route was CLOSED:** "**As of September 25, 2024, new Urgent Status applications are no longer being accepted.** Applications with Urgent Status that were submitted before this date will continue to be processed." ← This matters a lot: any older advice telling a disabled applicant in London to seek "urgent status" is now wrong. Confidence HIGH, dated.
+**(c) But a "special needs housing" stream DOES exist — it surfaces only in the appeal rights.** The FAQ's internal-review list is the only place it appears:
+> "You may request an internal review if you disagree with **eligibility for RGI/community housing, size of unit, priority category, amount of RGI payable, eligibility for special needs housing**."
+**That is a published, appealable determination called "eligibility for special needs housing" — so the category is live in London's system even though the City publishes no page describing it.** This is the thread a family should pull. Confidence MEDIUM-HIGH that the stream exists (it is named in a rights statement); confidence LOW on its criteria, which are unpublished. Flagging as an open item worth a phone call to HAC.
+**(d) THE REAL, PUBLISHED, USABLE ACCESSIBILITY LEVER is the extra-bedroom rule — and it names disability circumstances explicitly:**
+> "**What bedroom size would I be eligible for?** The unit size is determined by our local rule regarding occupancy standards. One bedroom for any two members who are spouses. One bedroom for each additional member of the household. **Additional bedrooms may be approved with supporting documentation based on extensive medical equipment, joint custody of a child or the need for a part-time caregiver.**"
+**So the way a disabled applicant's needs enter London's RGI system is through the occupancy standard, not through a priority: submit supporting documentation for "extensive medical equipment" or "the need for a part-time caregiver" and you can be approved for an additional bedroom.** That is concrete, published, appealable ("size of unit" is on the internal-review list), and almost nobody knows it. This is the single best housing-silo hook for our population.
+**(e) Building-mandate refusals cut both ways.** A provider may decline to offer a unit on five statutory grounds, two of which bear on disability:
+> "Household does not meet the building provider's mandate - For example, if a 40 year old applied to a senior's building. · Housing provider has reasonable grounds to believe household will be unable to pay the rent… · The housing provider is a co-op and the household is unable to accept the co-op responsibilities. **For example, the household member has many medical issues preventing them from contributing.** · The unit will be a shared living situation and the provider believes it is not reasonable grounds for the household to reside in a shared accommodation… · Within the past 5 years, a member of the household has had their previous RGI tenancy terminated due to a serious offence…"
+⚠ The City's own worked example of a co-op refusal is a household member with "many medical issues" — worth knowing before a family selects co-ops on the Building Selection Form.
+**(f) Over-housing and transfers:** "After 12 months from the date you were notified that you were over-housed, you will be required to **re-apply to the waitlist and select a minimum of five housing preferences**, not including your current housing location. Every year that you continue to be over-housed, you will be required to select five more building selections, **up to a maximum of 20**." Internal transfers go "directly through your housing provider"; moving outside that provider's portfolio means "you must **re-apply through the Housing Access Centre and you will be placed on the waiting list based on a NEW application date**… transfers within the system can take many years."
+**(g) Absence rule:** "If you do not provide notice to your provider and are **away for 90 days, you may lose eligibility**." (Relevant to a long hospital or rehab admission — tell the provider.)
+**(h) Appeal:** "complete a '**Request for Internal Review**' form **within 10 business days** of receiving eligibility decision. A 'Request for Internal Review' decision will be processed within 10 business days and you will be notified in writing."
+**(i) Housing Division Notices:** "Housing Division Notices (HDNs) are **policies, procedures and directives established by the service manager** to ensure consistent program delivery." A complete list is published on london.ca — this is where London's unpublished local rules (including, plausibly, the special-needs and modified-unit rules) actually live. Named here as the highest-value next target for a follow-up pass.
+**(j)** Landlord/tenant issues outside community housing → **Landlord and Tenant Board, 1-888-332-3234**.
+
+### A3.2 — CANADA-ONTARIO HOUSING BENEFIT (COHB), London delivery
+URL: https://london.ca/living-london/community-services/homeless-prevention-housing/canada-ontario-housing-benefit-cohb — **LOADED-OK** (HTTP 200, 212,643 b). Footer: **"Last modified: Wednesday, August 19, 2026"** — **two days before this sweep. The freshest page in the entire assignment.**
+
+**⚠ THE HEADLINE, AND IT CONTRADICTS THE USUAL ADVICE: in London you CANNOT apply for COHB.**
+> "**In London, COHB is a referral-based program and is not open for direct applications from the public. Households cannot apply directly or ask the City of London to refer them for the benefit.**"
+> "Participating community agencies identify households for referral based on provincial program requirements, local housing priorities, and available program capacity. The agencies provide the names of referred households to the City of London. The City of London reviews each referral to confirm that the household meets eligibility requirements."
+> "**If a participating community agency identifies you for a possible COHB referral, the agency will contact you directly.**"
+> "Community agencies and housing support providers that are **not** participating in the referral process **cannot** submit COHB applications or referrals on behalf of clients."
+**So the correct guidance for a Londoner is: get connected to a participating agency; do not phone the City.** Confidence HIGH, dated two days ago.
+
+**⚠ DISABILITY IS A NAMED PRIORITY GROUP, AND DISABILITY AGENCIES ARE NAMED REFERRERS:**
+> "Provincial guidelines identify several priority groups for the program, including: Survivors of domestic violence or human trafficking · People at risk of or experiencing homelessness · Indigenous persons · Seniors · **Persons with disabilities** · Young adults (including those leaving the child welfare system)"
+> "Participating referral agencies include organizations delivering community housing, homelessness, Indigenous, newcomer, youth, **disability**, senior-serving, and violence prevention programs."
+> "COHB has limited annual program capacity. **Being part of a priority group does not guarantee that a household will be referred for or receive a COHB benefit.**"
+
+**Amount formula (verbatim):**
+> "For most households, COHB pays the **difference between 30% of the household's income and the average market rent in the area**. For households receiving social assistance, COHB generally pays the **difference between the household's shelter allowance and its rent and utility costs**."
+> "The benefit is **tied to the household rather than a specific housing unit and can be used anywhere in Ontario.**"
+
+**Eligibility (verbatim, complete):** Canadian citizen / permanent resident / refugee / refugee claimant for every member · must rent and permanently live in Ontario · income below the limits below · "**The household must be on, or eligible for, a community housing waitlist and meet the same eligibility requirements as applicants for Rent-Geared-to-Income housing**" · "must not already receive Rent-Geared-to-Income assistance or another housing benefit, **except for the shelter portion of Ontario Works or Ontario Disability Support Program benefits**" ← the ODSP-compatibility sentence, important · must not own a livable home (move out within 90 days, sell within 12 months) · no deportation/departure/exclusion order · "**no outstanding rent arrears, unless they are participating in a repayment agreement that is in good standing**" · able to meet annual tax filing and reporting to the Ministry of Finance · "**The household must agree to be removed from the Community Housing Waitlist if a COHB benefit is accepted**" ← ⚠ **the trade-off nobody explains: accepting COHB costs you your place on the RGI waitlist.** For a family ten years into a wait, that is a genuine decision, not a formality.
+
+**⚠ Household income limits — and note the GEOGRAPHY, which is NOT the CMSM boundary:**
+> "For households in the **City of London, Middlesex Centre and Thames Centre**, the current maximum household income limits are:"
+
+| Unit size | Maximum household income |
+|---|---|
+| Bachelor unit | $41,500 |
+| 1-bedroom unit | $56,000 |
+| 2-bedroom unit | $65,500 |
+| 3-bedroom unit | $71,000 |
+| 4-bedroom unit or larger | $83,500 |
+
+**Only three municipalities are named — London, Middlesex Centre and Thames Centre — not all nine of the CMSM area.** That is the London CMA/census boundary the province uses for market rent, not the service-manager boundary. A resident of, say, Strathroy-Caradoc or Lucan Biddulph falls under a different income-limit table. **Do not state these limits as "London and Middlesex".** Confidence HIGH (the City's own enumeration); the other Middlesex municipalities' figures are the County sub-agent's lane.
+
+**Process and timing:** referral → City reviews → household invited to apply → application reviewed locally → sent to the **Ministry of Finance**, which makes the final decision. "Ministry of Finance processing times may vary, but applications are **typically processed within six to eight weeks**." "If approved, **monthly payments are issued directly to the household**, or, if the household chooses, **to its landlord**." Afterwards "ongoing program management is handled by the Province through **ServiceOntario and the Ministry of Finance**" and "**The City of London is not involved in annual reviews, renewal decisions, extensions or benefit calculations** after a household has been approved."
+**Ministry of Finance: 1-888-544-5101, TTY 1-800-263-7776.**
+**Annual renewal:** "Eligibility is reviewed annually. **Annual renewal packages are issued each spring** and must be completed by the deadline… Households that do **not** complete their annual renewal requirements **may lose eligibility for the program and may not be eligible for reinstatement**." ⚠ A hard, unforgiving deadline — worth a calendar reminder.
+**⚠ FIRST AND LAST MONTH'S RENT — a separate, barely-known top-up:**
+> "**Households currently receiving COHB may be eligible to receive assistance with first and last month's rent when moving to a new rental unit. This assistance is available once per household during participation in the COHB program.** Current COHB recipients who are planning to move and have not previously received this benefit can contact the City of London at **COHB@london.ca**."
+**Funding horizon:** "COHB is **currently funded until 2029**. There is no guarantee that funding will continue after that date."
+**On the Middlesex routing question the brief raised (the County's Community Navigator, 519-930-1012):** the City's page does **not** name a County route, and does not name Middlesex at all in its COHB text. It describes a single City-administered referral funnel fed by "participating community agencies". A County Community Navigator would be *one such participating agency*, which is consistent with both sides — but **the City side does not corroborate the phone number and I am not asserting it.** Grain: the full COHB page as at 2026-08-19; method: full read + string check for "Middlesex" (present only in the income-limit line); source: london.ca. **UNSETTLED from the City side.**
+
+### A3.3 — HOUSING STABILITY FUNDS (rent arrears / last month's rent / utility arrears)
+**⚠ The City does NOT administer this itself. It is City-funded and Salvation-Army-delivered, and that changes who you phone.**
+City page (https://london.ca/living-london/community-services/homeless-prevention-housing/community-supports-services — **LOADED-OK**, 215,343 b, footer "Last modified: Monday, March 23, 2026"), verbatim:
+> "**Housing Stability Bank**: A financial assistance program **led by the Salvation Army Centre of Hope** that helps low-income Londoners secure or maintain housing. The program may help with **rental arrears, last month's rent, or emergency utility costs**, and also connects people with additional supports."
+
+**City reporting on it** — *2024 Housing Stability Action Plan annual update*, Report to Community and Protective Services Committee, **June 9, 2025**; source `https://pub-london.escribemeetings.com/FileStream.ashx?DocumentId=116932` — **LOADED-OK** (9,072,624 b PDF), pp. 65 and 75:
+> "**A total of 2,906 individuals and families were assisted through the Housing Stability Bank in 2024. The Housing Stability Bank provides eligible low-income Londoners assistance with rental arrears, first/last month rent and utility arrears through LOANS OR GRANTS.**"
+Five-year series from Appendix A, "# of individuals and families assisted through the Housing Stability Bank": **2020: 1,815 · 2021: 1,466 · 2022: 2,012 · 2023: 2,249 · 2024: 2,906**; "The metric measure for this action is 1,700 households per year. The 5-year average is 2,089."
+
+**Operator detail** (Salvation Army Centre of Hope's own listing, https://www.southwesthealthline.ca/displayservice.aspx?id=15538 — **LOADED-OK**, "This information was last completely updated on **April 17, 2026**"; corroborated at https://centreofhope.ca/housing-stability-bank/ — LOADED-OK):
+> "Rental Assistance Program - **Interest-free loans** to assist with rental arrears, **first month's rent (ODSP RECIPIENTS ONLY)** and/or last month's rent"
+> "Emergency Utility Assistance - **Grants** (until grant funds are exhausted annually) **or interest-free loans** to assist with utility arrears (gas, electricity or water)"
+> "**Low-income Energy Assistance Program (LEAP)** - Intake agency for LEAP for low-income customers of **London Hydro** to help pay overdue bills"
+> "**Ontario Electricity Support Program (OESP)** - Ongoing assistance applied directly as credit on the bills of eligible low-income electricity consumers/households"
+**⚠ "First month's rent — ODSP recipients only" is a disability-specific carve-out that exists nowhere else in London's housing stack.** Everyone else can get last month's rent; only ODSP recipients can get FIRST month's too. High value, easy to miss.
+**Eligibility (verbatim):** "Applicants must **reside in London** * must meet income requirements * must be **employed or receiving a regular source of income, such as OW, ODSP, CPP or pension** * must have **paid back any previous loans** to the Housing Stability Bank * **must attend eligibility appointment**"
+**Fees: "Free". Area Served: "London"** ← ⚠ **NOT Middlesex.** Another City-only pot, like discretionary benefits, and unlike the Housing Access Centre.
+**How to apply:** "**LEAP and other HSB programs: Call or visit website** * availability of rental assistance on a monthly basis dependent on funding, **check early in the month for updated application availability**" ← ⚠ a monthly funding window; apply early in the month. Gas utility arrears route differently: "**Emergency Utility Assistance - Gas: Call United Way of Greater Simcoe at 1-855-487-5327 for intake**".
+**Contact:** Salvation Army Centre of Hope, **281 Wellington St, London N6B 2L4** · **519-964-3663 ext 300** · londoncoh.hsb@salvationarmy.ca (also housing@centreofhope.ca) · Mon–Fri 8am–4pm · Wheelchair Accessible · Program Manager **Melissa Jeffrey**.
+**Maximum: NOT PUBLISHED.** Grain: the Salvation Army's own program page, its healthline listing (Apr 2026), and the City's page and its 2025 committee report — none states a dollar cap. Method: full read of all four + string search for "$". Source: centreofhope.ca, southwesthealthline.ca, london.ca, eScribe. **Verified absence of a published maximum**, not a failure to look.
+
+**Sequencing rule worth carrying explicitly:** the City's own OW report says discretionary-benefits utility help is "for those who have exhausted the **Housing Stability Bank** or other programs". So for a hydro/gas/water arrear in London the order is **(1) Housing Stability Bank / LEAP / OESP → (2) City Discretionary Benefits as backstop.**
+
+**Also from the same 2025 report — the scale of the problem, in the City's numbers:**
+> "As of December 31, 2024, there were **1,914 unique individuals on the City's By-Name List (BNL)**… In addition, the City's **Community Housing waitlist increased by 329 households, reaching a total of 7,311 households in 2024**."
+> "Increasing the number of housing stability support workers increased to **79 in 2024** through the implementation and expansion of the **Housing Identification Program (HIP)**."
+> Housing allowances (HIP): 2020: 215 · 2021: 432 · 2022: 387 · 2023: 406 · **2024: 418**. "**Housing Allowances pay the difference between the cost of rent and the household ability to pay. Housing Allowances are available to eligible households working with housing support programs.**" ← a separate, referral-gated rent top-up distinct from COHB and from RGI. Target 150/yr; 5-yr average 371.6.
+HSAP status for 2024: "**105 (89%) actions are completed and ongoing · 7 (6%) actions are in progress · 6 (5%) actions have been identified with future targets**" out of "the total 118 actions in the HSAP plan".
+
+### A3.4 — COORDINATED ACCESS (the front door when the need is now)
+URL: https://london.ca/living-london/community-services/homeless-prevention-housing/coordinated-access — **LOADED-OK** (206,069 b), footer "Last modified: **Monday, August 10, 2026**".
+> "A coordinated access approach allows staff to actively work to **prevent and divert** households from an experience of homelessness by assessing their situation and connecting them to financial, social service sector and natural supports."
+> "Individuals and families experiencing or at risk of experiencing homelessness can be connected to **outreach, emergency shelters and housing support programs**, depending on the circumstances."
+**Contact: Housing Stability Services, 355 Wellington Street (Citi Plaza), Second Floor, Suite 248, Mon–Fri 8:30–4:30 · homelessprevention@london.ca · 519-661-4663 (phone Mon–Fri 9–4) · toll-free 1-833-932-2297.**
+Note the same 519-661-4663 number serves BOTH the Housing Access Centre and Coordinated Access, from the same suite — a single physical front door for the housing silo.
+
+### A3.5 — SUPPORTIVE HOUSING — the disability-specific providers, read in full
+URL: https://london.ca/living-london/community-services/homeless-prevention-housing/directory-affordable-supportive — **LOADED-OK** (223,538 b), footer "Last modified: **Friday, July 03, 2026**".
+> "The developments below are funded in partnership with the **Government of Canada, the Province of Ontario and the City of London**."
+> "**Supportive Housing Rentals** — Residents living in a supportive housing building receive **formal support from a local social service agency to maintain their tenancy and live independently in the community**."
+
+**⚠ THE DISABILITY-SPECIFIC SUPPORTIVE HOUSING, verbatim and complete — this is the highest-value list on the City's whole housing surface for our population:**
+
+| Address | Restriction / referral route | Units | Population target (quoted) |
+|---|---|---|---|
+| **164 Albert Street** | "Tenants referred by **Dale Brain Injury Services**" | "One bedroom **fully accessible** units" | "**Individuals with acquired brain injuries** (partnership with Dale Brain Injury Services, DBIS)" |
+| **1554 & 1555 Allen Place** | "Tenants are referred by the **Alice Saddy Association**" | "One and two bedroom units **fully accessible**" | "**Adults with development[al] disabilities who may also have a physical disability or dual diagnosis** referred by the Alice Saddy Association" |
+| **193 Clarke Road, London** | "**Participation House**" | "One bedroom units"; Accessibility: **Yes** | "**Adults with Autism Spectrum Disorder (ASD)** who require modest quality housing close to services and transportation" |
+| **590 Grosvenor Ave** | "Tenants are referred by the **Alice Saddy Association**" | "Bachelor, one and two bedroom units"; "**3 wheelchair accessible units**" | "**Adults with development[al] disabilities who may also have a physical disability or dual diagnosis**" |
+| **446 King Street** | Phone **519-473-2427** | "Bachelor and one bedroom units **fully accessible**" | "**Singles/Adults with special needs**" |
+| **356 Dundas Street, London** | "Tenants are referred by **Indwell**" — 1-866-529-0454 | — | "**Adults who require support**" |
+| **332 Richmond Street** | "Tenants are referred by **Youth Opportunities Unlimited**" — 519-434-6500 x367 | "One bedroom units" | "**Youth aged 16-24**" |
+| **744 Dundas Street — Embassy Commons** | 1-866-529-0454 (Indwell) | "One bedroom apartments" | "**Specialized housing with supports**" |
+| **329-331 Richmond Street** | www.you.ca | "Bachelor - one and two bedroom apartments"; Accessibility: **Yes** | "**Specialized housing dedicated to youths**" |
+| **122 Baseline Road West** | "**Tenants referred by City of London waitlist**" | "One, two and three bedroom apartments"; Accessibility: **Yes** | "Adults, families and seniors" |
+
+**Read the referral column, not the address: FOUR of these buildings are not applied for at all — you get in by being a client of Dale Brain Injury Services, the Alice Saddy Association, Participation House, Indwell or YOU.** For a family with an adult child with a developmental disability, dual diagnosis or ABI in London, the route into supportive housing is *through the agency*, not through the Housing Access Centre waitlist. That is the single most actionable fact in Assignment 3.
+
+**Affordable (non-supportive) buildings serving MIDDLESEX COUNTY** — the directory covers the whole CMSM area, and these are the County-side entries: **516 Albert St, Strathroy** (accessible: Yes) · 534 Albert St, Strathroy · 602 Albert St, Strathroy (all 1-888-836-7620) · **111 Craig Street, Ailsa Craig** (accessible: Yes, lromphf@hotmail.com) · **159 Main Street, Glencoe** (1-888-836-7620) · **173 Main Street, Glencoe — Glencoe Senior's Apartments**, "Seniors 60+", accessible: Yes · **113 Hamilton Street, Komoka — Komoka Seniors Apartments**, "Seniors 65+", accessible: Yes.
+**London affordable buildings marked "Accessibility: Yes"** (relevant when a family needs a physically accessible unit outside the supportive stream): 122 Baseline Rd W · 390 Burwell St (Ormah Gibson Tower, 519-455-6080) · 25 Centre St (info@yad.ca) · 45 Centre St (519-681-5774) · 440 Clarke Rd (Zerin Development) · 1045 Dundas St · 1090 Hamilton Rd · 1109 Hamilton Rd (Residenza Italia, "Seniors 60+") · 1166 Hamilton Rd · 1453 Huron St (Huron Pines Housing Cooperative, 226-289-3088) · 1461 Huron St (Gethsemane Gardens) · 570 Nelson St (Nelson Place) · 380 Princess Ave · 390 Princess Ave ("Seniors 60+") · 129 Riverside Dr (Lido Place) · 333-337 Southdale Rd · 77 Tecumseh Ave (Tecumseh Place) · 770 Whetter Ave.
+**Indigenous housing** (the page's own note: "The Aboriginal housing rentals located in the city of London are **not** rent-geared-to-income housing"): **Atlohsa Native Family Healing Services Inc.** (family violence, safe shelter, "serves the urban aboriginal population in the city of London and surrounding area") · **Four Feathers Housing Co-Operative** in partnership with **Ontario Aboriginal Housing Services (OAHS)**, **519-667-3328**.
+Directory contact: Coordinated Access, homelessprevention@london.ca, 519-661-4663 / 1-833-932-2297.
+
+### A3.6 — LONDON & MIDDLESEX COMMUNITY HOUSING (LMCH)
+URLs (external to london.ca, all **LOADED-OK** via browser UA): https://www.lmch.ca/ · https://www.lmch.ca/about-us · https://www.lmch.ca/accessibility-lmch · https://www.lmch.ca/contact-us. (`https://www.lmch.ca/accessibility` → **404**.)
+> "**The City of London funds LMCH as the Service Manager for social housing. We manage a portfolio of 3,311 units in 32 communities.**"
+> "London & Middlesex Community Housing (LMCH) provides safe, affordable housing to **more than 3,300 households across the City of London and Middlesex County**. We serve **seniors, families, singles, newcomers, and people living with a range of social and economic challenges**."
+> (home page) "LMCH provides **3,286 housing units across 32 properties for more than 5,000 people**." ⚠ the two figures on LMCH's own site differ (3,286 vs 3,311) — carry the range, not a single number.
+**⚠ Serves Middlesex: YES**, stated plainly ("across the City of London and Middlesex County"). LMCH is a City-funded local housing corporation; **you do not apply to LMCH — you apply through the Housing Access Centre**, which the City's FAQ confirms ("Community housing units are available in publicly-owned community housing (London Middlesex Community Housing)…").
+**Accessibility (their dedicated page, policy "approved by the Board in November 2025"):**
+> "LMCH is committed to providing equitable and inclusive access to housing, services, and employment. We are guided by the **Accessibility for Ontarians with Disabilities Act, 2005 (AODA)** and the **Ontario Human Rights Code**… **If you need an accommodation, accessible format, or support, we are here to help.**"
+> Commitments include "**Removing physical and systemic barriers · Providing accessible communication formats upon request · Supporting tenants with documented accessibility needs · …Meeting or exceeding accessibility standards in new construction and major renovations**"; accessible customer service includes "**Accepting support persons and service animals · Providing notice of service disruptions**".
+**⚠ There is a dedicated accessibility contact — use it for an accommodation request: accessibility@lmch.ca · 519-434-2765.**
+**Office / general: 1299 Oxford Street East, Unit 5C5, London ON N5Y 4W5 · 519-434-2765 · care@lmch.ca · Mon–Fri 8:30–4:30. After-hours emergency maintenance: 519-434-2765, press 3 (24/7).** Maintenance requests: lmch.ca/maintenance.
+**LMCH does NOT publish a count of accessible/modified units.** Grain: lmch.ca home, about-us, accessibility-lmch and contact-us pages, read in full 2026-08-21; method: full read + string check for "accessible unit", "barrier-free", "modified". Source: lmch.ca. **Verified absence of a published accessible-unit count.** The City's directory does give per-building accessibility flags (§A3.5), which is the nearest published substitute.
+Leadership (for escalation): CEO **Paul Chisholm**; COO Sara De Candido; Director, Asset Renewal John Krill.
+
+### A3.7 — Rental Housing Support (City's landlord-licensing / property-standards lever)
+URLs **LOADED-OK**: https://london.ca/living-london/community-services/rental-housing-support (219,126 b, "Last modified: Monday, February 24, 2025") and `/information-tenants` (214,159 b).
+Worth carrying because it is the ONE housing lever the City actually controls for a private-market tenant:
+> "**Please be aware that the City of London does not enforce the Residential Tenancies Act nor participate in the Landlord & Tenant Board. These are matters of the Province.**"
+> "…the City of London has a series of by-laws that ensure all properties - including rentals - maintain specific standards regarding **heat, running water, ventilation, general repairs**…" — the named by-laws are **Vital Services (heat, electricity, water (hot & cold))**, **Property Standards (pests, property safety, and maintenance)**, Sound & Noise, Yard and Lot Maintenance, Residential Parking, Unauthorized Parking Area, Residential Rentals (30+ days), Short-term Accommodations (<30 days).
+Three-step complaint route: **Step 1** tell the landlord **in writing** ("Text messages or other electronic messages, emails, or an electronic form submitted through a website are all considered to be written"; keep copies — "Proof of your requests and communications may be required"); **Step 2** submit a Request for Service — **519-661-2489 · service@london.ca · Service London Portal** (or enforcement@london.ca with the "Rental Unit Inspection Form"); **Step 3** a Municipal Law Enforcement Officer contacts you "within a few days" and may inspect — "**Inspections must be scheduled weekdays between 8am and 4pm**" — then "Staff will inform the property owner directly of any and all by-law infractions".
+Also here: a **Rental Unit Repair Licence** regime governing **N13 renovictions** (tenant and landlord information pages).
+Named tenant-support partners on the City's page: **Canadian Centre for Housing Rights · City of London Housing Access Centre · London ACORN · Life@Spin · Mission Services London · Neighbourhood Legal Services (London & Middlesex) · St. Leonard's Community Services**. ⚠ **Neighbourhood Legal Services (London & Middlesex)** is the legal-aid clinic and is the right referral for an eviction or an ODSP/OW appeal.
+**Landlord and Tenant Board: 1-888-332-3234.**
+
+### A3.8 — Homelessness system partners named by the City (for routing, not as rows)
+From the Community supports & services page (2026-03-23), the City's own enumeration — recording it because several are disability-relevant and none is on a disability-labelled page:
+**Emergency shelters:** Mission Services of London – Men's Mission ("men aged **16 and older**") · Rotholme Family Shelter (families) · Unity Project for Relief of Homelessness (adults; "emergency shelter, supportive housing, and housing stability programs") · Salvation Army Centre of Hope · Zhaawanog Shelter (Indigenous women and children) · Anova (gender-based violence; "second stage housing supports").
+**Outreach:** London Cares ("street outreach, supportive housing, and housing stability services… **Outreach workers operate 24 hours a day**") · 519Pursuit.
+**Health / mental health / addiction:** London InterCommunity Health Centre · **Canadian Mental Health Association Thames Valley Addiction and Mental Health Services** ("provides **housing supports**, mental health care, addiction services, and case management") · **HART Hub (Homelessness & Addiction Recovery Treatment Hub)** · Ontario Aboriginal HIV/AIDS Strategy (OAHAS) · Regional HIV/AIDS Connection ("transitional housing options such as the **John Gordon Home** for people living with HIV or HCV").
+**Drop-in:** Ark Aid Street Mission · My Sisters' Place · Atlohsa Family Healing Services · **London Coffee House** ("a welcoming space for individuals experiencing **mental health challenges**, social isolation, or housing instability") · Youth Opportunities Unlimited (YOU).
+**Neighbourhood resource centres (4):** Crouch · Northwest London · South London · Glen Cairn.
+**Crisis lines:** Kids Help Phone · **Reach Out** ("free, confidential **24-hour** information, support, and crisis service for people experiencing **mental health or addiction** challenges in **London and surrounding communities**") · **Southwest Healthline** ("A directory of health and social services in **London and Middlesex County**").

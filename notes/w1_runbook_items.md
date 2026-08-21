@@ -979,3 +979,76 @@ Two things this is NOT: it is not a labour disruption (the owner ruling says tho
 rows), and it is not a dissolution. It is **a live programme that cannot currently be joined** —
 and the honest row says so with its date, because "call this number" is wrong for a family today
 and right again whenever intake reopens. **Not settleable from the index; it goes to the ledger.**
+
+## 59. ⚠ THE ORCHESTRATOR NAMED A HOST THAT DOES NOT EXIST — `niagarahealthline.ca` is NXDOMAIN
+
+**My error, and it went into a task prompt.** I told the Niagara index agent to sweep
+`niagarahealthline.ca`. **It does not resolve.** The real host is **`hnhbhealthline.ca`** — the
+region shares its healthline with Hamilton, exactly as it shares its DSO, Passport agency and
+home-care region, which is precisely the fact I had recorded two items earlier and did not apply.
+
+**An agent that took the instruction literally would have concluded Niagara has no healthline** —
+a false absence over a whole platform, caused by the brief rather than by the sweep. The agent
+caught it and relayed the correction rather than recording the null.
+
+**The rule: a hostname in a BRIEF is a hypothesis, not a fact.** Where a brief names a source,
+the agent probes it and reports what it found, and the orchestrator does not get to assert
+infrastructure it has not touched. (Same class as the `middlesex.ca` 200-with-"Page not found"
+and the parked `viamonde.ca`: the difference is that this one came from me.)
+
+## 60. ⚠⚠ THE HEALTHLINE SPLITS A REGION INTO TWO, AND THE SECOND HOLDS THE WORST-SERVED TOWNS
+
+**Measured in Niagara.** `hnhbhealthline.ca` serves the region as **two separate values** —
+`region=Niagara` and `region=NiagaraNorthWest` — which return **different records**. And
+**Grimsby, Lincoln and West Lincoln appear ONLY in NorthWest.**
+
+Those are the same three municipalities that have **no Ontario Works counter, no fixed-route
+transit, and an explicit in-town exclusion on specialized transit**. **A single-region sweep
+reports the worst-served corner of the area as empty** — the failure compounding exactly where a
+family has the least to fall back on.
+
+**The rule: enumerate a platform's REGION PARAMETER before sweeping it**, the same way the cap is
+established empirically. An area is not one value just because it is one area.
+
+### ⭐ And the two-runs trap now has a MACHINE-READABLE discriminator
+
+v1.14 says healthline listing pages render two alphabetical runs under one heading and the
+restart IS the region boundary — detectable only by eye. **It is detectable in the markup:** the
+repeaters are **`rptRegionalServices` vs `rptOtherServices`**, separated by the literal label
+*"These services are located outside of Niagara, but provide service to Niagara."* Caught live on
+one node where reading them as one list turned **2 in-region records into 7**.
+
+Nobody needs to spot an alphabetical restart again. Split on the repeater id.
+
+## 61. ⚠ TWO SKINS OVER ONE BACKEND HAVE DIFFERENT CAPS — do not carry a sibling's number
+
+I relayed "the cap is 500" to the Niagara agent from the Ottawa and Waterloo measurements.
+**Wrong for that instance.** `niagara.211centralsouth.ca` is the same WordPress + Findhelp
+`dataportal` plugin over the same province-wide 211 database — and **pages 20, 21, 25, 30, 40,
+44, 50 and 55 each returned a full 25**, with 60+ empty. **≥1,400 records for one query.**
+
+**A cap is a property of the DEPLOYMENT, not of the platform or the backend.** Establish it per
+instance, every time, by direct high-page probe — and note the agent did it *independently of its
+own harness*, which is what caught it.
+
+⚠ **Two more silent-failure modes from the same probe, and both invert a defence this project
+already uses:**
+- **`latitude`/`longitude` are MANDATORY; zeros silently widen the query to province-wide.** A
+  search with `latitude=0` returned Toronto, Peel and London records for a Niagara sweep.
+- **Sustained paging triggers a 429 with a 228-byte body that reads as "0 results"** — and **the
+  LEGITIMATE empty page is 160 bytes.** So a `len > 500` block-detector treats a real empty page
+  as a block and backs off forever, while treating the 429 as data. **A size threshold is not a
+  block detector**, in either direction. That is the counterpart to the nav-only partial render
+  (item 46): size tells you nothing at either end of the scale.
+
+## 62. A LIVE RECALL DEFECT IN THE INDEX ITSELF — the region-wide service scoped to one town
+
+Niagara's **region-wide specialized-transit record (94190774) carries `Service Area(s): Pelham`**.
+A caregiver in the other **eleven** municipalities searching by need will never be shown the
+service that covers them.
+
+This is not our defect and we cannot fix it — but it is a fact about the instrument that changes
+how its output is read: **an index's own catchment field can be wrong in the narrowing direction**,
+which means a record's ABSENCE from a municipality's result set is not evidence, and a sweep that
+searches per-community (correctly) will miss exactly the region-wide services that matter most.
+**Search per community AND region-wide, and diff the two.**

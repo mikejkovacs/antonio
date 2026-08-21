@@ -1029,3 +1029,405 @@ only via the A-Z index; it is not linked from the social-assistance landing page
   first-party artifact, which is strong currency evidence.
 - **Confidence: HIGH** for the funding and the project descriptions (the funder's own page).
   **MEDIUM** for each project's intake route — the page names no phone number for any of them.
+
+---
+---
+
+# SUB-AGENT RESULTS (both declared; model **Opus** named explicitly on each spawn)
+
+Full verbatim files are committed alongside this one:
+`03_cmsm_sub1_property_tax.md` (736 lines) and `03_cmsm_sub2_children_ltc.md`.
+What follows is the load-bearing merge.
+
+## ▣ SUB-AGENT 1 — "Niagara property-tax relief silo" (SILO 5). Opus. ~45 tool calls, **2 WebSearch.**
+Asked for: the regional instrument nailed down (by-law, Municipal Act section, deferral vs
+cancellation vs rebate, amount, deadline, interest, repayment triggers); the twelve municipal
+counters with an advertises-it-or-not column; the Thorold question settled; and the disability-
+relevant municipal extras. No sub-agents of its own. **Did NOT run out of search.**
+
+### ⭐ THE REGIONAL INSTRUMENT — SETTLED, and Phase A's by-law number is WRONG
+**By-law 96-2006 is current. By-law 87-2001 is REPEALED** — a repeal-and-replace, not an amendment.
+Its own clause 6, verbatim:
+> "6) That this by-law shall come into force and take effect on January 1, 2006 at which time
+> **Regional Municipality of Niagara By-law 87-2001 shall be repealed.**"
+Title: "BY-LAW NO. 96-2006 — A BY-LAW TO ESTABLISH CRITERIA FOR APPLICATIONS FOR TAX DEFERRALS BY
+LOW-INCOME SENIORS AND LOW-INCOME DISABLED PERSONS." Passed **October 19, 2006** (Peter Partington,
+Regional Chair; Pam Gilroy, Regional Clerk) — and **deemed in force retroactively to 1 Jan 2006.**
+**⚠ The PDF is hosted by FORT ERIE, not by the Region** —
+`forterie.ca/media/dqqj3yem/regional-by-law-96-2006-seniors-disabled-tax-deferral.pdf` (LOADED-OK,
+52,868 B, 3 pp). The Region publishes it at no findable path. **Both sides quoted, per the
+correction rule:** Phase A's grid says "the Region's By-law 87-2001 deferral in all twelve (Fort
+Erie's page cites 96-2006; both numbers appear)"; the by-law itself says 87-2001 is repealed.
+**96-2006 is the one to carry.** Why both circulate: **Grimsby still serves the OLD form**, whose
+page footers read "Regional Municipality of Niagara / By-law 87-2001 / Page 1 of 3."
+
+- **Statute: Municipal Act, 2001, s.319**, verified verbatim on ontario.ca. The by-law's own recital:
+  > "WHEREAS **Section 319 of the Municipal Act, 2001** … **requires** the Regional Municipality of
+  > Niagara to pass a by-law providing for deferrals or cancellation of, or other relief in respect
+  > of, all or part of a tax increase … for persons assessed as owners who are, or whose spouses
+  > are, (a) low-income seniors …; or (b) **low-income persons with disabilities as defined in the
+  > by-law**."
+  s.319(2) makes it **mandatory** ("shall pass"); **s.319(5)** makes an upper-tier by-law apply to
+  lower-tier and school taxes automatically; **s.319(9)** bars interest for 2001+ years.
+- **It is a DEFERRAL — not a cancellation, not a rebate.** Fort Erie says it in terms:
+  > "It is important to note **this is not a rebate program but rather a deferral** to pay a portion
+  > of your property taxes at a later date."
+- **⭐⭐ THE DISABILITY HOOK — the by-law's own definition of "owner", and it is WIDER than the
+  Region's website admits:**
+  > "'owner' means an individual who owns eligible property and who is, or whose spouse or same-sex
+  > partner is: i) at least 65 years of age and in receipt of, **or has made application for**, the
+  > monthly Guaranteed Income Supplement …; or ii) **disabled and in receipt of, or has made
+  > application for, benefits under the Ontario Disability Support Program (ODSP).**"
+  **TWO things the websites hide, and both widen who we can say yes to:**
+  1. **The ODSP branch has NO AGE FLOOR.** Branch (ii) carries no age term at all. **Fully inside
+     our 0–65 population** — this is a disability tax measure that a 34-year-old ODSP recipient who
+     owns their home qualifies for, and every page leads with "seniors".
+  2. **A PENDING ODSP APPLICATION QUALIFIES** — "in receipt of, **or has made application for**".
+     The Region's page says only "in receipt of on-going benefits" and **understates it**.
+     Corroborated by the application form: "If an application for benefits is pending approval or
+     under appeal, a photocopy of the completed application must be attached."
+  3. And the **spouse route**: the owner qualifies if their **spouse or same-sex partner** meets the
+     test ("who is, **or whose spouse or same-sex partner is**").
+- **Amount, verbatim from the by-law:** "'eligible deferral amount' means that part of the **tax
+  increase** for the taxation year in which the application is made **which is in excess of two
+  hundred dollars ($200.00)**"; 4(c) "The tax increase must be greater than $200"; **4(d) "The
+  accumulated amount of the tax deferral cannot exceed 50% of the current assessed value"**;
+  4(a) "Only current taxes but not tax arrears"; 4(b) "Only one deferral granted per owner per
+  eligible property per year."
+  **Plain-language value: you defer only the year-over-year INCREASE above $200 — not $200 of tax
+  and not the bill. If taxes rose $650, you defer $450.** A small annual number that compounds.
+  Do not let a caregiver expect their tax bill to go away.
+- **Interest: NONE.** 3(c) verbatim: "**No interest charges shall accrue on property taxes deferred
+  pursuant to this by-law.**" Three sources (by-law, s.319(9), municipal pages).
+- **⭐ Repayment triggers — RICHER than the application form, and caregiver-critical:** 3(a)
+  verbatim: "The deferred taxes must be repaid in full as soon as: i) the property is sold; ii) on
+  tax sale; **iii) the owner dies**; iv) the owner's title is transferred (**excluding transfer of
+  ownership to spouse**); or **v) when the property or owner ceases to be eligible … including when
+  an application for GIS or ODSP is rejected.**" And 3(b): "Tax relief amounts … **are not
+  transferable to others or the estates of deceased owners.**"
+  **Two things to tell a family:** death of the owner IS a trigger (the application form omits it),
+  but transfer to a **spouse** is expressly excluded; and **if the ODSP application you qualified on
+  is later REJECTED, the whole deferred balance falls due at once** — a real risk when applying on
+  a pending application.
+- **Stricter terms the web pages soften:** 2(a) principal residence **"for the full year"** for
+  which the deferral is sought (not merely "own and occupy"); 2(c) prior years' taxes paid in full;
+  "principal residence" as defined by the **Income Tax Act**; and the applicant must permit "the
+  local municipality to independently verify all documentation."
+- **Deadline: February 28 of the following year** (Region page; unchanged).
+- **⭐ The counter, defined generically — this is what decides Thorold:** "'**Treasurer' means the
+  Treasurer of the lower-tier municipality within which an eligible property is located.**"
+  **The by-law names no municipalities and contains no list at all.**
+
+### ⭐ THE THOROLD QUESTION — SETTLED (a), (b) and (c)
+**(a) Thorold IS absent from the Region's application form.** The July-2024 form (LOADED-OK,
+157,351 B, PDF v1.7, 4 pp, fully extracted) lists **exactly ELEVEN** municipal addresses on page 4.
+Thorold is not among them. Corroborating defect on the same form: **Grimsby's postal code is wrong.**
+**(b) 905-227-6613 ext. 235 VERIFIED** — published **four separate times** on thorold.ca's own
+property-tax page under the title "**Tax Clerk**", email **taxes@thorold.ca**, current to 2026
+billing. **No call was made.** *(I verified this independently on my own leg — two independent
+paths, same answer. See "SILO 5 (my own leg)" above.)*
+**(c) VERDICT: a FORM-MAINTENANCE DEFECT, not real non-participation. Confidence MEDIUM-HIGH.**
+The legal chain is three-stranded: s.319(2) makes the by-law mandatory; **s.319(5)** makes an
+upper-tier deferral by-law apply to lower-tier taxes automatically — a lower-tier neither opts in
+nor out; and **by-law 96-2006 contains no municipality list**, defining the counter as "the
+Treasurer of the lower-tier municipality within which an eligible property is located". Thorold is
+within the Regional Municipality of Niagara. The Region's own tax calculator, **on the same page as
+the deferral text, enumerates all twelve including Thorold**; and Thorold's own tax page confirms it
+collects the regional levy ("tax rates set annually by the Region … are also included on your
+property tax bill").
+**Stated plainly as a gap:** no Thorold council or staff document affirmatively administering the
+deferral was found, and no Region document explaining the omission. **The practical question —
+will Thorold's Tax Clerk process an application on the day — is not settled by any document.**
+**What this supports us telling a Thorold family:** apply on the Region's form, address it to the
+**Municipal Treasurer, City of Thorold** (by-law cl. 5 and form cl. 11 both require the local
+Treasurer), and **call 905-227-6613 ext. 235 / taxes@thorold.ca first.** That is a counter nobody
+publishes and we can supply it.
+⚠ Sub-agent 1 explicitly **declined to carry forward a search engine's unsourced claim that Thorold
+"participates"** — the right call.
+
+### THE TWELVE COUNTERS — 8 of 12 advertise the regional deferral, 4 do not
+**Phase A's four non-advertisers (NOTL, Pelham, Thorold, Welland) are ALL CONFIRMED — none refuted.**
+
+| municipality | advertises it? | tax counter as published | email |
+|---|---|---|---|
+| **Fort Erie** | **YES — best in class** | Tax Collection, 1 Municipal Centre Dr., L2A 2S6 · 905-871-1600 · fax 905-871-9984 · submit to "Corporate Services – Attention Treasurer" | taxcollection@forterie.ca |
+| **Grimsby** | YES — **but ships the REPEALED 87-2001 form** | Finance – Property Taxes, 160 Livingston Ave., L3M 0J5 · 905-945-9634 · fax 905-945-5010 | taxes@grimsby.ca |
+| **Lincoln** | **YES — richest page in Niagara** | Property Tax Inquiries, 4800 South Service Rd., Beamsville L3J 1L3 · 905-563-2799 · "the Tax Clerk at the Town of Lincoln" | propertytaxinquiries@lincoln.ca |
+| **Niagara Falls** | YES **+ runs its own** | Taxation and Assessment Officer, **905-356-7521 ext. 4214** · submit to "Finance Department – Attention City Treasurer", 4310 Queen St., PO Box 1023, L2E 6X5 | taxes@niagarafalls.ca |
+| **Niagara-on-the-Lake** | **NO** | Revenue Coordinator, **905-468-3061 ext. 230** · Town general 905-468-3266 | (role mailbox on notl.com) |
+| **Pelham** | **NO** | Taxation Clerk, 20 Pelham Town Square, Fonthill L0S 1E0 · **905-980-6678** | taxes@pelham.ca |
+| **Port Colborne** | YES (names it, no detail) | Tax Department, 66 Charlotte St., L3K 3C8 · 905-835-2900 (Customer Service) · **no tax-specific email published** | customerservice@portcolborne.ca |
+| **St. Catharines** | **YES — under a "Disability Assistance Programs" heading** | Financial Management Services / Citizens First, 50 Church St., PO Box 3012, L2R 7C2 · **905.688.5600** · **TTY: type 711** | CitizensFirst@stcatharines.ca |
+| **⭐ Thorold** | **NO** | **Tax Clerk, 905-227-6613 ext. 235** · tax dept general 905-227-6613 | **taxes@thorold.ca** |
+| **Wainfleet** | YES (one sentence) | Supervisor of Accounting, **905-899-3463 ext. 276** · fax 905-899-2340 | (role mailbox on wainfleet.ca) |
+| **Welland** | **NO** | Finance, Civic Square, 60 East Main St., L3B 3X4 · **905-735-1700 ext. 2171** · fax 905-732-1919 | finance@welland.ca |
+| **West Lincoln** | YES | 318 Canborough St., Box 400, Smithville L0R 2A0 · 905-957-3346 · fax 905-957-3219 | treasury@westlincoln.ca |
+
+(Sub-agent 1 also recorded two named officers, at NOTL and Wainfleet. **Prefer the role titles and
+extensions above** — named individuals churn, per the project's own convention.)
+**Every one of the twelve is legally obliged to administer it (s.319(5)) regardless of whether it
+says so.** For **NOTL, Pelham, Thorold and Welland we know something the resident's own municipality
+does not tell them** — a proactivity opportunity, in the project's own terms.
+
+### The disability-relevant municipal extras — in scope
+- **⭐ St. Catharines Payment Extension Program — ODSP-ONLY, and NO AGE TEST.** A water/wastewater
+  due-date extension to the last working day of the month. In-person application. It sits under the
+  City's "Disability Assistance Programs" heading, which sub-agent 1 confirmed is a real heading.
+- **Niagara Falls City deferral** — $500/yr, max 10 years, $5,000 cap, GIS **or ODSP**, applications
+  **Aug 1 – Oct 31**, mandatory pre-authorized payment plan, **$150 one-time discharge fee**, and
+  **mutually exclusive with the regional deferral** ("you cannot apply to both in the same tax year").
+- **⭐ Niagara Falls $102 tenant water rebate — GIS or ODSP, RENTERS ONLY, Aug 1 – Oct 31.**
+  **The only item in this entire family that reaches a non-owner.** Together with the Niagara
+  Renovates landlord stream, it is one of only two Niagara instruments that reach a disabled tenant.
+- **Lincoln-documented "Compassionate Relief Due to Sickness or Extreme Poverty"** — an **Assessment
+  Review Board** route that **CANCELS rather than defers**, deadline **Feb 28 of the following
+  year**. Province-wide, so **likely available in all twelve** though only Lincoln documents it.
+- **Region-wide "Homes built for people with disabilities"** — MPAC exemption of **10% of assessed
+  value** of a new home built to accommodate a person with a disability who would otherwise need
+  institutional care. **1-866-296-6722 / enquiry@mpac.ca.**
+- **s.357/358 cancellation** on fire, damage or demolition — deadline the last day of February of
+  the following year (documented by West Lincoln, Lincoln and Pelham).
+- Not disability-specific but relevant: **Welland Special assistance program** routed via **The Hope
+  Centre 905-788-0744 ext. 221** alongside the Niagara Emergency Energy Fund; **Niagara Falls
+  temporary property tax penalty and interest credit** (50% of penalty/interest, applications
+  **Aug 4 2026 – Feb 29 2028**, council report **CS-2026-32**, July 14 2026) — a genuinely new find.
+- **Seniors-only, out of our population, one line each:** Fort Erie SURF ($140/yr, 65+ GIS —
+  ⚠ page not opened by sub-agent 1, stated as a gap); Welland low-income senior water rebate
+  ($531/yr, 65+ GIS, ≤100 m³, apply by **May 1**); St. Catharines Water and Wastewater Senior
+  Credit; Ontario Senior Homeowners' Property Tax Grant (up to $500).
+
+## ▣ SUB-AGENT 2 — "Niagara children's services + LTC silos" (SILOS 3, 4, 6). Opus. 74 tool calls, **6 WebSearch.**
+Asked for: child care fee subsidy with its disability stream; **Special Needs Resourcing with every
+agency, grepped from RAW HTML**; the domiciliary-hostel/residential-care per-diem class; municipal
+LTC homes; and Region-funded community support / adult day / homemaking, reading eligibility on
+every `/seniors/` page. No sub-agents of its own. **Did NOT run out of search.**
+
+### ⭐⭐ SILO 3 — SPECIAL NEEDS RESOURCING: it exists, it was RENAMED, and it was hidden three ways
+**The Durham warning paid off, and Niagara's version is worse.**
+1. The childcare landing page still advertises a tile "**Modernizing Special Needs Resourcing**"
+   pointing at `/projects/special-needs-resourcing/default.aspx` — **which returns the 404 body**,
+   and is also gone from the `/projects/` index. **The advertised SNR page no longer exists.**
+2. The live content is **renamed** the "**Inclusion Resource Service Model**".
+3. It sits under the **provider-facing** section, at a path no parent would find:
+   `/living/childcare/service-providers/inclusion-resource-service-model.aspx` (LOADED-OK, 24,893 B).
+
+**The accordion trap, MEASURED: 8 × `hide accordion_container` divs, and 5,753 of the page's 10,359
+characters — 55.5% — are invisible to rendered text or a reader view.** Raw and rendered **differed
+materially**. ⚠ **But the failure mode differed from Durham's:** in Niagara the **agency names were
+in a visible `<p>`**; what hid was the **entire operational layer** — role definitions, the Tier 2/3
+referral process, the funding criteria and **the appeals process**. (EarlyON has 11 hidden
+accordions; the mental-health page 5.) **So the Durham rule generalises but its symptom does not:
+grep the raw HTML regardless of whether the visible text looks complete.**
+
+**The three agencies Niagara funds, verbatim, with their split roles:**
+> "**Bethesda Community Services, Niagara Children's Centre and Pathstone Mental Health** provide
+> inclusion resource services."
+> "**Inclusion quality coordinators are employed by Bethesda Community Services and Niagara
+> Children's Centre. Pathstone Mental Health provides behaviour consultant support** as part of the
+> model."
+and **Niagara Region itself employs the community pedagogical advisors**.
+| agency | role | address / phone | carried? |
+|---|---|---|---|
+| **Bethesda Community Services** | employs inclusion quality coordinators | 3280 Schmon Parkway, Thorold L2V 4Y6 (+ Niagara Family Centre, 3310 Schmon Pkwy) · 905-684-6918 · info@bethesdaservices.com | `loc_bethesda` exists but is **modelled as serving Hamilton** — add the Niagara inclusion role |
+| **Niagara Children's Centre** | employs inclusion quality coordinators | 567 Glenridge Ave., St. Catharines L2T 4C2 · 905-688-3550 / 1-800-896-5496 · fax 905-688-1055, referrals fax 905-688-9181 | **0 hits — NEW.** It is **Niagara's children's treatment centre** (the ErinoakKids / Grandview analogue) — a high-value row far beyond SNR |
+| **Pathstone Mental Health** | behaviour consultant support | Branscombe Centre, 1338 Fourth Ave., St. Catharines L2S 0G1 · Rotary House, 6432 Thorold Stone Rd., Niagara Falls L2J 1B3 · Mountainview, 1604 Merrittville Hwy RR#2, Welland L3B 5N5 · River House, 102 River Rd., Welland L3B 2R9 · 905-688-6850 · **crisis 1-800-263-4944** | **0 hits — NEW.** "Niagara's single point of access providing intake services for children's mental health" |
+
+**Model mechanics (from the hidden accordions):** a **three-tiered approach**; "all child care
+centres and home child care providers contracted with Niagara Region have an assigned community
+pedagogical advisor and inclusion quality coordinator"; covers licensed centres, licensed home child
+care **and EarlyON locations**.
+⚠ **Referral is PROVIDER-initiated, not parent-initiated** — verbatim: "If the inclusion quality
+coordinator and educators determine that a child may benefit from Tier 2 or Tier 3 support, **the
+child's parent / caregiver will be contacted** to discuss the referral process. **Parent / caregiver
+consent is required** before any Tier 2 or Tier 3 services can begin." A parent cannot self-refer;
+they can ask the centre to raise it. That is the routing advice.
+
+**⭐ A2b — Short-term specialized support funding (the money attached to inclusion), verbatim:**
+> "for temporarily hiring additional non-ratio child care educators to help permanent staff
+> implement recommendations from the inclusion quality coordinator and / or behaviour consultant…
+> **This is not one-to-one support and does not count toward staffing ratios.**"
+- **Ages: "Children 0-13 years of age"** — **wider than the fee subsidy's 12.**
+- **Approved in 14-week increments**, renewable.
+- **The CENTRE applies, not the family**, "at least five business days before the required start date".
+- **CWELCC interacts:** "If the child … is 0 to five years of age (or turning six between Jan. 1 and
+  June 30), the child care centre **must use their Canada-Wide Early Learning and Child Care
+  allocation** to fund additional staff, if funding is available within the centre's budget."
+- "Funded hours … are based on the child's **actual attended hours and days only**… **Support will
+  not be paid when the child is absent.**"
+- **⭐ APPEALS — PARENTS HAVE STANDING, verbatim: "Parents and / or licensed child care centres have
+  the right to appeal funding decisions."** Route: the centre emails **csreferrals@niagararegion.ca**;
+  "**within five business days** … a case conference will be held with the parent, child care
+  centre, representative(s) of the inclusion quality coordinator agency, community pedagogical and
+  quality program manager"; escalation to the Child Services Community Strategies manager.
+- **Currency:** "a Quality Development Tool is launching in **Fall 2026**" — page current.
+- `grep -i 'Inclusion Resource'` → 2 hits, **both Peel (PIRS)**. **Niagara's model is NEW.**
+
+### SILO 3 — Child care fee subsidy, and its disability route
+`/living/childcare/financial-assistance/default.aspx` — LOADED-OK, 24,635 B.
+- "financial assistance that covers all or part of the cost of child care for **children up to 12
+  years of age** in licensed programs", **including seasonal camps**. Amount "based on income level
+  and confirmation of the **reason for care**". "Applications … are processed on a **first come,
+  first served basis.**"
+- **⭐ The disability route, verbatim** — "**Medical or exceptional circumstances**" is a **third
+  reason-for-service alongside employment and school/training**, i.e. the O.Reg 138/15 route where a
+  parent who is NOT working or in school still qualifies:
+  > "Medical or exceptional circumstances — **Request for child care assistance medical referral
+  > form** must be completed by a medical or other relevant professional. It is important to note
+  > that for the purposes of this referral, **a determination about whether a person has a
+  > disability may only be made by a health practitioner whose profession is regulated under the
+  > Regulated Health Professions Act, 1991** and who is acting within the scope of his or her
+  > practice."
+  ⚠ Niagara does **not** spell out the child-has-a-special-need case in plain words; the referral
+  form is the gate, and **the form is not published on the page**. Confidence medium-high on
+  existence, medium on scope.
+- **A pre-approval pilot exists and is invitation-only:** "Families who have received an invitation
+  from Children's Services can apply for pre-approval… **Pre-approval is conditional** on final
+  verification… **A child's position on the provider's waitlist stays the same** regardless."
+- **⭐⭐ TWO SEPARATE PORTALS, and the Region warns about it in terms:**
+  1. **Niagara Child Care Registry = OneHSN, `https://niagara.onehsn.com`** — for the SPACE.
+     "birth to age 12, including licensed home child care"; apply to **up to 10 centres, rank up to
+     five**. Help desk **905-984-6900 / 888-722-1540**, support@OneHSN.com. Its own honesty about
+     the wait, verbatim: "**Due to waiting times for spaces across Niagara, there may be a delay on
+     when you are contacted.**"
+  2. **Fee subsidy = Mission Inc CSO, `https://www.missioninc.com/cso/niagara/en-ca/services`.**
+     Verbatim warning: "**Applying for financial assistance to help cover child care costs is a
+     separate process and not included in your application for child care.**"
+  **A family must do BOTH.** `grep` → onehsn 0 · missioninc 0 · "Child Care Registry" 0. **All NEW.**
+- **Children's Services contact: 905-980-6000 or 1-888-263-7215 ext. 3897**, Mon–Fri 8:30–4:00 ·
+  childcaresystems@niagararegion.ca (providers) · **csreferrals@niagararegion.ca** (referrals,
+  invoices, appeals). ⚠ Note **1-888-263-7215** here vs the Region footer's **1-800-263-7215** —
+  a **third** toll-free variant on the same site. Prefer 905-980-6000.
+- Step 3 of the application is an **in-person eligibility appointment** with a caseworker.
+  Renewal is annual. Withdrawal needs **two weeks' notice** to both the centre and the caseworker.
+
+### ⭐ SILO 6 — EIGHT municipally-operated LTC homes, 1,053 beds, and **eligibility is 18+**
+`/living/seniors/long-term-care/admission.aspx` — LOADED-OK. **This is the `/seniors/` trap paying
+off exactly as the task warned.** Verbatim:
+> "To be eligible, applicants must: Need on-site 24-hour nursing care / Need help with daily living
+> activities / **Be 18 years of age or older** / Have a valid Ontario health card"
+**In scope for our 0–65 population.** Admission is via **Ontario Health atHome** — "They determine
+your eligibility and priority for admission, and manage the waiting lists" — **905-684-9441 or
+1-800-263-5480**. Accommodation rates are set by the Ministry; "**You may qualify for a rate
+reduction** if the cost of basic accommodation is beyond your means"; veterans may qualify for extra
+help. Complaints: **Ministry Long-Term Care Facility and Support Action Line 1-866-434-0144**.
+Director of Seniors Services for all homes: **905-980-6000 ext. 3805**.
+
+| home | municipality | address | phone | beds | note |
+|---|---|---|---|---|---|
+| **Deer Park Villa** | Grimsby | 150 Central Ave., L3M 4Z3 | 905-945-4164 | 39 | co-located with **Deer Park Suites** assisted living (26 units) |
+| **Linhaven** | St. Catharines | 403 Ontario St., L2N 4M8 | 905-934-3364 | 248 | houses the T. Roy Adams Centre; redeveloping to 256 beds + Seniors Community Hub |
+| **T. Roy Adams Regional Centre for Dementia Care** | St. Catharines | inside Linhaven | via 905-934-3364 | 17 clients | **behavioural/dementia, temporary, up to 90 days** — the only specialised unit published |
+| **Meadows of Dorchester** | Niagara Falls | 6623 Kalar Rd., L2H 2T3 | 905-357-1911 | 120 | **Adult Day Program on site** |
+| **Woodlands of Sunset** | Welland | 920 Pelham St., L3C 1Y5 | 905-892-3845 | 120 | — |
+| **D.H. Rapelje Lodge** | Welland | 277 Plymouth Rd., L3B 6E3 | 905-714-7428 | 120 | — |
+| **Northland Pointe** | Port Colborne | 2 Fielden Ave., L3K 6G4 | 905-835-9335 | 150 | **Adult Day Program on site** |
+| **Gilmore Lodge** | Fort Erie | 60 King St., L2A 0G6 | 289-320-8239 (fax 905-991-0044) | 160 | under redevelopment; Gilmore Community Hub |
+**`grep` → all eight are 0 hits. ALL NEW.** Independently corroborated by public accounts FY2024-25:
+**Regional Municipality of Niagara, Ministry of Long-Term Care, $102,772,232.**
+**Verified absence:** no young-adult / ABI / physical-disability specialised unit is published —
+established by reading all eight "Features" lists plus the amenities page, not by a failed search.
+
+### SILO 6 — community support, and the age gates are the whole story
+- **⭐ Assisted Living — NO AGE GATE PUBLISHED AT ALL.** Verbatim: "Assisted living services are for
+  **adults** who can live independently, but need support with key tasks and activities" — *adults*,
+  not seniors. Supports listed include "Medication prompts / Bathing / Dressing / Laundry / Light
+  housekeeping / **Attendant support**" — attendant support is the classic physical-disability
+  service. Eligibility is assessor-gated, verbatim: "Eligibility depends on the specific needs of the
+  client as assessed by [the home-care body]. Prospective clients **cannot be on a wait list for
+  long-term care**, or need immediate or 24 hour availability of nursing care."
+  **Deer Park Suites** (Grimsby): "an assisted living facility with **26 private rental units**",
+  landlord/tenant agreement, three meals a day, utilities, centralized bathing suite.
+  ⚠ **STALENESS:** the page still says "Home and Community Care Support Services" and "**Hamilton
+  Niagara Haldimand Brant Local Health Integration Network**" — **the LHIN was dissolved in 2021**
+  and HCCSS became **Ontario Health atHome**. The Region's own LTC admission page (same site) has
+  the current name. **Same phone number on both, so the number is live and the org name is ≥4 years
+  stale.** Publish the current name with that number. Tours: 905-984-2621 / 1-877-212-3922.
+  **Confidence medium-high that under-65 adults are not excluded; NOT proven.** Flag for a call.
+- **Seniors Community Programs** — the Region's own page publishes **no numeric age** ("Be an
+  **older adult** / Have or be eligible to have an Ontario Health Card / **Not live in a long-term
+  care facility**"). 211's record, compiled from the Region's own submissions, gives **55+** for the
+  umbrella. Funded by **Ontario Health**, not the municipal levy. Intake **905-984-2621 /
+  1-877-212-3922**. Sub-programmes:
+  - **Adult Day Program** — "**A supportive recreation program for older adults living with physical
+    and cognitive challenges… Care partners benefit from valuable respite. Fees apply.**"
+    **FIVE Region-run sites: Niagara Falls, Port Colborne, Fort Erie, Welland, West Niagara**, two of
+    them inside LTC homes. **Age 60+ per 211** → **60–65 is inside our population.** Programming
+    Mon–Fri 10:00–15:00.
+  - **⭐ Niagara Aphasia Program** — "supportive conversation groups online for individuals living
+    with aphasia", **no age gate stated**. Aphasia is commonly post-stroke or ABI and hits well
+    under 65. Pairs with **Brain Injury Community Re-Entry (Niagara)** from the public accounts.
+  - **Outreach Services** — "**Free** help finding and applying to available supports"; consent-based.
+  - **Respite Companion Program** — in-home social visits for people living with dementia;
+    **$6.50 per hour** (published on Caredove, not on the Region's page); "**No specific age
+    requirement is stated**".
+  - **South Niagara Health and Wellness** — "**free** ambulatory rehab… A doctor's referral is
+    required for the rehabilitation part **and the program can assist with this**." Partners:
+    **Hotel Dieu Shaver Health and Rehabilitation Centre, March of Dimes Canada and Niagara College**
+    — two disability/rehab bodies that serve working-age adults.
+  - Healthy, Safe and Strong Exercise Program and Virtual Wellness — both free.
+- **⚠ VERIFIED ABSENCE — the Region's Adult Day Program per-diem is NOT PUBLISHED ANYWHERE.**
+  *Grain:* the fee amount for the Region's own ADP. *Method:* the Region's community-programs page
+  + **five separate 211 service records** + 2 WebSearches + a Caredove probe. *Result:* every source
+  says only "Fees apply" / "Daily fee applies". ⚠ **A widely-cited "$25/day incl. lunch" figure
+  belongs to the TOWN OF NIAGARA-ON-THE-LAKE's own separate Adult Day Program — do not conflate.**
+
+### ⭐ SILO 4 — THE DOMICILIARY HOSTEL / RESIDENTIAL-CARE PER-DIEM: **VERIFIED ABSENT, MEDIUM**
+Established by **five independent methods, not one empty search**:
+1. **The Region's complete A–Z topic index** (parsed to **151 topics** — and only with a
+   single-quote-tolerant parser, see the trap below) grepped for
+   `domicil|residential|per diem|congregate|boarding|rest home|group home|supportive|special care`
+   → **zero matches**. The index is granular enough to list all eight LTC homes, Adult Day Services,
+   Gatekeepers, Housing and Social assistance — so it would have listed one.
+2. **Full crawl of the housing/homelessness tree** → Niagara's supportive housing is
+   **homelessness-gated, not disability-gated**, and **no per-diem is paid to a residential operator**.
+3. **Full crawl of the discretionary-benefits tree** → its five children are dental, funeral, health,
+   housing and utilities. **No "domiciliary care assistance" line** — and the contrast is exact:
+   **Simcoe puts precisely that in this slot, and we carry that row.**
+4. **Site-restricted search across `niagararegion.ca` AND `pub-niagararegion.escribemeetings.com`**
+   (the council/committee document store) → only LTC and housing results, plus an LTC "Global LOC per
+   diem" ($7.38 → $7.53 in 2023) which is **Ministry LTC nursing funding, a different thing**.
+5. **Open web search** → surfaced Ottawa's and other municipalities' programmes, never Niagara's.
+**Confidence MEDIUM, not high, and sub-agent 2 said so itself:** it could not run the Region's
+internal site search (`robots.txt` disallows `/search/`, which I independently confirmed is
+client-side anyway, and `pub-niagararegion.escribemeetings.com/Search?q=` returns a true 404,
+915 B). Ontario folded domiciliary-hostel funding into **CHPI in 2013**, and Niagara's
+homelessness-gated permanent supportive housing (lead agency **Good Shepherd**) is the plausible
+successor vehicle. **Recommend one confirming call to 905-980-6000 before recording a hard absence.**
+
+### ⭐ OFF-BRIEF AND IN SCOPE — Niagara Region Mental Health Service (Region-operated)
+Found only by following the A–Z. It sits under a **`/health/professionals/` path** — the same
+URL-path trap as `/seniors/` — **yet it accepts SELF-REFERRAL.**
+`/health/professionals/mental/mental-health-service.aspx` — LOADED-OK, 24,134 B, **5 hidden
+accordions**. "Funding for this mental health program has been provided by Ontario Health."
+| service | ages (verbatim) | eligibility highlights (verbatim) |
+|---|---|---|
+| **Assertive Community Treatment Team** | "**16 years of age and over**" | "Live with a psychotic disorder (e.g. schizophrenia) or bipolar disorder with psychotic features"; "Have had multiple hospital admissions"; "Have not been successful with less intensive programming" |
+| **Case Management** | "**16 years of age and over**" | "Living with significant mental health challenges / Need help coordinating multiple services / Diagnosed with … depression, anxiety, schizophrenia or bipolar disorder" |
+| **Early Psychosis Intervention** | "**14 to 35 years of age**" | "Less than six months of antipsychotic medications OR no prior use". Includes a **free Family Education Group** — "**Family members can also seek support with our program even if their child won't engage.**" |
+| **Youth Mental Health and Addiction Service** | "**17 to 25 years of age**" | "Little to no prior counselling / First episode of mental illness requiring treatment" |
+| Geriatric Case Management | "60 years of age and older" | excludes LTC residents, dementia as primary issue, crisis response |
+**Every service offers "Refer myself, a family member or a friend."** Intake **905-688-2854 ext.
+7353**, Mon–Fri 8:30–4:30. Crisis routing published on the same page: **COAST 1-866-550-5205 ext. 1**
+(adults) · **988** Suicide Crisis Helpline · **Pathstone 1-800-263-4944** (child in crisis) ·
+**Contact Niagara 905-684-3407** (under 18). **Confidence HIGH** — first-party, explicit criteria
+per service. The Family Education Group line is the single most caregiver-shaped sentence found in
+this whole modality.
+
+### SILO 3 remainder — EarlyON and the OAP absence
+**EarlyON Child and Family Centres** carry a disability hook and **11 hidden accordions**.
+**Verified absence:** the Region's children's-services pages make **no reference to the Ontario
+Autism Program**. *Grain:* all ten pages in the `/living/childcare/` tree. *Method:* raw-file grep
+for `autism` across every fetched page. *Result:* zero hits anywhere. **Niagara's child-and-youth
+front door for that is Contact Niagara, 905-684-3407**, named on the Region's mental-health page —
+not Children's Services. Likewise **no Region programme for transportation to child care or respite
+in child care** (grain: the childcare tree's complete link set plus the A–Z index; method: link
+crawl + grep).
+
+### Sub-agent 2's tooling corrections to the tree — both reproduced by me
+1. **The site emits UPPERCASE `<A HREF=`** — a lowercase grep returned 4 of ~35 links.
+2. **The A–Z page uses SINGLE-QUOTED `href='…'`** — a double-quote regex returned 6 entries
+   instead of 155. **I hit this same trap independently and corrected it above** (37 vs 172).
+3. **The 404 md5 does not reproduce** — the body embeds the server clock, so it changes every
+   minute. Use **`<TITLE>…404 Error</TITLE>`** and the stable **9,913-byte** length instead.
+   **I reproduced this directly** (`serverCurrentMM = 23` vs `42` on the same wrong path) and have
+   corrected my own hunt record.

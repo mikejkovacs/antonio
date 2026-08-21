@@ -199,3 +199,86 @@ links. **Corrected before the file was finalised; the earlier absence claim is w
 - `/social-services/niagara-prosperity-initiative/projects.aspx` — LOADED-OK, 17,487 B — the 2025–2027 project list incl. REACH Niagara's ODSP-application help
 - `/health/castle.aspx` — **404 body**
 - `/social-services/employment-skills.aspx` — **404 body**
+
+---
+
+# SUB-AGENTS — DECLARED
+
+**Two, one level deep, neither permitted to spawn any of its own. Model named EXPLICITLY as `opus`
+on both spawn calls.** Both were briefed to **write their output file early and re-save**, and both
+did; both files are on disk and are committed alongside this one.
+
+### Sub-agent 1 — "Niagara property-tax relief silo" → `03_cmsm_sub1_property_tax.md` (736 lines)
+- **Asked for:** the regional instrument nailed down (which by-law is current, which Municipal Act
+  section, deferral vs cancellation vs rebate, amount/threshold, deadline, interest, repayment
+  triggers, the application form and the by-law text); the twelve municipal counters as published
+  with an advertises-it-or-not column; **the Thorold question in three parts** (form absence,
+  verifying 905-227-6613 ext. 235 without phoning, and whether Thorold residents can actually get
+  it); and the disability-relevant municipal extras. Full trap list supplied (false-200, true-404-
+  with-chrome, `r.jina.ai` failure modes, `curl --compressed`, "Ontario" on every search, the shared
+  WebSearch ceiling, eScribe, pypdf).
+- **Came back with:** all four deliverables settled. **By-law 96-2006 current, 87-2001 REPEALED**
+  (repeal clause quoted; the PDF is hosted by **Fort Erie**, not the Region); **Municipal Act s.319**
+  verified verbatim incl. s.319(2) "shall pass", s.319(5) upper-tier reach and s.319(9) no-interest;
+  **$200 floor and 50%-of-CVA cap quoted from the by-law itself**; **the ODSP branch has no age
+  floor and a PENDING ODSP application qualifies** — two eligibility facts the Region's website
+  hides; the five repayment triggers including death of the owner and ODSP rejection; a complete
+  twelve-counter table with phone, email and source page; **Thorold confirmed absent from an
+  eleven-municipality form, its Tax Clerk extension verified four times over on thorold.ca, and a
+  reasoned MEDIUM-HIGH verdict of form-maintenance defect rather than non-participation**; and the
+  extras roll-up (St. Catharines' ODSP-only Payment Extension, Niagara Falls' city deferral and
+  $102 **tenant** water rebate, Lincoln's Compassionate Relief, the MPAC exemption, a new Niagara
+  Falls penalty/interest credit from council report CS-2026-32).
+- **Reported: ~45 tool calls, 2 WebSearch** (both at the end, both on the unresolved Thorold-practice
+  question). **"I did NOT run out of search."**
+- **It also corrected the brief it was given**, in three places: the md5 detector is not reproducible;
+  the Region's directory link to NOTL (`notl.org`) is TLS-broken (cert CN=notl.com); and it
+  explicitly **declined to carry forward a search engine's unsourced claim that Thorold
+  "participates"**. All three are the right calls.
+- **Cross-check against my own independent work:** I verified 905-227-6613 ext. 235 on my own leg,
+  from the same first-party page, before its result arrived. **Two independent paths, same answer.**
+
+### Sub-agent 2 — "Niagara children's services + LTC silos" → `03_cmsm_sub2_children_ltc.md` (40 KB)
+- **Asked for:** the child care fee subsidy with any special-needs/disability stream; **Special Needs
+  Resourcing with every funded agency, explicitly instructed to `curl` the RAW HTML and grep it
+  because of the Durham measurement**; EarlyON only if it has a disability hook; the municipal LTC
+  homes; **the domiciliary-hostel / residential-care per-diem class, with the method shown if it
+  reported an absence**; and Region-funded community support / adult day / homemaking with the
+  eligibility line quoted, under an explicit warning **not to skip `/seniors/` URLs**.
+- **Came back with:** SNR found, **renamed "Inclusion Resource Service Model"**, its advertised URL
+  dead, the live page filed under the provider-facing section, and **55.5% of its text (5,753 of
+  10,359 chars) inside collapsed accordions** — raw vs rendered **differed materially**, though the
+  agency names themselves were visible and what hid was the operational layer. Three agencies with
+  split roles, all contact details. The fee subsidy's "medical or exceptional circumstances" route
+  with the RHPA-regulated-practitioner clause quoted. The 0–13, 14-week short-term specialized
+  support funding **with parent appeal standing**. The two-portal routing trap. **Eight LTC homes,
+  1,053 beds, eligibility "Be 18 years of age or older"**. Assisted Living with **no published age
+  gate** and a **stale HNHB LHIN reference**. Adult Day Program at five sites, 60+. A verified
+  absence on the ADP per-diem, and a **five-method verified absence (MEDIUM) on the domiciliary
+  hostel**. Plus an off-brief in-scope find: the Region-operated **Niagara Region Mental Health
+  Service** with self-referral and 14–35 / 16+ / 17–25 age bands.
+- **Reported: 74 tool calls, 6 WebSearch.** **"I did NOT run out of search."**
+- **It also corrected the brief it was given**: uppercase `<A HREF=` and single-quoted `href='…'`
+  both silently truncate link enumeration on this host, and the 404 md5 is not reproducible because
+  the body carries the server clock. **I reproduced both independently** — see the self-corrections
+  above — and amended my own records rather than leaving the first version standing.
+
+---
+
+# TOOL-CALL COUNT, BUDGET, AND THE MANDATORY LINE
+
+- **Me: ~95 tool calls** — ~85 Bash (curl probes, python extraction, pypdf, CSV parsing, file
+  writes, git), 2 Read, 2 Agent spawns, plus greps against `data/`. **0 WebSearch calls by me.**
+- **Sub-agent 1: ~45 tool calls, 2 WebSearch.**
+- **Sub-agent 2: 74 tool calls, 6 WebSearch.**
+- **Whole agent tree: ~214 tool calls, 8 WebSearch of the ~200 shared ceiling (~4%).**
+- Wall clock: roughly 40 minutes, with the two sub-agents running concurrently against my own
+  silo walk.
+
+## **I did NOT run out of search.**
+
+The area was resolved almost entirely by **direct URL probing, link-walking the CMS section trees,
+PDF extraction with `pypdf`, and two open-data registers** — `dsontario.ca/funded-services` and the
+`public-accounts-detailed-schedule-of-payments` FY2024-25 CSV (15,571 rows). The WebSearch budget
+was barely touched, which is the intended shape: search was used only for disambiguation, at the
+end, on the two questions no document could close.

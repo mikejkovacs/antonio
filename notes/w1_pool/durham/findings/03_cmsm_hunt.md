@@ -1,7 +1,7 @@
 # Durham — modality 03_cmsm — hunt record
 
 Agent: **Opus**, named explicitly. Ran 2026-08-21, roughly 2 hours wall clock.
-Approx. **95 tool calls by me** (≈55 `curl`/fetch invocations, many batching several URLs;
+Approx. **120 tool calls by me** (≈55 `curl`/fetch invocations, many batching several URLs;
 ~10 local Python extractions; 2 WebSearch; file writes and 6 commits), plus two sub-agents.
 
 ## Method — how the durham.ca surface was actually walked
