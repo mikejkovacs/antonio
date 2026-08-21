@@ -122,3 +122,66 @@ de-duplicated against `data/local_resources.csv`, `data/programs.csv`,
 - **Already carried?** YES — `ottawa_pool.csv` row **O139** "First Words — Ottawa & Renfrew County Preschool Speech and Language Program". Logged here as independent French-language corroboration of catchment + cost + the online screener route, and as a French-language URL (`premiersmots.ca`) the verifier may want alongside `firstwords.ca`.
 - URL: `https://grandirensemble.ca/ressources/les-services-de-premiers-mots-pour-aider-le-developpement-de-la-communication-de-votre-enfant/` LOADED-OK (`modified` 2023-09-20).
 
+
+### HAE Canada (Hereditary Angioedema Canada / AOH Canada)
+- **What it is:** The national patient organisation for hereditary angioedema — a rare genetic disorder — headquartered in Ottawa, running a child & youth program, a learning hub, treatment-access advocacy and a specialist/treatment-guideline directory.
+- **Who runs it:** HAE Canada (registered charity / national patient org, **Ottawa-based**)
+- **Which municipality:** City of Ottawa (head office). Service scope is national.
+- **Catchment:** national; the Ottawa relevance is that this is the **only Ottawa-headquartered organisation on the CORD affiliate-member list** (I probed all 65 affiliate URLs — see hunt record).
+- **Disability hook:** rare chronic disorder with recurring, potentially life-threatening swelling attacks; the site publishes "HAE and Children", "Work & School Life", "Living with HAE", "Child & Youth Program", and a "Treatment Guidelines & HAE Specialists in Canada" directory.
+- **Ages:** all ages; explicit child & youth stream.
+- **Cost:** membership/joining is the route; no fee stated on the pages read.
+- **How to apply:** "Join Us" / "Child & Youth Program" menu items; info@haecanada.org; 613.761.8008.
+- **URLs:** `https://haecanada.org/` LOADED-OK (200, 174,713 b, WordPress/Avada, `wp/v2/types` = 200 with `avada_portfolio` + `avada_faq` custom types). `https://haecanada.org/contact-us/` **404** — but the footer of the 404 page carries the full address, so this is a moved URL, not a dead org (per the relaunch rule).
+- **Contact:** HAE Canada, 1144 – 343 Preston St., Ottawa, ON K1S 1N4; 613.761.8008; info@haecanada.org — read off the site footer.
+- **Currency evidence:** home page `admin 2026-08-18T14:52:44-06:00` timestamp in the DOM; a live campaign banner — "People with HAE with normal C1 still cannot access icatibant"; and a dated upcoming event, the **HAEi Regional Conference Americas, 23–25 October [2026], in Ottawa, Ontario**.
+- **Confidence:** HIGH for existence/contact/currency; **MEDIUM for in-scope-ness** — it is a national advocacy + peer body based in Ottawa rather than an Ottawa local service. Flag as a national body with an Ottawa address, and pair it with the treatment centres below, which are the actual local service.
+- **Modality + provenance:** the CORD affiliate-member list (host 7), cracked with `r.jina.ai`, then all 65 affiliate URLs probed for Ottawa postal/area-code markers.
+- **Already carried?** NO — `grep -i "HAE Canada" / "haecanada" / "angioedema"` = 0 in `data/local_resources.csv`, `data/programs.csv` and `ottawa_pool.csv`.
+
+### Ottawa Regional Adult Bleeding Disorders Program (The Ottawa Hospital) AND the CHEO MDU Hematology Clinic
+- **What it is:** The two comprehensive-care inherited-bleeding-disorder treatment centres for the Ottawa region — one adult, one paediatric — each with a named clinic director, nurse coordinator, physiotherapist and (at CHEO) social workers. This is the multidisciplinary team a haemophilia/VWD family actually gets routed to.
+- **Who runs it:** The Ottawa Hospital (adult) and CHEO (paediatric); catalogued by **Bleeding Disorders Canada** (formerly the Canadian Hemophilia Society), a CORD affiliate member.
+- **Which municipality:** City of Ottawa.
+- **Catchment (in the source's words):** the adult clinic is named "**Ottawa Regional** Adult Bleeding Disorders Program" — regional, not hospital-local. The directory's neighbouring entry is "South Eastern Ontario Regional Inherited Bleeding Disorders Program" at Kingston General, which establishes the regional split.
+- **Disability hook:** inherited bleeding disorders (haemophilia and related) — a lifelong condition with joint damage and mobility consequences; note **both centres staff a physiotherapist**, and the paediatric one staffs two social workers, i.e. a comprehensive-care rather than purely haematological model.
+- **Ages:** CHEO paediatric; The Ottawa Hospital adult. Covers the whole 0–65 window between them.
+- **Cost:** hospital-based, OHIP.
+- **How to apply:** physician referral to the named clinic (contacts below).
+- **URLs:** `https://www.bleedingdisorderscanada.ca/` LOADED-OK (200, 1,547,509 b). The centre directory is **inside collapsed modal panels in that page's HTML** — it does not appear on screen until a centre is clicked, which is exactly the collapsed-accordion pattern. Quoted text below was read out of the served HTML.
+- **Contact (as published):**
+  - **CHEO — MDU Hematology Clinic**, 401 Smyth Road, 2nd Floor, Ottawa, ON K1H 8L1. Clinic directors Dr. Robert Klaassen, Dr. Ali Amid. Nurse coordinator Heather Perkins, Tel 613-737-7600 ext. 2368, Fax 613-738-4846. Physiotherapist Brenda Elliott, ext. 2859. Social workers Camelia Lariccia, Krisann Dennis, ext. 2364.
+  - **The Ottawa Hospital — Ottawa Regional Adult Bleeding Disorders Program**, General Campus, 501 Smyth Road, Box 248, Ottawa, ON K1H 8L6. Clinic director Dr. Alan Tinmouth. Nurse coordinator Vanessa Bourck, Tel 613-737-8252, Fax 613-737-8157. Physiotherapy at the Riverside Campus, 1967 Riverside Drive, Box 28, Ottawa, ON K1H 7W9, Tel 613-738-8208.
+- **Currency evidence:** named individual staff with direct extensions is a maintained-directory signal; **but a national charity's centre directory is a REGISTRY — strong for existence and catchment, WEAK for currency.** A verifier must confirm the named coordinators against a TOH/CHEO first-party page before shipping.
+- **Confidence:** MEDIUM-HIGH on existence/catchment; **LOW on currency** until first-party-confirmed.
+- **Modality + provenance:** CORD affiliate-member list → Bleeding Disorders Canada → collapsed centre-directory modals in the served HTML.
+- **Already carried?** NO — `grep -i "Bleeding Disorders" / "Hemophilia" / "Tinmouth" / "MDU Hematology"` = 0 in `data/` and in `ottawa_pool.csv`.
+
+### NROCRC — Systems Navigation & Intake (ODSP application assistance)
+- **What it is:** Free, no-referral help applying for and navigating ODSP (and Ontario Works, housing, employment, healthcare, legal aid) at a community resource centre.
+- **Who runs it:** Nepean, Rideau and Osgoode Community Resource Centre (charity; Registered Charity No. 121396428 RR0002)
+- **Which municipality:** City of Ottawa — the Nepean/Rideau/Osgoode side.
+- **Catchment (quoted):** "Residents of **Wards 3, 5, 8, 9, 20, and 21** are welcome." Elsewhere: "Barrhaven West, Rideau-Jock, Osgoode, and surrounding wards"; "NROCRC serves more than 200,000 residents across Ottawa's largest and most geographically diverse Community Resource Centre catchment area."
+- **Disability hook (quoted):** "Our team can help you access Ontario Works, **ODSP**, housing supports, employment programs, healthcare, and legal aid connections — at no cost, no referral needed." Income-based with an explicit ODSP hook, which the project's inclusion rule admits.
+- **Ages:** adults (the org also runs children's 0–12 and youth 13–24 streams).
+- **Cost:** "All services are free and confidential. No referral is required."
+- **How to apply:** call 613-596-5626 or info@nrocrc.org; walk-ins accepted.
+- **URLs:** `https://nrocrc.org/` and `https://nrocrc.org/adult/` — **403 to every curl variant (Cloudflare JS challenge); LOADED-OK via `https://r.jina.ai/https://nrocrc.org/adult/`.**
+- **Contact:** 613-596-5626, info@nrocrc.org, 1547 Merivale Road, Unit 240 (Emerald Plaza), Nepean, ON K2G 4V3. Hours Mon–Wed & Fri 9am–4:30pm, Thu 9am–8pm.
+- **Currency evidence:** the whole site was **relaunched** — `wp/v2/pages` gives `modified` 2026-07-31 for `/adult/` and 2026-08-18 for the newest pages; a dated event calendar is live (e.g. "Adult 55+ Group … 2026-08-25").
+- **Confidence:** MEDIUM — real, current, free, catchment stated by ward; the hook is benefit-application help rather than a disability-specific program.
+- **Modality + provenance:** blocked-host crack via `r.jina.ai`.
+- **Already carried?** NO — `grep -i NROCRC` = 0 in `data/` and 0 in `ottawa_pool.csv` (it appears only in pass-2 hunt prose as a blocked host).
+
+### NROCRC — Wrap Around Support Initiative (WASI)
+- **What it is:** Coordinated, multi-need case support for residents "facing complex, overlapping challenges", pulling housing, mental health, income and social connection into one plan.
+- **Who runs it:** NROCRC (charity)
+- **Which municipality:** City of Ottawa (Nepean/Rideau/Osgoode wards, as above)
+- **Catchment:** same NROCRC catchment.
+- **Disability hook:** **NOT STATED.** The page names "housing, mental health, financial supports, and social connection" and "residents who may be falling through the cracks of the traditional service system" — no disability eligibility prose. **Recorded as a LEAD**, because coordinated case support is the shape of service a disabled client is routed into, but the source does not say so.
+- **Cost / route:** "No referral is required." Call 613-596-5626.
+- **URLs:** `https://nrocrc.org/wrap-around-support/` LOADED-OK via `r.jina.ai` (1,771 b of real prose).
+- **Currency evidence:** `modified` 2026-07-31 (post-relaunch).
+- **Confidence:** LEAD — do not ship without a disability eligibility statement.
+- **Already carried?** NO.
+
