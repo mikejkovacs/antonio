@@ -430,6 +430,118 @@ Phase A did not do. New finds are marked **NEW**.
   closure-banner open question via the contact-us page's full accessibility-tree read.
 - **Already carried?** No existing "Lifemark" row (`grep -i "Lifemark"` — no hits).
 
+### Rural transportation options — Rural Community Support Services (3 agencies) — **NEW**
+- **What it is:** A scheduled-ride transportation service for seniors and adults with a
+  physical disability in rural Ottawa, run jointly by three community-support agencies that
+  have "partnered together to provide enhanced transportation options" — passenger vans or
+  volunteer drivers to scheduled appointments, wheelchair-accessible transport (rural-to-rural
+  only), and escort support for stairs/elevators at the destination.
+- **Who runs it:** Three community agencies, each covering a rural zone — **the same three
+  agencies that cover Snow Go's rural FSA zones** (Western Ottawa CRC, Rural Ottawa South
+  Support Services, Eastern Ottawa Resource Centre), corroborating Phase A's Snow Go agency
+  table from an independent City page.
+- **Which municipality/municipalities:** rural City of Ottawa, split three ways:
+  - **Western Ottawa Community Resource Centre** — serving Nepean, Kanata, West Carleton —
+    613-591-3686, www.wocrc.ca
+  - **Rural Ottawa South Support Services (ROSSS)** — serving Osgoode and Rideau-Goulbourn —
+    613-692-4697, rosss.ca
+  - **Eastern Ottawa Resource Centre (EORC)** — serving Gloucester, Orléans, Cumberland,
+    Sarsfield, Navan and Vars — 613-741-6025, www.eorc-creo.ca
+- **Catchment:** Rural Ottawa, zoned per agency above; travel is "to locations within the City
+  and nearby areas."
+- **Disability hook, quoted:** "If you are a senior citizen or an adult living with a physical
+  disability in rural Ottawa..." Wheelchair-accessible transport is explicitly named as a
+  distinct, more limited service ("only from one rural area to another rural area").
+- **Ages:** Seniors and adults (18+ implied by "adult"); no explicit age floor stated for the
+  disability route.
+- **Cost / value:** Cost based on distance driven from the client's home; free parking at
+  several local hospitals, client pays where not free; **"Financial assistance may be available
+  to those who require it, if resources permit"** — contact the agency directly.
+- **How to apply:** Contact each agency directly (phone/website above) to arrange a ride and/or
+  discuss financial assistance; reservations must be made in advance.
+- **URLs:** `https://www.octranspo.com/en/our-services/accessibility/rural-transportation-options/` —
+  LOADED-OK (browser, full page read 2026-08-21).
+- **Contact:** as above, per agency.
+- **Currency evidence:** Live OC Transpo accessibility page, cross-referencing live Para
+  Transpo/Taxi Coupon/Shopper-route pages; read 2026-08-21.
+- **Confidence:** high on the three agencies and their zones (first-party, quoted); medium on
+  "financial assistance... if resources permit" since exact amounts/criteria are not published
+  and depend on each agency's own resources — flag for Phase B to contact each agency directly.
+- **Modality + provenance:** 01_municipal. Found via the octranspo.com Transit Accessibility
+  nav sidebar, `find` had earlier surfaced this link's existence but I had not yet opened it.
+- **Already carried?** `grep -i "Western Ottawa Community Resource\|Rural Ottawa South Support\|Eastern Ottawa Resource"` —
+  no hits (checked below); not carried. These three agencies are the SAME ones Phase A named
+  for Snow Go, so if a verifier authors a resource row for WOCRC/ROSSS/EORC it should carry
+  BOTH services (Snow Go delivery + this rural transportation program), not just one.
+
+### Para Transpo Taxi Coupon Program — **NEW**
+- **What it is:** Lets registered Para Transpo customers use participating Ottawa taxi companies
+  instead of Para Transpo, at 55% off regular taxi fare, via a coupon-book system.
+- **Who runs it:** OC Transpo / City of Ottawa, funded in part through the Vehicle-for-Hire
+  Accessibility Fund (see below).
+- **Which municipality/municipalities:** City of Ottawa.
+- **Catchment:** Wherever a participating taxi company operates in Ottawa (Blue Line, Capital
+  Taxi, West-Way listed live — "subject to change").
+- **Disability hook:** Eligibility is downstream of Para Transpo registration, which itself
+  requires being "unable to take conventional transit... due to a disability."
+- **Ages:** N/A (follows Para Transpo eligibility).
+- **Cost / value:** $18 per coupon book worth $40 in taxi fares (55% discount); up to 8 books/
+  month; coupons are hole-punched for customers who are blind or visually impaired. Friends/
+  family can ride along at no extra charge.
+- **How to apply:** No separate application — automatic for registered Para Transpo customers.
+  Order by phone (613-842-3670, credit card) or by mail (cheque/money order to "Para Transpo
+  Taxi Coupon Program, 1500 St. Laurent Blvd., Ottawa ON K1G 0Z8"). New: **Automatic Ordering**
+  sign-up for recurring monthly coupon books, payment processed on the 1st, mailed 2-5 business
+  days later.
+- **URLs:** `https://www.octranspo.com/en/para-transpo/taxi-coupons/` — LOADED-OK (browser, full
+  page read 2026-08-21).
+- **Contact:** 613-842-3670 (phone orders); general OC Transpo Customer Service otherwise.
+- **Currency evidence:** Live page names current participating taxi companies with phone
+  numbers and describes an actively-enrolling "Automatic Ordering" enhancement funded by a
+  named Council report; read 2026-08-21.
+- **Confidence:** high.
+- **Modality + provenance:** 01_municipal. Found via the Vehicle-for-Hire "History" page's
+  mention of the Accessibility Fund reducing taxi-coupon costs, then followed to the program's
+  own page.
+- **Already carried?** `grep -i "taxi coupon"` — no hits. Not carried.
+
+### Vehicle-for-Hire Accessibility Fund — **NEW**
+- **What it is:** A dedicated reserve fund built from a voluntary per-trip surcharge that
+  Private Transportation Companies (Uber, Lyft) pay into ($0.10/trip since July 1, 2020,
+  up from $0.07). Funds are allocated to (a) support non-profit/community agencies expanding
+  accessible transportation in rural areas, (b) reduce the cost of Para Transpo taxi coupons,
+  and (c) increase the number of taxi coupons available per customer. This is a funding
+  mechanism behind two other rows (Taxi Coupon Program pricing, and potentially rural
+  accessible-transport grants to community agencies), not itself something a caregiver applies
+  to directly.
+- **Who runs it:** City of Ottawa, Emergency and Protective Services (EPS), by Council
+  delegation.
+- **Which municipality/municipalities:** City of Ottawa.
+- **Catchment:** City-wide, with an explicit rural-area allocation stream.
+- **Disability hook:** The fund's entire purpose, per Council's own report titles ("Vehicle-for-
+  Hire Accessibility Fund – Allocation Plan," approved 2019-03-27), is accessible
+  transportation.
+- **Ages:** N/A.
+- **Cost / value:** Not a direct-to-resident payment; a funding pool. Surcharge currently
+  $0.10/trip on PTC rides.
+- **How to apply:** N/A directly — flows to community agencies and into the taxi coupon
+  subsidy. Worth flagging to the verifier as background/context for the Taxi Coupon Program
+  row and as a possible lead to unnamed rural community agencies that receive grants from it
+  (not identified by name in what I read — Phase B could FOI or search Council minutes for
+  the actual grant recipients).
+- **URLs:** `https://ottawa.ca/en/city-hall/creating-equal-inclusive-and-diverse-city/accessibility-city/transportation/taxi-limousine-and-private-transportation-companies/history` —
+  LOADED-OK (browser, full page read 2026-08-21).
+- **Contact:** N/A (governance/funding mechanism, not a service line).
+- **Currency evidence:** Dated Council actions (2019-03-27 approval, 2021-06-17 committee
+  report, surcharge increase effective 2020-07-01); read 2026-08-21.
+- **Confidence:** high on existence; this is background/context rather than a standalone
+  caregiver-facing row — flagged for the verifier to decide whether it belongs as its own
+  entity or as a note on the Taxi Coupon Program.
+- **Modality + provenance:** 01_municipal. Found via the AODA hub's Transportation → Taxi,
+  Limousine and Private Transportation Companies → History page (a page I almost skipped as
+  "licensing regime, not a program" — worth flagging that this instinct was wrong here).
+- **Already carried?** No hit.
+
 ### Snow Go / Snow Go Assist — nine agencies, FSA-zoned, plus city-wide francophone channel
 Fully sourced by Phase A (agency table, FSAs, eligibility, 3-1-1 routing) — see
 `00_phase_a.md` "Snow Go / Snow Go Assist" section for the complete agency-by-zone table. Not
