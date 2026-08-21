@@ -794,3 +794,62 @@ found only **5 ADP communication-aid vendors in London and ZERO in Middlesex.**
 complex-care/residential agency; **belongs to the MCCSS sub-agent's seed set.**
 `London (City of) – Ontario Renovates Program for Homeowners` (id 192422) and `Municipal Property
 Assessment Corporation – Regional Assessment Office 23 (London)` (id 13857) — municipal modality.
+
+---
+
+## I. ⚠ THE ADP AUTHORIZER GAP, CLOSED — the adult side
+
+§A established that Ontario publishes **no ADP authorizer register**, so the authorizer is reached
+through a clinic, not a directory. §C gave the paediatric route (TVCC/SAMS, 0–18). This is the
+adult one, and it is in London.
+
+### St. Joseph's Health Care London – Parkwood Institute – Adult Wheelchair and Seating Program
+- **What it is:** the adult seating and wheeled-mobility clinic for this region, **and its
+  therapists hold the ADP authorizer designation**.
+- **The load-bearing sentence, verbatim:** "Seating clinic to help improve comfort, posture, and
+  the ability to perform daily activities with specialized seating or mobility devices * therapists
+  assess and prescribe wheelchairs and related seating equipment to adults with complex seating
+  needs * **therapists are registered authorizers with the Assistive Devices Program**."
+- **Where:** **550 Wellington Rd, Room B2-125, London** (Parkwood Institute Main Building);
+  mail **PO Box 5777, Stn B, London N6A 4V2**. Wheelchair Accessible. Administration Mon–Fri 8–4.
+- **Contact:** **519-646-6100 ext 42199** · fax 519-685-4560 ·
+  `www.sjhc.london.on.ca/wheelchairseating`.
+- **Eligibility, verbatim:** "**Adults who require an assessment for wheelchair or related seating
+  * must have a valid OHIP card (or alternate payment plan).**"
+- **How to apply, verbatim:** "Client, healthcare professionals, care providers, or family may
+  request an assessment * ⚠ **medical referral required for wheelchair/seating assessment**." So a
+  family CAN initiate, but a doctor's referral is still needed — a two-part answer that is easy to
+  get half-right.
+- **Cost:** "Set fees * publicly-funded services available to those who are eligible * funding may
+  be available through the Assistive Devices Program." **The clinic's own page adds: "There is no
+  fee for the service provided by these therapists."**
+- ⚠ **The two operational facts a caregiver most needs, from the clinic's own "What To Expect" page
+  (`sjhc.london.on.ca/areas-of-care/rehabilitation/wheelchair-and-seating-program/what-to-expect`,
+  LOADED-OK):**
+  - "**Please note the process takes several months.**"
+  - "The assessment is scheduled by the program secretary who will contact you **approximately
+    1 month prior** to the assessment appointment… usually takes **1½ to 2 hours**… conducted by
+    **two** Seating Program therapists… includes **you identifying your choice of vendor**."
+  - It follows "the **World Health Organization (2008) guidelines** for wheelchair service delivery."
+- **Area Served:** "**Southwestern Ontario**" — ⚠ vague, like Easter Seals'. It does not enumerate
+  Middlesex. **Confidence HIGH on the programme and the ADP authorizer designation; MEDIUM that a
+  Newbury or Parkhill family is inside the catchment** on this record alone. TVCC/SAMS by contrast
+  names Middlesex explicitly, so the paediatric side is settled and the adult side is not.
+- **Currency:** healthline record "last completely updated **August 20, 2026**" — **the day before
+  this pass.** Strongest currency evidence in the area.
+- **URLs:** `southwesthealthline.ca/displayService.aspx?id=14630` LOADED-OK ·
+  `sjhc.london.on.ca/.../wheelchair-and-seating-program/what-to-expect` LOADED-OK.
+- **Already carried?** `grep -i "St. Joseph's Health Care London"` → ⚠ **the shipped row
+  `prog_osp_west_hamilton` NAMES "St. Joseph's Health Care London"** (flagged independently by my
+  children's sub-agent). That is a Hamilton-scoped row naming a London body — **flagged one-sided,
+  not asserted as a defect, per the both-sides rule.** No London seating programme is carried. NEW.
+
+### So the ADP answer for this area, end to end
+| step | who, for a family in the EIGHT |
+|---|---|
+| Authorizer, child 0–18 (seating/wheeled mobility) | **TVCC Seating and Mobility Service (SAMS)**, London — catchment names **Middlesex** explicitly; 519-685-8700 ext 53395 |
+| Authorizer, adult (seating/wheeled mobility) | **Parkwood Institute Adult Wheelchair and Seating Program**, London — medical referral required; 519-646-6100 ext 42199 |
+| Authorizer, hearing | an audiologist — 7 hearing vendors exist inside the county (§A) |
+| Authorizer, all other classes | **no published register**; clinical route only |
+| Vendor | **London for 11 of 13 classes** — zero in the county |
+| Getting there | VON Strathroy/Dorchester, Four Counties, or LMCSS Network central intake (§F) |
