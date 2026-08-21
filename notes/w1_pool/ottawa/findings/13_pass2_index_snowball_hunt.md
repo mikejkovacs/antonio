@@ -330,3 +330,87 @@ came through the index. Two modalities, one answer.
 
 **Spin-off leads it hands on:** EORC · SFOA · AISO · Shepherds of Good Hope · Autism Ontario
 East Region.
+
+### Sub-agent A (Opus, `claude-opus-5`, named explicitly) — second witnesses on 17 of the 34
+**Files on disk: `_subagent_p13a_corroborate.md` (88,346b) and `_subagent_p13a_corroborate_hunt.md`
+(15,083b).** Reported **~46 tool calls, 4 WebSearch calls against a 40 cap (~2% of the shared
+tree ceiling), and explicitly NOT out of search.** No sub-agents of its own.
+
+**Verdicts: 17/17 CORROBORATED-WITH-CORRECTION. Zero could-not-corroborate, zero refuted — and
+zero clean.** Every id got a second witness of a *different kind* from the pass-1 modality
+(index find → the org's own live site; own-site find → an index/registry record), and **every one
+carried a correction or a material addition.** That "none was clean" result is the single most
+useful number either of us produced: it says the register's single-witness rows are not wrong so
+much as **systematically incomplete**.
+
+**Its three most consequential findings:**
+1. **O107 Horizons summer camp is "for current clients" only** — independently stated by Service
+   Coordination Support's dated camps list (2026-02-27) and by Horizons' own `/group/` page
+   (*"our camp is offered only to current clients"*), a page pass 1 never reached. Plus **$800/week,
+   covered by the Ontario Autism Program**, ages ~5–10. **The register's row as written sends
+   families to a closed door.**
+2. **O102 Miracle League — the `.ca` domain is dead AND hijacked.** `miracleleagueofottawa.ca`
+   returns a healthy **HTTP 200** that redirects to `thehomeshare.com`, a home-decor content farm;
+   Wayback CDX dates the death to **between June and October 2023**. The organisation is alive at
+   **`miracleleagueofottawa.com`**. A 211 record (Last Verified 2026-04-15) gives 613-601-1414 and
+   a **postal-code conflict** (register K4B 1H9 vs 211's K1C 7G4). ⚠ **This also independently
+   completes my own Part 2 verdict**: I recorded O102 as absent from all 381 healthline
+   disability-node records; A found why the org is hard to see and where it actually lives.
+   And it is an eighth misleading-200 variant — **a 200 that is a hijacked domain**.
+3. **O172 CHEO Access Team IS Ottawa's SmartStart Hub** — its own H1 reads *"Access Team —
+   delivering SmartStart Hub services."* `grep -i smartstart data/` → **14 hits**, including
+   `prog_erinoak_smartstart_hub` (Peel) and `prog_hamilton_smartstart_hub` (Hamilton), and
+   **catchment-checked: neither covers Ottawa.** Shipping the register as-is would leave Ottawa
+   the only covered area with no findable SmartStart Hub. Also: the register's quoted
+   self-referral sentence **is not on the page**, and the address is 395 Smyth Rd **K1H 8L1**.
+
+**Other corrections it lands:** O154's flagged postal code **resolves to K1S 3H8** (ontario.ca +
+healthline 212548), with **K1S 2T7 belonging to 351 Preston** — ⚠ **which means my own Part 8
+re-read of healthline 212545 pinned the right code to the wrong building, and A's two-sided read
+supersedes it. Recorded rather than quietly dropped.** Plus the ministry's **age-17 SSAH → DSO /
+ODSP / Passport cliff**; O174 ILSO is open **Tuesdays and Thursdays only**, and family and
+immigration law are **not** clinic-gated (only ODSP and evictions are); O285's respite programme
+has an **explicitly wider catchment** than OWCS's general one, answering the register's own open
+question; **O299's disability clause does have an 18 floor, contradicting the register's headline
+claim**; O076 has hard deadlines (May 1 / May 15 / March 1) and annual re-application; O210 should
+be named **"Ottawa", not "Champlain"**, with `ottawa@sciontario.org`.
+
+**Genuinely new from A:** SCS's dated **"Summer Camps List 2026"** (~30 specialised Ottawa camps
+with per-camp qualifiers — a better camps source than any taxonomy node) · **Groupe Action
+Outreach Attendant Care** and **The Portia Learning Centre** · `caredove.com/champlaincss` as a
+Champlain-wide booking front end · five distinct Ottawa Meals-on-Wheels operators.
+
+## ⚠ A cross-cutting method warning from sub-agent A, and what it does and does not hit
+
+A's finding: **`211central.ca`, `211north.ca`, `211ontario.ca` and `cneo-nceo.ca` are regional
+skins over ONE 211 dataset** — shared record ids, verbatim prose — so **several register rows
+(O075 and O076 explicitly) claim "two-index corroboration" that is one witness published twice.**
+That is a real defect in the register and the verifier must apply it.
+
+**Applied honestly to my own Parts 9 and 10, because the rule cuts both ways:**
+- My 211north sweep was used as a **diff against `champlainhealthline.ca`**, which is a genuinely
+  separate ASP.NET platform with its own taxonomy and its own record ids, **and** against the
+  frozen register. **That diff is valid** — it is two different datasets, and the 8-digit-vs-
+  6-digit id spaces confirm it.
+- **Where it would NOT be valid** is using 211north to corroborate anything pass 1 found on
+  211ontario. I did that **once**, for the **Para Transpo / Lifemark** correction in Part 10 —
+  but O008 was found by `00_phase_a`, `07_browser` and `05_news`, none of them a 211 skin, so the
+  Lifemark route still has two genuinely independent witnesses. **Checked rather than assumed.**
+- **Everything I labelled "NEW" in Parts 9–10 is new against the register and against
+  champlainhealthline both**, so the one-witness-twice problem does not reach it.
+
+## ⚠ A live instance of the `git add -A` hazard the brief names — verified, not just reported
+
+Sub-agent A reported that it never staged or committed anything, but that another agent's commit
+swept its findings file in. **I checked before recording it**, per the timestamp rule:
+
+`git show --name-only 028e025` → **contains
+`notes/w1_pool/ottawa/findings/_subagent_p13a_corroborate.md`.** The commit is
+**028e025, "W1 method items 46-48, and nine phone-ledger lines for the new areas", 14:32:02**,
+authored by a different agent working the shared tree — its subject matter (method items and a
+phone ledger) has nothing to do with this file.
+
+**Content landed intact this time, so there is no loss to repair.** It is recorded because the
+brief's rule exists precisely for the time it is not intact: an unrelated agent's `-A` once swept
+gate-arm artifacts into a commit and a deploy published old bytes over new data. **Every commit I
+made in this pass named its paths explicitly.**
