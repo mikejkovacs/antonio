@@ -3087,7 +3087,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Hamilton
-  service_system_region: Hamilton
   address: 140 King St E, Suite 4, Hamilton, ON L8N 1B2
   phone: 905-570-8888
   overview_url: https://contacthamilton.ca/
@@ -3105,7 +3104,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: dso_region
   serves_municipalities: Hamilton|Niagara|Haldimand|Norfolk|Brant
-  service_system_region: Hamilton Niagara Region
   administers_programs: prog_dso
   address: 140 King St E, Suite 4, Hamilton, ON L8N 1B2
   phone: 1-877-376-4674
@@ -3124,7 +3122,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: dso_region
   serves_municipalities: Hamilton|Niagara|Haldimand|Norfolk|Brant
-  service_system_region: Hamilton Niagara Region
   administers_programs: prog_passport_baseline|prog_passport_full
   parent_org: Contact Hamilton
   address: 140 King St E, Suite 4, Hamilton, ON L8N 1B2
@@ -3144,7 +3141,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: oh_athome_region
   serves_municipalities: Hamilton|Niagara|Haldimand|Norfolk|Brant|Burlington
-  service_system_region: HNHB
   address: 211 Pritchard Road, Unit 1, Hamilton, ON L8J 0G5
   phone: 1-833-515-1234
   overview_url: https://ontariohealthathome.ca/region/hamilton-niagara-haldimand-brant/
@@ -3161,7 +3157,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Hamilton
-  service_system_region: Hamilton
   administers_programs: prog_special_needs_resourcing
   address: 191 York Blvd, Hamilton, ON L8R 1Y6
   phone: 905-528-0281
@@ -3179,7 +3174,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Hamilton
-  service_system_region: Hamilton
   address: YWCA MacNab Street, Hamilton (+ Putman Family YWCA satellite)
   phone: 905-522-9922 ext. 178
   overview_url: https://ywcahamilton.org/programs-services/developmental-services
@@ -3196,7 +3190,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Hamilton
-  service_system_region: Hamilton
   overview_url: https://rygiel.ca/
   contact_url: https://rygiel.ca/
   last_verified_date: 2026-08-20
@@ -3211,7 +3204,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Hamilton
-  service_system_region: Hamilton
   parent_org: The Salvation Army
   address: 533 Main St E, Hamilton, ON L8M 1H9
   phone: 905-527-6212
@@ -3229,7 +3221,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Hamilton
-  service_system_region: Hamilton
   overview_url: https://www.banyancommunityservices.org/
   contact_url: https://www.banyancommunityservices.org/
   last_verified_date: 2026-08-20
@@ -3244,7 +3235,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Barrie|Orillia|Hamilton|Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn|Oakville|Burlington|Milton|Halton Hills|Mississauga|Brampton|Caledon
-  service_system_region: Central (Toronto, Simcoe & York) · West (Halton-Peel, Hamilton-Niagara & Waterloo-Wellington) · plus Central East, East, North and South districts
   address: 2972 Islington Ave, Unit 2-5, Toronto, ON
   phone: 416-633-0614
   overview_url: https://karis.org/
@@ -3261,7 +3251,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Hamilton|Niagara|Brant|Haldimand|Norfolk
-  service_system_region: Niagara/Hamilton region
   overview_url: https://www.bethesdaservices.com/
   intake_url: https://www.bethesdaservices.com/en/youth/home
   contact_url: https://www.bethesdaservices.com/
@@ -3277,7 +3266,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Hamilton|Burlington
-  service_system_region: Hamilton/Halton
   overview_url: https://www.woodview.ca/
   contact_url: https://www.woodview.ca/
   last_verified_date: 2026-06-02
@@ -3292,7 +3280,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Hamilton
-  service_system_region: Hamilton region
   parent_org: St. Joseph's Healthcare Hamilton
   overview_url: https://www.stjoes.ca/
   contact_url: https://www.stjoes.ca/
@@ -3308,7 +3295,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Hamilton
-  service_system_region: Hamilton
   parent_org: L'Arche Canada
   address: 664 Main Street East, Hamilton, ON L8M 1K2
   phone: 905-312-0162
@@ -3326,7 +3312,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Hamilton
-  service_system_region: Hamilton
   parent_org: March of Dimes Canada
   address: 20 Emerald St N, Unit 309, Hamilton, ON L8L 8A4
   phone: 905-527-6653
@@ -3344,7 +3329,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Hamilton
-  service_system_region: Hamilton
   overview_url: https://pathemployment.com/
   contact_url: https://pathemployment.com/
   last_verified_date: 2026-06-02
@@ -3359,7 +3343,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: ctc_catchment
   serves_municipalities: Hamilton
-  service_system_region: West Region
   parent_org: Hamilton Health Sciences / McMaster Children's Hospital
   address: 325 Wellington St N, Hamilton, ON L8L 0A4
   phone: 905-521-2100
@@ -3377,7 +3360,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: ctc_catchment
   serves_municipalities: Hamilton|Burlington|Brant|Niagara|Haldimand|Norfolk
-  service_system_region: West Region
   parent_org: Hamilton Health Sciences / McMaster Children's Hospital
   address: 325 Wellington St N, Hamilton, ON L8L 0A4 (at RJCHC)
   phone: 905-521-2100 ext. 78972
@@ -3395,7 +3377,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Hamilton
-  service_system_region: Hamilton
   address: 526 Upper Paradise Rd, Hamilton, ON L9C 5E3
   overview_url: https://www.lynwoodcharlton.ca/
   intake_url: https://www.lynwoodcharlton.ca/lead-agency
@@ -3412,7 +3393,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Hamilton
-  service_system_region: Hamilton
   address: 200 Glendale Avenue North, Unit 3, Hamilton, ON L8L 7K3
   phone: 905-383-2885
   overview_url: https://www.hamiltonextendafamily.com/
@@ -3429,7 +3409,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Hamilton
-  service_system_region: Hamilton
   parent_org: Special Olympics Ontario
   overview_url: https://hamilton.specialolympicsontario.ca/
   contact_url: https://hamilton.specialolympicsontario.ca/
@@ -3445,7 +3424,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Hamilton
-  service_system_region: Hamilton
   address: 100 Main Street East, Suite 203, Hamilton, ON L8N 3W4
   phone: 905-527-4572
   overview_url: https://hamiltonjustice.ca/en/
@@ -3462,7 +3440,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Hamilton
-  service_system_region: Hamilton
   overview_url: https://www.djno.ca/
   contact_url: https://www.djno.ca/
   last_verified_date: 2026-06-02
@@ -3477,7 +3454,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: school_board
   serves_municipalities: Hamilton
-  service_system_region: Hamilton
   address: 20 Education Court, Hamilton, ON L9A 0B9
   overview_url: https://www.hwdsb.on.ca/special-education
   contact_url: https://www.hwdsb.on.ca/
@@ -3493,7 +3469,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: school_board
   serves_municipalities: Hamilton
-  service_system_region: Hamilton
   address: 90 Mulberry St, Hamilton, ON L8N 3R9
   phone: 905-525-2930
   overview_url: https://www.hwcdsb.ca/school_life/programs_curriculum/special_education
@@ -3510,7 +3485,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: school_board
   serves_municipalities: Hamilton
-  service_system_region: Region-wide (Ontario peninsula / Greater Golden Horseshoe)
   address: 116 Cornelius Pkwy, Toronto, ON M6L 2K5 (admin Toronto/Welland)
   phone: 1-888-583-5383
   overview_url: https://csviamonde.ca/services/enfance-en-difficulte
@@ -3528,7 +3502,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: school_board
   serves_municipalities: Hamilton
-  service_system_region: Region-wide (Niagara to Peterborough)
   address: Service de l'education specialisee: 52 rue Pearl Sud, Hamilton, ON L8P 3W8
   phone: 905-524-2503
   overview_url: https://cscmonavenir.ca/service-education-specialisee/
@@ -3621,7 +3594,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Hamilton
-  service_system_region: 211 Central South
   phone: 211
   overview_url: https://211centralsouth.ca/
   intake_url: https://211centralsouth.ca/
@@ -3691,7 +3663,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Hamilton
-  service_system_region: South Central Ontario (regional catchment, no Hamilton site)
   phone: 289-639-8393
   overview_url: https://epilepsysco.org/
   intake_url: https://epilepsysco.org/programs-services/

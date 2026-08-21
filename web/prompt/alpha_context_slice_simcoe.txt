@@ -2826,7 +2826,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Barrie|Orillia|Hamilton|Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn|Oakville|Burlington|Milton|Halton Hills|Mississauga|Brampton|Caledon
-  service_system_region: Central (Toronto, Simcoe & York) · West (Halton-Peel, Hamilton-Niagara & Waterloo-Wellington) · plus Central East, East, North and South districts
   address: 2972 Islington Ave, Unit 2-5, Toronto, ON
   phone: 416-633-0614
   overview_url: https://karis.org/
@@ -2843,7 +2842,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Mississauga|Brampton|Caledon|Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Toronto (Ontario-wide org)
   address: 222 Lesmill Road, Toronto, ON M3B 2T5
   phone: 1-833-775-3779
   overview_url: https://www.kerrysplace.org/
@@ -2860,7 +2858,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: dso_region
   serves_municipalities: Barrie|Orillia|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Central East (York, Durham, Simcoe, Kawartha Lakes, Peterborough, Northumberland, Haliburton)
   administers_programs: prog_dso
   address: 240 Edward Street, Unit 3, Aurora, ON L4G 3S9
   phone: 1-855-277-2121
@@ -2879,7 +2876,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: ctc_region
   serves_municipalities: Barrie|Orillia|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: York Region + Simcoe County
   administers_programs: prog_ctn_equipment_loan|prog_ctn_family_fund|prog_ctn_family_fund_york
   address: Sites across York: Georgina (Keswick), Markham, Newmarket, Richmond Hill, Vaughan (Maple)
   phone: 1-866-377-0286
@@ -2898,7 +2894,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Barrie|Orillia|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: York Region + Simcoe County
   phone: 1-866-377-0286
   overview_url: https://ysanetwork.ca/
   intake_url: https://ysanetwork.ca/contact-us/
@@ -2915,7 +2910,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: dso_region
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Central East — Simcoe sub-area (Catulpa is the Simcoe Passport agency)
   administers_programs: prog_passport_baseline|prog_passport_full|prog_catulpa_childrens_respite
   address: 165 Ferris Lane, Barrie, ON L4M 2Y1
   phone: 705-733-3227
@@ -2934,7 +2928,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Simcoe County
   administers_programs: prog_empower_family_relief|prog_icdp
   address: 39 Fraser Court, Barrie, ON L4N 5J5 (Orillia: 35 West St N, L3V 5B9)
   phone: 705-726-9082
@@ -2953,7 +2946,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: New Tecumseth|Bradford West Gwillimbury|Adjala-Tosorontio|Essa|Innisfil
-  service_system_region: South Simcoe
   address: 233 Church Street, Alliston, ON L9R 2B7
   phone: 705-435-4792
   overview_url: https://www.class.on.ca/
@@ -2971,7 +2963,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Midland|Penetanguishene|Tiny|Tay|Springwater|Severn|Oro-Medonte
-  service_system_region: North Simcoe
   address: 339 Olive Street, Midland, ON L4R 2R4
   phone: 705-526-4253
   overview_url: https://www.clhmidland.on.ca/
@@ -2989,7 +2980,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Collingwood|Wasaga Beach|Clearview
-  service_system_region: South Georgian Bay (Simcoe)
   address: 100 Pretty River Parkway N, Collingwood, ON L9Y 4X2
   phone: 705-445-6351
   overview_url: https://e3.ca/
@@ -3007,7 +2997,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: oh_athome_region
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Innisfil|Essa|Oro-Medonte|Ramara|Severn
-  service_system_region: North Simcoe Muskoka
   parent_org: Ontario Health atHome
   address: 15 Sperling Drive, Suite 100, Barrie, ON L4M 6K9
   phone: 705-721-8010
@@ -3026,7 +3015,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Simcoe / Haliburton / Kawartha Lakes
   parent_org: Legal Aid Ontario
   address: 71 Colborne Street East, Orillia, ON L3V 1T5
   phone: 705-326-6444
@@ -3045,7 +3033,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: cmsm
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: County of Simcoe (incl. Barrie & Orillia for social services)
   administers_programs: prog_ow|prog_simcoe_subsidized_housing|prog_simcoe_ontario_renovates|prog_simcoe_discretionary_benefits|prog_simcoe_extended_health_benefits
   parent_org: County of Simcoe
   address: 1110 Highway 26, Midhurst, ON L9X 1N6
@@ -3065,7 +3052,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Central East (Simcoe, York, Durham, Haliburton, Kawartha, Pine Ridge)
   parent_org: CLH Developmental Support Services
   address: #6-230 Aberdeen Blvd, Midland, ON L4R 5N4
   phone: 705-526-0311
@@ -3084,7 +3070,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Central East (Simcoe, York, Durham)
   address: Barrie office — confirm street address at refresh (Kinark locations page)
   phone: 1-800-283-3377
   overview_url: https://kinarkautismservices.ca/
@@ -3102,7 +3087,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Simcoe County
   parent_org: Royal Victoria Regional Health Centre
   address: Barrie (satellites in Alliston, Bradford, Collingwood, Innisfil, Midland, Orillia)
   phone: 705-739-5696
@@ -3121,7 +3105,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Midland|Penetanguishene|Tiny|Tay
-  service_system_region: North Simcoe
   address: Midland/Penetanguishene area (North Simcoe)
   overview_url: https://www.midland.ca/
   intake_url: https://www.midland.ca/
@@ -3138,7 +3121,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: oh_athome_region
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Bradford West Gwillimbury|New Tecumseth|Adjala-Tosorontio
-  service_system_region: Central (York Region + south Simcoe)
   parent_org: Ontario Health atHome
   address: 11 Allstate Parkway, Suite 500, Markham, ON L3R 9T8 (corporate office)
   phone: 1-833-515-1234
@@ -3157,7 +3139,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: York Region and Simcoe County
   address: 9030 Leslie Street, Unit 216, Richmond Hill, ON L4B 1G2
   phone: 905-884-7933
   overview_url: https://ldays.org/
@@ -3211,7 +3192,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Simcoe Muskoka (Board of Health under the Health Protection and Promotion Act)
   administers_programs: prog_smdhu_hbhc|prog_smdhu_dental_clinics|prog_healthy_smiles
   address: 15 Sperling Drive, Barrie, ON L4M 6K9
   phone: 705-721-7520
@@ -3248,7 +3228,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Simcoe County and Muskoka
   administers_programs: prog_deaf_access_employment|prog_deaf_access_interpreting
   phone: 705-728-3577
   overview_url: https://www.deafaccess.ca/
@@ -3266,7 +3245,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Simcoe County and the District of Muskoka
   phone: 705-734-2178
   overview_url: https://braininjuryservices.ca/
   intake_url: https://braininjuryservices.ca/apply-for-services/
@@ -3283,7 +3261,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Within a three-hour drive of Barrie (placements prioritised in Simcoe County)
   address: PO Box 20035, Barrie, ON L4M 6E9
   phone: 705-734-2673
   overview_url: https://www.copedogs.org/
@@ -3301,7 +3278,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Essa|Barrie|Springwater|New Tecumseth|Innisfil|Clearview|Adjala-Tosorontio
-  service_system_region: CFB Borden military community
   parent_org: Canadian Forces Morale and Welfare Services (CFMWS)
   address: 56 Gibraltar Road, Bldgs. E-123, PO Box 1000 Station Main, CFB Borden, ON L0M 1C0
   phone: 705-424-1200
@@ -3320,7 +3296,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: New Tecumseth|Adjala-Tosorontio|Essa|Bradford West Gwillimbury|Innisfil
-  service_system_region: South Simcoe County
   administers_programs: prog_matthews_house_memory_care
   address: 131 Wellington Street East, Alliston, ON L9R 1G7
   phone: 705-435-7218
@@ -3339,7 +3314,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Midland|Penetanguishene|Tiny|Tay|Severn|Springwater|Oro-Medonte|Wasaga Beach|Collingwood|Clearview|Ramara|Barrie|Orillia
-  service_system_region: Primary care: Midland, Penetanguishene, Tiny, Tay. French-language and Indigenous services: the wider Simcoe Muskoka region.
   administers_programs: prog_chigamik_fls_navigation
   address: 287, promenade Bayshore, Midland, ON L4R 0H1
   phone: 705-527-4154
@@ -3520,7 +3494,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Simcoe, Grey and Bruce Counties
   address: 234 Ste. Marie St., Collingwood, ON L9Y 3K5
   phone: 705-445-1543
   overview_url: https://breakingdownbarriers.ca/
@@ -3538,7 +3511,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Central East Ontario (211)
   address: 199 Campbell Street, Collingwood, ON L9Y 4J9
   phone: 2-1-1
   overview_url: https://communityconnection.ca/
@@ -3556,7 +3528,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Barrie region (SCI Ontario)
   parent_org: Spinal Cord Injury Ontario
   phone: 1-877-422-1112
   overview_url: https://www.sciontario.org/
@@ -3574,7 +3545,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Orillia|Midland|Penetanguishene|Tay|Tiny|Severn|Ramara|Oro-Medonte
-  service_system_region: Simcoe North
   parent_org: Orillia Soldiers' Memorial Hospital
   address: 170 Colbourne St W, Orillia, ON L3V 2Z3
   phone: 1-866-377-0286
@@ -3593,7 +3563,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Simcoe County
   parent_org: Enaahtig Healing Lodge and Learning Centre
   address: 334 West Street North, Orillia, ON L3V 5E3
   phone: 705-330-4059
@@ -3612,7 +3581,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: York Region and Simcoe County
   parent_org: Mackenzie Health
   address: 570 Bryne Drive, Unit H, Barrie, ON L4N 9P6
   phone: 1-888-577-6955
@@ -3631,7 +3599,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: York Region, Simcoe County and Muskoka
   parent_org: Mackenzie Health and March of Dimes Canada
   address: 570 Bryne Dr, Unit H, Barrie, ON L4N 9P6
   phone: 705-728-9143
@@ -3650,7 +3617,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: York and Simcoe (ministry grain for the OAP stream)
   address: 89 Edgehill Drive, Barrie, ON
   phone: 705-984-4441
   overview_url: https://www.osgbehaviour.ca/
@@ -3686,7 +3652,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Kitchener-Waterloo-Barrie (Employment Ontario)
   parent_org: Serco Canada
   phone: 1-888-319-7197
   overview_url: https://employnext.ca/

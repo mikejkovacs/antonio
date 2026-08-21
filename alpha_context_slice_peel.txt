@@ -2301,7 +2301,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Barrie|Orillia|Hamilton|Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn|Oakville|Burlington|Milton|Halton Hills|Mississauga|Brampton|Caledon
-  service_system_region: Central (Toronto, Simcoe & York) · West (Halton-Peel, Hamilton-Niagara & Waterloo-Wellington) · plus Central East, East, North and South districts
   address: 2972 Islington Ave, Unit 2-5, Toronto, ON
   phone: 416-633-0614
   overview_url: https://karis.org/
@@ -2318,7 +2317,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: dso_region
   serves_municipalities: Mississauga|Brampton|Caledon|Oakville|Burlington|Milton|Halton Hills
-  service_system_region: Central West (Peel, Halton, Dufferin, Wellington, Waterloo)
   administers_programs: prog_dso
   address: 5975 Whittle Rd, Suite 250, Mississauga, ON L4Z 3N1
   phone: 1-888-941-1121
@@ -2337,7 +2335,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: dso_region
   serves_municipalities: Mississauga|Brampton|Caledon|Oakville|Burlington|Milton|Halton Hills
-  service_system_region: Central West (Peel, Halton, Dufferin, Wellington)
   administers_programs: prog_passport_baseline|prog_passport_full
   address: 53 Bond St, Oakville, ON L6K 1L8
   phone: 905-844-7864
@@ -2356,7 +2353,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: ctc_catchment
   serves_municipalities: Mississauga|Brampton|Caledon|Oakville|Burlington|Milton|Halton Hills
-  service_system_region: Peel, Halton, Dufferin
   administers_programs: prog_special_needs_resourcing|prog_erinoak_smartstart_hub|prog_erinoak_family_support_fund_peel|prog_erinoak_ssah_fund_management|prog_erinoak_independent_living|prog_erinoak_respite|prog_erinoak_adrs|prog_erinoak_transitions|prog_erinoak_preschool_speech_language|prog_erinoak_oap_delivery
   address: 1230 Central Parkway West, Mississauga, ON L5C 0A5; 10145 McVean Drive, Brampton, ON L6P 4K7
   phone: 905-855-2690
@@ -2374,7 +2370,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Mississauga
-  service_system_region: Mississauga
   parent_org: Community Living Ontario
   address: 6695 Millcreek Drive, Unit 1, Mississauga, ON L5N 5R8
   phone: 905-542-2694
@@ -2392,7 +2387,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Brampton|Caledon
-  service_system_region: Brampton, Caledon
   administers_programs: prog_bccl_mftd_respite|prog_bccl_teen_scene|prog_bccl_the_zone|prog_bccl_connections|prog_bccl_community_participation|prog_bccl_community_living_supports
   parent_org: Community Living Ontario
   address: 34 Church St W, Brampton, ON L6X 1H3
@@ -2411,7 +2405,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Mississauga|Brampton|Caledon
-  service_system_region: Region of Peel
   phone: 905-453-5775
   overview_url: https://fspeel.org/developmental-services/
   intake_url: https://fspeel.org/developmental-services/
@@ -2428,7 +2421,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Mississauga|Brampton|Caledon
-  service_system_region: Region of Peel
   phone: 905-273-4900
   overview_url: https://www.pccn.ca/
   intake_url: https://www.pccn.ca/
@@ -2445,7 +2437,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Mississauga
-  service_system_region: Mississauga
   parent_org: Legal Aid Ontario
   address: 130 Dundas Street East, Suite 504, Mississauga, ON L5A 3V8
   phone: 905-896-2050
@@ -2463,7 +2454,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Brampton|Caledon
-  service_system_region: Brampton, Caledon, Dufferin
   parent_org: Legal Aid Ontario
   address: 24 Queen St E, Suite 700, Brampton, ON L6V 1A3
   phone: 905-455-0160
@@ -2481,7 +2471,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: cmsm
   serves_municipalities: Mississauga|Brampton|Caledon
-  service_system_region: Region of Peel
   administers_programs: prog_ow
   address: 10 Peel Centre Dr, Brampton, ON L6T 4B9
   phone: 905-793-9200
@@ -2500,7 +2489,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Mississauga|Brampton|Caledon|Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Toronto (Ontario-wide org)
   address: 222 Lesmill Road, Toronto, ON M3B 2T5
   phone: 1-833-775-3779
   overview_url: https://www.kerrysplace.org/
@@ -2517,7 +2505,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Toronto|Mississauga|Brampton|Caledon
-  service_system_region: 211 Central Region
   parent_org: Findhelp Information Services
   address: 1 St Clair Ave W, 10th Floor, Toronto, ON M4V 1K6
   phone: 211
@@ -2536,7 +2523,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Mississauga|Brampton|Caledon
-  service_system_region: Region of Peel
   administers_programs: prog_snip_peel|prog_kids_pathways_peel|prog_peel_respite_services
   address: 75 Watline Avenue, Unit 103, Mississauga, ON L4Z 3E5
   phone: 905-890-9432
@@ -2555,7 +2541,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Mississauga|Brampton|Caledon
-  service_system_region: Region of Peel
   administers_programs: prog_pbs_core|prog_pbs_sexual_health_education|prog_pbs_take_charge|prog_pbs_childrens_therapeutic_respite|prog_pbs_foundations|prog_pbs_social_skills_group|prog_pbs_anger_management_group
   parent_org: Trillium Health Partners
   address: 5770 Hurontario Street, Suite 101, Mississauga, ON L5R 3G5
@@ -2575,7 +2560,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Mississauga|Brampton|Caledon
-  service_system_region: Region of Peel
   administers_programs: prog_peel_housing_with_supports
   parent_org: Region of Peel (HWS stream) · Services and Housing In the Province / SHIP (CHO stream)
   address: 18186 Heart Lake Road, Caledon, ON L7K 1Z6
@@ -2595,7 +2579,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Caledon
-  service_system_region: Region of Peel
   administers_programs: prog_project_lifesaver_caledon
   address: Caledon, ON
   phone: 905-857-7651
@@ -2614,7 +2597,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Mississauga|Brampton|Caledon
-  service_system_region: Halton/Peel
   parent_org: Vision Loss Rehabilitation Canada
   address: 10 Kingsbridge Garden Circle, Unit 402, Mississauga, ON L5R 3K6
   overview_url: https://visionlossrehab.ca/en/locations
@@ -2632,7 +2614,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Mississauga|Brampton|Caledon
-  service_system_region: Peel (index also lists Halton and Dufferin)
   parent_org: Canadian Hearing Services
   address: 2227 South Millway, Suite 104, Mississauga, ON L5L 3R6
   phone: 1-866-518-0000
@@ -2651,7 +2632,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: oh_athome_region
   serves_municipalities: Mississauga|Brampton|Caledon|Oakville|Milton|Halton Hills
-  service_system_region: Mississauga Halton · Central West
   parent_org: Ontario Health atHome
   address: 2655 North Sheridan Way, Suite 140, Mississauga, ON L5K 2P8 (Mississauga Halton) · 199 County Court Blvd., Brampton, ON L6W 4P3 (Central West)
   phone: 1-833-515-1234
@@ -2670,7 +2650,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Brampton|Caledon
-  service_system_region: Region of Peel
   address: c/o Ellen Mitchell Recreation Centre, 922 North Park Drive, Brampton, ON L6S 3Y5
   phone: 905-458-6217
   overview_url: https://www.snapso.ca/
@@ -2688,7 +2667,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Mississauga|Brampton|Caledon
-  service_system_region: Region of Peel
   administers_programs: prog_pirs
   parent_org: EveryMind Mental Health Services
   address: Peel Region (intake by phone and online)
@@ -2708,7 +2686,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Mississauga|Brampton|Caledon
-  service_system_region: Region of Peel
   address: 85A Aventura Court, Mississauga, ON L5T 2Y6
   phone: 905-795-3500
   overview_url: https://everymind.ca/
@@ -2726,7 +2703,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Mississauga|Brampton|Caledon
-  service_system_region: Region of Peel
   parent_org: Trillium Health Partners
   address: Mississauga, ON (Trillium Health Partners — Women's and Children's Health)
   phone: 905-568-3806

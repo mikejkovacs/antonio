@@ -22320,7 +22320,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Hamilton
-  service_system_region: Hamilton
   address: 140 King St E, Suite 4, Hamilton, ON L8N 1B2
   phone: 905-570-8888
   overview_url: https://contacthamilton.ca/
@@ -22338,7 +22337,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: dso_region
   serves_municipalities: Hamilton|Niagara|Haldimand|Norfolk|Brant
-  service_system_region: Hamilton Niagara Region
   administers_programs: prog_dso
   address: 140 King St E, Suite 4, Hamilton, ON L8N 1B2
   phone: 1-877-376-4674
@@ -22357,7 +22355,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: dso_region
   serves_municipalities: Hamilton|Niagara|Haldimand|Norfolk|Brant
-  service_system_region: Hamilton Niagara Region
   administers_programs: prog_passport_baseline|prog_passport_full
   parent_org: Contact Hamilton
   address: 140 King St E, Suite 4, Hamilton, ON L8N 1B2
@@ -22377,7 +22374,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: oh_athome_region
   serves_municipalities: Hamilton|Niagara|Haldimand|Norfolk|Brant|Burlington
-  service_system_region: HNHB
   address: 211 Pritchard Road, Unit 1, Hamilton, ON L8J 0G5
   phone: 1-833-515-1234
   overview_url: https://ontariohealthathome.ca/region/hamilton-niagara-haldimand-brant/
@@ -22394,7 +22390,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Hamilton
-  service_system_region: Hamilton
   administers_programs: prog_special_needs_resourcing
   address: 191 York Blvd, Hamilton, ON L8R 1Y6
   phone: 905-528-0281
@@ -22412,7 +22407,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Hamilton
-  service_system_region: Hamilton
   address: YWCA MacNab Street, Hamilton (+ Putman Family YWCA satellite)
   phone: 905-522-9922 ext. 178
   overview_url: https://ywcahamilton.org/programs-services/developmental-services
@@ -22429,7 +22423,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Hamilton
-  service_system_region: Hamilton
   overview_url: https://rygiel.ca/
   contact_url: https://rygiel.ca/
   last_verified_date: 2026-08-20
@@ -22444,7 +22437,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Hamilton
-  service_system_region: Hamilton
   parent_org: The Salvation Army
   address: 533 Main St E, Hamilton, ON L8M 1H9
   phone: 905-527-6212
@@ -22462,7 +22454,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Hamilton
-  service_system_region: Hamilton
   overview_url: https://www.banyancommunityservices.org/
   contact_url: https://www.banyancommunityservices.org/
   last_verified_date: 2026-08-20
@@ -22477,7 +22468,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Barrie|Orillia|Hamilton|Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn|Oakville|Burlington|Milton|Halton Hills|Mississauga|Brampton|Caledon
-  service_system_region: Central (Toronto, Simcoe & York) · West (Halton-Peel, Hamilton-Niagara & Waterloo-Wellington) · plus Central East, East, North and South districts
   address: 2972 Islington Ave, Unit 2-5, Toronto, ON
   phone: 416-633-0614
   overview_url: https://karis.org/
@@ -22494,7 +22484,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Hamilton|Niagara|Brant|Haldimand|Norfolk
-  service_system_region: Niagara/Hamilton region
   overview_url: https://www.bethesdaservices.com/
   intake_url: https://www.bethesdaservices.com/en/youth/home
   contact_url: https://www.bethesdaservices.com/
@@ -22510,7 +22499,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Hamilton|Burlington
-  service_system_region: Hamilton/Halton
   overview_url: https://www.woodview.ca/
   contact_url: https://www.woodview.ca/
   last_verified_date: 2026-06-02
@@ -22525,7 +22513,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Hamilton
-  service_system_region: Hamilton region
   parent_org: St. Joseph's Healthcare Hamilton
   overview_url: https://www.stjoes.ca/
   contact_url: https://www.stjoes.ca/
@@ -22541,7 +22528,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Hamilton
-  service_system_region: Hamilton
   parent_org: L'Arche Canada
   address: 664 Main Street East, Hamilton, ON L8M 1K2
   phone: 905-312-0162
@@ -22559,7 +22545,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Hamilton
-  service_system_region: Hamilton
   parent_org: March of Dimes Canada
   address: 20 Emerald St N, Unit 309, Hamilton, ON L8L 8A4
   phone: 905-527-6653
@@ -22577,7 +22562,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Hamilton
-  service_system_region: Hamilton
   overview_url: https://pathemployment.com/
   contact_url: https://pathemployment.com/
   last_verified_date: 2026-06-02
@@ -22592,7 +22576,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: ctc_catchment
   serves_municipalities: Hamilton
-  service_system_region: West Region
   parent_org: Hamilton Health Sciences / McMaster Children's Hospital
   address: 325 Wellington St N, Hamilton, ON L8L 0A4
   phone: 905-521-2100
@@ -22610,7 +22593,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: ctc_catchment
   serves_municipalities: Hamilton|Burlington|Brant|Niagara|Haldimand|Norfolk
-  service_system_region: West Region
   parent_org: Hamilton Health Sciences / McMaster Children's Hospital
   address: 325 Wellington St N, Hamilton, ON L8L 0A4 (at RJCHC)
   phone: 905-521-2100 ext. 78972
@@ -22628,7 +22610,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Hamilton
-  service_system_region: Hamilton
   address: 526 Upper Paradise Rd, Hamilton, ON L9C 5E3
   overview_url: https://www.lynwoodcharlton.ca/
   intake_url: https://www.lynwoodcharlton.ca/lead-agency
@@ -22645,7 +22626,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Hamilton
-  service_system_region: Hamilton
   address: 200 Glendale Avenue North, Unit 3, Hamilton, ON L8L 7K3
   phone: 905-383-2885
   overview_url: https://www.hamiltonextendafamily.com/
@@ -22662,7 +22642,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Hamilton
-  service_system_region: Hamilton
   parent_org: Special Olympics Ontario
   overview_url: https://hamilton.specialolympicsontario.ca/
   contact_url: https://hamilton.specialolympicsontario.ca/
@@ -22678,7 +22657,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Hamilton
-  service_system_region: Hamilton
   address: 100 Main Street East, Suite 203, Hamilton, ON L8N 3W4
   phone: 905-527-4572
   overview_url: https://hamiltonjustice.ca/en/
@@ -22695,7 +22673,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Hamilton
-  service_system_region: Hamilton
   overview_url: https://www.djno.ca/
   contact_url: https://www.djno.ca/
   last_verified_date: 2026-06-02
@@ -22709,7 +22686,6 @@ LOCAL RESOURCES (LOCAL TIER)
   resource_type: advocacy_legal
   jurisdiction: provincial_on
   geography_type: province
-  service_system_region: Ontario
   address: 55 University Ave, Suite 1500, Toronto, ON M5J 2H7
   phone: 1-866-482-2724
   overview_url: https://archdisabilitylaw.ca/
@@ -22725,7 +22701,6 @@ LOCAL RESOURCES (LOCAL TIER)
   resource_type: community_hub
   jurisdiction: provincial_on
   geography_type: province
-  service_system_region: Ontario — province-wide. ⚠ Autism Ontario's own materials DISAGREE about which region Hamilton belongs to: its event feed publishes Hamilton events as "South – Hamilton – …" while autismontario.com/region/south lists the South Region as Niagara, Brant, Haldimand and Norfolk without naming Hamilton, and a legacy hamilton-wentworth chapter path still says Central West. Do not assert a region to a Hamilton family — use the provincial front door. Checked 2026-08-20.
   overview_url: https://www.autismontario.com/
   contact_url: https://www.autismontario.com/
   last_verified_date: 2026-08-20
@@ -22739,7 +22714,6 @@ LOCAL RESOURCES (LOCAL TIER)
   resource_type: advocacy_legal
   jurisdiction: provincial_on
   geography_type: province
-  service_system_region: Ontario
   address: 1 Valleybrook Drive, Suite 201, Toronto, ON M3B 2S7
   phone: 416-447-4348
   overview_url: https://communitylivingontario.ca/
@@ -22756,7 +22730,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: school_board
   serves_municipalities: Hamilton
-  service_system_region: Hamilton
   address: 20 Education Court, Hamilton, ON L9A 0B9
   overview_url: https://www.hwdsb.on.ca/special-education
   contact_url: https://www.hwdsb.on.ca/
@@ -22772,7 +22745,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: school_board
   serves_municipalities: Hamilton
-  service_system_region: Hamilton
   address: 90 Mulberry St, Hamilton, ON L8N 3R9
   phone: 905-525-2930
   overview_url: https://www.hwcdsb.ca/school_life/programs_curriculum/special_education
@@ -22789,7 +22761,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: school_board
   serves_municipalities: Hamilton
-  service_system_region: Region-wide (Ontario peninsula / Greater Golden Horseshoe)
   address: 116 Cornelius Pkwy, Toronto, ON M6L 2K5 (admin Toronto/Welland)
   phone: 1-888-583-5383
   overview_url: https://csviamonde.ca/services/enfance-en-difficulte
@@ -22807,7 +22778,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: school_board
   serves_municipalities: Hamilton
-  service_system_region: Region-wide (Niagara to Peterborough)
   address: Service de l'education specialisee: 52 rue Pearl Sud, Hamilton, ON L8P 3W8
   phone: 905-524-2503
   overview_url: https://cscmonavenir.ca/service-education-specialisee/
@@ -22825,7 +22795,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: dso_region
   serves_municipalities: Mississauga|Brampton|Caledon|Oakville|Burlington|Milton|Halton Hills
-  service_system_region: Central West (Peel, Halton, Dufferin, Wellington, Waterloo)
   administers_programs: prog_dso
   address: 5975 Whittle Rd, Suite 250, Mississauga, ON L4Z 3N1
   phone: 1-888-941-1121
@@ -22844,7 +22813,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: dso_region
   serves_municipalities: Mississauga|Brampton|Caledon|Oakville|Burlington|Milton|Halton Hills
-  service_system_region: Central West (Peel, Halton, Dufferin, Wellington)
   administers_programs: prog_passport_baseline|prog_passport_full
   address: 53 Bond St, Oakville, ON L6K 1L8
   phone: 905-844-7864
@@ -22863,7 +22831,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: ctc_catchment
   serves_municipalities: Mississauga|Brampton|Caledon|Oakville|Burlington|Milton|Halton Hills
-  service_system_region: Peel, Halton, Dufferin
   administers_programs: prog_special_needs_resourcing|prog_erinoak_smartstart_hub|prog_erinoak_family_support_fund_peel|prog_erinoak_ssah_fund_management|prog_erinoak_independent_living|prog_erinoak_respite|prog_erinoak_adrs|prog_erinoak_transitions|prog_erinoak_preschool_speech_language|prog_erinoak_oap_delivery
   address: 1230 Central Parkway West, Mississauga, ON L5C 0A5; 10145 McVean Drive, Brampton, ON L6P 4K7
   phone: 905-855-2690
@@ -22881,7 +22848,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Mississauga
-  service_system_region: Mississauga
   parent_org: Community Living Ontario
   address: 6695 Millcreek Drive, Unit 1, Mississauga, ON L5N 5R8
   phone: 905-542-2694
@@ -22899,7 +22865,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Brampton|Caledon
-  service_system_region: Brampton, Caledon
   administers_programs: prog_bccl_mftd_respite|prog_bccl_teen_scene|prog_bccl_the_zone|prog_bccl_connections|prog_bccl_community_participation|prog_bccl_community_living_supports
   parent_org: Community Living Ontario
   address: 34 Church St W, Brampton, ON L6X 1H3
@@ -22918,7 +22883,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Mississauga|Brampton|Caledon
-  service_system_region: Region of Peel
   phone: 905-453-5775
   overview_url: https://fspeel.org/developmental-services/
   intake_url: https://fspeel.org/developmental-services/
@@ -22935,7 +22899,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Mississauga|Brampton|Caledon
-  service_system_region: Region of Peel
   phone: 905-273-4900
   overview_url: https://www.pccn.ca/
   intake_url: https://www.pccn.ca/
@@ -22952,7 +22915,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Mississauga
-  service_system_region: Mississauga
   parent_org: Legal Aid Ontario
   address: 130 Dundas Street East, Suite 504, Mississauga, ON L5A 3V8
   phone: 905-896-2050
@@ -22970,7 +22932,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Brampton|Caledon
-  service_system_region: Brampton, Caledon, Dufferin
   parent_org: Legal Aid Ontario
   address: 24 Queen St E, Suite 700, Brampton, ON L6V 1A3
   phone: 905-455-0160
@@ -22988,7 +22949,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: cmsm
   serves_municipalities: Mississauga|Brampton|Caledon
-  service_system_region: Region of Peel
   administers_programs: prog_ow
   address: 10 Peel Centre Dr, Brampton, ON L6T 4B9
   phone: 905-793-9200
@@ -23007,7 +22967,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: dso_region
   serves_municipalities: Toronto
-  service_system_region: Toronto Region
   administers_programs: prog_dso
   address: 2 Surrey Place, Toronto, ON M5S 2C2
   phone: 1-855-372-3858
@@ -23026,7 +22985,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto
   administers_programs: prog_passport_baseline|prog_passport_full
   address: 128A Sterling Road, Suite 202, Toronto, ON M6R 2B7
   phone: 416-780-1106
@@ -23044,7 +23002,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto
   address: 2 Surrey Place, Toronto, ON M5S 2C2
   phone: 416-925-5141
   overview_url: https://www.surreyplace.ca/
@@ -23061,7 +23018,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto
   parent_org: Community Living Ontario
   address: 20 Spadina Road, Toronto, ON M5R 2S7
   phone: 647-426-3220
@@ -23079,7 +23035,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: ctc_catchment
   serves_municipalities: Toronto
-  service_system_region: Toronto (GTA-wide referral)
   administers_programs: prog_hb_family_support_fund
   address: 150 Kilgour Road, Toronto, ON M4G 1R8
   phone: 416-425-6220
@@ -23097,7 +23052,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto
   address: 112 Merton Street, Toronto, ON M4S 2Z8
   phone: 416-322-7877
   overview_url: https://www.genevacentre.ca/
@@ -23114,7 +23068,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Mississauga|Brampton|Caledon|Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Toronto (Ontario-wide org)
   address: 222 Lesmill Road, Toronto, ON M3B 2T5
   phone: 1-833-775-3779
   overview_url: https://www.kerrysplace.org/
@@ -23131,7 +23084,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill
-  service_system_region: Toronto and York Region (HQ Vaughan/Thornhill)
   address: 927 Clark Avenue West, Thornhill, ON L4J 8G6
   phone: 905-889-6484
   overview_url: https://www.reena.org/
@@ -23148,7 +23100,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto
   parent_org: Lumenus Community Services
   phone: 416-222-3563
   overview_url: https://www.lumenus.ca/programs-and-services/lcsn-formally-known-as-gcsn/
@@ -23165,7 +23116,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto
   address: 4301 Weston Road, Toronto, ON M9L 2Y3
   phone: 416-749-6234
   overview_url: https://www.vitacls.org/
@@ -23182,7 +23132,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto (Downtown East: Yonge to DVP, Bloor to the lake/Islands)
   parent_org: Legal Aid Ontario
   address: 163 Queen Street East, Suite 101, Toronto, ON M5A 1S1
   phone: 416-861-0677
@@ -23200,7 +23149,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto (west end)
   parent_org: Legal Aid Ontario
   address: 1032 Bloor Street West, Toronto, ON M6H 1M2
   phone: 416-531-7376
@@ -23218,7 +23166,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto (East Scarborough: Midland Ave east to the Pickering border)
   parent_org: Legal Aid Ontario
   phone: 416-438-7182
   overview_url: https://scarboroughcommunitylegal.ca/
@@ -23235,7 +23182,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto (North York, east of Yonge, north of York Mills)
   parent_org: Legal Aid Ontario
   address: 245 Fairview Mall Drive, Suite 106, Toronto, ON M2J 4T1
   phone: 416-492-2437
@@ -23253,7 +23199,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto (North Etobicoke / Rexdale)
   parent_org: Legal Aid Ontario
   address: 21 Panorama Court, Suite 24, Toronto, ON M9V 4E3
   phone: 416-741-5201
@@ -23271,7 +23216,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto (West Scarborough: west of Midland Ave, east of Victoria Park)
   parent_org: Legal Aid Ontario
   address: 2425 Eglinton Avenue East, Suite 201, Scarborough, ON M1K 5G8
   phone: 416-285-4460
@@ -23289,7 +23233,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: cmsm
   serves_municipalities: Toronto
-  service_system_region: Toronto
   administers_programs: prog_ow
   phone: 1-888-999-1142
   overview_url: https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/assistance-through-ontario-works/
@@ -23306,7 +23249,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto (GTA, Peel, York)
   address: 842 Wilson Avenue, 2nd Floor, Toronto, ON M3K 1E5
   phone: 416-630-5533
   overview_url: https://www.marycentre.com/
@@ -23323,7 +23265,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto
   address: 222 The Esplanade, Lower Level Unit 10, Toronto, ON M5A 4M8
   phone: 416-868-1493
   overview_url: https://www.newvisionstoronto.ca/
@@ -23340,7 +23281,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto
   address: 3300 Yonge Street, Suite 200, Toronto, ON M4N 2L6
   phone: 416-484-1317
   overview_url: https://www.extendafamily.ca/
@@ -23357,7 +23297,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Burlington
-  service_system_region: Burlington
   parent_org: Community Living Ontario
   address: 3057 Mainway, Burlington, ON L7M 1A1
   phone: 905-336-2225
@@ -23375,7 +23314,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Oakville
-  service_system_region: Oakville
   parent_org: Community Living Ontario
   address: 1333 Dorval Street, Suite 300, Oakville, ON L6M 4G2
   phone: 905-844-0146
@@ -23393,7 +23331,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Milton|Halton Hills
-  service_system_region: Milton, Halton Hills
   parent_org: Community Living Ontario
   address: 917-B Nipissing Road, Milton, ON L9T 5E3
   phone: 905-878-2337
@@ -23411,7 +23348,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Oakville|Burlington|Milton|Halton Hills
-  service_system_region: Region of Halton (all four municipalities)
   parent_org: Legal Aid Ontario
   address: 700 Dorval Drive, Suite 400, Oakville, ON L6K 3V3
   phone: 905-875-2069
@@ -23429,7 +23365,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: cmsm
   serves_municipalities: Oakville|Burlington|Milton|Halton Hills
-  service_system_region: Region of Halton
   administers_programs: prog_ow
   address: Halton Regional Centre, 1151 Bronte Road, Oakville, ON L6M 3L1
   phone: 905-825-6000
@@ -23447,7 +23382,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto
   address: 300 Supertest Rd, Unit 4, Toronto, ON M3J 2M2
   phone: 416-245-5565
   overview_url: https://corbrook.com/
@@ -23465,7 +23399,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto
   address: 931 Kingston Rd, Toronto, ON M4E 1S6
   phone: 416-691-6835
   overview_url: https://www.pegasustoronto.ca/
@@ -23483,7 +23416,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto
   parent_org: L'Arche Canada
   address: 186 Floyd Avenue, Toronto, ON M4J 2J1
   phone: 416-406-2869
@@ -23501,7 +23433,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto
   address: 2 Carlton Street, Suite 800, Toronto, ON M5B 1J3
   phone: 416-977-0089
   overview_url: https://springboardservices.ca/
@@ -23519,7 +23450,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: dso_region
   serves_municipalities: Barrie|Orillia|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Central East (York, Durham, Simcoe, Kawartha Lakes, Peterborough, Northumberland, Haliburton)
   administers_programs: prog_dso
   address: 240 Edward Street, Unit 3, Aurora, ON L4G 3S9
   phone: 1-855-277-2121
@@ -23538,7 +23468,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: dso_region
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: Central East — York sub-area (YSSN is the York Passport agency)
   administers_programs: prog_passport_baseline|prog_passport_full
   parent_org: Your Support Services Network (YSSN)
   address: 240 Edward Street, Unit 3, Aurora, ON L4G 3S9
@@ -23558,7 +23487,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: York Region
   parent_org: Your Support Services Network (YSSN)
   address: 240 Edward Street, Unit 3, Aurora, ON L4G 3S9
   phone: 1-855-310-2673
@@ -23576,7 +23504,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: ctc_region
   serves_municipalities: Barrie|Orillia|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: York Region + Simcoe County
   administers_programs: prog_ctn_equipment_loan|prog_ctn_family_fund|prog_ctn_family_fund_york
   address: Sites across York: Georgina (Keswick), Markham, Newmarket, Richmond Hill, Vaughan (Maple)
   phone: 1-866-377-0286
@@ -23595,7 +23522,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Markham|Richmond Hill|Vaughan
-  service_system_region: Southern York Region
   address: 101 Edward Avenue, Richmond Hill, ON L4C 5E5
   phone: 905-884-9110
   overview_url: https://www.communitylivingyorksouth.ca/
@@ -23612,7 +23538,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Newmarket|Aurora|East Gwillimbury|King|Whitchurch-Stouffville
-  service_system_region: Central/Northern York Region
   address: 575 Penrose Street, Newmarket, ON L3Y 1A5
   phone: 905-898-3000
   overview_url: https://www.clcy.ca/
@@ -23629,7 +23554,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: York Region
   address: 21 Dunlop Street, Suite 200, Richmond Hill, ON L4C 2M6
   phone: 1-888-365-5226
   overview_url: https://clcyr.on.ca/
@@ -23647,7 +23571,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: York Region (Consolidated Municipal Service Manager)
   administers_programs: prog_ow|prog_york_housing_stability|prog_special_needs_resourcing
   phone: 1-877-464-9675
   overview_url: https://www.york.ca/support/ontario-works
@@ -23665,7 +23588,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Barrie|Orillia|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: York Region + Simcoe County
   phone: 1-866-377-0286
   overview_url: https://ysanetwork.ca/
   intake_url: https://ysanetwork.ca/contact-us/
@@ -23681,7 +23603,6 @@ LOCAL RESOURCES (LOCAL TIER)
   resource_type: community_hub
   jurisdiction: provincial_on
   geography_type: province
-  service_system_region: Ontario (province-wide; no locale filter)
   phone: 416-232-9444
   overview_url: https://www.partnersforplanning.ca/
   contact_url: https://www.partnersforplanning.ca/
@@ -23696,7 +23617,6 @@ LOCAL RESOURCES (LOCAL TIER)
   resource_type: intake_routing
   jurisdiction: provincial_on
   geography_type: province
-  service_system_region: Ontario
   overview_url: https://oifn.ca/
   contact_url: https://oifn.ca/
   last_verified_date: 2026-06-23
@@ -23710,7 +23630,6 @@ LOCAL RESOURCES (LOCAL TIER)
   resource_type: service_provider
   jurisdiction: provincial_on
   geography_type: province
-  service_system_region: Canada (national; serves Ontario)
   phone: 1-844-311-7526
   overview_url: https://planinstitute.ca/
   intake_url: https://planinstitute.ca/helpline/
@@ -23726,7 +23645,6 @@ LOCAL RESOURCES (LOCAL TIER)
   resource_type: service_provider
   jurisdiction: provincial_on
   geography_type: province
-  service_system_region: Canada (national; Ontario covered)
   parent_org: Mood Disorders Society of Canada
   phone: 1-888-975-9990
   overview_url: https://benefitspathway.ca/
@@ -23743,7 +23661,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: dso_region
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Central East — Simcoe sub-area (Catulpa is the Simcoe Passport agency)
   administers_programs: prog_passport_baseline|prog_passport_full|prog_catulpa_childrens_respite
   address: 165 Ferris Lane, Barrie, ON L4M 2Y1
   phone: 705-733-3227
@@ -23762,7 +23679,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Simcoe County
   administers_programs: prog_empower_family_relief|prog_icdp
   address: 39 Fraser Court, Barrie, ON L4N 5J5 (Orillia: 35 West St N, L3V 5B9)
   phone: 705-726-9082
@@ -23781,7 +23697,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: New Tecumseth|Bradford West Gwillimbury|Adjala-Tosorontio|Essa|Innisfil
-  service_system_region: South Simcoe
   address: 233 Church Street, Alliston, ON L9R 2B7
   phone: 705-435-4792
   overview_url: https://www.class.on.ca/
@@ -23799,7 +23714,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Midland|Penetanguishene|Tiny|Tay|Springwater|Severn|Oro-Medonte
-  service_system_region: North Simcoe
   address: 339 Olive Street, Midland, ON L4R 2R4
   phone: 705-526-4253
   overview_url: https://www.clhmidland.on.ca/
@@ -23817,7 +23731,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Collingwood|Wasaga Beach|Clearview
-  service_system_region: South Georgian Bay (Simcoe)
   address: 100 Pretty River Parkway N, Collingwood, ON L9Y 4X2
   phone: 705-445-6351
   overview_url: https://e3.ca/
@@ -23835,7 +23748,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: oh_athome_region
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Innisfil|Essa|Oro-Medonte|Ramara|Severn
-  service_system_region: North Simcoe Muskoka
   parent_org: Ontario Health atHome
   address: 15 Sperling Drive, Suite 100, Barrie, ON L4M 6K9
   phone: 705-721-8010
@@ -23854,7 +23766,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Simcoe / Haliburton / Kawartha Lakes
   parent_org: Legal Aid Ontario
   address: 71 Colborne Street East, Orillia, ON L3V 1T5
   phone: 705-326-6444
@@ -23873,7 +23784,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: cmsm
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: County of Simcoe (incl. Barrie & Orillia for social services)
   administers_programs: prog_ow|prog_simcoe_subsidized_housing|prog_simcoe_ontario_renovates|prog_simcoe_discretionary_benefits|prog_simcoe_extended_health_benefits
   parent_org: County of Simcoe
   address: 1110 Highway 26, Midhurst, ON L9X 1N6
@@ -23893,7 +23803,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Central East (Simcoe, York, Durham, Haliburton, Kawartha, Pine Ridge)
   parent_org: CLH Developmental Support Services
   address: #6-230 Aberdeen Blvd, Midland, ON L4R 5N4
   phone: 705-526-0311
@@ -23912,7 +23821,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Central East (Simcoe, York, Durham)
   address: Barrie office — confirm street address at refresh (Kinark locations page)
   phone: 1-800-283-3377
   overview_url: https://kinarkautismservices.ca/
@@ -23930,7 +23838,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Simcoe County
   parent_org: Royal Victoria Regional Health Centre
   address: Barrie (satellites in Alliston, Bradford, Collingwood, Innisfil, Midland, Orillia)
   phone: 705-739-5696
@@ -23949,7 +23856,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Midland|Penetanguishene|Tiny|Tay
-  service_system_region: North Simcoe
   address: Midland/Penetanguishene area (North Simcoe)
   overview_url: https://www.midland.ca/
   intake_url: https://www.midland.ca/
@@ -23965,7 +23871,6 @@ LOCAL RESOURCES (LOCAL TIER)
   resource_type: service_provider
   jurisdiction: provincial_on
   geography_type: province
-  service_system_region: Ontario
   phone: 1-855-655-2273
   overview_url: https://celalibrary.ca/
   intake_url: https://celalibrary.ca/
@@ -23980,7 +23885,6 @@ LOCAL RESOURCES (LOCAL TIER)
   resource_type: service_provider
   jurisdiction: provincial_on
   geography_type: province
-  service_system_region: Ontario
   overview_url: https://www1.specialolympicsontario.com/athlete-eligibility/
   last_verified_date: 2026-08-06
   confidence: high
@@ -23994,7 +23898,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Oakville|Burlington|Milton|Halton Hills
-  service_system_region: Region of Halton
   address: 471 Pearl St, Burlington, ON
   phone: 905-878-9785
   overview_url: https://rockonline.ca/
@@ -24012,7 +23915,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Oakville|Burlington|Milton|Halton Hills
-  service_system_region: Region of Halton
   parent_org: Canadian Mental Health Association Halton Region Branch / Halton Regional Police Service
   phone: 1-877-825-9011
   overview_url: https://www.haltonpolice.ca/en/services-and-reporting/crisis-outreach-and-support.aspx
@@ -24030,7 +23932,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Oakville|Burlington|Milton|Halton Hills
-  service_system_region: Region of Halton
   phone: 905-693-4270
   overview_url: https://halton.cmha.ca/our-programs-and-services/
   intake_url: https://halton.cmha.ca/our-programs-and-services/
@@ -24047,7 +23948,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Burlington
-  service_system_region: Region of Halton
   parent_org: Joseph Brant Hospital
   address: 1245 Lakeshore Rd, Burlington, ON
   phone: 905-632-3737 ext. 2023
@@ -24065,7 +23965,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Milton|Halton Hills
-  service_system_region: Region of Halton
   parent_org: Halton Healthcare
   address: 217 Main St E, Milton, ON L9T 1N9
   phone: 905-693-4240
@@ -24083,7 +23982,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Oakville|Burlington|Milton|Halton Hills
-  service_system_region: Region of Halton
   parent_org: ROCK (Reach Out Centre for Kids)
   phone: 905-878-9785
   overview_url: https://rockonline.ca/
@@ -24100,7 +23998,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Burlington|Oakville|Milton
-  service_system_region: Region of Halton
   address: 370 Shoreacres Rd, Burlington, ON L7L 2H5
   phone: 905-633-7700
   overview_url: https://camelotcentre.com/
@@ -24117,7 +24014,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Burlington
-  service_system_region: Region of Halton
   address: 2225 New St, Burlington, ON L7R 1J2
   phone: 289-981-9048
   overview_url: https://jigsawcentre.ca
@@ -24134,7 +24030,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Oakville
-  service_system_region: Region of Halton
   parent_org: Adults in Motion
   address: 141 Bronte Rd, Oakville, ON
   phone: 289-400-3723
@@ -24152,7 +24047,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Halton Hills
-  service_system_region: Region of Halton
   parent_org: Links2Care
   address: 360 Guelph St, Unit 33, Georgetown, ON
   overview_url: https://www.links2care.ca/
@@ -24169,7 +24063,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Milton
-  service_system_region: Region of Halton
   parent_org: Bob Rumball Canadian Centre of Excellence for the Deaf
   address: Milton, ON
   phone: 416-993-7008
@@ -24187,7 +24080,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Oakville|Burlington|Milton|Halton Hills
-  service_system_region: Region of Halton
   overview_url: https://www.acclaimhealth.ca/
   contact_url: https://www.acclaimhealth.ca/
   last_verified_date: 2026-08-17
@@ -24202,7 +24094,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Milton|Halton Hills
-  service_system_region: Region of Halton
   address: Milton area, ON
   phone: 905-878-7673
   overview_url: https://www.thedarlinghomeforkids.ca/
@@ -24219,7 +24110,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Oakville|Burlington|Milton|Halton Hills
-  service_system_region: Region of Halton
   address: PO Box 80059 Appleby Line, Burlington, ON L7L 6B1
   phone: 289-878-2165
   overview_url: https://haltondownsyndrome.com/
@@ -24236,7 +24126,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Oakville|Burlington|Milton|Halton Hills
-  service_system_region: Region of Halton
   overview_url: https://diverselearners.ca/
   contact_url: https://diverselearners.ca/
   last_verified_date: 2026-08-17
@@ -24251,7 +24140,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Burlington
-  service_system_region: Region of Halton
   parent_org: St. Joseph's Healthcare Hamilton
   address: Hamilton, ON
   overview_url: https://www.stjoes.ca/
@@ -24268,7 +24156,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Oakville|Burlington|Milton|Halton Hills
-  service_system_region: Region of Halton
   parent_org: Fedcap Canada
   address: Oakville, ON
   phone: 289-815-5944
@@ -24286,7 +24173,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Oakville|Burlington|Milton|Halton Hills
-  service_system_region: Region of Halton
   administers_programs: prog_odsp
   parent_org: Ministry of Children, Community and Social Services
   address: Burlington, ON
@@ -24304,7 +24190,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Oakville|Burlington|Milton|Halton Hills
-  service_system_region: Region of Halton
   parent_org: Special Olympics Ontario
   overview_url: https://www1.specialolympicsontario.com/
   contact_url: https://www1.specialolympicsontario.com/
@@ -24320,7 +24205,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Oakville|Burlington|Milton|Halton Hills
-  service_system_region: Region of Halton
   overview_url: https://www.independentlivinghalton.ca/
   contact_url: https://www.independentlivinghalton.ca/
   last_verified_date: 2026-08-17
@@ -24335,7 +24219,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Oakville|Burlington|Milton|Halton Hills
-  service_system_region: Region of Halton
   phone: 211
   overview_url: https://halton.cioc.ca/
   contact_url: https://halton.cioc.ca/
@@ -24351,7 +24234,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Oakville|Burlington|Milton|Halton Hills
-  service_system_region: Region of Halton
   phone: 1-855-416-8255
   overview_url: https://woodview.ca/about-us/lead-agency/one-stop-talk/
   intake_url: https://onestoptalk.ca/
@@ -24368,7 +24250,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Oakville|Milton|Halton Hills
-  service_system_region: Region of Halton
   overview_url: https://www.projectautismcanada.com/
   intake_url: https://www.projectautismcanada.com/super-ability-crew
   contact_url: https://www.projectautismcanada.com/
@@ -24384,7 +24265,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Oakville
-  service_system_region: Region of Halton
   parent_org: Monarch House
   address: 1405 North Service Road East, Unit 103, Oakville, ON L6H 1A7
   phone: 905-849-7993
@@ -24403,7 +24283,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Burlington
-  service_system_region: Region of Halton
   parent_org: Canadian Red Cross
   overview_url: https://www.redcross.ca/
   contact_url: https://www.redcross.ca/
@@ -24508,7 +24387,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Toronto|Mississauga|Brampton|Caledon
-  service_system_region: 211 Central Region
   parent_org: Findhelp Information Services
   address: 1 St Clair Ave W, 10th Floor, Toronto, ON M4V 1K6
   phone: 211
@@ -24527,7 +24405,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: oh_athome_region
   serves_municipalities: Toronto
-  service_system_region: Toronto (split: Toronto Central · Central · Central East · Mississauga Halton)
   parent_org: Ontario Health atHome
   address: 250 Dundas St W, Suite 305, Toronto, ON M5T 2Z5 (Toronto Central branch)
   phone: 310-2222
@@ -24546,7 +24423,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: ASAC: Toronto and York Region · Direct Funding: province-wide
   administers_programs: prog_direct_funding
   address: 365 Bloor Street East, Suite 902, Toronto, ON M4W 3L4
   phone: 416-599-2458
@@ -24632,7 +24508,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: Toronto and York Region (RiseAbility); Ontario-wide by eligibility (EO/ODSP streams)
   address: Al Green Resource Centre, Toronto, ON
   phone: 416-787-1151
   overview_url: https://www.jvstoronto.org/find-a-job/disability-employment-services/
@@ -24736,7 +24611,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: Toronto and York Region
   address: 40 Samor Rd, Toronto, ON M6A 1J6
   phone: 416-633-5775
   overview_url: https://aptustc.com/
@@ -24788,7 +24662,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Toronto|Vaughan
-  service_system_region: GTA — Toronto, Vaughan, Scarborough
   address: 401 Champagne Drive, Toronto, ON M3J 2C6
   phone: 416-736-0199
   overview_url: https://metacentre.ca/
@@ -24962,7 +24835,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: York Region
   administers_programs: prog_york_infant_child_development|prog_york_inclusion_support_services|prog_york_neonatal_followup|prog_york_autism_sibling_monitoring
   parent_org: York Region — Community and Health Services
   address: 17150 Yonge Street, Newmarket, ON L3Y 8V3
@@ -24982,7 +24854,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: oh_athome_region
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Bradford West Gwillimbury|New Tecumseth|Adjala-Tosorontio
-  service_system_region: Central (York Region + south Simcoe)
   parent_org: Ontario Health atHome
   address: 11 Allstate Parkway, Suite 500, Markham, ON L3R 9T8 (corporate office)
   phone: 1-833-515-1234
@@ -25001,7 +24872,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: York Region and South Simcoe
   parent_org: Your Support Services Network (YSSN)
   address: 240 Edward Street, Unit 3, Aurora, ON L4G 3S9
   phone: 289-340-0348
@@ -25020,7 +24890,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: York Region and South Simcoe
   administers_programs: prog_mod_attendant_outreach_york
   parent_org: March of Dimes Canada
   address: 13311 Yonge Street, Richmond Hill, ON L4E 3L6 (Suite 203 attendant services; Suite 202 employment services)
@@ -25039,7 +24908,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: York Region
   address: 379 Church Street, Suite 402, Markham, ON L6B 0T1
   phone: 905-294-1008
   overview_url: https://participationhouse.net/
@@ -25057,7 +24925,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: York Region and Simcoe County
   address: 9030 Leslie Street, Unit 216, Richmond Hill, ON L4B 1G2
   phone: 905-884-7933
   overview_url: https://ldays.org/
@@ -25075,7 +24942,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: York Region
   overview_url: https://routescc.org/transportation
   intake_url: https://routescc.org/transportation
   contact_url: https://routescc.org/transportation
@@ -25091,7 +24957,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: York Region and South Simcoe
   phone: 905-713-6596
   overview_url: https://www.chats.on.ca/transportation
   contact_url: https://www.chats.on.ca/transportation
@@ -25107,7 +24972,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: school_board
   serves_municipalities: Richmond Hill
-  service_system_region: York Region (within a region-wide board territory)
   parent_org: Conseil scolaire Viamonde
   address: No York office — Academie de la Moraine, 13200 rue Yonge, Richmond Hill, ON L4E 2T2; Ecole secondaire Norval-Morrisseau, 51 rue Wright, Richmond Hill, ON L4C 4A2
   phone: 1-888-583-5383
@@ -25125,7 +24989,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: school_board
   serves_municipalities: Markham|Vaughan|Aurora|Whitchurch-Stouffville|East Gwillimbury
-  service_system_region: York Region (within a region-wide board territory)
   parent_org: Conseil scolaire catholique MonAvenir
   address: No York office — head office Toronto (siege social); the York schools are the local contact
   phone: 1-877-646-9091
@@ -25179,7 +25042,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Simcoe Muskoka (Board of Health under the Health Protection and Promotion Act)
   administers_programs: prog_smdhu_hbhc|prog_smdhu_dental_clinics|prog_healthy_smiles
   address: 15 Sperling Drive, Barrie, ON L4M 6K9
   phone: 705-721-7520
@@ -25216,7 +25078,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Simcoe County and Muskoka
   administers_programs: prog_deaf_access_employment|prog_deaf_access_interpreting
   phone: 705-728-3577
   overview_url: https://www.deafaccess.ca/
@@ -25234,7 +25095,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Simcoe County and the District of Muskoka
   phone: 705-734-2178
   overview_url: https://braininjuryservices.ca/
   intake_url: https://braininjuryservices.ca/apply-for-services/
@@ -25251,7 +25111,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Within a three-hour drive of Barrie (placements prioritised in Simcoe County)
   address: PO Box 20035, Barrie, ON L4M 6E9
   phone: 705-734-2673
   overview_url: https://www.copedogs.org/
@@ -25269,7 +25128,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Essa|Barrie|Springwater|New Tecumseth|Innisfil|Clearview|Adjala-Tosorontio
-  service_system_region: CFB Borden military community
   parent_org: Canadian Forces Morale and Welfare Services (CFMWS)
   address: 56 Gibraltar Road, Bldgs. E-123, PO Box 1000 Station Main, CFB Borden, ON L0M 1C0
   phone: 705-424-1200
@@ -25288,7 +25146,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: New Tecumseth|Adjala-Tosorontio|Essa|Bradford West Gwillimbury|Innisfil
-  service_system_region: South Simcoe County
   administers_programs: prog_matthews_house_memory_care
   address: 131 Wellington Street East, Alliston, ON L9R 1G7
   phone: 705-435-7218
@@ -25307,7 +25164,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Midland|Penetanguishene|Tiny|Tay|Severn|Springwater|Oro-Medonte|Wasaga Beach|Collingwood|Clearview|Ramara|Barrie|Orillia
-  service_system_region: Primary care: Midland, Penetanguishene, Tiny, Tay. French-language and Indigenous services: the wider Simcoe Muskoka region.
   administers_programs: prog_chigamik_fls_navigation
   address: 287, promenade Bayshore, Midland, ON L4R 0H1
   phone: 705-527-4154
@@ -25362,7 +25218,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Mississauga|Brampton|Caledon
-  service_system_region: Region of Peel
   administers_programs: prog_snip_peel|prog_kids_pathways_peel|prog_peel_respite_services
   address: 75 Watline Avenue, Unit 103, Mississauga, ON L4Z 3E5
   phone: 905-890-9432
@@ -25381,7 +25236,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Mississauga|Brampton|Caledon
-  service_system_region: Region of Peel
   administers_programs: prog_pbs_core|prog_pbs_sexual_health_education|prog_pbs_take_charge|prog_pbs_childrens_therapeutic_respite|prog_pbs_foundations|prog_pbs_social_skills_group|prog_pbs_anger_management_group
   parent_org: Trillium Health Partners
   address: 5770 Hurontario Street, Suite 101, Mississauga, ON L5R 3G5
@@ -25401,7 +25255,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Mississauga|Brampton|Caledon
-  service_system_region: Region of Peel
   administers_programs: prog_peel_housing_with_supports
   parent_org: Region of Peel (HWS stream) · Services and Housing In the Province / SHIP (CHO stream)
   address: 18186 Heart Lake Road, Caledon, ON L7K 1Z6
@@ -25421,7 +25274,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Caledon
-  service_system_region: Region of Peel
   administers_programs: prog_project_lifesaver_caledon
   address: Caledon, ON
   phone: 905-857-7651
@@ -25440,7 +25292,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Mississauga|Brampton|Caledon
-  service_system_region: Halton/Peel
   parent_org: Vision Loss Rehabilitation Canada
   address: 10 Kingsbridge Garden Circle, Unit 402, Mississauga, ON L5R 3K6
   overview_url: https://visionlossrehab.ca/en/locations
@@ -25458,7 +25309,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Mississauga|Brampton|Caledon
-  service_system_region: Peel (index also lists Halton and Dufferin)
   parent_org: Canadian Hearing Services
   address: 2227 South Millway, Suite 104, Mississauga, ON L5L 3R6
   phone: 1-866-518-0000
@@ -25552,7 +25402,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Hamilton
-  service_system_region: 211 Central South
   phone: 211
   overview_url: https://211centralsouth.ca/
   intake_url: https://211centralsouth.ca/
@@ -25622,7 +25471,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Hamilton
-  service_system_region: South Central Ontario (regional catchment, no Hamilton site)
   phone: 289-639-8393
   overview_url: https://epilepsysco.org/
   intake_url: https://epilepsysco.org/programs-services/
@@ -25692,7 +25540,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: oh_athome_region
   serves_municipalities: Mississauga|Brampton|Caledon|Oakville|Milton|Halton Hills
-  service_system_region: Mississauga Halton · Central West
   parent_org: Ontario Health atHome
   address: 2655 North Sheridan Way, Suite 140, Mississauga, ON L5K 2P8 (Mississauga Halton) · 199 County Court Blvd., Brampton, ON L6W 4P3 (Central West)
   phone: 1-833-515-1234
@@ -25711,7 +25558,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Brampton|Caledon
-  service_system_region: Region of Peel
   address: c/o Ellen Mitchell Recreation Centre, 922 North Park Drive, Brampton, ON L6S 3Y5
   phone: 905-458-6217
   overview_url: https://www.snapso.ca/
@@ -25729,7 +25575,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Mississauga|Brampton|Caledon
-  service_system_region: Region of Peel
   administers_programs: prog_pirs
   parent_org: EveryMind Mental Health Services
   address: Peel Region (intake by phone and online)
@@ -25749,7 +25594,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Mississauga|Brampton|Caledon
-  service_system_region: Region of Peel
   address: 85A Aventura Court, Mississauga, ON L5T 2Y6
   phone: 905-795-3500
   overview_url: https://everymind.ca/
@@ -25767,7 +25611,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Mississauga|Brampton|Caledon
-  service_system_region: Region of Peel
   parent_org: Trillium Health Partners
   address: Mississauga, ON (Trillium Health Partners — Women's and Children's Health)
   phone: 905-568-3806
@@ -25786,7 +25629,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: school_board
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: York Region
   parent_org: York Region District School Board
   address: 60 Wellington Street West, Aurora, ON L4G 3H2
   phone: 905-727-0022
@@ -25805,7 +25647,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: school_board
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: York Region
   parent_org: York Catholic District School Board
   address: 320 Bloomington Road West, Aurora, ON L4G 0M1
   phone: 905-713-1211
@@ -25823,7 +25664,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Vaughan|Markham|Richmond Hill
-  service_system_region: York Region
   address: 36 Atkinson Avenue, Thornhill, ON L4J 8C9
   phone: 905-738-5542
   overview_url: https://kaylaschildrencentre.org/about/
@@ -25841,7 +25681,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: King|Aurora|Richmond Hill
-  service_system_region: York Region
   address: 15105 Yonge Street, Unit 105, Aurora, ON L4G 1M3
   phone: 905-727-6815
   overview_url: https://hopehousehospice.com/how-we-help
@@ -25859,7 +25698,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: York Region
   address: Newmarket, ON
   phone: 905-967-1500
   overview_url: https://myhospice.ca/
@@ -25877,7 +25715,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Richmond Hill|Markham|Vaughan|Aurora|King
-  service_system_region: York Region
   address: Richmond Hill, ON
   phone: 905-737-9308
   overview_url: https://hillhousehospice.com/
@@ -25895,7 +25732,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Georgina|East Gwillimbury
-  service_system_region: York Region
   address: Unit C, PO Box 721, Sutton West, ON L0E 1R0
   phone: 905-722-9333
   overview_url: https://hospicegeorgina.com/
@@ -25913,7 +25749,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Vaughan|King
-  service_system_region: York Region
   address: 9383 Islington Avenue, Vaughan, ON L4H 3G7
   phone: 905-850-6266
   overview_url: https://hospicevaughan.com/
@@ -25931,7 +25766,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Markham|Whitchurch-Stouffville|Richmond Hill
-  service_system_region: York Region
   address: 5762 Highway 7, Markham, ON L3P 1A8
   phone: 905-472-4128
   overview_url: https://evgcares.org/
@@ -25949,7 +25783,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: York Region
   parent_org: Bereaved Families of Ontario
   address: York Region, ON
   phone: 1-855-310-2673
@@ -25968,7 +25801,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: York Region
   parent_org: Special Olympics Ontario
   address: York Region, ON
   phone: 905-898-1676
@@ -25987,7 +25819,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Markham|Richmond Hill|Vaughan
-  service_system_region: York Region
   address: R. J. Clatworthy Arena, Markham, ON
   overview_url: https://islanderssledgehockey.ca/
   intake_url: https://islanderssledgehockey.ca/
@@ -26406,7 +26237,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Simcoe, Grey and Bruce Counties
   address: 234 Ste. Marie St., Collingwood, ON L9Y 3K5
   phone: 705-445-1543
   overview_url: https://breakingdownbarriers.ca/
@@ -26424,7 +26254,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Central East Ontario (211)
   address: 199 Campbell Street, Collingwood, ON L9Y 4J9
   phone: 2-1-1
   overview_url: https://communityconnection.ca/
@@ -26442,7 +26271,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Barrie region (SCI Ontario)
   parent_org: Spinal Cord Injury Ontario
   phone: 1-877-422-1112
   overview_url: https://www.sciontario.org/
@@ -26460,7 +26288,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Orillia|Midland|Penetanguishene|Tay|Tiny|Severn|Ramara|Oro-Medonte
-  service_system_region: Simcoe North
   parent_org: Orillia Soldiers' Memorial Hospital
   address: 170 Colbourne St W, Orillia, ON L3V 2Z3
   phone: 1-866-377-0286
@@ -26479,7 +26306,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Simcoe County
   parent_org: Enaahtig Healing Lodge and Learning Centre
   address: 334 West Street North, Orillia, ON L3V 5E3
   phone: 705-330-4059
@@ -26498,7 +26324,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: York Region and Simcoe County
   parent_org: Mackenzie Health
   address: 570 Bryne Drive, Unit H, Barrie, ON L4N 9P6
   phone: 1-888-577-6955
@@ -26517,7 +26342,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: York Region, Simcoe County and Muskoka
   parent_org: Mackenzie Health and March of Dimes Canada
   address: 570 Bryne Dr, Unit H, Barrie, ON L4N 9P6
   phone: 705-728-9143
@@ -26536,7 +26360,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: York and Simcoe (ministry grain for the OAP stream)
   address: 89 Edgehill Drive, Barrie, ON
   phone: 705-984-4441
   overview_url: https://www.osgbehaviour.ca/
@@ -26572,7 +26395,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Kitchener-Waterloo-Barrie (Employment Ontario)
   parent_org: Serco Canada
   phone: 1-888-319-7197
   overview_url: https://employnext.ca/
@@ -26590,7 +26412,6 @@ LOCAL RESOURCES (LOCAL TIER)
   jurisdiction: local_on
   geography_type: municipality
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: York Region
   parent_org: Canadian Hearing Services
   address: Yonge Street, Newmarket, ON
   phone: 1-866-518-0000

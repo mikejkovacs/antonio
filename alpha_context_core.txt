@@ -9192,7 +9192,6 @@ LOCAL RESOURCES — PROVINCE-WIDE ORGS
   resource_type: advocacy_legal
   jurisdiction: provincial_on
   geography_type: province
-  service_system_region: Ontario
   address: 55 University Ave, Suite 1500, Toronto, ON M5J 2H7
   phone: 1-866-482-2724
   overview_url: https://archdisabilitylaw.ca/
@@ -9208,7 +9207,6 @@ LOCAL RESOURCES — PROVINCE-WIDE ORGS
   resource_type: community_hub
   jurisdiction: provincial_on
   geography_type: province
-  service_system_region: Ontario — province-wide. ⚠ Autism Ontario's own materials DISAGREE about which region Hamilton belongs to: its event feed publishes Hamilton events as "South – Hamilton – …" while autismontario.com/region/south lists the South Region as Niagara, Brant, Haldimand and Norfolk without naming Hamilton, and a legacy hamilton-wentworth chapter path still says Central West. Do not assert a region to a Hamilton family — use the provincial front door. Checked 2026-08-20.
   overview_url: https://www.autismontario.com/
   contact_url: https://www.autismontario.com/
   last_verified_date: 2026-08-20
@@ -9222,7 +9220,6 @@ LOCAL RESOURCES — PROVINCE-WIDE ORGS
   resource_type: advocacy_legal
   jurisdiction: provincial_on
   geography_type: province
-  service_system_region: Ontario
   address: 1 Valleybrook Drive, Suite 201, Toronto, ON M3B 2S7
   phone: 416-447-4348
   overview_url: https://communitylivingontario.ca/
@@ -9238,7 +9235,6 @@ LOCAL RESOURCES — PROVINCE-WIDE ORGS
   resource_type: community_hub
   jurisdiction: provincial_on
   geography_type: province
-  service_system_region: Ontario (province-wide; no locale filter)
   phone: 416-232-9444
   overview_url: https://www.partnersforplanning.ca/
   contact_url: https://www.partnersforplanning.ca/
@@ -9253,7 +9249,6 @@ LOCAL RESOURCES — PROVINCE-WIDE ORGS
   resource_type: intake_routing
   jurisdiction: provincial_on
   geography_type: province
-  service_system_region: Ontario
   overview_url: https://oifn.ca/
   contact_url: https://oifn.ca/
   last_verified_date: 2026-06-23
@@ -9267,7 +9262,6 @@ LOCAL RESOURCES — PROVINCE-WIDE ORGS
   resource_type: service_provider
   jurisdiction: provincial_on
   geography_type: province
-  service_system_region: Canada (national; serves Ontario)
   phone: 1-844-311-7526
   overview_url: https://planinstitute.ca/
   intake_url: https://planinstitute.ca/helpline/
@@ -9283,7 +9277,6 @@ LOCAL RESOURCES — PROVINCE-WIDE ORGS
   resource_type: service_provider
   jurisdiction: provincial_on
   geography_type: province
-  service_system_region: Canada (national; Ontario covered)
   parent_org: Mood Disorders Society of Canada
   phone: 1-888-975-9990
   overview_url: https://benefitspathway.ca/
@@ -9299,7 +9292,6 @@ LOCAL RESOURCES — PROVINCE-WIDE ORGS
   resource_type: service_provider
   jurisdiction: provincial_on
   geography_type: province
-  service_system_region: Ontario
   phone: 1-855-655-2273
   overview_url: https://celalibrary.ca/
   intake_url: https://celalibrary.ca/
@@ -9314,7 +9306,6 @@ LOCAL RESOURCES — PROVINCE-WIDE ORGS
   resource_type: service_provider
   jurisdiction: provincial_on
   geography_type: province
-  service_system_region: Ontario
   overview_url: https://www1.specialolympicsontario.com/athlete-eligibility/
   last_verified_date: 2026-08-06
   confidence: high

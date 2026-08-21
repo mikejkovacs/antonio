@@ -960,7 +960,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Barrie|Orillia|Hamilton|Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn|Oakville|Burlington|Milton|Halton Hills|Mississauga|Brampton|Caledon
-  service_system_region: Central (Toronto, Simcoe & York) · West (Halton-Peel, Hamilton-Niagara & Waterloo-Wellington) · plus Central East, East, North and South districts
   address: 2972 Islington Ave, Unit 2-5, Toronto, ON
   phone: 416-633-0614
   overview_url: https://karis.org/
@@ -977,7 +976,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: dso_region
   serves_municipalities: Toronto
-  service_system_region: Toronto Region
   administers_programs: prog_dso
   address: 2 Surrey Place, Toronto, ON M5S 2C2
   phone: 1-855-372-3858
@@ -996,7 +994,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto
   administers_programs: prog_passport_baseline|prog_passport_full
   address: 128A Sterling Road, Suite 202, Toronto, ON M6R 2B7
   phone: 416-780-1106
@@ -1014,7 +1011,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto
   address: 2 Surrey Place, Toronto, ON M5S 2C2
   phone: 416-925-5141
   overview_url: https://www.surreyplace.ca/
@@ -1031,7 +1027,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto
   parent_org: Community Living Ontario
   address: 20 Spadina Road, Toronto, ON M5R 2S7
   phone: 647-426-3220
@@ -1049,7 +1044,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: ctc_catchment
   serves_municipalities: Toronto
-  service_system_region: Toronto (GTA-wide referral)
   administers_programs: prog_hb_family_support_fund
   address: 150 Kilgour Road, Toronto, ON M4G 1R8
   phone: 416-425-6220
@@ -1067,7 +1061,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto
   address: 112 Merton Street, Toronto, ON M4S 2Z8
   phone: 416-322-7877
   overview_url: https://www.genevacentre.ca/
@@ -1084,7 +1077,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Mississauga|Brampton|Caledon|Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Toronto (Ontario-wide org)
   address: 222 Lesmill Road, Toronto, ON M3B 2T5
   phone: 1-833-775-3779
   overview_url: https://www.kerrysplace.org/
@@ -1101,7 +1093,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill
-  service_system_region: Toronto and York Region (HQ Vaughan/Thornhill)
   address: 927 Clark Avenue West, Thornhill, ON L4J 8G6
   phone: 905-889-6484
   overview_url: https://www.reena.org/
@@ -1118,7 +1109,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto
   parent_org: Lumenus Community Services
   phone: 416-222-3563
   overview_url: https://www.lumenus.ca/programs-and-services/lcsn-formally-known-as-gcsn/
@@ -1135,7 +1125,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto
   address: 4301 Weston Road, Toronto, ON M9L 2Y3
   phone: 416-749-6234
   overview_url: https://www.vitacls.org/
@@ -1152,7 +1141,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto (Downtown East: Yonge to DVP, Bloor to the lake/Islands)
   parent_org: Legal Aid Ontario
   address: 163 Queen Street East, Suite 101, Toronto, ON M5A 1S1
   phone: 416-861-0677
@@ -1170,7 +1158,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto (west end)
   parent_org: Legal Aid Ontario
   address: 1032 Bloor Street West, Toronto, ON M6H 1M2
   phone: 416-531-7376
@@ -1188,7 +1175,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto (East Scarborough: Midland Ave east to the Pickering border)
   parent_org: Legal Aid Ontario
   phone: 416-438-7182
   overview_url: https://scarboroughcommunitylegal.ca/
@@ -1205,7 +1191,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto (North York, east of Yonge, north of York Mills)
   parent_org: Legal Aid Ontario
   address: 245 Fairview Mall Drive, Suite 106, Toronto, ON M2J 4T1
   phone: 416-492-2437
@@ -1223,7 +1208,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto (North Etobicoke / Rexdale)
   parent_org: Legal Aid Ontario
   address: 21 Panorama Court, Suite 24, Toronto, ON M9V 4E3
   phone: 416-741-5201
@@ -1241,7 +1225,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto (West Scarborough: west of Midland Ave, east of Victoria Park)
   parent_org: Legal Aid Ontario
   address: 2425 Eglinton Avenue East, Suite 201, Scarborough, ON M1K 5G8
   phone: 416-285-4460
@@ -1259,7 +1242,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: cmsm
   serves_municipalities: Toronto
-  service_system_region: Toronto
   administers_programs: prog_ow
   phone: 1-888-999-1142
   overview_url: https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/assistance-through-ontario-works/
@@ -1276,7 +1258,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto (GTA, Peel, York)
   address: 842 Wilson Avenue, 2nd Floor, Toronto, ON M3K 1E5
   phone: 416-630-5533
   overview_url: https://www.marycentre.com/
@@ -1293,7 +1274,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto
   address: 222 The Esplanade, Lower Level Unit 10, Toronto, ON M5A 4M8
   phone: 416-868-1493
   overview_url: https://www.newvisionstoronto.ca/
@@ -1310,7 +1290,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto
   address: 3300 Yonge Street, Suite 200, Toronto, ON M4N 2L6
   phone: 416-484-1317
   overview_url: https://www.extendafamily.ca/
@@ -1327,7 +1306,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto
   address: 300 Supertest Rd, Unit 4, Toronto, ON M3J 2M2
   phone: 416-245-5565
   overview_url: https://corbrook.com/
@@ -1345,7 +1323,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto
   address: 931 Kingston Rd, Toronto, ON M4E 1S6
   phone: 416-691-6835
   overview_url: https://www.pegasustoronto.ca/
@@ -1363,7 +1340,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto
   parent_org: L'Arche Canada
   address: 186 Floyd Avenue, Toronto, ON M4J 2J1
   phone: 416-406-2869
@@ -1381,7 +1357,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto
-  service_system_region: Toronto
   address: 2 Carlton Street, Suite 800, Toronto, ON M5B 1J3
   phone: 416-977-0089
   overview_url: https://springboardservices.ca/
@@ -1488,7 +1463,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Toronto|Mississauga|Brampton|Caledon
-  service_system_region: 211 Central Region
   parent_org: Findhelp Information Services
   address: 1 St Clair Ave W, 10th Floor, Toronto, ON M4V 1K6
   phone: 211
@@ -1507,7 +1481,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: oh_athome_region
   serves_municipalities: Toronto
-  service_system_region: Toronto (split: Toronto Central · Central · Central East · Mississauga Halton)
   parent_org: Ontario Health atHome
   address: 250 Dundas St W, Suite 305, Toronto, ON M5T 2Z5 (Toronto Central branch)
   phone: 310-2222
@@ -1526,7 +1499,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: ASAC: Toronto and York Region · Direct Funding: province-wide
   administers_programs: prog_direct_funding
   address: 365 Bloor Street East, Suite 902, Toronto, ON M4W 3L4
   phone: 416-599-2458
@@ -1612,7 +1584,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: Toronto and York Region (RiseAbility); Ontario-wide by eligibility (EO/ODSP streams)
   address: Al Green Resource Centre, Toronto, ON
   phone: 416-787-1151
   overview_url: https://www.jvstoronto.org/find-a-job/disability-employment-services/
@@ -1716,7 +1687,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: Toronto and York Region
   address: 40 Samor Rd, Toronto, ON M6A 1J6
   phone: 416-633-5775
   overview_url: https://aptustc.com/
@@ -1768,7 +1738,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Toronto|Vaughan
-  service_system_region: GTA — Toronto, Vaughan, Scarborough
   address: 401 Champagne Drive, Toronto, ON M3J 2C6
   phone: 416-736-0199
   overview_url: https://metacentre.ca/

@@ -2354,7 +2354,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Barrie|Orillia|Hamilton|Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn|Oakville|Burlington|Milton|Halton Hills|Mississauga|Brampton|Caledon
-  service_system_region: Central (Toronto, Simcoe & York) · West (Halton-Peel, Hamilton-Niagara & Waterloo-Wellington) · plus Central East, East, North and South districts
   address: 2972 Islington Ave, Unit 2-5, Toronto, ON
   phone: 416-633-0614
   overview_url: https://karis.org/
@@ -2371,7 +2370,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Mississauga|Brampton|Caledon|Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Toronto (Ontario-wide org)
   address: 222 Lesmill Road, Toronto, ON M3B 2T5
   phone: 1-833-775-3779
   overview_url: https://www.kerrysplace.org/
@@ -2388,7 +2386,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill
-  service_system_region: Toronto and York Region (HQ Vaughan/Thornhill)
   address: 927 Clark Avenue West, Thornhill, ON L4J 8G6
   phone: 905-889-6484
   overview_url: https://www.reena.org/
@@ -2405,7 +2402,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: dso_region
   serves_municipalities: Barrie|Orillia|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: Central East (York, Durham, Simcoe, Kawartha Lakes, Peterborough, Northumberland, Haliburton)
   administers_programs: prog_dso
   address: 240 Edward Street, Unit 3, Aurora, ON L4G 3S9
   phone: 1-855-277-2121
@@ -2424,7 +2420,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: dso_region
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: Central East — York sub-area (YSSN is the York Passport agency)
   administers_programs: prog_passport_baseline|prog_passport_full
   parent_org: Your Support Services Network (YSSN)
   address: 240 Edward Street, Unit 3, Aurora, ON L4G 3S9
@@ -2444,7 +2439,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: York Region
   parent_org: Your Support Services Network (YSSN)
   address: 240 Edward Street, Unit 3, Aurora, ON L4G 3S9
   phone: 1-855-310-2673
@@ -2462,7 +2456,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: ctc_region
   serves_municipalities: Barrie|Orillia|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: York Region + Simcoe County
   administers_programs: prog_ctn_equipment_loan|prog_ctn_family_fund|prog_ctn_family_fund_york
   address: Sites across York: Georgina (Keswick), Markham, Newmarket, Richmond Hill, Vaughan (Maple)
   phone: 1-866-377-0286
@@ -2481,7 +2474,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Markham|Richmond Hill|Vaughan
-  service_system_region: Southern York Region
   address: 101 Edward Avenue, Richmond Hill, ON L4C 5E5
   phone: 905-884-9110
   overview_url: https://www.communitylivingyorksouth.ca/
@@ -2498,7 +2490,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Newmarket|Aurora|East Gwillimbury|King|Whitchurch-Stouffville
-  service_system_region: Central/Northern York Region
   address: 575 Penrose Street, Newmarket, ON L3Y 1A5
   phone: 905-898-3000
   overview_url: https://www.clcy.ca/
@@ -2515,7 +2506,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: York Region
   address: 21 Dunlop Street, Suite 200, Richmond Hill, ON L4C 2M6
   phone: 1-888-365-5226
   overview_url: https://clcyr.on.ca/
@@ -2533,7 +2523,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: York Region (Consolidated Municipal Service Manager)
   administers_programs: prog_ow|prog_york_housing_stability|prog_special_needs_resourcing
   phone: 1-877-464-9675
   overview_url: https://www.york.ca/support/ontario-works
@@ -2551,7 +2540,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Barrie|Orillia|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: York Region + Simcoe County
   phone: 1-866-377-0286
   overview_url: https://ysanetwork.ca/
   intake_url: https://ysanetwork.ca/contact-us/
@@ -2568,7 +2556,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: ASAC: Toronto and York Region · Direct Funding: province-wide
   administers_programs: prog_direct_funding
   address: 365 Bloor Street East, Suite 902, Toronto, ON M4W 3L4
   phone: 416-599-2458
@@ -2587,7 +2574,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: Toronto and York Region (RiseAbility); Ontario-wide by eligibility (EO/ODSP streams)
   address: Al Green Resource Centre, Toronto, ON
   phone: 416-787-1151
   overview_url: https://www.jvstoronto.org/find-a-job/disability-employment-services/
@@ -2605,7 +2591,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: Toronto and York Region
   address: 40 Samor Rd, Toronto, ON M6A 1J6
   phone: 416-633-5775
   overview_url: https://aptustc.com/
@@ -2623,7 +2608,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Toronto|Vaughan
-  service_system_region: GTA — Toronto, Vaughan, Scarborough
   address: 401 Champagne Drive, Toronto, ON M3J 2C6
   phone: 416-736-0199
   overview_url: https://metacentre.ca/
@@ -2641,7 +2625,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: York Region
   administers_programs: prog_york_infant_child_development|prog_york_inclusion_support_services|prog_york_neonatal_followup|prog_york_autism_sibling_monitoring
   parent_org: York Region — Community and Health Services
   address: 17150 Yonge Street, Newmarket, ON L3Y 8V3
@@ -2661,7 +2644,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: oh_athome_region
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Bradford West Gwillimbury|New Tecumseth|Adjala-Tosorontio
-  service_system_region: Central (York Region + south Simcoe)
   parent_org: Ontario Health atHome
   address: 11 Allstate Parkway, Suite 500, Markham, ON L3R 9T8 (corporate office)
   phone: 1-833-515-1234
@@ -2680,7 +2662,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: York Region and South Simcoe
   parent_org: Your Support Services Network (YSSN)
   address: 240 Edward Street, Unit 3, Aurora, ON L4G 3S9
   phone: 289-340-0348
@@ -2699,7 +2680,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: York Region and South Simcoe
   administers_programs: prog_mod_attendant_outreach_york
   parent_org: March of Dimes Canada
   address: 13311 Yonge Street, Richmond Hill, ON L4E 3L6 (Suite 203 attendant services; Suite 202 employment services)
@@ -2718,7 +2698,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: York Region
   address: 379 Church Street, Suite 402, Markham, ON L6B 0T1
   phone: 905-294-1008
   overview_url: https://participationhouse.net/
@@ -2736,7 +2715,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
-  service_system_region: York Region and Simcoe County
   address: 9030 Leslie Street, Unit 216, Richmond Hill, ON L4B 1G2
   phone: 905-884-7933
   overview_url: https://ldays.org/
@@ -2754,7 +2732,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: York Region
   overview_url: https://routescc.org/transportation
   intake_url: https://routescc.org/transportation
   contact_url: https://routescc.org/transportation
@@ -2770,7 +2747,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: York Region and South Simcoe
   phone: 905-713-6596
   overview_url: https://www.chats.on.ca/transportation
   contact_url: https://www.chats.on.ca/transportation
@@ -2786,7 +2762,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: school_board
   serves_municipalities: Richmond Hill
-  service_system_region: York Region (within a region-wide board territory)
   parent_org: Conseil scolaire Viamonde
   address: No York office — Academie de la Moraine, 13200 rue Yonge, Richmond Hill, ON L4E 2T2; Ecole secondaire Norval-Morrisseau, 51 rue Wright, Richmond Hill, ON L4C 4A2
   phone: 1-888-583-5383
@@ -2804,7 +2779,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: school_board
   serves_municipalities: Markham|Vaughan|Aurora|Whitchurch-Stouffville|East Gwillimbury
-  service_system_region: York Region (within a region-wide board territory)
   parent_org: Conseil scolaire catholique MonAvenir
   address: No York office — head office Toronto (siege social); the York schools are the local contact
   phone: 1-877-646-9091
@@ -2822,7 +2796,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: school_board
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: York Region
   parent_org: York Region District School Board
   address: 60 Wellington Street West, Aurora, ON L4G 3H2
   phone: 905-727-0022
@@ -2841,7 +2814,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: school_board
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: York Region
   parent_org: York Catholic District School Board
   address: 320 Bloomington Road West, Aurora, ON L4G 0M1
   phone: 905-713-1211
@@ -2859,7 +2831,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Vaughan|Markham|Richmond Hill
-  service_system_region: York Region
   address: 36 Atkinson Avenue, Thornhill, ON L4J 8C9
   phone: 905-738-5542
   overview_url: https://kaylaschildrencentre.org/about/
@@ -2877,7 +2848,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: King|Aurora|Richmond Hill
-  service_system_region: York Region
   address: 15105 Yonge Street, Unit 105, Aurora, ON L4G 1M3
   phone: 905-727-6815
   overview_url: https://hopehousehospice.com/how-we-help
@@ -2895,7 +2865,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: York Region
   address: Newmarket, ON
   phone: 905-967-1500
   overview_url: https://myhospice.ca/
@@ -2913,7 +2882,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Richmond Hill|Markham|Vaughan|Aurora|King
-  service_system_region: York Region
   address: Richmond Hill, ON
   phone: 905-737-9308
   overview_url: https://hillhousehospice.com/
@@ -2931,7 +2899,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Georgina|East Gwillimbury
-  service_system_region: York Region
   address: Unit C, PO Box 721, Sutton West, ON L0E 1R0
   phone: 905-722-9333
   overview_url: https://hospicegeorgina.com/
@@ -2949,7 +2916,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Vaughan|King
-  service_system_region: York Region
   address: 9383 Islington Avenue, Vaughan, ON L4H 3G7
   phone: 905-850-6266
   overview_url: https://hospicevaughan.com/
@@ -2967,7 +2933,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Markham|Whitchurch-Stouffville|Richmond Hill
-  service_system_region: York Region
   address: 5762 Highway 7, Markham, ON L3P 1A8
   phone: 905-472-4128
   overview_url: https://evgcares.org/
@@ -2985,7 +2950,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: York Region
   parent_org: Bereaved Families of Ontario
   address: York Region, ON
   phone: 1-855-310-2673
@@ -3004,7 +2968,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: York Region
   parent_org: Special Olympics Ontario
   address: York Region, ON
   phone: 905-898-1676
@@ -3023,7 +2986,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Markham|Richmond Hill|Vaughan
-  service_system_region: York Region
   address: R. J. Clatworthy Arena, Markham, ON
   overview_url: https://islanderssledgehockey.ca/
   intake_url: https://islanderssledgehockey.ca/
@@ -3040,7 +3002,6 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipality
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  service_system_region: York Region
   parent_org: Canadian Hearing Services
   address: Yonge Street, Newmarket, ON
   phone: 1-866-518-0000

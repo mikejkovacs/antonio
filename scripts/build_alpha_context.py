@@ -93,10 +93,30 @@ COMPACT_FIELDS = {
         "applies_when_diagnosis_category", "applies_when_other_condition",
         # `where_submitted`, `submission_stage`, internal `notes` excluded
     ],
+    # ⚠ `service_system_region` was REMOVED from the served render on 2026-08-21 (W1), and the
+    # budget was the weaker half of the reason.
+    #
+    # THE FIELD IS UNRELIABLE IN THE ONE DIRECTION THAT MATTERS. `scripts/audit_region_vs_catchment.py`
+    # measured 22 rows whose `service_system_region` prose names a service area the row's own
+    # `serves_municipalities` EXCLUDES — three of them saying "York Region and South Simcoe"
+    # while serving no Simcoe municipality at all. Serving that prose to the model alongside the
+    # real filter is a grounding hazard: the model can read "South Simcoe" and tell a Bradford
+    # family the body serves them, when the filter that decides what they may claim says it does
+    # not. `serves_municipalities` is the fact; this field was a human's summary of it, and the
+    # two disagree 22 times.
+    #
+    # It stays in the STORE, where it does useful work as that audit's input — this is a render
+    # allowlist, so removing it here removes no data.
+    #
+    # Measured recovery, exact: simcoe 1,052 tokens · york 862 · hamilton 780 · peel 490. That is
+    # what made W1 shippable: Simcoe sat 2 tokens from its 120,000 fail line with four more
+    # cross-area extensions still to land, and the budgets are permanently FIXED (R1 review,
+    # 2026-08-21 — the full arm that validated the last raise no longer exists, so raise-and-gate
+    # is retired). Served change -> full gate; it rides W1's.
     "local_resources": [
         "resource_id", "name", "short_name", "plain_language_summary",
         "resource_type", "jurisdiction", "geography_type",
-        "serves_municipalities", "service_system_region", "administers_programs",
+        "serves_municipalities", "administers_programs",
         "parent_org", "address", "phone",
         "overview_url", "intake_url", "contact_url",
         "last_verified_date", "confidence",
