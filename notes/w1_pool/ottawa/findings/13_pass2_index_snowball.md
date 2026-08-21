@@ -733,6 +733,98 @@ have been.**
 
 ---
 
+# PART 8 — the Employment Assistance node, which settles two LEADs and corroborates two register rows
+
+Node 10707 (*Employment Assistance for People with Disabilities*) turned out to be the highest-
+value single node in the whole sweep for **resolving things the register already had open**,
+rather than for new bodies. Its 25 in-region records include Causeway, Neil Squire, Karis, MCCSS
+Eastern, OCAPDD, SCIO Champlain, LDAO-C, March of Dimes and OCDSB Continuing Education — most of
+the register's open employment threads in one unpaginated page.
+
+⚠ **PPRC (O167) is NOT in this node.** The register's open contradiction is whether PPRC holds an
+Employment Ontario contract. **Its absence from the region's disability-employment node is
+evidence, but weak evidence and I am not stating it as more** — the node is not the EO contract
+register, and Acclaim (which IS an Ontario Employment Assistance Services provider, and is
+already in the register and in `data/`) appears while several EO providers do not. Grain: absent
+from one index node, on one platform. It does not settle the ruling; it leans against it.
+
+### O087 · Causeway Work Centre — **the exact question pass 1 could not read is answered here, verbatim**
+Pass 1 recorded: *"Repeated WebFetch attempts against causewayworkcentre.org's About, Employment
+Programs, and Find Work pages all returned only navigation chrome … the brief's 'barrier
+impacting employment' phrasing could describe disability specifically or a broader
+low-income/precarity population — this is exactly the title-trap the brief warns about, and I
+could not read the actual eligibility prose to resolve it."*
+
+healthline record **211112**, LOADED-OK 200, last completely updated **June 3, 2026**, gives the
+prose. **Eligibility, verbatim:** *"Individuals 16 years and older living with mental illness,
+mental health challenges or other disabilities and those who are economically disadvantaged -
+unemployed or underemployed persons legally entitled to work in Canada * Youth Program also has
+age consideration 16-30 years old."*
+
+**The answer is BOTH, and the "and" is load-bearing.** It is not a disability service that
+happens to reach poor people, and it is not a poverty service with a disability veneer — the
+eligibility names *mental illness, mental health challenges or other disabilities* as a
+first-class population alongside economic disadvantage. **That is a genuine disability hook and
+the lead clears on it.** `Area Served`: **"Ottawa (City of)."** Fees: **"None."** Route:
+*"Call to apply * self-referrals accepted."* 22 O'Meara St K1Y 4N6, 613-725-3494,
+`intake@causewayworkcentre.org`. Named programmes: Resource Centre Drop In, **Needle Hunters**
+and **Causeway Community Services** (social enterprises offering *paid* industry training and
+supported work in cleaning, grounds keeping and pest control), and **RISE Ottawa**.
+*(O087 is also assigned to sub-agent B for an own-site leg — `_subagent_p13b_leadpile.md` is
+authoritative for its verdict. This is index-side evidence handed to it, not a competing one.)*
+
+### O091 · Neil Squire Society, Ottawa — **evidence now exists, including a corrected address**
+healthline record **212621**, LOADED-OK 200, updated **March 4, 2026**:
+**"Neil Squire - Central Regional Office - Creative Employment Options"**, at the **Rideau
+Community Hub (formerly Rideau High School), 815 St Laurent Blvd, Room 218, Ottawa K1K 3A7** —
+an address the register does not carry at all (its `urls` and contact fields read "not stated").
+**Eligibility, verbatim:** *"Individuals 15 years and older with disabilities."* Fees:
+**"None."** `Area Served`: **"Ottawa (City of)."** Route: *"Appointment required."*
+613-723-3575 / 1-866-939-6345, `on.info@neilsquire.ca`. Services enumerated include
+**ergonomic and assistive technology assessment and recommendations** — the assistive-tech leg
+is what distinguishes Neil Squire from every other employment provider in the node and is the
+reason it is worth a distinct row.
+
+### O078 · Karis Disability Services East District — **CORROBORATED, and it adds a band the register does not have**
+The register's O078 is the flagship `already_carried = "yes, but the catchment stops short —
+EDIT loc_karis"` row. healthline record **211292**, updated **April 28, 2026**, independently
+confirms **the identical address and phone the register carries** — 1950 Merivale Rd Unit 3,
+Ottawa K2G 5T5, 613-225-5900, `edo@karis.org` — which is exactly the corroboration an EDIT to a
+shipped row needs before anyone touches `data/`.
+
+It also adds two things the register does not carry: **`Area Served` is "Eastern Ontario"**, and
+the eligibility reads **"Adults with developmental disabilities 18 years and older * Children's
+Respite is limited to persons 8-18 years old"** — so Karis East runs a **children's respite
+stream at 8–18**, a second population entirely, alongside Community Participation, Employment
+Supports and Community Residences. Route: **"Through Developmental Services Ontario."**
+
+### O184 · MCCSS Eastern Regional Office postal code — **one side re-confirmed, still not settled**
+The register holds both sides quoted: **K1S 2T7** on the healthline/211 records, **K1S 3H8** on
+ontario.ca's regional-offices page, contact recorded as "347/351 Preston St." My independent
+load of healthline record **212545 — updated July 2, 2026, i.e. fresher than the sweep** —
+re-confirms the healthline side and pins the street number: **"347 Preston St, 3rd Flr, Ottawa,
+ON K1S 2T7"**, 613-234-1188 / 1-800-267-5111, fax 613-787-5284.
+
+**This does NOT resolve the conflict and I am not claiming it does** — a correction is a claim
+about a difference and I have only re-read one of the two sides. What it does is confirm the
+healthline side is current rather than stale, which was the live possibility. Also captured for
+the verifier: an **IVR line, 1-800-808-2268**, for automated payment details, payment history and
+file status — an operational route for ODSP/OW callers that appears on no other record I read.
+
+### One more, already known but under-detailed: OCDSB Adaptive Learning Program
+The register carries the name (surfaced as a bare string in pass 1's 211north browse). Record
+**212220**, updated **May 4, 2026**, gives it operationally: **free**, at 440 Albert St Room 209,
+613-239-2325 ext 2022; training streams named for **food service, office and library, greenhouse
+and plant maintenance, retail and customer service**. ⚠ And its eligibility is the measured trap
+in full: *"Adults 21+ years and older with developmental disabilities who are: able to
+demonstrate a high level of independence … able to attend classes four days a week … able to
+work in a variety of environments … **able to function well in an unsupervised environment
+during lunch and breaks**."* That last clause excludes a large share of the population the title
+implies it serves. **Depth addition, and the eligibility must be quoted in full on any row.**
+
+
+---
+
 # TALLY
 
 **NEW candidates surfaced by this modality: 34 bodies** (plus 3 depth additions and ~30
