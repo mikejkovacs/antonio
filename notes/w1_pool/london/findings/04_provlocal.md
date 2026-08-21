@@ -485,3 +485,144 @@ From `https://london.ca/lresnetwork/service-providers/city-london` (LOADED-OK):
   Pathways EHC (`pathwaysehc.ca`), Youth Opportunities Unlimited.
 - **Already carried?** `grep -i` for LEADS Employment / leadsservices / Youth Opportunities
   Unlimited / Community Employment Choices / empsol → **0 hits each.** All NEW.
+
+---
+
+## F. ⚠ THE RURAL-TRANSPORT THREAD — Phase A's highest-value open item, now largely settled
+
+**Method:** the authoritative index for this area is **`southwesthealthline.ca`**, which its own
+footer identifies as "Provided as a health and community service by **Ontario Health atHome**" —
+i.e. it is the LHIN-successor's own directory, not a third-party list. Its region for this area is
+literally named "**London and Middlesex**" (`index.aspx?region=London`). I drove its **taxonomy**,
+not keyword search, per the brief: `listCategories.aspx?id=10012` (Home Health and Community
+Supports, 61 nodes) and `id=10014` (People with Disabilities, 22 nodes), then enumerated the two
+transportation nodes in full.
+⚠ **The brief's two-alphabetical-runs warning is exactly right and the platform labels the break
+explicitly**: each listing renders "These services are **located in** London and Middlesex" and
+then "These services are **located outside of** London and Middlesex, **but provide service to**
+London and Middlesex." Reading them as one list is what turns an out-of-area provider into a local
+one — and it is precisely how **Four Counties** would be mis-recorded.
+
+### The complete accessible-transportation set for London and Middlesex (node 10109)
+**Located IN London and Middlesex:** Care Ride Mobility (519-281-3351) · **LTC – Community Bus**
+(450 Highbury Ave N, 519-451-1347) · **LTC – Specialized Transit** (bookings 519-453-3444) ·
+Shuttle Me Health (226-503-4487) · **VON Middlesex-Elgin – Middlesex-DORCHESTER Office** ·
+**VON Middlesex-Elgin – Middlesex-STRATHROY Office** · Voyago – Voyageur Medical Transportation
+(573 Admiral Court, London, 519-455-4579) · White Wings Home Care and Transportation (519-615-7621).
+**Located OUTSIDE but serving in:** **Four Counties Community Transit** · Oneida Nation of the
+Thames – Health and Wellness Services – Medical Transportation · Angels of Flight Canada · Emery
+Mobility · Hope Air · MedEvac Canada · NUPT · Rapid City Transportation · Unity MedLift.
+
+### ⚠ VON HAS **TWO** MIDDLESEX OFFICES, NOT ONE — Phase A carried only the Strathroy one
+| | VON Middlesex-STRATHROY | VON Middlesex-DORCHESTER |
+|---|---|---|
+| Address | 274 Head St N, Strathroy N7G 4L7 | **Dorchester Community Centre, 2066 Dorchester Rd, Dorchester N0L 1G2** (Thames Centre) |
+| Phone | 519-245-3170 | **519-268-7028** · toll-free **1-866-252-1113** · fax 519-268-2972 |
+| Contact | **Kelly Noakes – Program Supervisor, 519-245-3170 ext 6410, kelly.noakes@von.ca** | — |
+| Accessible + ambulatory available in (verbatim) | "**Strathroy-Caradoc, Thames Centre**, Aylmer, East Elgin, St Thomas and Central Elgin" | "**Dorchester, London, Thorndale and surrounding areas**" |
+| Area Served (the index's own field) | "**Elgin and Middlesex**" | "**Rural Middlesex and area**" |
+| Eligibility (verbatim) | "Older adults **and adults with disabilities**" | same |
+| Fees / booking | "Set fee" · "Call * pre-booking required" | same |
+| Record last completely updated | **September 24, 2025** | **June 15, 2026** |
+| URL | `southwesthealthline.ca/displayService.aspx?id=10862` LOADED-OK | `…?id=164615` LOADED-OK |
+
+**⚠ CORRECTION to Phase A, both sides quoted.**
+- **Phase A carried:** "Operator VON Canada, Middlesex-Elgin, **274 Head St N, Strathroy N7G 4L7**.
+  Book 519-245-3170 or 1-800-265-7058 … **Coordinator Liz Dupuis, ext. 248**."
+- **VON's own national location page** (`https://von.ca/en/locations/middlesex-elgin`, LOADED-OK,
+  11,585 b) now gives the site as: "**London Office: 100-1151 Florence St, London ON N5W 2M7 ·
+  Phone: 519-659-2273, option 0 · Toll free: 1 (866) 559-5532, option 0 · Home care:
+  1-866-865-6711 · Fax: 519-659-6191**", and names the communities served as "**Elgin · London ·
+  Strathroy · Thames Centre**".
+- **The Ontario Health atHome directory** gives the transport contact as **Kelly Noakes, Program
+  Supervisor, 519-245-3170 ext 6410**, not Liz Dupuis ext 248.
+- **Verdict: do NOT ship the Phase A contact.** The Strathroy address and the 519-245-3170 line are
+  corroborated by both sources and are safe. **1-800-265-7058 and "Liz Dupuis ext. 248" are
+  single-sourced and contradicted by a more recent first-party record — drop them.** The correct
+  toll-free numbers are VON's own 1-866-559-5532 (org) and 1-866-252-1113 (Dorchester office).
+
+### ⚠ ANSWERING PHASE A'S OPEN QUESTION about the four transit-less municipalities
+Phase A: "The municipal finder could not confirm whether VON and Four Counties actually serve
+those four [Adelaide-Metcalfe, Newbury, North Middlesex, Southwest Middlesex]." The answer is
+**partly yes and it is uncomfortable**:
+- **Southwest Middlesex / Newbury corner — YES, via Four Counties.** Its Area Served field reads
+  "**Rodney and area (Parts of Western Middlesex, Elgin, Kent and Lambton)**" and it sits in the
+  index's "located outside … but provide service to London and Middlesex" run — i.e. the directory
+  itself asserts it serves into this area.
+- **Adelaide-Metcalfe and North Middlesex (Parkhill, Ailsa Craig) — NOT NAMED BY ANYONE.**
+  ⚠ **VERIFIED ABSENCE.** *Grain:* both transportation taxonomy nodes (Accessible 10109 and
+  Non-Accessible/Volunteer 10321) of the Ontario Health atHome directory for the London-and-
+  Middlesex region, read in full including both alphabetical runs. *Method:* taxonomy enumeration
+  of the region's own index plus each named operator's own record. *Source:*
+  `southwesthealthline.ca`, records dated 2025-09 to 2026-06. **No provider in either node is
+  located in, or names, Adelaide-Metcalfe, Lucan Biddulph, Middlesex Centre, Newbury, North
+  Middlesex or Southwest Middlesex.** The only Middlesex-based operators of any kind are VON
+  Strathroy, VON Dorchester and **Dial A Daughter (Strathroy, 519-245-4547 — private/paid, not a
+  funded programme)**.
+  ⚠ **BUT this is an absence of a NAMED SERVICE, not of a service.** VON Strathroy's own Area
+  Served field says "**Elgin and Middlesex**" — county-wide — and VON Dorchester's says "**Rural
+  Middlesex and area**". So the honest answer to a Parkhill or Kerwood family is **"VON's stated
+  area covers you; its wheelchair-accessible vehicles are stationed in Strathroy-Caradoc, Thames
+  Centre and Dorchester and the published lists don't name your town — phone 519-245-3170 and ask
+  whether they will come to you, and expect the two-business-day notice rule."** That is a
+  different, and much more useful, answer than "there is nothing."
+
+### Four Counties Community Transit System — full record
+- **Operator:** Four Counties Health Services (**Middlesex Hospital Alliance**) – Community Support
+  Services. **c/o Municipality of West Elgin, 22413 Hoskins Line, Rodney, ON N0L 2C0.**
+- **Contact:** **519-358-8129 · 1-800-724-3401 · linda.dunn@mha.tvh.ca** ·
+  `www.mhalliance.on.ca/service/outreach-programs/`
+- **Accessibility:** "Wheelchair Accessible — Accessible vehicle."
+- **Cost, verbatim:** "**$8 one-way or $16 return * will consider special arrangements**."
+- **Eligibility, verbatim:** "**Older adults, people with disabilities and anyone needing
+  transportation to a medical appointment**."
+- **Area Served, verbatim:** "**Rodney and area (Parts of Western Middlesex, Elgin, Kent and
+  Lambton)**." **Application:** "Call * pre-booking required." **Hours:** "Hours vary."
+- **Record last completely updated: October 21, 2025.**
+- ⚠ `https://www.mhalliance.on.ca/sitemap.xml` **404s with a 268,510-byte body** (a WordPress theme
+  404 page, not an empty one) — an eighth blocked/misleading-200-family variant. Use the
+  healthline record.
+- **Confidence: HIGH.** **Already carried?** `grep -i 'Four Counties'` → 1 hit in `programs.csv`,
+  **a FALSE POSITIVE** (a Hamilton note using the English phrase "four counties"). NEW.
+
+### London Middlesex Community Support Services Network — the single front door, full record
+This is the most valuable navigational row in this modality after TVCC's Strathroy site.
+- **What it is, verbatim:** "**Central Intake service offered by Community Support Providers in
+  London and Middlesex.** … CSS Central Intake is able to connect individuals to multiple community
+  support services **through a single intake**."
+- **Area Served:** "**London and Middlesex County**" — all nine municipalities.
+- **Eligibility, verbatim (and this is the disability hook):** "**Adults 55 years and older and/or
+  adults under 55 with a disability, dementia, acquired brain injury or palliative * supports are
+  also available for caregivers.**" ⚠ In-scope for this project precisely because of the
+  under-55-with-a-disability limb — a seniors-shaped door with a disability entrance.
+- **Application:** "**Call, no referral required** * client residence and services needed will
+  determine which agency delivers service."
+- **Contact:** **519-673-6617** · fax **519-452-1488** · **lmcssintake@cheshirelondon.ca** ·
+  c/o **Cheshire Independent Living Services**, London (Old East). Wheelchair Accessible.
+  Administration Mon–Fri 8:30–4:30. **Manager, Community Supports: Shane Smith.**
+  **Program registration can be done in French.** Fees "Varies per program/service".
+- **Seven service streams, as published:** Meals and Nutrition · Education and Support (adult day
+  program, caregiver supports, system navigation) · Safety and Reassurance (incl. PERS, behavioural
+  supports, hospital-discharge support) · Health and Wellness · Support in the Home (personal
+  supports, **respite and caregiver relief**) · **Transportation** ("Rides to medical and wellness
+  appointments. Rides for social activities, errands, and shopping **may be available in some
+  instances**") · Intensive Support Programs (assisted living, adult day programs, **overnight and
+  day respite**, supportive housing).
+- **The 19 participating agencies, verbatim** — this is a ready-made provider set for the whole
+  area: Alzheimer Society Southwest Partners – Middlesex · BCG London [sic; BGC London] · Cheshire
+  Independent Living Services · Craigwiel Gardens · **Dale Brain Injury Services** · Dearness Home ·
+  **Four Counties Health Services** · **Hutton House** · London InterCommunity Health Centre ·
+  **McCormick Dementia Services** · Meals on Wheels London · Over 55 (London) · Regional HIV/AIDS
+  Connection – John Gordon Home · St. Joseph's Hospice · Salvation Army – Adult Day Program ·
+  Southwest Ontario Aboriginal Health Access Centre · **Spinal Cord Injury Ontario – SW Ontario
+  Regional Office** · Third Age Outreach – Recreation and Leisure Programs · **VON – London/
+  Middlesex**.
+- **Record last completely updated: June 9, 2026.** URL
+  `southwesthealthline.ca/displayService.aspx?id=192067` LOADED-OK.
+- **Confidence: HIGH.** **Already carried?** the only `Cheshire` hits in `data/` are a Hamilton-area
+  note that explicitly **rejects** "Cheshire Independent Living Services" as an alias of another
+  org. NEW.
+- ⚠ **This directly refutes the County's own directory.** Phase A: "the County's own 'Community
+  Supports' directory lists County Connect as the ONLY transportation option." The Ontario Health
+  atHome directory lists **eight** accessible-transport operators serving this area plus a
+  no-referral central intake. **A caregiver relying on middlesex.ca would conclude wrongly.**
