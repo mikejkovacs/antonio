@@ -1,6 +1,6 @@
 # Niagara — modality 06_snowball — CANDIDATES
 
-**STATUS: IN PROGRESS** (written early per the brief, re-saved throughout)
+**STATUS: COMPLETE** (written early per the brief and re-saved throughout)
 
 Modality: **the agency snowball** — walk each known agency's own site for the pages that name OTHER
 organisations (partner lists, referral pages, "community resources", newsletters, annual reports,
@@ -18,6 +18,36 @@ does not exist — Niagara shares Hamilton's `hnhbhealthline.ca`. **The snowball
 recall the index used to carry, and an absence I assert here is weaker than the same absence would
 have been two weeks ago.** I have not asserted any region-wide absence on the strength of this
 modality alone.
+
+---
+
+# COUNTS — my own leg (sub-agents' counts are in their own files)
+
+| confidence | n | which |
+|---|---:|---|
+| **HIGH** | **9** | NTEC Regional Respite (the six-municipality catchment) · FCC Niagara APSW · FCC published fee-subsidy schedule (high that the page says it, LOW that the numbers are current) · All Hands In / Well Preserved · IWN Summer Camp Inclusion Program · IWN Weekend Respite · IWN Children's Supported Living (male-only) · IWN Hopkins CPS / Adult Case Management / Homeshare · Without Borders Day Services · Red Roof Retreat Weekend Respite (a DEEPENING) · LDANR: the agency, the eight programmes, the fee table and the subsidy route |
+| **MEDIUM-HIGH** | **8** | CLFE IPRDO · CLFE Passport Inclusion Facilitators · CLFE Emergency Card · NSS Children's Autism Program (with DSBN) · People Helping People Achieve / Port Colborne Self Advocates · CLWP YES (Youth Experiencing Summer) · CLSTC CPSS Adult Planning Consultant · Down Syndrome Niagara New Parent Liaison + Coffee Nights · Autism Ontario F.A.S.T. Club / STARS / Play Pals |
+| **MEDIUM** | **4** | S.T.A.R. rights-and-abuse training (CLPCW) · NSS Longhurst Day Program · Best Buddies × CL St. Catharines · HOPE ADHD parent group |
+| **LOW-MEDIUM** | **1** | Niagara ASD Social Club (Autism Ontario) — a LEAD on currency, filed here for its eligibility exclusion |
+| **EDITS / CORRECTIONS to carried rows** | **3** | `loc_autism_ontario` — **Niagara is in Autism Ontario's SOUTH region (Niagara + Brant + Haldimand + Norfolk)**, and it has a Niagara Falls address · `loc_dsohnr` — **DEFECT ON A THIRD-PARTY PAGE, not on our row**: Community Living Fort Erie publishes `1-877-330-3213` as the DSO number; DSO's own register and dsohnr.ca both publish `1-877-376-4674`. **Our row is right.** · `loc_bethesda` — no edit; `04_provlocal` already covers it, and I list the un-walked Bethesda slugs in the hunt record rather than duplicating |
+| **STRUCTURAL ANSWERS** | **2** | **The "twelfth municipality" question: the answer is THREE, not one** — Niagara Falls, Niagara-on-the-Lake and Thorold have no Community Living body; the gap-fillers are region-wide (NSS, Bethesda, Mainstream/Options Niagara) · **The 1:1-inclusion question that `01_municipal_*` left as "a NO with a workaround"** now has three first-party answers: Autism Ontario's camp (1:1/2:1), IWN's Summer Camp Inclusion Program (west Niagara), and CLWP's City of Welland partnership — each with its own exclusion |
+
+**The three most valuable finds in my leg:**
+1. **NTEC Regional Respite serves only SIX of the twelve municipalities and its own page says so** —
+   Fort Erie, Niagara Falls, Pelham, Port Colborne, Thorold, Welland. St. Catharines, Grimsby,
+   Lincoln, West Lincoln, NOTL and Wainfleet are excluded, plus a second exclusion ("no other
+   respite supports are being utilized"). No regional page states any of this.
+2. **Family Counselling Centre Niagara's APSW programme** — promoted from a bare name in a register
+   to a full six-test candidate. It fills a hole we can name precisely: we carry `prog_apsw` and
+   three delivery agents in other areas and **had no Niagara agent**.
+3. **The Learning Disabilities Association of Niagara Region's eight programmes** — with published
+   fees, a partial-subsidy route, a page edited the same day I read it, and an eligibility formula
+   ("diagnosed, identified, **or suspected**") that means **a family does not need a psycho-
+   educational assessment to get in** — against the most expensive gate in this landscape.
+
+**Runner-up, because it reverses an answer:** **Red Roof Retreat cannot take an adult who is not
+already a client, and cannot provide 1:1 support at all** — neither fact is in the directory record
+the earlier modality worked from.
 
 ---
 

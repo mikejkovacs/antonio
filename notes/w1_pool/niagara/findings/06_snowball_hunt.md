@@ -1,6 +1,6 @@
 # Niagara — modality 06_snowball — HUNT RECORD
 
-**STATUS: IN PROGRESS** (written early per the brief, re-saved throughout)
+**STATUS: COMPLETE** (written early per the brief and re-saved throughout)
 
 ## Method actually used, in order
 1. Read `00_finder_brief.md` in full and `niagara/00_phase_a.md` (1,117 lines) in full; skimmed
