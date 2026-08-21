@@ -354,3 +354,11 @@ absence · Elgin-Oxford's catchment · the clinic split.
 lists it first on its Links page."* — i.e. **the municipality and the clinic both treat the banned
 index as the primary directory**, which is the sharpest statement of that cost anyone in this area
 has produced.
+
+## Repo pre-check for sub-agent B's finds (run by me, the lead, before any of it is treated as new)
+| grep | `local_resources.csv` | `programs.csv` | verdict |
+|---|---|---|---|
+| `Elgin-Oxford` / `Elgin Oxford` / `eolc` | 0 | 0 | **NEW** |
+| `Can I Play` / `Affordable Access to Recreation` | 0 | 0 | **NEW** |
+| `AboutFace` / `ATN` / `Autism Dog Services` | 0 | 0 | **NEW** |
+| `Jumpstart` | 0 | **2** | ⚠ **NOT a duplicate, and it is load-bearing for the North Middlesex absence.** Both hits are **Simcoe** rows that name Canadian Tire Jumpstart as a *partner* to a municipal fund (*"a maximum funding allocation of $500 per family per year"*, URL repointed 2026-08-20). **Jumpstart is NATIONAL.** So when North Middlesex's Master Plan says its assistance comes *"through… the YMCA and Canadian Tire Jumpstart"*, that is the brief's **"a universal service is not an absence"** rule firing exactly: **there is no municipal programme, and there IS a route.** The honest sentence for a North Middlesex or Lucan Biddulph family is *"your municipality does not run one; apply to Jumpstart or the YMCA directly"* — **not** *"no help available."* ⚠ **We do not currently carry a Jumpstart row of its own**, only mentions inside two Simcoe rows. **Flagged as a probable Layer-1 breadth gap for the census skill, NOT asserted as a defect — I did not read the two rows.** |
