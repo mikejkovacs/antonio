@@ -616,3 +616,76 @@ Niagara Transit Plus. A regional route to the new Grimsby GO station is **being 
 not yet running.**" Never write it as though the route exists. **Refresh trigger: 2027-03-01.**
 This is the strongest first-party confirmation of Phase A's west-Niagara finding, in Niagara Transit's
 own words, dated three weeks ago.
+
+---
+
+# 7. LOCAL PRESS — the finds
+
+### ⭐⭐ Fairview — a NEW licensed supported-living residence in GRIMSBY, opening this month
+- **What it is:** a licensed, staffed group home on **Fairview Road, Grimsby**, created so **three
+  18-year-old men with developmental disabilities who have been friends since childhood can move into
+  adult residential support together** after ageing out of children's services.
+- **Who runs it:** **Inclusion West Niagara (IWN)** — charity/non-profit tier. *"the agency that is
+  operating the licensed home."*
+- **Which municipality:** **Grimsby** — one of the twelve, and one of the west-Niagara three that has
+  no OW counter, no fixed-route bus, no in-town specialized transit and an explicit municipal refusal
+  to clear snow. **A new residential resource in Grimsby is disproportionately valuable.**
+- **Disability hook, verbatim:** *"Three young men with **developmental disabilities**, living
+  together since childhood, will continue staying together as adults."* And the CEO, verbatim:
+  > "For many years, they have been building friendships and connections through **our children's
+  > services; as they aged out of that program** we asked what they would want for their next phase of
+  > life and the three chose to remain roommates and friends, **so Fairview was created to enable
+  > that**" — **Cathy Turner, chief executive officer, Inclusion West Niagara.**
+  ⚠ **This is the 18-transition**, verbatim, in a local agency's own words. It is one of the highest-
+  salience moments in this project's population and Niagara now has a concrete instance of it.
+- **Ages:** the three residents are **18**; the home is adult supported living.
+- **Service model, verbatim:** *"The house will be **supervised 24-7 by as many as 10 full and
+  parttime staff** who will look after the cooking and household chores"*; *"**each will have their
+  own room**"*; *"independent living will provide the trio with the opportunity to learn life skills
+  … 'Maybe assisting with cooking and cleaning and general household duties.'"*
+- **Named staff (role-based where possible):** **Candice Garbutt, Supportive Living Manager, IWN** ·
+  **Remo Tummillo, Director of Administration, IWN** · **Cathy Turner, CEO, IWN**.
+- **Timeline, verbatim:** *"they **acquired the house in February** and **began renovations in March**"*
+  (new lighting, fire alarm and sprinkler systems, fencing, painting, stair upgrades, bedroom
+  upgrades); *"Renovation work is expected to wrap up shortly"*; *"the new tenants are expected to
+  **move in by the end of the month**."*
+- **⚠⚠ PHRASING THAT SURVIVES ITS DATE — and this one is delicate.** The article is dated
+  **21 August 2026 — today** — and says "expected to move in by the end of the month." As at the date
+  of writing the home is **not yet occupied**. **Write:** *"Inclusion West Niagara opened a licensed
+  supported-living residence on Fairview Road in Grimsby in 2026."* **Never write** "is opening at
+  the end of August" (stale within ten days) and **never write** "has three spaces" — the three places
+  are **already allocated to three named individuals; this home has no vacancy.** A caregiver told
+  "Grimsby has a new group home" would reasonably ring to ask for a place that does not exist.
+  **Refresh trigger: 2026-10-01**, method = IWN's own site or phone, to confirm occupancy and to ask
+  whether Fairview is the first of a series.
+- **URLs:** article `https://www.niagarathisweek.com/news/niagara-region/inclusion-west-niagara-disabilities-three-lifelong-friends-adults/article_da9eb049-58ec-5d02-b717-ae4b45b98388.html`
+  — **LOADED-OK** via `curl --compressed` with a desktop UA (576,823 bytes, full article body read;
+  ⚠ **WebFetch refused this host outright** — "unable to fetch" — while curl succeeded, so the host is
+  not blocked, the tool is). Headline as filed: *"Grimsby non-profit to open home for adults with
+  disabilities"* / *"Grimsby non-profit creates supported home so 3 lifelong friends with disabilities
+  can grow up together."* Reporter **Mark Newman**, Niagara This Week (Metroland).
+- **Currency evidence:** published **21 August 2026**, with February/March 2026 acquisition and
+  renovation dates and a named agency CEO on the record.
+- **Confidence:** **high** for the home, the operator, the municipality, the population and the
+  ageing-out framing — a signed local news report quoting three named agency officers. **Medium** for
+  the precise street address (Fairview Road, no number) and for whether IWN publishes an intake route
+  for this home at all (licensed residential placements normally route through **DSOHNR**, not the
+  agency, and nothing in the article contradicts that).
+- **Modality/provenance:** BLOX/TownNews RSS search on niagarathisweek.com (see the tooling note in
+  the hunt record) → article URL → curl with a desktop UA.
+- **Already carried?** `grep -i 'Inclusion West Niagara' data/local_resources.csv data/programs.csv`
+  → **0 hits.** ⚠ **But it is NOT new to this sweep**: `02_211index.md` already surfaced *Inclusion
+  West Niagara* and two of its programmes (Children's Services and Support, id 183110; Skills To
+  Success (S2S) Employment Services, id 183111). **The AGENCY is already found; the Fairview
+  residence and the supported-living service line are what is new here.** Merge, do not duplicate.
+
+### Leads from the same outlet, surfaced but not worked (each is a real Niagara body, all 0 grep hits)
+- **"A group with intellectual disabilities at Well Preserved is getting saucy in Grimsby"** — a
+  Grimsby day-programme / social-enterprise activity for adults with intellectual disabilities. Almost
+  certainly an IWN programme given the town, but I did not confirm the operator. **Lead, not a find.**
+- **"'People really do care': Port Cares caps 40 years with its most impactful year yet"**, 20 Aug
+  2026 — **Port Cares**, a Port Colborne social-service agency at its 40th year. In-scope only if it
+  carries a disability hook, which I did not establish. `grep -i 'port cares' data/` → 0 hits.
+  **Lead, not a find.**
+- **"Concerned about disability barriers in Ontario schools? Virtual town hall gives parents, students
+  a chance…"**, 9 June 2026 — provincial, not local. Out of scope, recorded so it is not re-chased.
