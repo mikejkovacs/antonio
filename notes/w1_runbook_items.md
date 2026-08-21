@@ -1110,3 +1110,81 @@ same discipline as item 25.
   Office pages** — the dead-banner class again (item 26), here on the six counters that serve
   twelve municipalities. Not a closure, and a row that repeats it would tell families the door is
   shut.
+
+## 67. ⭐⭐ A NEW COVERAGE-GRID CELL: the medical/disability ADDITIONAL-BEDROOM provision in RGI housing
+
+**We carry this for NO area, and Durham's housing access system publishes three distinct
+disability provisions inside it.** From DASH's own pages:
+
+- **a Medical Request for an Additional Bedroom** — *"a room required to store large medical
+  equipment"*; *"a spouse needing a separate room due to a chronic condition or disability"*;
+- and, **only on the RGI page and not the DASH page**, *"you are disabled and looking for a
+  roommate"*;
+- alongside the modified-unit gate — *"using a mobility aid… does **not** automatically qualify"* —
+  which is the kind of clause a family reads as a refusal when it is a criterion.
+
+Per Phase C2's own rule — *"a cell the grid lacks is a finding"* — **this is a 29th cell**, and
+adding it means dispositioning it across all eleven areas, which is exactly what the rule
+intends. **Held for the grid phase rather than added now**, because adding it mid-wave creates
+eleven undispositioned cells while five areas are still being swept.
+
+⚠ The context that makes it matter: the same Durham report shows Special Priority is one of only
+two routes that actually reaches housing, against *"not uncommon… to wait ten years or longer"* —
+**10,785 on the list and 182 housed in 2024.** An extra bedroom for medical equipment is not a
+detail when the queue is a decade long.
+
+**A second cell candidate from the same sweep:** child-care fee subsidy's **special/social-need
+route**, whose real test lives only in a request-only PDF — it covers *"the parent's illness or
+disability that limits their ability to care for the child"*, so **a disabled PARENT who is
+neither working nor studying qualifies.** The web page shows four words. Layer 1 models the
+disabled child; this is the disabled parent, and it is a different door.
+
+## 68. THE ACCORDION TRAP IS PLATFORM-DEPENDENT — and on Umbraco it is free to defeat
+
+**Measured in Durham**: `durham.ca` is Umbraco and **ships every collapsed accordion panel in the
+served HTML.** The measured trap there — only one of four Special Needs Resourcing agencies
+visible — is **fully recoverable with `curl --compressed` + grep**. All four agencies, the OAP-D
+consortium paragraph, all eight OW benefit categories, all five long-term-care homes and all nine
+housing accordions came back that way.
+
+Against Waterloo, where **GovStack/eSolutions sites hide content in accordions that a rendered
+read genuinely misses** (ten measured hits, including a tax deferral in accordion 9 of 10) — and
+where the same sweep found a Region-funded ODSP dental top-up, a route for **dependent ADULT
+children** of ODSP recipients, and an emergency dental benefit for people **on no assistance at
+all**, in accordions 7 and 8 of 8.
+
+**The rule: identify the CMS, then choose the technique.** Umbraco → raw HTML is complete.
+GovStack/eSolutions → raw HTML is required and the sitemap is not enough, because
+`forms.<town>.ca` and CMS origin hosts are absent from it. **A rendered-text read of a municipal
+page is unreliable on both, in different ways.**
+
+## 69. ⚠ A SITE SEARCH THAT MANUFACTURES FALSE ABSENCES — six queries, byte-identical bodies
+
+**`durham.ca`'s Cludo site search is a JS shell.** Six unrelated queries returned **byte-identical
+bodies**, and its API 401s because no key is in the page. Every query "succeeds" and every query
+returns the same nothing.
+
+Third mechanism this wave that manufactures a well-formed empty answer, after the live-shell CIOC
+index (item 55) and the AJAX endpoint that returns "No Resources Found" on a missing parameter.
+**Coverage had to come from elsewhere** — a 2,407-URL sitemap, the **813-entry by-law register**
+(which yielded two programmes with no service page at all), and an eSCRIBE `GetSearchData.asmx`
+enumeration of 30 committee meetings and 180 agenda items.
+
+**The test that catches all three: run two UNRELATED queries and diff the bodies.** Identical
+bodies mean the search is not searching.
+
+## 70. THREE CONTRADICTORY DEADLINES FOR ONE PROGRAMME, ACROSS TWO FIRST-PARTY SOURCES
+
+Waterloo's Ontario Renovates publishes **Dec 1 on the web page, Nov 15 on page 1 of the fact
+sheet, and Dec 1 again on page 2 of the same fact sheet.** A missed deadline is a year lost.
+
+With three more from the same pair of sweeps, all first-party self-contradictions:
+- **the Region's own page calls a DEFERRAL a "rebate"** — it is a lien repaid on sale, and the
+  words mean different things to someone deciding whether they can afford to apply;
+- **two Region pages give different waitlists for one programme** (2–3 years vs 3–4);
+- **one township mislabels its POLICY as an application form**, so a family downloads a document
+  it cannot submit.
+
+**The rule: where one publisher contradicts itself, the row carries the SAFEST reading and says
+the source disagrees** — the earliest deadline, the longest waitlist, the correct instrument —
+and the disagreement goes in the notes so the next refresh does not "fix" it back.

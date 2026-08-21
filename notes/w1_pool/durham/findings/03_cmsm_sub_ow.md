@@ -274,10 +274,9 @@ each with its grain and method:
   the query fell through to home-care agencies. **NOT an absence** — 211central's keyword search
   visibly OR-matches and caps at 20 per page, exactly the documented trap. A proper taxonomy-driven
   enumeration of that index is 02_211index's beat, and **this cell should be handed to that finder.**
-- **Not attempted, and it is the obvious next step:** the successor operator's own surface —
-  **Lakeridge Health / Durham Mental Health Services** — plus a phone call to **905-666-0831**.
-  Also unchecked: whether the beds moved to Durham's **Coordinated Access / By-Name List** supportive
-  housing stream.
+- **Successor operator traced and READ — see B4.** The programme did not vanish; it changed hands and
+  changed name. What I could NOT settle is **who pays the subsidy today** (Region vs. Ontario Health)
+  and whether any Region per-diem survives. That needs a phone call, not a fetch.
 
 ### B3. Adjacent lines in the SAME budget table that a residential subsidy could now live inside
 
@@ -339,3 +338,192 @@ none is my assignment.
   (HSSC 4 May 2023, package DocumentId **1422**, LOADED-OK, 80pp) states the Durham caseloads as of
   Jan 2023: **OW 7,358 cases / 12,835 beneficiaries; ODSP 14,769 cases / 19,952 beneficiaries.**
   ODSP is roughly **twice** the OW caseload in Durham — which is exactly why A4 matters.
+
+### B4. ✅ SUCCESSOR TRACED — Lakeridge Health, Durham Mental Health Services: Residential / Supportive Housing Programs
+
+**This is the live thing a Durham family would actually be sent to, and the lineage back to the 2012
+domiciliary hostels is evidenced, not assumed.**
+
+- **What it is:** a tiered set of staffed group homes plus a rent supplement, for adults with serious
+  long-standing mental illness who want to live in the community.
+- **Who runs it:** **Lakeridge Health, Durham Mental Health Services** — a hospital-integrated
+  community mental health service (DMHS merged into Lakeridge Health; `dmhs.ca` now resolves into the
+  Lakeridge Health site). **Charity/hospital tier, not municipal.**
+- **THE LINEAGE EVIDENCE — three independent joins, all first-party:**
+  1. **Same phone number.** The Region's 2012 page gave **905-666-0831** for the domiciliary hostel
+     programme. The live 211 Central record for Lakeridge Health DMHS Supportive Housing Services gives
+     **"Office 905-666-0831 – General Inquiries."** Same number, fourteen years apart.
+  2. **Same eligibility wording.** Region 2012: *"Residents must be able to live co-operatively with
+     others."* Lakeridge Health 2026: *"Those who are willing and able to live cooperatively with
+     others."*
+  3. **Same population and structure.** Region 2012: *"long-term, supervised shelter for adults with
+     psychiatric or related disabilities, who require supervision of their daily living activities"*
+     … *"13 domiciliary hostel beds at two locations."* Lakeridge Health 2026: staffed congregate
+     houses for *"people with serious mental health problems who wish to live in the community."*
+- **Which municipalities:** **McKay House is in Whitby** (the only house whose town the page names).
+  The others are named but not located: **Scott, Skene, Sims, Ballantyne** (medium support) and
+  **Smith, Barlow** (low support). Catchment is Durham Region.
+- **Disability hook — quoted verbatim from `lh.ca`, "Residential Programs → Eligibility (Supportive
+  Housing)":**
+  > "Individuals between the ages of **16 and up** with a **serious, long-standing mental illness**"
+  > "Those who are willing and able to live cooperatively with others"
+  > "Those who want and need the services we offer"
+  > "**The program cannot accommodate individuals who have a significant cognitive/intellectual
+  > impairment as a primary diagnosis or who are in need of ongoing medical services**"
+  ⚠ **THAT LAST LINE IS THE TRAP THE BRIEF WARNS ABOUT AND IT MUST BE CARRIED.** A programme that looks
+  like general disability supportive housing **excludes developmental/intellectual disability as a
+  primary diagnosis, and excludes people needing ongoing medical care.** A caregiver of an adult with a
+  developmental disability sent here would be turned away. The eligibility prose is the filter, not the
+  title.
+- **Levels of support — quoted verbatim:**
+  > "**High Support** — McKay House, in Whitby, offers the highest level of support. Clients in this
+  > program often require help in areas such as daily living skills, problem solving or coping skills,
+  > and in accessing needed services. **This home for 15 residents is double staffed 24 hours per day.**"
+  > "**Medium Support** — Scott, Skene, Sims and Ballantyne. Next level of the supportive housing
+  > program. Clients actively participate in household management and have an increased level of
+  > responsibility."
+  > "**Low Support** — Smith and Barlow. … clients have the ability to live independently with minimal
+  > support. Limited assistance with life skills, household management and crisis management is
+  > provided by on site staff during specific hours. After hours emergency support is provided through
+  > staffing in our other programs."
+  > "**Rent Supplement Program** — The goal of this program is to assist people with mental health
+  > challenges to secure housing that is safe and affordable. **A rent supplement, plus housing support,
+  > is available.**"
+- **Ages:** **16 and up** (per the Lakeridge Health eligibility list; 211 records it as "16 years and
+  older"). Squarely inside our 0–65 window.
+- **Cost / value — THE CLOSEST THING TO A PER-DIEM ANSWER THAT EXISTS, and it is not a per diem.**
+  211 Central's Fees field for this service, quoted verbatim:
+  > "Case management and staff support - none; **Complex Care Residential Program and Transitional
+  > Supportive Housing rents aligned with social housing rates**, contact for information"
+  So the resident pays a **rent geared to social-housing rates**, not room-and-board against a Region
+  per-diem. **No comfort / personal-needs allowance is published anywhere.** ⚠ Read this as *the
+  charging model has changed*, not as proof the Region stopped contributing — I have no document either
+  way.
+- **How to apply:** **Central Connect Intake** — **905-440-7534**, toll-free **1-833-392-7363**,
+  fax 905-440-7560, email **CentralConnectMHA@lh.ca**; patient self-referral form and health-care
+  provider e-referral form both on the page. 211 adds: *"Housing First referrals received through
+  Durham Region By-Name List"*, and *"Referral for Complex Care Residential Program and Transitional
+  Rehabilitation Housing Program through Ontario Shores Centre for Mental Health Sciences."*
+- **URLs:**
+  - `https://www.lh.ca/our-services/mental-health-and-addictions/durham-mental-health-services/` — **LOADED-OK** (200, 155,235 bytes; carries the full Residential Programs text above)
+  - `https://www.lh.ca/our-services/mental-health-and-addictions/supportive-housing-programs/` — **LOADED-OK** (200, 54,791 bytes) — but it is a **tile page whose panels are EMPTY in the served HTML**; the tiles link onward to the DMHS page anchor. Do not store this URL as the content page.
+  - `https://dmhs.ca/` — **LOADED-OK** (200, 155,235 bytes) — resolves to the same Lakeridge Health DMHS body. The legacy domain survives; safe to carry as an alias.
+  - `https://211central.ca/record/91355822/` — **LOADED-OK** (200, 14,387 bytes) — full record renders server-side at the `/record/<id>/` path.
+  - ⚠ `https://211ontario.ca/...` — **403-equivalent BLOCKED-200**: bare curl returns a 757-byte Cloudflare "Verification" shell, and `r.jina.ai` returns an outright **403** Cloudflare interstitial. **211ontario.ca is unreadable from here; 211central.ca is the readable mirror for Durham.**
+  - ⚠ The Supportive Housing tiles link to **`https://lh-016-ca.govstack.com/...`** — a **staging/CMS origin host**. Never store a `govstack.com` URL; the live equivalent is `www.lh.ca`.
+- **Contact:** Office **905-666-0831**; Central Connect **905-440-7534 / 1-833-392-7363**;
+  mailing address **519 Brock St S, Whitby, ON L1N 4K8**; Director, Community Mental Health &
+  Addictions **Sheila Gallagher**, 905-444-3222. Hours Mon–Fri 8:30–4:30. (Address, director and hours
+  from the 211 Central record; phones corroborated on both `lh.ca` and 211.)
+- **Currency evidence:** 211 Central record **"Last Updated On September 5, 2024"**; the `lh.ca` page is
+  on the current Lakeridge Health site with a **© 2026** footer; the Lakeridge Health sitemap carries a
+  news post *"Five years, one vision: Lakeridge Health and Durham Mental Health Services mark milestone
+  in transforming mental health and addictions care in Durham Region."* **⚠ Per the brief, a 211
+  registry is STRONG for existence and catchment but WEAK for currency — the `lh.ca` first-party page
+  is what carries currency here, and it does.**
+- **Confidence:** **HIGH** for the programme, its houses, its eligibility gate and its intake route.
+  **MEDIUM** for the fees line (211-sourced, not first-party). **LOW / UNSETTLED** for whether the
+  Region of Durham still funds any part of it.
+- **Modality + provenance:** archived Region page (B1) → operator name → Lakeridge Health sitemap
+  enumeration (`lakeridgehealth.on.ca/sitemap.xml`, 144KB, redirects to `www.lh.ca` paths) → the DMHS
+  service page; cross-read against the 211 Central record found by WebSearch.
+- **Already carried?** `grep -i` for Lakeridge / DMHS / Durham Mental Health across
+  `data/programs.csv` + `data/local_resources.csv` → **nothing.** **NEW.**
+
+### B5. Also surfaced in the same 211 record — two more residential programmes, both partnered
+
+Recorded because they are the same class and a verifier will want them together. Both quoted from the
+211 Central record for Lakeridge Health DMHS Supportive Housing Services:
+> "**Complex Care Residential Program** — High support transitional residential program for clients
+> reintegrating into the community from the hospital; supports transition to long term care,
+> independent living or permanent group living placement · **capacity 12 beds in 3 residential
+> locations** · multi-disciplinary complex care support team · hospital support through Transitional
+> Case Manager · **in partnership with Ontario Shores Centre for Mental Health Sciences**"
+> "**Transitional Rehabilitation Housing Program (TRHP)** — High and medium support, affordable housing
+> options for individuals **with low to high risk offences**, who are experiencing significant mental,
+> emotional or behavioural challenges … **for patients of Ontario Shores Centre's forensic inpatient
+> units** · independent units with intermittent staff support from 2-3 hours daily · congregate
+> dwellings with 24/7 housing support and forensic transitional case management · in partnership with
+> **Ontario Shores Centre for Mental Health Sciences** and **Canadian Mental Health Association, Durham
+> Branch**"
+> "**Housing First** — Multidisciplinary team provides intensive case management under housing first
+> principles for individuals living with homelessness for **6 months or longer** and experiencing
+> mental health issue; contact for information on **VI-SPDAT** assessment and **regional By-Name List**"
+Note the gate on TRHP: it is **forensic** — restricted to Ontario Shores forensic inpatients. Another
+title-vs-eligibility trap. **Ontario Shores Centre for Mental Health Sciences (Whitby)** and **CMHA
+Durham** are both separate in-area bodies a verifier should expect to see again.
+
+---
+
+## FINAL DISPOSITION ON THE TWO ASSIGNED QUESTIONS
+
+**(A) Discretionary / mandatory special supports.** Durham runs them — the Region's own budget book
+names *"mandatory/discretionary supports"* inside the **Ontario Works Client Benefits** line and carries
+a separate **Funerals and Burials** line. **No amounts, no thresholds and no rate schedule are published
+in any surface I could reach**: not on durham.ca (2,407-URL sitemap enumerated), not in any Health and
+Social Services Committee agenda item Dec 2022 → Jun 2026 (30 meetings, 147 attachments, 180 items
+enumerated), not in the 2023 or 2024 Business Plan and Budget beyond aggregate dollars, and not on any
+funeral-industry page. **The correct answer for a Durham family is the routing answer — "ask your
+caseworker" — plus the funeral-specific rule that you must apply BEFORE the funeral.**
+
+**(B) Residential-care / domiciliary-hostel class. SETTLED ENOUGH TO ACT ON, WITH ONE OPEN QUESTION.**
+Durham **did** run a domiciliary-hostel programme — 13 beds at two locations, funded by the Region,
+operated by Durham Mental Health Services, gated on *"psychiatric or related disabilities"* — evidenced
+from the Region's **own** archived page. The **name is dead** (zero occurrences of `domiciliary`,
+`hostel` or `hostels` in four years of council business, and no such page on the live site). The
+**service is alive** under a different owner and a different charging model: **Lakeridge Health, Durham
+Mental Health Services Residential Programs** — McKay House (15, Whitby, 24h double-staffed), Scott /
+Skene / Sims / Ballantyne (medium), Smith / Barlow (low), plus a Rent Supplement Program, reachable on
+the **same 1990s-era phone number**. **OPEN: whether the Region of Durham still pays any part of the
+subsidy.** Do not write a `prog_durham_*` municipal per-diem row on this evidence. Do write the
+Lakeridge Health DMHS residential programmes as a local provider/programme — with the
+developmental-disability exclusion carried verbatim.
+
+---
+
+## CROSS-REFERENCE, added late: the one page that answers recreation fee assistance for all eight towns
+
+`https://www.durham.ca/health-and-wellness/healthy-living/low-cost-and-subsidized-recreation-programs/`
+— **LOADED-OK** (200, 29,031 bytes). Linked FROM the OW Additional Benefits recreation panel, so it is
+the destination of the Region's own recreation benefit. Its collapsed "Municipal programs" accordion
+carries, in the Region's words, the route for **every one of the eight municipalities** — this is
+01_municipal's beat but I have it, so it should not be re-walked:
+> "**Ontario Works clients can talk to their caseworker to ask about assistance with costs of
+> participating in municipal recreation programs.**"
+- **Ajax** — "A variety of fee assistance options are based on eligibility and applicants must be Ajax
+  residents." Ajax CC 905-427-8811 · Audley RC 905-427-2468 · McLean CC 905-428-7711.
+- **Brock** — ⚠ **"No municipal program currently in place. Other partners' subsidy programs are
+  available."** Alicia Bagshaw, **705-432-2355 ext. 243**, Alicia.Bagshaw@brock.ca. *This is a
+  first-party verified absence WITH a named workaround — exactly the "a universal service is not an
+  absence" distinction, in reverse.*
+- **Clarington** — **"Residents with a permanent disability who meet the age criteria for a fitness
+  facility membership are eligible."** ← an explicit disability hook. 905-623-3379 ext. 2552 ·
+  subsidy@clarington.net.
+- **Oshawa** — "applicants must have a **net family income no greater than 25 per cent above the low
+  income cut off (LICO)**." Service Oshawa 905-436-3311.
+- **Pickering** — Amanda Rose, 905-420-4620 ext. 2080 · arose@pickering.ca.
+- **Scugog** — partners with many organizations; Community Services 905-985-8698 · recreation@scugog.ca.
+- **Uxbridge** — "Funding … available upon request." Amanda Ferraro, 905-852-9181 ext. 400 ·
+  aferraro@town.uxbridge.on.ca.
+- **Whitby** — "**The Access Program** provides funding for Town of Whitby recreation programs …
+  Participants ages 55 and up will have the 55+ Recreation Services Membership included when approved."
+Also on that page: **AAARD (Advancing Access to Affordable Recreation in Durham)** — a standing
+multi-agency table; and the **Durham Region Child Care Fee Subsidy** →
+`/living-here/child-care-and-early-years/child-care-fee-help-subsidy/`.
+
+## Funeral intake numbers — three published, all different, none from durham.ca
+
+| number | published by | note |
+|---|---|---|
+| **1-800-372-1102** | Region of Durham (own archived page + live homelessness page) | Region switchboard. HIGH. |
+| **905-666-6240** | Sensible Choice Cremation | funeral-director page. MEDIUM. |
+| **905-428-8982** + toll-free **1-877-678-6333**, Mon–Fri 8am–4pm ("Central Intake") | eco Cremation & Burial (`https://ecofuneral.ca/82/Municipal-Funding.html`, LOADED-OK 200) | the toll-free MATCHES the Region's own OW Application Centre toll-free, which corroborates the local number. MEDIUM-HIGH. |
+
+A verifier should ring one and record the answer; **do not ship three numbers.** Useful process detail
+from Basic Funerals (`https://www.basicfunerals.ca/social-services`, LOADED-OK 200), generic to Ontario
+municipalities but true of Durham per the "estate is assessed" rule:
+> "When a municipality pays for funeral expenses, they receive the Proof of Death Certificates and begin
+> their process of recouping losses from the deceased's accounts and/or the CPP Death Benefits. …
+> **The funeral home will be unable to provide Proof of Death Certificates to anyone without the
+> municipality's permission.**"
+That is a real, unpleasant operational consequence a caregiver will hit and nobody tells them.
