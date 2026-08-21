@@ -656,3 +656,185 @@ assessment change, and assessment has been frozen at a 2016 valuation date throu
 year.** That single fact governs how any answer about either programme should be phrased, and it is
 a dated refresh trigger: **when the province-wide reassessment resumes, both programmes start
 paying out and both rows need re-verifying.**
+
+---
+
+## ⭐ A DISABILITY-SPECIFIC TRANSIT PROGRAMME PHASE A MISSED ENTIRELY — the CNIB Transit Pass
+
+Phase A's §2 mapped conventional transit, specialized/para transit and the income-based fare
+subsidy for all nine municipalities. **There is a fourth London fare programme, it is
+disability-keyed, it is 100% subsidized, and it has run since 1979.**
+
+### CNIB Transit Pass — London Transit Commission, funded by a City of London grant
+
+- **What it is:** free transit for CNIB registrants in London. **"This program provides fully
+  subsidized transit access on a per-ride basis for individuals who are visually impaired and
+  registered with CNIB."**
+- **Who runs it:** **London Transit Commission**, funded by a **City of London Grant**. Municipal.
+- **Which municipality:** **City of London only** (LTC serves the City; the eight Middlesex
+  municipalities are on County Connect — see Phase A §2).
+- **Disability hook:** the eligibility category IS the disability — "**CNIB registrant**", verified
+  by a "Valid CNIB registrant" check. Fare type: **CNIB Transit Pass**.
+- **Cost — the numbers, from the report's own subsidy table:**
+  **100% subsidized. $10 per year (admin fee) to the rider.** The City of London Grant pays
+  **$2.65 per ride**; full fare $2.65 per ride.
+- **Scale and trend:** **58,653 rides (2022) → 71,993 (2023) → 71,961 (2024) → 74,735 (2025)**;
+  **0.4% of LTC ridership**. The report's own read: *"The CNIB program has generally remained
+  stable over the last three years."*
+- **Started:** **1979** (the report's programme-start column).
+- **How to apply:** through CNIB registration → the CNIB Transit Pass. ⚠ The report does not give
+  the application counter; **CNIB Community Hub — London, 171 Queens Ave Suite 101, 519-685-8420**
+  (already surfaced by the index modality at `02_211index.md:395`) is the plausible route and should
+  be verified, not assumed.
+- **URLs:** `https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=123220` —
+  **LOADED-OK**, 441,511 bytes, 34 pages: *"Review of Subsidized Transit Programs in London"*,
+  Strategic Priorities and Policy Committee, **April 21, 2026**. ⚠ Invisible to eSCRIBE's full-text
+  search; reached via the calendar API.
+- **Currency evidence:** a staff report dated **2026-04-21** carrying 2025 ridership.
+- **Confidence: HIGH** for existence, subsidy level, fee and volume; **MEDIUM** for the application
+  route, which the report does not state.
+- **Already carried?** `CNIB` appears 4× in `local_resources.csv` and 17× in `programs.csv` as an
+  organisation, and the index modality found the London Community Hub — **but no CNIB transit pass
+  anywhere in `data/` or in any London findings file. The FARE PROGRAMME is new.**
+
+### The same report gives the Income Related Transit Pass its real numbers, and a dated warning
+
+Phase A had the $72 vs $112 figures and the LICO table. The report adds the City's side and the trend:
+- **36% subsidized** — rider **$72 per pass**, **City of London Grant $40 per pass**, full fare $112.
+- Started **2018**. Eligibility "Adults with income under LICO", by **application approval**, on a Smart Card.
+- **Passes sold: 4,545 (2022) → 5,915 → 7,584 → 9,947 (2025)** — *"more than doubling (119%)"*.
+- **Rides: 210,568 (2022) → 478,633 (2025)** — *"the largest ride growth of any program, increasing
+  127%… now the third-largest program by rides, at 19% of total rides."* 2.7% of all LTC ridership.
+- ⚠ **DATED REFRESH TRIGGER, and it points at a possible tightening:** *"Two programs are expected to
+  drive the majority of future expenditure growth. Seniors Tickets/Stored Value Smart Cards… The
+  **Income Related Transit Program Pass** also continues to show strong enrollment momentum. These
+  program pressures represent ongoing obligations that will require ongoing budget adjustments. **To
+  maintain service levels the transit subsidy budget will need to be rightsized as part of the 2027
+  Budget Update process.**" The report's Option 2 explicitly contemplates *"changing eligibility
+  and/or application requirements"* for this pass; Option 3 is a *"Universal Income-Based Pass"*.
+  **Both directions are live. Re-verify this row against the 2027 Budget Update.**
+- Context: all subsidized programmes together are **14.5% of ridership**; total subsidized rides
+  grew **1,739,701 (2022) → 2,576,718 (2025), +48%**.
+
+**Phrasing that survives its date:** *"As of a staff review dated 2026-04-21, London's CNIB Transit
+Pass is fully subsidized for CNIB registrants at a $10 annual admin fee, and the Income Related
+Transit Pass costs $72 a month against a $112 full fare. Council was told the subsidy budget would
+have to be rightsized in the 2027 Budget Update, so both figures should be re-checked after that."*
+
+---
+
+## ⭐ THE CLOSEST ANYONE HAS GOT TO THE UNPUBLISHED DISCRETIONARY-BENEFIT MAXIMUMS
+
+The task brief flagged that **per-item discretionary maximums are genuinely unpublished by both
+service managers**. I did not find a maximum. I found something almost as useful: **one item priced,
+counted and totalled**, in a councillor's submission.
+
+> "Currently there is a mechanism for **those on ODSP and OW to receive funding towards an air
+> conditioning unit using discretionary benefits**. This request has been increasing over the past
+> few years as extreme heat events occur, with **258 units being approved by staff in 2025 for a
+> total of $93,000**. **Non-social assistance recipients (who meet eligibility requirements
+> regarding being below the LICO cut off) are also included and eligible for discretionary
+> benefits.**"
+
+258 units for $93,000 implies **≈$360 per unit** — which is a *realised average*, not a published
+cap, and must be described as such. But it establishes three things Layer 1 can use:
+1. **An air-conditioning unit is a discretionary benefit in London** — an item not on the City's
+   published list (which names emergency dental, dentures, eyeglasses, beds, appliances, moving
+   costs, baby needs and utility assistance).
+2. **The non-social-assistance LICO stream is real and staff use it** — corroborating the OW
+   profile's "low-income Londoners who meet established income eligibility criteria".
+3. **Order of magnitude for one item, dated to 2025.**
+
+⚠ **Scope note, applied honestly:** the *pilot being asked for* is **low-income SENIORS**, which is
+outside our 0–65 population. **The discretionary-benefit AC mechanism quoted above is not** — it is
+open to anyone on ODSP or OW, which is squarely in scope. Ship the mechanism, not the pilot.
+
+**Source:** submission from **Councillor Skylar Franke (Ward 11)**, dated **July 3, 2026**, to CPSC
+**July 13, 2026**. `https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=124863` —
+LOADED-OK, 156,614 bytes. Letterhead: **300 Dufferin Avenue, P.O. Box 5035, London ON N6A 4L9,
+519-661-5095**.
+
+**The motion itself is a dated refresh trigger, not a row:** *"Council DIRECT Civic Administration to
+report back **by Q1 2027** on the development of a **pilot program to provide free or subsidized air
+conditioning units to low-income seniors** in the City of London, with implementation targeted in
+advance of the **2027 summer season**,"* including *"eligibility criteria"* and consultation with
+*"the **Middlesex-London Health Unit, LifeSpin, Housing Stability Bank, ACORN** and others."*
+⚠ Per the permanence ruling this is a directed report-back, **not** an existing programme — do not
+write a row for it. Re-check after **Q1 2027**.
+
+---
+
+## City of London Community Grants Program — the recipient lists, and one structural change
+
+### ⚠ THE STRUCTURAL FINDING: the Grassroots and Innovation streams are CAPITAL-ONLY for 2026 and 2027
+
+> "On **July 23, 2024**, Council resolved that Civic Administration be directed to bring forward a
+> Budget Amendment… to reflect the City of London Community Grants Program, **annual Grassroots,
+> Innovation, and Capital stream** for the 2025, 2026, and 2027 years **to be funded to a maximum of
+> $250,000 a year** through the Community Investment Reserve Fund **while the program is undergoing
+> further review**… contingent on the Community Investment Reserve Fund having a minimum remaining
+> balance as of December 31 of each year of at least $1,000,000."
+> "On **February 10, 2026**, Council further resolved to allocate the City of London Community Grants
+> Program Annual Stream **to fund capital projects only in the 2026 and 2027 Budget Cycles.**"
+
+**So a London disability organisation cannot apply to the annual Grassroots or Innovation streams for
+2026 or 2027 — only for capital.** That is a real, dated, council-confirmed narrowing that an
+organisation reading the City's programme page would not learn. 2026 saw **22 applications totalling
+over $3.9 million** against **$250,000** available; **six projects funded for $202,038**, with
+**$47,962 unallocated**. Application window: **2026-02-11 to 2026-03-18** (five weeks).
+Source: *"City of London Community Grants Program: Capital Funding Allocations (2026)"*, CPSC
+**2026-07-13**, `filestream.ashx?DocumentId=124860` — LOADED-OK, 133,786 b, 6 pp.
+
+### ⚠ VERIFIED ABSENCE — the 2026 CAPITAL recipient list yields NO in-scope candidate
+
+All six 2026 capital recipients enumerated from Appendix A, with the rubric applied:
+**Aeolian Hall Musical Arts Association** $34,000 (window replacement) · **Carrefour Communautaire
+Francophone de London** $50,000 (renovation) · **Glen Cairn Community Resource Centre** $20,000 (roof)
+· **Royal Canadian Legion Br 533** $23,400 (flooring) · **Royal Canadian Legion Victory Branch 317**
+$37,638 (upper hall) · **Woodcrest Community Club** $37,000 (pool pipes).
+Two Legion branches — **out of scope by the brief's explicit rule** (service clubs / fraternal orders
+with no family-facing disability fund; measured 4 shippable out of 33). The other four are building
+repairs at general-population community facilities. The Legion entries do state an accessibility
+rationale (*"improve safety and accessibility… for community members, including older adults and
+persons with mobility challenges"*) — **that is a building improvement, not a programme, and it is
+not a row.** Grain: the complete 2026 capital allocation table. Method: full PDF extraction.
+
+### From the Impact Reports (2024–2025) — funded amounts and reach for bodies other modalities already found
+
+*"City of London Community Grants Program: Impact Reports (2024 – 2025)"*, CPSC **2026-06-08**,
+`filestream.ashx?DocumentId=124227` — LOADED-OK, **6,669,881 bytes, 83 pages**. Text extracted in
+full. Term-frequency over the whole document: `disab` 14 · `accessib` 33 · `mental health` 8 ·
+`autism` **0** · `deaf` **0** · `blind` **0** · `ODSP` **0** · `Down syndrome` **0** ·
+`brain injury` **0**.
+
+| organisation | funded project | $ per year | unique individuals / year | already carried? |
+|---|---|---|---|---|
+| **Learning Disabilities Association of London Region** | *Inclusion for Children and Youth* — "programming, individual coaching, and community resources for **students aged 6-18 years with learning disorders**, as well as support for their families" | **$15,000** | **835** | yes — `local_resources.csv` ×3, `02_211index.md`, `06_snowball_sub_seac.md` |
+| **L'Arche London** | *London Connecting, Creating, and Cultivating Strong Community* — "a **Program Coordinator** to continue to grow **day programming** services, provide **client intake, assessment**, and match needs for **individuals with intellectual disabilities**" | **$25,500** | **638** | yes — `local_resources.csv` ×2, `04_provlocal_sub_mccss.md` |
+| **Meals on Wheels London** | *Meal Subsidies* + *Crisis & Compassionate Program* — "meal subsidies for **low-income seniors and adults with disabilities**"; Crisis & Compassionate gives "**no-cost services (meals and transportation)**" | **$13,334** | **2,961** | org yes (`01_municipal_sub_transport.md`), **but 0 hits in `data/`** |
+| **London Cycle Link** | *Ride to Thrive Cycling Education* — "**Instruction is adapted for children with disabilities or developmental delays**, ensuring all students can participate fully"; loaned fitted bikes + helmets | (in the mobility stream) | 409 children/youth | **NEW — 0 hits in `data/` and 0 in any London findings file** |
+| **LIFE*SPIN** | *Community Advocate program* — "wrap-around services to low-income Londoners experiencing multiple barriers, supporting **self-advocacy**… clients have been supported to access an estimated **lifetime value of $15,817,588 in social assistance and government benefits**" | — | — | **NEW — 0 hits in `data/` and 0 in any London findings file** |
+
+⚠ **LIFE*SPIN is the one to chase, and I am handing it on rather than shipping it.** A body whose
+named programme is helping low-income people *access social assistance and government benefits* is
+directly adjacent to what this product does, and the City quantifies its output. But the grant report
+does **not** state a disability eligibility hook, and the six-test bar requires the hook in the
+source's own words. **Confidence LOW as written; it needs a first-party pass on lifespin.org before
+it becomes a row.** It is separately corroborated as a real body by Councillor Franke's July 2026
+submission naming "LifeSpin" as a body to consult on a low-income cooling programme.
+
+⚠ **London Cycle Link: confidence LOW-MEDIUM.** The disability language is an *adaptation clause*
+("instruction is adapted for children with disabilities or developmental delays"), not a disability
+stream, and one participant quote mentions "a special needs student". Per the brief's rule that
+eligibility prose is the filter, this is real but thin. Flagged for the verifier to decide.
+
+**Two more numbers worth carrying for bodies already found:** *"**967 seniors and adults with
+disabilities** have increased access to transportation, and feel safer in London"* (the Meals on
+Wheels transportation programme, *"Rebuilding Mobility for Wellness"*), and BGC London's café
+renovation *"to accommodate vulnerable children, youth and seniors **with disabilities** participating
+in programs and volunteering at the Club"* ($40,000, capital).
+
+**Governance change worth a line:** a **Value for Money (VfM) Audit** of the Community Grants Program
+by **MNP** was presented to Council **June 24, 2026** (audit dated June 18, 2025), and its
+recommendations — scoring thresholds and documented panel decision-making — **were implemented in the
+2026 Capital decision-making process.**
