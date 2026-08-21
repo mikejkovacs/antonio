@@ -825,6 +825,138 @@ implies it serves. **Depth addition, and the eligibility must be quoted in full 
 
 ---
 
+# PART 9 — the 211north × 211ontario diff pass 1 called its highest-value follow-up, DONE
+
+Pass 1's `02_211index` ended its 211north section with: *"I did not systematically diff
+211north.ca's Ottawa results against 211ontario.ca's to find records present in ONE but not the
+OTHER … **this is the single most valuable follow-up a next pass could do**."* It could not,
+partly for budget and partly because the browser widget defeated it — its own log records that
+*"the location-autocomplete field silently substituted an unrelated suggestion … when typed via
+the `computer` tool's `type` action."* **It is done, and it did not need a browser.**
+
+## The tooling correction that made it possible
+Pass 1 recorded `211north.ca` as *"403, Cloudflare block. Worked around entirely via the browser
+MCP tools."* **The browser was never necessary.** Varying the client, per the brief's rule:
+
+| client | result |
+|---|---|
+| default `curl --compressed` | **403**, 1,851b |
+| **`curl` + browser UA + `Accept` / `Accept-Language` / `Sec-Fetch-Mode: navigate` / `Upgrade-Insecure-Requests`** | **200, 10,993b — full body** |
+| `https://r.jina.ai/https://211north.ca/` | **HTTP 200 carrying `Warning: Target URL returned error 403: Forbidden`** — a proxy 200 wrapping an upstream failure, and a seventh measured variant of the misleading-200 for the register's list |
+
+**211north filters on client fingerprint, not on being a browser.** Headers alone clear it.
+
+## And the search is a plain GET — the widget can be bypassed entirely
+Reading the form markup off the homepage gives the parameter names, so the autocomplete that
+defeated pass 1 never has to be touched: `sa` (in / area) · `searchLocation` · `latitude` ·
+`longitude` · `topicPath` · `sd` (distance km) · `ss` · `exct` · `l` · **`pg` (the page number —
+`p=`, `page=`, `start=` and `from=` are all silently IGNORED and return page 1, which is exactly
+the shape of a silent-failure bug; only `pg` works).**
+
+Working call, for reuse by any later agent:
+`https://211north.ca/results/?sa=in&searchLocation=Ottawa%2C+ON&latitude=45.4215&longitude=-75.6972&topicPath=34&sd=25&ss=string&exct=0&l=en&pg=N`
+
+**Enumeration terminated naturally and hit no cap:** pg=1 → 25, pg=2 → 25, pg=3 → **8**, pg=4
+onward → 0. **58 distinct records**, and 58 is neither round nor repeating. Record ids are the
+same 8-digit space as 211ontario.ca (`data-id="68973484"`), re-confirming the shared backend from
+a third angle.
+
+## The diff
+Of the 58, **23 appear neither in the frozen register nor anywhere in my champlainhealthline
+sweep** — records this area's whole pass 1 never saw. Two of the 23 are false positives (Happy
+Trails and The Portia Learning Centre, both already above under different name forms). The best
+of the remaining 21:
+
+### ⚠ City of Ottawa — Inclusive Recreation, Support Services: the SHARED CARE PROGRAM — **the biggest single miss in the Ottawa pool**
+`grep -i "Inclusive Recreation"` returns **5 hits in the register and 6 in `data/`** — and
+`grep -i "Shared Care"` returns **0 and 0**. We have Ottawa's inclusive-recreation layer and we
+do not have the programme inside it that a working parent actually needs.
+
+- **What it is:** **free** one-to-one integration support so a disabled child can attend a City
+  summer camp or PA-day camp — *"an integration support (Shared Care) worker guides the children
+  through their days at program, lending a hand or guidance as needed."*
+- **Eligibility, verbatim:** **"Children aged 5-12 years old."**
+- **Cost:** **"None."**
+- **⚠ The rationing rule, verbatim, and it is the fact that decides a family's summer:**
+  **"during the summer months, each person is eligible for up to two weeks of support."**
+- **⚠ The two-step route, verbatim** — this is where families fail: *"Registration for Shared
+  Care is a **separate process** that should be completed **after** registering for summer or PA
+  Day camps … To determine if a camp has a Shared Care program at their location, consult the
+  list of camps. **Camps with a Shared Care program are in bold.**"* Then the Inclusive Recreation
+  department arranges an intake assessment.
+- **Documents required, named:** Program Enrolment Form · Medical Administration Request ·
+  Accessible Formats and Communication Supports Request Form.
+- **Contacts — FOUR district coordinators, which no other source in this pool carries:**
+  East **613-580-2424 ext 29300** · Central **ext 29292** · South **ext 29291** · West
+  **ext 41226**; fax 613-580-2845; after hours **3-1-1**.
+- **Catchment:** Service Area "Ottawa". **Languages:** English, French.
+- **Currency evidence:** 211north record **"Last Verified On December 17, 2025."**
+- **Confidence:** high on content; the row must be built against `ottawa.ca` first-party at
+  verification, since a registry is WEAK for currency.
+
+### Upstream Ottawa Community Mental Health Support — **NEW**
+Long-term case management for *"severe and persistent mental illness."* Eligibility: **"Youth
+aged 16-25 and Adults 25 years and older with a severe and persistent mental illness in Intensive
+Case Management program * SAPACCY youth ages 12-29."** **Fees: None.** ⚠ **The route is the
+find:** *"individuals should apply through the **Mental Health Community Support Services (MHCSS)
+Central Intake portal housed at the Canadian Mental Health Association - Ottawa Branch at
+613-737-7791**"* — a named central-intake door for the whole Ottawa MHCSS sector, which is
+routing knowledge well beyond this one agency. Service Areas: **Orleans, Ottawa, Stittsville.**
+100 Craig Henry Dr Suite 204; 613-248-3330. Languages English, Farsi, French, Polish. Also filed
+under Supportive and Transitional Housing. Last Verified **August 11, 2025**.
+
+### Ottawa Share Community Program — **NEW**
+Community-based day programme: activities of daily living, cooking, housekeeping, weekly fitness
+classes *"in collaboration with The Fitness Lab gym in Manotick"*, physical therapy, and
+**vocational placements**. Eligibility: **"Dependent, semi-independent or independent individuals
+of 18 years and older living with developmental disabilities."** 5492 S River Dr, K4M 0G2;
+613-323-7909; Mon–Fri 9–4. **Languages include American Sign Language.** Last Verified
+**August 6, 2026** — the freshest record in this whole pass.
+
+### Coeur Ouvert Pour L'Intégration Sociale d'Ottawa — **NEW, and a location/catchment inversion**
+Francophone: residential services, personal support, **respite**, person-centred planning,
+accompaniment. Eligibility: **"Adults with an intellectual or autistic disability."** Bilingual.
+343-262-2502. Last Verified **December 19, 2025**. ⚠ **`Location` is Gatineau and
+`Service Area(s)` is Ottawa** — a Quebec-based body serving Ottawa, which is exactly the
+"regional body based elsewhere whose catchment includes this area is IN scope" case, and which an
+address-based filter (including my own healthline shortlist) would drop.
+
+### The rest, briefly — all 0 hits in the register and 0 in `data/`
+- **theSpace** — *"Social hub and creative studio for individuals who are neurodivergent"*;
+  workshops, podcasts, publications, social events. 391 McArthur Ave; 613-263-5992. Verified
+  **July 23, 2025**.
+- **Proset Autism — Inclusive Tennis Program** — 10-week seasons, outdoor in summer / gyms
+  otherwise. Eligibility names **ASD, PDD-NOS, Asperger, Down syndrome, developmental delay,
+  behavioural problems**, all ages. Bilingual. 613-413-4315. Verified **June 23, 2026**.
+- **Family Harmonies Familiales** — bilingual **respite**, caregiver support at home or in the
+  community, accompaniment to appointments, employment supports, advocacy, semi-private skills
+  sessions. ⚠ Eligibility field reads **"No restrictions"** while the description says *"including
+  those living with a disability or mental health challenge"* — the hook is in the description,
+  not the gate. Britannia United Church, 985 Pinecrest Rd; 613-302-5943. Verified July 28, 2025.
+- **Ottawa Valley Ambassadors Hockey Club — Inclusive Hockey** — *"every team member plays in
+  every practice and every game"*; eligibility *"Individuals living with developmental
+  disabilities * **individuals do not need to know how to skate to join**."* 613-835-9197.
+- Also surfaced and not yet read at record level, listed so the enumeration is consumed rather
+  than decorative: **Hazelwood House** (613-799-1148) · **Résidence La Rose De Saron**
+  (343-777-0018) · **Kathleen Rooney Therapeutic Education** (613-789-1212) · **Jemasen
+  Homecare** (613-261-4190) · **Rideau Canoe Club** (613-225-5546) · **Wheelchair Rugby Canada**
+  (613-523-0004) · **Little League Baseball Canada** (613-731-3301, presumptively the Challenger
+  Division) · **YMCA of the National Capital Region** (two records, 613-237-1320 / 613-832-1234)
+  · **two further City of Ottawa "City Operations" records** (613-746-3543, 613-580-2953) ·
+  **Easter Seals Canada** (national; the register holds Easter Seals *Ontario* as O245).
+
+## What this says about convergence
+The register's own headline is that **71% of Ottawa candidates were found by exactly one
+modality**. This diff is the direct measurement of what that costs: **one topic node, on one
+skin of the shared 211 backend, at 25km, produced 21 real Ottawa bodies that ten pass-1 finders
+and my own 470-record healthline sweep all missed** — including a free City programme sitting
+next to five register rows about the same department. **Ottawa's tail is not converged, and the
+remaining topicPath nodes on 211north have not been swept at all.** That is the next pass's
+highest-value thread, and the recipe above makes it cheap.
+
+
+---
+
 # TALLY
 
 **NEW candidates surfaced by this modality: 34 bodies** (plus 3 depth additions and ~30
