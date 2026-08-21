@@ -1125,3 +1125,41 @@ area. `grep -i '<name>' data/programs.csv data/local_resources.csv`, run this se
 | Community Living Oshawa/Clarington | 0 in `data/` (named in 4 sibling files) | NEW; leave to whichever finder claims it |
 | "Adult Community Support Services" (the Region's own service-line name) | 0 | **NEW alias** |
 | Durham Access to Social Housing (DASH) · Housing Durham · Durham PHB · Transitional Support Program · MHOP · PCOP · Street Outreach · Durham Greener Homes · Adult Day Programs · Beaverton Heights | 0 each | all NEW |
+
+---
+
+## Two silo-6 items my own leg MISSED and sub-agent 1 recovered from a council deck
+Source: eSCRIBE **DocumentId 4298** — *"5.3 Community Supports.pdf"*, Health and Social Services
+Committee, **3 October 2024**, 18 pp, LOADED-OK. Neither has a page on durham.ca; my sitemap
+enumeration therefore could not have found them, and that is a method finding in itself.
+
+### ⭐⭐ Homemakers Program — Region of Durham Social Services
+- **What it is:** a Region-run **homemaking** service — the exact class the brief's silo 6 named
+  ("any Region-funded community support, adult day programme or **homemaking service**") and the
+  one item I would otherwise have recorded as absent.
+- **Who runs it:** the Region's **Social Services Department, Community Support Programs** — the
+  same unit that runs the Seniors' Safety Advisor (with DRPS OASIS) and the Adult Day Programs.
+- **Status of the evidence:** the programme is **named** on the council deck. ⚠ **The eligibility
+  and funding slide is a headings-only deck page — the substance is not in its text layer**, so
+  neither of us has the eligibility prose, the fee, the age rule or the intake route.
+- **Confidence:** **HIGH that a Region-run Homemakers Program exists and is current as of the
+  3 October 2024 committee. LOW on every operational detail.** Do **not** ship a row from this
+  alone — but do **not** record homemaking as absent in Durham either, which is what a durham.ca
+  sweep alone would have produced.
+- **Named next step:** the slide image (not the text layer) of DocumentId 4298, or a call to
+  Region Social Services on 905-668-7711 / 1-800-372-1102.
+- **Already carried?** `grep -i "Homemakers" data/` → no Durham row. **NEW.**
+
+### ⭐ Adult Day Programs — THE AGE QUESTION IS SETTLED, and it is 18+
+My own leg found the Region publishes **no age** in the public eligibility list, and flagged the
+`/long-term-care-and-adult-day-programs/` URL and the "Services for Seniors Division" framing as a
+label trap. The council deck settles it in the Region's own words:
+> "supervised social and recreational group programming to **adults over 18 years** with
+> Alzheimer's and related dementia … **provides respite and information for caregivers**."
+- **So: 18+, explicitly, and explicitly caregiver-respite.** ⚠ Note the deck narrows the *clinical*
+  framing to "Alzheimer's and related dementia", while the public page describes the two Lakeview
+  Manor sites as "integrated programs for adults living with a **wide range of physical and
+  cognitive abilities**." **Both sides quoted; the public page is broader and is the one a family
+  will read.** Carry the 18+ figure from the deck and the broader clinical description from the
+  page, and do not assert a dementia-only gate.
+- **Confidence:** **high** on 18+.
