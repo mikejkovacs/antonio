@@ -402,6 +402,22 @@ Recorded with their County-published contacts so the services modality does not 
 - **Canada-Ontario Housing Benefit (COHB)** — routed through the County at **519-930-1012** (the Community Navigator's number).
 - ⚠ **A local contact worth keeping: the County publishes a LOCAL extension for ODSP — (519) 434-7321 x2236.** ODSP is provincially delivered, so a county extension for it is unusual and is the kind of thing a caregiver cannot find on ontario.ca.
 
+### Family Centres & early learning programs — City of London (the London-side mirror of Middlesex's Family Connections)
+- **What it is:** Neighbourhood Family Centres across London offering free play-based early-years programming — **with a named "specialized supports" stream that includes developmental screening and support for children with disabilities.**
+- **Who runs it:** **City of London.** Municipal.
+- **Which municipality:** **City of London only.** ⚠ **Its Middlesex counterpart is a DIFFERENT body: Middlesex Family Connections, run by the County LIBRARY** (above). **The two systems even use the same job title — "Community Connector" — for staff employed by different organisations in different tiers.** That is a genuine confusion risk: a Strathroy family told to "see a Community Connector" needs the **library** (519-245-8237), a London family needs a **Family Centre**. **Do not let the shared term collapse them into one row.**
+- **Catchment:** *"Family Centres are located throughout the city to help you in supporting your child's growth, development, and learning **from birth through the school years**."*
+- **Disability hook — a named stream, quoted:** *"**Specialized supports and services** — Family Centres offer connections for families who need **extra support**, including: **Speech and language services** · **Developmental screening** · **Support for children with disabilities or complex needs** · Referrals to child and family mental wellness."*
+  ⚠ **"Developmental screening" is the load-bearing item.** For a London parent with a worry and no paediatrician, this is a free, walk-in, no-referral route to a first screen — and it is buried under a general early-years page rather than presented as a disability service.
+- **Ages:** *"birth through the school years"*; the page adds that Family Centres *"support families with children of **all ages, including school age and teens**"* — **notably wider than the standard EarlyON 0–6 boundary**, and worth confirming, because a parent who assumes EarlyON rules would rule themselves out at age 7.
+- **Cost:** *"Most programs are **free** to join and everyone is welcome!"*
+- **Also on offer:** **Community Connectors** — *"the first people to greet you when you enter a Family Centre. They can help link you to programs, services, and resources within your community."* Plus **ON y va / Francophone** French-language early learning, and **Indigenous-led Early Years Programs** — *"grounded in Indigenous cultures, languages, and teachings led by Indigenous organizations. Use the calendar search and filter results by 'Indigenous'."*
+- **How to reach:** a location/age/type search on the page (*"Find programs near you"*); walk in to a Family Centre.
+- **URLs:** `https://london.ca/family-centres-early-learning-programs` — **LOADED-OK** (200). ⚠ **Note the path: it is a TOP-LEVEL URL, not under `/living-london/community-services/`** — a sweep that walked only the community-services tree would miss it entirely. It surfaced from the full sitemap enumeration.
+- **Currency evidence:** **"Last modified: Tuesday, July 22, 2025."**
+- **Confidence:** **HIGH** that the specialized stream is published; **MEDIUM** on operational detail — the page describes *"connections"* to speech, screening and disability support rather than saying the City delivers them, so **who actually does the screening is not established.** A verifier should chase the delivery partner (Thames Valley Children's Centre is the area's CTC and the obvious candidate, but I did not confirm it).
+- **Already carried?** No London row.
+
 ---
 
 # WHAT I COULD NOT SETTLE (my three surfaces only)
