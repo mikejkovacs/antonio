@@ -707,12 +707,31 @@ own words:**
   numbers on the same page** — **519-930-1012** for urgent housing, **519-434-7321 ext. 4030** for
   non-urgent. Its referral list names **Strathroy Middlesex General Hospital, 395 Carrie Street,
   Strathroy N7G 3J4, 519-245-1550 — the only hospital emergency department inside the eight.**
-- **COHB → ⚠ THE COUNTY PUBLISHES NOTHING.** Verified absence at the grain of "the County publishes
-  a COHB route", method: full read of all six County housing pages plus both landing pages plus a
-  `grep -il 'COHB\|Canada-Ontario Housing'` across every captured Middlesex HTML file. **Since COHB
-  is applied for through the service manager, the real route for a Middlesex family is almost
-  certainly the City's Housing Access Centre — but the County never says so, and a family reading
-  its own County's housing pages would not learn the benefit exists.**
+- **COHB → ⚠ THE COUNTY DOES PUBLISH IT — ON A PAGE THAT IS NOT LINKED FROM ITS HOUSING TREE.**
+  ⚠ **This began life in this modality as a VERIFIED ABSENCE and was REFUTED by my own sub-agent
+  later in its own run — I am recording the retraction rather than the tidy version, because it is
+  the brief's "every absence asserted in one past area was later refuted" rule firing in real time.**
+  The first finding — "not on any County housing page" — was correct **at the grain it tested** (all
+  six housing pages, both landing pages, a `grep -il 'COHB|Canada-Ontario Housing'` across every
+  captured file). **It was wrong as a claim about the County's website**, because COHB sits on
+  `https://www.middlesex.ca/humanservices/communitysupports`, verbatim:
+  > *"**Canada-Ontario Housing Benefit (COHB)** … The Canada-Ontario Housing Benefit (COHB) is a
+  > monthly portable housing benefit program that assists eligible households with their housing
+  > costs. **Please connect with us for more information.**"* — **communitynavigator@middlesex.ca ·
+  > 519-930-1012**
+  **⚠ AND THE ROUTING ANSWER IS THE OPPOSITE OF THE HOUSING PATTERN:** for COHB the County publishes
+  **its own** door (the Community Navigator), **not** a referral to the City — unlike the Housing
+  Access Centre, where it explicitly sends families to London. Combined with the City's side (COHB in
+  London is **referral-only through participating agencies**), the coherent reading is that **the
+  County's Community Navigator IS one of the City's "participating community agencies"** — which is
+  consistent with both sources without either one saying it. **Model it as: a Middlesex family calls
+  519-930-1012; a London family gets identified by an agency they are already working with.**
+  ⚠ **THE PAGE ITSELF IS THE FINDING.** `/humanservices/communitysupports` is **the single richest
+  County page in this sweep and it is effectively unlinked** — the Human Services sidebar has exactly
+  five children (Children's Services, Discretionary Benefits, Employment Supports, Housing and
+  Homelessness, Ontario Works) and this is not one of them. It was found only through a web search.
+  **A sweep that walks the County's own navigation tree — which is what a careful agent does — misses
+  it entirely.** That is a structural lesson, not a one-off.
 
 ## ⚠ A REUSABLE METHOD THE CITY SUB-AGENT FOUND — eScribe has a hidden POST search, and the GET is a SILENT FALSE NEGATIVE
 `GET /SearchResult.aspx?SearchText=…` **404s**, but
@@ -1384,3 +1403,86 @@ respite" should be told the number.
 7. **All Kids Belong's published age range** (secondary sources say birth to 12; conspicuously absent
    from the annual report's AKB section while stated for its other programmes).
 8. **Whether London enacted an updated tax-deferral programme** after the March 2025 report.
+
+---
+
+## ⚠ THE UNLINKED PAGE — what else `/humanservices/communitysupports` carries
+Recorded here because the page is the County's own service inventory and is reachable from no
+County navigation. Beyond COHB (above), three items in our population that the Human Services tree
+never mentions:
+
+### A LOCAL ODSP EXTENSION and the Community Navigator's rural-energy line
+**County of Middlesex Community Navigator** — *"**If you are a resident of Middlesex County you
+qualify for assistance: there is no referral required, no eligibility requirements, and no
+cost.**"* Helps with *"Applying for housing and income related applications or documents; Applying
+for supports for utility and/or rental arrears; **Supports with heating – propane, gas, wood, oil**;
+Referrals to mental health, addiction, food, clothing, employment agencies; Temporary housing
+solutions; Outreach services."*
+⚠ **"Supports with heating – propane, gas, wood, oil" appears nowhere else on the County site, and
+in four of these eight municipalities that is the actual heating fuel** — LEAP and OESP are
+electricity/gas programmes and do not reach a propane or wood-heated rural house. **This one line is
+the rural-energy answer for this area.**
+⚠ **Three different phone numbers are published for the same service** — **519-930-1012** (urgent
+housing), **519-434-7321 ext. 4030** (general), and a third on the Community Supports directory,
+**519-245-8237 ext. 4030**. Address 34B Frank St, Strathroy.
+
+### Humana Community Services — supported community living, with a PARKHILL site
+*"Humana's programs focus on addressing child and youth mental health concerns and providing
+**supported community living options for children, youth and adults with specialized needs** across
+Huron, Kent and **Middlesex** counties."* · **(519) 433-0334** · 371 Princess Ave, London N6B 2A7 ·
+*"Serves London & Middlesex"* · **a Parkhill site is named — i.e. inside North Middlesex**, one of
+the four municipalities with no transit route at all. **Directly disability-relevant. `grep` = 0
+hits in both CSVs — new.** ⚠ **And it is a real partial answer to silo 4's gap**: London has no
+residential per-diem, but supported community living for adults with specialized needs is delivered
+here by agency, and Humana is one of the agencies reaching the rural eight.
+
+### County Connect accessibility terms — the support-person rule, quoted
+Not my silo, but it lands on the same unlinked page and it is a disability provision:
+*"A person with a disability who is accompanied by a support person will be permitted to have that
+person accompany them… **The service is free of charge to support persons accompanying a person
+with a disability.**"* and *"**All our buses are wheelchair accessible** with high floor ramp
+access, two (2) wheelchair spaces and equipped with a wheelchair lift"* — **but** *"**you must be
+able to maneuver your mobility aid into the designated area on the bus. The final decision
+concerning if the mobility aid can be safely loaded onto the bus will be at the discretion of [the]
+operator.**"* ⚠ **That discretion clause is the part a family needs before relying on the service.**
+⚠ **The Community Supports directory itself is STALE on transit** — it lists three routes and a flat
+$5 fare; `/ct` and `/fares-passes` carry four routes and a distance fare on Route 4. **Use
+`/fares-passes`.** ⚠ **Adelaide-Metcalfe, Newbury, North Middlesex and Southwest Middlesex are on no
+route** — for those four, VON accessible transportation is the only published option.
+
+---
+
+# METHOD FINDINGS THIS MODALITY PRODUCED (worth propagating to the wave)
+1. **`london.ca`'s 403 IS user-agent gated.** Every one of my ~10 london.ca fetches returned 200 on
+   the **first** attempt with a browser UA and no retries. **Phase A correction 3 ("it rate-limits,
+   retry it") is wrong; the task brief's measured finding is right.**
+2. **eScribe has a hidden full-text search whose GET form returns a CONVINCING FALSE ZERO.**
+   `POST /GetSearchData.asmx/GetSearchMeetingData` works; the identical query as GET returns
+   `{"iTotalRecords":0}` — **a 200 carrying a plausible zero, i.e. a new member of the blocked-200
+   family and the variant most likely to produce a confident wrong absence.** Double-quote for a
+   phrase search (`discretionary benefits` 1,296 → `"discretionary benefits"` 27).
+   **⚠ I verified the method TRANSFERS: it works unchanged on `pub-middlesexcounty.escribemeetings.com`
+   (control `budget` = 572 hits).** Also `POST /MeetingsCalendarView.aspx/PastMeetings` enumerates any
+   committee's full history with document IDs. **Always run a positive control before believing a zero.**
+3. **Drupal municipal hosts hide their entire document layer from sitemap enumeration.**
+   `middlesex.ca/sitemap.xml` indexes **nodes only and contains zero `.pdf` URLs**, and no Human
+   Services page carries a single `.pdf` href — **but `/media/<N>/download` returns
+   `content-disposition` with the real filename.** A HEAD scan of N = 2…2999 indexed **2,460 live
+   files, 485 PDFs, in about two minutes**, and three of this modality's best County findings came
+   out of it. **Run this before recording any document-layer absence on a Drupal municipal host.**
+4. **A broken ToUnicode map silently returns garbage, not an error.** The County's Child Care
+   Brochure extracts as `/uniXXXX` escapes; a naive text scrape would have produced a false "no
+   content" finding. **Decode before you conclude.**
+5. **Image-only PDFs are both an extraction failure and an accessibility defect.** The County's
+   **current 2026-27 long-term-care rates** and its **Dental Hygiene Services** notice have **zero
+   extractable text**. Anyone using a screen reader cannot read the County's LTC rates.
+6. **PDF extraction splits words** (`Hou sing Stability Bank`) — a literal phrase grep on an eScribe
+   PDF gives false negatives.
+7. **A bare string count is not evidence.** Thames Centre's tax page returned 15 apparent "319"
+   matches; **every one was a CSS GUID** (`838e1332-1319-421a-…`). Check in context.
+8. **Wayback CDX with a trailing wildcard on the ID segment beats an exact-URL query** — the
+   familyinfo record's slug changed between snapshots, and only the wildcard caught both.
+9. **`curl -w '%{size_download}'` with `--compressed` reports the COMPRESSED byte count.** Two agents
+   in this area have now recorded 30,451 bytes as the size of a 1,567-URL sitemap.
+10. **The navigation tree is not the site.** The County's richest page,
+    `/humanservices/communitysupports`, is linked from nothing.
