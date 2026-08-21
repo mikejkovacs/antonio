@@ -140,10 +140,15 @@ wave-size review). Every session close-out classifies its discoveries:
 
 - **LOCAL** — affects only the *details* of later blocks (file names, sizes, flag spellings, calibration
   weights). The executor updates those blocks in THIS file itself, as part of close-out. No escalation.
-- **STRUCTURAL** — any of: a later block's PREMISE is refuted · an architecture trigger crossed (core >280K,
-  any slice >80K, served prefix (core + slice) >350K, matcher-collision policy invalidated — the slice
-  trigger was 45K until W0 measured a completed area and raised the band, 2026-08-17) · a gate regression
-  sustained through the resample protocol · a budget or scope breach. The session writes a **replan brief** (self-contained, measured-vs-
+- **STRUCTURAL** — any of: a later block's PREMISE is refuted · an architecture trigger crossed — **the
+  triggers ARE the fail constants in `scripts/validate_data.py`** (`SIZE_FAIL_CORE_TOKENS` ·
+  `SIZE_FAIL_SLICE_TOKENS` · `SIZE_FAIL_PREFIX_TOKENS`; 300K / 120K / 400K as of R1, 2026-08-20 — read
+  the file, not this line: this sentence used to restate the numbers and drifted stale within one
+  session of the R1 raise, which is R1's own "a constant restated in a second place drifts silently"
+  finding) · the matcher-collision policy invalidated · a gate regression sustained through the resample
+  protocol · a budget or scope breach. **A deferral rationale that asserts a gate class must run the
+  mechanical check (regenerate, diff core) when it is written** — R1 measured a months-old "core edit +
+  full gate" premise refuted by one diff (review, 2026-08-21). The session writes a **replan brief** (self-contained, measured-vs-
   assumed tagged, like `session1_learnings_for_replan.md`) and commits it. The owner then pastes ONE line into
   a frontier-model (Fable) session: *"read `<brief path>`, update `notes/ontario_expansion_plan.md`"* — the
   planner replans from the brief + repo; the owner never synthesizes.
@@ -178,7 +183,7 @@ the retired wave template no longer carry retro passes.
 | **M-E0c** protocol validated | Blind Halton run scored: **≥95% row recovery AND 100% template cells dispositioned** → GO for W1. Below either bar → protocol fixed, re-validated on Peel before any wave |
 | **M-S1** the spine | Every Ontario municipality in the crosswalk with a `covered` flag; former-municipality names only (subdivisions pruned); **core + all slices byte-identical apart from the deliberate pruning**; exclusion diff read and every newly-ambiguous token dispositioned, with **`york` resolved rather than dropped**; served-beats-unserved implemented; the no-match and ambiguous signals plumbed into `locale.ts` and the three ask cases live; fuzzy matching handles a speech-to-text mangling of a municipality name |
 | **M-W0** the covered six at the bar | Halton's ~105 finds verified to the six-test bar and shipped; the other five swept on the six E0d-measured modalities; **critic-yield acceptance ≤2 shippable finds per area AND the critic names any category axis with zero finder coverage — such an axis is swept before the area counts done** (amended 2026-08-19: Toronto converged under the ≤2 bar with four axes never swept); grid 100% dispositioned; **the symmetry audit fixed to check `data/` rather than the disposition note**, then green across all six; gate clean; measured retro cost per area recorded. **TERMINAL (2026-08-20): met, with three declared exceptions the record carries rather than hides — (1) the ≤2 bar was met as written only in Toronto and Hamilton; Peel and Simcoe closed by coordinator ruling with residue declared, York is labeled swept-not-converged; (2) the audit ends at 1 honest phone-pending (Halton HARP) + 1 cell deliberately open until R1 (peel/oh_athome_branch); (3) retro cost is a RANGE, 29–79%, not a number** |
-| **M-W1 · M-W2** coverage | Per area: grid 100% dispositioned (row or verified absence — never fetch-only), convergence recorded (2 consecutive dry passes), **critic-yield acceptance ≤2 shippable finds + the category-coverage check (see M-W0, amended 2026-08-19)**, gate clean under the attribution protocol, core ≤ absolute budget and deepest slice ≤ 80K re-measured (band raised in W0; served prefix ≤ 350K), dossiers committed, tracker row filled. **The arc ends at 12/12 areas = 76.1% of Ontario**, measured and recorded — not asserted. W1 additionally settles the finder-model question on its Ottawa gate |
+| **M-W1 · M-W2** coverage | Per area: grid 100% dispositioned (row or verified absence — never fetch-only), convergence recorded (2 consecutive dry passes), **critic-yield acceptance ≤2 shippable finds + the category-coverage check (see M-W0, amended 2026-08-19)**, gate clean under the attribution protocol, core + deepest slice + served prefix re-measured against the `validate_data.py` fail constants (120K slice / 400K prefix as of R1's declared, gated raise), dossiers committed, tracker row filled. **The arc ends at 12/12 areas = 76.1% of Ontario**, measured and recorded — not asserted. W1 additionally settles the finder-model question on its Ottawa gate |
 | **M-E2** refresh defined | Runbook §8 filled: prioritization rule · per-field cadence · fetchability register · gate consequence per refresh type · **capacity model built from measured wave dossier timings** |
 
 ## ⚠ SPEND — CORRECTED 2026-08-12 (the original forecast counted the wrong thing)
@@ -195,8 +200,9 @@ second arms. **W0 FINAL (corrected 2026-08-20 at terminal state): ≈$52–54 ac
 Part 1 ≈$19–20 · Toronto corrections $3.34 · Toronto row build ≈$14–16 (w0p2b) · four-area
 tier-1 ≈$15.1 (w0p2c). The earlier "~$23" line counted only the first two gates.** A narrow gate
 on a completed area is CHEAP: 15 scenarios × 2 arms with a byte-identical core cache-reads at
-93–99%. Remaining: **R1 ~$12–18** (the full-vs-retrieval diff; the full-context arm is the fat
-one — estimate at session time per the standing rule) · W1 ~**$10–15** · W2 ~**$10–15** · E2 $0.
+93–99%. **R1 ACTUAL ≈$36 (2026-08-20)** — ≈$8–9 of it an execution error (concurrent gate arms;
+run arms SEQUENTIALLY), the forecasting itself sound (arm C $13.54 vs $14.2 estimated). Remaining:
+W1 ~**$10–15 per gate, fix re-gates expected** · W2 ~**$10–15** · E2 $0.
 
 **Research/usage spend — MEASURED on E0c, from the session transcripts:**
 
@@ -1366,6 +1372,18 @@ questions R1 wants challenged (reversing the owner's retrieval decision · wheth
 full-arm result transitively" is safe now that the arm expires · whether a cross-surface
 consistency check is needed · the assertion-probe rule), plus where R1 was wrong.
 
+**✅ THAT REVIEW RAN AND IS CLOSED (2026-08-21; this plan's same-day edits are its output).** Every
+brief claim checked against the repo held, including both self-reported errors. Verdicts: **(1)** the
+reversal was RIGHT and the 27%/cost-negative measurement sound — but the raise-and-gate move is
+one-time-only, so **the budgets are now FIXED** (see What W1 inherits); **(2)** transitive
+inheritance is safe for W1 with per-new-area proactivity canaries, and its expiry condition is now
+written into the W1 block (architecture change or model swap voids it); **(3)** yes — a
+cross-surface consistency check ships as W1 step 0 (validator extension over structured surfaces
+only); **(4)** yes — new/edited assertions ship same-commit with paired probes, `must_not` probes
+must include a correct refusal, harness-enforced (W1 step 7). The review also fixed five stale
+plan lines the R1 record contradicted (the replanning protocol's trigger constants now point at
+`validate_data.py` instead of restating numbers) and corrected "two ambers" to four.
+
 **Gate record: `notes/gate_runs/r1_GATE_RECORD.md`. Spend ≈$36** (≈$8–9 of it an execution error:
 gate arms were run concurrently and 15 calls timed out — **run gate arms sequentially**).
 
@@ -1380,9 +1398,14 @@ gate arms were run concurrently and 15 calls timed out — **run gate arms seque
    runnable full arm** (§11.5) — standing evidence W1 inherits, not a one-batch result.
 
 ### What W1 inherits
-- **Budgets: slice 90K/120K, prefix 360K/400K.** Hamilton (113,668) and Simcoe (117,850) sit
-  permanently amber and have ~2K of headroom each; a further Hamilton or Simcoe depth pass needs a
-  tier-3 shelf, not a budget conversation.
+- **Budgets: slice 90K/120K, prefix 360K/400K — and they are now FIXED (review verdict,
+  2026-08-21).** The 737K full arm that validated this raise expires at W1, so no future raise can be
+  validated the same way. The next time a budget binds, the answer is a tier-3 shelf or a genuinely
+  new ground-truth method — never raise-and-gate; the gate that made THIS raise legitimate can no
+  longer be run. **FOUR slices sit amber, not two** (validator estimate: hamilton 117,362 · simcoe
+  118,594 · york 103,810 · peel 91,288 — all past the 90K warn); by exact count Hamilton's headroom
+  is ~6K and Simcoe's ~2K. A further Hamilton or Simcoe depth pass needs a tier-3 shelf, not a
+  budget conversation.
 - **W1's gate CANNOT have a full arm** — compact is 737,032 and reaches ~1.06M after five areas.
 - ✅ **Paydown DONE (2026-08-20), and it was worse than the gate showed: instances SEVEN through
   TEN.** #41's `offers to go wider` (rebuilt, 24/24 on the bank) and **#71's FOUR broken items** —
@@ -1772,10 +1795,18 @@ raise (slice 90K/120K, prefix 360K/400K) plus the ~193-item tier-2 shelf. Two th
 **(a) the slice budgets you measure against are the raised ones**, and R1's gate is the evidence they
 are safe — if it came back amber, the numbers moved and this line is stale, so read
 `scripts/validate_data.py` rather than this sentence; **(b) YOUR GATE CANNOT HAVE A FULL ARM.**
-Measured 2026-08-20: the compact artifact is 577K tokens today and lands at **~1,060,000 after this
+Measured 2026-08-20: the compact artifact served **737,032 tokens at R1's gate** (arm C — the last
+runnable full arm; §11.5's "577K today" was the pre-shelf number) and lands at **~1,060,000 after this
 wave's five areas — past Sonnet's 1M window** (`notes/retrieval_design.md` §11.5). The control is
 `--context-mode wave` with the areas under test, as step 13 already says. Do not reach for a full arm
-and discover the ceiling by paying for it. Inherit from W0: the FIXED symmetry audit (row-exists check), the
+and discover the ceiling by paying for it.
+**What you inherit from that expired arm, precisely (review, 2026-08-21): R1's full-vs-sharded result
+covers the serving ARCHITECTURE, not future content.** It holds across content changes gated
+wave-mode — each clean wave gate extends the chain — and is **VOIDED by any change to the serving
+architecture itself** (classification rules, breakpoint structure, prompt-assembly order) **or a model
+swap**. Either voiding event forces the weaker fallback, a per-scenario assembled full arm,
+acknowledged as weaker (it cannot show a slice's *absence* costs nothing). Do not build the fallback
+before something voids the inheritance. Inherit from W0: the FIXED symmetry audit (row-exists check), the
 measured per-area retro costs, the standing category-axis checklist (runbook v1.14 Phase B2), and the
 national/provincial funder register it built — reuse it, don't rebuild it. **Budget verification as work:
 W0 Part 2 measured 32–64% of a curated SHIP pile moving under verification (four areas; the old ~25%
@@ -1803,6 +1834,16 @@ landscape — comprehensiveness is proven by receipts, not asserted.**
 - **Ottawa and Durham are large single/two-tier areas with their own transit and recreation tiers;
   Niagara has 12 lower-tier municipalities.** Budget the per-municipality symmetry work accordingly — E0c
   showed the four-town recreation/tax/snow layer diverges *within* a region in ways no regional page states.
+
+**Step 0 (pre-wave, LOCAL — review verdict 2026-08-21): extend `scripts/validate_data.py` with a
+cross-surface consistency check.** Join every machine-readable surface asserting the same
+(municipality, service-system) fact — crosswalk region columns · resource `serves_municipalities`
+joins · machine-readable grid dispositions — and fail on disagreement. R1's Burlington/HNHB wrong
+value survived because two surfaces inside one system disagreed and nothing joined them; the right
+answer had been sitting in `coverage_grid_dispositions.csv` since 2026-08-12. Structured surfaces
+only — do not parse prose notes. Store-only unless it surfaces a served-field contradiction (those
+fixes gate per §4A). Run it BEFORE the research fan-out, so five new areas' rows are authored against
+a self-consistent base.
 
 **Per area (fan out the research — parallel agents per the runbook; verification is never diluted):**
 1. **Geography first (Phase A):** crosswalk rows with correct `municipality_type`, **`designation`** and
@@ -1848,6 +1889,14 @@ landscape — comprehensiveness is proven by receipts, not asserted.**
 6. **The grid:** every template cell dispositioned — a row, or a **verified absence with source and date**.
    Municipal-tier cells need a disposition **per lower-tier municipality**. No blank cells.
 7. **Golden scenarios (≥2 per area, `area` slug set, at least one local must-include) + locale fixtures.**
+   **At least one scenario per NEW area must be a proactivity canary** — a family that does not ask for
+   the local program the answer should surface. The expired full arm used to certify proactivity
+   globally; it is now measured per new area, where the corpus is newest (review verdict, 2026-08-21).
+   **And every NEW or EDITED assertion ships in the same commit with a paired probe that must fail;
+   every `must_not`'s probe set must include a correct refusal/denial text** (three of the ten measured
+   assertion defects were the inverting kind — [[assertion-phrasing-vs-behaviour]]). Enforce in the
+   harness alongside the machine-verdict guard, not as a norm; retroactive coverage of the legacy
+   suite is NOT required — the paydown has its own schedule.
 8. **Interactions:** local gateway/auto-qualify/reuse edges; any cross-area candidate goes through the
    allowlist decision consciously.
 
@@ -1858,8 +1907,11 @@ landscape — comprehensiveness is proven by receipts, not asserted.**
     W0 changes it to verify that a `disposition=row` cell points at a row that actually exists in `data/`.
 12. **Regenerate + measure:** `sh scripts/regenerate_artifacts.sh`; validators green; **report core tokens,
     the deepest slice AND the deepest served prefix (core + slice)** vs the absolute budgets (core warn
-    280K/fail 300K; slice warn 60K/fail 80K — raised in W0 on the first measurement of a completed area;
-    served prefix warn 320K/fail 350K) in the tracker row. A budget warn = flag to the owner at the gate
+    280K/fail 300K; slice warn 90K/fail 120K; served prefix warn 360K/fail 400K — raised in R1 as the
+    declared, gated change; `scripts/validate_data.py` is canonical if these numbers ever disagree) in
+    the tracker row. **Expect four standing ambers from the covered areas** (hamilton · simcoe · york ·
+    peel are past the 90K warn already) — those are known; the flag to raise is a NEW area warning, or
+    any fail. A budget warn = flag to the owner at the gate
     stop point; a fail = stop.
 13. **Gate (STOP POINT):** control = `--context-mode wave` with `--wave-areas` **re-derived at run time: the
     five new areas + every covered area whose scenarios run in the §4A subset** (the old hardcoded list
