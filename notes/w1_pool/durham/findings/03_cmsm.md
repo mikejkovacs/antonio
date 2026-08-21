@@ -1096,3 +1096,32 @@ unavailable to half the region, and to all of north Durham.
   specific providers hold modified units is **not published**. Recorded as a routing set with an
   explicit unknown, not as 13 disability rows.
 - **Confidence:** high on the list; **low** on which hold modified units.
+
+---
+
+## De-duplication check against `data/` — run for every body named above
+Per the finder brief, the onboarding de-dup risk is a body already carried under a DIFFERENT
+area. `grep -i '<name>' data/programs.csv data/local_resources.csv`, run this session:
+| body | hits in `data/` | verdict |
+|---|---|---|
+| Blue Door | 0 | NEW (York-based, delivers Beaverton Heights in Durham) |
+| Cornerstone (Community Association Durham) | 0 | NEW |
+| North House | 0 | NEW (serves Uxbridge/Scugog/Brock from outside) |
+| Community Development Council Durham | 0 | NEW (also surfaced by `01_municipal`) |
+| John Howard Society (Durham) | 0 | NEW |
+| Christian Faith Outreach Centre | 0 | NEW |
+| Muslim Welfare Centre | 0 | NEW |
+| Durham Youth Services | 0 | NEW |
+| VHA Home HealthCare | 0 | NEW (Extreme Clean + Durham Hoarding Support) |
+| Brain Injury Association of Durham | 0 | NEW |
+| Housing Stability Program | 4 (York, Peel, Halton, Hamilton HEF) | **cell carried elsewhere, Durham row NEW** |
+| Ontario Renovates / home repair | 5 (Hamilton, Peel, Simcoe, York, MHRTC) | **cell carried elsewhere; Durham appears to have none** |
+| Domiciliary / residential care | 3 (incl. `prog_hamilton_rcf_subsidy`, `prog_peel_housing_with_supports`) | **cell carried elsewhere; Durham delegated to `03_cmsm_sub_ow.md`** |
+| Canada-Ontario Housing Benefit / COHB | 5 / 4 | programme carried; **Durham delivery fact NEW** |
+| Special Needs Resourcing | 3 prog + 4 local | programme carried; **Durham's four agencies NEW** |
+| Karis Disability Services | 3 | already carried |
+| Kerry's Place | 18 | already carried |
+| Surrey Place | carried as `loc_surrey_place` (Toronto-scoped) | **catchment EDIT** — corroborates `04_provlocal.md` §F4 from a dated Region PDF |
+| Community Living Oshawa/Clarington | 0 in `data/` (named in 4 sibling files) | NEW; leave to whichever finder claims it |
+| "Adult Community Support Services" (the Region's own service-line name) | 0 | **NEW alias** |
+| Durham Access to Social Housing (DASH) · Housing Durham · Durham PHB · Transitional Support Program · MHOP · PCOP · Street Outreach · Durham Greener Homes · Adult Day Programs · Beaverton Heights | 0 each | all NEW |
