@@ -1,14 +1,38 @@
 # Ottawa pass-2 — sub-agent B — LEAD-pile own-site walk (20 bodies)
 
-Status: IN PROGRESS (written early per brief; re-saved as work proceeds).
-Agent: sub-agent B of `13_pass2_index_snowball`, model claude-opus-5.
-Repo grep against `data/local_resources.csv` + `data/programs.csv` run once up front for all 20 names:
-**none of the 20 Ottawa bodies is carried.** Related carries that are NOT these: `loc_autism_ontario`
-(provincial row, relevant to O213), `loc_vlro_halton_peel` + `prog_vlrc_hamilton` + `prog_cnib_card`
-(CNIB/VLRO elsewhere, relevant to O209), `loc_cilt`/`prog_direct_funding` (Direct Funding provincial,
-relevant to O079). Catchments checked, not just names.
+Agent: sub-agent B of `13_pass2_index_snowball`, model **claude-opus-5**. No sub-agents spawned (forbidden).
+Nothing committed; no `git add`.
 
-(blocks follow)
+## Verdict roll-up (20 assigned bodies, 18 blocks — O020+O315 and O017+O316 are paired)
+
+| Verdict | Count | Ids |
+|---|---|---|
+| CLEARED-TO-CANDIDATE | **16** | O170 Tamir · O087 Causeway · O079 OILRC · O091 Neil Squire · O208 CCRW · O020 ROSSS · O315 ROSSS Transportation · O017 Good Companions · O316 GC Transportation · O013 Glebe Centre · O212 Pathways · O209 CNIB Ottawa Hub · O214 DEEN · O256 ACCESSCSS · O243 Le P'tit Bonheur · O205 CRCOC · O259 VHA Ottawa |
+| REJECTED | **2** | O213 Autism Ontario Ottawa CLC (2018-19 roster; provincial row already carried) · O258 Parkinson Canada Eastern Ontario (no such office) |
+| STILL-UNSETTLED | **1** | O257 DANEO (origin 503 today; last Wayback 200 = 2026-01-13; advocacy network, no service) |
+
+(17 in the cleared column because O259 VHA is listed once but O020/O315 and O017/O316 each count twice; 20 assigned ids in total.)
+
+## The two load-bearing age answers, up front
+- **O315 ROSSS Transportation — NO 65 FLOOR.** ROSSS's own Transportation page, under its own "Are You Eligible?" heading, modified 2026-07-15: **"Services are available to seniors 55+, and adults with disabilities."** The 211Ontario "minimum age 65 years" is refuted. The disability route is an OR with no age floor. **In scope.** The real gate is functional, not age: drivers "are not permitted to lift or transfer clients."
+- **O013 Glebe Centre / O017 The Good Companions — NEITHER IS SENIORS-ONLY.** The Good Companions publishes it in one line: **"Community Support Services are available to seniors aged 55+ and adults with a physical disability age 18 or older."** The Glebe Centre publishes it on its own relaunched site: **"These community programs are available to older adults and adults with physical disabilities."** Four separate Glebe streams name adults with disabilities or 18+, including LTC admission at 18+. **Both in scope.**
+
+## The three most consequential dispositions
+1. **O259 VHA Health & Home Support (Ottawa)** — nearly lost to a title. Its only index record is "…Respite / Personal Care Program **for Seniors**", eligibility "Older adults". Its own site says it is **"the only provider of subsidized Attendant Outreach Services in the greater Ottawa area"**, free, for "adults and seniors with irreversible physical challenges", plus a free 18+ **system-navigation** service (RITE). Correct domain is **vhaottawa.ca**; `vha.ca` is a different Toronto organisation.
+2. **O013 The Glebe Centre** — pass 1's "genuinely unresolved" was a *client* problem. Cloudflare blocks curl AND r.jina.ai (the challenge names `cZone: 'r.jina.ai'`), but clears in Chrome; the site had also been **relaunched**, so every old URL 404s. Both the registry leg and the first-party leg now agree.
+3. **O256 ACCESSCSS** — not a service org but the **single front door for Community Support Services across Ottawa and Eastern Ontario**, with published self-referral and caregiver-referral rules. Three separate agencies in this same lead pile point their own intake at it.
+
+## Repo check (run once, up front, for all 20 names, catchments checked not just names)
+`grep -i '<name>' data/local_resources.csv data/programs.csv` → **none of the 20 Ottawa bodies is carried.** Related carries that are NOT these: `loc_autism_ontario` (provincial, relevant to O213 — edit it, don't add a row); `prog_cnib_card` / `loc_vlro_halton_peel` / `prog_vlrc_hamilton` / `prog_cnib_dbcs_intervenor_hamilton` (CNIB family, all Hamilton/Halton-Peel or national — Ottawa is new); `loc_cilt` + `prog_direct_funding` (Direct Funding, provincial — OILRC is the Eastern Ontario leg); `loc_ils_simcoe` / `loc_pace_independent_living` / `loc_joyce_scott_homes` ("Independent Living" name matches, different catchments); `prog_mod_attendant_outreach_york` (the York analogue of VHA's Ottawa attendant outreach); `prog_access2` (the Access 2 card Tamir's children's programmes require). One false positive worth naming: **"CCRW" in `data/` is Caledon Centre for Recreation and Wellness, not the Canadian Council on Rehabilitation and Work.**
+
+## Spin-off leads this pass generated (not assigned to me, all first-party sourced)
+- **Eastern Ottawa Resource Centre (EORC)** — the actual east-end delivery body CRCOC routes disability home support to; 1515 Tenth Line Road satellite; 613 741-6025; four Champlain Healthline records (209066, 210132 caregivers, 210104 respite).
+- **Société franco-ontarienne de l'autisme (SFOA)** — French autism support, school support in Ottawa and Prescott-Russell, routed via OCCRC 613 830-4357 ext. 300.
+- **Association pour l'intégration sociale d'Ottawa (AISO)** — Tamir's own published French-language handoff, 613-744-2241 #211, reception@aiso.org.
+- **Shepherds of Good Hope** — the referral gate for Causeway's 6 Community Homes for Opportunity supportive-housing homes in Ottawa.
+- **Autism Ontario East Region** — Kimberley Lauzon, kimberley@autismontario.com, 1-800-472-7789 ext. 320 (+ French melanie@autismontario.com): the live replacement for the dead Ottawa CLC.
+
+---
 
 ---
 
@@ -279,3 +303,20 @@ The Cloudflare challenge that blocks `curl` and `r.jina.ai` **clears in a real C
 - **Registry leg (this is what settled it — a registry, not another domain probe):** **Wayback CDX** (`web.archive.org/cdx/search/cdx?url=daneo-raipheo.ca`) shows a continuous run of **200s**: 2024-10-07, 2024-11-04, 2025-01-18, 2025-02-08, 2025-06-21, 2025-07-31, 2025-08-27, 2025-10-08, and **2026-01-13**. The **2026-01-13 snapshot loaded fine (200, 27,077b)** and is the source of the quotes above. So: **the site was alive seven months ago and is 503 today — an outage or a lapsed host, NOT a dissolution.** No successor was found.
 - **Already carried?** `grep -i DANEO data/…` → **no hits.**
 - **Why STILL-UNSETTLED and not a verdict either way:** the disability hook is explicit (intellectual/developmental disability) and the catchment is Eastern Ontario, so it would pass tests 3 and 4 — but **test 2 (every URL live) fails today, test 5 (verifiable contact) has nothing to verify, and test 6 (current operation) cannot be met from a 503.** Grain of the finding: the whole origin, checked at three URL forms and two schemes, plus the full Wayback CDX history for the domain. **Even if it comes back, it is an advocacy network, not a service — routing knowledge at best, in the same class the register already puts FASD/ONE and IAO in.**
+
+---
+
+### O087 — Causeway Work Centre — FIRST-PARTY LEG NOW CLOSED (supersedes the healthline-only evidence above)
+The SPA **renders fully in a real Chrome session**, with a 3-second wait after navigation (an immediate `get_page_text` returns "No text content found"). This is the fourth distinct client tried and the first that worked: plain `curl` → 1.8KB shell; `wp-json` → the shell; `r.jina.ai` → Cloudflare challenge against the proxy; Chrome → 
+full text.
+- **First-party mission (quoted), `/About`:** **"Causeway empowers ALL people by helping those with mental illness and other challenges find meaningful work."** History: "What started as a small initiative to help people with **mental health challenges** find work has grown into a comprehensive organization serving thousands of individuals each year." Scale claims: "48+ Years of Service · **1,200+ People Helped Annually** · 3 Social Enterprises", "SINCE 1977", "For over 48 years."
+- **Reading:** the org's own site frames itself more broadly ("people facing barriers") than the healthline record does. **The precise, per-record eligibility line is still healthline's** — "Individuals 16 years and older living with mental illness, mental health challenges or other disabilities and those who are economically disadvantaged". Both are quoted so the difference is visible; they are consistent, not contradictory.
+- **What it runs (first-party, `/Programs`):**
+  - **Employment Resource Centre** — "Use of computers, telephone, fax, photocopier, mailing and supplies · Résumé and cover letter preparation · Assistance in developing interview skills · Assisted or independent job search · Access to employment resources, job postings, and employment leads." Hours **Monday–Friday 8:30am–12:00pm, 1:00pm–4:00pm**. Contact **Margarita Alfonso, Manager of Programs and Community Services, malfonso@causewayworkcentre.org**.
+  - **Wellness Program** — on-site fitness centre staffed by a personal trainer, **gym hours Monday–Friday 9:00am–3:30pm**.
+  - **Community Homes for Opportunity (CHO)** — **supportive housing.** "a recovery-oriented person-centered program providing supportive housing that is safe and affordable, established by the Ministry of Health and Long-Term Care (MOH). The CHO program in Ottawa runs **in partnership with Shepherds of Good Hope** who serves as the community agency responsible for **6 homes in the Ottawa area**." ⚠ Route caveat, quoted: **"participants of the CHO program are referred through Shepherds of Good Hope"** — not through Causeway.
+  - **Workshops** — employment-skills series; contact **Lule Carmichael, Program Manager, CHO, lcarmichael@causewayworkcentre.org**.
+  - **Causeway Connect** — a referral/outcome-tracking platform for partner organisations.
+- **THE APPLY ROUTE, first-party and exact:** **"Ready to begin your journey with Causeway? Reach out to our intake team by email… Send your email to intake@causewayworkcentre.org. Please include the following in your email: Your full name · Your date of birth · Your contact information (phone and/or email) · A brief description of your current situation and employment goals · Any relevant barriers or challenges you'd like support with."** Phone **(613) 725-3494**.
+- **First-party dated currency:** a live workshop listing — **"Managing Stress in the Workplace Workshop Registration. This free workshop will provide practical strategies for recognizing, managing, and reducing stress in the workplace. Format: In-Person. Capacity: Maximum 8 participants. Location: Causeway Work Centre - 22 O'Meara St, Ottawa, ON K1Y 4N6. Date: Wednesday, July 29th. Time: 10:00am. Spaces are limited and will be filled on a first-come, first-served basis."** (July 29 2026 was a Wednesday.) This closes the currency gap noted above.
+- **URLs (Chrome):** `/Programs` LOADED-OK · `/About` LOADED-OK. **Paths are capitalised** — `/programs` and `/about` are not the routes.

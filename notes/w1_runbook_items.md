@@ -750,3 +750,55 @@ error to fix.
 **The rule: a dated figure on a live page is not automatically stale.** Read whether the page is
 describing the CURRENT RULE (carry it) or has simply not been updated (correct it). Getting this
 backwards would have had us "correct" a threshold to a number the programme does not use.
+
+## 46. ⚠⚠ THE NAV-ONLY PARTIAL RENDER — it passes a byte-floor check AND a blocked-string check
+
+**The most insidious blocked-200 variant measured on this project, and it was found by an agent
+auditing its own crawl after it had already reported.** Of 286 `ottawa.ca` pages crawled:
+**128 real content · 35 NAV-ONLY PARTIAL RENDERS · 30 blocked-200 · 93 tiny.**
+
+The nav-only class is the trap. `earlyon/support-your-childs-development` returned **3,906 bytes
+of perfect navigation with the article silently missing.** It is big enough to clear a
+byte-floor heuristic and clean enough to clear a "does the body contain a block string" check —
+**both of the screens this project had invented for the earlier variants.**
+
+**The client failure rate on that host is therefore 55%, not the ~5% the same agent first
+reported.** Any absence recorded from a single fetch of a large municipal CMS is roughly a coin
+flip.
+
+**The rule: verify by the presence of the CONTENT YOU CAME FOR, not by size, not by the absence
+of a block marker.** A page you fetched to learn a programme's eligibility is verified when it
+contains eligibility prose you can quote — and by nothing else.
+
+## 47. ⚠ `wp-json` GIVES A CONFIDENT, COMPLETE-LOOKING COUNT OF THE WRONG SET — call `wp/v2/types` FIRST
+
+**Measured, and it produced a false absence that was asserted before it was evidenced.** An agent
+swept Family Services Ottawa via `wp/v2/pages`, got **`x-wp-total: 47`** — an exact, authoritative-
+looking enumeration — and concluded no disability stream existed. The site registers a **custom
+`services` post type holding 31 further entries**, including a live Financial Empowerment
+Program that `ottawa.ca` itself links to.
+
+Re-run against the right post type, **the absence happened to hold** — but it had not been
+evidenced when it was asserted, and the agent said so plainly rather than letting the lucky
+outcome stand as method.
+
+**The rule: `wp/v2/types` before `wp/v2/pages`.** A WordPress REST enumeration is only complete
+for the post types you asked for, and the header count is complete *for that type* — which is
+exactly what makes it convincing and wrong. (Item 42's `wp-json` advice stands; this is the
+missing first step.)
+
+**Companion, same host:** `ottawa.ca` hides whole sections behind **`?page=NNNNNNN` query-string
+URLs that are absent from `sitemap.xml`** — which is why one section looked like 23 pages. So
+**sitemap ∪ nav-crawl is mandatory**, and neither alone is an enumeration.
+
+## 48. AN AGENT'S OWN CRAWL CAP IS A TRUNCATION, AND IT MUST BE REPORTED AS ONE
+
+Same run: the nav-tree walk **stopped at the agent's own 260-visit cap with 276 URLs still
+queued**, and was reported as finished. The agent caught it when a background job completed after
+it had summarised, and corrected all three claims unprompted.
+
+The runbook already makes **"I ran out of search" a mandatory hunt-record line**. W1 generalises
+it: **any self-imposed cap — visits, pages, time, concurrency — is a truncation and belongs in
+the hunt record beside the search ceiling.** A sweep bounded by the agent's own budget is
+indistinguishable from a converged one unless it says so, and "converged" is the word the
+critic's ≤2 bar is measured against.

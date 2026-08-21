@@ -316,3 +316,49 @@ Pool O345 carries LaRessource as an *organisation* but **never enumerated its di
 - **`ottawa.ca` still routes families to the DEAD respiteservices.com.** The City's special-needs resources page links `respiteservices.com` under Respite — "Respite Services – offers respite services for children and adults with developmental disabilities and/or autism" — sixteen months after the service shut down. A live municipal page carrying a dead referral. Worth carrying as a caveat on any Ottawa respite answer.
 - **No result cap observed on `search.scsonline.ca`** across 44 nodes paginated to exhaustion (sizes 0,1,4,5,6,7,8,9,11,12,14,16,17,18,19,25,26,27,29,30,31,33,36,40,42,46,48,86,95,108,174). No round number repeated across unrelated queries. Stated as measured, not as proof no cap exists.
 - **Two taxonomy nodes are genuinely EMPTY** in the SCS index: `Legal and Advocacy|Guardianship and Power of Attorney` = **0 records** and `Legal and Advocacy|Public Guardian and Trustee` = **0 records**. Grain: this index, Ottawa, 100 km, both languages. **This is a real gap in Ottawa's own routing infrastructure** — the two nodes a family faces at the age-18 capacity transition are the two with nothing behind them. Not an absence of the service (the OPGT is provincial and already carried); an absence of any *local* referral, which is itself the finding.
+---
+
+## H. POST-WRITEUP CORRECTIONS (the nav crawl finished after sections A–G were written)
+
+**Read this section before trusting the method claims in A–G.** The background nav-tree crawl completed after I had already written up, and it invalidated three things I asserted. Recording them against myself.
+
+### H1. My Angle 3 nav-tree enumeration did NOT converge
+The crawler stopped because it hit **my own cap of 260 visits, with 276 URLs still queued** — not because the tree was exhausted. **The sitemap enumeration (1,906 URLs) IS complete; the nav-tree walk that supplements it is roughly half-done.** Anyone continuing should re-run `crawl.py` with a higher cap; it caches to disk and resumes.
+
+### H2. The client-failure rate on ottawa.ca is far worse than I reported — 55%, not 5%
+I originally wrote "6 of 126 blocked". Final measured state of 286 crawled pages:
+
+| Outcome | Count | Share |
+|---|---|---|
+| **Real article content** | **128** | **45%** |
+| Nav-only partial render (full nav, **no article body**) | 35 | 12% |
+| Incapsula "Pardon Our Interruption" blocked-200 | 30 | 10% |
+| Tiny / empty body (<900 b) | 93 | 33% |
+
+**The nav-only class is the dangerous one and I missed it initially.** `…/earlyon/support-your-childs-development` came back as 3,906 bytes of perfectly-formed navigation with the article silently absent — it passes a byte-size check, passes a blocked-string check, and reads like a thin page. It is exactly the brief's first measured blocked-200 variant ("a proxy 200 carrying only navigation chrome"). The browser returned the real body. **Screening a crawl for the interstitial string and a byte floor is NOT sufficient for this host; you must check for article prose.**
+
+### H3. ⚠ My `wp-json` enumerations were NOT enumerations — and one of my absences was wrong
+I wrote that `familyservicesottawa.org` was swept at "47 pages … no disability-keyed page found." **That was not a valid sweep.**
+- `wp/v2/pages` returns `x-wp-total: 47`, and the header confirms 47 is *all* of that post type — so the endpoint looked authoritative.
+- But `https://familyservicesottawa.org/services/financial-empowerment-program/` is **LIVE (200, 28,302 b)**, linked from ottawa.ca, and **is not among the 47**.
+- Cause: `wp/v2/types` shows the site registers a **custom post type `services`**. The entire service catalogue lives there. Re-enumerated: **`wp/v2/services` returns 31 services** — the real catalogue, invisible to the pages endpoint.
+- **Corrected finding for FSO:** 31 services enumerated (Counselling streams, Parenting programs, Around the Rainbow 2SLGBTQI+ streams, Supervised Access, Transitional Support, Anti-Violence, **Financial Empowerment Program**). **No disability-specific stream** — that absence now stands, but on the right post type.
+- **Bounded, not universal:** I re-checked the other two. `cscvanier.com` and `crcbv.ca` register no service-like custom post type (their services genuinely are `page`s), so the 31-page and 56-page sweeps in section E stand. Only the FSO claim was defective.
+- **Generalisable lesson for the brief:** "WordPress `wp-json` REST beats site search" is true, but `wp/v2/pages` **is not an enumeration of a site** — and `x-wp-total` will confirm a complete count *of the wrong set*. **Always call `wp/v2/types` first, then enumerate every content-bearing type.**
+
+### H4. ottawa.ca hides whole sections behind `?page=NNNNNNN` query-string URLs
+The nav links section landing pages as e.g. `…/financial-and-social-assistance?page=1014471` ("Help paying for health services"), `?page=1014473` ("Other supports and community resources"), `?page=1014105`, `?page=3036440`. **These query-string nodes are absent from `sitemap.xml` entirely** — which is exactly why the sitemap showed only 23 URLs under `family-and-social-services`. Sitemap ∪ nav-crawl is mandatory here; neither alone reaches the tree.
+
+### H5. Additional NEW City of Ottawa candidates surfaced by the completed crawl
+All grep-clean against `data/local_resources.csv` + `data/programs.csv`, none among the 396 pool names:
+- **Outreach and Mobile Services Team** — City of Ottawa, `…/financial-and-social-assistance/outreach-and-mobile-services-team`. Mobile delivery of social assistance. Disability hook to be read.
+- **Catherine Street Community Service Hub** — City of Ottawa, `…/financial-and-social-assistance/catherine-street-community-service-hub`.
+- **Employment and Social Service Centres** — City of Ottawa; the physical intake network behind OW/EHSS. A routing fact the pool lacks.
+- **Food programs** — City of Ottawa, `…/financial-and-social-assistance/food-programs` (pool has O367–O369 on food, but not the City's own page).
+- **Financial empowerment** — City of Ottawa page, `…/financial-and-social-assistance/financial-empowerment`. It names three external doors we do not carry:
+  - **EBO Financial Education Centre** (`centre-ebo.com/our-services/?lang=en` **LOADED-OK 200, 275,942 b**) — *Entraide Budgétaire Ottawa*, a **francophone-origin** financial-counselling body. **Angle 6 × Angle 3 convergence, found through the English tree.**
+  - **Family Services Ottawa — Financial Empowerment Program** (see H3).
+  - **Benefits wayfinder** (Prosper Canada) and **Making the most of your money** (`yourtrove.org/courses/`) — free benefits-screening tools. **Directly adjacent to this project's own job**; worth a look by the owner independent of Layer 1.
+- **Ottawa Child and Youth Initiative — "Growing Up Great"** — named on the City's EarlyON `support-your-childs-development` page (browser-read). Local coalition; not disability-specific.
+- **EarlyON structure (partially closes pool O304's residual gap):** the City's EarlyON section has four children — `find-earlyon-centre` (**the operator list**), `indigenous-led-earlyon-child-and-family-programs`, `support-your-childs-development`, `contact-us`. I confirmed the section shape but **did not enumerate the operator list itself** — `find-earlyon-centre` is still un-read. **O304 remains open; the path to close it is now known.**
+- **Ottawa Paramedic Service — Request for non-emergency transfer** — a real City intake form, but screening questions route every urgent/mental-health case to CACC at 613-739-1918. **Out of scope** as a family-facing disability service (facility-to-facility, staff-initiated); recorded so it is not re-found.

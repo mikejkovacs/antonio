@@ -2,7 +2,35 @@
 
 Sub-agent A of `13_pass2_index_snowball`. Model: **claude-opus-5** (named explicitly on spawn).
 Assigned: O075 O076 O085 O102 O107 O154 O162 O172 O174 O210 O247 O260 O283 O285 O299 O313 O322.
-Status: IN PROGRESS — re-saved as work proceeds. All quotes below are from bodies I actually read.
+Status: **COMPLETE** — all 17 assigned ids reached. All quotes below are from bodies I actually read.
+
+## Verdict summary
+
+| verdict | count | ids |
+|---|---|---|
+| CORROBORATED-WITH-CORRECTION | **17** | O075 O076 O085 O102 O107 O154 O162 O172 O174 O210 O247 O260 O283 O285 O299 O313 O322 |
+| CORROBORATED (nothing to correct) | 0 | — |
+| COULD-NOT-CORROBORATE | **0** | — |
+| REFUTED | **0** | — |
+
+Every one of the 17 now has a second witness **of a different kind** from the pass-1 finder's modality,
+and every one carried at least one correction or material addition. The closest to a clean corroboration
+is **O162** (ODSP Ottawa), where every field matched to the digit and the changes are additions plus one
+catchment divergence. The furthest from clean is **O102**, where the first witness I tried refuted the
+implied URL outright before an index record rescued the entity.
+
+**The three that most change what ships:**
+1. **O107** — the Horizons camp is **"for current clients" only**, stated independently by SCS's dated
+   camps list and by Horizons' own camp page. The register's row would send families to a closed door.
+2. **O102** — the register's organisation lives at `miracleleagueofottawa.**com**`; the `.ca` domain
+   lapsed around Oct 2023 and now serves an unrelated home-decor site behind a healthy-looking 200.
+3. **O172** — CHEO's Access Team **is Ottawa's SmartStart Hub** (its own H1 says so). The project
+   already carries SmartStart Hub rows for Peel and Hamilton (`grep -i smartstart data/` = 14 hits);
+   Ottawa's would be the only one not findable under that name.
+
+**Cross-cutting method warning:** several register rows claim "two-index corroboration". `211central.ca`,
+`211north.ca`, `211ontario.ca` and `cneo-nceo.ca` are **regional skins over one 211 dataset** — they
+share record ids and verbatim prose. See "Genuinely new things" §9.
 
 Method note: a second witness must be a DIFFERENT KIND from the pass-1 finder's modality.
 - Pass-1 index finds (02_211index) → I went to the **organisation's own live site**.
@@ -160,39 +188,67 @@ Method note: a second witness must be a DIFFERENT KIND from the pass-1 finder's 
 ---
 
 ### O102 — Miracle League of Ottawa
-- **Verdict:** ⚠ **COULD-NOT-CORROBORATE — and the currency evidence points the wrong way. Do not ship
-  on the register's "high confidence / multiple independent citations" as it stands.**
-- **Second witness:** attempted **the organisation's own live site** (pass 1 was index/citation-only and
-  the register row records `urls = not stated`). `https://www.miracleleagueofottawa.ca/` → HTTP 200,
-  24,088 bytes — **but the 200 is the blocked/hijacked variant the brief warns about: the final URL is
-  `https://thehomeshare.com/`**, an unrelated home-decor content farm. Quoted from the body actually
-  returned: *"Home - TheHomeShare"*, *"30 Stunning Vaulted Ceiling Designs Ideas for Your Modern
-  Home"*, *"21 Gorgeous Pink Couch Living Room Ideas You'll Love"*. Nothing about baseball, Ottawa or
-  disability. **The domain no longer belongs to the organisation.**
-- **What it adds or changes:** the register's row rests on citations, an address (3659 Navan Rd) and a
-  fee ($40/session, $60/both sessions) with `currency_evidence = multiple independent citations` — and
-  per the brief, *"a page that exists is not evidence that a program runs"* and citations are not
-  currency evidence at all. The registry check moves the other way:
-  **Wayback CDX** (`web.archive.org/cdx/search/cdx?url=miracleleagueofottawa.ca…`) dates the
-  disappearance. Last homepage capture returning **200**: `20230601222142 http://miracleleagueofottawa.ca/ 200`.
-  Every capture after that is a redirect: `20231023202657 https://www.miracleleagueofottawa.ca/ **301**`,
-  `20240822050154 … **301**`, `20241124210042 … **301**`, `20250410020505 … **301**`. Deep content pages
-  (`/board-of-directors/`, `/team-coaches/`, `/player-of-the-week/`, `/rules-and-regulations/`,
-  `/canteen/`, `/donate/`, `/fr/`) all last returned 200 in **March–June 2023**; the PDFs
-  (`Player-Registration-Form.pdf`, `MiracleLeagueDonationForm_1311.pdf`, `Sponsor-Book-Jan-2014.pdf`)
-  were **301** by July 2024. So: the organisation's web presence went dark between **June 2023 and
-  October 2023**, and the domain has since been re-registered by a third party.
-- **Currency evidence:** none in favour. The only dated artifacts I could reach point at a **mid-2023
-  shutdown of the org's own surface**.
-- **Notes for the verifier:** I am **not** asserting the league is defunct — the brief is explicit that
-  a domain probe does not settle liveness and that a lapsed domain often hides a live successor (the
-  "dissolved United Way had merged, same office" case). What I *am* asserting, with method named, is
-  that **the register's currency evidence for O102 does not exist**, and that the one first-party
-  surface it ever had died ~2023. Before this ships someone must find a live operator — the most
-  likely shapes are (a) a Rotary/Optimist club that owns the Navan diamond, (b) an East-Ottawa
-  minor-baseball association hosting the league, or (c) a City of Ottawa facility record for 3659
-  Navan Rd. **This one should be pulled from the single-modality SHIP pile into a targeted liveness
-  check.** A stale-but-live-looking row is exactly the failure mode the brief names.
+- **Verdict:** CORROBORATED-WITH-CORRECTION — **but only after the first witness I tried REFUTED it.
+  The register's implied URL is a lapsed domain now owned by someone else.**
+- **Second witness:** I went for **the organisation's own live site** first (pass 1 was
+  index/citation-only; the register row records `urls = not stated`).
+  1. `https://www.miracleleagueofottawa.ca/` → HTTP 200, 24,088 bytes — **a blocked/hijacked 200 of
+     exactly the kind the brief warns about**. Final URL after redirects: **`https://thehomeshare.com/`**.
+     Body actually read: *"Home - TheHomeShare"*, *"30 Stunning Vaulted Ceiling Designs Ideas for Your
+     Modern Home"*, *"21 Gorgeous Pink Couch Living Room Ideas You'll Love"*. Nothing about baseball,
+     Ottawa or disability. **The `.ca` domain no longer belongs to the organisation.**
+  2. Per the brief ("when a domain probe fails, the next step is a REGISTRY"), **Wayback CDX**:
+     `http://web.archive.org/cdx/search/cdx?url=miracleleagueofottawa.ca…`. Last homepage capture
+     returning **200**: `20230601222142 http://miracleleagueofottawa.ca/ 200`. Every capture after is a
+     redirect — `20231023202657 … 301`, `20240822050154 … 301`, `20241124210042 … 301`,
+     `20250410020505 … 301`. Deep pages (`/board-of-directors/`, `/team-coaches/`,
+     `/player-of-the-week/`, `/rules-and-regulations/`, `/canteen/`, `/donate/`, `/fr/`) all last
+     returned 200 in **March–June 2023**; the PDFs (`Player-Registration-Form.pdf`,
+     `MiracleLeagueDonationForm_1311.pdf`) were **301** by July 2024. The `.ca` presence died between
+     **June and October 2023**.
+  3. **The organisation is alive — it moved to a different TLD.** The live site is
+     **`miracleleagueofottawa.com`**, not `.ca`. (`https://www.miracleleagueofottawa.com/` → HTTP 200
+     but only **414 bytes** — a JS single-page shell that redirects to `#/programs`; a second blocked-200,
+     so I did not treat it as a read.)
+  4. **The witness that actually stands is an index record:** `https://211north.ca/record/92492119/`
+     → **HTTP 200, 9,189 bytes**, real body, carrying an explicit verification date.
+- **What it adds or changes:**
+  1. 🔴 **URL — the register has none, and the obvious guess is poisoned.** Anyone reconstructing this
+     row from the org's name will try `.ca` and land on a home-decor content farm. The row **must**
+     carry `miracleleagueofottawa.com`.
+  2. 🔴 **POSTAL CODE — the two sides disagree, both quoted.** Register: *"3659 Navan Rd, Ottawa **K4B
+     1H9**"*. 211 record: *"3659 Navan Rd / Ottawa, ON, **K1C 7G4**"*, with *"Cross-street: **Navan Rd
+     and Mer Bleu Rd**"*. Same street address, different postal code. Unresolved from two sources —
+     flag for the verifier; the cross-street is new either way.
+  3. **CONTACT — the register has no phone and no named person.** 211: *"Office **613-601-1414**"* and
+     *"Contact: **Rolly Desrochers, President and Co-Founder**"*.
+  4. **HOOK confirmed independently**, verbatim: *"Recreational baseball league for **individuals facing
+     serious physical and developmental disabilities** * offers **wheelchair softball and beep kick-ball
+     leagues** * consists of two eight week sessions"*, eligibility *"Individuals living with serious
+     physical and developmental disabilities"*, accessibility *"**Fully accessible**"*. The register's
+     origin-story quote (built so a grade-six student with cerebral palsy could play safely) is not
+     reproduced by the index but nothing contradicts it.
+  5. **AGES — register says "not stated"; still not numerically gated**, but the 211 record adds
+     *"Hours of Operation: **Games are played on Sat mornings during the summer months**"* and Service
+     Area *"Ottawa"*, and the org's own material describes *"children, youth and adults of all
+     abilities"* — i.e. **no upper age cut**, which matters because most of our recreation rows are
+     child-only.
+  6. **FEES — the index does NOT corroborate the register's numbers.** Register: *"$40/session or
+     $60/both-sessions (two 8-week sessions/summer)"*. 211: *"Service - **registration fee depending on
+     league, see website for details**"*. The two-session structure agrees; the dollar figures remain
+     single-sourced. There is also a **live Zeffy ticketing page** for "Miracle League of Ottawa MINOR
+     League baseball" at 3659 Navan Rd — an active payment surface, i.e. further evidence of operation,
+     though I did not load it.
+- **Currency evidence:** the 211 record carries *"**Last Verified On April 15, 2026**"* — a dated
+  third-party verification four months before this pass. That is real currency evidence, and it is
+  **what the register did not have**: its `currency_evidence` field reads *"multiple independent
+  citations"*, which per the brief is not currency evidence at all.
+- **Notes for the verifier:** ship — but **do not ship the row the register wrote**. It has no URL, the
+  wrong-looking postal code, no phone, and a currency field that is not currency. Add
+  `miracleleagueofottawa.com`, 613-601-1414, the Mer Bleu cross-street, "Saturday mornings, summer",
+  and resolve K4B 1H9 vs K1C 7G4. **Method note for anyone re-checking this one:** the `.ca` domain
+  returns a healthy-looking HTTP 200 and would pass a status-only link check — this is a live worked
+  example of the brief's "a 200 is verified by its body, never by its status".
 
 ---
 

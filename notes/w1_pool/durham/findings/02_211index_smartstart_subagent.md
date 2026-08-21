@@ -166,3 +166,21 @@ https://grandviewkids.ca/saturday-respite-services/ returns HTTP 200 and reads a
 ### Also enumerated, lower priority (Grandview's own programme set, all NEW, none carried)
 From the site's own navigation and sitemap — Grandview delivers, and none of these are separate 211 records:
 Audiology · Autism Program (OAP Core Clinical Services / Purchased Services) · **ASD Diagnostic Hub** · Entry to School · Foundational Family Services (8 workshop posts) · **Blind-Low Vision Program** · **Extensive Needs Service** · Family Engagement Program · Family/Youth Advisory Councils · **Infant Hearing Program** · Medical Services · **Complex Care Program** · Grandview Anesthesia Procedure (GAP) Clinic · **Hypertonia Clinic** · Nutrition/Dietitian · Orthopaedic Clinic · Occupational Therapy · Physiotherapy · **Preschool Outreach Program** · School-Based Rehabilitation · Social Work · Speech-Language Pathology · **AAC (Augmentative and Alternative Communication)** · Therapeutic Recreation · **Grandview School** (Ajax, 905-576-8403) · Free to Read · Ability Acceptance Program · Gather by Grandview Kids.
+
+---
+
+## EDIT to a carried row — `loc_kerrys_place` catchment omits Durham
+- **What we carry (our side, verbatim from `data/local_resources.csv`, row `loc_kerrys_place`, "Kerry's Place Autism Services"):**
+  `serves_municipalities=Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Mississauga|Brampton|Caledon|Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosoro…`
+  — **no Durham municipality appears**: not Ajax, Brock, Clarington, Oshawa, Pickering, Scugog, Uxbridge or Whitby.
+- **What the source says (their side, verbatim from the 211central.ca Durham portal, `searchTerms=Kerry`, Oshawa centroid, full mandatory parameter set):**
+  record name "**Kerry's Place Autism Services, Durham | Autism Residential and Support Services**", the record's own service-area line "**Serving Durham Region**".
+  Corroborated independently by Grandview Kids' Community Supports & Resources page, which lists Kerry's Place among Durham autism supports.
+- **The correction:** add the eight Durham lower-tier municipalities to `loc_kerrys_place.serves_municipalities`. Kerry's Place operates a **named Durham branch** with its own 211 record; our row currently makes it invisible to any Durham resident.
+- **Confidence:** high — both sides read directly, quoted above.
+- **Scope note:** the 11 `prog_kerrys_*` rows in `data/programs.csv` are all scoped `Mississauga|Brampton|Caledon`. I did **not** verify whether those specific *programs* run in Durham, only that the *agency* serves Durham. Do not widen the programme rows on this evidence — that needs its own check against Kerry's Place's own site.
+
+### Second, weaker signal (NOT a confirmed edit)
+`loc_autism_ontario` ("Autism Ontario") carries an **empty** `serves_municipalities`. The 211 index shows both
+"Autism Ontario — Serving Ontario" and a distinct "**Autism Ontario, Central East Region** — Serving Durham Region".
+Empty may be intentional (province-wide). Flagging for the orchestrator to decide; I am not asserting an error.

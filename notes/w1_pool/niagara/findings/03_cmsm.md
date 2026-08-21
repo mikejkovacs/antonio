@@ -226,3 +226,262 @@ recreation subsidy on. Verbatim, first-party, on `niagararegion.ca`:
 That is the dated first-party artifact. **Niagara Region operates no region-wide recreation fee
 subsidy; the Kids Benefit ended 2023-12-31.** Phase A's MEDIUM can be raised to HIGH. (It is also a
 neat instance of the brief's "what good looks like": the fact was on the wrong page's banner.)
+
+### ⭐ The OW health-benefit layer, including the FULL ADP top-up list — HIGH
+`https://www.niagararegion.ca/social-services/ontario-works.aspx` — LOADED-OK (200, 24,129 B).
+**All of the substance is inside JavaScript accordions** (`href="javascript:;"` toggles); it is in
+the raw HTML and a text extraction recovers it, but a rendered-text reader that does not expand the
+accordions sees almost nothing. This is the collapsed-accordion trap the brief names, on the
+Region's single most important social-assistance page.
+
+**The OW health benefits, verbatim from the "Health" accordion:**
+- "Prescription drug coverage… To fill a prescription, take your current month's **drug card**"
+- "**Dental coverage for adults** — Basic dental coverage **for relief of pain and suffering only**"
+- "Dental coverage for children — 0-17… free dental care through the **Healthy Smiles Ontario**"
+- "**Vision care** — Prescription eyeglasses and eyeglass repairs · Eye exams for participants not
+  covered by the Ontario Health Insurance Program (**includes those between the ages of 20 and 64**)"
+- "**Diabetic or surgical supplies and dressings** — Prescribed supplies that are not covered under
+  other coverage"
+- "**Medical travel** — To appointments including **medical, rehabilitation or counselling**"
+- **"Assistive devices — The balance of the cost of the device not covered by the Assistive Devices
+  Program of the Ministry of Health and Long-Term Care including: Mobility devices · Visual aids ·
+  Hearing aids · Orthotics / prosthetics · Speech devices · Medical supplies · Respiratory devices ·
+  The cost of an assessment for an assistive device"**
+
+**⭐ That last bullet is the ADP co-payment top-up, in full, and it resolves the ADP-FIRST rule.**
+Put the two pages side by side:
+- the Discretionary Health Benefits page says "The Assistive Devices Program must be used first for
+  all eligible items. **If you're receiving Ontario Works**, you may qualify to receive the
+  remaining balance";
+- the Ontario Works page lists the ADP balance — for seven device classes **plus the cost of the
+  ADP assessment itself** — as a standing OW benefit.
+Read together, **the ADP 25% co-payment top-up in Niagara is an ONTARIO WORKS benefit**, delivered
+through the casemanager, not a discretionary application. The most likely reason ODSP is not named
+is that ODSP recipients receive the equivalent through their own provincial ODSP benefits — but
+**neither Niagara page says that**, and I did not find a Niagara page that does. **Still flagged**:
+the question to ask 905-641-9960 ext. 6072 is "does an ODSP recipient get their ADP co-payment paid
+by Niagara Region, or only by ODSP?" Do not answer it from these pages.
+
+**⭐ Extended Health Benefits (EHB) — the benefit that survives leaving Ontario Works.** Verbatim:
+> "If you have high health costs and no longer qualify for financial help from Ontario Works,
+> Extended Health Benefits may be available to help to cover the cost of items such as:
+> Prescription drugs · Dental care for dependent children · Vision care for dependent children ·
+> **Hearing aids** · **Batteries and necessary repairs for mobility devices** · Diabetic supplies ·
+> Surgical supplies and dressings · **Transportation for medical appointments should they cost
+> exceed more than $15 per month**"
+"Batteries and necessary repairs for mobility devices" and a **$15/month medical-transport
+threshold** are exactly the operational facts a caregiver never gets from a landing page.
+There is also an **Extended Employment Health Benefit** for someone who left OW *for a job* and
+whose employer has no health plan.
+
+**Currency:** the page carries a live "Learn how to receive payment during a Canada Post strike"
+notice on its parent and the current Healthy Smiles routing.
+**Confidence: HIGH** on the published lists; **MEDIUM** on amounts (no dollar figures published for
+medical travel or the ADP balance). **Already carried?** No Niagara row.
+
+### ⚠ A DEAD LINK ON THE REGION'S OWN SOCIAL-ASSISTANCE FRONT PAGE
+`/social-services/default.aspx` presents a top task, verbatim: *"**Emergency Assistance** —
+Financial help in a crisis or emergency for those not receiving social assistance"*, linking
+`/social-services/emergency-assistance.aspx`.
+**That URL returns the 404 body** (200 status, 9,913 B, `<title>Page not Found - 404 Error</title>`).
+So the Region advertises Emergency Assistance — the provincial benefit for someone in crisis who is
+NOT on OW/ODSP, which is precisely a family whose caregiver has just collapsed — and its own link
+is broken. **A family cannot reach it from the Region's site.** The working route is the provincial
+one (`ontario.ca/page/social-assistance`, also linked from that page) or 905-984-6900.
+Recorded as a defect for the verifier, not as an absence: Emergency Assistance exists provincially
+and Niagara Region is its delivery agent.
+
+---
+
+# SILO 2 — Housing
+
+Section root `https://www.niagararegion.ca/housing-homelessness/default.aspx` — LOADED-OK
+(200, 15,895 B). Six children, all LOADED-OK and read:
+`affordable-housing/default.aspx` (Community Housing) · `housing-programs/default.aspx` (Shelters,
+Outreach) · `housing/providers/default.aspx` · `housing/tenants/default.aspx` (Niagara Regional
+Housing) · `housing/homeowners/default.aspx` · `planning-research/default.aspx`.
+
+**Housing Services' own contact block, taken from the APPLICATION FORM PDFs, not the web pages:**
+> "Niagara Region Housing Services, **1815 Sir Isaac Brock Way P.O. Box 344, Thorold, ON L2V 4T7** ·
+> 905-980-6000 · **Toll free: 1-877-263-7215** · Fax: **905-935-0476** · Email:
+> **housing@niagararegion.ca**"
+⚠ **Note the toll-free: Housing Services publishes 1-877-263-7215, while the Region's site footer
+publishes 1-800-263-7215 region-wide.** Both are first-party. Two different toll-free numbers, one
+digit-group apart, is exactly the kind of thing that gets transcribed wrong; carry both, labelled.
+
+### ⭐ Niagara Renovates Program for MULTI-UNIT LANDLORDS — HIGH, and the unusual shape
+- **What it is:** a forgivable loan to the **owner of a rental building** to make **accessibility
+  modifications for the disabled TENANT living in it**, plus major repairs.
+- **Who runs it:** Niagara Region Housing Services (regional / CMSM). Rental properties in Niagara.
+- **Which municipalities:** all twelve ("rental properties in Niagara").
+- **⭐ The disability hook, verbatim — and read whose disability it is:**
+  > "To be eligible, buildings must: Contain two or more self-contained residential units · Need
+  > repairs to bring them up to a minimum level of health and safety · **Need permanent
+  > modifications to increase accessibility for the occupant's disability** · Have rents at or below
+  > the approved average market rents for the full 15 year forgivable period…"
+  **"the occupant's disability"** — the occupant is the TENANT. The money follows the tenant's
+  disability but is paid to, and applied for by, the landlord.
+- **What the accessibility money buys, verbatim:** "Eligible housing modifications for persons with
+  disabilities: **Ramps · Handrails and chair / bath lifts · Height adjustment to counter tops ·
+  Cues for doorbells / fire alarms**"
+- **Cost / value:** forgivable loan written off over **15 years**. Per-unit max **$10,000**;
+  per-building max **$25,000** (2–6 units) / **$40,000** (7–15) / **$55,000** (16–25) / **$70,000**
+  (26–35) / **$90,000** (36+). "The maximum loan amount includes a **grant portion for accessibility
+  repairs up to $5,000 per application**, if needed. **This does not need to be repaid.**"
+- **⭐ WHY THIS MATTERS AND WHY IT IS EASY TO GET WRONG:** a disabled tenant cannot apply to the
+  homeowner programme — they do not own the home. Antonio's honest answer to "I rent and I need a
+  ramp / a bath lift / a doorbell light" in Niagara is **"you cannot apply, but your landlord can,
+  and up to $5,000 of it is a grant he never repays"**. That is a completely different, and
+  actionable, answer from "there is nothing for renters." **One application per landlord per
+  building, ever** — so the ask has to be made once and made right.
+- **⚠⚠ CURRENCY — THE MOST IMPORTANT LINE ON THE PAGE, verbatim:**
+  > "**This program is closed for 2026. Applications will reopen in 2027.**"
+  Both streams carry it. **Nothing we publish may tell a Niagara family to apply now.** The correct
+  answer today is "it exists, it is closed for 2026, it reopens in 2027, here is who to ask."
+- **How to apply (landlord):** three steps — application + documents (incl. "**Confirmation that the
+  building is more than five years old**", two years of building financial statements, current-rent
+  confirmation); conditional approval requires "**a minimum of three quotes** from qualified
+  contractors" with WSIB and insurance; final approval registers a second mortgage on title; work
+  must start **within 45 days**; "**Work that started before written approval by Housing Services is
+  not eligible.**"
+- **URLs:** parent `/housing-homelessness/housing/homeowners/default.aspx` LOADED-OK · child
+  `/government/incentive-programs/affordable-housing/multi-unit-landlord-renovations.aspx`
+  LOADED-OK (200, 19,623 B). ⚠ Note the child sits under `/government/incentive-programs/`, not
+  under `/housing-homelessness/` — a housing benefit filed under economic-development incentives.
+  A sweep that walked only the housing tree would miss both Renovates streams.
+- **Contact:** **905-980-6000 ext. 3954**, and the site's mail form
+  (`/mailto.aspx?email=homeowners&…`), i.e. the published mailbox is **homeowners@niagararegion.ca**
+  for BOTH the homeowner and the landlord stream — same address, same extension.
+- **Confidence: HIGH.** **Already carried?** `grep -i 'Niagara Renovates' data/*.csv` → **0 hits.**
+
+### Niagara Renovates Program for Homeowners (repairs and accessibility) — HIGH
+- **What it is:** the owner-occupier stream — a forgivable loan for health-and-safety repairs and
+  "**Permanent modifications to increase accessibility for the occupant**".
+- **Eligibility, verbatim:** household income at or below **$56,000** (1 bedroom) / **$65,500** (2) /
+  **$71,000** (3) / **$83,500** (4+); "**Not have assets over $40,000**"; no liens or charges except
+  a first mortgage; and a home valued **below the average MLS resale price** — and the Region
+  publishes that threshold **per municipality**, which is the only per-municipality number I found
+  anywhere in the CMSM silos:
+  | municipality | MLS threshold | | municipality | MLS threshold |
+  |---|---|---|---|---|
+  | Fort Erie | $569,358 | | Port Colborne | $597,898 |
+  | Grimsby | $856,692 | | St. Catharines | $639,258 |
+  | Lincoln | $766,788 | | Thorold | $689,935 |
+  | Niagara-on-the-Lake | $1,239,504 | | Wainfleet | $597,898 |
+  | Niagara Falls | $679,086 | | Welland | $568,461 |
+  | Pelham | $922,185 | | West Lincoln | $826,500 |
+  **All twelve municipalities are named** — worth noting against the property-tax form, which names
+  only eleven and drops Thorold. Thorold IS here, at $689,935.
+- **Cost / value:** forgivable loan written off over **10 years**, registered on title in second
+  position. "The maximum loan amount includes a portion for accessibility repairs, if required, of
+  **up to $5,000 that does not need to be repaid**." ⚠ **The overall maximum loan amount is NOT
+  published on the page** — only the $5,000 accessibility carve-out. Ask for it.
+- **Exclusions, verbatim:** "Landscaping · Routine maintenance · Cosmetic renovations and repairs ·
+  **Repairs on any detached dwellings**" — that last one reads oddly against a homeowner programme
+  and should be checked before we answer on it; it may be a typo for *detached structures*
+  (garages/sheds). **Flagged, not smoothed.** Also barred if previously funded by the Homeownership
+  Program, CMHC (until the 10-year forgivable period ends), or Niagara Renovates itself.
+- **Default:** repayable if the home is sold, the owner stops living there, funds are misused, or
+  eligibility was misrepresented. Work must start **within 30 days** of final approval, and
+  "**Work that started before written approval by Housing Services is not eligible.**"
+- **⚠ CURRENCY:** "**This program is closed for 2026. Applications will reopen in 2027.**"
+- **URL:** `/government/incentive-programs/affordable-housing/renovations.aspx` LOADED-OK (200,
+  18,030 B). **Contact:** 905-980-6000 ext. 3954. **Confidence: HIGH. Already carried?** No.
+
+### Community Housing (RGI) wait list + the two disability-specific request forms — HIGH
+- **What it is:** the single access point for rent-geared-to-income, public, non-profit and
+  co-operative housing across Niagara, run by **Niagara Region Housing Services**.
+- **Apply:** the **Housing Services Applicant Portal**, `https://niagara.arcori-istcl.com/waitlist`
+  — LOADED-OK (200, 13,769 B; note the Region links it through a `urldefense.com` wrapper, so the
+  bare host above is the one to publish). "Reviews may take up to **eight weeks**." "**You cannot
+  see your place on the wait list.**"
+- **Eligibility, verbatim** — and note the third bullet, which is a disability gate in plain words:
+  > "Declare all household income · Not owe rent or other fees to a former community housing
+  > provider · **Be able to live independently, with or without support services** · Have one member
+  > of the household that is **16 years of age or older**"
+  "Be able to live independently, **with or without support services**" is permissive, not
+  restrictive — support services do not disqualify. Worth quoting to a family who assumes otherwise.
+- **⭐ The four request forms — two of them are disability instruments, and both are PDFs the web
+  page only names.** All four LOADED-OK as real `application/pdf` (163–255 KB):
+  - **Request for urgent status** (`pdf/urgent-status-form.pdf`, 163 KB, **dated "October 2023"** in
+    the PDF header — currency evidence). Web page: *"For a person with physical limitations and
+    significantly compromised health because they need to climb stairs in their current residence."*
+    **The PDF says more than the page:** "If someone in the household has physical limitations and
+    **their building doesn't have an elevator**, they may qualify for urgent status because climbing
+    stairs significantly affects their health. To decide on the urgent status request, **a letter of
+    support from a doctor, medical professional or support agency is required.** The letter must
+    explain the applicant's circumstances." The no-elevator condition and the "**or support
+    agency**" alternative to a doctor's letter are **only in the PDF**.
+  - **Request for an accessible unit** (`pdf/accessible-unit-form.pdf`, 181 KB, **dated "July 2024"**).
+    Again the PDF carries the substance, verbatim: "Several units have been modified with features
+    for people with physical disabilities to use. Accessible units have varying degrees of
+    modifications and vary by housing provider. Some may have **roll-in showers, lowered counters,
+    roll-under sinks, lowered light switches, front stove controls, lowered cabinets, barrier-free
+    bathroom**, etc." · **"The use of a scooter or walker does not necessarily qualify a person for
+    an accessible unit."** · It is a **physician's form** ("Important Note To Physicians… Physician's
+    signature… Physician stamp/label"), with tick-boxes for automatic door opener, barrier-free
+    access, lowered counters, knee space under sinks, lowered light switches / raised outlets,
+    barrier-free roll-in shower, lowered sink/counter.
+    **The scooter/walker sentence appears nowhere on the website.** It is the single most likely
+    cause of a wrong expectation, and it is on page 1 of a PDF — the exact pattern the task warned
+    about.
+  - Request for special priority status (abuse / human trafficking) and Request for an additional
+    bedroom — both LOADED-OK; SPP is a province-wide RGI category, not Niagara-specific.
+  - "If you need any of the following forms, **call 905-980-6000**."
+- **Homeless status referral:** "ask for a homeless status referral from the organization you're
+  working with", including Indigenous organizations.
+- **URLs:** `/housing-homelessness/affordable-housing/default.aspx` LOADED-OK ·
+  `/…/application.aspx` LOADED-OK (200, 22,476 B) · `/…/applicant-information.aspx` LOADED-OK ·
+  `/housing-homelessness/nrh/find-a-unit/` (unit finder, per-building pages e.g.
+  `…/unit.aspx?id=3505`).
+- **Contact:** 905-980-6000 · 1-877-263-7215 (Housing Services) · housing@niagararegion.ca ·
+  1815 Sir Isaac Brock Way, PO Box 344, Thorold L2V 4T7.
+- **Confidence: HIGH. Already carried?** `grep -i 'Niagara Regional Housing'` → **0 hits.**
+
+### Canada-Ontario Housing Benefit — LOCAL ADMINISTRATION, and the counter-intuitive rule — HIGH
+- **⭐ The operational fact, verbatim:** "**There is no direct application process for the
+  Canada-Ontario Housing Benefit in Niagara. Eligible households will be contacted by Niagara Region
+  Housing Services or a partnering agency.**"
+  So the route to COHB in Niagara is: **get on the RGI wait list first.** A family told to "apply for
+  COHB" will find no application and conclude it does not exist.
+- **⭐ The disability hook, verbatim** — the Region publishes its priority order:
+  > "Priority is given to: Survivors of domestic violence or human trafficking · Homeless or at risk
+  > of homelessness · Indigenous persons · Seniors · **People with disabilities** · Young adults"
+- **Eligibility, verbatim:** "Be on or be eligible to be on the wait list for rent-geared-to-income
+  housing managed by Niagara Region Housing Services" · not already receiving RGI or another housing
+  benefit · "**Consent to be removed from the Niagara Region Housing Services wait list if approved**"
+  — a real trade-off a caregiver must be told about before they accept.
+- **Value:** "the difference between 30 per cent of a household's income and the average market rent
+  in the area. **For those on social assistance, it helps cover the difference between the shelter
+  allowance and the cost of rent and utilities, up to the average market rent.**" Portable anywhere
+  in Ontario. Paid by the **Ministry of Finance** to the household or the landlord.
+- **Renewal:** annual review; "**All household members over 17 must file a federal income tax return
+  for the most recent year to remain eligible.**"
+- **Contact:** information centre **1-888-544-5101** or **1-800-263-7776**; after approval,
+  **ServiceOntario** is the ongoing contact.
+- **URL:** `/housing-homelessness/affordable-housing/cohb.aspx` LOADED-OK (200, 12,124 B).
+- **Already carried?** `grep -i 'Canada-Ontario Housing Benefit'` → 5 hits in `programs.csv`, 1 in
+  `local_resources.csv` — the **provincial** programme is carried. **What is NEW is the Niagara
+  local-administration rule and the Niagara priority list.** This is a *deepening* of a carried row,
+  not a duplicate — flagged as such per the brief's de-duplication requirement.
+
+### Housing Allowance Program (Niagara Region) — HIGH
+- **What it is:** a monthly rent top-up paid **while you wait** for an RGI unit. Same
+  no-direct-application rule as COHB: "Applicants cannot apply directly… Those on the wait list will
+  be contacted by Housing Services."
+- **Value, verbatim:** "**Families: Up to $350 per month** · **Adults without dependents: Up to $300
+  per month**" and, honestly stated by the Region itself, "**The subsidy does not cover the full
+  difference between 30 per cent of the tenant's income and the full market rent.**"
+- **Two forms:** **In-Situ** (paid to the landlord, tied to the current unit) and **Portable** (paid
+  to the tenant, moves with them — the tenant must notify Housing Services before moving). Portable
+  recipients get a **T5007 Statement of Benefits** each year.
+- **Unit rules, verbatim:** self-contained with sole-use kitchen and bathroom; not shared
+  accommodation; "**Have no one living in the unit related to the owner / landlord**"; a lease
+  compliant with the Residential Tenancies Act, 2006; "**Hotel / motel rooms may not be eligible**";
+  located in Niagara. Units inside existing community housing providers may not be eligible —
+  "call the **housing access unit coordinator at 905-980-6000 or 1-800-263-7215 ext. 3931**."
+- **Ends when:** an RGI unit is offered, or the agreement expires; then market rent or notice.
+- **No disability gate** — it is income-based with no exclusion of ODSP, so an ODSP recipient can
+  use it. In scope on the brief's rule.
+- **URL:** `/housing-homelessness/affordable-housing/housing-allowance-program.aspx` LOADED-OK
+  (200, 18,739 B). **Confidence: HIGH. Already carried?** No.
