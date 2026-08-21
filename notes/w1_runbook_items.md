@@ -2038,3 +2038,29 @@ caught only because the victim noticed and reported it.
 scratch directory in its prompt (`.../scratchpad/<area>_<modality>/`) rather than telling it to
 invent one. An instruction that four capable agents broke is a design problem, not a compliance
 problem.
+
+## 119. ⚠ A CONSOLIDATION STEP NEEDS THE SAME INTERRUPTION DISCIPLINE AS A SWEEP — measured three times
+
+**The Ottawa register rebuild has now died THREE times**: once to a usage limit, once to a 529,
+and once (the first attempt) by finishing with the job silently incomplete. **After all three the
+file is unchanged at 409 rows with no summary.**
+
+Compare the finder sweeps hit by the *same* two outages: **~380 KB of research survived**, because
+the early-write rule is drilled into every finder brief — write output files EARLY, re-save as
+you go, and it propagates to every level of the tree.
+
+**The consolidation step had no equivalent rule, and so it lost everything, three times.** A
+finder writes findings continuously because each one is independently useful; a consolidator
+naturally holds the whole table in memory and writes once at the end, which is precisely the
+shape that loses all of it.
+
+**The rule: a CONSOLIDATION is an incremental, committed operation.** Append and commit in small
+batches — the six named misses first, then the rest, then the summary — because **a
+half-finished append that is committed is worth more than a complete one that is not.** The third
+attempt is briefed that way, and told not to spawn sub-agents, since a flat run has fewer places
+to die.
+
+⚠ **And the deeper reason this kept happening: the SUMMARY was treated as the last step.** The
+summary is where the convergence curve lives, and **stating the curve is what would have exposed
+the 13-rows-against-140-names gap to the agent itself.** A verification artefact scheduled last
+is a verification artefact that never runs. **Write the count first, then reconcile to it.**
