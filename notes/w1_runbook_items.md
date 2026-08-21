@@ -331,12 +331,28 @@ Companion fact from the same area, worth keeping distinct: **provincial offices 
 STATUTE; the City of Ottawa owes it by its OWN BY-LAW (2001-170).** Different instruments,
 different remedies, and conflating them misstates what a family can insist on.
 
-## 23. Concurrent agents racing on ONE repo: named paths are necessary and not sufficient
+## 23. Concurrent agents racing on ONE repo — and ⚠ A DIRECTORY PATH IS THE SAME HAZARD AS `-A`
 
 Every W1 finder was briefed to commit named paths and none used `git add -A` — the W0 defect
 did not recur. But an agent still reported its commit landing under a **different message than
 the one it wrote**, because sibling commits interleaved. It verified content integrity with
 `git show HEAD:<path>` and moved on, which is the right instinct.
+
+### ⚠ AND THE ORCHESTRATOR DID IT, which is the part worth recording
+
+A finder flagged that a commit had swept a sub-agent's in-flight file into an unrelated change,
+and attributed it to `git add -A` by another agent. **Checked: it was `028e025`, and it was
+MINE.** Not `git add -A` — `git add -- notes/w1_pool/`, a DIRECTORY path, which caught thirteen
+files across four areas that other agents were mid-write on.
+
+Content landed intact and `validate_data.py` plus an artifacts-in-sync regenerate both came back
+clean, so nothing was lost. But the rule as written says "commit NAMED PATHS, never `git add
+-A`", and **a directory path is functionally identical to `-A` scoped to that directory** — every
+agent in this wave writes under `notes/w1_pool/`. The rule needs the sharper wording: **name
+FILES, not directories, in any tree where another process is writing.**
+
+Recorded because the person who wrote the rule into the shared brief broke it four hours later,
+which is the more useful data point than a finder breaking it.
 
 **The rule: in a tree several agents commit to, verify the CONTENT after committing
 (`git show HEAD:<path>`), not the commit message.** The message is the racy part; the content
