@@ -258,9 +258,3 @@ Several candidates across all six axes rest on WebSearch-summary corroboration (
 third-party listings) rather than a directly-loaded and quoted first-party page — each such
 case is individually flagged at its own confidence level in the findings file, not silently
 upgraded to "high."
-
-## Sub-agents spawned
-None yet.
-
-## Tool-call tally
-(running total, updated at close)
