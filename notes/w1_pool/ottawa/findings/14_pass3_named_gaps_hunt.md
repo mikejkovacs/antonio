@@ -439,3 +439,15 @@ register hits; the tax deferral at 4) — which is the honest reading: **the sit
 large, but the other modalities have largely compensated for it.** The one thing it hid that
 nothing else caught is the **Tenant Support Registry** (findings §A2), and that came from
 `living-ottawa`, not from `family-and-social-services`.
+
+---
+
+# A tooling gotcha measured on myself, worth passing on
+
+I used `until ! pgrep -f 'crawl3.py'; do sleep 30; done` to wait for the crawler. **The waiter's own
+command line contains the string `crawl3.py`, so `pgrep -f` matched the waiter itself.** The
+condition could never become true: the crawler had already exited and printed `---STOP`, while five
+stacked waiters all reported "still running" for the better part of an hour. **A self-matching
+`pgrep -f` guard fails in the same shape as everything else in this brief — it produces a
+confident, well-formed, wrong answer, and looks exactly like the healthy case.** Check the *log*
+for a terminal marker, or `pgrep -f 'python3 crawl3'`, not a substring that your own wrapper carries.
