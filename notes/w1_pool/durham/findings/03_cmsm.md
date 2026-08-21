@@ -820,3 +820,66 @@ engagement opportunities… shared publicly when available.**" **No benefit, no 
 eligibility.** Recorded as a **forward signal** only — a family cannot apply for anything today,
 and this is precisely the kind of announcement that later reads like a live programme. Re-check
 at the next freshness pass.
+
+### ⭐⭐ DASH's THREE disability-specific provisions — the highest-value housing find in this modality
+All from `https://www.durham.ca/living-here/housing-and-homelessness/housing-supports/durham-access-to-social-housing-dash/`
+(LOADED-OK, 200, 145,899 b), **all three inside collapsed accordions** — invisible to a rendered
+read of the page.
+
+**(a) Modified Housing Request.** "If you or someone in your household needs a unit with
+accessibility features **due to a disability or medical condition**, you can apply through
+DASH." Submit the **Medical Request for Modified Unit Application Form**
+(`/media/i5mhzntx/modified-unit-application-form.pdf`) completed by a **regulated health care
+provider**, with the DASH Waitlist Application. Examples: "Widened doorways · Roll-in showers ·
+Lowered counters · **Automatic doors**".
+⚠ **A gate the front page does not state:** "**Applicants must be able to live independently,
+with or without support.**" And: "Submitting this form **does not guarantee a unit**, but it
+helps the Region of Durham assess and **prioritize** your request."
+
+**(b) ⭐ Medical Request for an ADDITIONAL BEDROOM — a provision almost no family knows exists.**
+Region's words: "If you or someone in your household needs an **extra bedroom due to a medical
+condition or disability**, you can apply through DASH." Form:
+`/media/iggbgwkg/medical-request-for-additional-bedroom-application-form.pdf`, completed by a
+regulated health care provider. Eligible examples, quoted:
+  - "**A spouse needing a separate room due to a chronic condition or disability**"
+  - "**A room required to store large medical equipment**"
+And the exclusions, quoted — these are the ones that will bite:
+  - "Conditions like **snoring or sleep apnea alone don't qualify** unless part of a broader
+    medical issue"
+  - "**Live-in caregiver requests must include a contract confirming the need for a separate
+    room; caregivers with other housing are not eligible**"
+  - "The form must clearly explain **why** the extra bedroom is needed to support your
+    household's health and well-being."
+**Why it matters:** RGI unit size is set by occupancy standards, and an extra bedroom is the
+difference between a workable and an unworkable tenancy for a family with medical equipment or
+a live-in caregiver. **`grep -i "additional bedroom" data/` → 0 hits. NEW, and it is a
+coverage-grid cell we do not currently have for ANY area.**
+
+**(c) Special Priority (SPP) — the legislated fast-track, and its exact terms.** "You may be
+eligible for Special Priority on the DASH wait list if: You are or have been a **victim of human
+trafficking** · You are **living with someone who is abusing** you or your children · You
+**recently stopped living** with someone who was abusing you or your children · Your
+**immigration sponsor** is abusing you or your children." Conditions: "**You must be willing to
+live apart from this person forever**" and "You must give us **proof of the abuse from someone
+that is working with you professionally**. We also need proof that you live with or used to
+live with the person who is abusing you." Application package:
+`/media/pcum13wz/spp-application-package.pdf`.
+⚠ **Read against Report #2025-COW-14's finding** that "most applicants housed from the DASH wait
+list are either **seniors or provincially legislated Special Priority applicants**" — SPP is not
+a nicety, it is one of the two routes that actually reaches housing in Durham. A disabled adult
+who is neither a senior nor an SPP applicant is in the ten-years-or-longer cohort.
+
+**Also on the page:** an **Overhoused** rule (RGI tenants in too-large units "must transfer to a
+smaller unit, and will be offered a transfer **before** other applicants on the DASH wait list")
+and an **appeal right** — "If you disagree with a decision about your placement on the DASH wait
+list, you can appeal to the **Regional Review Panel**"
+(`/living-here/housing-and-homelessness/housing-supports/regional-review-panel/`).
+**Currency evidence:** a banner announcing "**Coming soon:** A new way to apply and manage your
+DASH waitlist application online" — the current login is
+`https://apps.durham.ca/applications/social/housingwaitlist/Login.aspx`.
+
+⚠ **One thing I checked rather than asserted.** The site serves the DASH Waitlist Application
+PDF under **two different media GUIDs** — `/media/l3glfg1g/…` and `/media/w2lpf2ld/…`. That
+looks like a stale-duplicate risk, so I pulled both: **HTTP 200, 342,032 bytes each, identical
+MD5 `0235b18b30974a92e500b73dbecf0cb6`.** Same file, duplicated upload. **Not a defect** —
+recorded so nobody else spends the calls.
