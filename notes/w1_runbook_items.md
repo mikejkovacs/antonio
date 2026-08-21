@@ -1052,3 +1052,61 @@ how its output is read: **an index's own catchment field can be wrong in the nar
 which means a record's ABSENCE from a municipality's result set is not evidence, and a sweep that
 searches per-community (correctly) will miss exactly the region-wide services that matter most.
 **Search per community AND region-wide, and diff the two.**
+
+## 63. ⭐ THE PUBLIC-ACCOUNTS REGISTER IS CURRENCY EVIDENCE FOR A WHOLE PROVIDER SET
+
+Item 49 found the register. Niagara found what it is actually *for*: the FY2024-25 schedule
+(15,571 rows, `Payment Detail` = programme name) is **dated first-party proof that a body was
+operating in the funded year** — for every provider at once, in one fetch.
+
+That matters because **currency is the six-test bar's weakest leg** and the usual remedy is a
+per-org hunt for a dated artefact. Niagara got it wholesale: Brain Injury Community Re-Entry
+$7.28M under `Acquired Brain Injury`; five Community Living bodies at $9.3M–$24.7M; CMHA Niagara
+$8.2M — **none carried**. Plus the Region's own lines, invisible on any Region page: **$102.8M
+Long-Term Care · $980,991 Assisted Living in Supportive Housing · $6.78M Community Support
+Services.**
+
+⚠ **And the Ottawa cross-register measurement reproduced independently**: a body sits in the DSO
+funded-services register with **no public-accounts line**, while another sits in both. Neither
+register alone enumerates the provider set — **use them together, and treat either alone as a
+seed set.**
+
+## 64. ⚠ AN ELIGIBILITY CLAUSE THAT IS GENEROUS AND A REPAYMENT CLAUSE THAT IS A TRAP
+
+**Niagara's tax-deferral by-law, read in full rather than from the Region's summary page — which
+understates it twice.** The ODSP branch has **NO AGE FLOOR** (squarely in the 0–65 band), and it
+covers a person **"in receipt of, *or has made application for*"** ODSP. **A pending application
+qualifies.**
+
+Paired with repayment trigger 3(a)(v): **if that ODSP application is later REJECTED, the whole
+deferred balance falls due at once.**
+
+Both halves must ship together, and the row is wrong if it carries either alone. This is the
+policy-contradicts-the-page pattern (item 38) reaching its most consequential form: the page
+under-sells who qualifies, so a family does not apply — and the by-law contains a condition that
+can convert a deferral into an immediate debt, which no summary mentions.
+
+## 65. TWO SELF-CORRECTIONS TO SCRAPING TECHNIQUE, both caught mid-run
+
+- **A link regex requiring a DOUBLE-QUOTED `href` under-recalled 5×.** An A-Z index looked
+  client-side at **37 links**; quote-agnostic it returns **172** — and the re-run found three more
+  programmes and two more broken links. Unquoted and single-quoted attributes are ordinary HTML.
+- **⚠ AN MD5 OF THE 404 BODY IS NOT A STABLE DETECTOR.** The body **embeds the server clock**, so
+  the hash rotates every minute and a hash-based "is this the 404 page" check silently stops
+  matching. Use the `<title>` and the stable body length instead.
+
+Both were surfaced by a sub-agent and reproduced by its parent rather than taken on trust — the
+same discipline as item 25.
+
+## 66. A DATED CLOSURE AND A STALE BANNER, in one area, both needing the both-windows rule
+
+- **Niagara Renovates is CLOSED for 2026 — both streams — reopening 2027**, stated first-party.
+  The row must read true on both sides of that: *"closed for 2026, reopening in 2027"*, never
+  *"apply here"*. ⚠ And its **multi-unit LANDLORD stream** is a shape the wave has not seen: up to
+  **$5,000 per application as a grant that is never repaid**, inside a forgivable loan — but **a
+  disabled tenant cannot apply; only their landlord can.** Filed under
+  `/government/incentive-programs/`, not under housing.
+- **A stale COVID "facilities are closed to the public" banner sits on all six Community Service
+  Office pages** — the dead-banner class again (item 26), here on the six counters that serve
+  twelve municipalities. Not a closure, and a row that repeats it would tell families the door is
+  shut.
