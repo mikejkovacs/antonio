@@ -119,7 +119,27 @@ would not re-derive what I had already closed.
    Lodge in full. Given the `middlesex.ca` "200 carrying Page not found" fact, the ROT13 email
    obfuscation and the known-good path list up front. Sent the AKB result and the TVCC-Strathroy
    lead mid-task.
-   *Came back:* **[pending at time of writing — merged into the findings file on arrival]**
+   *Came back:* **651 lines · 106 tool calls · 2 WebSearch calls · did NOT run out of search.**
+   Confirmed the Ontario Renovates defect with the decisive test (`grep -ci forgiv` on the County
+   page's raw HTML = **0**; its own linked form = **7**) and found a SECOND defect I had not asked
+   about (the page splits the $25,000 envelope so accessibility work reads as capped at $5,000).
+   Found the **RDSP exclusion** twice inside the form. **Settled silo 5 from the statute** —
+   s.319(2)/(5)/(12) make it a mandatory COUNTY by-law binding on all eight and administered at the
+   lower tier — and re-checked all eight municipal tax pages, confirming 2 of 8 publish, finding
+   Adelaide-Metcalfe's sitemap-omitted page and two defects on it (it misroutes callers to **MPAC**,
+   which does not administer s.319; and it cites "the basic criteria listed above" where none are
+   listed). **Corroborated AKB as the SNR agency for the eight** from the County's own CCEY Service
+   System Plan, and reported that **the measured four-agency accordion trap did NOT fire** — zero
+   agency names in rendered text AND in raw HTML. Delivered Strathmere Lodge in full with all three
+   requested roles named, the Rate Reduction rule and the **$44.38/day** respite bed, plus a
+   **verified absence for any County adult day programme**. **⚠ It also REFUTED ITS OWN earlier
+   COHB absence finding mid-run** — see the retraction in the findings file. Two things I had not
+   asked for and would not have got otherwise: the **VON Accessible Transportation** terms sheet
+   (buried behind an unlabelled `/node/1435`) and **`/humanservices/communitysupports`**, the
+   County's richest page, linked from nothing.
+   ⚠ *It reported that it tried to reply to a peer agent and got "general-purpose is no longer
+   reachable" — the same peer-to-peer failure Phase A recorded. Nothing was lost because it wrote
+   to disk and reported to me, which is exactly why the brief's write-early rule exists.*
 2. **`03_cmsm_sub_city.md` — the City of London service-manager surface (Opus).**
    *Asked:* silo 1 (`london.ca/council-policies/discretionary-benefits` read in full, then eScribe
    for the per-item maximum table, with the two questions that matter — **does the City's
@@ -132,16 +152,65 @@ would not re-derive what I had already closed.
    scope at all, via the Dearness Home Committee of Management agendas). Given the london.ca
    browser-UA rule and the eScribe `filestream.ashx?DocumentId=` shape up front. Sent my Ontario
    Renovates and child-care results mid-task so it would not re-derive them.
-   *Came back:* **[pending at time of writing — merged into the findings file on arrival]**
+   *Came back:* **651 lines · 106 tool calls · 2 WebSearch calls · did NOT run out of search.**
+   Confirmed the Ontario Renovates defect with the decisive test (`grep -ci forgiv` on the County
+   page's raw HTML = **0**; its own linked form = **7**) and found a SECOND defect I had not asked
+   about (the page splits the $25,000 envelope so accessibility work reads as capped at $5,000).
+   Found the **RDSP exclusion** twice inside the form. **Settled silo 5 from the statute** —
+   s.319(2)/(5)/(12) make it a mandatory COUNTY by-law binding on all eight and administered at the
+   lower tier — and re-checked all eight municipal tax pages, confirming 2 of 8 publish, finding
+   Adelaide-Metcalfe's sitemap-omitted page and two defects on it (it misroutes callers to **MPAC**,
+   which does not administer s.319; and it cites "the basic criteria listed above" where none are
+   listed). **Corroborated AKB as the SNR agency for the eight** from the County's own CCEY Service
+   System Plan, and reported that **the measured four-agency accordion trap did NOT fire** — zero
+   agency names in rendered text AND in raw HTML. Delivered Strathmere Lodge in full with all three
+   requested roles named, the Rate Reduction rule and the **$44.38/day** respite bed, plus a
+   **verified absence for any County adult day programme**. **⚠ It also REFUTED ITS OWN earlier
+   COHB absence finding mid-run** — see the retraction in the findings file. Two things I had not
+   asked for and would not have got otherwise: the **VON Accessible Transportation** terms sheet
+   (buried behind an unlabelled `/node/1435`) and **`/humanservices/communitysupports`**, the
+   County's richest page, linked from nothing.
+   ⚠ *It reported that it tried to reply to a peer agent and got "general-purpose is no longer
+   reachable" — the same peer-to-peer failure Phase A recorded. Nothing was lost because it wrote
+   to disk and reported to me, which is exactly why the brief's write-early rule exists.*
 
 ## Budget
-- **My own tool calls: ~40** at the time of writing (2 Reads of the two briefs, ~8 sibling-file
-  reads/greps, ~14 curl/extract rounds, 2 WebSearch, 2 SendMessage, 2 Agent spawns, file writes
-  and commits).
-- **WebSearch across my own leg: 2 calls.** Both appended "Ontario".
-- **I did NOT run out of search.** Sitemap enumeration and direct URL probing did nearly all the
-  work, exactly as the brief prescribes; search was used twice, both times for disambiguation.
-- Sub-agents' own counts are recorded in their files and merged below.
+- **My own tool calls: ~62.** 2 Reads of the two briefs (the second paged), ~10 sibling-file
+  reads/greps, ~30 curl/extract/PDF rounds, **3 WebSearch**, 4 SendMessage, 2 Agent spawns, 2
+  background waits, and the file writes and commits.
+- **WebSearch on my own leg: 3 calls.** All three appended "Ontario" or were domain-scoped.
+- **ACROSS THE WHOLE AGENT TREE: ~62 + 106 + 92 ≈ 260 tool calls, and 7 WebSearch calls
+  (3 mine + 2 + 2).** Against the ~200-call WebSearch ceiling **per agent-tree**, that is about 3.5%
+  of budget. **Sitemap enumeration, direct URL probing, media-store enumeration and the eScribe POST
+  API did essentially all of the work**, exactly as the brief prescribes.
+- **I did NOT run out of search. Neither sub-agent ran out of search.** This sweep is CONVERGED, not
+  truncated — what remains open is listed explicitly in the findings file and each item names the
+  one call that would close it.
+- **Both sub-agents were one level deep, both had `model: opus` named explicitly on the spawn, and
+  neither spawned children.** Two is the brief's cap and I did not exceed it.
+
+## Final additions on my own leg, after the sub-agents reported
+- **I took the last shot at the Middlesex s.319 by-law number myself and it failed for a recordable
+  reason.** `middlesex.ca`'s sitemap exposes **only five `/laws/` URLs** (smoking, transport fees,
+  highways, procedure, procurement) — the County publishes a curated handful, not a register. And I
+  applied the City sub-agent's eScribe POST method to `pub-middlesexcounty.escribemeetings.com`,
+  where **it works unchanged** (control `budget` = **572**): `"low-income seniors"` **0** ·
+  `"tax deferral"` **0** · `"low income persons with disabilities"` **0** · `"section 319"` **0**;
+  `"tax relief"` **10** and `deferral` **40**, all agenda packages **2022 onward**. **The portal's
+  corpus does not reach back to a by-law passed in or shortly after 1998.** Closing it needs the
+  County Clerk. *Grain: the County's published by-law set and its eScribe corpus. Method: sitemap
+  enumeration + the POST full-text API with a positive control. Source: middlesex.ca and
+  pub-middlesexcounty.escribemeetings.com, 2026-08-21.*
+- **A correction I propagated rather than resolved:** the County sub-agent read VON's coordinator as
+  "Liz Dupuis ext. 248" off a **2024-05** PDF. `04_provlocal` had already corrected that to **Kelly
+  Noakes ext. 6410** from a different source. **Both sides are quoted in the findings file and
+  `04_provlocal`'s correction stands** — the County letter is the older artifact. Its **fees and
+  rules** remain good; only the person is stale.
+- **A correction to my OWN brief, from the City sub-agent, recorded because the brief says a defect
+  claim gets the cheapest check first:** I told it the Dearness ADP fee schedule would go to the
+  Dearness Home Committee of Management annually. **It does not, by law** — the City states the ADP
+  falls outside that committee's FLTCA mandate — and the sub-agent proved it empirically over all 60
+  published committee documents. My hypothesis was reasonable and is now disproved.
 
 ## Addendum — the TVCC Strathroy probe (bonus, outside my core silos)
 Prompted by the orchestrator's mid-task note that this is the area's highest-value open item and
