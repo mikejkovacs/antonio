@@ -63,3 +63,73 @@ probing with a browser UA plus the already-enumerated Drupal sitemap.
 ## Tool-call count
 Original leg: not recorded before it died (its file was written early, which is why any of it
 survives). Finisher leg on this modality: **~8 calls.**
+
+---
+
+# ══ SUB-AGENT A — RETURN, DECLARED ══
+**`07_browser_sub_tvcc2.md`. Model named `opus` explicitly. One level deep, no children.
+⭐ IT ANSWERED THE QUESTION.** Findings written up in `07_browser.md` above; this is the method
+record and the corrections it produced.
+
+## Scale of the leg
+**272 live sitemap URLs fetched and bodies read → 142 distinct document links → 134 first-party
+`tvcc.on.ca` PDFs, ALL downloaded and full-text-grepped**, plus **423 archived PDF captures** from
+Wayback CDX. Grep terms went well beyond the obvious: `strathroy | albert st | n7g | 245-0999 |
+middlesex | caradoc | glencoe | mount brydges | parkhill | ailsa craig | newbury | wardsville |
+melbourne | komoka | delaware | lucan | thorndale | dorchester`. **24 of 134 carried a hit.**
+
+## ⚠⚠ A CORRECTION TO THE FINDER BRIEF'S OWN ⭐ RULE — the media-layer scan is NOT universal
+The brief says: *"⭐ DRUPAL MUNICIPAL SITEMAPS HIDE THE ENTIRE DOCUMENT LAYER… HEAD-scanning
+`/media/<N>/download` indexed 2,460 files including 485 PDFs in about two minutes."* My task brief
+repeated it as the primary technique for this job. **It FAILED here, and the failure is instructive:**
+- `/media/<N>` scanned **N = 1…2,600**: only **151 media entities exist**, all N ≤ 151, and
+  **`/media/<N>/download` is not enabled on this site — 404 for every N.**
+- Of the 151, **only 3 are PDFs** (two org charts and the QIP); the rest are photos and YouTube
+  oEmbeds.
+- **On THIS Drupal site the documents are legacy `/sites/default/files/…` paths linked from page
+  BODIES** — which is why the sitemap-plus-body-scrape found all 134 and the media scan found 3.
+- `/node/<N>` scanned **N = 1…1,500**: only 5 resolve (path aliases enforced); **no unpublished node
+  recovered that way** — the ABS page came from Wayback instead.
+⭐ **The generalised rule, which is what should propagate:** *the document layer is invisible to the
+sitemap on Drupal — but WHERE it lives varies by site. Run the media scan AND scrape document links
+out of page bodies; on this site only the second worked, and it produced the entire answer.*
+
+## ⭐ `familyinfo.ca` IS NOT A 211 HOST — and this matters for the owner's decision
+Established first-party rather than assumed: its own `<head>` and footer read **"author:
+thehealthline.ca"** and **"© thehealthline.ca Information Network"**, and its records **share an ID
+space with `southwesthealthline.ca`** (TVCC = id 14803 on both). It is the **London & Middlesex
+instance of the healthline family** — i.e. **exactly the replacement class the finder brief
+approves**, not a banned host. Its `robots.txt` carries **no `User-agent: *` rule and no ClaudeBot
+rule**; only ~30 named SEO/scraper bots are denied. ⚠ Sub-agent B independently reached the same
+conclusion about `familyinfo.ca` on the community-guide leg. **Two agents, same finding, different
+routes — worth propagating to the wave, because "it has a 211-ish shape" is not the test.**
+
+## Blocks, and how they were handled
+- **`/resource/abs-locations`** — live **Drupal 403 unpublished node** (the predecessor's outstanding
+  item). **Recovered in full** from Wayback `20250906032657id_`. ⭐ **This was the single highest-value
+  recovery of the leg** and it produced the negative answer on Autism & Behavioural Services.
+- ⚠ **The Internet Archive REPLAY layer intermittently returned a 503 "Internet Archive services are
+  temporarily offline" page during this run, while the CDX API stayed up throughout.** The key record
+  loaded on the **third** attempt. **A single 503 from `web.archive.org/web/…` is not evidence the
+  capture does not exist — re-try, and check CDX separately.** New trap for the shared list.
+- **`southwesthealthline.ca`** — alphaListing enumerated in full, **84 records, single alphabetical
+  run** (⚠ the brief's two-alphabetical-runs trap was checked for and is **not** present here).
+  **Exactly one TVCC record**, London address, *"Area Served: Southwestern Ontario"*, **no Strathroy
+  site record.** So the index leg could not have supplied the answer either.
+- ⚠ **A live-data discrepancy that settles which TVCC source is newer:** `/maps-and-directions` gives
+  **Stratford 59 Lorne Ave E**; the recovered ABS page gives **two different Stratford addresses**
+  (240 Graff Ave; 35 Waterloo St N). **`/maps-and-directions` is the newer surface**, which
+  strengthens it as the current source for the Strathroy address.
+
+## The honest residue
+The **per-site clinic schedule for 114 Albert St remains unpublished** — now confirmed across
+**four** independent surfaces (TVCC's sitemap · TVCC's own site search · the healthline family ·
+TVCC's seven live careers postings, **every one of which states "The designated office for this
+position is/will be London"**). ⚠ The careers finding is **not** evidence of absence of service; it
+is recorded because it is the fourth surface checked and it came up empty. **The closing move is a
+call to 519-245-0999. Not made.**
+
+⚠ Per the brief's rule that **delegated work outlives the agent waiting for it**: this return was
+**read off the file on disk**, which the sub-agent had been writing and re-saving throughout, rather
+than waited on. That is the whole reason the early-write rule exists, and it is the second time in
+this area it has paid for itself.

@@ -172,3 +172,109 @@ template carries its own Last-modified date** — a scraper reading dates off lo
 recreation policy (4.11) does auto-qualify, and both are administered by the same Discretionary
 Benefits desk at **519-661-5910** — but **the two are different instruments and I will not
 generalise one policy's clause onto the other.** Named gap.
+
+---
+---
+
+# ⭐⭐⭐ THE AREA'S SINGLE HIGHEST-VALUE OPEN ITEM IS CLOSED — WHAT RUNS AT TVCC STRATHROY, 114 ALBERT ST
+*(Sub-agent A, Opus, declared. Full evidence and every probe in `07_browser_sub_tvcc2.md`.
+Summarised here because this is the modality file that owned the question.)*
+
+Three independent agents had failed on this: unpublished on TVCC's live site, absent from its
+sitemap (**zero of 1,632 `<loc>`s contain "strathroy"**), absent from its own site search, and
+absent from the healthline index. **The predecessor died holding the right lead — the document
+layer — and executing it worked.**
+
+## THE ANSWER
+
+| Service | Runs at 114 Albert St? | Evidence | Confidence |
+|---|---|---|---|
+| **tykeTALK — Preschool Speech & Language** | ⭐ **YES** | Two independent first-party sources, below | **HIGH** |
+| **Early Years Occupational Therapy + Physiotherapy** | ⭐ **YES as a Strathroy service line** | TVCC's **June 2026 org chart** | **HIGH** that it is a Strathroy line; **MEDIUM** that it is at this building |
+| **School Therapy Services (OT/PT into schools)** | ⚠ **In Strathroy, but NOT at 114 Albert St** | Accreditation Canada surveyed **"Strathroy School"** as a location in its own right | HIGH |
+| **Autism & Behavioural Services — incl. every OAP stream** | ⛔ **NO** | The recovered ABS locations page enumerates **9 sites and Strathroy is not one** | HIGH |
+
+### ⭐ tykeTALK — confirmed twice, and the second source is a full service record
+**(a) A live first-party TVCC flyer**, `/sites/default/files/COMMUNICATION MILESTONES (Flyer) tT version.pdf`,
+p2, verbatim: *"TVCC coordinates tykeTALK services in Elgin, Oxford, and Middlesex counties.
+**Locations include TVCC London, St. Thomas and Strathroy**, Western University, and Woodstock
+Hospital."* ⚠ Note it also **corroborates the three-way delivery split** `04_provlocal_sub_children.md`
+flagged as unsettled.
+**(b) ⭐⭐ A DELETED healthline record, recovered from Wayback** — *"tykeTALK (Thames Valley
+Preschool Speech and Language Program) > **TVCC Strathroy Satellite Site**, TVCC, **114 Albert St,
+Strathroy, ON N7G 1V5, 519-245-0999**"*, and it carries everything the six-test bar wants:
+- *"For new referrals: **519-663-0273** · Toll-Free: **1-877-818-8255** · Fax: 519-245-9737"*
+- *"**Administration: Mon-Fri 8am-5pm * TykeTalk sessions by appointment**"*
+- Eligibility: *"**Children from birth to school entry**"*
+- Fees: *"**Free** * services are covered by the Ministry of Children, Community and Social Services"*
+- **Area Served: "Middlesex County"** · Accessibility: *"Wheelchair Accessible"*
+- ⭐ Languages: *"English ; French"* — *"**French speech-language pathologist** * French resources
+  through the office and website * French link on website called '**petitsPARLEURS**' *
+  Interpretation available upon request"* ⚠⚠ **A French-language SLP at the Strathroy site is an
+  AXIS-2 find that the francophone sweep could never have reached** — and note it sits **outside**
+  the FLSA designated area (which is the City of London only, per O. Reg. 272/25). **Availability
+  without designation, which is exactly the distinction axis 2 insisted on.**
+- Services: *"**Early childhood speech, language and feeding/swallowing assessment and therapy
+  services**"* — ⭐ **feeding/swallowing is not obvious from the programme name.**
+⚠⚠ **TWO CAUTIONS THE SUB-AGENT RECORDED RATHER THAN SMOOTHING, AND THEY MUST SHIP:** (1) **the
+record is DELETED from the live index** (`Display/172662` now 404s on both `familyinfo.ca` and
+`southwesthealthline.ca`) — **it is evidence of what ran, not proof of what runs today**; (2) its
+*"Last Updated: Feb 2, 2024"* stamp is a **content-review date, not a per-field date** — an older
+capture of the same record still showed the **old** address. **The address is independently
+confirmed current by TVCC's own live `/maps-and-directions`.**
+
+### ⭐ Early Years OT + PT — from the most current dated artifact found anywhere in this sweep
+`/sites/default/files/TVCC Organizational Chart - June 2026.pdf` — **dated June 2026**. Under
+**Karen Faragher, Early Childhood Services Manager**, verbatim: *"…Blind Low Vision · Paediatric
+Acquired Brain Injury Community Outreach · **Early Years - Occupational therapy and Physiotherapy
+— Middlesex, Elgin, Strathroy, Huron, Perth, Grey and Bruce Counties** · Pool - Clinical."*
+⚠ **Strathroy is named as a distinct unit alongside counties** — so it is a service line, but the
+chart names service areas, not buildings.
+
+### ⛔ THE NEGATIVE, AND IT IS AS USEFUL AS THE POSITIVES
+`/resource/abs-locations` — **a live Drupal 403 (unpublished node), recovered from Wayback
+`20250906032657id_`.** TVCC's **Autism & Behavioural Services** locations page, complete: Chatham-Kent ·
+London-North · London-South · Owen Sound · Sarnia · St. Thomas · Stratford (×2, incl. Falstaff
+Family Centre) · Windsor. **Nine sites. Strathroy is not among them.**
+Corroborated by the June-2026 org chart, whose four Autism Managers are scoped by **county**
+("Elgin, London, Middlesex Counties" ×2, "Huron, Perth, Grey, Bruce", "Lambton, Chatham-Kent,
+Windsor-Essex") with no Strathroy site.
+**➡ A Strathroy-Caradoc family needing ABS — including every OAP stream — travels to London
+(either site) or St. Thomas.** ⚠ **That is a real answer, and it is the opposite of what a family
+would assume from "TVCC has a Strathroy site."** Named contact from the same recovered page:
+**Shellee Hamilton, Autism Family Liaison, abs@tvcc.on.ca, 1-866-590-8822 Ext 53746.**
+
+## ⭐ CURRENCY — settled from an AUDITED first-party document, which is the six-test bar's weakest leg
+`/sites/default/files/Accountability/Annual-Report 2024-25.pdf`, p4 and p10: *"TVCC also **enhanced
+its regional presence by relocating to a new office in Strathroy**"* / *"TVCC **relocated to its new
+regional office space in Strathroy**, strengthening its ability to support the community."*
+**TVCC's own annual report calls 114 Albert St a "regional office," in FY2024-25.**
+Supporting scale, same accountability set: **4,681 referrals in 2024-25, "Referrals by County …
+Middlesex 49%"**, and *"Visits by Location: School or Daycare 26% · 779 Base Line Rd 23% ·
+**Regional 21%** · Home 5% · Community 4% · Virtual 20%"* — ⭐ **the Regional (satellite) share
+jumped from 8% to 21% in the year the new Strathroy office opened.**
+TVCC is **"Accredited with Exemplary Standing"**, *"All sites and services"* included.
+
+## ⭐ THE ADDRESS CHAIN IS NOW COMPLETE — and the START was missing until now
+From the **Accreditation Canada Qmentum Executive Summary** (on-site survey **May 7–11, 2023**),
+Appendix A "Locations surveyed": *"…**5 Strathroy - 82 Frank Street** · **6 Strathroy School**."*
+**Full chain: 82 Frank Street (to Feb 2024) → 51 Front Street East, inside the Middlesex-London
+Health Unit office in The Sydenham Shops (temporary, from 2024-02-26) → 114 Albert Street
+(permanent, 2024-25).** The predecessor had the middle and the end; this supplies the start.
+⚠ **Phrasing that survives its date:** *"TVCC's Strathroy regional office is at 114 Albert St. It
+moved there in 2024-25 from 82 Frank Street, by way of a temporary space in the Middlesex-London
+Health Unit office at 51 Front Street East from 2024-02-26."* **A row shipped last year would have
+sent a family to a building TVCC was not in, and nothing on TVCC's site now records any of it.**
+⚠ Also: *"Strathroy School"* was surveyed as a location in its own right — **School Therapy
+Services (Randy McGivern, TVDSB/LDCSB) is delivered in Strathroy schools**, which is a different
+delivery mode from the office and must not be merged into it.
+⚠ Historic footprint, from an archived 2015 fact sheet: *"Regional offices in Kincardine, Stratford,
+Windsor, Sarnia, **Strathroy**, Owen Sound, St. Thomas and Woodstock"* — **Strathroy has been a TVCC
+regional office since at least 2015** (the predecessor's Wayback note said "since 2005").
+
+## ⚠ WHAT REMAINS UNSETTLED, STATED PLAINLY
+The **full clinic schedule** for 114 Albert St is still unpublished anywhere. **TVCC names Strathroy
+as a site and gives it a phone number and publishes no per-site service list** — now confirmed
+across **four** independent surfaces (its sitemap, its own site search, the healthline family, and
+its careers postings, of which all seven current openings state *"The designated office for this
+position is/will be **London**"*). **The closing move is a call to 519-245-0999.** Not made.
