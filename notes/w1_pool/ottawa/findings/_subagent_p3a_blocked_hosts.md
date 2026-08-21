@@ -185,3 +185,29 @@ de-duplicated against `data/local_resources.csv`, `data/programs.csv`,
 - **Confidence:** LEAD — do not ship without a disability eligibility statement.
 - **Already carried?** NO.
 
+---
+
+## Verified absences (each with grain + method + date)
+
+**A1 — Global Child Care Services (gccs.ca) publishes NO special-needs / inclusion-support / developmental-screening stream.**
+- GRAIN: this one operator's own complete published page set — not "EarlyON in Ottawa", not "child care in Ottawa".
+- METHOD: full own-site enumeration. Wix `https://www.gccs.ca/sitemap.xml` → `pages-sitemap.xml` = **39 pages, read in full** (English + French trees, 7 named centres, home child care, EarlyON drop-ins, accessibility policy). Not a keyword search. Date 2026-08-21.
+- WHAT IS THERE: EarlyON Drop-Ins at Blackburn Hamlet, Leitrim/Findlay Creek, Manotick and others, with a dated Sept 8 – Dec 10 2026 schedule; and a CHEO fundraising history (nine campaigns, $70,768 to the CHEO Foundation since 2015, funding eye-gaze technology, bone-conduction hearing aids and a cough-assist machine). **That is donation, not service delivery.**
+- CAVEAT: this is an absence on the operator's OWN SURFACE. It does not settle whether a City-funded inclusion resource consultant serves these sites — the City's own EarlyON/child-care inclusion route is a separate grain and was not in my scope.
+
+**A2 — Centrepointe Childcare Services publishes NO special-needs / inclusion-support stream.**
+- GRAIN: this one operator's complete page set.
+- METHOD: WordPress REST. **`wp/v2/types` FIRST** (types = `post`, `page`, `avada_portfolio`, `avada_faq` — no custom content type hiding services), then `wp/v2/pages?per_page=100` with `x-wp-total: 54`, **all 54 page bodies scanned and the hits read**. Every `disabilit` hit was AODA boilerplate in board-recruitment and careers postings, plus one accessibility line on `/contact-us/`. Date 2026-08-21.
+- WHAT IS THERE: EarlyON centre (0–6, City-funded), a 600-item Toy Library coded by **area of development** (action/baby/construction/games/imaginative/manipulative-fine-motor/puzzles) with free membership, a co-operative nursery school, home-based child care for 350+ children with 80 providers, and free workshops on "parenting, early childhood development, attachment, infant mental health, pre & postnatal services". The workshops page says "All workshops are **inclusive** and FREE" — a general-welcome statement, not a disability stream.
+- NOTE FOR THE VERIFIER: the developmentally-coded Toy Library is the closest thing to a disability-relevant affordance here and may be worth a row on its own merits; it is free, by appointment, 0–5.
+
+**A3 — The CORD affiliate-member list contains exactly ONE Ottawa-headquartered organisation.**
+- GRAIN: the 65 distinct affiliate URLs on `https://www.raredisorders.ca/membership/affiliate-member-list` as published on 2026-08-21. NOT "rare-disease organisations in Ottawa" — only this list.
+- METHOD: list recovered via `r.jina.ai` (66 logo links incl. CORD's own; 65 external), then **every one of the 65 fetched with a full browser-header curl and scanned for `Ottawa, ON|Ontario`, a `K__ ___` postal code, or a 613 number.** Not a place-name grep of the list itself — a per-record own-site probe, per the "enumerate a register, never grep it" rule. Date 2026-08-21.
+- RESULT: **HAE Canada** (Ottawa HQ) is the only Ottawa-based body. **Bleeding Disorders Canada** is not Ottawa-based but its treatment-centre directory contains two Ottawa clinics (candidate above). One URL, `https://wwww.gauchercanada.ca/` (National Gaucher Foundation of Canada), returned **0 bytes — a typo'd four-`w` hostname published on CORD's own page**; not probed further, flagged as unresolved.
+- CAVEAT: this settles the affiliate list only. It does not settle "no Ottawa rare-disease family organisation exists" — the pool's existing lead **O298** stays a residual gap for anything not affiliated to CORD.
+
+**A4 — NROCRC's relaunched site no longer lists EarlyON among its services, but EarlyON is still running.**
+- GRAIN: NROCRC's own site menu vs its own events calendar, 2026-08-21.
+- METHOD: full page enumeration via `r.jina.ai/https://nrocrc.org/wp-json/wp/v2/pages` (26 pages) plus the rendered `/services/` page. EarlyON appears in **none** of the 12 service categories on `/services/`, yet the home page's live calendar shows "**EarlyON Free Playgroup in Parkwood Hills** Children 6 and Under, 10:00 am".
+- **This is the "quietly restructured, still-live-looking" pattern the brief points at, pointing the OTHER way** — the service is running but has fallen off the navigation. Do not read the menu as an absence, and do not read it as evidence the program ended. Unresolved: whether NROCRC is still a funded EarlyON operator or is only hosting.
