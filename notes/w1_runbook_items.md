@@ -2099,3 +2099,34 @@ calibration that settled it was cheap and should be standard: take a handful of 
 get both sets right. 5/5 and 0/5 here. Freeze it as a fixture-based self-test — **not** against
 live data, which makes the test pass until the moment the fix lands and then fail on its own
 success.
+
+## 122. Hamilton has no CMSM body row — found by the step-0 cross-surface check
+
+**Measured 2026-08-21.** Every covered service area names a body for its Consolidated Municipal
+Service Manager except Hamilton, live since W0. Peel, Toronto, Halton, York and Simcoe each have
+a `cmsm`-tagged `local_resources` row; Hamilton has none, though the crosswalk names
+"City of Hamilton (Consolidated Municipal Service Manager / Service System Manager)".
+
+**It is not a service failure.** A Hamilton family can act — 107 programs serve them, the slice
+names the City 58 times and Ontario Works 38 times. It is an **asymmetry**: "who runs Ontario
+Works here" is answerable by pointing at a body in five areas and only by inference in the sixth.
+Hamilton's other three service systems (DSO, OH atHome, CTC) *are* served by tagged rows, so this
+is one specific gap rather than a pattern.
+
+Queued for the wave's symmetry step. Adding the row is a served change → full gate.
+
+## 123. Split a warning that mixes two opposite situations, and export the split as DATA
+
+**Measured 2026-08-21.** X3 emitted one warning naming 37–38 municipalities. It mixed Hamilton —
+onboarded, served, genuinely asymmetric — with Niagara, which has no content at all. Opposite
+problems; only one is a defect; the real signal was invisible inside the wall. Split into an
+**asymmetry warning** (has content, no role-tagged body) and a **work-queue line** (nothing
+shipped yet, not a defect, empties as the wave lands). The wall collapsed from 37–38 names to
+**one real finding**, which is item 122 above and had been sitting unread since W0.
+
+**The corollary cost me a probe.** The first test of the split read the WARNING TEXT — which
+truncates to the first eight names. Hamilton moved between branches exactly as designed and the
+probe still failed, because the name sat past the ellipsis. A test that reads rendered output is
+testing the phrasing. `validate_data.X3_SPLIT` now exports the sets as data and the probe reads
+those. Same class as [[assertion-phrasing-vs-behaviour]], committed by the test rather than by
+the thing under test.

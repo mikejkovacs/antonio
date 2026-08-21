@@ -401,6 +401,9 @@ NON_MUNICIPALITY_CATCHMENT_TOKENS = {
     "Norfolk": "Norfolk County — out of scope; same reason and same spelling caveat.",
 }
 
+# X3's split, exported for tests: {role: {"asymmetry": [...], "queue": [...]}}. Populated on
+# every run of check_cross_surface_consistency.
+X3_SPLIT = {}
 GRID_FIXTURE = ROOT / "scripts" / "fixtures" / "coverage_grid.json"
 GRID_DISPOSITIONS = ROOT / "notes" / "coverage_grid_dispositions.csv"
 VALID_GRID_DISPOSITIONS = {"row", "verified-absence", "not-applicable", "phone-pending"}
@@ -490,22 +493,56 @@ def check_cross_surface_consistency(geo, local, programs):
                     f"a sweep — the fix can over-claim exactly as the original under-claimed.)")
 
     # ── X3 — service-system COMPLETENESS ──────────────────────────────────────────────
-    # A covered municipality naming a service system that no body serves is a family with no
-    # "who do I call". This is what fires when a wave onboards an area and forgets to extend
-    # the shared regional body (runbook principle §2.11).
+    # A covered municipality naming a service system that no role-tagged body serves is a family
+    # with no "who do I call". This is what fires when a wave onboards an area and forgets to
+    # extend the shared regional body (runbook principle §2.11).
+    #
+    # SPLIT IN TWO, 2026-08-21. The single warning was unreadable: 37-38 municipalities in one
+    # line, mixing Hamilton — live since W0, 107 programs, named 58 times in its own slice — with
+    # Niagara, which has no content at all. Those are opposite problems and only one is a defect.
+    # A municipality with nothing shipped is a WORK QUEUE ITEM, not an asymmetry; a municipality
+    # with content but no role-tagged body is the real signal, and it was drowning.
+    #
+    # Hamilton is the worked example of the real signal. It is not a service failure — a family
+    # there can act, because the function is carried through programs and the crosswalk lead-in.
+    # It is a genuine ASYMMETRY: every other covered area names a CMSM body and Hamilton names
+    # none, so the one question "who runs Ontario Works here" is answerable in five areas by
+    # pointing at a body and in the sixth only by inference.
+    X3_SPLIT.clear()
+    onboarded = set()
+    for r in programs:
+        onboarded |= set(_pipe(r.get("serves_municipalities")))
+    for r in local:
+        onboarded |= set(_pipe(r.get("serves_municipalities")))
     for role, col in sorted(SERVICE_SYSTEM_ROLES.items()):
         serves = set()
         for b in role_rows.get(role, []):
             serves |= set(_pipe(b.get("serves_municipalities")))
-        gap = sorted(r["municipality"] for r in covered
-                     if (r.get(col) or "").strip() and r["municipality"] not in serves)
-        if gap:
+        gap = [r["municipality"] for r in covered
+               if (r.get(col) or "").strip() and r["municipality"] not in serves]
+        asym = sorted(m for m in gap if m in onboarded)
+        queue = sorted(m for m in gap if m not in onboarded)
+        # Exported as DATA, not only as a sentence. The warning text truncates to the first
+        # eight names, and a test that reads the truncated sentence is testing the phrasing —
+        # which is how the first version of the X3-split probe passed three checks and failed
+        # the fourth for the wrong reason (Hamilton HAD moved; it was just past the ellipsis).
+        X3_SPLIT[role] = {"asymmetry": asym, "queue": queue}
+        if asym:
             warnings.append(
-                f"cross-surface X3: {len(gap)} covered "
-                f"municipalit{'y' if len(gap) == 1 else 'ies'} name a {col} but no "
-                f"{role}-tagged local_resources row serves them ({', '.join(gap[:8])}"
-                f"{'…' if len(gap) > 8 else ''}). Extend the existing body's "
-                f"serves_municipalities rather than authoring a duplicate row.")
+                f"cross-surface X3: {len(asym)} municipalit{'y' if len(asym) == 1 else 'ies'} "
+                f"with shipped content name{'s' if len(asym) == 1 else ''} a {col} that no "
+                f"{role}-tagged row serves "
+                f"({', '.join(asym[:8])}{'…' if len(asym) > 8 else ''}). These families can "
+                f"already act, so this is an ASYMMETRY rather than a hole — but the question "
+                f"'who runs this here' is answerable by pointing at a body everywhere else and "
+                f"only by inference here. Extend the existing body's serves_municipalities "
+                f"rather than authoring a duplicate row.")
+        if queue:
+            lines.append(
+                f"CROSS-SURFACE — X3 work queue: {len(queue)} municipalit"
+                f"{'y' if len(queue) == 1 else 'ies'} name a {col} and have no shipped content "
+                f"yet ({', '.join(queue[:6])}{'…' if len(queue) > 6 else ''}). Not onboarded; "
+                f"not a defect. This line empties as the wave lands.")
 
     # ── X4 — the coverage grid joins to data/ ─────────────────────────────────────────
     # `audit_coverage_symmetry.py` already checks row_ids, but only when someone runs it. A

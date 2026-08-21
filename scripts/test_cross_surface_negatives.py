@@ -143,6 +143,63 @@ def satisfiability(geo, local, programs):
     return errs
 
 
+def _x3(geo, local, programs, role="cmsm"):
+    """X3's split for one role, read as DATA.
+
+    ⚠ The first version of this read the WARNING TEXT. That text truncates to the first eight
+    names, so a municipality could move correctly between branches and the probe would still
+    report failure because the name sat past the ellipsis — a test measuring phrasing rather
+    than behaviour, which is the exact defect class this file exists to guard against.
+    """
+    V.errors, V.warnings = [], []
+    V.check_cross_surface_consistency(geo, local, programs)
+    d = V.X3_SPLIT.get(role, {"asymmetry": [], "queue": []})
+    return set(d["asymmetry"]), set(d["queue"])
+
+
+def check_x3_split(geo0, local0, programs0):
+    """X3 was ONE warning naming 37-38 municipalities, and it was unreadable — it mixed
+    Hamilton (live since W0, 107 programs, served) with Niagara (no content at all). Those are
+    opposite situations: one is an asymmetry to fix, the other is the work queue. Splitting them
+    is only worth anything if a municipality actually MOVES between the two branches when its
+    situation changes, so that is what this checks. Phrasing that sorts nothing would pass a
+    check that merely looked for two output lines.
+    """
+    ok = True
+
+    def expect(label, cond):
+        nonlocal ok
+        print(("✓ " if cond else "✗ ") + f"X3 split — {label}")
+        if not cond:
+            ok = False
+
+    asym, queue = _x3(copy.deepcopy(geo0), copy.deepcopy(local0), copy.deepcopy(programs0))
+    expect("live data: Hamilton is an ASYMMETRY (it has content but no cmsm body)",
+           "Hamilton" in asym)
+    expect("live data: Fort Erie is in the WORK QUEUE, not flagged as an asymmetry",
+           "Fort Erie" in queue and "Fort Erie" not in asym)
+
+    # Give Fort Erie shipped content: it must MOVE to the asymmetry branch.
+    programs = copy.deepcopy(programs0)
+    seed = copy.deepcopy(programs[0])
+    seed["program_id"] = "prog_x3_probe_fort_erie"
+    seed["serves_municipalities"] = "Fort Erie"
+    programs.append(seed)
+    asym2, queue2 = _x3(copy.deepcopy(geo0), copy.deepcopy(local0), programs)
+    expect("onboarding Fort Erie moves it from the work queue to the asymmetry branch",
+           "Fort Erie" in asym2 and "Fort Erie" not in queue2)
+
+    # Take Hamilton's content away: it must MOVE to the work queue.
+    programs = [r for r in copy.deepcopy(programs0)
+                if "Hamilton" not in (r.get("serves_municipalities") or "")]
+    local = [r for r in copy.deepcopy(local0)
+             if "Hamilton" not in (r.get("serves_municipalities") or "")]
+    asym3, queue3 = _x3(copy.deepcopy(geo0), local, programs)
+    expect("stripping Hamilton's content moves it from the asymmetry branch to the work queue",
+           "Hamilton" in queue3 and "Hamilton" not in asym3)
+    return ok
+
+
 def main():
     geo0, local0, programs0 = load("geography_crosswalk"), load("local_resources"), load("programs")
 
@@ -175,7 +232,10 @@ def main():
             ok = False
             print(f"✗ {name} — SLIPPED THROUGH. {why}", file=sys.stderr)
 
-    print(f"cross-surface negatives: {len(PROBES)} probe(s) + satisfiability — "
+    if not check_x3_split(geo0, local0, programs0):
+        ok = False
+
+    print(f"cross-surface negatives: {len(PROBES)} probe(s) + satisfiability + X3 split — "
           f"{'PASS' if ok else 'FAIL'}")
     return 0 if ok else 1
 
