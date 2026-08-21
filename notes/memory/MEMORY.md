@@ -70,4 +70,5 @@
 ## Industry notes (providers / professionals)
 - [LifePlan HQ — Empowering Ability](industry_notes/lifeplan_hq_empowering_ability.md) — Teardown of an adjacent continuity/life-planning SaaS: validations, new ideas (gap-detection, reusable profile), conflicts (benefits-as-feature, coach-vs-tool, single-user vs village).
 - [URL freshness bot-block false-negatives](url_freshness_bot_block_false_negatives.md) — A curl/WebFetch 404-or-refused on a gov/portal host is often bot-blocking, not a dead link; confirm in a real browser before repointing.
+- [211 sourcing compliance](source_compliance_211.md) — **211 family disallows our crawler (owner, 2026-08-21): no automated enumeration, ever.** Candidates kept but confirmed first-party; the recall loss (37–76% keyword-blind records) must be stated, not absorbed.
 - [Layer 1 URL freshness pass (2026-07)](layer1_url_freshness_pass_2026_07.md) — Henson/seg-fund pass: Layer 1 validated; 6-month trust window + RDSP age-49 fix + 11 URL repoints shipped LIVE; 3 open follow-ups.
