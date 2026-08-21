@@ -661,19 +661,23 @@ def _area_lead_in(group: dict) -> str:
         upper = sorted({r["upper_tier"] for r in _crosswalk_rows_for(group)
                         if r["municipality"] != group["short"] and r["upper_tier"]})
         county = upper[0] if len(upper) == 1 else " / ".join(upper)
+        the_county = county if county.lower().startswith("the ") else f"the {county}"
         return (f"{group['full'].upper()} is ONE service area holding municipalities of TWO "
                 f"DIFFERENT TIERS. {group['short']} itself is a single-tier city: it delivers "
                 f"both the upper-tier services (Ontario Works, child care, social housing) and "
-                f"the lower-tier ones (transit, recreation) for its own residents. {the} is "
-                f"ALSO the Service System Manager for {others_str} — the lower-tier "
-                f"municipalities of {county}. "
+                f"the lower-tier ones (transit, recreation) for its own residents. It is ALSO "
+                f"the Service System Manager for {others_str} — the lower-tier municipalities "
+                f"of {the_county}. "
                 f"⚠ DO NOT tell a family in {others[0] if others else 'those towns'} they are "
                 f"\"part of {group['short']}\" — they are not, and it is the kind of wrong that "
-                f"makes someone stop trusting the rest of the answer. They are in {county}. "
-                f"Their SOCIAL services (Ontario Works, child-care subsidy, social housing) come "
-                f"from {the}; their transit, recreation, property-tax and snow programs come "
-                f"from their OWN municipality and differ town by town. Bridge it as "
-                f"\"{the}, which is the service manager for {county}\".")
+                f"makes someone stop trusting the rest of the answer. They live in "
+                f"{the_county}. Their social-services SYSTEM is managed by {the}; that is a "
+                f"fact about who holds the designation, NOT about which counter they walk "
+                f"into — read the routing note below for who actually delivers each service "
+                f"here. Their transit, recreation, property-tax and snow programs come from "
+                f"their own municipality or their county and differ town by town. Bridge it "
+                f"as \"{the}, which is the service manager for {the_county}\" — never as "
+                f"\"{the}, which they are part of\".")
     extra = ""
     if group["separated"]:
         sep = " and ".join(group["separated"])
