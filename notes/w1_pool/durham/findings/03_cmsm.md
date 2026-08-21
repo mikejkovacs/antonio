@@ -689,3 +689,39 @@ Ministry of Children, Community and Social Services · Participation House ·
   Kerry's Place (18) are already carried.
 - **Register currency caveat, per the brief:** a registry is STRONG for existence and catchment,
   **WEAK for currency** — and this one proves it by carrying a URL that 404s.
+
+### ⚠ A NAME COLLISION IN DURHAM THAT WILL PRODUCE WRONG ANSWERS — two different "LEAP"s
+Both are live in Durham and they have nothing to do with each other:
+- **LEAP = Learning, Earning and Parenting** — the Region's own Ontario Works programme, on
+  `https://www.durham.ca/living-here/ontario-works-social-assistance/income-and-employment-supports-division-programming/`
+  (LOADED-OK, 200, 141,100 b). Region's words: *"Young and expectant parents **ages 16 to 25**
+  are eligible… This program is available if you **do not have your Ontario Secondary School
+  Diploma and receive financial assistance through Ontario Works**. LEAP assists participants in
+  obtaining their high school diploma; provides parenting support and resources; and help
+  finding and preparing for employment."* Delivered by the Region's **Income and Employment
+  Supports Division (IESD)** through "our Community Resource Centre, workshops and support
+  groups."
+- **LEAP = Low-income Energy Assistance Program** — the utility shut-off grant, whose Durham
+  intake agent is **Community Development Council Durham** (found by the `01_municipal` finder
+  off a Town of Ajax page, and independently confirmed on durham.ca's own
+  `/living-here/living-with-low-income/housing-outreach-…/` page, which lists LEAP among the
+  utility-arrears routes).
+**Both sides quoted above.** Any Durham row or answer using the bare string "LEAP" is
+ambiguous; disambiguate on the expansion, not the acronym.
+- **Disability hook on the OW LEAP:** ⚠ **none** — it is an OW + no-diploma + age-16-to-25 gate.
+  **Routing knowledge, not a family row.** Recorded because of the collision, not for its own
+  sake.
+
+### IESD employment routing set (recorded as routing knowledge, no disability gate published)
+The Region names these as the Durham job-help set: Agilec · **Centre D'Emploi Francophone De
+Durham** · Durham College (Oshawa Community Employment Services) · Durham Region Unemployed
+Help Centre · Employment Ontario · Global Experience Ontario · John Howard Society · **META
+(Making Employment Transitions Attainable)** · Second Career · Service Canada · VPI Working
+Solutions · YMCA Durham Employment and Community Services. Education/upgrading: Archbishop
+Anthony Meagher Catholic Continuing Education Centre · Clarington Centre for Individual Studies ·
+**Durham Alternative Secondary School (DASS), 16–20** · **Durham Continuing Education (E.A.
+Lovell), 21 and older** · Durham College · UOIT.
+⚠ **No disability gate is published for any of them on this page** — this corroborates sibling
+`04_provlocal_sub1.md`'s finding that only one Durham employment provider carries a real
+disability gate, and it corroborates it **from the Service Manager's own side**. Recorded as a
+universal service, not an absence.
