@@ -1,5 +1,389 @@
-# London (City of London + Middlesex County's eight) — modality 03_cmsm — FINDINGS
-# Service System Manager layer, walked silo by silo. Model: Opus. Status: IN PROGRESS (skeleton written early per brief).
+# London (City of London + the County of Middlesex's eight) — modality `03_cmsm` — FINDINGS
+**The Service System Manager layer, walked silo by silo. Model: Opus.**
 
-## Headline: the two-body answer, per silo (filled in below as evidence lands)
+> ⚠ **THE ONE THING TO CARRY OUT OF THIS FILE.** This area has **TWO service-manager surfaces**.
+> The **City of London holds the designation for all nine municipalities** — but for the eight
+> Middlesex municipalities the **County of Middlesex Human Services** is the body a family
+> actually deals with for most of it. A Strathroy-Caradoc family sent to the designated manager
+> for Ontario Works walks into the wrong building. **Never write a Middlesex family as "part of
+> London".**
 
+---
+
+## THE PER-SILO ANSWER TO "WHICH BODY DOES A FAMILY IN THE EIGHT DEAL WITH?"
+
+| # | silo | City of London residents | the EIGHT Middlesex municipalities | settled by |
+|---|---|---|---|---|
+| 1 | **Ontario Works + discretionary benefits** | **City of London** (Life Stabilization) | **County of Middlesex** Human Services — offices **Strathroy · London (399 Ridout St N) · Parkhill · Glencoe** | County page: *"To qualify for financial assistance from Middlesex County, you must be a resident of Middlesex County."* / County discretionary page: *"residents of the City of London are not eligible for Middlesex County Discretionary Benefits"* |
+| 2a | **Social housing / RGI registry** | **City of London** — Housing Access Centre | **City of London** — Housing Access Centre (County provides a Community Navigator, 519-930-1012) | County: *"The County of Middlesex works in partnership with the City of London… visit the City of London's Homeless Prevention and Housing webpage and complete an application."* |
+| 2b | **Ontario Renovates** | **City of London** — Municipal Housing | **City of London** — Municipal Housing (the County page is a derivative front door) | City: *"The property must be the sole and principal residence located within London or Middlesex County."* |
+| 2c | **Homelessness Prevention (HPP), Urgent & Immediate Assistance, Home Ownership Assistance, LEAP** | City of London equivalents | **County of Middlesex** | County Human Services tree |
+| 3a | **Child-care fee subsidy** | **City of London** (Neighbourhood and Children's Services, 519-661-4834) | **County of Middlesex** Children's Services (519-434-7321 ext. 2289) | ⚠ **NEW, FIRST-PARTY, AND IN THE POLICY NOT THE SERVICE PAGE** — see §3.1 |
+| 3b | **Child-care WAITLIST** | **shared** — one registry | **shared** — one registry (OneHSN / "OneList", `london.onehsn.com`) | its own title: *"City of London & County of Middlesex \| Child Care Waitlist"* |
+| 3c | **Special Needs Resourcing (inclusion support in licensed child care)** | **ONE agency for both: All Kids Belong, at Merrymount** | **ONE agency for both: All Kids Belong, at Merrymount** | ⚠ **NEW — see §3.3. Neither service manager publishes this on its own site.** |
+| 4 | **Residential-care / domiciliary-hostel per-diem** | *(in progress — sub-agent)* | *(in progress — sub-agent)* | |
+| 5 | **Property-tax relief (Municipal Act s.319)** | **City of London** — but it is **not published anywhere on london.ca** | **the LOWER-TIER municipality** (property-tax administration sits at the lower tier in this county) | see §5 |
+| 6 | **Long-term care** | **City of London** — Dearness Home | **County of Middlesex** — Strathmere Lodge (Strathroy) | both first-party |
+
+---
+
+## SILO 2 — HOUSING
+
+### Ontario Renovates — home repair and accessibility funding (⚠ **the defect is CONFIRMED**)
+
+**Read the defect finding in `01_municipal.md` first — it found this and quoted both sides. I
+re-loaded the City side FIRST-HAND to independently verify the City half of the quote, because
+the brief's rule is that a correction cannot be evidenced from one side.**
+
+- **What it is:** A **one-time 10-year FORGIVABLE loan up to $25,000** for home repairs and/or
+  accessibility modifications, with **the first $5,000 of accessibility work an outright grant**.
+- **Who runs it:** **City of London — Municipal Housing.** Federally and provincially funded,
+  municipally delivered in the City's Service System Manager role.
+- **Which municipalities: ALL NINE.** One of the few silos where the designation and the counter
+  are the same body for a Middlesex family.
+- **Catchment, verbatim:** *"The property must be the sole and principal residence located
+  within London or Middlesex County."*
+- **Disability hook, verbatim (and NOT seniors-only):** *"to provide financial assistance to
+  low-to-moderate income seniors aged 60 or older and individuals with disabilities to increase
+  accessibility and/or complete essential repairs in their home"*; under Eligibility criteria:
+  *"Seniors aged 60 or older and/or persons with disabilities."* **The "and/or" is load-bearing —
+  a person with a disability qualifies at any age**, which puts this squarely in the 0–65
+  population. Also: *"Additional documentation, such as a medical form, may be requested for
+  accessibility modification eligibility assessment."*
+- **⚠ THE DEFECT, CONFIRMED — City side quoted first-hand by me, County side by `01_municipal`:**
+  - **City of London page, verbatim, character-for-character:**
+    *"A one-time 10-year forgivable loan up to $25,000 for home repairs and/or accessibility
+    modifications."* / *"If approved for accessibility modifications, the first $5,000 is a
+    one-time grant"*
+  - **County of Middlesex page, as recorded by `01_municipal.md`:**
+    *"a one-time 10-year **loan** up to $25,000 for home repairs · a one-time **grant up to
+    $5,000** for home accessibility modifications."*
+  - **The County drops the word "forgivable".** A Middlesex family reading their own County's
+    page sees an offer to take on a **$25,000 debt**. The same family reading the City's page —
+    the administering body's own page — sees a loan that is **written off over ten years**. That
+    difference plausibly decides whether a family applies at all. **Ship the City's wording.**
+  - A second drift the same way, City side verified by me: the City says *"Total household
+    **liquid** assets at or below $30,000 (including TFSA's, GIC's, bonds, mutual funds, savings
+    accounts)"*; the County says *"Total household **assets**"* — which reads as though the house
+    itself counts, and is far stricter than the programme is.
+  - A third: the City publishes **housingprograms@london.ca** and **519-661-2489 ext. 7831**; the
+    County publishes **housing@london.ca** with no phone.
+- **⚠ THE MCCSS/MOH EXCLUSION, PRECISELY — and it collides with the carried row `prog_hvmp`.**
+  Verbatim from the City page's "Ineligible projects" list:
+  > *"Projects receiving funding from the Ministry of Health, Ministry of Community and Social
+  > Services, or other capital support programs"*
+  **Read it exactly: the exclusion bites on the PROJECT, not on the applicant and not on the
+  person's benefit status.** It is listed under *"Ineligible projects for Ontario Renovates
+  Program funding"*, alongside project-level items (*"Work started or completed before program
+  approval"*, *"Central air conditioning"*). So:
+  - A family **on ODSP** (an MCCSS programme) is **not** thereby excluded — income assistance is
+    not project funding. Only the specific ramp/lift/bathroom being funded elsewhere is excluded.
+  - **`prog_hvmp` (Home and Vehicle Modification Program) is administered by March of Dimes on
+    behalf of the Ministry for Seniors and Accessibility** — note that is *neither* MOH *nor*
+    MCCSS by name, so HVMP falls under the exclusion only via the catch-all *"or other capital
+    support programs"*. **That is a real ambiguity and it should be modelled as one**, not
+    asserted either way: HVMP is a capital modification programme and is the obvious intended
+    target, but it is not named. A family should be told to disclose the HVMP application and let
+    Municipal Housing rule, rather than be told flatly that they cannot stack.
+  - **ADP (MOH) IS squarely inside the exclusion** — it is named by ministry.
+  - ⚠ The same list separately excludes *"Supportive care, nursing care or therapeutic
+    equipment"*, which is a **second, independent** bar on the equipment side.
+- **Operational terms the earlier pass did not carry (all verbatim, City page):**
+  *"Home repairs must begin within **60 days** of the Letter of Agreement"* ·
+  *"Accessibility modifications must begin within **30 days** of the Letter of Agreement"* ·
+  *"All approved work must be completed by the **end of the calendar year**"* ·
+  *"**Payments are made directly to homeowners, not contractors**. Homeowners are responsible for
+  paying their contractors."* · *"Payments are issued within approximately **15 business days**
+  after all required completion documents have been received and approved"* ·
+  *"Any project costs that exceed the approved funding amount are the homeowner's
+  responsibility."* · *"Applications are processed on a **first-come, first-served basis until
+  funds are depleted**."*
+  ⚠ **"Payments are made directly to homeowners, not contractors" is a cash-flow trap for a
+  low-income family** — they must pay the contractor and wait ~15 business days, on a $25,000 job.
+  This is the opposite of the HVMP convention (`prog_hvmp` pays the vendor by EFT), and a
+  caregiver who assumes the HVMP model will be caught out.
+- **Income / property tests:** gross household income **≤ $95,000** (previous year's Notice of
+  Assessment, **line 15000**) · liquid assets **≤ $30,000** · property tax **assessment** value
+  **≤ $320,000** (*"not fair market value/resale value"*) · mortgage and property taxes up to date
+  · insured for full value · **one lifetime shot** (*"Applicants who had previously received
+  Ontario Renovates Program funding"* are ineligible).
+- **How to apply:** the **2026 Homeowner Application** package —
+  `https://london.ca/sites/default/files/2026-06/Homeowners%20Package_2026.pdf` (link extracted
+  from the page's raw HTML). Three contractor estimates per project, each with the contractor's
+  HST number.
+- **⚠⚠ THE APPLICATION FORM SAYS THINGS THE WEB PAGE DOES NOT, AND TWO OF THEM DECIDE
+  ELIGIBILITY.** I downloaded and text-extracted the **2026 Homeowner Package**
+  (`https://london.ca/sites/default/files/2026-06/Homeowners%20Package_2026.pdf`, **LOADED-OK**,
+  200, 337,245 b, `application/pdf`, 10 pages, extracted with `pypdf`). It is stamped
+  **"Revised April 2026"** on every page — the best currency evidence in this whole silo. Five
+  deltas against the web page, all verbatim from the form:
+
+  1. **⚠ THE DISABILITY IS NARROWED TO A *PHYSICAL* DISABILITY — AND ONLY IN THE FORM.**
+     Form, §5 Scope of Accessibility Modifications:
+     > *"All requested accessibility modifications must be directly related to a household
+     > member's **physical** disability. Additional medical documentation may be required to
+     > support your request."*
+     The **web page** says only *"Seniors aged 60 or older and/or persons with disabilities"* —
+     no qualifier anywhere. **A family whose child has autism, a developmental disability or a
+     mental-health diagnosis reads the page and believes they qualify; the form they eventually
+     fill in says otherwise.** This is precisely the measured trap the brief names ("Independent
+     Living" required a permanent PHYSICAL disability). **Both sides quoted; ship the form's
+     limit, because it is the instrument that is actually adjudicated — but ship the page's
+     wording too, because that is what the family will have read.**
+  2. **⚠ THE ASSET TEST EXCLUDES THE RDSP — AND ONLY THE FORM SAYS SO.** Form, Terms and
+     Conditions §10:
+     > *"Total household assets (excluding RRSP's, **RDSP's**, RRIF's, and RESP's, vehicles, and
+     > furniture) cannot exceed $30,000."*
+     The web page's version — *"Total household liquid assets at or below $30,000 (including
+     TFSA's, GIC's, bonds, mutual funds, savings accounts)"* — **never mentions the RDSP.** For a
+     disability household the **RDSP is very often the single largest asset they hold**, and a
+     family that reads only the page will conclude they are over the $30,000 line and not apply.
+     **This is the most valuable sentence I found in this modality.** (Note it also cuts the other
+     way from the County's "total household assets" phrasing: the form's *"total household
+     assets"* wording matches the COUNTY's, but with an exclusion list that makes it behave like
+     the CITY's "liquid".)
+  3. **The $5,000 grant has a six-month occupancy condition the page omits.** Form:
+     *"If approved for accessibility modifications, the first $5,000 is a one-time non-repayable
+     grant, **provided the homeowner occupies the dwelling for at least six (6) months after
+     receiving payment**."* And §7: the Promissory Note commits the homeowner to *"own and occupy
+     the dwelling for at least six (6) months, beginning on the first day of the month after the
+     final payment is issued."*
+  4. **The forgiveness mechanic, stated only in the form.** §6: *"the homeowner agrees to a ten
+     (10) year forgiveness period starting from the date of the final loan advance, with the loan
+     **forgiven at a rate of ten percent (10%) per year**"*, and the overview adds *"provided the
+     homeowner complies with all terms of the loan agreement, including **maintaining the property
+     as their sole and principal residence**."* **So selling or moving inside ten years makes the
+     unforgiven balance repayable** — the page never says this, and it is the answer to "what
+     happens if we have to move Mum into long-term care?"
+  5. **⚠ The prior-funding bar is WIDER in the form: it attaches to the PROPERTY, not the
+     applicant.** The page bars *"Applicants who had previously received Ontario Renovates Program
+     funding."* The form asks: *"Has **the property** in need of renovations previously received a
+     grant or loan assistance for renovations? If yes, please provide the program name, date, case
+     number, and nature of repairs."* **A family that BOUGHT a home a previous owner had renovated
+     under the programme is inside the form's question and outside the page's rule.** Unsettled
+     whether it disqualifies or merely triggers review — but a family must disclose it.
+  Two more, smaller: the form adds *"therapeutic care, supportive care, and **portable assistive
+  equipment** are not eligible"* (the page says only "supportive care, nursing care or therapeutic
+  equipment" — **"portable assistive equipment" is the ADP boundary made concrete**); and the form
+  publishes a review timeline the page does not — *"The City of London reviews applications within
+  **thirty (30) business days**."* The form also offers help: *"If you are having difficulty
+  completing this application, please contact us for a **referral to an agency that can assist
+  you**."*
+  ⚠ **A CONTACT TYPO INSIDE THE FORM ITSELF, BOTH SIDES QUOTED.** Its cover page says
+  *"519-661-2489 (**ext.7831**)"*; its privacy notice five pages later says *"Tel: 519-661-CITY
+  (2489) **Ext. 7381**"*. The web page independently gives **7831**, so **7381 is a transposition
+  — do not propagate it.**
+- **URLs:** `https://london.ca/living-london/building-renovating/home-repair-accessibility-funding`
+  — **LOADED-OK** (200, 213,817 b, **browser User-Agent**; content verified by the presence of the
+  eligibility and exclusions prose, not by byte count).
+- **Contact:** housingprograms@london.ca · 519-661-2489 ext. 7831.
+- **Currency evidence:** page header *"Now accepting applications for **2026**!"*; the application
+  package is served from a **`/2026-06/`** path; a **2025** CRA Notice of Assessment is required,
+  which is only consistent with a 2026 intake.
+- **Confidence:** **HIGH.**
+- **Already carried?** `grep -i 'renovates' data/` → 6 hits, **none London or Middlesex**
+  (`prog_hamilton_ontario_renovates_pwd`, `prog_peel_renovates`, `prog_simcoe_ontario_renovates`,
+  `prog_york_home_repair_program`, a mention in `loc_county_simcoe_social`). **One row per service
+  manager is the established convention** — a London/Middlesex row is a new instance, not a
+  duplicate. ⚠ Model the interaction with **`prog_hvmp`** explicitly.
+
+---
+
+## SILO 3 — CHILDREN'S SERVICES
+
+### 3.1 ⚠ Child-care fee subsidy — the residency gate is in the COUNCIL POLICY, not the service page
+
+This is the brief's "read the policy, not the service page" lesson firing exactly as described.
+
+- **The service page** (`https://london.ca/living-london/community-services/child-care-early-learning-programs/child-care-fee-subsidy-program`, **LOADED-OK** 200, 209,754 b, browser UA) says only, softly: *"Be living in London with children 12 years or younger."*
+- **The COUNCIL POLICY** (`https://london.ca/council-policies/child-care-policies`, **LOADED-OK**
+  200) states it as a rule, numbered: **§4.7 — *"That parents reside within the City of
+  London."*** **This is the mirror-image sentence to the County's *"residents of the City of
+  London are not eligible for Middlesex County Discretionary Benefits"*, and it settles silo 3
+  from the City side in the City's own words.**
+- **Disability hooks, verbatim from the service page** — *"Be working, going to school, have a
+  **social or medical need**, or **a child who needs extra support**"*, and under "Who can apply":
+  *"Receiving **Ontario Disability Support Program (ODSP)** benefits"* and *"Experiencing a
+  **social or special need (parent/caregiver or child)**"*. **ODSP recipiency is a qualifying
+  route in its own right, and the child's own need is a separate route from the parent's work.**
+- **⚠ The disability route has a GATEKEEPER the service page states only in passing and the
+  policy states as a rule.** Policy **§4.2**: *"That parent(s) eligible for subsidy based on their
+  child(ren)'s needs or parental needs **must be referred to the City by a recognized social
+  service agency or health care professional**."* The instrument is the **"Therapeutic referral
+  form for child care"**, published in English and French on the service page. **A family cannot
+  self-refer on the disability route** — this is the single most decision-relevant fact in this
+  silo and it is not on the front of the page.
+- **⚠ Policy §4.13 — a hard limit that hits disabled children hardest:** *"That the City of London
+  will **not assume transportation costs** but rather will continue to enter into agreements with
+  child care and early years programs and services throughout the City in a variety of localized
+  areas so that child care is available for children near their homes or their parent(s)'
+  workplace."* A child who needs a specific centre for accessibility reasons gets no travel help.
+- **Other policy terms:** §4.1(i) immediate placement for children *"assessed by a recognized
+  referral agency to be at a level of risk"* and for children whose parents leave social
+  assistance · §4.4 siblings 0–12 at the Administration's discretion · §4.5 review **at least
+  every twelve months** · §4.8 *"when the budget allocation is projected to be at its maximum for
+  the current year, no new placements shall be considered and a **waiting list** shall be
+  established"* — i.e. **allocated, not guaranteed**.
+- **Legislation reference, verbatim:** *"The following aligns with **Section 8 Ontario
+  Regulations 138/15**"* (Child Care and Early Years Act, 2014).
+- **⚠ If funding runs out:** *"If funding is not available, eligible children will be placed on a
+  waitlist. **Your waitlist date is the date all required documents are received.**"*
+- **Appeal — a real, dated route:** *"You must submit your appeal in writing **within 30 days** of
+  receiving your decision… **Appeals are reviewed within 5 business days**."* To *Manager, Child
+  Care Fee Subsidy, 355 Wellington St, Suite 248, P.O. Box 5045, London, ON N6A 3N7*, or through
+  the Children's Services Portal with subject line **APPEAL**.
+- **⚠ A CORRECTION, BOTH SIDES QUOTED — the postal code for the SAME address differs between the
+  province and the City.** Ontario's Service System Managers page gives *"355 Wellington Street,
+  Suite 248, P.O. Box 5045, London, Ontario **N6A 4L6**"*; the City's own fee-subsidy page gives
+  *"355 Wellington St, Suite 248, P.O. Box 5045, London, ON **N6A 3N7**"*. **Prefer the City's own
+  — it is first-party for its own mailing address** — but do not silently drop the other; a
+  verifier should confirm which the post office honours.
+- **Contact:** Child Care Fee Subsidy Office, **childcare@london.ca**, **519-661-4834**.
+- **Currency evidence:** *"Last modified: **Wednesday, August 05, 2026**"* on the service page;
+  *"Last modified: **Wednesday, June 04, 2025**"* on the council policy.
+- **Confidence:** **HIGH.**
+- **Already carried?** No London/Middlesex child-care subsidy row.
+
+### 3.2 The waitlist is ONE registry for both bodies — "OneHSN" and "OneList" are the same thing
+- **What it is:** a single online licensed-child-care waitlist covering **both** service-manager
+  territories. Its own title is *"City of London & County of Middlesex | Child Care Waitlist"*
+  (`https://london.onehsn.com/`).
+- **⚠ It travels under TWO names and a family will meet both.** The County calls it **OneHSN**
+  (*"you must create an account within OneHSN"*); the London-Middlesex family portal
+  `familyinfo.ca` calls it **"OneList - Wait List"** — *"(Also known as the OneList) The Waitlist
+  is an online directory to assist families in finding licensed child care programs in the city
+  of London or county of Middlesex."* **Carry both names as aliases** or a family searching one
+  will not find the other.
+- **The referral is compulsory:** County page, verbatim — *"If you contact a program directly to
+  be placed on their waitlist, you will be redirected to OneHSN."*
+- **⚠ But the waitlist and the SUBSIDY are different queues with different owners.** One list;
+  two subsidy administrators (§3.1). A family can be on the shared list and be applying for money
+  to the wrong body.
+- **Confidence:** HIGH on the shared registry; MEDIUM on the alias claim (two sources, both
+  describing the same host).
+
+### 3.3 ⚠ SPECIAL NEEDS RESOURCING — **All Kids Belong (AKB), at Merrymount** — the headline find of this silo
+**Neither service manager publishes this on its own site.** `london.ca`'s entire child-care tree
+carries **no** SNR/inclusion page (I grepped the raw HTML of both child-care pages and the full
+3,568-URL sitemap for `special needs`, `resourcing`, `resource consultant`, `inclusion support` —
+zero hits outside navigation chrome). **A London family whose child needs inclusion support in
+licensed child care gets nothing from the Service System Manager's own website.**
+
+- **What it is:** the area's **Special Needs Resourcing** service — free Resource Consultants who
+  support the inclusion of a child with a disability in a licensed child-care setting.
+- **Who runs it:** **Merrymount Family Support and Crisis Centre** (charity; charitable
+  registration **107692303RR0001**), **1064 Colborne Street, London, ON N6A 4B3**.
+- **⚠ Which municipalities: ONE agency covers BOTH service-manager surfaces** — the City of
+  London **and** all eight Middlesex municipalities. Corroborated from the Middlesex side by the
+  London-Middlesex family portal's *Child Care in Middlesex County* page, which carries the AKB
+  description under the heading *"Children with Special Needs in Licensed Child Care"*.
+- **Disability hook, verbatim (first-party):** *"All Kids Belong promotes the inclusion of
+  children with diverse needs into licensed child-care settings. All Kids Belong provides support
+  to community child-care programs and Before/After School Programs by enhancing their staff's
+  knowledge and skills in working with families and children with diverse needs."*
+  ⚠ **Note the vocabulary drift and carry both**: Merrymount's own page says **"diverse needs"**;
+  the familyinfo.ca description of the same programme says **"special needs"** twice. A family
+  searching the provincial term will not match the operator's own wording.
+- **Settings covered, verbatim:** *"licensed child-care settings"* and *"community child-care
+  programs and Before/After School Programs"*; the familyinfo listing adds licensed home child
+  care, EarlyON and camps.
+- **What a Resource Consultant actually does, verbatim:** *"Resource Consultants provide case
+  management for families using an integrated service model… They provide referrals to other
+  community supports and share community information. They deliver training, **facilitate
+  transitions**, support **developmental screening**, and support the overall integrated system of
+  services."*
+- **Ages:** not stated on Merrymount's own page. Secondary sources give **birth to 12**. **Treat
+  the age range as MEDIUM confidence** until a first-party statement is found.
+- **Cost:** not stated on the AKB page. Provincially, SNR is *"provided at no additional cost to
+  parents."* — **do not ship "free" on that basis alone**; it is a provincial framework statement,
+  not this operator's.
+- **How to apply — and this is the good part:** *"A family **or** service provider can make a
+  referral to the program by calling All Kids Belong… The Resource Consultant assigned to your
+  child's program will discuss your situation with you and explore the support options
+  available."* **A family CAN self-refer** — unlike the fee-subsidy disability route (§3.1),
+  which requires a professional's therapeutic referral.
+- **⚠ CONTACT — A CORRECTION, BOTH SIDES QUOTED. Do not ship 519-434-8247.** A web-search summary
+  gave the referral line as **519-434-8247**. **Two independent first-party-or-near pages give
+  519-434-6848 ext. 270**: Merrymount's own AKB page — *"calling All Kids Belong 519-434-6848
+  ext.270 or sending an email to akb@merrymount.on.ca"* — and familyinfo.ca — *"calling All Kids
+  Belong 519-434-6848 Ext.270"*. **519-434-6848 is also Merrymount's main switchboard**, printed
+  in its own page footer, which is what makes the extension form coherent and the other number
+  not. **Ship 519-434-6848 ext. 270 and akb@merrymount.on.ca.**
+- **URLs:** `https://www.merrymount.on.ca/all-kids-belong-program` — **LOADED-OK** (200, content
+  verified by the presence of the programme prose) · `https://familyinfo.ca/en/88/Child_Care_in_Middlesex_County/`
+  — **LOADED-OK** (200) · `https://www.merrymount.on.ca/how-to-access-our-services` — LOADED-OK.
+- **Currency evidence:** the page carries a parent testimonial and a **© 2024 Merrymount** notice;
+  the organisation's charitable registration is live. ⚠ **This is the weakest link in the block** —
+  I have no dated 2025/2026 artifact for AKB specifically. A verifier should get one.
+- **Confidence:** **HIGH** that AKB is the SNR service and that one agency covers both bodies;
+  **MEDIUM** on ages and on 2026 currency.
+- **Already carried?** `grep -i 'merrymount\|all kids belong'` on `data/programs.csv` and
+  `data/local_resources.csv` → **no hits**. New.
+- **⚠ The measured "one of four rendered, three HTML-only" trap: TESTED AND NOT REPRODUCED HERE.**
+  I grepped the raw HTML of the AKB page, the Merrymount access page and the familyinfo Middlesex
+  child-care page for `Childreach`, `Special Needs Resourc*`, `Resource Consultant`, `TVCC`,
+  `Thames Valley Children`, `Investing in Children`, `accordion`, `<details`. **Only Merrymount /
+  All Kids Belong / "Resource Consultants" appear.** No hidden second agency on these three pages.
+  The County-side test (the County's own Children's Services and MCSN pages) is running as a
+  sub-agent task — see the hunt record.
+- **Cross-modality leads surfaced in the same page, handed on rather than worked:** Middlesex
+  **"Community Connectors"** (*"fundamental to helping Middlesex County families get connected to
+  the services and supports they need"*) and **"Middlesex Family Connections"** — both on
+  familyinfo.ca, both distinct from the County's Community Navigator (519-930-1012).
+
+---
+
+## SILO 5 — PROPERTY-TAX RELIEF (Municipal Act s.319)
+
+### City of London — the programme is MANDATORY IN LAW and PUBLISHED NOWHERE
+- **⚠ Independent corroboration of Phase A and `01_municipal`, by a third method.** I fetched
+  `https://london.ca/government/property-taxes-finance/property-taxes` (**LOADED-OK**, 200) and
+  `https://london.ca/council-policies/tax-collection-policy` (**LOADED-OK**, 200) and grepped the
+  extracted text of both for `defer|relief|low.income|disab|senior|rebate|319|charit`. **Every
+  single hit was navigation chrome** ("Seniors' centres and satellites", "Resources for Londoners
+  with Disabilities"). **Neither page contains one word about tax relief or deferral for
+  low-income seniors or persons with disabilities.** I also grepped the full 3,568-URL sitemap:
+  the only tax-relief page London publishes is for **Royal Canadian Legion branches**.
+- **⚠ But an absence on the website is NOT an absence of the programme, and here the law settles
+  it.** **Municipal Act, 2001 s.319 makes the deferral/cancellation programme MANDATORY** for a
+  single-tier municipality. London is single-tier. **So London necessarily has one**, and Phase A
+  recovered its terms from a council submission (`https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=114831`):
+  created **1988**; assessed value **under $300,000**; owner on a provincial support programme
+  **such as ODSP**; **only the portion of tax triggered by a recent assessment increase is
+  deferrable**; *"there were no assessment increases from 2022 to 2024, so no one qualified for
+  those years"*; **two people enrolled** as of 2024. A CBC report adds an **income test below
+  $50,331** — ⚠ recorded as MEDIUM, secondary-source only, not seen first-party.
+- **⚠ THE HONEST FINDING IS NOT "LONDON HAS TAX RELIEF" — IT IS THAT IT MOSTLY DOES NOT PAY OUT.**
+  Saying "London has property-tax relief for people with disabilities" without the
+  assessment-increase mechanic would badly mislead a caregiver: the relief attaches to the
+  *increase*, not to the bill, so in a year with no reassessment increase it is worth **nothing**.
+  **Two enrolments city-wide is the number that tells the truth.**
+- **Currency / what changed:** a March 2025 report, *"Considerations for an updated low-income
+  seniors and low-income persons with disabilities Tax Deferral Program"*, was tabled after a
+  2024 councillor motion (CBC, 2024). **UNSETTLED: whether anything was enacted by August 2026.**
+  Nothing on london.ca reflects a change, but london.ca did not publish the 1988 programme either,
+  so its silence is not evidence.
+- **Practical answer for a London family:** the programme is not findable online; **phone the
+  City and ask for the low-income seniors / low-income persons with disabilities tax deferral by
+  name**, and expect to be asked about a recent assessment increase.
+- **Confidence:** **HIGH** that nothing is published; **HIGH** that a programme exists (statutory
+  duty + council document); **MEDIUM** on the current terms; **LOW/UNSETTLED** on 2026 status.
+
+### The eight Middlesex municipalities — the tier question
+Property-tax administration sits at the **lower tier** in this county (County's own "Who Does
+What?" page), so **a County page is not evidence for Newbury**. Phase A found Middlesex Centre
+publishing concrete terms (**assessed value ≤ $150,000** plus **GIS or ODSP**) and flagged that a
+**second** of the eight publishes relief, on a page **its own sitemap omits**. ⚠ **s.319 attaches
+to the UPPER tier in a two-tier county** — which is why the instrument question matters: if the
+governing by-law is a **County** by-law, the other seven municipalities *have* the programme and
+merely do not publish it, and the right answer to a Strathroy-Caradoc family is **"phone your
+municipal office and ask by name"**, not "you don't have this."
+*Assigned to the County sub-agent — see the hunt record for the verdict.*
+
+---
+
+## SILOS 1, 4 and 6 — in progress via declared sub-agents
+Silo 1 (the discretionary layer, both bodies), silo 4 (residential-care per-diem), silo 6
+(Dearness Home / Dearness Adult Day age bound / Strathmere Lodge) are being worked by the two
+declared Opus sub-agents into `03_cmsm_sub_city.md` and `03_cmsm_sub_county.md`. **Those two
+files are part of this modality's output** and are merged in below as they land.

@@ -1,7 +1,144 @@
-# London — modality 03_cmsm — HUNT RECORD
-# Model: Opus. Status: IN PROGRESS (skeleton written early per brief).
+# London — modality `03_cmsm` — HUNT RECORD
+**Model: Opus.** Two declared Opus sub-agents, one level deep, neither permitted to spawn children.
 
 ## Setup
-- Read `notes/w1_pool/00_finder_brief.md` in full and `notes/w1_pool/london/00_phase_a.md` in full (1,074 lines, two Read calls).
-- Read sibling modality outputs' headings to find white space: `findings/01_municipal.md`, `02_211index.md`, `04_provlocal.md`.
-- Confirmed ZERO coverage anywhere in the pool for: domiciliary hostel / residential-care per-diem, special needs resourcing (SNR), Canada-Ontario Housing Benefit beyond one line, the City of London discretionary-benefits list.
+- Read `notes/w1_pool/00_finder_brief.md` in full and `notes/w1_pool/london/00_phase_a.md` in full
+  (1,074 lines; two Read calls — the first paged at 748 lines).
+- Read the sibling modality outputs' headings first to find white space:
+  `findings/01_municipal.md`, `02_211index.md`, `04_provlocal.md` (+ their sub-files).
+  **Confirmed ZERO coverage anywhere in the pool** for: Special Needs Resourcing, the
+  domiciliary-hostel / residential-care per-diem class, the City's discretionary-benefit item
+  list, and the Canada-Ontario Housing Benefit beyond a single line. Those became the lane.
+- `01_municipal.md` had already found the Ontario Renovates wording defect and quoted both sides.
+  I did **not** re-derive it; I re-loaded the **City** side first-hand (a correction cannot be
+  evidenced from one side) and then went past it into the **application form**, which nobody had
+  opened and which turned out to carry the two eligibility facts that actually decide cases.
+
+## Tooling — what was true on these hosts today
+
+**`london.ca` — the UA gate is REAL, and Phase A's "it's transient, just retry" rule is WRONG.**
+Every one of my `london.ca` fetches carried
+`-A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36'`
+and **every one returned 200 on the first attempt, with no retries at all** — sitemap index,
+both sitemap pages, 6 content pages and a 337 KB PDF. That is consistent with the task brief's
+measured finding (15 controlled retries all 403'd; a browser UA returned 200 immediately) and
+inconsistent with Phase A correction 3. **Carry the UA rule.** `--compressed` throughout.
+
+**Sitemap enumeration beat search everywhere.** `london.ca/sitemap.xml` is a 299-byte *index*;
+`?page=1` and `?page=2` gave **3,568 URLs**. `middlesex.ca/sitemap.xml` gave **1,567 URLs**.
+Between them they produced every path I used. ⚠ Note `curl -w '%{size_download}'` reports the
+**compressed** byte count when `--compressed` is used — 30,451 bytes of sitemap is 1,567 URLs, not
+a truncated file. Two agents in this area have now recorded that byte figure as if it were the
+document size.
+
+**Nav-only partial render (the mid-task warning): tested, not reproduced on `london.ca`.** Every
+page I extracted was verified by the **presence of the content I came for** — the Ontario
+Renovates eligibility list, the numbered §4.x policy clauses, the fee-subsidy appeal paragraph —
+not by status code or byte count. london.ca pages run ~200–215 KB of which the large majority is
+navigation chrome, so a byte-floor check on this host would be meaningless in either direction.
+
+**PDF extraction:** `curl` → `pypdf` worked directly on the Ontario Renovates package; no WebFetch
+binary-path dance needed.
+
+## Every source I ran, including the empty ones
+
+| # | source / query | result |
+|---|---|---|
+| 1 | `https://london.ca/sitemap.xml` (browser UA) | 200, 299 b — a sitemap **index** naming `?page=1..2` |
+| 2 | `https://london.ca/sitemap.xml?page=1` and `?page=2` | 200 both; **3,568 URLs** combined |
+| 3 | `https://www.middlesex.ca/sitemap.xml` | 200; **1,567 URLs** |
+| 4 | `https://london.ca/living-london/building-renovating/home-repair-accessibility-funding` | **LOADED-OK** 200, 213,817 b. Full Ontario Renovates prose |
+| 5 | `https://london.ca/sites/default/files/2026-06/Homeowners%20Package_2026.pdf` | **LOADED-OK** 200, 337,245 b, `application/pdf`, 10 pp, 18,905 chars extracted. **The single highest-value artifact of this run** |
+| 6 | `https://london.ca/living-london/community-services/child-care-early-learning-programs/child-care-fee-subsidy-program` | **LOADED-OK** 200, 209,754 b. "Last modified: Wednesday, August 05, 2026" |
+| 7 | `https://london.ca/living-london/community-services/child-care-early-learning-programs/child-care` | **LOADED-OK** 200 — but it is a **three-card landing page with no service content**. Not a partial render; that is all it is |
+| 8 | `https://london.ca/council-policies/child-care-policies` | **LOADED-OK** 200. **§4.7 residency gate + §4.2 referral gate + §4.13 no-transport rule** — the three best sentences in silo 3 |
+| 9 | `https://london.ca/government/property-taxes-finance/property-taxes` | **LOADED-OK** 200. **EMPTY on relief/deferral** — every `defer\|relief\|low.income\|disab\|senior\|rebate\|319` hit was nav chrome |
+| 10 | `https://london.ca/council-policies/tax-collection-policy` | **LOADED-OK** 200. **EMPTY on relief/deferral**, same test |
+| 11 | `london.ca` sitemap grepped for `special\|inclusion\|resourc` | **EMPTY of any SNR page.** Only "Resources for Londoners with Disabilities", committee-calendar noise and unrelated by-laws |
+| 12 | `https://pub-london.escribemeetings.com/` | 200, 85,923 b, but **no `<title>` and no search href matched my grep** — I handed the eScribe hunt to the City sub-agent rather than burn calls on the portal's JS shell |
+| 13 | WebSearch: *"City of London Ontario property tax deferral program low-income seniors low-income persons with disabilities by-law 2026"* | Useful: two CBC London items (2024) + the eScribe `DocumentId=114831` Phase A already had + the provincial CFR form `013-0257`. Added a **secondary-source** income figure (**below $50,331**) — recorded as MEDIUM, not seen first-party. **No evidence of a 2026 enactment** |
+| 14 | WebSearch: *"special needs resourcing" London Middlesex Ontario licensed child care agency inclusion* | **The breakthrough** — surfaced **All Kids Belong at Merrymount**, plus `familyinfo.ca`, plus `london.onehsn.com`, plus a real County PDF path `middlesex.ca/media/2109/download` |
+| 15 | `https://www.merrymount.on.ca/all-kids-belong-program` | **LOADED-OK** 200, 25,819 b. First-party AKB prose, phone, email, address, charitable number |
+| 16 | `https://www.merrymount.on.ca/how-to-access-our-services` | **LOADED-OK** 200, 25,940 b |
+| 17 | `https://familyinfo.ca/en/88/Child_Care_in_Middlesex_County/` | **LOADED-OK** 200, 7,843 b. **Corroborates AKB from the MIDDLESEX side**, gives the same phone+extension, and names "OneList" |
+| 18 | raw-HTML grep for hidden SNR agencies across #15/#16/#17 (`Childreach\|Special Needs Resourc*\|Resource Consultant\|TVCC\|Thames Valley Children\|Investing in Children\|accordion\|<details`) | **Only Merrymount / All Kids Belong / "Resource Consultants".** No hidden second agency |
+| 19 | `grep -i 'merrymount\|all kids belong\|onehsn\|dearness\|strathmere\|housing access centre' data/programs.csv data/local_resources.csv` | **One hit only**, and it is unrelated: `prog_york_housing_subsidy` matching the words "housing" + subsidy. **All six names are NEW** |
+| 20 | `grep -i 'prog_hvmp' data/programs.csv` | Row read in full to establish the Ontario Renovates ↔ HVMP interaction precisely |
+
+## Verified absences (grain · method · source)
+
+1. **The City of London publishes NO Special Needs Resourcing / inclusion-support page.**
+   *Grain:* the City of London's own web estate, i.e. the Service System Manager's own site.
+   *Method:* full 3,568-URL sitemap enumeration grepped for `special|inclusion|resourc`, PLUS a
+   raw-HTML grep of both child-care pages for `special needs resourc*`, `resource consultant`,
+   `inclusion support`, `extra support`. *Source:* `london.ca/sitemap.xml?page=1..2` + the two
+   child-care pages. **The service EXISTS (All Kids Belong) — the SSM just does not publish it.**
+   ⚠ This is the brief's "a universal service is not an absence" rule inverted: the honest finding
+   is *"the City does not tell you about it"*, not *"there is none"*, and the second would have
+   been a materially harmful answer.
+2. **`london.ca` publishes NO property-tax relief or deferral for low-income seniors or
+   low-income persons with disabilities.** *Grain:* london.ca. *Method:* the two most-likely pages
+   loaded and text-grepped, plus the full sitemap. *Source:* as rows 9–11 above. **This
+   independently corroborates Phase A and `01_municipal` by a third method.** ⚠ **And it is NOT an
+   absence of the PROGRAMME** — Municipal Act, 2001 **s.319 makes it mandatory** for a single-tier
+   municipality, so London necessarily has one. See the findings file.
+3. **No second SNR agency on the three pages that describe AKB.** *Grain:* those three pages only —
+   deliberately narrow, because the measured trap (one of four agencies rendered, three HTML-only)
+   is a per-page trap. *Method:* raw-HTML grep, not rendered text. The County-side test is with the
+   County sub-agent.
+
+## Not settled by me
+- Whether London enacted an updated tax-deferral programme after the March 2025 report. Nothing on
+  london.ca; london.ca's silence is not evidence, since it never published the 1988 programme.
+- **All Kids Belong's age range and 2026 currency.** "Birth to 12" is secondary-source; Merrymount's
+  own page states neither an age nor a date beyond a "© 2024" footer. Also no first-party sentence
+  naming the four-county catchment (London · Middlesex · St Thomas · Elgin) — I have London and
+  Middlesex double-sourced and the other two only from search.
+- Whether the Ontario Renovates property-level prior-funding question **disqualifies** or merely
+  triggers review.
+- Whether the form's *"physical disability"* limit is applied literally at intake. It is written
+  into the instrument, which is the strongest evidence available short of a phone call.
+
+## Sub-agents — DECLARED
+Both were spawned with **`model: opus` named explicitly on the spawn**, both one level deep, both
+told they may not spawn children, both told to write their own file to disk early and re-save.
+Two is the brief's cap and I did not exceed it. Both were sent a mid-task correction relaying the
+orchestrator's nav-only-partial-render and `wp/v2/types` warnings, plus my own results, so they
+would not re-derive what I had already closed.
+
+1. **`03_cmsm_sub_county.md` — the County of Middlesex Human Services tree (Opus).**
+   *Asked:* the six County-side silo questions — the OW discretionary/mandatory benefit
+   enumeration (dental · vision · prosthetics and orthotics · medical transportation · funerals ·
+   moving · ADP co-payment top-ups · diabetic and surgical supplies) hunted through the policy,
+   the application form, council agendas and the budget rather than the service page; HPP, Urgent
+   and Immediate Assistance, Home Ownership Assistance, LEAP, COHB; the **Ontario Renovates
+   County-side money sentence verbatim with a raw-HTML `forgiv` grep** and the MCCSS/MOH exclusion
+   from the County's own 2026 form; child-care fee subsidy + OneHSN + **SNR via a raw-HTML grep of
+   the Children's Services and MCSN pages**; the domiciliary-hostel/per-diem question; the
+   **s.319 by-law tier** question with all eight lower-tier tax pages re-checked; and Strathmere
+   Lodge in full. Given the `middlesex.ca` "200 carrying Page not found" fact, the ROT13 email
+   obfuscation and the known-good path list up front. Sent the AKB result and the TVCC-Strathroy
+   lead mid-task.
+   *Came back:* **[pending at time of writing — merged into the findings file on arrival]**
+2. **`03_cmsm_sub_city.md` — the City of London service-manager surface (Opus).**
+   *Asked:* silo 1 (`london.ca/council-policies/discretionary-benefits` read in full, then eScribe
+   for the per-item maximum table, with the two questions that matter — **does the City's
+   discretionary layer reach ODSP recipients, and does it reach Middlesex residents**); silo 4
+   (**the residential-care / domiciliary-hostel per-diem**, via `by-laws/informal-residential-care-facility-law-cp-21`
+   and an eScribe search for "per diem" / "domiciliary hostel"); silo 2 City-side (Housing Access
+   Centre + RGI **special/disability priority and accessible-unit stream**, COHB, housing-stability
+   funds, the affordable-and-supportive directory, LMCH); silo 6 (**Dearness Home**, and the
+   **Dearness Adult Day Program lower age bound**, which decides whether that programme is in
+   scope at all, via the Dearness Home Committee of Management agendas). Given the london.ca
+   browser-UA rule and the eScribe `filestream.ashx?DocumentId=` shape up front. Sent my Ontario
+   Renovates and child-care results mid-task so it would not re-derive them.
+   *Came back:* **[pending at time of writing — merged into the findings file on arrival]**
+
+## Budget
+- **My own tool calls: ~40** at the time of writing (2 Reads of the two briefs, ~8 sibling-file
+  reads/greps, ~14 curl/extract rounds, 2 WebSearch, 2 SendMessage, 2 Agent spawns, file writes
+  and commits).
+- **WebSearch across my own leg: 2 calls.** Both appended "Ontario".
+- **I did NOT run out of search.** Sitemap enumeration and direct URL probing did nearly all the
+  work, exactly as the brief prescribes; search was used twice, both times for disambiguation.
+- Sub-agents' own counts are recorded in their files and merged below.
