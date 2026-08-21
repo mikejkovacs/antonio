@@ -388,3 +388,107 @@ loaded `ottawa.ca` tab returns full HTML for URLs that Incapsula-block `curl`. S
 cleared `nrocrc.org`'s Cloudflare on `wp-json`. **This is the brief's WordPress rule generalising
 beyond WordPress.**
 
+## Sub-agents — DECLARED
+
+**Both named `opus` explicitly on the spawn.** Both were briefed to write files early, to avoid
+the browser (I owned it), and not to commit.
+
+### Sub-agent B — "snippet-only candidates + CISS" (gaps 6, 7-part, 9). COMPLETED and reported.
+Asked: load-or-downgrade the six snippet-only rows (O287/O288/O289 ABA clinics, O018/O300 EORC,
+O301 JFS Kosher MOW, O294 Tourette Ottawa Connection), plus O013 Glebe Centre, O205
+Orléans-Cumberland CRC, and O046's CISS age ceiling. Returned **~40 tool calls, 2 of 35
+WebSearch, no sub-agents, no browser, nothing committed, did not run out of search.** Files on
+disk and verified: `_subagent_p2_snippets.md` (62,050 b) + `_subagent_p2_snippets_hunt.md`
+(24,427 b). Headline results, in its words: all three ABA clinics **resolved and promoted** via
+the Ontario **OAP Provider List at `oapproviderlist.ca`** (AccessOAP's own `/service-provider-list`
+404s) — which it establishes **indexes clinicians, not organisations, and is voluntary to join**,
+so "is this clinic OAP-registered?" has no answer and absence there is non-evidence; O289's age
+band **corrected 2–18 → "children aged 2-7"** from the practitioner's own registry words; O287's
+domain found (`mcbehaviourservices.com`, no "al"); **EORC resolved** — the register's
+`portfolio-items` URL now **301s**, and current eligibility repeated verbatim on every child page
+is "**Seniors (60+) and adults with a physical disability**" with **no age gate on the disability
+limb**, so a 40-year-old qualifies and "55+" appears nowhere; **O205 refutes pass 1's hypothesis** —
+Orléans-Cumberland does **not** run the CSS bundle, it refers to EORC, removing a would-be
+duplicate row; **Glebe Centre resolved** at `/programs/community-support-services/` (pass 1
+guessed the path; `r.jina.ai` cleared the Cloudflare interstitial) and the gate is **physical**
+disability with a **privately-paid broker/matching** model, not a subsidy; **Tourette: two
+different bodies** — Tourette Canada has **no** Ottawa chapter (36-page `wp-json` enumeration,
+Wayback CDX dates `chapters.php` 200→404 between 2009 and 2011) and Tourette Ottawa Connection is
+the live successor, ⚠ **its published phone (613) 555-0123 is a reserved fictional number — do
+not ship it**. It also flagged a funder-vs-operator contradiction on CISS: the City says "does not
+require a diagnosis", Andrew Fleck says "verification from objective psychological and/or medical
+findings".
+
+### Sub-agent A — "OAC orgs, FASD/rare disease, EarlyON" (gaps 3, 4, 5). ⚠ TWO DEVIATIONS, declared.
+**It had not returned a completion report when I finished.** Per the brief's rule that delegated
+work outlives the agent, I checked disk rather than believing a silence, and found **three file
+pairs where I commissioned one**:
+`_subagent_p2_oac_earlyon.md` (18,019 b) + `_hunt` · `_subagent_p2_catalogue_french.md` (19,667 b)
++ `_hunt` · `_subagent_p2_registers_institutions.md` (**75,138 b**) + `_hunt`.
+The extra files are organised as "Angle 3", "Angle 5", "Angle 6" — a shape strongly suggesting it
+**fanned out to sub-agents of its own, which I explicitly forbade** ("You may NOT spawn sub-agents
+of your own"). I cannot confirm that from the files alone, so I state what I observed rather than
+what I infer. **Two consequences the orchestrator should weigh:** the tree's WebSearch spend is
+larger than my accounting, and the depth is uneven — I verified two of its claims myself (below),
+not all of them.
+
+**Its commissioned gaps, from the files:** GAP 5 (EarlyON) produced the enumerated-operator work
+asked for and found new specialised partnerships — a **CHEO playgroup at CSC Vanier's "ON y va"
+EarlyON**, a **Clinique Bien grandir** developmental follow-up clinic at CSC Vanier for children
+with no family doctor, **child development screening inside SEOCHC's EarlyON**, and a currency
+finding worth more than any of them: **two Ottawa EarlyON centres closed and the City re-let their
+service by Expression of Interest in May 2026.** GAP 3 and GAP 4 results are in the same files.
+
+### The single biggest claim in the tree, and my independent check of it
+Sub-agent A reports **`https://search.scsonline.ca/`** — a public, taxonomy-driven **Ottawa
+disability resource index run by SCS (the DSO Eastern Region host)** that pass 1 never reached —
+and claims **229 organisations across 44 taxonomy nodes, 116 of them not matching any of the 396
+frozen pool names**. A claim that size gets checked, so I checked it:
+
+- **CONFIRMED, taxonomy layer, by plain `curl --compressed`:**
+  `POST https://search.scsonline.ca/wp-content/plugins/dataportal/ajax-topics.php` with
+  `id=<n>&dpid=0&lang=en` returns real subtopic markup. Topic 3 = **Health**, 1,512 b, ten
+  subtopics each with a plain-language definition — Addiction · **Autism** · Behaviour Services ·
+  Life Skills · Mental Health · Nursing Care / PSW Care · OT / Physiotherapy · Sexual Health ·
+  Speech Language / Communication · Support Groups / Counselling — emitted as
+  `searchByTopic('6', 'Health|Autism')`. Ids are **numeric**; the pipe string is the label.
+- **CONFIRMED, records layer, but ONLY in a browser.** Driving `searchByTopic('6','Health|Autism')`
+  navigates to
+  `search.scsonline.ca/search-results/?searchTerms=&exct=0&topicPath=6&searchLocation=Ottawa&…&l=&age=&sd=100&ss=Name&agency=1`
+  and the DOM holds **60 `/record/?id=` links** — Coeur Ouvert Pour L'intégration Sociale
+  d'Ottawa, ACT Learning Centre, Aspen Inc., ABA/IBI Therapy, Health Care Connect… Real Ottawa
+  disability records, and the index is as valuable as claimed.
+- **NOT REPRODUCED: the curl recipe as written in its file.** `ajax-results.php` returned
+  **"No Resources Found"** (160 b) for me on every parameter form I tried — `topicPath=<id>`,
+  `topicPath=Health|Autism`, GET and POST, with and without a cookie jar and
+  `X-Requested-With`/`Referer`. And `curl` on the real `/search-results/` URL returns a
+  **757-byte shell with zero records** while the browser shows 60. **The results layer is
+  JS-only.**
+
+**So: the index is real and is the highest-value structural find of this pass — but the "116 new"
+count rests on the sub-agent's own run and I could not reproduce the call that produced it. The
+verifier must re-derive the results call from the browser network tab, or drive the taxonomy in a
+browser, before that number is trusted.** It is a strong lead at index grade, not a settled count.
+
+## Tooling ledger
+
+- **WebSearch: 4 calls by me.** I did **NOT** run out of search — nowhere near it. Almost
+  everything came from direct URL probing, `wp-json`, sitemaps, PDF extraction, ID-space
+  enumeration and the `search.ottawa.ca` REST service. Sub-agent B reported 2 of its 35. Sub-agent
+  A's spend is unaccounted for and, given the suspected fan-out, may be material.
+- **Blocks, and which client cleared each:** `ottawa.ca` → **Incapsula blocked-200** to curl
+  (1,053–1,160 b with an incident id); cleared by **browser**, and by **same-origin `fetch()` from
+  a loaded ottawa.ca tab** for pages the top-level browser wouldn't route to.
+  `r.jina.ai` cleared some ottawa.ca pages but **429s per-IP under load** (client limit, not a host
+  block). `nrocrc.org` → **Cloudflare "Just a moment…" 403** to curl-with-UA; cleared by browser,
+  and its `wp-json` only same-origin. `ontario.ca` e-Laws → **19,557-byte JS shell** to curl on
+  `/lois/`, `/laws/`, `/fr/lois/` and the `/v39` versioned form alike; cleared by **browser only**
+  — the pass-1 note that French e-Laws serves static HTML **did not reproduce**.
+  `crcbv.ca`, `pprc.ca`, `eoworks.ca`, `scsonline.ca`, `guidedogs.ca`, `visionlossrehab.ca`,
+  `documents.ottawa.ca`, `ocapdd.on.ca`, `champlainhealthline.ca` → **plain curl, no block.**
+- **Guessed-path 404s that were NOT deaths** (four this pass): `ocapdd.on.ca/contact-us/` and
+  `/contact/`, `dsontario.ca/regions/eastern` and `/find-your-dso/eastern-region`,
+  `ottawa.ca/en/search?search_api_fulltext=…`, `ocapdd.on.ca/Content/<file>.pdf`. Every one was a
+  wrong convention, not a missing thing. **After a 404, check the site's URL convention before
+  concluding anything.**
+- **Tool calls: ~75** by me over roughly 55 minutes, plus sub-agent B's ~40.
