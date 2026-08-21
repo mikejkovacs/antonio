@@ -1147,3 +1147,58 @@ declared Opus sub-agent this run.**
 - ⛔ ⚠ **Three axes (4, 11, 14) are explicitly weaker than they would have been before the 211
   decision**, and each says so in its own row. That is the recall loss the brief demands be stated
   rather than absorbed.
+
+---
+
+# ⬛ TWO OF MY OWN NAMED GAPS, CLOSED BEFORE HAND-OFF
+*(added after the table; the table rows above are updated by these, not contradicted)*
+
+## AXIS 13 — the Strathroy-Caradoc leg is now DONE, and it strengthens the absence
+Strathroy-Caradoc is **the only Middlesex municipality with its own police service** (the other
+seven are OPP), so it was the highest-value half of the gap I declared.
+- **Method:** full own-site enumeration — `https://www.strathroy-caradoc.ca/sitemap.xml`
+  **LOADED-OK, 456 URLs**, greped for `polic|regist|vulnerab|special|disab|accessib|autis|fire|emergen`,
+  then the two candidate pages read in full.
+- **`/living-in-strathroy-caradoc/emergency-services/emergency-preparedness/`** — **LOADED-OK
+  (200, 97,482 b).** ⚠ **Its ONLY disability item is a link OUT to a federal document:**
+  *"Emergency Preparedness Guide for **People with Disabilities / Special Needs** (Government of
+  Canada)."* No local registry, no local list, no municipal provision.
+- **`/city-hall/departments/strathroy-caradoc-police-service/`** — **LOADED-OK (200, 94,176 b).**
+  The only "registry" on the whole site is a **Conflict of Interest Registry** for councillors.
+  The police pages offer **record checks** and nothing else relevant.
+- **VERDICT — verified absence, upgraded from platform grain to own-site grain for this
+  municipality:** *"Strathroy-Caradoc Police Service publishes no vulnerable-person or
+  special-needs registry."* ⚠ **Still "no programme keyed to disability", NOT "no help
+  available"** — the municipality does point residents at the federal preparedness guide, which is
+  a universal service and must not be recorded as nothing.
+- ⚠ **STILL OPEN, and honestly so:** the **OPP** leg for the other seven. `opp.ca` returns 200
+  (33,015 b) but `/en/programs-and-services/` **redirects to the root** — the OPP site does not
+  expose a detachment-level programme index at a guessable path, and a proper OPP enumeration is a
+  job in itself. **Recorded as unswept, not as absent.**
+- ⚠ Useful by-product for the crosswalk, first-party: **Strathroy-Caradoc Police Service, 299
+  Frances Street, Strathroy; Records 519-245-1250** (previously known only from a search snippet).
+
+## AXIS 15 — the London Food Bank delivery question is now ANSWERED, and the answer is no
+- **Method:** `https://londonfoodbank.ca/sitemap.xml` — **LOADED-OK, 35 URLs, complete Squarespace
+  sitemap** (⚠ `sitemap_index.xml` → **404 with 32,979 bytes of Squarespace chrome**; the WordPress
+  path `wp-json` → **404 with 233,706 bytes** — it is not WordPress). Then `/get-help` and
+  `/learn/faq` read in full.
+- **Result: NO delivery service, and no homebound, mobility or disability provision anywhere on
+  the site.** The published model is **in-person only**, and its access rules are real barriers:
+  - *"**1 piece of identification for each family member – REQUIRED EVERY VISIT**"*
+  - *"Individuals and families are allowed to come for help **once a month (every 30 days)**."*
+  - *"We don't have a **means test** as such: everyone is interviewed…"* — ⭐ **no income test is
+    genuinely useful to know**, and it is the sort of fact families assume the other way.
+  - Scale, for context: *"more than **3,500 families or about 8,500 individuals each month**"*, and
+    *"We assist more than **25 other groups and agencies** with food supplies."*
+- **VERDICT:** *Grain:* the London Food Bank's own site, whole-site. *Method:* complete sitemap
+  enumeration + full read of the two access pages. **"No programme keyed to disability", NOT "no
+  help available"** — and the *"more than 25 other groups and agencies"* line is the honest
+  onward route, since a member agency may deliver where the central food bank does not.
+- ⭐ **THE ANSWER TO "I CANNOT GET THERE" IN THIS AREA IS THEREFORE NOT THE FOOD BANK.** It is
+  **Meals on Wheels London's Crisis & Compassionate Program** — *"no-cost services (meals and
+  transportation)"* — and its meal subsidies naming *"low-income seniors and **adults with
+  disabilities**"* (`05_news.md`, from a dated City grant Impact Report). **Two bodies, and the
+  obvious one is the wrong one.**
+- ⚠ **Not swept:** the county food banks behind the County's *"Meal Calendar and Food Banks –
+  Middlesex County (2025)"* PDF (`middlesex.ca/media/1861/download`). **Named gap.**

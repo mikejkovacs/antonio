@@ -229,3 +229,17 @@ that index carried and that no register, sitemap or REST endpoint available to m
 Approximately **45 tool calls** on my own leg (excluding the two sub-agent trees), over roughly
 one hour. **1 WebSearch.** Helper files namespaced under the session scratchpad, never bare `/tmp`
 for anything shared.
+
+## Late additions — two of my own named gaps closed before hand-off
+- **Axis 13, Strathroy-Caradoc:** `strathroy-caradoc.ca/sitemap.xml` **LOADED-OK, 456 URLs**;
+  `/emergency-services/emergency-preparedness/` (97,482 b) and
+  `/departments/strathroy-caradoc-police-service/` (94,176 b) both read in full. **No registry.**
+  Only disability item is a link out to a **federal** preparedness guide. ⚠ **OPP leg still
+  unswept** — `opp.ca/en/programs-and-services/` **redirects to the root**; no guessable
+  detachment-level programme index. **EMPTY probes recorded:** `strathroy-caradoc.ca/en/sitemap.aspx`
+  and `/Modules/Sitemap/Sitemap.aspx` → **404, each carrying 57,119 bytes of chrome.**
+- **Axis 15, London Food Bank:** `londonfoodbank.ca/sitemap.xml` **LOADED-OK, 35 URLs**;
+  `/get-help` and `/learn/faq` read in full → **no delivery, no homebound provision.**
+  **EMPTY probes:** `sitemap_index.xml` → **404 / 32,979 b**; `wp-json/...` → **404 / 233,706 b**
+  (Squarespace, not WordPress). ⚠ Both are fresh instances of the big-bodied-404 trap on a
+  Squarespace host — **four measured in this run alone** (115,906 · 233,706 · 57,119 · 36,732 b).
