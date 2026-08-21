@@ -7,6 +7,16 @@ throughput-bound, not idea-bound.
 
 Queued in priority order. Each entry is enough to relaunch without re-deriving the brief.
 
+## ✅ LAUNCHED 2026-08-21 (second batch)
+
+ottawa `11_pass2_gapfill` · ottawa `12_pass2_angles` · ottawa `13_pass2_index_snowball` ·
+waterloo `04_provlocal` · london `04_provlocal` · durham `02_211index` · niagara `02_211index` ·
+waterloo `02_211index` · london `02_211index` — all Opus, models named on every spawn.
+
+**Still queued, per area:** `03_cmsm` · `05_news` · `06_snowball` · `07_browser` ·
+`08/09/10_axes` for durham, waterloo, london, niagara. Then per area: FREEZE the register →
+Fable critic → verify → author.
+
 ## Ottawa — pass 2 (pass 1 is COMPLETE, all ten modalities)
 
 The stopping rule is **two consecutive passes across the FULL table surfacing zero new
