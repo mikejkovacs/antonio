@@ -553,7 +553,7 @@ register is fully enumerable (423 rows, 28 Ottawa licences, 16 licensees) and **
 is 2016–2017**. STRONG for corporate name, useless for currency. A seed set, not a census, and no
 absence may be asserted from it.
 
-## 36. ⚠ AN AGENCY CAN RUN ITS OWN UNENUMERATED INDEX — 229 organisations, 116 of them new
+## 36. ⚠ AN AGENCY CAN RUN ITS OWN UNENUMERATED INDEX — and ⚠ THE HEADLINE COUNT IS DOWNGRADED, see below
 
 **The single most consequential find of Ottawa's pass 2.** `search.scsonline.ca` is a **44-node
 disability taxonomy** run by Service Coordination Support — the DSO Eastern Region host the
@@ -563,6 +563,24 @@ of the 396 candidates the ten pass-1 modalities produced.**
 No result cap observed across 25 paginated nodes. It carries a French filter and an age filter,
 is driven by plain GET against `ajax-topics.php` / `ajax-results.php`, and **costs zero WebSearch
 budget**. The City's own special-needs page links it **four times**.
+
+### ⚠ CORRECTION, same day, by a sibling agent that checked the claim rather than repeating it
+
+**"116 organisations not in the register" does not reproduce, and it is now a LEAD at index
+grade rather than a settled count.** A second Ottawa pass-2 agent confirmed the taxonomy by curl
+and read 60 live Autism-node records in a browser — the index is real and substantial and pass 1
+genuinely never reached it. But **the finding agent's curl recipe does not reproduce: the
+results are JS-only**, so the enumeration behind the number cannot currently be re-derived.
+
+It remains **the highest-value open item in the area**. What changes is the claim's status, not
+its importance — and this is the register's own rule applied to a headline: *a measurement you
+cannot re-derive is a number, not evidence.*
+
+⚠ **The same check surfaced a process deviation, reported as observation rather than inference:**
+the finding agent returned no completion report, and disk shows **three file pairs where one was
+commissioned**, in a shape suggesting it fanned out to sub-agents despite an explicit
+prohibition. Its WebSearch spend is unaccounted for. Recorded because an unattributed fan-out is
+exactly what the declaration rule exists to prevent.
 
 **Two rules fall out.**
 1. **The DSO host, the CTC and the CMSM may each run an index of their own**, distinct from 211
@@ -675,3 +693,60 @@ all** on the healthline.
 143-byte body — the Ottawa shape, not Halton's. Two of three regional CIOC instances probed in
 this wave are dead. **Probe for that shape first**; an agent carrying Halton's working-CIOC
 expectation writes a false absence for a whole region.
+
+## 43. ⭐ `search.ottawa.ca/svc/v1/Search?keywords=…` — the REST service behind a JS-only municipal search
+
+**The best tooling find of the wave, and it should be tried on every municipal site.** Ottawa's
+site search is JS-only and its Community Funding Framework recipient list was recorded as
+unreachable behind it. The service underneath **answers plain `curl` at zero WebSearch cost**,
+and through it came the **full 95-organisation name-and-amount table ($25.8M)**, the City's own
+22-organisation CRC partner table, and the ANCHOR memos.
+
+⚠ **And it retires a lead that was in the queue as an ArcGIS problem.** The ArcGIS Hub theory was
+a dead end and was *proved* so — all 685 Open Ottawa DCAT datasets enumerated, zero `arcgis`
+strings on the page. The real blockers were **Incapsula plus a stale pass-1 URL**. Two agents had
+been sent after the wrong obstacle.
+
+**The general rule: a JS-only search box is a REST endpoint you have not found yet.** Look for
+`/svc/`, `/api/`, `ajax-*.php`, `wp-json`, `admin-ajax.php?action=…` — this wave has now found
+four of them (`search.ottawa.ca/svc/v1`, `search.scsonline.ca`'s `ajax-topics.php`, an Employment
+Ontario locator's `admin-ajax.php?action=hc2_ajax`, and an MCCSS office locator's
+`connector.aspx`). Each cost zero search budget and each opened a surface recorded as blocked.
+
+**Fifth blocked-200 variant from the same run**: OCAPDD has no WordPress and no sitemap, so the
+agent **enumerated the id space 1–170** — and empty pages return a **1,147-byte template**, not a
+404. Fifty content pages behind it.
+
+## 44. THE FLSA CONTRADICTION IS RESOLVED — both finders were right, about different instruments
+
+Item 28 logged two finders citing two different French Language Services Act regulations. **Both
+are CURRENT on the same consolidation date and neither supersedes the other, because they answer
+different questions:**
+- **O. Reg. 272/25 (Designation of Areas)** designates "City of Ottawa — All" for **s.5(1)(b)** —
+  French from **provincial offices**.
+- **O. Reg. 398/93** designates **named third-party agencies**, each scoped to named ministries.
+
+**And reading it properly refuted an absence already in the register**: item 7 of 398/93 is
+**Andrew Fleck Child Care Services** — the operator of Ottawa's Children's Inclusion Support
+Services. **A francophone family can insist on French from CISS by statute**, which the pool had
+recorded as absent.
+
+**The rule generalises: when two agents cite two instruments, ask what QUESTION each answers
+before asking which is newer.** "Fully designated" and "designated for these programmes" are not
+competing answers; they are answers to different questions, and collapsing them loses a family's
+actual entitlement in both directions.
+
+## 45. "THE THRESHOLD IS STALE, THE REFERENCE IS ACCURATE" — do not correct a correctly-tensed page
+
+A live 2026 page carried a "2022 threshold" LICO reference, flagged in pass 1 as possibly stale.
+**Verdict: the page is right and should be carried as published.** It says *"LICO… changes
+yearly. **Currently, the 2022 threshold is used**"* — correctly tensed, and describing a real
+administrative fact.
+
+⚠ **The consequence for families runs the wrong way and belongs in the row: a 2022 ceiling
+unindexed into 2026 admits FEWER families, not more.** That is a fact about the programme, not an
+error to fix.
+
+**The rule: a dated figure on a live page is not automatically stale.** Read whether the page is
+describing the CURRENT RULE (carry it) or has simply not been updated (correct it). Getting this
+backwards would have had us "correct" a threshold to a number the programme does not use.
