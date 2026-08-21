@@ -7,6 +7,25 @@ throughput-bound, not idea-bound.
 
 Queued in priority order. Each entry is enough to relaunch without re-deriving the brief.
 
+## ✅ LAUNCHED 2026-08-21 (THIRD batch — steps 1 and 2 of the owner's five)
+
+**Step 1, the remaining sweeps** — `06_snowball` and `05_news` for **durham · waterloo · london ·
+niagara** (8 agents, all Opus, models named). Each carries its area's own open threads as named
+targets rather than a generic brief: Niagara's leads with the **Voyago contract expiring 31
+August, ten days out**; London's with the **five named open items** including the Middlesex s.319
+by-law number and what runs at TVCC Strathroy; Durham's with **Community Care Durham's Assisted
+Transportation, suspended behind live-looking records**; Waterloo's with the **DSO capacity gap**
+(respite 0 resources against 713 requests) as the context every finding sits in.
+
+**Step 2, the Ottawa register rebuild** — v2, superseding the frozen 396. Carries seven
+post-freeze corrections, re-scores corroboration by BACKEND, and must report the convergence
+curve (396 → +pass2 → +pass3), which is the evidence the critic's ≤2 bar is measured against.
+
+**STILL QUEUED:** `07_browser` and the three axis sweeps (`08/09/10`) for the four areas — 16
+agents. The axes are **not optional**: the critic's exit condition requires the hunt record to
+enumerate every axis with zero finder coverage, and Toronto passed its bar with four axes never
+swept. Then per area: FREEZE → Fable critic → verify → author.
+
 ## ✅ LAUNCHED 2026-08-21 (second batch)
 
 ottawa `11_pass2_gapfill` · ottawa `12_pass2_angles` · ottawa `13_pass2_index_snowball` ·
