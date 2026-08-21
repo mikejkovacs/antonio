@@ -52,3 +52,22 @@ to certify itself as dry; the register does, by not growing. Any pass whose outp
 mechanically folded into a register has not been assessed at all, however confident its report
 reads. This is the same shape as the assertion phrasing-vs-behaviour class already measured ten
 times in the golden suite — a report about the work is not the work.
+
+
+---
+
+## Owner decision, 2026-08-21: ONE MORE PASS, THEN VERIFY
+
+Put to the owner as a spend fork against the 71M-effective-tokens-per-area measurement. Decided:
+
+- **one further finder pass per area** — pass 2 for durham / waterloo / london / niagara, and one
+  more pass for ottawa (its p3 was not dry, and its 67 prose-only leads are untriaged);
+- **then straight to critic + verification.** No pass-3-plus-two-dry-passes cycle.
+- **each area ships with its convergence state named honestly.** Precedent is W0, whose labels
+  were deliberately non-uniform and ratified by frontier review — Hamilton converged, Peel and
+  Simcoe by ruling, **York swept-not-converged**. An area that has had two passes says so; it
+  does not borrow Hamilton's label.
+
+The bar being held is the receipts, not the pass count. What must not happen is an area shipping
+with an asserted convergence it did not earn — which is precisely the defect this file exists to
+record.
