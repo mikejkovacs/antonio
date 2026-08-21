@@ -122,3 +122,21 @@ Each shape below is chosen to test the thing that area's Phase A found, not a ge
 
 A Newbury (pop. ~450) scenario is worth adding if the rows support it — the point of the local
 tier is reaching exactly those families, and a village of 450 is where a thin sweep shows.
+
+---
+
+## The grid work list, measured
+
+`audit_coverage_symmetry.py` with eleven areas: **126 cells need a disposition** — the five new
+areas × ~25 cells each. Every one is a row or a verified absence with a source and a date.
+
+The convention the covered six established: **ONE CSV row per (area, cell)**, with `row_ids`
+naming every backing row and the `note` enumerating the per-municipality answers. A
+`municipal`-tier cell in a twelve-municipality area is still one row — but its note has to
+answer twelve times, because Niagara has three recreation programmes across twelve towns and
+four snow programmes that clear four different things.
+
+Five cells are `municipal`-tier (snow · recreation fee subsidy · adapted/inclusive recreation ·
+camp subsidy · municipal accessible parking) and four are `either`. Those nine are where the
+per-municipality work concentrates: **37 municipalities × 9 = the real size of the grid job**,
+against 25 area-level answers.
