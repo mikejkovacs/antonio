@@ -131,16 +131,48 @@ METHOD and one CORRECTION, not volume.** Details in `14_pass3_named_gaps_hunt.md
   Waitlist * For help applying for a subsidy call the program."*
 - **How to apply:** *"Parents may make self-referrals or children may be referred by social service
   agencies."* Documents: immunization record + proof of subsidies if applicable.
-- **URLs:** `https://cneo-nceo.ca/record/70076793/` — **LOADED-OK** (200, 11,304 b).
-  `http://ochap.ca/nanny-goat-hill-nursery/` — child URL as published in the record (not
-  independently loaded by me; ⚠ see the overlap note below, where the same site is reachable on a
-  second operator's live page).
+- **URLs (own site now loaded — this block was upgraded after first writing):**
+  `https://cneo-nceo.ca/record/70076793/` — **LOADED-OK** (200, 11,304 b).
+  ⚠ `https://ochap.ca/` and `http://ochap.ca/` — **403** (both redirect to `/web/`).
+  **`https://ochap.ca/nanny-goat-hill-nursery/` — LOADED-OK (200, 7,517 b)**;
+  **`https://ochap.ca/web/about/member-agencies/` — LOADED-OK (200, 5,739 b)**;
+  **`https://ochap.ca/web/headstart-program/special-services-of-headstart-programs/` —
+  LOADED-OK (200, 5,677 b)**. *A 403 at the apex with live child pages — do not read the apex 403
+  as a dead site.*
 - **Contact:** **613-235-7561**, fax 613-288-2436; named manager **Cori Thompson-Smith**;
   755 Somerset St W, Ottawa K1R 6R1.
 - **Currency evidence:** **"Last Verified On July 24, 2026"** — four weeks old.
-- **Confidence:** **MEDIUM-HIGH.** Eight dated index records with distinct addresses and a named
-  manager; the disability hook is quoted first-party service prose. Held below HIGH because I did
-  not load `ochap.ca` myself.
+- **First-party confirmation of BOTH the operator set and the disability stream (added after the
+  own-site leg):**
+  - The **member-agencies page names all eight sites with their own phone/fax**, grouped by
+    quadrant: *Ottawa Central* — Nanny Goat Hill Nursery School (755 Somerset St W, 613-235-7561) ·
+    Queensway Preschool (429 Parkdale Ave, 613-728-8055); *Ottawa Southeast* — Cornerstone
+    Children's Centre (2330 Don Reid Dr Suite 102, 613-731-2440) · Hawthorne Meadows Nursery School
+    (2244 Russell Rd, 613-731-1507) · Heatherington Nursery School (2330 Don Reid Dr Suite 102);
+    *Ottawa West End* — Annavale Nursery School (250 Anna Ave, 613-798-5689) · Esther By Day Care
+    (1550 Caldwell Ave, 613-729-3242) · Foster Farm Child Care Centre (1065 Ramsey Cres,
+    613-829-8939) · Pinecrest Queensway Child Care Centre (2860 Ahearn Ave, 613-829-1125).
+    **These are the same eight addresses the 211 records carry — two independent surfaces agreeing.**
+  - The **"Special Services of Headstart Programs"** page states the disability stream first-party,
+    verbatim: *"Headstart programs in Ottawa are partnering with **First Words**, the preschool
+    speech and language program of Ottawa and Renfrew County. This collaboration will provide
+    families who have been referred to First Words, **the opportunity to access a speech and
+    language assessment onsite at the school if there are barriers to accessing this service at a
+    First Words location.** … First Words services are offered in both English and French."*
+    **That is a named access-barrier remedy, not a generic mention** — and it is the operational
+    detail a caregiver actually needs.
+- **⚠ The duplicate flag RESOLVES, and here is the resolution.** OCHAP is an **association of eight
+  member agencies**, not an operator. Nanny Goat Hill's own OCHAP page gives the contact email as
+  **`cthompso@swchc.on.ca`** — i.e. Nanny Goat Hill and Queensway Preschool are **run by Somerset
+  West CHC as OCHAP members**, which is exactly what my sub-agent found from the SWCHC side. So
+  `_subagent_p3a`'s "SWCHC Headstart Programs" and this OCHAP entry are **the same two sites seen
+  from the two ends of one relationship** — and the other six sites belong to other agencies.
+  **The verifier should author OCHAP as the association plus the First Words on-site stream, and
+  attribute the individual sites to their member agencies.** Caught before a duplicate row existed.
+- **Currency evidence (upgraded):** the 211 record's **"Last Verified On July 24, 2026"**, plus the
+  OCHAP site's own **"Copyright © 2026"** footer on the special-services page.
+- **Confidence:** **HIGH.** Two independent surfaces agreeing on all eight addresses, a dated index
+  verification, a live own site, and the disability hook quoted from first-party prose.
 - **Modality + provenance:** `cneo-nceo.ca` taxonomy leaf **361 (Family services → School Readiness
   Programs)** at `sa=in&sd=25` — a leaf **outside** the Disabilities category that no prior pass
   swept.
