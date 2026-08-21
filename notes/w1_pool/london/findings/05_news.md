@@ -1,0 +1,265 @@
+# London (City of London + Middlesex County) — modality 05_news
+# Local news, council agendas, staff reports. STATUS: IN PROGRESS (started 2026-08-21)
+
+(Candidates appended as found. This file is written early and re-saved per the finder brief.)
+
+---
+
+## ⭐ OPEN ITEM 2 — CLOSED. "Whether London enacted an updated tax deferral after March 2025."
+
+**Answer: NO — council was asked to take no further action, and the report that says so also
+CORRECTS the eligibility rules we were about to carry.**
+
+### London Property Tax Deferral Program (mandatory s.319) — City of London
+
+- **What it is:** the Municipal Act s.319 property-tax deferral every Ontario municipality must
+  offer, administered by the City of London for London properties. It defers *the assessment-driven
+  part of a tax increase*, not the tax bill.
+- **Who runs it:** City of London, Finance Supports (Deputy City Manager, Finance Supports). Municipal tier.
+- **Which municipality:** **City of London only.** ⚠ This row must NOT be written for the eight
+  Middlesex municipalities — property-tax administration sits at the lower tier there (see the
+  separate Middlesex item below).
+- **Catchment:** City of London property owners.
+- **Disability hook — quoted from the staff report, first-party:**
+  > "low-income seniors (aged 65 or older) who receive the Guaranteed Income Supplement (GIS) or
+  > benefits under the Guaranteed Annual Income System (GAINS) program **and low-income persons
+  > with disabilities who are eligible to claim a disability amount as defined under the Income
+  > Tax Act and receive benefits under Ontario Disability Support Program (ODSP) or GAINS for the
+  > disabled** are eligible to defer a portion of property taxes under this program."
+  Note the **conjunctive** disability test: the Income Tax Act disability amount **AND** ODSP (or
+  GAINS-D). Being on ODSP alone is not stated as sufficient.
+- **Ages:** the seniors stream is 65+ (**out of our 0–65 population**); **the disability stream
+  has no age floor stated** — that stream is what makes this in scope.
+- **Cost / value — the mechanic that decides whether it pays anything:**
+  > "If the value of the property changes enough to cause a property tax increase of **at least
+  > $200 for the year**, applicants may defer the total amount of the property tax increase. **Only
+  > changes in the assessed value of the property would initiate the applicability of the deferral
+  > program. An increase in property taxes from year to year does not align with the deferral
+  > program.**"
+  > "Deferred taxes form a **lien** on the property and must be paid in full when there is any
+  > registered change in title (sale or change in ownership) of the property, or there is any
+  > change to applicant eligibility. **Applicants must apply to defer property taxes each year**
+  > and include supporting documents… Property tax deferral applies to current taxes and are only
+  > deferred **after payment in full is received for any current or past year amounts payable**."
+- **How to apply:** annually, to the City's Tax office, with proof of eligibility for the applicant
+  and the property. No application page is published on `london.ca` (independently confirmed by the
+  municipal modality's full-sitemap enumeration) — **the route is to phone the City**.
+- **URLs:** `https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=114826` — LOADED-OK,
+  213,508 bytes, 7 pages, *"Considerations for an updated low-income seniors and low-income persons
+  with disabilities Tax Deferral Program"*, Anna Lisa Barbon, Deputy City Manager, Finance Supports,
+  to Infrastructure and Corporate Services Committee, **March 24, 2025**.
+  Parent meeting: `Meeting.aspx?Id=<ICSC 2025-03-24>` — LOADED-OK via the calendar API.
+- **Currency evidence:** the **Year 2026 Tax Policy** staff report to ICSC, **March 23, 2026**
+  (`filestream.ashx?DocumentId=122652`, LOADED-OK, 456,315 bytes, 24 pages) — see the dated finding below.
+- **Confidence: HIGH.** First-party City staff report, quoted, with a dated follow-on report a year later.
+- **Modality + provenance:** eSCRIBE POST full-text search on `pub-london` → the calendar API for the
+  ICSC meeting of 2025-03-24 → per-item attachment list.
+- **Already carried?** `grep -i` on `data/local_resources.csv` / `data/programs.csv` — see the hunt record.
+
+### ⚠ THE COUNCIL DECISION — this is the part nobody had
+
+The staff report's own recommendation, quoted verbatim:
+
+> "a) The staff report dated March 24, 2025 … **BE RECEIVED for information**; and,
+> b) The Civic Administration **BE DIRECTED to take no further action for the implementation of an
+> expanded Tax Deferral Program at this time** noting the impacts on budget amid the Mayor's
+> direction to bring forward options for consideration that, if adopted, would produce a 2026
+> property tax levy increase under 5%."
+
+The report costs it: **two FTEs, ~$200,000/yr ongoing**, plus set-up, and it says plainly that
+"the application and renewal fees are not anticipated to cover the cost… so **a tax levy increase
+would be necessary**", which "would be contrary to **Mayoral Direction 2025-002**."
+
+**Phrasing that survives its date:** *"London considered an expanded (Ottawa-style) full property-tax
+deferral for low-income seniors and low-income people with disabilities in a staff report dated
+2025-03-24, and the recommendation was to take no further action at that time on budget grounds.
+Only the mandatory s.319 deferral is in place."*
+
+### ⚠⚠ AND THE PROGRAMME STILL CANNOT PAY OUT — dated to 2026, from a second report
+
+The **Year 2026 Tax Policy** report (ICSC, **2026-03-23**) states:
+
+> "the government will continue to hold property assessment values stable across the province and
+> **continue to defer the province-wide property tax reassessment for the 2026 taxation year**.
+> **Due to the assessment freeze continuing for 2026, there are no assessment-related tax shifts**…"
+
+> "The property tax decision letter, received from the **Ministry of Finance, on December 10, 2025**,
+> confirmed that the assessment roll provided by MPAC for use in calculating the **2026** property
+> tax rates continues to be based on a **valuation date of January 1, 2016**."
+
+And the 2025 deferral report had already said why that matters:
+
+> "**Assessed property value changes that would trigger a property tax deferral are not occurring
+> during the current assessment freeze.** Once reassessment occurs, it is expected that more
+> property owners will qualify for a deferral of the property tax increase from assessment changes
+> through this existing program."
+
+**Phrasing that survives its date:** *"Because the province-wide reassessment has been deferred and
+the 2026 assessment roll still uses a January 1, 2016 valuation date, the assessment increase that
+this deferral is keyed to has not been occurring — so through the 2026 taxation year the programme
+had almost no one qualifying. That changes when reassessment resumes."*
+
+This is the single most important thing to get right about this programme. **Saying "London has
+property-tax relief for people with disabilities" without the assessment-increase mechanic badly
+misleads a caregiver into an application that cannot succeed.**
+
+### ⚠ CORRECTION — Phase A's citation is misattributed, and one of its numbers is not the City's
+
+**What we carry** (`00_phase_a.md` §5 and "What I could not settle" §7): the deferral terms —
+"assessed value must be **under $300,000** and the owner on a provincial support program such as
+ODSP" — cited to `pub-london.escribemeetings.com/filestream.ashx?DocumentId=114831`.
+
+**What the source says.** DocumentId **114831** is not a City report. Its per-item attachment title
+on the 2025-03-24 ICSC agenda is *"2025-03-24 **Submission** - (2.12) Seniors Deferral Program-**D.
+Pollock**.pdf"* — **a member of the public's submission**, headed "Property Tax Deferral Submission",
+which criticises the administration ("We were very disappointed with the report…"). The **$300,000**
+figure, the "two people enrolled" and the "$4,400" highest deferral are **that resident's numbers**,
+written under his heading "Current City of London Deferral Program". The City's own report, at
+**114826**, states the eligibility test quoted above and **states no assessed-value cap at all**.
+
+Both sides quoted; the difference is real. **Recommendation: attribute the terms to 114826 (the
+City) and drop the $300,000 cap unless a City source states it.** The submission's uptake figures
+(two enrolled, $4,400 highest) can stay if flagged as a citizen submission's characterisation —
+they are consistent with the City's own "not occurring during the current assessment freeze".
+
+---
+
+## ⭐⭐ THE STRUCTURAL FIND OF THIS MODALITY — the City/County agency agreements, and they settle the area's crux with a legal instrument
+
+Phase A had to infer the two-body split from each body's public pages, and flagged that "the task
+brief's expectation was right on one of three". **There is an actual instrument, it was renewed
+five months ago, and it says so in one sentence.** No web page carries it — it exists only as a
+staff report and five by-laws.
+
+### City/County Cost Apportionment & Agency Agreements — City of London × County of Middlesex
+
+- **What it is:** five agreements + five by-laws between the City of London and the County of
+  Middlesex apportioning the cost of, and assigning delivery agency for, **Land Ambulance, Ontario
+  Works, Housing Services, Child Care and the Homelessness Prevention Program** across the nine
+  municipalities.
+- **Who runs it:** City of London (Finance Supports) and County of Middlesex. Municipal / upper-tier.
+- **Which municipalities:** all nine. The agency arrangement applies to **"the geographic area of
+  the County of Middlesex, excluding the geographic area of the City of London"** — i.e. the eight.
+- **The sentence that settles the area, quoted:**
+  > "The Ontario Works, Child Care and Housing Services agreements also formalize **the County's
+  > role as agent for the City for the delivery of Ontario Works, Child Care, and Homelessness
+  > Prevention Program (CHPI), for the geographic area of the County of Middlesex, excluding the
+  > geographic area of the City of London.**"
+  and the designation side:
+  > "**The City of London is designated as the service manager by legislation for Ontario Works**
+  > (under the Ontario Works Act, 1997), **Child Care** (under the Child Care and Early Years Act,
+  > 2014) and **Housing and Homelessness Services** (under the Housing Services Act, 2011) **and is
+  > responsible for the delivery of these services within the geographic area of the City of London
+  > and the County of Middlesex. The County of Middlesex is designated as the service manager for
+  > Land Ambulance** under the Ambulance Act…"
+- ⚠ **HOUSING IS THE EXCEPTION, AND THE REPORT SAYS SO EXPLICITLY.** Homelessness Prevention was
+  split into its own agreement precisely because of the agency asymmetry:
+  > "…combined with the agency arrangement for the Homelessness Prevention Program with the County
+  > serving as agent for the City in the geographic area of the County (**noting that this does not
+  > apply to Housing Services**)…"
+  **So: OW · child care · HPP → County delivers as the City's agent for the eight. Housing Services
+  → the City delivers directly for all nine.** That is exactly Phase A's table, now instrument-backed.
+- **Disability hook:** indirect but load-bearing — this is the routing layer under ODSP-adjacent OW,
+  child-care fee subsidy (which carries the special-needs stream), HPP and RGI/community housing.
+  It is the thing that decides **which counter a disabled Middlesex resident's file sits at**.
+- **Dollar figures published nowhere else** (the "Funding for County as Agent for the City" column):
+  | agreement | cost apportionment formula | County's agent funding |
+  |---|---|---|
+  | Land Ambulance | 85% weighted assessment · 15% geographic location | — |
+  | **Ontario Works** | each responsible for its own costs | portion of provincial funding **based on proportionate caseload** |
+  | **Housing Services** | 70% weighted assessment · 30% geographic location of housing units | **N/A** (no agency) |
+  | **Child Care** | each responsible for its own costs | provincial funding split **by operating capacity**; **Administration $351,405**; **EarlyON $499,000** (both "consistent with 2024", adjusted annually with total provincial funding) |
+  | **Homelessness Prevention (HPP)** | each responsible for its own costs | **Base Allocation $210,246** ("consistent with 2024"), adjusted annually; the County "may submit business case requests for additional funding" |
+- **URLs:** `https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=119087` — **LOADED-OK**,
+  576,666 bytes, **63 pages** (report + five by-laws + five schedules). Prior report cited inside it:
+  `…DocumentId=117026` (ICSC 2025-06-16, the 90-day pause) and `…DocumentId=38703` (CPSC 2018-01-23,
+  the previous generation).
+- **Currency evidence — the strongest in this whole sweep.** By-law text: **"PASSED in Open Council
+  on October 14, 2025"**, First/Second/Third Reading all **2025-10-14**. Term **4 years**; the
+  predecessor agreements ran **2018-01-01 → 2025-12-31**. Signatories **Josh Morgan, Mayor** and
+  **Michael Schulthess, City Clerk**.
+- **Confidence: HIGH.** First-party staff report plus the enacting by-law text, both quoted.
+- **Modality + provenance:** eSCRIBE calendar API for ICSC 2025-10-06 (invisible to the search
+  index — see the stale-index note in the hunt record) → per-item attachment list → PDF.
+- **Already carried?** `grep -i 'apportionment\|agent for the City' data/*.csv` → **0 hits. New.**
+
+**Phrasing that survives its date:** *"Under cost-apportionment and agency agreements passed by
+London's council on 2025-10-14 for a four-year term, the County of Middlesex delivers Ontario
+Works, child care and the Homelessness Prevention Program as the City of London's agent everywhere
+in Middlesex County outside the City; housing services are delivered by the City itself across both."*
+
+⚠ **The date discipline matters here.** The predecessor agreements expired **2025-12-31**, so any
+statement of the form "the County currently acts as agent" needed a renewal to remain true past
+that date — and this report is the renewal. Anything written before 2025-10-14 about this
+relationship was one council vote away from being wrong.
+
+**History for the crosswalk:** Local Services Realignment, **1997**, moved social housing, social
+assistance, child care and land ambulance from the province to municipalities. The County was
+designated land-ambulance delivery agent **by Ministerial Order on January 5, 2000**.
+
+---
+
+## ⭐ OPEN ITEM 5 — the psycho-vocational route: PARTIALLY CLOSED, and I am not smoothing the part that is not
+
+**What I established.** The programme is a **City of London Life Stabilization** strategy for
+long-duration Ontario Works clients, and it now has **three years of published outcomes**, not one.
+
+| | 2023 | 2024 | 2025 (to Nov) |
+|---|---|---|---|
+| Total assessments completed | **230** | **205** | **201** |
+| ODSP granted | **155** | **187** | **156** |
+| Avg. years on OW prior to ODSP grant | **13.73** | **8.0** | **10.36** |
+| DSO eligible | 216 | 187 | 149 |
+| In appeal / pending | 6 | 1 | 5 |
+| Denied / withdrawn | 5 | 2 | 6 |
+| OW file closed / lost contact | 1 | 7 | 12 |
+
+⚠ **CURRENCY CORRECTION to the wave's headline example.** The famous line — *155 of 230
+assessments led to an ODSP grant after an average 13.7 years on Ontario Works* — is the **2023**
+figure, from the report tabled **2024-12-02**. Two later years exist and both are materially
+different: **2024 was 187 of 205 (a 91% grant rate) after 8.0 years**, and **2025 to November was
+156 of 201 after 10.36 years**. Quoting the 13.7-year figure as the current state is now wrong.
+**Phrasing that survives its date:** *"In the three years the City has published, between 76% and
+91% of psycho-vocational assessments led to an ODSP grant, for people who had been on Ontario
+Works for eight to fourteen years."* Both sides of the correction are quoted; the 2023 numbers are
+not wrong, they are superseded.
+
+Source of the 2024/2025 table: **"Schedule 1 – 2025 OW Participant & Service Delivery Profile"**,
+attachment to *2025 Ontario Works Participant and Service Delivery Profile*, Kevin Dickins, Deputy
+City Manager, Social and Health Development, to CPSC, **February 17, 2026**.
+`filestream.ashx?DocumentId=121968` (LOADED-OK, 404,414 b, 13 pp) and the covering report
+`…DocumentId=121967` (LOADED-OK, 216,156 b, 4 pp). ⚠ **Both are invisible to eSCRIBE's full-text
+search** — reachable only through the calendar API.
+
+**Does it reach MIDDLESEX residents? The documents pull two ways and I am reporting that.**
+- **FOR:** the report's own scoping sentence is explicit —
+  > "Ontario Works (OW) is administered locally by the City of London, as the Consolidated Municipal
+  > Service Manager (CMSM), for the London and Middlesex region… Services for Middlesex are
+  > delivered by the County of Middlesex through an apportionment agreement. **All data in this
+  > report reflects the London CMSM service area.**"
+  Read literally, the 201/156 counts include Middlesex.
+- **AGAINST:** every delivery sentence around the table is about **Life Stabilization**, a City of
+  London division whose front counters are the five named London ones; and the same report's
+  Discretionary Benefits paragraph scopes itself to "**low-income Londoners**" — so the document is
+  internally inconsistent about whose residents it is describing.
+- **INDEPENDENT CHECK ON THE COUNTY SIDE — done, and it is a near-absence.** `pub-middlesexcounty`
+  full-text POST search: `psycho-vocational` → **1 record**, and that record is **the City's own
+  report** (*"2020 Ontario Works Participant and Service Delivery Profile"*, Kevin Dickins, City of
+  London, to the City's CPSC, dated May 11, 2021) sitting inside County Council's package of
+  **2021-05-25** as a received item. `vocational` → 3, the other two being Library Board items.
+  **So the County has no psycho-vocational programme of its own on its council record, and what it
+  has instead is the City's report arriving as information.** Grain: the County's own council
+  corpus, May 2021 → August 2026, by full-text POST search in both hyphen spellings. Method: eSCRIBE
+  POST. ⚠ This is a *council-record* absence, not a fetch-only one, but it is still not proof that
+  a County caseworker cannot make the referral — an operational practice need never reach council.
+
+**What would close it, and I did not do it (out of scope for a research pass):** one call to
+**County of Middlesex Human Services, 519-434-7321** (or the OW support line **1-888-999-1142**)
+asking whether a Middlesex Ontario Works client can be referred for a psycho-vocational assessment
+and, if so, who pays. It is a five-minute question with a definitive answer.
+
+**Interim recommendation for Layer 1:** carry the programme as **City of London Life Stabilization**,
+state that the published outcome data is scoped by its own author to the whole London CMSM service
+area (London **and** Middlesex), and route a Middlesex family to **the County's Human Services
+office, asking by name**, rather than either asserting or denying access. ⚠ Do **not** write it as
+a London-residents-only programme and do **not** write it as automatically available county-wide.
