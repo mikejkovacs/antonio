@@ -211,3 +211,142 @@ reach an agency that no other agency links to.** So:
 8. The **NSS "Longhurst building"** address, and whether "Firemen's Park" (a Niagara Falls park)
    implies NSS programming reaches Niagara Falls. Suggestive, not evidence.
 
+
+---
+
+# PART 2 — later sources, and the sub-agent hand-off
+
+## Additional sources run after the first save
+| URL | result |
+|---|---|
+| `https://ldaniagara.org/sitemap_index.xml` | **200, 431 B → 10 child sitemaps**, incl. a **custom `programs-sitemap.xml`** — the tell that a custom post type exists |
+| `https://ldaniagara.org/wp-json/wp/v2/programs?per_page=100` | **200, 3,178 B — 8 programmes with full text and per-programme `modified` dates.** The nav menu lists only **5** of them. **SOAR, TIPS and CHAMPS are reachable only through the REST custom post type or the sitemap.** |
+| `https://ldaniagara.org/wp-json/wp/v2/pages?per_page=100` | 200 — 25 pages; `contact`, `resources`, `frequently-asked-questions` all return **EMPTY `content.rendered`** (Bricks builder) |
+| `https://ldaniagara.org/contact/` · `/resources/` via `r.jina.ai` | **200, 6,882 B / 3,131 B — full content, incl. HOPE** |
+| `https://www.downsyndromeniagara.ca/sitemap.xml` | **404, 4,712 B** |
+| `https://www.downsyndromeniagara.ca/wp-json/wp/v2/pages` | **404** — plain permalinks |
+| `https://www.downsyndromeniagara.ca/index.php?rest_route=/wp/v2/pages&per_page=100` | **200, 35,699 B, 14 pages — but 11 of 14 return raw `[vc_row]` shortcodes** |
+| `https://www.downsyndromeniagara.ca/?page_id=222` · `?page_id=401` via `r.jina.ai` | 200 — the New Parent Liaison and the PO box |
+| `https://www.redroofretreat.com/sitemap.xml` → `pages-sitemap.xml` | **200 / 200, 46 pages** (Wix; `wp-json` 404s) |
+| `https://www.redroofretreat.com/respite` via `r.jina.ai` | **200, 1,977 B — the fee, the ratios, the two exclusions, the SSAH route** |
+| `https://www1.specialolympicsontario.com/{communities/,wp-json/,wp-json/wp/v2/pages/63619,sitemap_index.xml}` | 200 / 200 / **200-with-empty-content** / **404 at 273,562 B** — **NOT SOLVED** |
+| `https://www.autismontario.com/robots.txt` | 200 — crawl permitted |
+| domain probes: `communitylivingniagarafalls.ca`, `niagarafallscommunityliving.com`, `cl-niagarafalls.ca`, `clpcw.ca`, `clstcath.ca`, `communitylivingwp.ca`, `cgl-wl.ca`, `niagarasupportservices.ca`, `gatewayresidential.ca`, `pathstone.ca`, `niagaraspeechservices.{com,ca}`, `southniagaralifecentre.{ca,com}`, `braininjuryfterie.ca`, `forteriebia.ca`, `ldanr.ca` | **all NXDOMAIN** — recorded so nobody re-probes them |
+| `https://clnf.ca/` | **200, 30,631 B — but it is Community Living NORTH FRONTENAC.** See trap #11. |
+| `https://ncil.ca/` | **406, 300 B** — client-fingerprint block, handed to sub-agent B, **not recorded as defunct** |
+| `https://wellness.welland.ca/camp.asp` | **TLS failure (curl 35)**; `http://` → **true 404, 34,612 B of chrome**; `r.jina.ai` → **422** |
+
+## ⚠ TRAP CATALOGUE — two more, both confirming brief variants in NEW forms
+12. **A `wp-json` 404 does NOT mean "not WordPress."** `downsyndromeniagara.ca/wp-json/…` 404s
+    because the site uses **plain permalinks**; the working route is
+    **`index.php?rest_route=/wp/v2/pages`**. Three sites in this run 404'd on `wp-json` for three
+    *different* reasons — Squarespace (Bethesda), HubSpot (CL St. Catharines) and plain permalinks
+    (DS Niagara). **Diagnose the CMS before concluding the REST leg is unavailable.**
+13. **The brief's shortcode variant, measured again and worse.** DS Niagara's `?rest_route=` returns
+    **HTTP 200 with valid JSON where `content.rendered` is a wall of raw `[vc_row …]` shortcodes**
+    on **11 of 14 pages**. It is not a block and not an error; it is a successful read of unusable
+    bytes. `r.jina.ai` rendered them. Sub-agent A independently hit the same thing on
+    `attchniagara.com/wp-json`. **Two independent hits in one agent tree in one day.**
+
+## ⚠ A COVERAGE GAP IN MY OWN LEG, stated plainly
+**A custom post type is invisible to `wp-json/wp/v2/pages`.** LDANR's nav lists five programmes;
+the site has **eight**; the three the nav omits (**SOAR to Secondary**, **TIPS for Post-Secondary**,
+**CHAMPS**) are exactly the **transition** and **free/social-housing** programmes — i.e. the most
+valuable three. I found them only because `sitemap_index.xml` exposed a `programs-sitemap.xml`.
+**Every agency in this sweep enumerated by `wp/v2/pages` alone may be under-read the same way.**
+The cheap fix, for whoever runs the next area: **always pull `sitemap_index.xml` first and look for
+child sitemaps whose names are not `page`/`post`.** I applied this to LDANR and Red Roof; I did
+**not** re-run it against CLFE, CLWP, IWN, CLPCW, NTEC/NSS or FCC Niagara. **That is a known,
+named hole in my own enumeration.**
+
+## Sub-agents — WHAT CAME BACK (both wrote their files; both declared above)
+
+### Sub-agent A — "snowball: funders + SEAC" — Opus (claude-opus-5), named on the spawn
+**Returned. File on disk: `findings/06_snowball_subA_funders.md`, 440 lines / 67,809 B.**
+**Reported ~46 tool calls and 2 WebSearch (against a cap of 25). Said "I ran out of search: no."
+Spawned no sub-agents of its own.** Its counts: **3 high · 2 medium-high · 2 medium ·
+2 low-medium · ~25 leads** in a separate section, all grep-checked against `data/` **and**
+`findings/*.md`.
+Its three best, as it reported them:
+1. **Person Centered Care of Niagara Inc.** (Fort Erie, `personcenteredcare.ca`, 289-303-8956) —
+   in-home / overnight / **emergency respite**, day services, person-directed planning, **and
+   brokerage / bookkeeping / payroll / support-worker scheduling**, i.e. **Passport-budget
+   administration**. 0 hits anywhere. Found only because an OTF grant table named it; ⚠ its domain
+   uses the **American spelling** and `personcentredcare.ca` is NXDOMAIN.
+2. **Brain Injury Association of Niagara (BIAN)** — a **THIRD, distinct ABI body**, separate from
+   BICR and from the Brain Injury Association of Fort Erie. Oasis Clubhouse plus four named monthly
+   peer groups in St. Catharines, Welland and Grimsby with days, times and facilitators; a
+   future-dated event **17 Oct 2026**; and a hard exclusion — *"All members and visitors must be
+   fully independent in their own care to attend independently."*
+   ⚠ **Niagara therefore has THREE separately-named brain-injury bodies.** Nobody should merge them.
+3. **A reusable tooling recipe for the whole sweep:** `otf.ca/our-grants/grants-awarded` is **not**
+   a JS box — it is a Drupal `views-exposed-form` with `method="get"`, so
+   `?geographical_area_served=Niagara&population_served=…&page=N` works at **zero search cost**.
+   ⚠ **And it reports that `data.ontario.ca` has NO OTF grants dataset** — it enumerated all 18
+   `q=trillium` results. **The premise in my briefing to it was wrong, and it said so.**
+Also from A: **both Niagara SEAC rosters read first-party**; **DSBN's 2026-27 Special Education
+Plan** (60 pp, extracted with `pypdf`) gave the twelve-member roster with representative names and
+**independently confirmed the Inclusion West Niagara rebrand** that `04_provlocal` recorded. Off
+those rosters it surfaced **Niagara FASD Coalition**, **VOICE for Deaf and Hard of Hearing (HHNP
+chapter)**, **Linkages Niagara** (an FASD family group run by **Family Counselling Centre
+Niagara** — the same agency whose APSW programme I promoted from lead to candidate, reached by two
+independent paths), plus **ATTCH Niagara**, **Willow Arts Community** and **Horse Cents for Kids**.
+⚠ **A and I CONVERGED INDEPENDENTLY on Autism Ontario's Niagara programmes** (Play Pals · F.A.S.T.
+Club · STARS · Niagara Region Summer Camp) — A via the DSBN Special Education Plan naming "Autism
+Ontario Niagara", me via the CLPCW resources page and the `autismontario.com` sitemap. **Two
+unrelated modalities, same finding. Treat that block as HIGH confidence.**
+**A's own stated process miss, quoted from its return:** *"Five leads have strong, recent funder
+evidence but no findable first-party domain or contact… I answered failed domain probes with more
+domain probes instead of a registry."* — the brief's registry rule, violated and self-reported.
+The five: **Willow Arts · Horse Cents for Kids · McNally House Hospice · Rose Cottage / West
+Niagara Palliative · Niagara Foundation for Family & Children's Services.** **CanadaHelps/CRA on
+those five is the cheapest next step in this area.**
+A also reported **four more blocked-200s that all read as success**: `mcnallyhouse.com` (a Namecheap
+parking page), `rosecottage.ca` (a **British Columbia B&B**), `thewillow.ca` (**Nova Scotia
+apartments**) and `braininjuryniagara.ca` (redirects to an unrelated business) — **the same
+domain-probe trap I hit with `clnf.ca`, four more times.** And: **`fasdontario.ca`, which DSBN
+links as a partner, is currently serving injected casino spam.**
+**A did not reach:** Jays Care; the municipal community-grant grantee lists (Niagara Falls,
+St. Catharines, Welland — the eSCRIBE POST route); the **Viamonde and MonAvenir SEACs**; and
+**DSBN's Parent Guide PDF, which the Special Education Plan says carries a LONGER eligible-
+association list than the twelve seated members.** That last one is the highest-value unpulled
+artifact in this modality.
+
+### Sub-agent B — "snowball: health/mental-health/rehab own-sites" — Opus (claude-opus-5), named on the spawn
+**File on disk: `findings/06_snowball_subB_health.md`, 88,369 B and still growing at the time of
+this save.** Per the brief's rule — *delegated work outlives the agent waiting for it* — **the file
+is the hand-off; read it on disk.** Its heading structure shows it separated (a) organisations
+named on a bigger agency's page from (b) programmes inside a carried agency, as briefed, and it
+carries a `# CORRECTIONS TO CARRIED ROWS` section with both sides quoted. Among its headings:
+**Family Mental Health Support Network of Niagara** (marked as its best find), the **Mental Health
+and Addictions Access Line**, **Distress Centre Niagara** (⚠ *four separate lines, one per group of
+municipalities*), a **West Niagara Mental Health Team** with a **west-Niagara-only catchment**,
+**Bridges Community Health Centre physiotherapy limited to three municipalities**, **BICR Rural
+Services** with a Lake-Erie-shore-only catchment, **NCIL's four programmes** (and it records that
+**the `ncil.ca` 406 is SOLVED**), the **Niagara Ontario Health Team's public resource navigator**,
+and **RAAM walk-in addiction clinics whose days differ per site**.
+**Do not summarise B from this file — read `06_snowball_subB_health.md` directly.**
+
+## FINAL BUDGET (mandatory)
+- **My own WebSearch: 0.**
+- **Sub-agent A WebSearch: 2** (self-reported, cap 25). **Sub-agent B: see its hunt record.**
+- **Agent-tree WebSearch known so far: 2**, against the ~200 ceiling. **The 211 stop did not cost
+  this modality any search budget, because the snowball does not use search at all** — it uses
+  sitemaps, REST endpoints and other agencies' link lists.
+- **My own tool calls: ~65.** Sub-agent A: ~46 (88 tool uses reported by the harness).
+- **I ran out of search: NO.**
+
+## Ranked next actions for the owner (highest value per minute)
+1. **Call NTEC on 905-384-3125** and confirm the six-municipality respite catchment and whether a
+   St. Catharines or west-Niagara family has any equivalent. This is the biggest single answer in
+   my leg and it excludes half the region's population.
+2. **CanadaHelps/CRA on sub-agent A's five unreachable bodies** (Willow Arts, Horse Cents, McNally
+   House, Rose Cottage / West Niagara Palliative, Niagara Foundation for Family & Children's
+   Services) — A named this itself as the cheapest high-yield step.
+3. **Pull DSBN's Parent Guide PDF** for the longer SEAC eligible-association list.
+4. **Call Autism Ontario South on `south@autismontario.com`** to confirm the 2026 Niagara camp ran,
+   and get the F.A.S.T./STARS/Play Pals venue and fee.
+5. **Re-run `sitemap_index.xml` against CLFE, CLWP, IWN, CLPCW, NTEC/NSS and FCC Niagara** looking
+   for custom post types — the LDANR lesson, unapplied to six agencies.
+6. **One call to LDANR (905-641-1021)** for the HOPE ADHD group's meeting time and venue, and the
+   subsidy's actual income test.
