@@ -71,3 +71,33 @@ never "ended on 31 August 2026"), and the gate's hand read must include it.
 
 `notes/w1_runbook_items.md` — 17 items so far, landing as a single runbook version bump at
 close-out. Do not make in-flight runbook edits.
+
+---
+
+## Golden scenarios — the shapes are fixed; the `must_include`s wait on the rows
+
+Step 7 needs ≥2 per area with the `area` slug set, at least one local must-include, and **at
+least one PROACTIVITY CANARY per new area** — a family who does not ask for the local programme
+the answer should surface. (The expired full arm used to certify proactivity globally; the
+review verdict of 2026-08-21 moves it per-new-area, where the corpus is newest.) Every new or
+edited assertion ships in the same commit with a paired probe that must fail, and every
+`must_not`'s probe set includes a correct refusal — now enforced by
+`test_grounding_assertion_negatives.check_paired_probe_rule` from scenario 72 onward.
+
+Each shape below is chosen to test the thing that area's Phase A found, not a generic query.
+
+| area | scenario | what it actually tests |
+|---|---|---|
+| ottawa | **local recall** — an Orléans family, adult son, getting him to a day programme | Para Transpo · the Community Pass (ODSP) · the **two-hop** Passport route (DSO Eastern → March of Dimes), which is a fact a family needs stated rather than an implementation detail |
+| ottawa | **canary** — a Barrhaven family asks ONLY about the Disability Tax Credit | does the local layer they did not ask for surface at all |
+| durham | **local recall** — a Beaverton (Brock) family | the honest-absence test. Brock has **no** recreation subsidy, **no** snow programme, **no** municipal transit — and there IS regional help (DRT On Demand, the Transit Assistance Program). "No programme keyed to disability" and "no help available" are different findings and the second is what the family needs. |
+| durham | **canary** — a Whitby family asks about ODSP only | Whitby's snow clearing is FREE and the regional fare subsidy exists; neither was asked for |
+| waterloo | **local recall** — an Elmira (Woolwich) family asking about specialized transit | must reach **Kiwanis Transit**, not MobilityPLUS. The sharpest wrong-door test in the wave: applying to the regional service from Elmira is applying to the wrong body. |
+| waterloo | **canary** — a Kitchener family asks about respite only | |
+| london | **local recall** — a Strathroy-Caradoc family | the `ssm_city` test. Must NOT say they are "part of London"; must route Ontario Works and child-care subsidy to **Middlesex County** and social housing to the **City of London**. |
+| london | **canary** — a London city family asks about the Ontario Autism Program only | |
+| niagara | **local recall** — a Grimsby family asking about specialized transit | must state that you **cannot travel within Grimsby** on it. Without that sentence the answer books a ride that will not come. ⚠ Also the Voyago-contract tense test — the row must read true on both sides of 2026-08-31. |
+| niagara | **canary** — a St. Catharines family asks about the DTC only | |
+
+A Newbury (pop. ~450) scenario is worth adding if the rows support it — the point of the local
+tier is reaching exactly those families, and a village of 450 is where a thin sweep shows.
