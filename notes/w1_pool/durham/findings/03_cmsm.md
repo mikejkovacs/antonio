@@ -725,3 +725,32 @@ Lovell), 21 and older** · Durham College · UOIT.
 `04_provlocal_sub1.md`'s finding that only one Durham employment provider carries a real
 disability gate, and it corroborates it **from the Service Manager's own side**. Recorded as a
 universal service, not an absence.
+
+### ⭐ Two Region-run outreach teams with an explicit mental-health hook (MHOP and PCOP)
+Both from `https://www.durham.ca/living-here/housing-and-homelessness/homelessness-supports/homelessness-support-services/`
+— LOADED-OK (200, 137,387 b).
+- **Mental Health Outreach Program (MHOP)** — "**Family Services Division** provides outreach
+  **mental health and addiction counselling**, and service navigation and coordination to
+  individuals who are homeless or who are **newly housed and at risk of homelessness**. MHOP
+  consists of **two Social Workers** who work with community partners to deliver outreach
+  services and support in Durham Region."
+- **Primary Care Outreach Program (PCOP)** — "The **Health and Social Services Departments** of
+  the Region of Durham partner together… The PCOP team consists of an **Advanced Care Paramedic
+  and a Social Worker**. They provide outreach medical care, service navigation and referrals,
+  and counselling services to at-risk populations… including those who are homeless/under-housed
+  and **struggling with mental health, addictions, and physical health challenges**."
+  ⭐ PCOP is the only *public-facing* community-paramedic service I found on durham.ca, and it
+  is the counterpart to the by-law-only Community Paramedicine for LTC programme above.
+- **Regional Street Outreach Team** — "works on a **24/7 basis**"; connects people to the
+  **By-Name List (BNL)** and the **Coordinated Access System**; "encampment wellness and
+  relocation supports, referrals to community agencies, **transportation support** and wellness
+  checks."
+- **Contact for all three:** **Homelesshelp@durham.ca** · **905-668-4113 ext. 5510** ·
+  toll-free **1-800-372-1102 ext. 5510** · **311 ext. 5510**.
+- **Printables:** *Homelessness Outreach Teams – Contact Information*
+  `/media/di2lkjkp/ss-outreach-teams-handout-revised-002.pdf` · *How Can I Help?*
+  `/media/uuakmdvn/how-can-i-help-digital.pdf`.
+- **Ages / catchment:** not published; "in Durham Region" is the stated catchment.
+- **Confidence:** high. **Already carried?** 0 hits in `data/` for any of the three. **NEW.**
+- ⚠ Two links on this page still point at legacy `/en/…aspx` paths (the By-Name List resources
+  page and the emergency-shelters page) — which, per the correction above, still resolve.
