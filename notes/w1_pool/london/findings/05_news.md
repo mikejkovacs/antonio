@@ -553,3 +553,106 @@ OT/PT/autism and tykeTALK clinics at its rural sites."*
   **temporary/casual**, so this is a dated refresh trigger, not a permanent structure.
 - **Ready Set Learn Lending Kits and the Social Emotional Learning for Families kit** — borrowable
   from the County Library (26 and 32 families respectively in Q1 2026).
+
+---
+
+## ⭐⭐ OPEN ITEM 1 — CLOSED. **The Middlesex s.319 by-law is COUNTY OF MIDDLESEX BY-LAW NO. 5576**
+
+The task brief called this "the enabling instrument for the whole tax-relief programme and nobody
+has found it." It is named, in one sentence, in a County Council staff report — and the same
+sentence answers the question that actually changes an answer to a family.
+
+> "Pursuant to the Municipal Act, 2001, **County By-law No. 5576 provides tax assistance to eligible
+> elderly and disabled property owners (section 319)** and **By-law No. 5577** to administer a tax
+> rebate program for eligible charities (**section 361(4)1**)."
+
+**Source:** *"2026 Tax Ratios"*, County Council report, **submitted by Nikki Nourse, Director of
+Financial Services**, meeting date **February 10, 2026**.
+`https://pub-middlesexcounty.escribemeetings.com/FileStream.ashx?DocumentId=17531` — **LOADED-OK**,
+262,277 bytes, 7 pages. Parent meeting `Meeting.aspx?Id=040e1cfb-8dea-4232-9a21-916ca33b97f8` —
+LOADED-OK, agenda item **5.a.3 "2026 Tax Ratios"**.
+
+### ⚠ IT IS A **COUNTY** BY-LAW — which flips the practical answer for seven municipalities
+
+Phase A left this open and said why it mattered: *"if it is a County by-law, the other seven
+municipalities have the program and simply do not publish it, and the right answer to a
+Strathroy-Caradoc family is 'phone your office and ask', not 'you don't have this.'"*
+
+**It is a County by-law.** So: **the s.319 tax assistance for "elderly and disabled property owners"
+exists across all eight Middlesex municipalities under County By-law No. 5576**, even though only
+**Middlesex Centre** publishes any terms for it. The correct answer to a resident of
+Adelaide-Metcalfe, Lucan Biddulph, Newbury, North Middlesex, Southwest Middlesex, Strathroy-Caradoc
+or Thames Centre is **"this exists — ask your municipal tax office for County By-law 5576 by name"**,
+not "your town doesn't have this."
+
+This also reconciles with the City side: the City of London's own staff report says of the s.319
+programme *"**All municipalities must offer this program as it is mandatory.**"*
+
+- **What it is:** County of Middlesex property-tax assistance under Municipal Act, 2001 s.319 for
+  low-income seniors and low-income people with disabilities.
+- **Who runs it:** enacted by the **County of Middlesex** (upper tier); **administered at the lower
+  tier**, because the County's own "Who Does What?" page puts **Property Tax Administration** with
+  the local municipality.
+- **Which municipalities:** the **eight** Middlesex lower tiers. ⚠ **NOT the City of London** — London
+  is a single tier with its own s.319 programme (see the London item above), and the two have
+  different terms.
+- **Disability hook — the only published terms, from Middlesex Centre, quoted:**
+  > "If your property is assessed at **$150,000 or less** and you receive either the **Guaranteed
+  > Income Supplement** for seniors or if you have a **disability, and you receive support through
+  > the Ontario Disability Support Program**, you may be eligible for property tax assistance.
+  > Please contact the municipal office for information."
+  ⚠ **Confidence that these terms are the COUNTY's terms rather than Middlesex Centre's own:
+  MEDIUM.** By-law 5576's text is not published anywhere I could reach. The terms are consistent
+  with a County instrument administered locally, and s.319 attaches to the upper tier — but I did
+  not read the by-law, and I am not asserting the $150,000 figure binds the other seven.
+- **How to apply:** contact your **local** municipal office (not the County), naming By-law 5576.
+- **Currency evidence:** a County Council report dated **2026-02-10** citing the by-law as operative.
+- **Confidence: HIGH that By-law No. 5576 is the s.319 instrument and that it is a County by-law.**
+- **Modality + provenance:** eSCRIBE calendar API on `pub-middlesexcounty` for County Council
+  2026-02-10 → agenda item 5.a.3 → the staff report PDF.
+- **Already carried?** No by-law number in `data/` — see hunt record.
+
+### ⚠ A SECOND INSTRUMENT FELL OUT OF THE SAME SENTENCE — **By-law No. 5577**, the s.361 charity rebate
+
+`s. 361(4)1` of the Municipal Act is the **registered-charity property-tax rebate**, minimum 40% of
+taxes payable on eligible commercial/industrial property occupied by a registered charity. **This is
+routing knowledge for a disability charity that rents commercial space in Middlesex County** — not a
+family-facing row, but a real thing the County has and does not publish. Flagged, not worked.
+⚠ Its London counterpart is the only tax-relief by-law London publishes, and Phase A already noted
+London's is limited to Royal Canadian Legion branches — **the County's is broader (all eligible
+registered charities)**, so the two must not be described in the same words.
+
+### ⚠ VERIFIED ABSENCE, and it is the reason this took a wave to find
+
+- **Grain:** the County of Middlesex's own public website, whole-site.
+- **Method:** enumerated `https://www.middlesex.ca/sitemap.xml` (LOADED-OK, 244,679 bytes,
+  **1,567 URLs**) and loaded `https://www.middlesex.ca/departments/treasury/property-tax`
+  (LOADED-OK, 100,194 bytes → **6,865 characters of real text**).
+- **Result:** the County's Property Tax page contains **only** an MPAC explainer and a "How Your
+  Property Tax is Calculated" video. **No mention of s.319, no mention of tax assistance for elderly
+  or disabled owners, no by-law number, no form, no phone number for it.** The `/laws/` directory in
+  the sitemap contains exactly **five** by-laws (06874 transportation user fees · 05682 smoking ·
+  07264 procedural · 07193 highways · 07270 procurement) and **5576 is not among them**.
+- ⚠ **Correction to Phase A's method note.** Phase A recorded that "the County sitemap exposes only
+  five by-laws and its `/laws`, `/by-laws` and `/departments/legislative-services` paths all 301."
+  The **`/laws/` path does work** — as `/laws/<number>-<slug>`, e.g.
+  `https://www.middlesex.ca/laws/07264-provide-rules-and-procedures-meetings-council-and-committees`.
+  It is not a listing index and it is not comprehensive; only five by-laws are exposed. The
+  five-by-law count is confirmed; the "path 301s/404s" characterisation is not the whole story.
+
+**Phrasing that survives its date:** *"Middlesex County provides s.319 property-tax assistance to
+low-income elderly and disabled property owners under County By-law No. 5576, named in the County's
+2026 Tax Ratios report of 2026-02-10. It is administered by your local municipal office, and only
+Middlesex Centre publishes any terms for it."*
+
+### One more dated fact from the same report, and it matters for both tax items
+
+> "For the **2026 taxation year**, assessments continue to reflect the **January 1, 2016 valuation
+> date**, as the Province has **deferred the next province-wide reassessment**… When reassessment
+> resumes, Council should anticipate potentially significant shifts between property classes."
+
+The County says the same thing London says. **Both s.319 programmes in this area are keyed to
+assessment change, and assessment has been frozen at a 2016 valuation date through the 2026 taxation
+year.** That single fact governs how any answer about either programme should be phrased, and it is
+a dated refresh trigger: **when the province-wide reassessment resumes, both programmes start
+paying out and both rows need re-verifying.**
