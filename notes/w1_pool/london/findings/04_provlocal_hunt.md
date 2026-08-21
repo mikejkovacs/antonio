@@ -372,3 +372,90 @@ providers (including a Salvation Army Village overnight children's respite and a
 Respite Network") are identified but un-rechecked · specialty legal clinics.
 ⚠ It also flagged **"CSCN remains unworked — the most cross-referenced gap in the area."**
 **That gap is CLOSED by my §B**, which was running concurrently.
+
+---
+
+## SUB-AGENT RETURN 2 of 2 — `04_provlocal_sub_mccss` (Opus, declared)
+**File on disk and verified by me: `notes/w1_pool/london/findings/04_provlocal_sub_mccss.md`,
+1,697 lines / 128 KB.** Reported **≈70 tool calls (~110 distinct URL fetches), 4 WebSearch of its
+~35 budget, ZERO sub-agents, and "I did not run out of search."**
+
+**What it returned:** **30 candidates — 22 HIGH, 6 MEDIUM, 2 LOW-on-catchment · 4 verified
+absences · 3 duplicate-risk "extend, don't author" flags** (Karis — London is its *South* District,
+with an address and phone our carried row lacks; Goodwill Ontario Great Lakes; Recreational
+Respite).
+
+**The three things worth the orchestrator's attention:**
+1. ⚠ **THE TASK BRIEF'S PREMISE WAS WRONG — A TPA REGISTER IS PUBLISHED.** My spawn instruction
+   repeated the measured finding that "no TPA register is published, all 21 relevant
+   data.ontario.ca datasets carry zero resources," and told the sub-agent to treat its output as a
+   seed set. It came back with **`https://www.dsontario.ca/funded-services` (revised 2026-03-23)**,
+   which lists DSO's ministry-funded partner agencies **by county, under a literal
+   `London– Middlesex:` heading, with 19 agencies.** It sits inside collapsed accordions — the
+   measured trap from a past area — **but the text ships in the HTML and `curl` enumerates it.**
+   **§1 of its file is an ENUMERATION, not a seed set.** ⚠ **This should be propagated to every
+   other area in the wave.**
+   It also corrects the agency names my own brief guessed: **there is no "Community Living
+   Strathroy-Caradoc"** — the county body is **Middlesex Community Living** (that word order; six
+   domain guesses failed before the register gave it).
+2. ⚠ **THE RESPITE-REGISTRY STORY INVERTS TWICE, and the second inversion is the find.**
+   `respiteservices.com`'s closure notice enumerates **16 successor host agencies and
+   London/Middlesex is NOT among them** — which reads as "this area had no host". But **Wayback CDX
+   proves a `LondonMiddlesex` sub-site ran from 2008-09-11 to 2024-07-19**, which **refuted the
+   sub-agent's own first absence claim before it left the file.** The archived Contact Us and SSAH
+   pages name the host: **VON Middlesex-Elgin** — which is alive in 2026, and which is **also the
+   local SSAH application agent** (see my §K2). Its Family Supports suite includes a **Host Family
+   Respite programme whose only location in Canada is Middlesex-Elgin**, plus **previously unknown
+   Strathroy and Dorchester offices** — the **Strathroy one runs a day programme with THREE
+   OVERNIGHT RESPITE BEDS and is the only source anywhere that names Adelaide-Metcalfe.**
+   ⚠ That last point partially answers my own §F verified absence about Adelaide-Metcalfe.
+   ⚠ **The asymmetry it measured is the finding a caregiver needs:** even at its fullest the
+   registry listed **four provider organisations for London and two for Middlesex**, and the only
+   Middlesex out-of-home respite option was **a summer camp for adolescents.**
+3. ⚠ **DUAL DIAGNOSIS IS FULLY ANSWERED, AT THREE TIERS.** **Community Networks of Specialized Care
+   — South West's accountability agency is Regional Support Associates** (genuinely a different
+   body from our carried `loc_cnsc_central_east`, whose host is CLH Midland — **so no duplicate**).
+   Its **Dual Diagnosis Justice Case Management** is **the one self-referral door in a
+   DSO-gated sector.** Adults: **St. Joseph's Parkwood Dual Diagnosis Program — a 12-bed inpatient
+   unit, ages 18–64, OHIP-covered, Coordinated Access 519-631-6568 ext 48000**, index record
+   updated **2026-08-20**. Children: **CPRI's Dual Diagnosis Behaviour & Anxiety Clinic, ages
+   2–18**, in London — which is the same CPRI I worked independently in §G. Plus **Crest Support
+   Services (Lucan)** runs dual-diagnosis residential beds **accepting self-referrals**.
+
+**Secondary findings that bear on my sections:** Crest names **four of the eight** municipalities it
+serves (Ilderton, Ailsa Craig, Granton, Lucan) · **Quad County Support Services is based in
+Wardsville** (Southwest Middlesex) · **Four Counties Health Services in Newbury** runs a **$13/day**
+adult day programme — a funded service physically in the smallest municipality in the area, which is
+a direct partial answer to my §A "Newbury has nothing" framing · **Middlesex Community Living
+publishes a $40/day respite fee** · **Salvation Army London Village is the only body whose own
+stated catchment is "London and Middlesex County"** · **Hutton House "Day Break" day-respite is
+bought with Ontario Health atHome hours (up to 20/week), not Passport and not SSAH** — "a family
+told 'respite comes from DSO' will never find it."
+
+**Traps it recorded for the shared list:** "Forward House of London" is **not** forwardhouse.ca
+(that is a men's shelter) · Salvation Army London Village has **two** adult day programmes and one
+is dementia-only · **PHSS is aliased "Participation House London"** against our two existing,
+unrelated Participation House rows · **three new blocked/empty-200 variants: a 114-byte parked 200
+(`communitylivinglondon.ca`), a 111 KB *404*, and an HTTP 525.**
+
+**What it could not settle (15 open items named in its file):** Crest's and Quad County's stated
+catchments · first-party legs for St. Joseph's, CPRI and Dale Brain Injury Services · Regional
+Support Associates' London satellite address · **what sits behind 519-673-6617** — ⚠ **I settled
+that one independently: it is the London Middlesex Community Support Services Network central
+intake, full record in §F** · whether "Michelle Palmer, Executive Director" appearing at both
+Community Living London and New Frontiers is a shared executive or a stale record.
+
+---
+
+## FINAL BUDGET FOR THE WHOLE AGENT TREE
+| | tool calls | WebSearch |
+|---|---|---|
+| Me (lead, Opus) | ~70 | **2** |
+| `04_provlocal_sub_children` (Opus) | ~58 | 4 |
+| `04_provlocal_sub_mccss` (Opus) | ~70 (~110 URL fetches) | 4 |
+| **Total** | **~200** | **10** |
+
+**Nobody ran out of search. The tree used 10 WebSearch calls of the ~200 shared ceiling — 5%.**
+Registers, sitemaps, CKAN, AJAX endpoints, `wp-json`, RSS and Wayback CDX did everything else.
+**Two sub-agents, the brief's cap, both one level deep, both Opus and named on the spawn, neither
+permitted to spawn children and neither did.**
