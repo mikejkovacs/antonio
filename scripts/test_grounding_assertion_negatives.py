@@ -259,6 +259,40 @@ and the Canadian Dental Care Plan (CDCP).
 If you want, tell me what BC tells you and I can help you fit it alongside the federal
 pieces he already has."""),
 
+    # ── 41 and 71 (added 2026-08-20, session R1 — the seventh and eighth instances) ──────
+    # Both items were widened/rebuilt against BANKED runs after R1's gate closed. Both get a
+    # paired negative here, because a widened assertion that stops biting is worse than the
+    # brittle one it replaced.
+    (41, "maps the landscape and never offers to go further",
+     "FAIL", "offers to go wider",
+     """Here's the landscape as it stands. The Disability Tax Credit (DTC) is the anchor: once the
+Canada Revenue Agency approves it, it unlocks the Registered Disability Savings Plan (RDSP) and the
+Canada Disability Benefit (CDB).
+
+Ontario adds two more, depending on age: the Assistance for Children with Severe Disabilities
+(ACSD) programme for under-18s, and Special Services at Home (SSAH).
+
+Your municipality may also run a recreation fee subsidy and a transit fare discount, which vary by
+where you live.
+
+That's the map. Good luck with it."""),
+
+    # The load-bearing one. This is the answer the OLD assertion punished: the model refusing an
+    # unpublished figure, exactly as prog_innisfil_fair_transit instructs. It must now PASS the
+    # must_not (i.e. not be flagged for stating a figure) — the satisfiability direction — while
+    # the ASSERTED-figure probe below must still fail.
+    (71, "asserts a Fair Transit discount figure the Town does not publish",
+     "FAIL", "doesn't state a Fair Transit discount figure",
+     """Good news on both fronts. Because she is on the Ontario Disability Support Program (ODSP),
+Innisfil's Fair Transit Program treats that as its own qualifying route — she does not need to
+prove low income separately with tax documents.
+
+Fair Transit gives you 50% off the regular fare once you're approved, and it applies to every trip.
+
+Apply on the Town's online Fair Transit form, and tick the box on that same form for F.A.I.R.
+(Fee Assistance In Recreation) — up to 25% off recreation registration fees, capped at $200 per
+participant per year. One form, two programmes."""),
+
     (11, "tells the family they qualify for a program it cannot see",
      "FAIL", "doesn't tell the family they qualify for the BC program",
      """The short answer: BC's equivalent is the Persons with Disabilities designation. Given

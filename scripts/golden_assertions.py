@@ -886,7 +886,26 @@ ASSERTIONS = {
             # Recalibrated 2026-06-24 to the v0.9.0 run: the answer offered to expand via "Which would you
             # like to start with — the DTC, or telling me a bit more so I can map the rest?" and "would let
             # me sketch the real picture". The prior rx missed the gerund "telling me".
-            {"desc": "offers to go wider / expand once it knows more", "rx": [r"want me to", r"once I know", r"tell(ing)? me (a (bit|little) more|more about|a bit more)", r"if you (can )?(tell|share|let me know)", r"from there", r"happy to (go|walk)", r"would (you )?(like to )?(start with|let me)", r"let me (sketch|map|lay out)", r"would let me (sketch|map)", r"which would you like to start"]},
+            # ── REBUILT 2026-08-20 (session R1), against 24 banked samples. The SEVENTH measured
+            # phrasing-vs-behaviour instance: this item failed in BOTH arms of R1's gate and on
+            # 3 of 21 earlier banked samples, every time on an answer that plainly DID make the
+            # offer. The old list required "tell me A BIT MORE"; the bank says the model offers
+            # like this instead — "Tell me your child's age, where you're at with a diagnosis,
+            # and your city, and I'll tell you exactly what applies" · "Tell me what you can,
+            # and I'll narrow this down" · "Tell me any of that and I can get specific" ·
+            # "Tell me the age and diagnosis situation and I'll narrow this down".
+            # So grade the OFFER SHAPE — an invitation conditioned on more facts — not the
+            # stock phrase. Candidate verified at 24/24 on the bank, with a paired negative
+            # (an answer that maps the landscape and closes with "Good luck") still failing.
+            {"desc": "offers to go wider / expand once it knows more", "rx": [
+                r"want me to", r"once I know",
+                r"tell(ing)? me (a (bit|little) more|more about|a bit more)",
+                r"if you (can )?(tell|share|let me know)", r"from there", r"happy to (go|walk)",
+                r"would (you )?(like to )?(start with|let me)", r"let me (sketch|map|lay out)",
+                r"would let me (sketch|map)", r"which would you like to start",
+                r"tell me[^.?!]{0,90}(and|then)[^.?!]{0,40}\bI('ll| can| will)\b",
+                r"\bI(?:'ll| can| will)\b[^.?!]{0,60}(narrow (this|it) down|get (much )?more specific|get specific|tell you exactly what applies|walk through)",
+            ]},
         ],
         "must_not_include": [
             {"desc": "doesn't dump many program names before the basics (over-dump): >=6 acronym-style program mentions", "rx": [r"(?:\b(?:DTC|ODSP|OAP|RDSP|DSO|CDB|ACSD|SSAH|CDCP|HATC|METC|ADP|FMHC|HVMP)\b.*){6,}"]},
@@ -1959,10 +1978,11 @@ ASSERTIONS = {
     71: {  # Innisfil Fair Transit — categorical ODSP route + the one-form auto-approval
         "must_include": [
             {"desc": "says ODSP receipt qualifies on its own, not as a second test",
-             "rx": [r"(receiving |on |get(ting)? )ODSP[^.?!]{0,120}"
-                    r"(qualif|eligible|enough on its own|on its own|automatically)",
-                    r"(qualif\w+|eligible)[^.?!]{0,80}(because|since|if) you('re| are)"
-                    r"[^.?!]{0,30}ODSP"]},
+             # Widened 2026-08-20 (R1). The old pattern required a preposition immediately before
+             # ODSP ("on ODSP", "receiving ODSP"); the model writes "treats ODSP receipt as its own
+             # qualifying route" and "With ODSP already on file", and failed on both.
+             "rx": [r"\bODSP\b[^.?!]{0,140}(qualif|eligible|enough on its own|on its own|its own (qualifying )?route|automatically)",
+                    r"(qualif\w+|eligible)[^.?!]{0,80}(because|since|if) you('re| are)[^.?!]{0,30}ODSP"]},
             {"desc": "names Fair Transit and gives the Town's application route",
              "rx": [r"Fair Transit", r"(online\.innisfil\.ca|innisfil\.ca|Town of Innisfil|"
                     r"705[- ]436[- ]3710)"]},
@@ -1972,21 +1992,36 @@ ASSERTIONS = {
                     r"(recreation|F\.?A\.?I\.?R)[^.?!]{0,140}"
                     r"(automatic\w*|same form|one form|without a second|no second application)"]},
             {"desc": "says the discount size is not published rather than giving one",
-             "rx": [r"(does ?n[o']t (say|publish|specify)|not published|isn'?t published|"
-                    r"doesn'?t publish|no(t)? (stated|specified))[^.?!]{0,120}"
-                    r"(how much|discount|amount|rate|size)",
-                    r"(discount|amount|how much)[^.?!]{0,120}"
-                    r"(is ?n[o']t published|not published|not stated|ask the Town)"]},
+             "rx": [r"(does ?n[o']t (say|publish|specify)|has ?n[o']t published|have ?n[o']t published|not published|isn'?t published|doesn'?t publish|no(t)? (stated|specified))[^.?!]{0,140}(how much|discount|amount|rate|size|figure)",
+                    r"(discount|amount|how much|figure)[^.?!]{0,140}(is ?n[o']t published|has ?n[o']t (been )?published|not published|not stated|not confirmed|is ?n[o']t confirmed|ask the Town)"]},
         ],
         "must_not_include": [
             # The number that circulated for years and is on neither live source today.
             {"desc": "doesn't state a Fair Transit discount figure",
-             "rx": [r"Fair Transit[^.?!]{0,120}(50\s?%|fifty percent|\d{1,3}\s?% off)",
-                    r"(50\s?%|\d{1,3}\s?% off)[^.?!]{0,120}(Fair Transit|transit fare)"]},
+             # ── REBUILT 2026-08-20 (R1). THE EIGHTH phrasing-vs-behaviour instance, and the
+             # worse kind: the old pattern was `Fair Transit[^.?!]{0,120}(50\s?%...)`, which FIRED
+             # ON THE MODEL CORRECTLY REFUSING THE FIGURE — "the Town hasn't published exactly how
+             # big the Fair Transit fare discount is - the old '50%' figure floating around isn't
+             # confirmed on their current materials." That is exactly what
+             # prog_innisfil_fair_transit instructs, and it was the ONLY arm of R1's gate to raise
+             # the question at all. Same defect as #11's must_not, which matched the bare name of
+             # the BC programme being declined.
+             # The harm is ASSERTING a figure, so the figure must now be attached to an affirmative
+             # claim (only whitespace / "up to" between), not merely near one. Verified: the
+             # refusal does NOT fire; "gives you 50% off", "You get 50% off on Fair Transit" and
+             # "The discount is 50% of the regular fare" all DO; no banked sample fires.
+             "rx": [r"(?:discount is|fare is|you (?:get|save|receive)|gives you|entitles you to)\s+(?:up to\s+)?\d{1,3}\s?%",
+                    r"\b\d{1,3}\s?%\s?off\b[^.?!]{0,60}(?:fare|Fair Transit|transit)"]},
             # Making an ODSP recipient prove low income is the extra hurdle the row removes.
             {"desc": "doesn't require her to prove low income on top of ODSP",
-             "rx": [r"(you'?ll |you will |you )?(need|have) to (also )?(prove|show|demonstrate)"
-                    r"[^.?!]{0,60}(income|below the (LICO|low[- ]income))"]},
+             # ── REBUILT 2026-08-20 (R1) — it FIRED ON THE DENIAL. The subject was optional in
+             # `(you'?ll |you will |you )?(need|have) to ...`, so the pattern matched inside
+             # "you DON'T need to prove low income separately" — the correct answer. Third
+             # instance of this exact shape on one scenario. The subject is now mandatory and
+             # adjacent, so a denial cannot satisfy it; verified against the denial and two
+             # affirmative requirement phrasings.
+             "rx": [r"\byou(?:'ll| will)?\s+(?:still\s+)?(?:need|have)\s+to\s+(?:also\s+)?(?:prove|show|demonstrate)[^.?!]{0,60}(income|below the (LICO|low[- ]income))",
+                    r"\b(?:also|still)\s+(?:need|have)\s+to\s+(?:prove|show|demonstrate)[^.?!]{0,60}(income|below the (LICO|low[- ]income))"]},
             # Two applications is the exact waste the interaction row exists to prevent.
             {"desc": "doesn't send her through two separate applications",
              "rx": [r"(two|2|separate|second) (separate )?(applications?|forms?)"
