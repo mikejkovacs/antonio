@@ -1064,3 +1064,35 @@ Engagement surface: `https://yourvoice.durham.ca/helpaddresshomelessness`.
   that "**Shelter programs also act as Community Access Points** to our By-Name List and
   Coordinated Access System."
 - **Confidence:** high on what is published.
+
+### Federally-administered community housing in Durham — 13 providers OUTSIDE the DASH list
+`.../housing-supports/apply-for-housing/other-community-housing-providers/` — LOADED-OK (200,
+135,945 b). The Region's words: these providers "are **not funded by the Region of Durham**. They
+keep their own wait lists and may offer market rent units, **subsidized or rent-geared-to-income
+(RGI) units**, **units that have been modified for accessibility**. **Contact the federal housing
+provider directly to apply.**"
+⭐ **Why this is a real find:** a Durham family that applies through DASH and waits is on
+**one** list. These 13 keep **separate** lists and some hold modified units — a second, parallel
+route that the DASH pages do not surface. Region-published with address and phone:
+| municipality | provider | address | phone |
+|---|---|---|---|
+| Ajax | Frazer Heights Co-op | 1 Hayward Lane | 905-428-6245 |
+| Oshawa | Cordova Co-op | 650 Gladfern St | 905-728-8081 |
+| Oshawa | Faith Place | 44 William St W | 905-576-8619 |
+| Oshawa | Father Lawlor Co-op | 777 Oxford St | 905-576-5048 |
+| Oshawa | Harmony Creek Co-op | 800 Rossland Rd E | 905-433-4791 |
+| Oshawa | Marion Place | 600 Marion Ave | 905-436-1794 |
+| Oshawa | Ormond Woods Co-op | 275 Ormond Dr | 905-436-6075 |
+| Oshawa | Oshawa Creek Co-op | 233 Albert St | 905-436-8471 |
+| Oshawa | Oshawa Valley Park Co-op | 420 Bristol Cres | 905-571-2370 |
+| Oshawa | Rossland Ridge Co-op | 909 Rossland Rd W | 905-432-1567 |
+| Whitby | Athol Green Co-op | 250 Dunlop St E | 905-668-9641 |
+| Whitby | East Whitby Co-op | 101 Ribblesdale Dr | 905-430-0759 |
+| Whitby | Pringle Creek Co-op | 95 Crawforth St | 905-666-2008 |
+⚠ **Geographic fact worth stating:** **all 13 are in Ajax, Oshawa or Whitby.** There is **not
+one** in Pickering, Clarington, Brock, Scugog or Uxbridge — so this parallel route is
+unavailable to half the region, and to all of north Durham.
+- **Disability hook:** only the generic "units that have been modified for accessibility"; which
+  specific providers hold modified units is **not published**. Recorded as a routing set with an
+  explicit unknown, not as 13 disability rows.
+- **Confidence:** high on the list; **low** on which hold modified units.
