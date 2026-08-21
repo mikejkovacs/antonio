@@ -241,3 +241,269 @@ Rationing, VERBATIM (County page): *"Applications are processed on a first-come,
 ## 2f. Canada-Ontario Housing Benefit (COHB)
 - **Not mentioned on any County of Middlesex page fetched in this sweep.** Verified absence at the grain of "the County publishes a COHB route" — method: full read of all six housing pages plus both housing landing pages, plus a `grep -il 'COHB\|Canada-Ontario Housing' ` across every Middlesex HTML file captured. Source: middlesex.ca, 2026-08-21. Since COHB is applied for through the service manager, the real route for a Middlesex family is almost certainly the City of London Housing Access Centre (per 2d) — **but the County does not say so.**
 
+
+---
+
+# Q3 — Children's Services, County side
+
+## 3a. Childcare Fee Subsidy Program
+- **Who runs it** · County of Middlesex, Children's Services (CMSM). All eight municipalities.
+- **What it does, VERBATIM** · *"The County of Middlesex offers a Fee Subsidy Program that is intended to help eligible families with the cost of their childcare expenses. The program helps families by paying a portion of the childcare cost directly to the childcare centre."*
+- **Eligibility, VERBATIM** · *"You may be eligible for childcare fee subsidy if: - You have children aged 0-12 years - You are a resident of Middlesex County - You are working or attending school - You have a referral from a professional who is recommending childcare"*
+  ⚠ **Read the fourth bullet, not the third.** *"You have a referral from a professional who is recommending childcare"* is an **alternative route that does not require the parent to be working or in school** — that is the door a disabled parent, or a parent of a disabled child under therapeutic recommendation, comes through. It is the only disability-adjacent hook published, and it is easy to miss because the list reads as conjunctive.
+- **Ages** · 0–12 years.
+- **Income test** · NOT published as a number. It is implemented in a calculator (below). The provincial income test (net income under $20,000 → full subsidy; then a graduated scale) is not restated on the page.
+- **Cost/value** · Paid directly to the centre; parent pays a daily fee determined at an in-person meeting.
+- **Childcare Subsidy Calculator** · https://www.middlesex.ca/childcare-subsidy-calculator — LOADED-OK. Live, JS-driven. Inputs: number of children by band (0–18 months infants · 18 months–2.5 years toddlers · 2.5–6 years preschoolers · 6+ school-age) and **"Enter line 236 from the income tax Notice of Assessment/Notice of Reassessment for each applicant"** (first and second applicant) OR family income from the Canada Child Tax Benefit statement.
+  ⚠ **Two defects in the calculator, both quotable.** (i) It asks for **"236 Net Income"** — line 236 was renamed **line 23600** in the 2019 tax year, so the field is seven years stale and will confuse anyone holding a current NOA. (ii) Its own disclaimers, VERBATIM: *"*These calculation are based on before and afterschool cost and not full day*"* and *"*This is just an estimate, actual fees will be decided at an in person meeting*"* — so the calculator does **not** estimate full-day care, which is what a family of a young disabled child usually needs.
+- **How to apply** · Online application at **https://cso.middlesex.ca/childrensservices/en-ca/services** (LOADED-OK) — a separate CSO portal, not middlesex.ca. Documents go to Middlesex Children's Services; *"Once reviewed and if eligible, families will be contacted by telephone for an appointment."*
+- **Contact** · 519-434-7321 ext. 2289 · **childcare@middlesex.ca** (ROT13-decoded).
+- **URLs** · .../childrens-services/childcare-fee-subsidy-program — LOADED-OK. ⚠ The Children's Services index page links this program at a **stale URL** `https://middlesex.ca/departments/social-services/child-care/childcare-fee-subsidy-program`.
+- **Confidence** · high. **Already carried?** No Middlesex row.
+
+## 3b. OneHSN — the shared London-and-Middlesex waitlist
+- **What it is** · The single mandatory waitlist platform for every licensed child care space in Middlesex.
+- **The compulsion sentence, VERBATIM** · *"All applications for licensed child care must take place within OneHSN (link). If you contact a program directly to be placed on their waitlist, you will be redirected to OneHSN."* and *"All licensed child care sites in the County of Middlesex have an active account with OneHSN."*
+- **What you can see on it, VERBATIM** · *"you will find up-to-date information about the details of each program, availability of the programs including days of the week and hours, and whether programs are enrolled in the Canada Wide Early Learning and Child Care Agreement (CWELCC) and accept Fee Subsidy."*
+- **The separation that trips families, VERBATIM** · *"Please note: Fee Subsidy applications do not take place through OneHSN. To apply for Fee Subsidy, visit (link coming soon)."*
+  ⚠ **"(link coming soon)" is live on the page today** — an unfinished placeholder where the fee-subsidy link should be. Two doors, one of them unmarked.
+- **URL** · https://london.onehsn.com/ux_2_0 — the platform is **shared with London** (note the `london.` subdomain). County page .../middlesex-and-london-child-care-waitlist-onehsn — LOADED-OK.
+- **Support** · Support@OneHSN.com (ROT13-decoded from the County page).
+- **Confidence** · high. **Already carried?** OneHSN = 0 hits in both CSVs.
+
+## 3c. ⚠ SPECIAL NEEDS RESOURCING — CORROBORATED, and a clean publishing failure
+**Answer: SNR for the eight Middlesex municipalities is delivered by ALL KIDS BELONG (AKB), a programme of MERRYMOUNT — the same single agency that serves the City of London. One agency, not four.**
+
+**But you cannot learn this from any County web page.** I ran the accordion/HTML trap check on all eight Children's Services pages plus both MCSN pages plus `/departments/social-services/middlesex-childrens-services-network/background`, grepping the RAW HTML (not rendered text) for `Merrymount`, `All Kids Belong`, `AKB`, `resourcing`, `resource teacher`, `Childreach`, `TVCC`, `Thames Valley Children`, `special needs`, `inclusion`, `accordion`, `<details`:
+- **Zero hits** for Merrymount / All Kids Belong / AKB / special needs / resourcing / resource teacher / TVCC on **every** page, in text AND in HTML.
+- The only structural hits were `<details` ×10 on the Child Care Service Plan page and `<details` ×2 plus the word "inclusion" ×1 on the MCSN page — and opening those accordions yields no agency name.
+- The **Child Care Services Brochure (January 2026)**, the County's own printed handout, likewise contains **no** mention of special needs, resourcing, inclusion, subsidy or AKB. (Its text is `/uniXXXX`-escaped — a broken ToUnicode map — and had to be decoded before it could be searched at all. A plain text scrape of that PDF silently returns garbage.)
+- **So: no agency name found in HTML that is not in rendered text — because there is no agency name in either.** That is a different failure mode from the measured trap, and worth recording as such.
+
+**Where it IS documented — the County's own planning PDF.** `London-Middlesex CCEY Service System Plan 2024-2028` (87 pp), reachable only through the opaque media endpoint https://www.middlesex.ca/media/1589/download (also linked as `/departments/human-services/childrens-services/child-care-service-plan`). VERBATIM:
+> Special Needs Resourcing
+> • All Kids Belong (AKB) is a program under the organization Merrymount that promotes the inclusion of all children with special needs into licensed child care settings
+> • In 2023 the child care centres in Middlesex County utilized AKB for just over 6,000 hours, with an average of 190 hours per site
+> • AKB reports high caseloads and need for more support hours
+> • Some caregivers with children with special needs report not feeling fully included in their care arrangement
+
+And in the data tables, VERBATIM: *"Special Needs Resourcing (AKB) refers to the average monthly number of children supported by funding offered by All Kids Belong (AKB)."* and, under the heading **"City of London - Inclusion"**, *"Number of Children Served through Special Needs Resourcing (All Kids Belong) London and Middlesex is increasing."* — the phrase **"London and Middlesex"** in one measure is the proof that one agency covers both.
+
+**What the plan says families experience, VERBATIM (Middlesex-specific):**
+> • Families reported a lack of programs for children with special needs and challenging behaviours
+> • There is a limited number of sites with the capacity to support families with special needs
+> • Immigrant, low-income, and special needs families encounter more barriers to accessing the system
+> • Families with children who have special needs struggle with insufficient funding
+And a school-board focus-group quote, VERBATIM: *"Have seen a 30% increase in enrollment compounded with post COVID issues leading to more children needing support with special needs and complex needs (independence skills – toileting, putting on a jacket, basic skills) – seeing 3x the number of children requiring additional adult support around personal care and safety"*
+
+**Confidence** · high that AKB/Merrymount is the SNR deliverer for the eight (County's own document, dated 2024-2028 cycle, 2023 utilisation data). **high** that the County publishes no SNR route on any web page — that is a verified absence with grain (an agency name or referral route for SNR), method (raw-HTML grep of 9 pages + the printed brochure), and source (middlesex.ca, 2026-08-21).
+**Already carried?** TVCC / Thames Valley Children = 0 hits in both CSVs; Merrymount not searched by the parent's list but no Middlesex row exists at all.
+
+⚠ **TVCC Strathroy — I could not close it.** No County page I fetched (Children's Services ×8, MCSN ×2, the Community Supports directory, the Long-Term Care tree, Urgent & Immediate Assistance) names TVCC, Thames Valley Children's Centre, or 114 Albert St. The Community Supports directory — which is the County's own service inventory and *does* list agencies by address and catchment — **omits TVCC entirely**. That is a meaningful negative: the County's own directory does not route families to the children's treatment centre that has a site in its largest town. **Still open.**
+
+## 3d. Middlesex Children's Services Network (MCSN)
+- **What it is** · A planning table, **not a service**. VERBATIM: *"The Middlesex Children's Services Network was established to create a coordinated forum for children's services across Middlesex County. Its purpose is to bring service providers together to work collaboratively and in an integrated way to better support children and families."*
+- **Membership, VERBATIM** · *"The Network will consist of any organization, agency or individual with a mandate and/or interest in the provision of service and/or the well-being of children and their families residing in Middlesex County."* — open to individuals, **including parents** (the sector list names *"Community at large (example: Parent)"*).
+- **Sectors invited** · Youth · Public Library · Public Health · Municipal Social Services · Funding Organizations · Child Care · Early Years · First Nations · Primary Care · Mental Health · Research and Evaluation · School Boards (Public, Catholic) · Newcomer/Immigrant · LGBTQ+ · Community at large · *"Any other disproportionately impacted groups"*. **Disability / children's treatment is NOT among the sectors listed** — a notable structural gap in a children's services planning table.
+- **Meets** · *"a minimum of four times a year, alternating with the Executive Committee, Bi-monthly meetings."* Members serve *"without personal remuneration."*
+- **Contacts** · **Joe Winser**, Director of Human Services (the contacts page says *Acting* Director), 519-434-7321 ext. 2260, **jwinser@middlesex.ca** · **Nadine Devin**, Early Years Project Manager, 519-245-8237 ext. 4023, **ndevin@middlesex.ca** (both ROT13-decoded).
+- **Currency** · Terms of Reference footer: **"Updated March 2026"** — good, dated.
+- **URLs** · .../middlesex-childrens-services-network — LOADED-OK · .../mcsn-contacts — LOADED-OK · /departments/social-services/middlesex-childrens-services-network/background — LOADED-OK (thin).
+- **Confidence** · high. Routing knowledge, not a benefit row.
+
+## 3e. Licensed child care supply for the eight (from the Jan 2026 brochure)
+Useful for a caregiver because it maps operators to towns. Source: **Child Care Services Brochure, January 2026**, https://www.middlesex.ca/sites/default/files/2026-01/Child%20Care%20Brochure%20-%20January%202026_0.pdf — LOADED-OK (2 pp; text required `/uniXXXX` decoding).
+- **Before/after-school operators by school** · Whitehills Childcare 519-471-1640 (Centennial Central-Arva · East Williams-Ailsa Craig · Oxbow-Ilderton · Parkview-Komoka) · London Children's Connection 519-471-4300 (Caradoc-Mt. Brydges · St. David's-Dorchester · Delaware Central-Delaware) · Kilworth Childcare/School Age 519-473-9495, 1-100 Enterprise Drive Komoka, kilworthcc.ed@gmail.com · London Bridge Child Care Services 548-866-0220 (River Heights-Dorchester) · **YMCA of Southwestern Ontario 519-907-5500** (Caradoc North-Strathroy · Ekcoe Central-Glencoe · J.S. Buchanan-Strathroy · Mary Wright-Strathroy · North Meadows-Strathroy · Our Lady Immaculate-Strathroy · Our Lady of Lourdes-Delaware · Parkhill-West Williams · St. Patrick-Lucan · St. Vincent de Paul · Valleyview-Coldstream · West Nissouri-Thorndale · Wilberforce-Lucan).
+- **Licensed centres** · Kids Ko Childcare 519-472-0002, 22568 Komoka Rd, Komoka (3 mo–6 yr) · Little Lambs Daycare 519-245-0459, 421 Albert St, Strathroy (3 mo–6 yr) · EYES Childcare 519-666-5437, 13339 Ilderton Rd, Ilderton (18 mo–6 yr) · ELM Children's Centre 519-287-2835, 301 Main St, Glencoe (3 mo–6 yr) · Arva's Little Schoolhouse 519-666-0590, 22405 Richmond St N, Arva (16 mo–6 yr) · Angels Childcare Thorndale 226-777-7088 · Angels Childcare Komoka 226-777-7060 · Angels Childcare Arva 226-777-7040 · YMCA-St. Vincent de Paul 519-245-4028, 286 McKellar St, Strathroy (16 mo–6 yr) · YMCA-Lucan 519-907-0042, 265 Main St, Lucan (0–6 yr).
+- **Money sentence, VERBATIM** · *"Financial assistance may be available by contacting Middlesex County Children's Services: 519-434-7321 ext. 2289 childcare@middlesex.ca"*
+- ⚠ **Newbury has no listed licensed child care of any kind.** Neither does Adelaide-Metcalfe.
+
+---
+
+# Q4 — Residential care / domiciliary-hostel class: VERIFIED ABSENCE at the County, with the delivery body identified
+
+**Answer: the County of Middlesex does NOT run a per-diem residential-care subsidy. The CITY OF LONDON is the Service Manager for the whole area, and that class of programme sits with the Service Manager.**
+
+## The proof sentence
+From **"Homeless Prevention and Housing Plan Middlesex County 2019-2024"**, a report to Middlesex County's Committee of the Whole dated **November 26, 2019**, submitted by Cindy Howard, General Manager Finance and Community Services (44 pp) — VERBATIM:
+> The City of London's Homeless Prevention and Housing Plan 2010 – 2024, completed in accordance with the Ontario Housing Services Act was approved November 18, 2013. **London is the Service Manager for both the City of London and County of Middlesex.** Responsibility for social housing access, eligibility, and waitlist management, the administration of social housing mortgage subsidies, supplements, and program compliance, and the administration of new affordable housing program responsibilities resides with the City. The public housing stock within the City and County is owned and delivered by the City of London.
+>
+> The responsibilities related to homelessness service management, historically addressed through social service legislation and funding arrangements with the Province (e.g., emergency shelters, **domiciliary hostels**, Consolidated Homelessness Prevention, etc.) are delivered in the County through contracted service agreements with Middlesex (along with other such social services such as Ontario Works).
+
+And from the report's own background, VERBATIM: *"The City of London, as the Service Manager for housing, is currently undertaking a five-year update of the 'Homeless Prevention and Housing Plan' as required under the Housing Services Act. The City of London asked the County to prepare a 'Middlesex County Homeless Prevention and Housing Plan'…"*
+
+**Reading:** the split is (a) housing access, waitlists, subsidies, public housing stock → **City**; (b) homelessness service *delivery* in the County (the historic domiciliary-hostel funding envelope among them) → **delivered in the County through contracted service agreements with Middlesex**. So the County is a *delivery contractor* inside a City-held envelope, not the programme owner. A family's application still goes to the City side.
+
+## Method for the absence (grain · method · source)
+**Grain:** a County of Middlesex per-diem subsidy for supervised/supportive residential settings, under ANY of its known local names.
+**Method:** alias grep — not just "domiciliary hostel" but `domiciliary` · `residential care` · `housing with supports` · `housing with related supports` · `boarding home` · `rest home` · `per diem` / `per-diem` · `personal needs allowance` · `comfort allowance` · `Home(s) for Special Care` · `supportive living` · `informal residential` — run case-insensitively across (i) every Middlesex HTML page I fetched (Human Services tree, Housing tree, Children's Services tree, Long-Term Care tree, Community Supports directory, Community Navigator, property tax, agendas), and (ii) every County PDF I extracted (2026-2031 Housing Stability Action Plan, 2024-2028 CCEY Service System Plan, 2019 Homeless Prevention & Housing Plan, 2024 Budget Highlights, Strathmere Lodge Committee of Management ToR, homelessness fact sheets, LTC co-payment bulletins, Ontario Renovates package).
+**Total hits: three, all false positives** — "per diem" in the Strathmere Lodge Committee ToR meaning *committee-member sitting fees* (*"there are no per diems associated with attendance at meetings of the Committee of Management"*); "residential care" describing **Teen Challenge**, a 12-month faith-based addiction facility in London; and the single historical "domiciliary hostels" in the 2019 plan quoted above.
+**I also enumerated the County's entire opaque media store** (`/media/N/download`, N = 2…2999, 2,460 live files, 485 PDFs, read by `content-disposition` filename). **No file in the store is a residential-care, boarding-home, rest-home or domiciliary policy, rate schedule, or application.**
+**Source:** middlesex.ca in full plus its complete media store, 2026-08-21.
+
+**Confidence** · high that the County does not run one. **Open, and it belongs to the London agent:** the City of London's own instrument — its by-law language for these settings is reportedly **"Informal Residential Care Facilities"** — needs to be quoted from london.ca to close the loop for a Middlesex family. I did not fetch london.ca; that is outside my assignment.
+
+## The one thing the County DOES have in this class
+**Strathmere Lodge respite / short-stay beds** (see Q6) — the only County-run bed of any kind. Priced provincially at **$44.38/day** for a short-stay respite bed (2025-26).
+
+---
+
+# Q5 — Property-tax relief: THE INSTRUMENT IS SETTLED
+
+## The answer
+**It is a COUNTY by-law, and the County is legally REQUIRED to have one. All eight lower-tier municipalities are covered by it whether or not they publish it.** The right thing to tell a Strathroy-Caradoc, Lucan Biddulph, Newbury, North Middlesex, Southwest Middlesex or Thames Centre family is **"phone your municipal office and ask for the low-income seniors / low-income persons with disabilities tax relief"** — not "you don't have this."
+
+## The statutory proof — Municipal Act, 2001, s. 319, VERBATIM
+Source: https://www.ontario.ca/laws/statute/01m25 — LOADED-OK (1.59 MB), 2026-08-21.
+> **Tax deferrals, relief of financial hardship**
+> **319 (1)** For the purposes of relieving financial hardship, a municipality, **other than a lower-tier municipality**, may pass a by-law providing for deferrals or cancellation of, or other relief in respect of, all or part of a **tax increase** for 1998 and subsequent years on property in the residential property class for persons assessed as owners who are, or whose spouses are,
+> (a) low-income seniors as defined in the by-law; or
+> (b) low-income persons with disabilities as defined in the by-law.
+>
+> **Tax relief must be given**
+> **(2)** A municipality, **other than a lower-tier municipality, shall pass a by-law under subsection (1).**
+>
+> **Application to lower-tiers**
+> **(5)** A by-law of an upper-tier municipality providing for a deferral or cancellation of tax increases or other relief in respect of tax increases **also applies with respect to the tax increases for lower-tier and school purposes.**
+>
+> **(12)** The municipality that passed the by-law under subsection (1) **or, if the municipality is an upper-tier municipality, the lower-tier municipality**, (a) may waive interest and penalties…
+
+**Three consequences to carry:**
+1. **s.319(2) makes it mandatory for the County.** Middlesex County is an upper-tier municipality; it *shall* pass this by-law. Its existence is not in doubt even though I could not retrieve its number.
+2. **s.319(5) makes it automatic for all eight**, and it reaches the lower-tier and school portions of the bill too, not just the County portion.
+3. **s.319(12) puts administration at the lower tier.** That is exactly why Middlesex Centre and Adelaide-Metcalfe both say "contact the municipal office" — the eight administer a County instrument. It also explains why their published wording is near-identical: both are restating the same County by-law.
+4. ⚠ **It relieves a TAX INCREASE, not the whole bill.** s.319(1) says "all or part of a **tax increase**". Anyone told "you may get property tax relief" should be told this, or they will expect a bill reduction and get a deferral of the year-over-year rise.
+5. "low-income seniors" and "low-income persons with disabilities" are **"as defined in the by-law"** — which is why Middlesex Centre can publish a $150,000 assessment cap: that cap is the County by-law's definition, not a statutory one.
+
+## Who publishes it: 2 of 8. Verbatim, both.
+
+### Middlesex Centre — PUBLISHES (the fuller version)
+URL: **https://www.middlesexcentre.ca/taxes** — LOADED-OK. (Note the domain: the municipality's site is `middlesexcentre.**ca**`, not `.on.ca`; `www.middlesexcentre.on.ca` redirects. `/property-taxes`, `/services/property-taxes`, `/town-hall/property-taxes`, `/living-here/property-taxes` all 404. The site has **no sitemap.xml** — 404.)
+Under the collapsed heading **"Property Tax Assistance" → "Seniors and Disability Tax Assistance"**, VERBATIM:
+> If your property is assessed at $150,000 or less and you receive either the Guaranteed Income Supplement for seniors or if you have a disability, and you receive support through the Ontario Disability Support Program, you may be eligible for property tax assistance. Please contact the municipal office for information.
+Immediately below, VERBATIM:
+> **Property Tax Rebate for Registered Charities** — If you operate a registered charity, you may be eligible for a rebate of 40 per cent of the property taxes paid if you meet the eligibility requirements. Please contact the municipal office for information.
+- **Amount** · NOT published. **Deadline** · NOT published. **By-law number** · NOT cited.
+- **Contact** · Property Tax general inquiries, Corporate Services, **(519) 666-0190**.
+- **Disability hook** · ODSP receipt, with **no age condition** on the disability limb (the age condition sits only on the GIS limb). Assessment cap **$150,000 or less**.
+
+### Adelaide-Metcalfe — PUBLISHES (a weaker version, and on a page its own sitemap omits)
+URL: **https://www.adelaidemetcalfe.on.ca/services/taxes-and-assessments** — LOADED-OK, 57.7 KB.
+⚠ **Confirmed: this URL is NOT in `https://www.adelaidemetcalfe.on.ca/sitemap.xml`** (202 URLs; I listed every non-`/articles/`, non-`/sites/` entry — the tax page is absent). I found it by pattern-matching the sibling municipalities' Drupal path shapes after `/taxes`, `/tax`, `/property-taxes`, `/property-tax`, `/taxes-assessments`, `/town-hall/taxes` and `/municipal-services/taxes-assessments` all 404'd, and after the site's own `/search?keys=property+tax` returned an empty results shell.
+Under **"Property Tax Assistance" → "Seniors and Disability Tax Assistance"**, VERBATIM:
+> If you receive either the Guaranteed Income Supplement for seniors or if you have a disability, and you receive support through the Ontario Disability Support Program, you may be eligible for property tax assistance. Please note that additional eligibility requirements apply beyond the basic criteria listed above.
+> For full program details and to determine whether you qualify, please contact MPAC at 1-866-296-6722.
+Also, VERBATIM: *"**Property Tax Rebate for Registered Charities** — If you operate a registered charity, you may be eligible for a rebate of 40 percent of the property taxes paid if you meet the eligibility requirements. Please contact the municipal office for information."*
+- ⚠ **TWO DEFECTS, both worth carrying as corrections.**
+  (i) **It sends the caller to MPAC.** MPAC assesses property; it does **not** administer s.319 relief — under s.319(12) the *lower-tier municipality* does. A resident who phones 1-866-296-6722 will be told MPAC has no such programme. The correct number is the Township office.
+  (ii) **"beyond the basic criteria listed above" refers to criteria that are not listed above.** Adelaide-Metcalfe dropped Middlesex Centre's **$150,000 assessment cap** but kept the sentence that points back to it. The page is internally broken.
+- **Amount / deadline / by-law number** · none published.
+- **Township office** · 2340 Egremont Drive, Strathroy, ON N7G 3H6 (from the tax-certificate paragraph on the same page).
+
+### The other six — DO NOT PUBLISH (each checked, each negative)
+Method for each: fetch the tax page, `grep -ci 'Guaranteed Income'` and `grep -ioE 'relief|rebate|deferral|319|disabilit|Ontario Disability|tax assistance'` on the **raw HTML** (so collapsed accordions count).
+| Municipality | Page fetched | Result |
+|---|---|---|
+| **Lucan Biddulph** | https://www.lucanbiddulph.on.ca/municipal-services/taxes-assessments — LOADED-OK, 72 KB | GIS **0**. Only s.357/358 refund content ("Fire/Demolition", "Renovations that prevent normal usage"), tax rate by-laws, 2026 billing dates Feb 27 / May 29 / Aug 31. No s.319. |
+| **North Middlesex** | https://www.northmiddlesex.on.ca/tax-tax-information — LOADED-OK, 55.6 KB | GIS **0**, zero hits on any relief term. Page is mostly tax/zoning certificates ($50 / $75). Office: 229 Parkhill Main St, Parkhill N0M 2K0. |
+| **Southwest Middlesex** | https://www.southwestmiddlesex.ca/services/taxes-and-assessments — LOADED-OK, 68 KB | GIS **0**; one "Rebate" hit, charity rebate only. Contacts published in the clear (this site uses `[at]` obfuscation, not ROT13): Denice Williamson, Treasurer/Manager of Finance, dwilliamson@southwestmiddlesex.ca, 519-287-2015 ext 8108 · Sara Donais, Deputy Treasurer, sdonais@southwestmiddlesex.ca, ext 8106. |
+| **Strathroy-Caradoc** | https://www.strathroy-caradoc.ca/city-hall/property-taxes/ — LOADED-OK, 91 KB; also /business-building-and-development/taxes-utilities/ (77 KB) and /city-hall/departments/financial-services/ (92 KB) | GIS **0** on all three. |
+| **Thames Centre** | https://www.thamescentre.on.ca/home-property-and-utilities/property-taxes/ — LOADED-OK, 86 KB | GIS **0**. (15 apparent "319" matches were a single CSS/tab GUID `838e1332-1319-421a-…`, not the statute — checked in context.) |
+| **Newbury** | Wix site at **https://www.newbury.ca** (`villageofnewbury.com` does not resolve; `newbury.ca/sitemap.xml` 404s). /municipal-services (624 KB), /service-departments (634 KB), /middlesex-county (617 KB) — all LOADED-OK | GIS **0**, "tax assistance/relief/deferral" **0** on all three. Newbury publishes no property-tax content at all. Office email office@newbury.ca. |
+
+**Verdict on Q5:** the split is a **publishing** split, not a programme split. Two of eight publish; the statute makes it universal across all eight. The County by-law's **number** I could not retrieve — see the HUNT log for the four routes I tried and why each failed.
+
+---
+
+# Q6 — Long-term care and adult day, County side
+
+## 6a. Strathmere Lodge — County-owned long-term care home
+- **What it is, VERBATIM** · *"Strathmere Lodge, a not-for-profit, long-term-care home is owned by the County of Middlesex. Rebuilt in 2006, this facility sits on a five-acre site on the outskirts of Strathroy. The home provides care to 160 residents in accordance with Ontario legislation and standards established and monitored by the Ministry of Long-Term Care."*
+- **Who runs it** · County of Middlesex (upper tier) — the County is both CMSM and LTC operator. Governed by a **Strathmere Lodge Committee of Management** (Terms of Reference published; members are unpaid — *"there are no per diems associated with attendance at meetings"*).
+- **Which municipalities** · Physically in Strathroy-Caradoc; admission is province-wide via the placement co-ordinator, so it is not restricted to the eight.
+- **Address / phone** · 599 Albert Street, Box 5000, Strathroy, ON N7G 3J3 · Phone **519-245-2520** · Fax 519-245-5711.
+- ⚠ **The page says the site is five acres in one sentence and three acres in another** (*"sits on a five-acre site"* vs, on the Accommodations page, *"Our 3-acre property offers beautiful landscaping"*). Cosmetic, but it is a live inconsistency.
+
+### Admissions route — and a STALE BODY NAME to correct
+- VERBATIM: *"All applications are handled through **Home and Community Care Support Services South West (HCCSS)** (please call **519-473-2222**). HCCSS will tell you the eligibility criteria, the types of information you need to give them, how the admission process works, how to get on the waiting list, the prospective-resident's rights, and the monthly co-payment rates."*
+- ⚠ **HCCSS no longer exists under that name — it is now Ontario Health atHome.** The County page has not been updated. **Model the route as: Ontario Health atHome (South West), the successor to HCCSS South West**, and keep 519-473-2222 as the published number while flagging it for verification. This is exactly the kind of stale label that sends a caregiver looking for an organisation that no longer answers to that name.
+- Subsidy sentence, VERBATIM: *"Subsidies from the Ministry of Health and Long-Term Care are available for those who cannot afford the full rate of basic accommodation."*
+
+### Accommodation rates — and the Rate Reduction, quoted from the primary source
+The County links the Ministry bulletins. The **2025-26 bulletin** (https://www.middlesex.ca/sites/default/files/2025-05/2025%20-2026%20Co-Payment%20LTCH%20BULLETIN%20EN.pdf — LOADED-OK, "SPRING 2025") gives, VERBATIM:
+> On July 1, 2025, the maximum co-payment that residents pay for basic accommodation in Long-Term Care (LTC) homes will increase by $1.61 per day from $66.95 per day to **$68.56 per day**…
+| Accommodation (long-stay) | Daily | Monthly |
+|---|---|---|
+| **Basic** | **$68.56** | **$2,085.37** |
+| Semi-private, newer beds admitted on/after 2015-07-01 | $82.66 | $2,514.24 |
+| Semi-private, older beds / newer beds before 2012-07-01 | $77.97 | $2,371.59 |
+| Private, newer beds admitted on/after 2015-07-01 | $97.95 | $2,979.32 |
+| Private, older beds / newer beds before 2012-07-01 | $89.70 | $2,728.38 |
+| **Short-Stay Resident (Respite Bed)** | **$44.38** | N/A |
+Formula, VERBATIM: *"July 2024 rate x (1 + CPI Rate up to a maximum of 2.5%) = 2025 co-payment rate. [i.e., $66.95 x (1+2.4%) = $68.56]"* and *"The monthly rate is determined by multiplying the daily rate by 30.4167."*
+
+**⚠ RATE REDUCTION — YES, and it must be RE-APPLIED FOR EVERY YEAR.** VERBATIM:
+> If you are currently paying less than $66.95 per day because you are receiving a reduction in the basic co-payment, known as a **"Rate Reduction,"** then you should reapply for a rate reduction as the current rate reduction term ends on June 30, 2025. **All residents receiving a rate reduction should re-apply** for a reduction in the basic co-payment rate for the 2025-26 cycle, beginning on July 1, 2025. **Staff at your LTC home will provide you with the application form and will help you to submit your application to the Ministry of Long-Term Care.**
+> For more information on co-payment rates or the changes to the rate reduction application process, please speak with your home's Administrator. Should you have any additional questions, please contact: **LTC.RateReduction@ontario.ca**.
+**Three operational facts a caregiver needs:** (i) it applies to **basic accommodation only** — there is no reduction on preferred/private premiums; (ii) it is an **annual re-application**, term ending each June 30; (iii) the **home's own staff supply and help submit the form** — you do not have to find it yourself.
+- ⚠ **The 2026-27 rates PDF is published but UNREADABLE.** https://www.middlesex.ca/sites/default/files/2026-07/RatesJuly2026.pdf (LOADED-OK, 2 pp, last-modified 2026-07-06) contains **no extractable text at all** — it is an image-only scan. pypdf returns empty; `r.jina.ai` renders the header and then nothing. **Anyone using a screen reader cannot read the County's current long-term-care rates.** Real accessibility defect, and it means the current-year figures above are the 2025-26 ones.
+
+### Named staff — the people a family actually needs (all emails ROT13-decoded from the raw HTML; the rendered page shows only `@email`)
+| Role | Name | Ext. | Email |
+|---|---|---|---|
+| Lodge Administrator | Brent Kerwin | x 6222 | bkerwin@middlesex.ca |
+| Director of Resident Care | Sonya Gillett | x 6234 | sgillett@middlesex.ca |
+| Assistant Director of Resident Care | Rachel Dent | x 6371 | rdent@middlesex.ca |
+| **Resident & Family Liaison** | **Kristie Ouellette** | **x 6223** | **kouellette@middlesex.ca** |
+| **Nurse Practitioner** | **Courtney Wilson** | **x 6345** | **cwilson@middlesex.ca** |
+| **Behavioural Supports Ontario** | **Sarah Muylaert and Jodi Viales** | **x 6322** | **smuylaert@middlesex.ca · jviales@middlesex.ca** |
+| Nursing Coordinator | Kelly Timm | x 6235 | ktimm@middlesex.ca |
+| Nursing Coordinator | Bernie Johnstone | x 6215 | bjohnstone@middlesex.ca |
+| Infection Prevention & Control Lead | Sara Fox | x 6360 | sfox@middlesex.ca |
+| Manager of Recreation & Physiotherapy | Marcy Welch | x 6226 | mwelch@middlesex.ca |
+| Volunteer & Community Coordinator | Barb Thyssen | x 6300 | bthyssen@middlesex.ca |
+| Food Services Manager | Brittany Hodgson | x 6242 | bhodgson@middlesex.ca |
+| Environmental Services Manager | Jeff Turnbull | x 6244 | jturnbull@middlesex.ca |
+| Office Supervisor | Augustine Caines | x 6246 | acaines@middlesex.ca |
+**All three of the roles the brief asked for exist and are named: Resident & Family Liaison ✅ · Nurse Practitioner ✅ · Behavioural Supports Ontario ✅ (two staff).**
+⚠ Two **typo'd domains on the live page**: `sclarke@mid**de**sex.ca` (Warden Sue Clarke) and `pshipway@mid**de**sex.ca` — both missing the second "l". Mail to those addresses will bounce.
+
+### Respite / short-stay — YES
+VERBATIM: *"Strathmere Lodge also offers relaxed visiting policy, whirlpool baths, **special care area for Dementia residents, respite care/ short stay**, modern exercise room, close to Strathroy hospital."* Priced at **$44.38/day** (short-stay respite bed, 2025-26). Bed count for respite not published.
+
+### Medical and equipment detail worth carrying (Admissions & Care page, VERBATIM)
+> Each resident will be assigned a physician; however, residents may continue with their own physician with their agreement.
+Medical Director **Dr. Philip Vandewalle**; attending physicians Dr. Mohomad Mithoowani, Dr. Sara Puente, Dr. Jennifer Parr, Dr. Theo Karaouzas.
+> Registered nursing staff (RN and RPN) are on duty 24 hours per day… Most medications are provided without charge under the Ontario Drug Benefit Plan.
+> **Our staff will help arrange for custom wheelchairs and other mobility devices, dentures, glasses, and hearing aids.** Specialized foot care service is provided by a contracted registered practical nurse. **Dental care is not provided and is the responsibility of the resident. Our staff will assist with making dental appointments and provide transportation within Strathroy.**
+⚠ That last clause is the one to surface: **dental is out-of-pocket, and transport is only within Strathroy.**
+Accommodation: private or 2-bed basic rooms, **32-bed home areas on two floors** — Hickory Woods, Arbour Glen, Parkview Place, Bear Creek, Sydenham Meadows; each self-contained with spa, lounge, dining room, kitchenette, activity space, nursing desk. Rooms: *"Spacious wheelchair accessible bathroom"*, modern call bell, large windows.
+**Residents' Council** exists, VERBATIM: *"The Council supports and promotes resident rights, autonomy and decision making."* A **Family Council brochure** is published (/sites/default/files/u152/Family council Brochure.pdf) as is a **Palliative Care Brochure** (…/palliative care brochure - strathmere Jan 2020.pdf).
+- **URLs** · /departments/long-term-care · /accommodations · /admissions-care · /services · /recreation · /maps-brochures — **all six LOADED-OK**.
+- **Currency** · Family newsletters published monthly through **August 2026**; CQI report 2025-2026. Strong.
+- **Confidence** · high. **Already carried?** Strathmere = 0 hits in both CSVs; nothing for Strathroy either.
+
+## 6b. ⚠ VON Accessible Transportation Program (Middlesex-Elgin) — the sleeper find of this sweep
+This is buried as an unlabelled `/node/1435` link on the Long-Term Care page and again on /maps-brochures, and it is **the answer to rural Middlesex's transport problem**.
+- **What it is** · Door-to-door accessible/volunteer-driver transportation, **prioritising medical appointments but not limited to them**.
+- **Who runs it** · **Victorian Order of Nurses (VON) Canada — Middlesex-Elgin**, a charity (Charitable Registration # 13750 8057 RR0001). Not the County — the County merely publicises it.
+- **Where** · **274 Head Street N., Strathroy, ON N7G 4L7** — inside the eight. Serves Middlesex and Elgin.
+- **How to book, VERBATIM** · *"Call the VON office at (519) 245-3170 or Toll Free at 1-800-265-7058 and ask for Accessible Transportation."* *"All clients must be registered and provide 48 hours minimum (or two business days) to request a drive."* *"Requests for rides must be made with the VON office and not with the drivers."* Max **3 stops** per ride.
+- **Cost, VERBATIM** · *"Under 10 kilometres round trip: **$6.30 flat rate**. Above 10 kilometres round trip: **$0.60 per kilometre**. Mileage starts at 274 Head St. N, Strathroy."* Waiting: *"there will be no charge for the first hour that a Driver is waiting but the fee will begin after the initial hour waited. The cost will be **$15.00 per hour or $7.50 per half hour**"*. Parking is the client's. **Billing, VERBATIM:** *"Invoices are sent by mail each month. There is no need to bring along money for payment on the day of the ride except for the cost of parking."* — **no money changes hands at the door**, which matters for a lot of people.
+- **Long-appointment rule, VERBATIM** · *"if the duration of the appointment is greater than five (5) hours from the time of pick up to drop off, the client is billed for a four-way ride"*.
+- **Cancellation, VERBATIM** · *"a minimum of 24 hours notice… If a ride is not cancelled and a VON driver arrives to provide the scheduled ride, the client will be billed for the mileage incurred."*
+- ⚠ **THE ANAESTHETIC RULE — carry this one verbatim, it silently cancels rides** · *"If a client is attending an appointment where an anaesthetic is being used the client MUST have a caregiver present during the ride. A ride request will not be accepted unless this is confirmed. If VON is not notified of this and the ride does take place the driver will notify the office immediately and the client will be responsible to arrange their own transportation home."*
+- **Priority, VERBATIM** · *"Do you place priority on medical appointments? Yes. However, we also accommodate ride requests for shopping, errands and social outings."*
+- **Staff-lifting limit, VERBATIM** · *"Staff are instructed never to lift or move a client."*
+- **Contact** · Liz Dupuis, Program Coordinator, 519-245-3170 / 1-800-265-7058 ext 248.
+- **URL** · https://www.middlesex.ca/sites/default/files/2024-05/Accessible%20TRANS%20Middlesex%20Letter.pdf — LOADED-OK (2 pp) · reached via https://www.middlesex.ca/node/1435 (302 redirect).
+- **Currency** · file path `2024-05`; still linked from a page updated August 2026. Medium currency — fees should be re-verified with VON.
+- **Confidence** · high on the quoted terms. **Already carried?** No Middlesex/VON-Middlesex row.
+- **Also published beside it** · a **Dental Hygiene Services** notice at https://www.middlesex.ca/sites/default/files/2024-05/RDH.pdf (LOADED-OK, 2 pp) — **image-only, zero extractable text**. Content unknown. Second accessibility defect of the same kind as the rates PDF.
+
+## 6c. Adult day programme — VERIFIED ABSENCE
+**Grain:** any County of Middlesex adult day programme / day away / seniors' day service.
+**Method:** (i) grep of the full 1,568-URL sitemap for `adult-day`, `adult day`, `respite`, `seniors` → **zero**; (ii) `grep -lie 'adult day'` across every Middlesex HTML page fetched → **zero files**; (iii) the Long-Term Care tree (6 pages) read in full — Strathmere offers respite/short-stay *beds* but no day programme; (iv) the **Community Supports directory** (the County's own service inventory, /humanservices/communitysupports) read in full — its categories are Emergency Housing, Violence Prevention, Health & Wellness, Mental Health, Addictions, Financial Support — **no adult day, no seniors' day programme, no caregiver respite entry**; (v) the media store (2,460 files) filename-scanned — nothing.
+**Source:** middlesex.ca in full, 2026-08-21.
+**Verdict:** the County runs **no** adult day programme. Respite in this area = a Strathmere short-stay bed at $44.38/day, or nothing County-run.
+
