@@ -894,3 +894,143 @@ Phase A found on the DSBN contact page (905-563-0909 for free local calling from
 Lincoln). **Three unrelated regional bodies — the school board, the police service and the CMSM — all
 treat west Niagara as a separate access region.** That is now a triangulated structural fact, not an
 observation about one page.
+
+---
+
+# PART 6 — two more embedded data sources, and a CORRECTION TO MY OWN PART 1
+
+Both of the remaining per-municipality gaps turned out to be map widgets. The same technique that
+opened the microtransit question opened these: **the answer is in the embed, not on the page.**
+
+## ⭐ Phase A open items #2 and #5, both SETTLED — from the specialized zone map's KML
+The "Interactive Specialized Zone Map" on `/specialized-transit/` is a **Google My Maps** embed:
+`src="https://www.google.com/maps/d/u/0/embed?mid=1pxOBfMig_vzcw--DsraFivw6XBh2Xfo…"`.
+Google My Maps serves its underlying data as KML:
+`https://www.google.com/maps/d/kml?mid=1pxOBfMig_vzcw--DsraFivw6XBh2Xfo&forcekml=1`
+— **HTTP 200, 117,612 bytes, valid KML**, `<name>Specialized Transit</name>`,
+`<description>Niagara Transit's Specialized zones</description>`, folder `SpecializedZones`.
+
+**The map has SIX zones, and their names are the answer:**
+| KML placemark | |
+|---|---|
+| **NRT Specialized Transit** | the region-wide inter-municipal zone |
+| **Welland \| WellTrans** | Welland |
+| **St. Catharines \| Paratransit** | St. Catharines |
+| **Niagara Falls \| Chair-a-Van** | Niagara Falls |
+| **Thorold \| Paratransit** | Thorold |
+| **Fort Erie FAST** | Fort Erie |
+
+### This explains the seven exclusions completely — they are not a rule, they are a residue
+The five municipality-named zones are **exactly** the five municipalities that can travel within
+themselves. Every one of those five is a pre-consolidation **municipal** specialized service:
+WellTrans, St. Catharines Paratransit, Chair-A-Van (Niagara Falls, taken over from St. John Ambulance
+in March 2024 after 45 years), Thorold Paratransit and Fort Erie FAST. **The other seven never had a
+municipal specialized service of their own** — they only ever had the regional inter-municipal layer,
+which by design carries people *between* municipalities rather than *within* one.
+
+So the specialized page's *"a unique provider serves each area"* sentence is a **legacy artifact**, and
+the seven "You cannot travel within X" sentences are the visible edge of what got consolidated, not an
+arbitrary entitlement rule. That is the explanation Phase A wanted and could not get, and it makes the
+answer to a Grimsby family coherent rather than baffling: *there was never an in-town specialized
+service in Grimsby to consolidate; the in-town service you have is microtransit.*
+
+### **Phase A open item #5 answered: yes, "Chair-A-Van" survives.**
+Phase A asked *"whether 'Chair-A-Van' survives as an internal name (no explicit retirement notice
+found)."* **It does — as a live zone label on Niagara Transit's own published specialized-transit map**,
+alongside WellTrans, Thorold Paratransit, St. Catharines Paratransit and Fort Erie FAST.
+
+⚠ **But do NOT publish any of these names to a family.** They are internal zone labels retained after
+the **12 March 2025** rebrand to "Niagara Transit". A family who phones asking for "Chair-A-Van" is
+using a name the front line may no longer route on. **The service is Niagara Transit Plus (NT+) and
+the number is 1-833-678-5463, option 1.** These five names are useful to us for *recognition* — when a
+caregiver or an older document says "WellTrans" or "Chair-A-Van", we now know exactly what they mean
+and can map it to the current service. That is a real answer-quality gain and it is the right use of
+this find. **Phase A open item #2 ("the identity of the unique provider per municipality") is still
+NOT answered** — these are legacy *service* names, not the names of twelve current operators, and no
+current operator is named per municipality anywhere.
+
+## ⚠⚠ CORRECTION TO MY OWN PART 1 — the Transit Benefit Pass outlets
+**In Part 1 I wrote that collection requires travelling to one of only two terminals, and framed that
+as a west-Niagara exclusion. That is only half right and I am correcting it here rather than editing
+it away.**
+
+The Benefit Pass page's outlet list is an **Elfsight Store Locator** widget, explicitly labelled in the
+source `<!-- Elfsight Store Locator | Transit Benefit Pass Outlets -->` inside
+`<div id="transit-benefit-pass-outlets">`. Its data comes from
+`https://core.service.elfsight.com/p/boot/?w=0c5fb76f-14cb-471d-869e-cd100e6b14b9`
+— **HTTP 200, 6,641 bytes of JSON, app `store-locator`, 10 locations.**
+
+**The ten Transit Benefit Pass outlets:**
+| outlet | address | municipality |
+|---|---|---|
+| Niagara Transit – St Catharines Downtown Terminal | 70 Carlisle St | St. Catharines |
+| Welland Transit | 160 E Main St | Welland |
+| Niagara Falls City Hall | 4310 Queen St | Niagara Falls |
+| MacBain Community Centre | 7150 Montrose Rd | Niagara Falls |
+| Niagara-on-the-Lake Community Centre | 14 Anderson Ln | Niagara-on-the-Lake |
+| Port Colborne City Hall | 66 Charlotte St | Port Colborne |
+| Meridian Community Centre | 100 Meridian Wy, Fonthill | Pelham |
+| Township of Wainfleet | 31940 ON-3 | Wainfleet |
+| Township of West Lincoln | 318 Canborough St, Smithville | West Lincoln |
+| Fort Erie Town Hall | 1 Municipal Centre Dr | Fort Erie |
+
+**What I got wrong and what is actually true:**
+- ❌ My Part 1 framing — "two terminals for twelve municipalities" as the collection story — **applies
+  only to Option A**, the Transit-app entitlement, which the page really does restrict to
+  *"either St. Catharines Bus Terminal or Welland Bus Terminal."*
+- ✅ **Option B, the physical pass, has ten outlets across NINE municipalities**, including three rural
+  ones I had implied were excluded: **Pelham, Wainfleet and West Lincoln can all buy the subsidised
+  pass at their own municipal building.** That is materially better than I first wrote and a family
+  deserves the better answer.
+- ⚠ **The real gap is narrower and sharper: Grimsby, Lincoln and Thorold have NO Transit Benefit Pass
+  outlet.** For Grimsby and Lincoln that stacks on top of no OW counter, no fixed route and no in-town
+  specialized transit — **so the two west-end municipalities that most need the subsidy are the two
+  that must leave town to collect it, every month, under Option B.** (Thorold is a much softer case:
+  fixed-route network, in-town specialized transit, and St. Catharines is adjacent.)
+- The monthly repetition still bites: *"Only the verified individual can purchase the pass in person.
+  Customers must bring accepted verification documents and a valid ID **for each purchase**."*
+
+## The 94 general fare outlets — and why the contrast matters
+The **Fares** page carries a *different* Elfsight widget
+(`w=9c0be2f3-c55a-44be-b3e8-0716fd7bc2bf`, **HTTP 200, 24,979 bytes**) — "Where To Buy Transit Fare" —
+with **94 locations covering all twelve municipalities**, mostly Avondale Food Stores plus Shoppers
+Drug Mart, Gale's Gas Bars, Zehrs, Big Bee, Seaway Mall, Niagara Pen Centre and municipal buildings.
+**Grimsby and Lincoln, which have no Benefit Pass outlet, DO have general fare outlets** — Grimsby
+Livingston Activity Centre (18 Livingston Ave), and in Lincoln the Town Administration Offices
+(4800 S Service Rd, Beamsville), Fleming Memorial Arena (5020 Serena Dr, Beamsville) and the
+Lincoln Pelham Public Library – Moses F. Rittenhouse Branch (4080 John Charles Blvd, Vineland).
+
+**The contrast is the finding: a full-price pass can be bought in every municipality in Niagara; the
+subsidised pass cannot.** 94 outlets for $100, ten outlets for $50. That is the shape of the
+access cost, stated precisely, and it is the kind of thing only a side-by-side read of two widgets
+surfaces. **Confidence: high** — both lists come from the widgets the live pages actually render, and
+the Benefit Pass widget is labelled as such in the source comment.
+
+### Method note worth propagating
+Three of the highest-value findings in this modality — the microtransit zone entitlements, the legacy
+specialized-service names, and the two outlet lists — were **invisible to every form of page-text
+extraction** and sat in embedded widgets. The pattern that worked, in order:
+1. `grep -oiE '(src|data-src)="[^"]{10,200}"'` on the raw HTML, filtering out images/CSS/JS libs.
+2. Recognise the widget vendor from the surviving URLs — an **iframe** to a content host, a
+   **Google My Maps `mid=`**, an **`elfsight-app-<uuid>` div**.
+3. Fetch the vendor's data endpoint directly, with a `Referer` set to the embedding page:
+   the iframe URL itself · `google.com/maps/d/kml?mid=<mid>&forcekml=1` ·
+   `core.service.elfsight.com/p/boot/?w=<uuid>`.
+4. **Read the widget's own rendering code before interpreting its data**, so the semantics are the
+   source's and not yours.
+**Any municipal or transit site with a "find a location near you" map is hiding a structured list.**
+
+---
+
+# PART 7 — the regional accessibility desk (small, but it is the named human)
+`https://www.niagararegion.ca/living/accessibility/default.aspx` — **HTTP 200, 15,902 bytes, real body**
+(`cmp` vs the 404 control: DIFFERENT). Phase A enumerated this URL but did not mine it.
+- **Niagara Region Accessibility Advisor — Tammy Dumas**, **905-980-6000 ext. 3252**,
+  toll-free 1-800-263-7215, **Bell relay 1-800-855-0511**, with an email contact form.
+- **2024–2029 Multi-Year Accessibility Plan** (with 2024 status updates), under AODA and the IASR —
+  a dated, current instrument, refreshed every five years.
+- A regional **Accessibility Advisory Committee** page exists as a sibling.
+- Not a benefit and not a row on its own, but it is **the named accessibility contact at the CMSM
+  tier for all twelve municipalities**, and per this project's convention we prefer the role and the
+  extension over the individual, since the name will churn. Carry as
+  *"Niagara Region Accessibility Advisor, 905-980-6000 ext. 3252."*
