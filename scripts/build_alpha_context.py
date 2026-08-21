@@ -629,6 +629,15 @@ def schema_core_summary() -> str:
     return "".join(t for a, t in _schema_fragments() if a in ("both", "core"))
 
 
+def _crosswalk_rows_for(group: dict) -> list:
+    """The crosswalk rows belonging to one area group — needed by the ssm_city lead-in, which
+    has to name the COUNTY the non-SSM municipalities actually belong to rather than implying
+    they belong to the city."""
+    import shard_classify as _sc
+    return [r for r in _sc.load("geography_crosswalk")
+            if _sc.slug_of(r["service_area"]) == group["slug"]]
+
+
 def _area_lead_in(group: dict) -> str:
     """A derived one-paragraph lead for a slice's routing block — who the service manager is,
     which municipalities it covers, and the bridge-the-locale instruction. Computed from
@@ -641,6 +650,30 @@ def _area_lead_in(group: dict) -> str:
     muni = group["municipalities"]
     muni_str = ", ".join(muni[:-1]) + f", and {muni[-1]}" if len(muni) > 1 else muni[0]
     the = f"the {group['full']}"
+    if group.get("ssm_city"):
+        # The SSM is one of the area's own municipalities (London for Middlesex County;
+        # Windsor for Essex). The two-tier bridge below would assert that a Middlesex town is
+        # "part of the City of London", which is false — it is part of Middlesex County, and
+        # only its SOCIAL services come from London. Say what is true instead.
+        others = [m for m in muni if m != group["short"]]
+        others_str = (", ".join(others[:-1]) + f", and {others[-1]}"
+                      if len(others) > 1 else (others[0] if others else ""))
+        upper = sorted({r["upper_tier"] for r in _crosswalk_rows_for(group)
+                        if r["municipality"] != group["short"] and r["upper_tier"]})
+        county = upper[0] if len(upper) == 1 else " / ".join(upper)
+        return (f"{group['full'].upper()} is ONE service area holding municipalities of TWO "
+                f"DIFFERENT TIERS. {group['short']} itself is a single-tier city: it delivers "
+                f"both the upper-tier services (Ontario Works, child care, social housing) and "
+                f"the lower-tier ones (transit, recreation) for its own residents. {the} is "
+                f"ALSO the Service System Manager for {others_str} — the lower-tier "
+                f"municipalities of {county}. "
+                f"⚠ DO NOT tell a family in {others[0] if others else 'those towns'} they are "
+                f"\"part of {group['short']}\" — they are not, and it is the kind of wrong that "
+                f"makes someone stop trusting the rest of the answer. They are in {county}. "
+                f"Their SOCIAL services (Ontario Works, child-care subsidy, social housing) come "
+                f"from {the}; their transit, recreation, property-tax and snow programs come "
+                f"from their OWN municipality and differ town by town. Bridge it as "
+                f"\"{the}, which is the service manager for {county}\".")
     extra = ""
     if group["separated"]:
         sep = " and ".join(group["separated"])

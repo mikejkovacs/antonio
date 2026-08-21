@@ -239,9 +239,25 @@ def area_groups() -> list:
         rows = members[full]
         alone = (len(rows) == 1 and rows[0]["municipality_type"] == "single_tier"
                  and rows[0]["municipality"] == full)
+        # ssm_city: the Service System Manager IS one of the area's own municipalities — a
+        # single-tier CITY that manages itself AND is the SSM for a neighbouring county's
+        # lower-tier municipalities. London/Middlesex is the first (W1); Windsor/Essex is the
+        # second (W2). The area is genuinely multi-municipality, so `kind` stays 'lower' and
+        # every consumer that means "more than one municipality" keeps working — but the
+        # derived two-tier lead-in's BRIDGE sentence is false here: Adelaide-Metcalfe is in
+        # Middlesex County, not "part of the City of London", and telling a Strathroy family
+        # otherwise is wrong in the way that makes them stop reading.
+        #
+        # The single_tier test is what keeps the City of Waterloo out of it: short_name of
+        # 'Regional Municipality of Waterloo' is also 'Waterloo', but that municipality is
+        # lower_tier, so it is a member of the region, not the manager of it.
+        ssm_city = (not alone and len(rows) > 1
+                    and any(r["municipality"] == short_name(full)
+                            and r["municipality_type"] == "single_tier" for r in rows))
         (singles if alone else regions).append({
             "slug": slug_of(full), "short": short_name(full), "full": full,
             "kind": "single" if alone else "lower",
+            "ssm_city": ssm_city,
             "municipalities": [] if alone else [r["municipality"] for r in rows]})
     groups = singles + regions
     for g in groups:

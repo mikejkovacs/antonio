@@ -308,13 +308,41 @@ def municipality_forms(name: str, designation: str) -> list:
     return forms
 
 
+# ── AREA-NAME ALIASES ─────────────────────────────────────────────────────────────────
+# Ten of the 47 service areas are NAMED FOR A CITY BUT SERVE A COUNTY (E0b structural
+# finding (b)). A Strathroy family writes "Middlesex"; they do not write "London", because
+# they do not live in London. Skipping these is a silent recall loss for exactly the rural
+# families the local tier exists to reach.
+#
+# The source is `notes/ontario_wave_manifest.md`'s per-area `area-name aliases to carry`
+# line — a fact about the area's name, not a research finding. One declared entry per
+# alias, with the reason, the same discipline as AMBIGUOUS_TOKEN_RESOLUTIONS. W1 has
+# exactly ONE (the W1 block's "W1 has several" is not what the manifest says; the manifest
+# is the ground truth and it lists Middlesex alone). W2 adds Essex.
+AREA_NAME_ALIASES = {
+    "london": [("Middlesex",
+                "The City of London is the Service System Manager for Middlesex County's "
+                "eight lower-tier municipalities. A family in Strathroy-Caradoc, Newbury or "
+                "Lucan Biddulph lives in MIDDLESEX and writes Middlesex; London is the city "
+                "next door. No municipality is named Middlesex (Middlesex Centre is a "
+                "different token), so the name is free. Manifest, W1.")],
+}
+
+
 def area_forms(group: dict) -> list:
     """The written forms of an AREA name, from its own short/full names."""
     short, full = group["short"], group["full"]
-    if group["kind"] == "single":
-        return [short, full, f"City of {short}"]
+    extra = []
+    for alias, _reason in AREA_NAME_ALIASES.get(group["slug"], []):
+        extra += [alias, f"{alias} County", f"County of {alias}", f"{alias} Region"]
+    if group["kind"] == "single" or group.get("ssm_city"):
+        # ssm_city (London, Windsor): the area IS a city, so "Region of London" and
+        # "County of London" are forms nobody writes and no place holds. Emitting them
+        # would put invented tokens in the table for the sake of a template.
+        return [short, full, f"City of {short}"] + extra
     return [short, full, f"Region of {short}", f"{short} Region",
-            f"Regional Municipality of {short}", f"County of {short}", f"{short} County"]
+            f"Regional Municipality of {short}", f"County of {short}",
+            f"{short} County"] + extra
 
 
 def describe(kind: str, name: str, row: dict = None, group: dict = None) -> str:
