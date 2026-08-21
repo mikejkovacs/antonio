@@ -80,9 +80,9 @@ Four unrelated keyword queries were paged to exhaustion (`sa=area`, `searchLocat
 | query | records | last page |
 |---|---|---|
 | `service` | **2,113** | 105 |
-| `support` | (see below) | |
-| `program` | >1,200 | |
-| `health` | >1,200 | |
+| `support` | **1,727** | 86 |
+| `program` | >1,200 (not re-run to exhaustion) | |
+| `health` | >1,200 (not re-run to exhaustion) | |
 | `durham` | **244** | 12 |
 
 ⚠ **A first pass reported "exactly 1200" for four unrelated queries — the classic round-number
@@ -92,7 +92,11 @@ harvester's own ceiling is above it.** Recording this because it would have ship
 platform fact.
 
 Instance caps now measured across four community indexes: Halton CIOC **145** · Toronto/211ontario
-**500** · Ottawa 211ontario **500** · **Durham 211central: none observed below 2,113.**
+**500** · Ottawa 211ontario **500** · **Durham 211central: NO CAP OBSERVED.** Two unrelated queries exhausted at two
+different non-round numbers (2,113 and 1,727), which is the signature of *no cap*, not of a cap.
+Every taxonomy-node query in this sweep finished well under that, so **no query in this sweep hit
+a cap** — this modality's usual "a capped search is not an enumeration" caveat does not apply to
+the Durham 211 arm.
 
 ### 1d. SKIN vs PLATFORM — probed by record id, and they ARE skins
 
@@ -181,3 +185,57 @@ typing its own town name gets no suggestion.
 ## 6. Tool-call count
 
 (recorded at the end)
+
+---
+
+## 7. The carried-row check that has to happen BEFORE anything is flagged new
+
+`grep`ped `data/local_resources.csv` + `data/programs.csv` (752 rows) and read the CATCHMENT
+column, not just the presence of the row. **Four carried rows name Durham in their own
+`service_system_region` text while their `serves_municipalities` filter omits all eight Durham
+municipalities.** All four are quoted both-sides below; the first is this modality's EDIT.
+
+| row | `service_system_region` we carry (their own words on our side) | `serves_municipalities` we carry |
+|---|---|---|
+| `loc_findhelp_211_central` | "211 Central Region" | `Toronto\|Mississauga\|Brampton\|Caledon` |
+| `loc_dso_central_east` | "Central East (York, **Durham**, Simcoe, Kawartha Lakes, Peterborough, Northumberland, Haliburton)" | Simcoe + York towns only — **no Durham municipality** |
+| `loc_cnsc_central_east` | "Central East (Simcoe, York, **Durham**, Haliburton, Kawartha, Pine Ridge)" | Simcoe towns only — **no Durham municipality** |
+| `loc_kinark_central_east` | "Central East (Simcoe, York, **Durham**)" | Simcoe towns only — **no Durham municipality** |
+
+Timestamp guard on the negative claim (finder-brief rule):
+`git log --oneline -- data/local_resources.csv` — checked at the time of writing, 2026-08-21.
+
+## 8. THE EDIT — `loc_findhelp_211_central`, catchment omits Durham
+
+**Their side (the source, loaded 2026-08-21):**
+1. `https://durham.cioc.ca/` — HTTP 200, real body. United Way Durham Region's own retirement
+   notice, verbatim: *"United Way Durham Region announces transition from Information Durham to
+   durham.211central.ca … To search for services in the Durham Region visit
+   durham.211central.ca."*
+2. `https://durham.211central.ca/` → **HTTP/2 301** → `https://211central.ca/durham-region/`
+   (200, 17,438 bytes).
+3. The masthead of that page, verbatim: **"211 Central — Serving Toronto and Durham, Peel and
+   York Regions."**
+4. Its own search page says, verbatim: *"Use the search below to look for the services in the
+   Durham-region and the GTA. Communities include **Ajax, Brock, Clarington, Oshawa, Pickering,
+   Scugog, Uxbridge and Whitby**."*
+
+**Our side (what we carry, verified 2026-08-20):**
+`serves_municipalities = Toronto|Mississauga|Brampton|Caledon`.
+
+**The row already wrote its own trigger.** Its `notes` field says verbatim: *"CATCHMENT IS BROADER
+THAN THIS ROW: 211 Central also serves Durham, Peel and York — extend serves_municipalities when
+those areas' retro passes disposition their community_info_211 cells, rather than authoring
+duplicates."* Peel was added on 2026-08-20 under exactly that trigger. Durham is the same case.
+
+**EDIT (not a new row):** extend `serves_municipalities` to add
+`Ajax|Brock|Clarington|Oshawa|Pickering|Scugog|Uxbridge|Whitby`, and record in `notes` that the
+Durham entry point is `durham.211central.ca` (301 → `/durham-region/`), that the predecessor
+index was **Information Durham (United Way Durham Region)** on `durham.cioc.ca` — still live,
+database emptied — and that **Durham's 211 body is NOT Community Connection**
+(`loc_community_connection_211`, Simcoe): Phase A's open question 13 is hereby settled, and
+authoring a Durham row against Community Connection would have been a duplicate pointing at the
+wrong operator.
+
+⚠ Do **not** extend `loc_community_connection_211` to Durham. Its own index (`cc.search211.ca`) is
+a different portal over the same store; the Durham portal is `211central.ca`.
