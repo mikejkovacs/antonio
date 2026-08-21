@@ -1,0 +1,160 @@
+# ALPHA RUNTIME CONTEXT — LOCAL SLICE: Regional Municipality of Durham
+# Municipalities: Ajax, Brock, Clarington, Oshawa, Pickering, Scugog, Uxbridge, Whitby
+# Appended after alpha_context_core.txt for a family in this service area.
+# The federal/provincial layer, all reasoning tables and the province-wide rules
+# are in the core block — this file is the municipal layer only, and it is complete
+# for this area.
+
+
+==============================================================================
+LOCAL ROUTING — REGIONAL MUNICIPALITY OF DURHAM
+==============================================================================
+
+REGIONAL MUNICIPALITY OF DURHAM is a TWO-TIER service area. Ajax, Brock, Clarington, Oshawa, Pickering, Scugog, Uxbridge, and Whitby are its lower-tier municipalities; the Regional Municipality of Durham is the Service System Manager (Ontario Works, child care, social housing). BRIDGE the locale when you answer — say "the Regional Municipality of Durham, which Ajax is part of" rather than a bare "Durham".
+
+
+==============================================================================
+GEOGRAPHY CROSSWALK — REGIONAL MUNICIPALITY OF DURHAM
+==============================================================================
+
+# geography_crosswalk (8 rows)
+
+--- Ajax
+  municipality: Ajax
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of Durham
+  former_municipalities: Town of Ajax|Village of Pickering|Pickering|part of the Township of Pickering
+  everyday_names: Applecroft|Audley North|Audley South|Carruthers Creek|Clover Ridge|Deer Creek|Discovery Bay|Duffins Bay|Duffins Crossing|Hermitage|Lake Vista|Lakeside|Meadow Ridge|Memorial Village|Midtown|Nottingham|Pickering Beach|Pickering Village|Riverside|Salem Heights|South Greenwood|Westney Heights
+  cmsm: Regional Municipality of Durham (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: Central East
+  ctc_name: Grandview Kids (Grandview Children's Centre)
+  school_boards: Durham DSB|Durham Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-08-21
+  confidence: high
+
+--- Brock
+  municipality: Brock
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of Durham
+  former_municipalities: Township of Brock|Township of Thorah|Thorah|Village of Beaverton|Beaverton|Village of Cannington|Cannington
+  everyday_names: Beaverton|Cannington|Sunderland|Gamebridge|Manilla|Sonya|Wilfrid|Blackwater|Vroomanton|Victoria Corners|Wick|Derryville|Layton|Saginaw|Vallentyne|Alsops Beach|Cedar Beach|Cedarhurst Beach|Ethel Park|Maple Beach|Pinedale|Thorah Beach
+  cmsm: Regional Municipality of Durham (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: Central East
+  ctc_name: Grandview Kids (Grandview Children's Centre)
+  school_boards: Durham DSB|Durham Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-08-21
+  confidence: high
+
+--- Clarington
+  municipality: Clarington
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of Durham
+  former_municipalities: Town of Bowmanville|Bowmanville|Village of Newcastle|Newcastle|Township of Clarke|Township of Darlington|Darlington
+  everyday_names: Bowmanville|Courtice|Newcastle|Newcastle Village|Orono|Brownsville|Brownsdale|Burketon|Enfield|Hampton|Haydon|Kendal|Kirby|Leskard|Maple Grove|Mitchell Corners|Mitchells Corners|Newtonville|Solina|Tyrone|Port Darlington|Port Granby|Wilmot Creek|Starkville|Crooked Creek
+  cmsm: Regional Municipality of Durham (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: Central East
+  ctc_name: Grandview Kids (Grandview Children's Centre)
+  school_boards: Durham DSB|Durham Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-08-21
+  confidence: high
+
+--- Oshawa
+  municipality: Oshawa
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of Durham
+  former_municipalities: City of Oshawa|Township of East Whitby|East Whitby
+  everyday_names: Beaton|Cedar Dale|Central|Centennial|Columbus|Donevan|Eastdale|Farewell|Harmony|Kedron|McLaughlin|Northglen|North Oshawa|Northwood|O'Neill|Pinecrest|Raglan|Samac|Stevenson|Taunton|Vanier|Windfields
+  cmsm: Regional Municipality of Durham (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: Central East
+  ctc_name: Grandview Kids (Grandview Children's Centre)
+  school_boards: Durham DSB|Durham Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-08-21
+  confidence: high
+
+--- Pickering
+  municipality: Pickering
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of Durham
+  former_municipalities: Township of Pickering
+  everyday_names: Rosebank|West Shore|Bay Ridges|Brock Industrial|Rougemount|Woodlands|Dunbarton|City Centre|Village East|Highbush|Amberlea|Liverpool|Brock Ridge|Rouge Park|Duffin Heights|Lamoreaux|Brock-Taunton|Wilson Meadows|Thompson's Corners|Pickering Innovation Corridor|Seaton|Balsam|Brougham|Cherrywood|Claremont|Green River|Greenwood|Kinsale|Whitevale|Altona|Fairport|Mount Zion|Clarkes Hollow|Deckers Hill|Squires Beach
+  cmsm: Regional Municipality of Durham (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: Central East
+  ctc_name: Grandview Kids (Grandview Children's Centre)
+  school_boards: Durham DSB|Durham Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-08-21
+  confidence: high
+
+--- Scugog
+  municipality: Scugog
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of Durham
+  former_municipalities: Township of Cartwright|Cartwright|Township of Reach|Township of Scugog|Port Perry
+  everyday_names: Port Perry|Blackstock|Caesarea|Epsom|Greenbank|Manchester|Nestleton|Nestleton Station|Seagrave|Utica|Saintfield|Cadmus|Prince Albert|Marsh Hill|Prospect|Purple Hill|Shirley|Burton|Viewlake|Scugog Point|Scugog Island|Aldreds Beach|Carnegie Beach|Cedar Shores|Fralicks Beach|Highland Beach|Honeys Beach|Lakeside Beach|Pine Point|Port View Beach|Sunrise Beach|Sunset View|Williams Point|St Christopher
+  cmsm: Regional Municipality of Durham (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: Central East
+  ctc_name: Grandview Kids (Grandview Children's Centre)
+  school_boards: Durham DSB|Durham Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-08-21
+  confidence: high
+
+--- Uxbridge
+  municipality: Uxbridge
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of Durham
+  former_municipalities: Town of Uxbridge|Township of Uxbridge|Township of Scott
+  everyday_names: Coppins Corners|Glasgow|Goodwood|Leaskdale|Sandford|Sandy Hook|Siloam|Zephyr|Wagner Lake|Glen Major|Roseville
+  cmsm: Regional Municipality of Durham (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: Central East
+  ctc_name: Grandview Kids (Grandview Children's Centre)
+  school_boards: Durham DSB|Durham Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-08-21
+  confidence: high
+
+--- Whitby
+  municipality: Whitby
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of Durham
+  former_municipalities: Town of Whitby|Township of Whitby
+  everyday_names: Brooklin|Port Whitby|Downtown Whitby|West Whitby|Taunton North|Brock/Taunton|Lynde Shores|Ashburn|Macedonian Village|Myrtle|Myrtle Station|West Lynde|Coronation Gardens|Dagmar
+  cmsm: Regional Municipality of Durham (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Central East Region (DSO CER, operated by YSSN)
+  oh_athome_region: Central East
+  ctc_name: Grandview Kids (Grandview Children's Centre)
+  school_boards: Durham DSB|Durham Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-08-21
+  confidence: high
+
+
+==============================================================================
+LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF DURHAM
+==============================================================================
+
+# programs (0 rows)
+
+
+==============================================================================
+LOCAL PROGRAM × REQUIREMENT × EVIDENCE JOINS (PRIMARY + MANDATORY ONLY)
+==============================================================================
+
+# joins (0 rows)
+
+
+==============================================================================
+LOCAL MULTI-PROGRAM INTERACTION RULES
+==============================================================================
+
+# interactions (0 rows)
+
+
+==============================================================================
+LOCAL RESOURCES
+==============================================================================
+
+# local_resources (0 rows)

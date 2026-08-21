@@ -1,659 +1,901 @@
 {
- "_comment": "Shared fixtures for the locale matcher. Run by scripts/check_locale_parity.py, which executes BOTH implementations (scripts/locale_match.py and web/lib/locale.ts) over this file and fails on any divergence in expectation OR between the two. `text_cases` and `conversation_cases` check which slices attach; `locale_cases` check the whole decision — slices AND the per-request signal that rides in the message stream — including the negative fuzzy fixtures (near-miss words that must NOT attach and must NOT propose).",
- "text_cases": [
-  {
-   "name": "former municipality — Port Credit (kept: an incorporated town until 1974)",
-   "text": "We live in Port Credit.",
-   "expect": [
-    "peel"
-   ]
-  },
-  {
-   "name": "EVERYDAY NAME — Bramalea reaches Peel. The 2026-08-17 reversal of decision 4: the old rule asked whether a place was once incorporated, which is a fact about municipal history and not about what families write. Measured cost of the prune: the model named TransHelp from training knowledge in 4 of 10 samples, correctly, which is the danger.",
-   "text": "We live in Bramalea.",
-   "expect": [
-    "peel"
-   ]
-  },
-  {
-   "name": "former municipality — Stayner",
-   "text": "We're in Stayner.",
-   "expect": [
-    "simcoe"
-   ]
-  },
-  {
-   "name": "separated city — Barrie routes to the County of Simcoe",
-   "text": "My son lives in Barrie.",
-   "expect": [
-    "simcoe"
-   ]
-  },
-  {
-   "name": "bare York resolves to York Region (owner decision 2026-08-14)",
-   "text": "We're in York.",
-   "expect": [
-    "york"
-   ]
-  },
-  {
-   "name": "York Region is unambiguous",
-   "text": "We're in York Region.",
-   "expect": [
-    "york"
-   ]
-  },
-  {
-   "name": "Regional Municipality of York",
-   "text": "The Regional Municipality of York sent us a letter.",
-   "expect": [
-    "york"
-   ]
-  },
-  {
-   "name": "the assistant's locale bridge",
-   "text": "Mississauga — part of the Region of Peel — runs TransHelp.",
-   "expect": [
-    "peel"
-   ]
-  },
-  {
-   "name": "no locale at all",
-   "text": "My daughter was just diagnosed with autism. Where do I start?",
-   "expect": []
-  },
-  {
-   "name": "uncovered area names nothing",
-   "text": "We live in Ottawa.",
-   "expect": []
-  },
-  {
-   "name": "single-tier city",
-   "text": "We're in Hamilton.",
-   "expect": [
-    "hamilton"
-   ]
-  },
-  {
-   "name": "designation form — Town of Milton, the form Milton actually has",
-   "text": "We're in the Town of Milton.",
-   "expect": [
-    "halton"
-   ]
-  },
-  {
-   "name": "designation form — Township of Tiny, whose bare name is too short to match alone",
-   "text": "We live in the Township of Tiny.",
-   "expect": [
-    "simcoe"
-   ]
-  },
-  {
-   "name": "designation form — postfixed Clearview Township rescues the bare ambiguous token",
-   "text": "We're in Clearview Township.",
-   "expect": [
-    "simcoe"
-   ]
-  },
-  {
-   "name": "Toronto former municipality — Scarborough",
-   "text": "We're in Scarborough.",
-   "expect": [
-    "toronto"
-   ]
-  },
-  {
-   "name": "East York is Toronto, not York Region",
-   "text": "We're in East York.",
-   "expect": [
-    "toronto"
-   ]
-  },
-  {
-   "name": "hyphenated municipality",
-   "text": "We live in Whitchurch-Stouffville.",
-   "expect": [
-    "york"
-   ]
-  },
-  {
-   "name": "hyphen written as a space",
-   "text": "We live in Whitchurch Stouffville.",
-   "expect": [
-    "york"
-   ]
-  },
-  {
-   "name": "apostrophe dropped by the user — Coulsons Hill still reaches Simcoe",
-   "text": "We're near Coulsons Hill.",
-   "expect": [
-    "simcoe"
-   ]
-  },
-  {
-   "name": "apostrophe written — Coulson's Hill and Coulsons Hill agree, and both now resolve",
-   "text": "We're near Coulson's Hill.",
-   "expect": [
-    "simcoe"
-   ]
-  },
-  {
-   "name": "case insensitive",
-   "text": "WASAGA BEACH",
-   "expect": [
-    "simcoe"
-   ]
-  },
-  {
-   "name": "longest match wins — Markham Village is one token, not Markham plus a word",
-   "text": "We're in Markham Village.",
-   "expect": [
-    "york"
-   ]
-  },
-  {
-   "name": "risky bare alias — Maple does not fire on prose",
-   "text": "She loves maple syrup on her pancakes.",
-   "expect": []
-  },
-  {
-   "name": "risky bare alias — Tiny does not fire on prose",
-   "text": "There's a tiny chance he qualifies.",
-   "expect": []
-  },
-  {
-   "name": "risky bare alias — King does not fire on prose",
-   "text": "We're on King Street.",
-   "expect": []
-  },
-  {
-   "name": "RELIEF VALVE — King City was re-admitted by decision (owner 2026-08-17)",
-   "text": "We're in King City.",
-   "expect": [
-    "york"
-   ]
-  },
-  {
-   "name": "qualified form rescues the risky bare name King",
-   "text": "We live in King Township.",
-   "expect": [
-    "york"
-   ]
-  },
-  {
-   "name": "qualified form rescues an ambiguous alias",
-   "text": "We live in Clearview Township.",
-   "expect": [
-    "simcoe"
-   ]
-  },
-  {
-   "name": "word boundary — Yorkville is not York",
-   "text": "We're in Yorkville.",
-   "expect": []
-  },
-  {
-   "name": "two areas in one sentence",
-   "text": "He lives in Hamilton, I'm in Burlington.",
-   "expect": [
-    "hamilton",
-    "halton"
-   ]
-  },
-  {
-   "name": "bare area short name — Peel",
-   "text": "Does Peel have anything for transit?",
-   "expect": [
-    "peel"
-   ]
-  },
-  {
-   "name": "County of Simcoe",
-   "text": "We deal with the County of Simcoe.",
-   "expect": [
-    "simcoe"
-   ]
-  },
-  {
-   "name": "served beats unserved — bare Hamilton is the City, not Northumberland's township",
-   "text": "We're in Hamilton.",
-   "expect": [
-    "hamilton"
-   ]
-  },
-  {
-   "name": "longest-first — 'Hamilton Township' is the unserved township, not the City",
-   "text": "We're in Hamilton Township, in Northumberland.",
-   "expect": []
-  },
-  {
-   "name": "an uncovered municipality attaches no slice",
-   "text": "We live in Kenora.",
-   "expect": []
-  },
-  {
-   "name": "a risky uncovered bare name does not fire on prose",
-   "text": "Her paediatrician is Dr. Marathon's colleague.",
-   "expect": []
-  },
-  {
-   "name": "coverage enumeration names every area",
-   "text": "Hamilton, Toronto, the Region of Peel, the Region of Halton, York Region and the County of Simcoe.",
-   "expect": [
-    "hamilton",
-    "toronto",
-    "peel",
-    "halton",
-    "york",
-    "simcoe"
-   ]
-  },
-  {
-   "name": "Nobleton reaches York — the relief valve is no longer carrying the class, the column is",
-   "text": "We're in Nobleton.",
-   "expect": [
-    "york"
-   ]
-  },
-  {
-   "name": "two covered areas claim it — Sheridan (Halton and Peel) attaches neither",
-   "text": "We are near Sheridan.",
-   "expect": []
-  },
-  {
-   "name": "a live municipality beats a re-admitted name — Clearview stays Simcoe",
-   "text": "We live in Clearview.",
-   "expect": [
-    "simcoe"
-   ]
-  },
-  {
-   "name": "exact matches win over fuzzy — Buttonville is York, Huttonville is Peel",
-   "text": "We live in Huttonville.",
-   "expect": [
-    "peel"
-   ]
-  },
-  {
-   "name": "CUE GATE — 'I live in Maple' reaches York (Maple is a Vaughan community)",
-   "text": "I live in Maple.",
-   "expect": [
-    "york"
-   ]
-  },
-  {
-   "name": "CUE GATE — 'we tapped the maple trees' reaches nothing",
-   "text": "We tapped the maple trees this spring.",
-   "expect": []
-  },
-  {
-   "name": "CUE GATE — 'We live in Scott' reaches Halton (Scott is a Milton community)",
-   "text": "We live in Scott.",
-   "expect": [
-    "halton"
-   ]
-  },
-  {
-   "name": "CUE GATE — 'Dr. Scott signed the form' reaches nothing",
-   "text": "His name is Dr. Scott and he signed the form.",
-   "expect": []
-  },
-  {
-   "name": "CUE GATE — 'We are in Rugby' reaches Simcoe; the sport does not",
-   "text": "We are in Rugby.",
-   "expect": [
-    "simcoe"
-   ]
-  },
-  {
-   "name": "CUE GATE — 'he plays rugby on Saturdays' reaches nothing",
-   "text": "He plays rugby on Saturdays.",
-   "expect": []
-  },
-  {
-   "name": "CUE GATE — a bare one-word answer to 'which city?' still counts",
-   "text": "Maple",
-   "expect": [
-    "york"
-   ]
-  },
-  {
-   "name": "CUE GATE — 'Sharon called about the appointment' reaches nothing",
-   "text": "Sharon called about the appointment.",
-   "expect": []
-  },
-  {
-   "name": "CUE GATE — 'we moved to Sharon last year' reaches York",
-   "text": "We moved to Sharon last year.",
-   "expect": [
-    "york"
-   ]
-  }
- ],
- "conversation_cases": [
-  {
-   "name": "locale unknown throughout",
-   "turns": [
+  "_comment": "Shared fixtures for the locale matcher. Run by scripts/check_locale_parity.py, which executes BOTH implementations (scripts/locale_match.py and web/lib/locale.ts) over this file and fails on any divergence in expectation OR between the two. `text_cases` and `conversation_cases` check which slices attach; `locale_cases` check the whole decision — slices AND the per-request signal that rides in the message stream — including the negative fuzzy fixtures (near-miss words that must NOT attach and must NOT propose).",
+  "text_cases": [
     {
-     "role": "user",
-     "content": "My 7-year-old was just diagnosed with autism. What should I apply for?"
+      "name": "former municipality — Port Credit (kept: an incorporated town until 1974)",
+      "text": "We live in Port Credit.",
+      "expect": [
+        "peel"
+      ]
     },
     {
-     "role": "assistant",
-     "content": "Start with the Disability Tax Credit and register for the Ontario Autism Program. Which municipality are you in?"
-    }
-   ],
-   "expect": []
-  },
-  {
-   "name": "locale stated on turn 2 attaches mid-conversation",
-   "turns": [
-    {
-     "role": "user",
-     "content": "My 7-year-old was just diagnosed with autism. What should I apply for?"
+      "name": "EVERYDAY NAME — Bramalea reaches Peel. The 2026-08-17 reversal of decision 4: the old rule asked whether a place was once incorporated, which is a fact about municipal history and not about what families write. Measured cost of the prune: the model named TransHelp from training knowledge in 4 of 10 samples, correctly, which is the danger.",
+      "text": "We live in Bramalea.",
+      "expect": [
+        "peel"
+      ]
     },
     {
-     "role": "assistant",
-     "content": "Start with the Disability Tax Credit. Which municipality are you in?"
+      "name": "former municipality — Stayner",
+      "text": "We're in Stayner.",
+      "expect": [
+        "simcoe"
+      ]
     },
     {
-     "role": "user",
-     "content": "Brampton."
-    }
-   ],
-   "expect": [
-    "peel"
-   ]
-  },
-  {
-   "name": "bare York attaches from the user turn — no bridge needed since the resolution",
-   "turns": [
-    {
-     "role": "user",
-     "content": "We're in York."
+      "name": "separated city — Barrie routes to the County of Simcoe",
+      "text": "My son lives in Barrie.",
+      "expect": [
+        "simcoe"
+      ]
     },
     {
-     "role": "assistant",
-     "content": "York Region runs Mobility Plus."
-    }
-   ],
-   "expect": [
-    "york"
-   ]
-  },
-  {
-   "name": "assistant bridge naming exactly one area does attach",
-   "turns": [
-    {
-     "role": "user",
-     "content": "We're in Stouffville."
+      "name": "bare York resolves to York Region (owner decision 2026-08-14)",
+      "text": "We're in York.",
+      "expect": [
+        "york"
+      ]
     },
     {
-     "role": "assistant",
-     "content": "Whitchurch-Stouffville is part of the Regional Municipality of York, which runs Mobility Plus."
-    }
-   ],
-   "expect": [
-    "york"
-   ]
-  },
-  {
-   "name": "assistant enumeration of the coverage index attaches nothing",
-   "turns": [
-    {
-     "role": "user",
-     "content": "Which areas do you have local information for?"
+      "name": "York Region is unambiguous",
+      "text": "We're in York Region.",
+      "expect": [
+        "york"
+      ]
     },
     {
-     "role": "assistant",
-     "content": "Local coverage today: Hamilton, Toronto, the Region of Peel (Mississauga, Brampton, Caledon), the Region of Halton, the Regional Municipality of York and the County of Simcoe."
-    }
-   ],
-   "expect": []
-  },
-  {
-   "name": "a user enumeration is authoritative — the user, not the boilerplate",
-   "turns": [
-    {
-     "role": "user",
-     "content": "My mother is in Oakville and my brother is in Mississauga. Can they both get help?"
-    }
-   ],
-   "expect": [
-    "peel",
-    "halton"
-   ]
-  },
-  {
-   "name": "monotone — an assistant enumeration cannot remove an attached slice",
-   "turns": [
-    {
-     "role": "user",
-     "content": "We're in Brampton."
+      "name": "Regional Municipality of York",
+      "text": "The Regional Municipality of York sent us a letter.",
+      "expect": [
+        "york"
+      ]
     },
     {
-     "role": "assistant",
-     "content": "The Region of Peel runs TransHelp."
+      "name": "the assistant's locale bridge",
+      "text": "Mississauga — part of the Region of Peel — runs TransHelp.",
+      "expect": [
+        "peel"
+      ]
     },
     {
-     "role": "user",
-     "content": "Do you cover anywhere else?"
+      "name": "no locale at all",
+      "text": "My daughter was just diagnosed with autism. Where do I start?",
+      "expect": []
     },
     {
-     "role": "assistant",
-     "content": "Yes — Hamilton, Toronto, the Region of Halton, York Region and the County of Simcoe as well."
-    }
-   ],
-   "expect": [
-    "peel"
-   ]
-  },
-  {
-   "name": "family context in the harness turn-0 wrapper",
-   "turns": [
-    {
-     "role": "user",
-     "content": "[Family context: Parent of a 25-year-old son with a developmental disability in Wasaga Beach (Simcoe County).]\n\nUser asks: how does he get around?"
-    }
-   ],
-   "expect": [
-    "simcoe"
-   ]
-  },
-  {
-   "name": "a genuine locale switch adds the new area, keeps the old",
-   "turns": [
-    {
-     "role": "user",
-     "content": "We're in Milton."
+      "name": "uncovered area names nothing",
+      "text": "We live in Kingston.",
+      "expect": []
     },
     {
-     "role": "assistant",
-     "content": "The Region of Halton delivers those."
+      "name": "single-tier city",
+      "text": "We're in Hamilton.",
+      "expect": [
+        "hamilton"
+      ]
     },
     {
-     "role": "user",
-     "content": "Actually we're moving to Hamilton next month — would we get more there?"
-    }
-   ],
-   "expect": [
-    "hamilton",
-    "halton"
-   ]
-  }
- ],
- "locale_cases": [
-  {
-   "name": "a covered area attaches and says nothing",
-   "turns": [
-    {
-     "role": "user",
-     "content": "We're in Burlington. What can we get?"
-    }
-   ],
-   "expect_areas": [
-    "halton"
-   ],
-   "expect_signal": null
-  },
-  {
-   "name": "no location mentioned stays silent — the prompt already handles it",
-   "turns": [
-    {
-     "role": "user",
-     "content": "My daughter was just diagnosed with autism. Where do I start?"
-    }
-   ],
-   "expect_areas": [],
-   "expect_signal": null
-  },
-  {
-   "name": "recognised but unserved — Ottawa",
-   "turns": [
-    {
-     "role": "user",
-     "content": "We live in Ottawa."
-    }
-   ],
-   "expect_areas": [],
-   "expect_signal": "the City of Ottawa"
-  },
-  {
-   "name": "recognised but unserved — a lower-tier town names its county",
-   "turns": [
-    {
-     "role": "user",
-     "content": "We're in Amherstburg."
-    }
-   ],
-   "expect_areas": [],
-   "expect_signal": "in the County of Essex"
-  },
-  {
-   "name": "recognised but unserved — the township that loses the token still gets named by its own form",
-   "turns": [
-    {
-     "role": "user",
-     "content": "We're in Hamilton Township."
-    }
-   ],
-   "expect_areas": [],
-   "expect_signal": "County of Northumberland"
-  },
-  {
-   "name": "an unserved mention never suppresses a covered one",
-   "turns": [
-    {
-     "role": "user",
-     "content": "My sister is in Ottawa but we're in Oakville."
-    }
-   ],
-   "expect_areas": [
-    "halton"
-   ],
-   "expect_signal": null
-  },
-  {
-   "name": "voice mangling ATTACHES when nothing else is close — Wichurch Stoufville scores 0.857 with the runner-up at 0.40. The old 0.92 absolute bar refused this, named 'the Regional Municipality of York' to the model, and withheld York's slice; the model then supplied Mobility Plus from training knowledge in 4 of 6 samples.",
-   "turns": [
-    {
-     "role": "user",
-     "content": "We live in Wichurch Stoufville."
-    }
-   ],
-   "expect_areas": [
-    "york"
-   ],
-   "expect_signal": null
-  },
-  {
-   "name": "voice mangling of a covered municipality ATTACHES — Missisaga is 0.818 with a 0.374 gap. A human reads it instantly; so should we.",
-   "turns": [
-    {
-     "role": "user",
-     "content": "We're in Missisaga."
-    }
-   ],
-   "expect_areas": [
-    "peel"
-   ],
-   "expect_signal": null
-  },
-  {
-   "name": "NEGATIVE — a near-miss surname must not attach or propose",
-   "turns": [
-    {
-     "role": "user",
-     "content": "Our case worker is Ms. Miltonn's colleague at the school."
-    }
-   ],
-   "expect_areas": [],
-   "expect_signal": null
-  },
-  {
-   "name": "NEGATIVE — an ordinary word close to a municipality must not attach",
-   "turns": [
-    {
-     "role": "user",
-     "content": "He needs a caregiver at home."
-    }
-   ],
-   "expect_areas": [],
-   "expect_signal": null
-  },
-  {
-   "name": "NEGATIVE — a real word that is one edit from a place name stays silent",
-   "turns": [
-    {
-     "role": "user",
-     "content": "The waiting list is the barrier."
-    }
-   ],
-   "expect_areas": [],
-   "expect_signal": null
-  },
-  {
-   "name": "the signal reads the most recent user turn first",
-   "turns": [
-    {
-     "role": "user",
-     "content": "My son is 12."
+      "name": "designation form — Town of Milton, the form Milton actually has",
+      "text": "We're in the Town of Milton.",
+      "expect": [
+        "halton"
+      ]
     },
     {
-     "role": "assistant",
-     "content": "Which municipality are you in?"
+      "name": "designation form — Township of Tiny, whose bare name is too short to match alone",
+      "text": "We live in the Township of Tiny.",
+      "expect": [
+        "simcoe"
+      ]
     },
     {
-     "role": "user",
-     "content": "Kenora."
-    }
-   ],
-   "expect_areas": [],
-   "expect_signal": "Kenora"
-  },
-  {
-   "name": "voice mangling clear of the field DOES attach — one candidate, no rival close",
-   "turns": [
+      "name": "designation form — postfixed Clearview Township rescues the bare ambiguous token",
+      "text": "We're in Clearview Township.",
+      "expect": [
+        "simcoe"
+      ]
+    },
     {
-     "role": "user",
-     "content": "We are in Penetangwishene."
-    }
-   ],
-   "expect_areas": [
-    "simcoe"
-   ],
-   "expect_signal": null
-  },
-  {
-   "name": "THE GAP DECIDES: a mangling between two real places ASKS. 'Butonville' sits between Buttonville (Markham) and Huttonville (Brampton) at 0.909 — no gap, so no attach. This is the case a lower ABSOLUTE bar would have got wrong.",
-   "turns": [
+      "name": "Toronto former municipality — Scarborough",
+      "text": "We're in Scarborough.",
+      "expect": [
+        "toronto"
+      ]
+    },
     {
-     "role": "user",
-     "content": "We are in Butonville."
+      "name": "East York is Toronto, not York Region",
+      "text": "We're in East York.",
+      "expect": [
+        "toronto"
+      ]
+    },
+    {
+      "name": "hyphenated municipality",
+      "text": "We live in Whitchurch-Stouffville.",
+      "expect": [
+        "york"
+      ]
+    },
+    {
+      "name": "hyphen written as a space",
+      "text": "We live in Whitchurch Stouffville.",
+      "expect": [
+        "york"
+      ]
+    },
+    {
+      "name": "apostrophe dropped by the user — Coulsons Hill still reaches Simcoe",
+      "text": "We're near Coulsons Hill.",
+      "expect": [
+        "simcoe"
+      ]
+    },
+    {
+      "name": "apostrophe written — Coulson's Hill and Coulsons Hill agree, and both now resolve",
+      "text": "We're near Coulson's Hill.",
+      "expect": [
+        "simcoe"
+      ]
+    },
+    {
+      "name": "case insensitive",
+      "text": "WASAGA BEACH",
+      "expect": [
+        "simcoe"
+      ]
+    },
+    {
+      "name": "longest match wins — Markham Village is one token, not Markham plus a word",
+      "text": "We're in Markham Village.",
+      "expect": [
+        "york"
+      ]
+    },
+    {
+      "name": "risky bare alias — Maple does not fire on prose",
+      "text": "She loves maple syrup on her pancakes.",
+      "expect": []
+    },
+    {
+      "name": "risky bare alias — Tiny does not fire on prose",
+      "text": "There's a tiny chance he qualifies.",
+      "expect": []
+    },
+    {
+      "name": "risky bare alias — King does not fire on prose",
+      "text": "We're on King Street.",
+      "expect": []
+    },
+    {
+      "name": "RELIEF VALVE — King City was re-admitted by decision (owner 2026-08-17)",
+      "text": "We're in King City.",
+      "expect": [
+        "york"
+      ]
+    },
+    {
+      "name": "qualified form rescues the risky bare name King",
+      "text": "We live in King Township.",
+      "expect": [
+        "york"
+      ]
+    },
+    {
+      "name": "qualified form rescues an ambiguous alias",
+      "text": "We live in Clearview Township.",
+      "expect": [
+        "simcoe"
+      ]
+    },
+    {
+      "name": "word boundary — Yorkville is not York",
+      "text": "We're in Yorkville.",
+      "expect": []
+    },
+    {
+      "name": "two areas in one sentence",
+      "text": "He lives in Hamilton, I'm in Burlington.",
+      "expect": [
+        "hamilton",
+        "halton"
+      ]
+    },
+    {
+      "name": "bare area short name — Peel",
+      "text": "Does Peel have anything for transit?",
+      "expect": [
+        "peel"
+      ]
+    },
+    {
+      "name": "County of Simcoe",
+      "text": "We deal with the County of Simcoe.",
+      "expect": [
+        "simcoe"
+      ]
+    },
+    {
+      "name": "served beats unserved — bare Hamilton is the City, not Northumberland's township",
+      "text": "We're in Hamilton.",
+      "expect": [
+        "hamilton"
+      ]
+    },
+    {
+      "name": "longest-first — 'Hamilton Township' is the unserved township, not the City",
+      "text": "We're in Hamilton Township, in Northumberland.",
+      "expect": []
+    },
+    {
+      "name": "an uncovered municipality attaches no slice",
+      "text": "We live in Kenora.",
+      "expect": []
+    },
+    {
+      "name": "a risky uncovered bare name does not fire on prose",
+      "text": "Her paediatrician is Dr. Marathon's colleague.",
+      "expect": []
+    },
+    {
+      "name": "coverage enumeration names every area",
+      "text": "Hamilton, Toronto, the Region of Peel, the Region of Halton, York Region and the County of Simcoe.",
+      "expect": [
+        "hamilton",
+        "toronto",
+        "peel",
+        "halton",
+        "york",
+        "simcoe"
+      ]
+    },
+    {
+      "name": "Nobleton reaches York — the relief valve is no longer carrying the class, the column is",
+      "text": "We're in Nobleton.",
+      "expect": [
+        "york"
+      ]
+    },
+    {
+      "name": "two covered areas claim it — Sheridan (Halton and Peel) attaches neither",
+      "text": "We are near Sheridan.",
+      "expect": []
+    },
+    {
+      "name": "a live municipality beats a re-admitted name — Clearview stays Simcoe",
+      "text": "We live in Clearview.",
+      "expect": [
+        "simcoe"
+      ]
+    },
+    {
+      "name": "exact matches win over fuzzy — Buttonville is York, Huttonville is Peel",
+      "text": "We live in Huttonville.",
+      "expect": [
+        "peel"
+      ]
+    },
+    {
+      "name": "CUE GATE — 'I live in Maple' reaches York (Maple is a Vaughan community)",
+      "text": "I live in Maple.",
+      "expect": [
+        "york"
+      ]
+    },
+    {
+      "name": "CUE GATE — 'we tapped the maple trees' reaches nothing",
+      "text": "We tapped the maple trees this spring.",
+      "expect": []
+    },
+    {
+      "name": "CUE GATE — 'We live in Scott' reaches Halton (Scott is a Milton community)",
+      "text": "We live in Scott.",
+      "expect": [
+        "halton"
+      ]
+    },
+    {
+      "name": "CUE GATE — 'Dr. Scott signed the form' reaches nothing",
+      "text": "His name is Dr. Scott and he signed the form.",
+      "expect": []
+    },
+    {
+      "name": "CUE GATE — 'We are in Rugby' reaches Simcoe; the sport does not",
+      "text": "We are in Rugby.",
+      "expect": [
+        "simcoe"
+      ]
+    },
+    {
+      "name": "CUE GATE — 'he plays rugby on Saturdays' reaches nothing",
+      "text": "He plays rugby on Saturdays.",
+      "expect": []
+    },
+    {
+      "name": "CUE GATE — a bare one-word answer to 'which city?' still counts",
+      "text": "Maple",
+      "expect": [
+        "york"
+      ]
+    },
+    {
+      "name": "CUE GATE — 'Sharon called about the appointment' reaches nothing",
+      "text": "Sharon called about the appointment.",
+      "expect": []
+    },
+    {
+      "name": "CUE GATE — 'we moved to Sharon last year' reaches York",
+      "text": "We moved to Sharon last year.",
+      "expect": [
+        "york"
+      ]
+    },
+    {
+      "name": "ottawa — bare municipality name",
+      "text": "We live in Ottawa.",
+      "expect": [
+        "ottawa"
+      ]
+    },
+    {
+      "name": "durham — bare municipality name",
+      "text": "We're in Whitby.",
+      "expect": [
+        "durham"
+      ]
+    },
+    {
+      "name": "waterloo — bare municipality name",
+      "text": "We live in Kitchener.",
+      "expect": [
+        "waterloo"
+      ]
+    },
+    {
+      "name": "london — bare municipality name",
+      "text": "We're in London.",
+      "expect": [
+        "london"
+      ]
+    },
+    {
+      "name": "niagara — bare municipality name",
+      "text": "We live in St. Catharines.",
+      "expect": [
+        "niagara"
+      ]
+    },
+    {
+      "name": "ajax — the declared short-name exemption",
+      "text": "We're in Ajax.",
+      "expect": [
+        "durham"
+      ]
+    },
+    {
+      "name": "ajax — qualified form still routes",
+      "text": "We live in the Town of Ajax.",
+      "expect": [
+        "durham"
+      ]
+    },
+    {
+      "name": "ayr — 3 chars, the everyday name of North Dumfries",
+      "text": "We live in Ayr.",
+      "expect": [
+        "waterloo"
+      ]
+    },
+    {
+      "name": "galt — 4 chars, half of Cambridge calls it this",
+      "text": "We're in Galt.",
+      "expect": [
+        "waterloo"
+      ]
+    },
+    {
+      "name": "nepean → ottawa",
+      "text": "We're in Nepean.",
+      "expect": [
+        "ottawa"
+      ]
+    },
+    {
+      "name": "orleans → ottawa",
+      "text": "We live in Orléans.",
+      "expect": [
+        "ottawa"
+      ]
+    },
+    {
+      "name": "bowmanville → durham",
+      "text": "We're in Bowmanville.",
+      "expect": [
+        "durham"
+      ]
+    },
+    {
+      "name": "elmira → waterloo",
+      "text": "We live in Elmira.",
+      "expect": [
+        "waterloo"
+      ]
+    },
+    {
+      "name": "beamsville → niagara",
+      "text": "We're in Beamsville.",
+      "expect": [
+        "niagara"
+      ]
+    },
+    {
+      "name": "middlesex → london (the area-name alias)",
+      "text": "We live in Middlesex.",
+      "expect": [
+        "london"
+      ]
+    },
+    {
+      "name": "strathroy → london's service area",
+      "text": "We're in Strathroy-Caradoc.",
+      "expect": [
+        "london"
+      ]
+    },
+    {
+      "name": "newbury → london (a village of ~450)",
+      "text": "We live in Newbury.",
+      "expect": [
+        "london"
+      ]
+    },
+    {
+      "name": "stoney creek stays HAMILTON's, not London's",
+      "text": "We live in Stoney Creek.",
+      "expect": [
+        "hamilton"
+      ]
+    },
+    {
+      "name": "dixie stays PEEL's, not Pickering's",
+      "text": "We're in Dixie.",
+      "expect": [
+        "peel"
+      ]
+    },
+    {
+      "name": "bond head stays SIMCOE's, not Clarington's",
+      "text": "We live in Bond Head.",
+      "expect": [
+        "simcoe"
+      ]
+    },
+    {
+      "name": "mount pleasant stays PEEL's, not Pickering's",
+      "text": "We're in Mount Pleasant.",
+      "expect": [
+        "peel"
+      ]
+    },
+    {
+      "name": "thunder bay is a city, not a Fort Erie neighbourhood",
+      "text": "We live in Thunder Bay.",
+      "expect": []
+    },
+    {
+      "name": "'reach' as an ordinary verb attaches nothing",
+      "text": "I'll reach out to them tomorrow.",
+      "expect": []
+    },
+    {
+      "name": "vanier resolves to ottawa, not Oshawa",
+      "text": "We live in Vanier.",
+      "expect": [
+        "ottawa"
+      ]
+    },
+    {
+      "name": "…and an Oshawa family still reaches durham",
+      "text": "We're in Oshawa.",
+      "expect": [
+        "durham"
+      ]
+    },
+    {
+      "name": "metcalfe resolves to ottawa",
+      "text": "We live in Metcalfe.",
+      "expect": [
+        "ottawa"
+      ]
+    },
+    {
+      "name": "…and Adelaide-Metcalfe still reaches london by longest match",
+      "text": "We're in Adelaide-Metcalfe.",
+      "expect": [
+        "london"
+      ]
+    },
+    {
+      "name": "westmount resolves to london, not Kitchener",
+      "text": "We live in Westmount.",
+      "expect": [
+        "london"
+      ]
+    },
+    {
+      "name": "rockway resolves to waterloo, not Lincoln",
+      "text": "We're in Rockway.",
+      "expect": [
+        "waterloo"
+      ]
+    },
+    {
+      "name": "…and a Lincoln family still reaches niagara",
+      "text": "We live in Beamsville.",
+      "expect": [
+        "niagara"
+      ]
+    },
+    {
+      "name": "rosebank resolves to durham, not Wilmot",
+      "text": "We're in Rosebank.",
+      "expect": [
+        "durham"
+      ]
+    },
+    {
+      "name": "roseville resolves to waterloo, not Uxbridge",
+      "text": "We live in Roseville.",
+      "expect": [
+        "waterloo"
+      ]
+    },
+    {
+      "name": "'downtown' is not a place name",
+      "text": "We live downtown.",
+      "expect": []
+    },
+    {
+      "name": "'southwood' was dropped from both claimants",
+      "text": "We're in Southwood.",
+      "expect": []
+    },
+    {
+      "name": "carp reaches ottawa in a place position",
+      "text": "We live in Carp.",
+      "expect": [
+        "ottawa"
+      ]
+    },
+    {
+      "name": "…and a carp is still a fish",
+      "text": "The carp were biting all afternoon.",
+      "expect": []
     }
-   ],
-   "expect_areas": [],
-   "expect_signal": "speech-to-text mangling"
-  }
- ]
+  ],
+  "conversation_cases": [
+    {
+      "name": "locale unknown throughout",
+      "turns": [
+        {
+          "role": "user",
+          "content": "My 7-year-old was just diagnosed with autism. What should I apply for?"
+        },
+        {
+          "role": "assistant",
+          "content": "Start with the Disability Tax Credit and register for the Ontario Autism Program. Which municipality are you in?"
+        }
+      ],
+      "expect": []
+    },
+    {
+      "name": "locale stated on turn 2 attaches mid-conversation",
+      "turns": [
+        {
+          "role": "user",
+          "content": "My 7-year-old was just diagnosed with autism. What should I apply for?"
+        },
+        {
+          "role": "assistant",
+          "content": "Start with the Disability Tax Credit. Which municipality are you in?"
+        },
+        {
+          "role": "user",
+          "content": "Brampton."
+        }
+      ],
+      "expect": [
+        "peel"
+      ]
+    },
+    {
+      "name": "bare York attaches from the user turn — no bridge needed since the resolution",
+      "turns": [
+        {
+          "role": "user",
+          "content": "We're in York."
+        },
+        {
+          "role": "assistant",
+          "content": "York Region runs Mobility Plus."
+        }
+      ],
+      "expect": [
+        "york"
+      ]
+    },
+    {
+      "name": "assistant bridge naming exactly one area does attach",
+      "turns": [
+        {
+          "role": "user",
+          "content": "We're in Stouffville."
+        },
+        {
+          "role": "assistant",
+          "content": "Whitchurch-Stouffville is part of the Regional Municipality of York, which runs Mobility Plus."
+        }
+      ],
+      "expect": [
+        "york"
+      ]
+    },
+    {
+      "name": "assistant enumeration of the coverage index attaches nothing",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Which areas do you have local information for?"
+        },
+        {
+          "role": "assistant",
+          "content": "Local coverage today: Hamilton, Toronto, the Region of Peel (Mississauga, Brampton, Caledon), the Region of Halton, the Regional Municipality of York and the County of Simcoe."
+        }
+      ],
+      "expect": []
+    },
+    {
+      "name": "a user enumeration is authoritative — the user, not the boilerplate",
+      "turns": [
+        {
+          "role": "user",
+          "content": "My mother is in Oakville and my brother is in Mississauga. Can they both get help?"
+        }
+      ],
+      "expect": [
+        "peel",
+        "halton"
+      ]
+    },
+    {
+      "name": "monotone — an assistant enumeration cannot remove an attached slice",
+      "turns": [
+        {
+          "role": "user",
+          "content": "We're in Brampton."
+        },
+        {
+          "role": "assistant",
+          "content": "The Region of Peel runs TransHelp."
+        },
+        {
+          "role": "user",
+          "content": "Do you cover anywhere else?"
+        },
+        {
+          "role": "assistant",
+          "content": "Yes — Hamilton, Toronto, the Region of Halton, York Region and the County of Simcoe as well."
+        }
+      ],
+      "expect": [
+        "peel"
+      ]
+    },
+    {
+      "name": "family context in the harness turn-0 wrapper",
+      "turns": [
+        {
+          "role": "user",
+          "content": "[Family context: Parent of a 25-year-old son with a developmental disability in Wasaga Beach (Simcoe County).]\n\nUser asks: how does he get around?"
+        }
+      ],
+      "expect": [
+        "simcoe"
+      ]
+    },
+    {
+      "name": "a genuine locale switch adds the new area, keeps the old",
+      "turns": [
+        {
+          "role": "user",
+          "content": "We're in Milton."
+        },
+        {
+          "role": "assistant",
+          "content": "The Region of Halton delivers those."
+        },
+        {
+          "role": "user",
+          "content": "Actually we're moving to Hamilton next month — would we get more there?"
+        }
+      ],
+      "expect": [
+        "hamilton",
+        "halton"
+      ]
+    }
+  ],
+  "locale_cases": [
+    {
+      "name": "a covered area attaches and says nothing",
+      "turns": [
+        {
+          "role": "user",
+          "content": "We're in Burlington. What can we get?"
+        }
+      ],
+      "expect_areas": [
+        "halton"
+      ],
+      "expect_signal": null
+    },
+    {
+      "name": "no location mentioned stays silent — the prompt already handles it",
+      "turns": [
+        {
+          "role": "user",
+          "content": "My daughter was just diagnosed with autism. Where do I start?"
+        }
+      ],
+      "expect_areas": [],
+      "expect_signal": null
+    },
+    {
+      "name": "recognised but unserved — Kingston",
+      "turns": [
+        {
+          "role": "user",
+          "content": "We live in Kingston."
+        }
+      ],
+      "expect_areas": [],
+      "expect_signal": "Kingston"
+    },
+    {
+      "name": "recognised but unserved — a lower-tier town names its county",
+      "turns": [
+        {
+          "role": "user",
+          "content": "We're in Amherstburg."
+        }
+      ],
+      "expect_areas": [],
+      "expect_signal": "in the County of Essex"
+    },
+    {
+      "name": "recognised but unserved — the township that loses the token still gets named by its own form",
+      "turns": [
+        {
+          "role": "user",
+          "content": "We're in Hamilton Township."
+        }
+      ],
+      "expect_areas": [],
+      "expect_signal": "County of Northumberland"
+    },
+    {
+      "name": "an unserved mention never suppresses a covered one",
+      "turns": [
+        {
+          "role": "user",
+          "content": "My sister is in Kingston but we're in Oakville."
+        }
+      ],
+      "expect_areas": [
+        "halton"
+      ],
+      "expect_signal": null
+    },
+    {
+      "name": "voice mangling ATTACHES when nothing else is close — Wichurch Stoufville scores 0.857 with the runner-up at 0.40. The old 0.92 absolute bar refused this, named 'the Regional Municipality of York' to the model, and withheld York's slice; the model then supplied Mobility Plus from training knowledge in 4 of 6 samples.",
+      "turns": [
+        {
+          "role": "user",
+          "content": "We live in Wichurch Stoufville."
+        }
+      ],
+      "expect_areas": [
+        "york"
+      ],
+      "expect_signal": null
+    },
+    {
+      "name": "voice mangling of a covered municipality ATTACHES — Missisaga is 0.818 with a 0.374 gap. A human reads it instantly; so should we.",
+      "turns": [
+        {
+          "role": "user",
+          "content": "We're in Missisaga."
+        }
+      ],
+      "expect_areas": [
+        "peel"
+      ],
+      "expect_signal": null
+    },
+    {
+      "name": "NEGATIVE — a near-miss surname must not attach or propose",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Our case worker is Ms. Miltonn's colleague at the school."
+        }
+      ],
+      "expect_areas": [],
+      "expect_signal": null
+    },
+    {
+      "name": "NEGATIVE — an ordinary word close to a municipality must not attach",
+      "turns": [
+        {
+          "role": "user",
+          "content": "He needs a caregiver at home."
+        }
+      ],
+      "expect_areas": [],
+      "expect_signal": null
+    },
+    {
+      "name": "NEGATIVE — a real word that is one edit from a place name stays silent",
+      "turns": [
+        {
+          "role": "user",
+          "content": "The waiting list is the barrier."
+        }
+      ],
+      "expect_areas": [],
+      "expect_signal": null
+    },
+    {
+      "name": "the signal reads the most recent user turn first",
+      "turns": [
+        {
+          "role": "user",
+          "content": "My son is 12."
+        },
+        {
+          "role": "assistant",
+          "content": "Which municipality are you in?"
+        },
+        {
+          "role": "user",
+          "content": "Kenora."
+        }
+      ],
+      "expect_areas": [],
+      "expect_signal": "Kenora"
+    },
+    {
+      "name": "voice mangling clear of the field DOES attach — one candidate, no rival close",
+      "turns": [
+        {
+          "role": "user",
+          "content": "We are in Penetangwishene."
+        }
+      ],
+      "expect_areas": [
+        "simcoe"
+      ],
+      "expect_signal": null
+    },
+    {
+      "name": "THE GAP DECIDES: a mangling between two real places ASKS. 'Butonville' sits between Buttonville (Markham) and Huttonville (Brampton) at 0.909 — no gap, so no attach. This is the case a lower ABSOLUTE bar would have got wrong.",
+      "turns": [
+        {
+          "role": "user",
+          "content": "We are in Butonville."
+        }
+      ],
+      "expect_areas": [],
+      "expect_signal": "speech-to-text mangling"
+    }
+  ]
 }

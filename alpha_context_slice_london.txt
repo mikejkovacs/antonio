@@ -1,0 +1,171 @@
+# ALPHA RUNTIME CONTEXT — LOCAL SLICE: City of London
+# Municipalities: Adelaide-Metcalfe, London, Lucan Biddulph, Middlesex Centre, Newbury, North Middlesex, Southwest Middlesex, Strathroy-Caradoc, Thames Centre
+# Appended after alpha_context_core.txt for a family in this service area.
+# The federal/provincial layer, all reasoning tables and the province-wide rules
+# are in the core block — this file is the municipal layer only, and it is complete
+# for this area.
+
+
+==============================================================================
+LOCAL ROUTING — CITY OF LONDON
+==============================================================================
+
+CITY OF LONDON is ONE service area holding municipalities of TWO DIFFERENT TIERS. London itself is a single-tier city: it delivers both the upper-tier services (Ontario Works, child care, social housing) and the lower-tier ones (transit, recreation) for its own residents. It is ALSO the Service System Manager for Adelaide-Metcalfe, Lucan Biddulph, Middlesex Centre, Newbury, North Middlesex, Southwest Middlesex, Strathroy-Caradoc, and Thames Centre — the lower-tier municipalities of the County of Middlesex. ⚠ DO NOT tell a family in Adelaide-Metcalfe they are "part of London" — they are not, and it is the kind of wrong that makes someone stop trusting the rest of the answer. They live in the County of Middlesex. Their social-services SYSTEM is managed by the City of London; that is a fact about who holds the designation, NOT about which counter they walk into — read the routing note below for who actually delivers each service here. Their transit, recreation, property-tax and snow programs come from their own municipality or their county and differ town by town. Bridge it as "the City of London, which is the service manager for the County of Middlesex" — never as "the City of London, which they are part of".
+
+
+==============================================================================
+GEOGRAPHY CROSSWALK — CITY OF LONDON
+==============================================================================
+
+# geography_crosswalk (9 rows)
+
+--- Adelaide-Metcalfe
+  municipality: Adelaide-Metcalfe
+  municipality_type: lower_tier
+  upper_tier: County of Middlesex
+  former_municipalities: Adelaide|Metcalfe
+  everyday_names: Kerwood|Adelaide|Napier|Walkers|Cairngorm|Napperton|Hickory Corner
+  cmsm: City of London (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: South West Region (DSO SWR, operated by CSCN)
+  oh_athome_region: South West
+  ctc_name: Thames Valley Children's Centre (TVCC)
+  school_boards: Thames Valley DSB|London District Catholic DSB|CS Viamonde|CSC Providence
+  last_verified_date: 2026-08-21
+  confidence: high
+
+--- London
+  municipality: London
+  municipality_type: single_tier
+  former_municipalities: London East|London West|Petersville|Broughdale|Westminster Township|Town of Westminster|Westminster
+  everyday_names: Airport|Argyle|Bostwick|Bradley|Brockley|Byron|Central London|Crumlin|East London|Fanshawe|Fox Hollow|Glanworth|Glen Cairn|Hamilton Road|Highbury|Highland|Huron Heights|Hyde Park|Jackson|Lambeth|Longwoods|Masonville|Medway|North London|Oakridge|Old Victoria|River Bend|Sharon Creek|South London|Southcrest|Stoneybrook|Sunningdale|Talbot|Tempo|Uplands|West London|Westminster|Westmount|White Oaks|Woodhull|Wortley Village|Pond Mills|Broughdale|Whitehills
+  cmsm: City of London (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: South West Region (DSO SWR, operated by CSCN)
+  oh_athome_region: South West
+  ctc_name: Thames Valley Children's Centre (TVCC)
+  school_boards: Thames Valley DSB|London District Catholic DSB|CS Viamonde|CSC Providence
+  last_verified_date: 2026-08-21
+  confidence: high
+
+--- Lucan Biddulph
+  municipality: Lucan Biddulph
+  municipality_type: lower_tier
+  upper_tier: County of Middlesex
+  former_municipalities: Biddulph|Lucan
+  everyday_names: Lucan|Granton|Clandeboye|Mooresville|Elginfield|Whalen Corners|Prospect Hill
+  cmsm: City of London (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: South West Region (DSO SWR, operated by CSCN)
+  oh_athome_region: South West
+  ctc_name: Thames Valley Children's Centre (TVCC)
+  school_boards: Thames Valley DSB|London District Catholic DSB|CS Viamonde|CSC Providence
+  last_verified_date: 2026-08-21
+  confidence: high
+
+--- Middlesex Centre
+  municipality: Middlesex Centre
+  municipality_type: lower_tier
+  upper_tier: County of Middlesex
+  former_municipalities: Delaware|Lobo|London Township
+  everyday_names: Ilderton|Komoka|Kilworth|Arva|Delaware|Ballymote|Birr|Bryanston|Denfield|Lobo|Melrose|Poplar Hill|Coldstream
+  cmsm: City of London (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: South West Region (DSO SWR, operated by CSCN)
+  oh_athome_region: South West
+  ctc_name: Thames Valley Children's Centre (TVCC)
+  school_boards: Thames Valley DSB|London District Catholic DSB|CS Viamonde|CSC Providence
+  last_verified_date: 2026-08-21
+  confidence: high
+
+--- Newbury
+  municipality: Newbury
+  municipality_type: lower_tier
+  upper_tier: County of Middlesex
+  cmsm: City of London (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: South West Region (DSO SWR, operated by CSCN)
+  oh_athome_region: Erie St. Clair
+  ctc_name: Thames Valley Children's Centre (TVCC)
+  school_boards: Thames Valley DSB|London District Catholic DSB|CS Viamonde|CSC Providence
+  last_verified_date: 2026-08-21
+  confidence: high
+
+--- North Middlesex
+  municipality: North Middlesex
+  municipality_type: lower_tier
+  upper_tier: County of Middlesex
+  former_municipalities: Ailsa Craig|East Williams|McGillivray|Parkhill|West Williams
+  everyday_names: Ailsa Craig|Parkhill|Nairn|Brinsley|Carlisle|Clandeboye|Corbett|Greenway|Hungry Hollow|Lieury|Mount Carmel|Sylvan|West McGillivray
+  cmsm: City of London (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: South West Region (DSO SWR, operated by CSCN)
+  oh_athome_region: South West
+  ctc_name: Thames Valley Children's Centre (TVCC)
+  school_boards: Thames Valley DSB|London District Catholic DSB|CS Viamonde|CSC Providence
+  last_verified_date: 2026-08-21
+  confidence: high
+
+--- Southwest Middlesex
+  municipality: Southwest Middlesex
+  municipality_type: lower_tier
+  upper_tier: County of Middlesex
+  former_municipalities: Ekfrid|Glencoe|Mosa|Wardsville
+  everyday_names: Glencoe|Wardsville|Appin|Melbourne|Middlemiss|Pratt Siding
+  cmsm: City of London (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: South West Region (DSO SWR, operated by CSCN)
+  oh_athome_region: South West
+  ctc_name: Thames Valley Children's Centre (TVCC)
+  school_boards: Thames Valley DSB|London District Catholic DSB|CS Viamonde|CSC Providence
+  last_verified_date: 2026-08-21
+  confidence: high
+
+--- Strathroy-Caradoc
+  municipality: Strathroy-Caradoc
+  municipality_type: lower_tier
+  upper_tier: County of Middlesex
+  former_municipalities: Caradoc|Strathroy
+  everyday_names: Strathroy|Mount Brydges|Melbourne|Campbellvale|Delaware West|Cairngorm
+  cmsm: City of London (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: South West Region (DSO SWR, operated by CSCN)
+  oh_athome_region: South West
+  ctc_name: Thames Valley Children's Centre (TVCC)
+  school_boards: Thames Valley DSB|London District Catholic DSB|CS Viamonde|CSC Providence
+  last_verified_date: 2026-08-21
+  confidence: high
+
+--- Thames Centre
+  municipality: Thames Centre
+  municipality_type: lower_tier
+  upper_tier: County of Middlesex
+  former_municipalities: North Dorchester|West Nissouri
+  everyday_names: Dorchester|Thorndale|Avon|Crampton|Gladstone|Harrietsville|Harrietville|Mossley|Nilestown|Putnam|Waubuno|Wellburn
+  cmsm: City of London (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: South West Region (DSO SWR, operated by CSCN)
+  oh_athome_region: South West
+  ctc_name: Thames Valley Children's Centre (TVCC)
+  school_boards: Thames Valley DSB|London District Catholic DSB|CS Viamonde|CSC Providence
+  last_verified_date: 2026-08-21
+  confidence: high
+
+
+==============================================================================
+LOCAL PROGRAMS — CITY OF LONDON
+==============================================================================
+
+# programs (0 rows)
+
+
+==============================================================================
+LOCAL PROGRAM × REQUIREMENT × EVIDENCE JOINS (PRIMARY + MANDATORY ONLY)
+==============================================================================
+
+# joins (0 rows)
+
+
+==============================================================================
+LOCAL MULTI-PROGRAM INTERACTION RULES
+==============================================================================
+
+# interactions (0 rows)
+
+
+==============================================================================
+LOCAL RESOURCES
+==============================================================================
+
+# local_resources (0 rows)

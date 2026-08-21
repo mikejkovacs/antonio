@@ -116,6 +116,16 @@ RISKY_BARE_ALIASES = {
     # owner rejected it on sight. Caught by the parity fixtures rather than by inspection —
     # the re-admit measurement checked against this list as it then stood, so it was blind to
     # the risks the re-admission itself created.
+    # ── added with W1's five areas (2026-08-21) ───────────────────────────────────
+    # Real, distinctive place names that are ALSO ordinary words or famous elsewhere. Cue-gated,
+    # not dropped: "I live in Preston" reaches Waterloo; "Preston went to the meeting" reaches
+    # nothing. The bare forms come from stripping a designation prefix off a former
+    # municipality, which is where this class keeps appearing.
+    "Carp": "a fish, as well as a village of Ottawa",
+    "Kars": "a village of Ottawa; one letter from 'cars'",
+    "Vars": "a village of Ottawa; one letter from 'cars'",
+    "Newcastle": "a village of Clarington, and a large English city",
+    "Preston": "a district of Cambridge, a common surname, and a large English city",
     "Angus": "common personal name, and a cattle breed",
     "Baxter": "common surname",
     "Churchill": "famous surname",
@@ -182,6 +192,43 @@ AMBIGUOUS_TOKEN_RESOLUTIONS: dict = {
     "york": ("york", "York Region 1,173,334 is a CURRENT place name; the City of York was "
                      "amalgamated into Toronto in 1998 and its residents write 'Toronto' or "
                      "their neighbourhood. Owner decision 2026-08-14."),
+    # ── W1, 2026-08-21 — six genuine contests between two newly-onboarded areas ────────
+    # These are NOT curation. Each name really is used in both places, so declining to claim
+    # it for either would cost two areas a real name. The rule applied is the one the map
+    # exists for: name the winner, the loser, the reason, and the form by which the loser
+    # stays reachable. (The three tokens that went ambiguous and are NOT here — `downtown`,
+    # `southwood`, `mount carmel` — were dropped at source instead, because reading them
+    # showed they are not names anyone writes for where they live.)
+    "vanier": ("ottawa",
+               "Vanier is a former CITY of ~17,000 and one of Ottawa's eleven pre-2001 "
+               "municipalities; Oshawa's is a small neighbourhood. An Oshawa family writes "
+               "'Oshawa'. Decided W1, 2026-08-21."),
+    "metcalfe": ("ottawa",
+                 "Metcalfe is a current village in Ottawa, named verbatim in the City's own "
+                 "Zoning By-law 2008-250 village list, and a major downtown street. The loser "
+                 "is the former Township of Metcalfe, amalgamated into Adelaide-Metcalfe in "
+                 "2001 — whose residents write 'Adelaide-Metcalfe', still its own token by "
+                 "longest-match, or Strathroy. Decided W1, 2026-08-21."),
+    "westmount": ("london",
+                  "London's Westmount is a residential neighbourhood anchored by Westmount "
+                  "Mall; Kitchener's is a road and golf club. Both are real, which is why this "
+                  "is a resolution and not a drop. A Kitchener family reaches Waterloo Region "
+                  "by writing 'Kitchener'. Decided W1, 2026-08-21."),
+    "rockway": ("waterloo",
+                "Rockway is a Kitchener neighbourhood with Rockway Gardens, the Rockway Centre "
+                "and the Rockway golf course; Lincoln's is a rural hamlet on Rockway Road. A "
+                "Lincoln family reaches Niagara as 'Lincoln', 'Beamsville' or 'Vineland'. "
+                "Decided W1, 2026-08-21."),
+    "rosebank": ("durham",
+                 "Rosebank is a substantial lakeside Pickering neighbourhood; Wilmot's is a "
+                 "hamlet. A Wilmot family reaches Waterloo as 'Wilmot', 'New Hamburg' or "
+                 "'Baden'. Decided W1, 2026-08-21."),
+    "roseville": ("waterloo",
+                  "Roseville is a named North Dumfries hamlet on Roseville Road — and North "
+                  "Dumfries is exactly the kind of township name residents do not write, which "
+                  "makes the hamlet name load-bearing there. Uxbridge's is minor and its "
+                  "residents write 'Uxbridge'. Decided W1, 2026-08-21."),
+
 }
 
 
@@ -246,6 +293,25 @@ NO_BARE_NAME_ACCEPTED = {
 # Entries here skip the LENGTH heuristic only. Everything else still applies: ambiguity,
 # served-beats-unserved, and the cue gate if the name is also in RISKY_BARE_ALIASES.
 SHORT_MUNICIPALITY_NAMES = {
+    # Rural villages named in their own municipality's official plan or zoning by-law, whose
+    # MUNICIPALITY'S name is not what residents write. That is the criterion, not fame: a Carp
+    # resident says Carp, and "Ottawa" is a city of a million they are 30 km outside. All are
+    # additionally cue-gated below where the bare form is also an ordinary word.
+    "Carp": "4 chars; a named village in Ottawa's Zoning By-law 2008-250. Cue-gated (a carp is "
+            "also a fish). Onboarded W1, 2026-08-21.",
+    "Kars": "4 chars; a named village in Ottawa's Zoning By-law 2008-250. Cue-gated. W1.",
+    "Vars": "4 chars; a named village in Ottawa's Zoning By-law 2008-250. Cue-gated. W1.",
+    "Arva": "4 chars; a Middlesex Centre settlement — and 'Middlesex Centre' is precisely the "
+            "kind of municipality name nobody writes. W1, 2026-08-21.",
+    "Birr": "4 chars; a Middlesex Centre settlement, same reasoning as Arva. W1, 2026-08-21.",
+    "Ayr": "3 chars, and the everyday name of the Township of NORTH DUMFRIES — a family in Ayr "
+           "says Ayr, not North Dumfries. Matching is on WORD BOUNDARIES, so a 3-character "
+           "token cannot fire inside another word; the only real namesake is a town in "
+           "Scotland, which nobody writes in a sentence about their Ontario family. Onboarded "
+           "W1, 2026-08-21.",
+    "Galt": "4 chars, a former CITY absorbed into Cambridge in 1973 and still the name half of "
+            "Cambridge uses for where it lives. Same reasoning as Ayr: a proper noun in every "
+            "use, on a word-boundary match. Onboarded W1, 2026-08-21.",
     "Ajax": "4 chars, and the ONLY name 126,666 people write for where they live — Durham's "
             "third-largest municipality. Not an ordinary English word and not a word "
             "fragment: 'Ajax' is a proper noun in every use it has (the town, the Greek "

@@ -1,0 +1,215 @@
+# ALPHA RUNTIME CONTEXT — LOCAL SLICE: Regional Municipality of Niagara
+# Municipalities: Fort Erie, Grimsby, Lincoln, Niagara Falls, Niagara-on-the-Lake, Pelham, Port Colborne, St. Catharines, Thorold, Wainfleet, Welland, West Lincoln
+# Appended after alpha_context_core.txt for a family in this service area.
+# The federal/provincial layer, all reasoning tables and the province-wide rules
+# are in the core block — this file is the municipal layer only, and it is complete
+# for this area.
+
+
+==============================================================================
+LOCAL ROUTING — REGIONAL MUNICIPALITY OF NIAGARA
+==============================================================================
+
+REGIONAL MUNICIPALITY OF NIAGARA is a TWO-TIER service area. Fort Erie, Grimsby, Lincoln, Niagara Falls, Niagara-on-the-Lake, Pelham, Port Colborne, St. Catharines, Thorold, Wainfleet, Welland, and West Lincoln are its lower-tier municipalities; the Regional Municipality of Niagara is the Service System Manager (Ontario Works, child care, social housing). BRIDGE the locale when you answer — say "the Regional Municipality of Niagara, which Fort Erie is part of" rather than a bare "Niagara".
+
+
+==============================================================================
+GEOGRAPHY CROSSWALK — REGIONAL MUNICIPALITY OF NIAGARA
+==============================================================================
+
+# geography_crosswalk (12 rows)
+
+--- Fort Erie
+  municipality: Fort Erie
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of Niagara
+  former_municipalities: Town of Fort Erie|Village of Crystal Beach|Crystal Beach|Township of Bertie|Bertie
+  everyday_names: Fort Erie (Old Town)|Crystal Beach|Ridgeway|Stevensville|Douglastown|Snyder|Bridgeburg|Black Creek|Point Abino|Crescent Park|Gilmore|Bowen|Kraft
+  cmsm: Niagara Region (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Hamilton Niagara Region (DSOHNR)
+  oh_athome_region: Hamilton Niagara Haldimand Brant (HNHB)
+  ctc_name: Niagara Children's Centre
+  school_boards: DSBN|Niagara Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-08-21
+  confidence: high
+
+--- Grimsby
+  municipality: Grimsby
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of Niagara
+  former_municipalities: Township of North Grimsby|North Grimsby
+  everyday_names: Grimsby Beach|Grassie|Kemp and Mountain Road
+  cmsm: Niagara Region (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Hamilton Niagara Region (DSOHNR)
+  oh_athome_region: Hamilton Niagara Haldimand Brant (HNHB)
+  ctc_name: Niagara Children's Centre
+  school_boards: DSBN|Niagara Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-08-21
+  confidence: high
+
+--- Lincoln
+  municipality: Lincoln
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of Niagara
+  former_municipalities: Town of Beamsville|Beamsville|Township of Clinton|Clinton|Township of Louth|Louth
+  everyday_names: Beamsville|Vineland|Vineland East|Vineland Station|Jordan|Jordan Station|Jordan Harbour|Campden|Prudhommes|Tintern|Rockway|Bartlett|Cave Springs
+  cmsm: Niagara Region (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Hamilton Niagara Region (DSOHNR)
+  oh_athome_region: Hamilton Niagara Haldimand Brant (HNHB)
+  ctc_name: Niagara Children's Centre
+  school_boards: DSBN|Niagara Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-08-21
+  confidence: high
+
+--- Niagara Falls
+  municipality: Niagara Falls
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of Niagara
+  former_municipalities: Village of Chippawa|Chippawa|Township of Willoughby|Willoughby|part of Township of Crowland|Township of Stamford|Stamford|Village of Elgin|Elgin|Village of Clifton|Clifton
+  everyday_names: Chippawa|Stamford|Drummondville|Clifton Hill|Fallsview|Lundy's Lane|Willoughby|Montrose|Elgin|Crowland
+  cmsm: Niagara Region (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Hamilton Niagara Region (DSOHNR)
+  oh_athome_region: Hamilton Niagara Haldimand Brant (HNHB)
+  ctc_name: Niagara Children's Centre
+  school_boards: DSBN|Niagara Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-08-21
+  confidence: high
+
+--- Niagara-on-the-Lake
+  municipality: Niagara-on-the-Lake
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of Niagara
+  former_municipalities: Town of Niagara|Niagara|Township of Niagara|easterly portion of the Township of Grantham
+  everyday_names: Old Town (Niagara)|Virgil|St. Davids|Queenston|Glendale|Homer|McNab
+  cmsm: Niagara Region (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Hamilton Niagara Region (DSOHNR)
+  oh_athome_region: Hamilton Niagara Haldimand Brant (HNHB)
+  ctc_name: Niagara Children's Centre
+  school_boards: DSBN|Niagara Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-08-21
+  confidence: high
+
+--- Pelham
+  municipality: Pelham
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of Niagara
+  former_municipalities: Township of Pelham|Village of Fonthill|Fonthill|a small part of the Township of Thorold
+  everyday_names: Fonthill|Fenwick|Ridgeville|North Pelham|Effingham|Pelham Centre|Pelham Corners|Pelham Union|South Pelham|St. Johns|Riceville|Chantler
+  cmsm: Niagara Region (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Hamilton Niagara Region (DSOHNR)
+  oh_athome_region: Hamilton Niagara Haldimand Brant (HNHB)
+  ctc_name: Niagara Children's Centre
+  school_boards: DSBN|Niagara Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-08-21
+  confidence: high
+
+--- Port Colborne
+  municipality: Port Colborne
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of Niagara
+  former_municipalities: Town of Port Colborne|Township of Humberstone|Humberstone
+  everyday_names: Humberstone|Bethel|Gasline|Sherkston|Sherkston Shores
+  cmsm: Niagara Region (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Hamilton Niagara Region (DSOHNR)
+  oh_athome_region: Hamilton Niagara Haldimand Brant (HNHB)
+  ctc_name: Niagara Children's Centre
+  school_boards: DSBN|Niagara Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-08-21
+  confidence: high
+
+--- St. Catharines
+  municipality: St. Catharines
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of Niagara
+  former_municipalities: Town of Merritton|Merritton|Village of Port Dalhousie|Port Dalhousie|Grantham Township|Louth Township
+  everyday_names: Merritton|Port Dalhousie|Grantham|Louth|Power Glen|Martindale|Lakeport|Vansickle|Glendale|St. Andrew's|St. George's|St. Patrick's
+  cmsm: Niagara Region (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Hamilton Niagara Region (DSOHNR)
+  oh_athome_region: Hamilton Niagara Haldimand Brant (HNHB)
+  ctc_name: Niagara Children's Centre
+  school_boards: DSBN|Niagara Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-08-21
+  confidence: high
+
+--- Thorold
+  municipality: Thorold
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of Niagara
+  former_municipalities: Town of Thorold|Township of Thorold
+  everyday_names: Thorold Proper|Thorold South|Port Robinson|Port Robinson East|Port Robinson West|Allanburg|Beaverdams|DeCew Falls
+  cmsm: Niagara Region (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Hamilton Niagara Region (DSOHNR)
+  oh_athome_region: Hamilton Niagara Haldimand Brant (HNHB)
+  ctc_name: Niagara Children's Centre
+  school_boards: DSBN|Niagara Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-08-21
+  confidence: high
+
+--- Wainfleet
+  municipality: Wainfleet
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of Niagara
+  everyday_names: Marshville|Winger|Burnaby|Long Beach|Morgan's Point|Sugar Loaf
+  cmsm: Niagara Region (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Hamilton Niagara Region (DSOHNR)
+  oh_athome_region: Hamilton Niagara Haldimand Brant (HNHB)
+  ctc_name: Niagara Children's Centre
+  school_boards: DSBN|Niagara Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-08-21
+  confidence: high
+
+--- Welland
+  municipality: Welland
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of Niagara
+  former_municipalities: Township of Crowland|Crowland|portions of the Township of Humberstone|portions of the Township of Thorold
+  everyday_names: Dain City|Cooks Mills|Crowland
+  cmsm: Niagara Region (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Hamilton Niagara Region (DSOHNR)
+  oh_athome_region: Hamilton Niagara Haldimand Brant (HNHB)
+  ctc_name: Niagara Children's Centre
+  school_boards: DSBN|Niagara Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-08-21
+  confidence: high
+
+--- West Lincoln
+  municipality: West Lincoln
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of Niagara
+  former_municipalities: Township of South Grimsby|South Grimsby|Township of Caistor|Caistor|Township of Gainsborough|Gainsborough
+  everyday_names: Smithville|Grassie|St. Ann's|Wellandport|Caistorville|Abingdon|Boyle|Boyle East|Silverdale|Kimbo|Attercliffe|Caistor Centre|Bismark|Fulton|Grimsby Centre|Canborough|Winslow|Warner
+  cmsm: Niagara Region (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Hamilton Niagara Region (DSOHNR)
+  oh_athome_region: Hamilton Niagara Haldimand Brant (HNHB)
+  ctc_name: Niagara Children's Centre
+  school_boards: DSBN|Niagara Catholic DSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-08-21
+  confidence: high
+
+
+==============================================================================
+LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF NIAGARA
+==============================================================================
+
+# programs (0 rows)
+
+
+==============================================================================
+LOCAL PROGRAM × REQUIREMENT × EVIDENCE JOINS (PRIMARY + MANDATORY ONLY)
+==============================================================================
+
+# joins (0 rows)
+
+
+==============================================================================
+LOCAL MULTI-PROGRAM INTERACTION RULES
+==============================================================================
+
+# interactions (0 rows)
+
+
+==============================================================================
+LOCAL RESOURCES
+==============================================================================
+
+# local_resources (0 rows)

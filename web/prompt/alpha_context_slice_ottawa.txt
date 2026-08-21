@@ -1,0 +1,61 @@
+# ALPHA RUNTIME CONTEXT — LOCAL SLICE: Ottawa
+# Municipalities: Ottawa (single-tier)
+# Appended after alpha_context_core.txt for a family in this service area.
+# The federal/provincial layer, all reasoning tables and the province-wide rules
+# are in the core block — this file is the municipal layer only, and it is complete
+# for this area.
+
+
+==============================================================================
+LOCAL ROUTING — OTTAWA
+==============================================================================
+
+OTTAWA is a SINGLE-TIER municipality: it delivers both the upper-tier services (Ontario Works, child care, social housing) and the lower-tier ones (transit, recreation), so there is no region to bridge to — name Ottawa directly.
+
+
+==============================================================================
+GEOGRAPHY CROSSWALK — OTTAWA
+==============================================================================
+
+# geography_crosswalk (1 rows)
+
+--- Ottawa
+  municipality: Ottawa
+  municipality_type: single_tier
+  former_municipalities: Nepean|Kanata|Gloucester|Cumberland|Vanier|Rockcliffe Park|Goulbourn|Osgoode|Rideau|West Carleton
+  everyday_names: Kanata|Nepean|Orléans|Barrhaven|Stittsville|Gloucester|Cumberland|Vanier|Rockcliffe Park|Goulbourn|Rideau|West Carleton|Osgoode|Manotick|Greely|Metcalfe|Richmond|Carp|Dunrobin|Constance Bay|North Gower|Munster|Navan|Sarsfield|Vars|Vernon|Kars|Kenmore|Kinburn|Galetta|Fitzroy Harbour|Ashton|Burritt's Rapids|Carlsbad Springs|Marionville|Notre-Dame-des-Champs|Fallowfield|Riverside South|Findlay Creek|Blackburn Hamlet|Beacon Hill|Cyrville|Alta Vista|Elmvale Acres|Greenboro|Carlingwood|Bells Corners|Hazeldean|Beaverbrook|Kitchissippi|Hintonburg|Westboro|Somerset|The Glebe|Old Ottawa East|Old Ottawa South|Sandy Hill|Carleton Heights|Heron Park|Riverside Park|Knoxdale|Merivale|Innes|March|Jock|Centrepointe|St-Laurent|Sunnyside|Marlborough|Ottawa-Carleton
+  cmsm: City of Ottawa (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Eastern Region (DSOER)
+  oh_athome_region: Champlain
+  ctc_name: Children's Hospital of Eastern Ontario (CHEO)
+  school_boards: OCDSB|OCSB|CEPEO|CECCE
+  last_verified_date: 2026-08-21
+  confidence: high
+
+
+==============================================================================
+LOCAL PROGRAMS — OTTAWA
+==============================================================================
+
+# programs (0 rows)
+
+
+==============================================================================
+LOCAL PROGRAM × REQUIREMENT × EVIDENCE JOINS (PRIMARY + MANDATORY ONLY)
+==============================================================================
+
+# joins (0 rows)
+
+
+==============================================================================
+LOCAL MULTI-PROGRAM INTERACTION RULES
+==============================================================================
+
+# interactions (0 rows)
+
+
+==============================================================================
+LOCAL RESOURCES
+==============================================================================
+
+# local_resources (0 rows)

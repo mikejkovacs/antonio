@@ -1,0 +1,145 @@
+# ALPHA RUNTIME CONTEXT — LOCAL SLICE: Regional Municipality of Waterloo
+# Municipalities: Cambridge, Kitchener, North Dumfries, Waterloo, Wellesley, Wilmot, Woolwich
+# Appended after alpha_context_core.txt for a family in this service area.
+# The federal/provincial layer, all reasoning tables and the province-wide rules
+# are in the core block — this file is the municipal layer only, and it is complete
+# for this area.
+
+
+==============================================================================
+LOCAL ROUTING — REGIONAL MUNICIPALITY OF WATERLOO
+==============================================================================
+
+REGIONAL MUNICIPALITY OF WATERLOO is a TWO-TIER service area. Cambridge, Kitchener, North Dumfries, Waterloo, Wellesley, Wilmot, and Woolwich are its lower-tier municipalities; the Regional Municipality of Waterloo is the Service System Manager (Ontario Works, child care, social housing). BRIDGE the locale when you answer — say "the Regional Municipality of Waterloo, which Cambridge is part of" rather than a bare "Waterloo".
+
+
+==============================================================================
+GEOGRAPHY CROSSWALK — REGIONAL MUNICIPALITY OF WATERLOO
+==============================================================================
+
+# geography_crosswalk (7 rows)
+
+--- Cambridge
+  municipality: Cambridge
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of Waterloo
+  former_municipalities: City of Galt|Galt|Town of Preston|Preston|Town of Hespeler|Hespeler|parts of Waterloo Township|parts of North Dumfries Township
+  everyday_names: Galt|Preston|Hespeler|Blair|Dickson Hill|Main Street|Preston Heights|Hespeler Village|Silverheights|Alison|Christopher Champlain|Langs Farm|Greenway-Chaplin|Blair Road
+  cmsm: Regional Municipality of Waterloo (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Central West Region (DSOCWR)
+  oh_athome_region: Waterloo Wellington
+  ctc_name: KidsAbility Centre for Child Development
+  school_boards: WRDSB|WCDSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-08-21
+  confidence: high
+
+--- Kitchener
+  municipality: Kitchener
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of Waterloo
+  former_municipalities: Bridgeport|part of Waterloo Township
+  everyday_names: Bridgeport|Doon|Lower Doon|Pioneer Park|Centreville|Chicopee|Stanley Park|Forest Heights|Kingsdale|Rockway|Victoria Park|Victoria Hills|Westmount|Williamsburg|Huron|Alpine|Cedar Hill|Central Frederick|Cherry Park|Country Hills|Eastwood|Highland-Stirling|Mill-Courtland|Auditorium|Laurentian|Olde Berlin Towne|Berlin
+  cmsm: Regional Municipality of Waterloo (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Central West Region (DSOCWR)
+  oh_athome_region: Waterloo Wellington
+  ctc_name: KidsAbility Centre for Child Development
+  school_boards: WRDSB|WCDSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-08-21
+  confidence: high
+
+--- North Dumfries
+  municipality: North Dumfries
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of Waterloo
+  former_municipalities: Village of Ayr|Ayr|a portion of Beverly Township
+  everyday_names: Ayr|Branchton|Roseville|Black Horse Corners|Reidsville|Clyde
+  cmsm: Regional Municipality of Waterloo (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Central West Region (DSOCWR)
+  oh_athome_region: Waterloo Wellington
+  ctc_name: KidsAbility Centre for Child Development
+  school_boards: WRDSB|WCDSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-08-21
+  confidence: high
+
+--- Waterloo
+  municipality: Waterloo
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of Waterloo
+  former_municipalities: part of Waterloo Township
+  everyday_names: Uptown|Uptown North|Uptown West|Beechwood|Lakeshore North|Lakeshore South|Sunnydale|Westvale|Laurelwood|Clair Hills|Vista Hills|Eastbridge|Colonial Acres|Lincoln Village|Lincoln Heights|Northdale|Mary Allen|MacGregor-Albert|Glasgow Heights|Carriage Crossing|Conservation Meadows|Waterloo Park
+  cmsm: Regional Municipality of Waterloo (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Central West Region (DSOCWR)
+  oh_athome_region: Waterloo Wellington
+  ctc_name: KidsAbility Centre for Child Development
+  school_boards: WRDSB|WCDSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-08-21
+  confidence: high
+
+--- Wellesley
+  municipality: Wellesley
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of Waterloo
+  everyday_names: Bamberg|Dorking|Kingwood|Paradise Lake|Crosshill|Hawkesville|Heidelberg|Linwood|St. Clements|Wallenstein|Macton
+  cmsm: Regional Municipality of Waterloo (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Central West Region (DSOCWR)
+  oh_athome_region: Waterloo Wellington|South West
+  ctc_name: KidsAbility Centre for Child Development
+  school_boards: WRDSB|WCDSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-08-21
+  confidence: high
+
+--- Wilmot
+  municipality: Wilmot
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of Waterloo
+  former_municipalities: New Hamburg
+  everyday_names: New Hamburg|Baden|St. Agatha|Petersburg|Mannheim|New Dundee|Philipsburg|Shingletown|Wilmot Centre|Haysville|Luxemburg|Lisbon|Sunfish Lake|Foxboro Green|Holland Mills|Josephsburg|New Prussia|Pinehill|Punkeydoodle's Corners|Rosebank|Victoriaburg|Waldau
+  cmsm: Regional Municipality of Waterloo (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Central West Region (DSOCWR)
+  oh_athome_region: Waterloo Wellington|South West
+  ctc_name: KidsAbility Centre for Child Development
+  school_boards: WRDSB|WCDSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-08-21
+  confidence: high
+
+--- Woolwich
+  municipality: Woolwich
+  municipality_type: lower_tier
+  upper_tier: Regional Municipality of Waterloo
+  former_municipalities: Elmira
+  everyday_names: Elmira|St. Jacobs|Breslau|Conestogo|Bloomingdale|Winterbourne|Heidelberg|West Montrose|Floradale|Maryhill|Mundil|Weber|Shantz Station|Martin Grove|Crowsfoot Corner|Stockyards
+  cmsm: Regional Municipality of Waterloo (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: Central West Region (DSOCWR)
+  oh_athome_region: Waterloo Wellington
+  ctc_name: KidsAbility Centre for Child Development
+  school_boards: WRDSB|WCDSB|CS Viamonde|CSC MonAvenir
+  last_verified_date: 2026-08-21
+  confidence: high
+
+
+==============================================================================
+LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF WATERLOO
+==============================================================================
+
+# programs (0 rows)
+
+
+==============================================================================
+LOCAL PROGRAM × REQUIREMENT × EVIDENCE JOINS (PRIMARY + MANDATORY ONLY)
+==============================================================================
+
+# joins (0 rows)
+
+
+==============================================================================
+LOCAL MULTI-PROGRAM INTERACTION RULES
+==============================================================================
+
+# interactions (0 rows)
+
+
+==============================================================================
+LOCAL RESOURCES
+==============================================================================
+
+# local_resources (0 rows)
