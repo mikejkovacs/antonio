@@ -1384,3 +1384,66 @@ Pass 3's best finds are both by-laws, and neither is a programme anyone applies 
 Zero hits for either in `data/`. **A right a family can invoke is worth as much as a service they
 can apply for, and the by-law layer is where those live** — which is the third distinct thing the
 by-law modality has now produced, after the policy-vs-page contradictions and the fee schedules.
+
+## 82. ⚠⚠ A SINGLE-SOURCE ABSENCE, CORRECTLY DERIVED AND WRONG — the worked example, left visible
+
+**The best self-correction of the wave, and the agent left it in place rather than tidying it.**
+It recorded a verified absence — *Lacrossing Barriers runs nothing in Durham* — sourced properly
+from **the organisation's own Ontario page**, which is the strongest single source the bar names.
+Then it **refuted itself** from a different body's site: Abilities Centre publishes *"Lacrossing
+Barriers at Abilities Centre"* with a December 2025 registration date.
+
+**True at its grain, wrong about the world.** The org's own page was incomplete about the org.
+
+**This is the absence bar's own "own-site leg" rule failing in the one way the rule cannot
+protect against**, and it sharpens the rule rather than replacing it: **an own-site leg is
+necessary and not sufficient. A programme can run in a place its operator does not list.** The
+second leg is the HOST — sweep the venues, hubs and partner organisations that would be running
+it locally, not only the programme's owner.
+
+## 83. THE SWEEP CARRIED THE ORGANISATION AND NOT ITS PROGRAMMES
+
+**Measured in Durham on Abilities Centre**, and it is a whole-layer miss rather than a row miss.
+The body was already surfaced; what was not was **anything it runs** — a Membership Assistance
+Program accepting an **ODSP statement** as proof, Wheelchair Basketball, six Therapeutic
+Recreation streams, ASAD, and **"TR in Summer"**: four two-week blocks, weekdays 09:00–15:00,
+ages 14+, **free for students of both school boards**, published only inside a fee table.
+
+**A free full-day summer programme for disabled youth is exactly the kind of row this project
+exists to surface**, and the sweep had the organisation the whole time.
+
+**The rule: "we carry this body" is not "we carry what it does."** When a candidate is an
+organisation, the sweep is not finished until its **programme list** has been enumerated — and
+`already_carried = yes` is the moment to check that, not the moment to stop.
+
+## 84. FIVE MORE INSTRUMENT FACTS, all cheap and all measured
+
+- **Two new blocked-200 variants**: a **WordPress password gate returning 200 with a 400 KB body**
+  (unobtainable by fetch, needs a browser), and a **parked Squarespace domain**. The list is now
+  fifteen.
+- **When `/sitemap.xml` 404s, try `/sitemap`.** One character, and it worked.
+- **A 406-on-every-path Joomla site can still be fully readable** — a 231-club enumeration came
+  out of a single response.
+- **`wp-json`'s `modified` field refutes a stale copyright line for free** — currency evidence
+  without a second fetch.
+- ⚠ **A SAME-PROVINCE NAMESAKE TRAP**: ParaSport Ontario's "Brock Niagara Penguins" is **Brock
+  UNIVERSITY**, not Brock Township. The standing rule is *append "Ontario" to every search*, aimed
+  at UK and US namesakes; this one is inside Ontario and that rule does not catch it. **A place
+  name that is also an institution name needs the disambiguation done by hand.**
+- **Lakeridge Health has relaunched onto `lh.ca`** — every `lakeridgehealth.on.ca` deep link
+  gathered in this wave needs repointing, and the standing relaunch rule applies: **after a
+  relaunch a 404 means "URL moved" until proven otherwise, never "programme ended."**
+
+## 85. A CATCHMENT PHRASE THAT MEANS LESS THAN IT SAYS — "Durham (Pickering to Newtonville)"
+
+`loc_kerrys_place` carries 31 municipalities and **none in Durham**, while its own page reads
+*"East Region Covers Durham (Pickering to Newtonville)"*.
+
+⚠ **The obvious fix is wrong.** "Durham Region" as a flat value would over-claim: the parenthetical
+is **the lakeshore corridor**, and it **excludes Brock, Scugog and Uxbridge** — the three rural
+townships that already have no municipal recreation subsidy and no snow assistance.
+
+This is runbook v1.14's *"a catchment fix can over-claim exactly as the original under-claimed"*,
+caught before it shipped. **When an org states its catchment with a qualifier in brackets, the
+qualifier IS the catchment** — and the agent that found it flagged the trap rather than proposing
+the tidy value.
