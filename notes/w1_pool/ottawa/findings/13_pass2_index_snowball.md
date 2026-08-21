@@ -684,3 +684,40 @@ The 114 non-Ottawa in-region records are **not a verified absence of anything** 
 claim about them. They are the other four counties' local bodies, out of scope for *this* area,
 and they will be the bulk of the work if Champlain is ever onboarded beyond the city. The
 enumeration exists in `/tmp/p13/` and is reproducible from the node ids in the hunt record.
+
+---
+
+# TALLY
+
+**NEW candidates surfaced by this modality: 33 bodies** (plus 3 depth additions and ~30
+checked-and-excluded records recorded by name so they are not re-litigated).
+
+| grouping | bodies |
+|---|---:|
+| Day programmes / community participation / supported living | 9 — BEING Studio · Ottawa Foyers Partage · OFP ComputerWise · Ottawa-Carleton Lifeskills · Sonshine Families · Main Street Community Services · Fostering Forever Friendships · Patro d'Ottawa (DD stream) · Journey House |
+| Sport, recreation and arts | 8 — Propeller Dance · SkiAbility Ottawa · Special Hockey Heroes · GleeCeptional · Happy Trails · The School of Dance "Connecting with Dance" · "Catch A Smile!" FISF · Social Network for Youth of Ottawa-Carleton |
+| Equipment, money and statutory rights | 3 — STRIDE G.A.P. · The War Amps CHAMP/JUMPStart *(national grain)* · Residential Placement Advisory Committee |
+| Health / rehab / mental health | 5 — Brain Injury Association of the Ottawa Valley · The Robin Easey Centre (TOH) · The Phoenix Network · Mental Illness Caregivers Association · CMHA Ottawa Dual Diagnosis *(depth)* |
+| Indigenous | 1 body, 3 records — Métis Nation of Ontario Ottawa (CSS · caregiver support · Aboriginal Healing and Wellness) |
+| Sensory / condition-specific | 2 — VOICE for Deaf and Hard of Hearing Children Ottawa Chapter · Canadian Council of the Blind Ottawa National Office |
+| Routing / umbrella | 2 — Coalition of Community Health and Resource Centres of Ottawa · Carefor *(strong LEAD, hook unestablished)* |
+| Education | 2 depth — CECCE Enfance en difficulté · CEPEO besoins particuliers |
+| From the LEAD pile, cleared by me | 1 — **O130 Kiwanis Club of Ottawa AKtion Clubs** |
+
+**Confidence:** high 14 · medium-high 8 · medium 8 · medium-low / LEAD 3.
+
+**Corroboration on single-witness SHIP proposals:** 34 total; **17 taken by me**, 17 by
+sub-agent A. Of my 17 — **4 CORROBORATED** (O320 TROtt, with a catchment correction · O324 Roger
+Neilson · O325 Hospice Care Ottawa, and its 18+/no-65-floor question settled · O370 CGDB, from
+the org's own front page while the index is silent on the programme); **2 COULD-NOT-CORROBORATE
+by index, at a named grain** (O321 SWAM, O102 Miracle League — absent from all 381 disability-node
+records, by scripted name match, not keyword search); **11 NOT ATTEMPTED BY ME and named as such**
+(the six OC Transpo/Passport-routing rows, the two `ottawa.ca` EHSS doors, and the four
+institution-surface rows) — recorded as not-attempted rather than as uncorroborable, because the
+distinction is the whole point of the exercise. **Plus one bonus corroboration outside my
+seventeen: O172 CHEO Access Team**, independently confirmed by healthline record 211244 with the
+Access Team number, the fax-or-mail referral-form route and a wider `Area Served` than we carry.
+
+**Ran out of search: NO — I made ZERO WebSearch calls.** The whole sweep ran on direct URL
+probing, which is the order the brief prescribes and which is what made a fresh 200-call budget
+unnecessary for the index half of the job.
