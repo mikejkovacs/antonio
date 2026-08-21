@@ -982,3 +982,52 @@ by the MCCSS West Region office, 217 York St Suite 203, London** — and that is
   over) with a developmental disability need to contact Developmental Services Ontario to apply for
   Passport funding.**" → **Children → SSAH. Adults → Passport via DSO SWR (CSCN administers).**
   That is the single most-asked question in this whole area and it is now sourced on both sides.
+
+---
+
+## L. ⚠ THE ANSWER TABLE — what a family in the EIGHT actually deals with, per programme
+
+The point of this modality for this area. Every cell is sourced above. **"City of London" here means
+the corporation; "London" alone means the place.**
+
+| provincial / federal programme | the body a family in the EIGHT deals with | where | is it the same as for a City of London family? |
+|---|---|---|---|
+| **Passport** (funding) | **CSCN** — the Passport agency for London-Middlesex + 9 counties | 171 Queens Ave Ste 750, **London** · 519-438-4783 · 1-877-480-2726 | **Same** |
+| **Passport** (applying) | **DSO South West Region**, operated by CSCN | same address · **519-963-1891** · 1-855-437-6797 | **Same** |
+| **Passport** (managing the money) | optional: **VON Middlesex-Elgin**, ⚠ **8% administrative fee** | 1151 Florence St Ste 100, London · intake **519-657-4570 ext 22336 / 22353** | **Same** |
+| **SSAH** (children ≤18) | **MCCSS West Region** administers; **VON Middlesex-Elgin** takes the application | 217 York St Ste 203, London · `acsdssah.london@ontario.ca` · 519-438-5111 / VON 519-657-4570 | **Same** |
+| **ACSD** | **MCCSS West Region** — same office, same mailbox | 217 York St Ste 203, London | **Same** |
+| **ODSP** | **London Regional Office** — the only one for all nine | 217 York St Box 5217 Ste 203, London N6A 5R1 · (519) 438-5111 · 1-800-265-4197 | **Same** |
+| **Ontario Works** | ⚠ **County of Middlesex**, NOT the City (Phase A; corroborated by the province's register) | 399 Ridout St N, **London** N6A 2P1 · 519-434-7321 ext 2 · humanservices@middlesex.ca | ⚠ **DIFFERENT** — a London family goes to the City, 355 Wellington St Ste 248 |
+| **Employment Ontario** (incl. absorbed OW-EA and ODSP-ES) | ⚠ **THE CITY OF LONDON**, as SSM — **London Regional Employment Services** | 355 Wellington St, London · 519-661-2525 · LRES@LRESNetwork.ca | **Same** — and this is the one big programme where the City genuinely is the body for the eight |
+| **EO delivery, disability stream** | **LEADS Employment Services – Strathroy Office** (Middlesex County), **Employment Solutions**, **Community Employment Choices** | ⚠ **67 Front St W, Strathroy** · CEC in **Strathroy · Parkhill · Lucan · Glencoe · Dorchester** | ⚠ **DIFFERENT and BETTER** — the county has in-town storefronts the city list doesn't show |
+| **Children's treatment centre** | **TVCC** | ⚠ **114 Albert St, Strathroy, 519-245-0999** for the Strathroy site; 779 Base Line Rd E, London for intake | ⚠ **A closer site exists for the county** |
+| **SmartStart Hub / coordinated access, 0–19** | **TVCC** | 519-685-8716 · 1-866-590-8822 ext 58716 | **Same** |
+| **School therapy (OT/PT/SLP)** | **TVCC** — ⚠ **referral must come from the SCHOOL, not the parent** | in the child's own school | **Same** |
+| **Preschool speech (tykeTALK), Infant Hearing, Blind-Low Vision** | **TVCC** — ⚠ **three different catchments** | London | **Same** |
+| **Infant and Child Development** | ⚠ **NOT called ICDP here — it is CPRI's "Home Visiting Program for Infants"** | CPRI, 600 Sanatorium Rd, London | **Same** |
+| **Ontario Autism Program** | **AccessOAP** provincially; locally **TVCC** (Entry to School, C-MEY, FFS) — ⚠ **a different catchment per stream** | London | **Same** |
+| **Children's mental health** | **Vanier Children's Mental Wellness** (MCCSS Lead Agency, London-Middlesex) | ⚠ **walk-in clinics in Strathroy, Parkhill, Glencoe, Dorchester and Lucan** | ⚠ **rural delivery sites exist** |
+| **Children's crisis + live-in treatment access** | **Tandem, 519-433-0334, 24/7** | London | **Same** |
+| **Adult mental-health crisis** | **REACH OUT, 519-433-2023 / 1-866-933-2023** | phone | **Same** |
+| **Developmental-services urgent response** | **CSCN, 1-877-480-2726** — explicitly for "your unpaid caregiver is no longer able to care for you" | phone | **Same** |
+| **Dual diagnosis, adults** | **St. Joseph's Parkwood Dual Diagnosis Program**, 12 beds, 18–64, OHIP · Coordinated Access **519-631-6568 ext 48000** | London | **Same** |
+| **Dual diagnosis, children** | **CPRI Dual Diagnosis Behaviour & Anxiety Clinic**, ages 2–18 | 600 Sanatorium Rd, London | **Same** |
+| **Community Networks of Specialized Care** | **Regional Support Associates** (CNSC South West) — DDJCM is the one self-referral door | London | **Same** |
+| **ADP — authorizer, child seating** | **TVCC Seating and Mobility (SAMS)** — catchment names Middlesex explicitly | London · 519-685-8700 ext 53395 | **Same** |
+| **ADP — authorizer, adult seating** | **Parkwood Institute Adult Wheelchair and Seating Program** — ⚠ **medical referral required**, "takes several months" | 550 Wellington Rd Rm B2-125, London · 519-646-6100 ext 42199 | **Same** |
+| **ADP — authorizer, communication aids** | **TVCC** and **Star Computer Services** (clinics + individual authorizers); **UWO** (individual authorizer only) | London | **Same** |
+| **ADP — vendor** | ⚠ **London for 11 of 13 device classes.** Only hearing aids (7) and one mobility vendor exist in the county | Strathroy ×4 · Glencoe · Komoka · Dorchester · Muncey | ⚠ **DIFFERENT — a 45–55 km drive** |
+| **Community support services (all streams, incl. respite + rides)** | **London Middlesex CSS Network central intake, 519-673-6617** — **no referral required**, "adults 55+ **and/or adults under 55 with a disability**" | c/o Cheshire Independent Living, London | **Same** |
+| **Medical transportation** | **VON Strathroy 519-245-3170** · **VON Dorchester 519-268-7028** · **Four Counties 519-358-8129** for the Newbury/Glencoe corner | Strathroy · Dorchester · Rodney | ⚠ **DIFFERENT — a London family uses LTC Specialized Transit** |
+| **Legal — ODSP denials and SBT appeals** | **Neighbourhood Legal Services (London & Middlesex)** — ⚠ **NO satellite clinics in the county towns** | London only | **Same office, much longer trip** |
+| **Social housing** | **City of London Housing Access Centre** (Phase A) | London · County Community Navigator 519-930-1012 | **Same** |
+| **Child-care fee subsidy** | ⚠ **County of Middlesex** Children's Services (Phase A) | 519-434-7321 ext 2289 | ⚠ **DIFFERENT** |
+
+### The one-sentence version
+**For almost every provincial disability programme, a family in the eight deals with exactly the
+same London body a City of London family does — the exceptions are Ontario Works and the child-care
+fee subsidy (County of Middlesex), and, in the other direction, the handful of services that
+actually have a county presence: TVCC's Strathroy site, LEADS' Strathroy office, Community
+Employment Choices' five towns, Vanier's five rural walk-in clinics, VON's Strathroy and Dorchester
+offices, and Four Counties in the Newbury corner. Everything else is a drive to London.**
