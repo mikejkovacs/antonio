@@ -1188,3 +1188,56 @@ With three more from the same pair of sweeps, all first-party self-contradiction
 **The rule: where one publisher contradicts itself, the row carries the SAFEST reading and says
 the source disagrees** — the earliest deadline, the longest waitlist, the correct instrument —
 and the disagreement goes in the notes so the next refresh does not "fix" it back.
+
+## 71. ⚠⚠ READ ELIGIBILITY FOR EXCLUSIONS, NOT ONLY FOR INCLUSION
+
+**The sharpest instance of the title-vs-eligibility rule measured on this project**, because it
+inverts the usual direction. A Durham supportive-housing programme reads as an excellent match —
+until its own eligibility says it **"cannot accommodate individuals who have a significant
+cognitive/intellectual impairment as a primary diagnosis or who are in need of ongoing medical
+services."**
+
+**Developmental disability is the excluded condition.** The population this project exists for is
+the population that programme turns away. Its sibling programme is forensic-only.
+
+Every earlier instance of this rule was about a candidate being *narrower than its title*
+("Developmental Disabilities Employment Skills" requiring work without a support worker;
+"Independent Living" requiring a permanent PHYSICAL disability). This one is about a candidate
+that is **in-scope on every positive test and disqualified by a negative one.**
+
+**The rule: a candidate whose eligibility prose you read only far enough to confirm relevance is
+a candidate you have not read.** Read to the end, and read for the word "cannot". Now in the
+shared finder brief under six-test #4.
+
+## 72. ⭐ eSCRIBE's `GetSearchData.asmx` — council business for ANY Ontario municipality, free
+
+At **`pub-<name>.escribemeetings.com`**, the `GetSearchData.asmx` endpoint plus `PastMeetings`
+**enumerates committee meetings and agenda items directly** — one Durham sweep pulled **30
+meetings and 180 agenda items** at **zero WebSearch cost**.
+
+**This is the standing answer to a JS-shell site search**, and this wave has measured three of
+those. It also feeds the modality that most needs it: *local news + council/staff reports* is the
+only one that sees what is new, ending or just changed, and it is the modality where a thin
+result reads as "nothing changed" rather than as a failed sweep.
+
+Promoted into the shared finder brief so every remaining sweep inherits it rather than
+rediscovering it.
+
+## 73. THE NAME IS DEAD AND THE SERVICE IS ALIVE — trace the successor before writing the absence
+
+**Durham's domiciliary hostels.** The Region's own archived page: *"long-term, supervised shelter
+for adults with psychiatric or related disabilities… 13 domiciliary hostel beds at two
+locations."* The **name** is dead — zero hits for `domiciliary`/`hostel` across four years of
+council business and no such page in a 2,407-URL sitemap. The **service** is alive under
+Lakeridge Health, joined to the old programme by **the same phone number, the same "live
+co-operatively with others" wording, and the same population** — and now charging *"rents aligned
+with social housing rates"* rather than a per-diem.
+
+**So the honest disposition is neither "it exists" nor "it is gone".** The programme class we were
+looking for (a municipal per-diem subsidy) genuinely does not exist in Durham; the service a
+family needs does. **Do not write a per-diem row, and do not write an absence** — write the
+successor, and say the Region's funding role is unresolved.
+
+This is item 42's *"before recording a dissolution, look for a live successor"* applied to a
+programme rather than an organisation, and the joining evidence is worth naming: **a shared phone
+number is stronger provenance than a shared name.**

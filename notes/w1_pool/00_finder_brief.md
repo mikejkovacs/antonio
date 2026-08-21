@@ -43,7 +43,11 @@ OUT of scope (do not spend time; note in one line if you tripped over it):
 2. **Every URL live, parent AND child** — say which you loaded and what it returned.
 3. **Documented catchment** — who it serves geographically, in the source's own words.
 4. **In-population service match** — disability relevance stated by the source, not inferred
-   from the name. (MEASURED trap: "Developmental Disabilities Employment Skills" required
+   from the name. ⚠⚠ **AND READ FOR EXCLUSIONS, NOT ONLY FOR INCLUSION.** Measured this wave: a
+   supportive-housing programme that looks perfect for this population states *"cannot
+   accommodate individuals who have a significant cognitive/intellectual impairment as a primary
+   diagnosis"* — **developmental disability is EXCLUDED.** A candidate whose eligibility prose you
+   read only far enough to confirm relevance is a candidate you have not read. (MEASURED trap: "Developmental Disabilities Employment Skills" required
    working *without* a support worker; "Independent Living" required a permanent PHYSICAL
    disability. **Eligibility prose, not the title, is the filter** — and not the URL path
    either: three in-scope 18+ Toronto programs sit under `/seniors-services/` URLs.)
@@ -120,6 +124,24 @@ JavaScript accordion on another page. Before you write an absence:
 - **A taxonomy NULL needs the sister index's same node checked.** One index is not the network.
   Healthline listing pages render TWO alphabetical runs under one heading and **the restart IS
   the region boundary** — reading them as one list turned 6 in-area records into 27.
+- ⭐ **eSCRIBE's `GetSearchData.asmx` ENUMERATES ANY ONTARIO MUNICIPALITY'S COUNCIL BUSINESS, and
+  it costs NO WebSearch budget.** At `pub-<name>.escribemeetings.com`, that endpoint plus
+  `PastMeetings` enumerates committee meetings and agenda items directly — one sweep pulled 30
+  meetings and 180 agenda items. **This is the answer whenever a municipal site search turns out
+  to be a JS shell**, and three such shells have been measured in this wave.
+- ⭐ **THREE PROVINCIAL REGISTERS, and the wave believed none of them existed:**
+  **`dsontario.ca/funded-services`** lists MCCSS-funded agencies **BY COUNTY** — the grain you
+  actually need. **`public-accounts-detailed-schedule-of-payments`** on data.ontario.ca (NOT
+  anything named "transfer payment" — every dataset so named returns `res: 0`) gives recipient +
+  dollar amount, and doubles as **dated proof a body was operating in the funded year**, which is
+  the six-test bar's weakest leg. The **licensed children's-residence register** is enumerable but
+  every expiry date is 2016–2017 — strong for corporate name, useless for currency. ⚠ **No one of
+  them enumerates the provider set: use them together and treat any alone as a seed set.**
+- ⭐ **A JS-ONLY SEARCH BOX IS A REST ENDPOINT YOU HAVE NOT FOUND YET.** Look for `/svc/`, `/api/`,
+  `ajax-*.php`, `wp-json`, `admin-ajax.php?action=…`, `connector.aspx`, `GetSearchData.asmx`. This
+  wave has found five, each costing zero search budget and each opening a surface previously
+  recorded as blocked — including a $25.8M municipal funding table two agents were chasing as an
+  unsolvable ArcGIS problem.
 - **Ontario publishes ADP VENDOR registries as open data** — data.ontario.ca CKAN, 13 CSVs by
   device class, ~4,900 rows with a City column and a refresh date.
 - **After a site RELAUNCH, a 404 means "URL moved" until proven otherwise — never "program
