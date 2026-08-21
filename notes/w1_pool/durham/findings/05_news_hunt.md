@@ -351,3 +351,30 @@ findings as a possible duplicate-provider risk, **not** asserted as one. I did n
 The binding recall loss is not the budget — it is that **`durhamregion.com` is unreachable by
 this agent's user agent**, which removes the dominant local-news corpus for all eight
 municipalities from a modality whose entire job is dated local news. **Stated, not absorbed.**
+
+### grandviewkids.ca (WordPress REST, zero WebSearch cost)
+- `https://grandviewkids.ca/wp-json/wp/v2/posts?per_page=25&orderby=date&order=desc` — **200**,
+  25 posts, feed live **through 31 July 2026**. **This is how the GAP Clinic was found.**
+- `…/wp-json/wp/v2/posts?search=anesthesia&_fields=…,content` — **200 with REAL prose in
+  `content.rendered`** (unlike Community Care Durham's, which returned Visual Composer
+  shortcodes — **the same endpoint behaves differently per site's page builder; test, don't
+  assume**).
+- ⚠ **A DATE TRAP, met and avoided.** The 11 April 2025 announcement post
+  (`…/grandview-kids-and-lakeridge-health-announce-groundbreaking-new-service-for-children-and-youth/`)
+  has been **edited in place** and now opens "The Grandview Anesthesia Procedure (GAP) Clinic is
+  now OPEN!" — while its post date still reads **2025-04-11**. Reading the date off that post
+  would have dated the opening **thirteen months early**. The correct opening date, **6 May
+  2026**, comes from the launch post's own words ("Starting on May 6"). **A WordPress post date
+  is the date of first publication, not of the content you are reading.**
+- **Not pursued:** the 15 June 2026 "Herman Kassinger Foundation Establishes $100,000 Endowment
+  Fund at Grandview Kids" post — flagged in the findings file as a one-call follow-up, body not
+  read. Also ~20 client-story and "Dates of Significance" posts (awareness-month content, no
+  programme facts).
+
+### Final source tally for this modality (mine, excluding the sub-agent's)
+**8 first-party hosts** reached: `durham.ca` · `durhamregiontransit.com` ·
+`pub-durhamregion.escribemeetings.com` (+ 7 lower-tier eSCRIBE hosts probed) ·
+`communitycaredurham.on.ca` · `grandviewkids.ca` · `thecosmos.ca` · `informdurham.com` ·
+`web.archive.org`. **Three sitemaps enumerated** (2,409 + 193 + 1,175 URLs = **3,777 URLs**),
+**two WordPress REST APIs driven**, **one ASP.NET web-service POST reverse-engineered from its
+own 500 errors**, **two PDFs extracted with `pypdf`**, **3 WebSearches**.
