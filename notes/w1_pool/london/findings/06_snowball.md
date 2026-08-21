@@ -573,3 +573,98 @@ after `/where-we-are/` 404'd). It enumerates its whole network by town, and the 
 - This raises the candidate to **medium-high**; the only remaining gap is a local phone/address and
   a dated artifact.
 
+---
+
+## ⭐ LONDON CANNONBALLS BOCCIA CLUB — the club is ALIVE; it is the DOMAIN that died. And a NEW REGISTRY for this wave.
+
+Following the brief's rule — *"when a domain probe fails, the next step is a REGISTRY, not another
+domain probe"* — the boccia club resolves cleanly, and the answer reverses my earlier reading.
+
+- **Registry record (first-party to the registry):** `https://parasportontario.ca/clubs/london-cannonballs-boccia-club` — **LOADED-OK** (200, 91,906 b; ⚠ the club content sits under a very large nav — a text-extract of the first 2,000 characters returns **only navigation**, which is a soft version of the blocked-200 and cost me two calls). Club id 163. Verbatim from the record:
+  > "The London Cannonballs Boccia Club was **founded in 1989 by Canadian Paralympian Debbie Willows**. It is a local club that caters to athletes with disabilities. **Boccia is played indoors with leather-like balls. It is a game that anyone at any age can play, whether you can throw, kick, or use a ramp.**"
+  > **Sports:** Boccia · **Disability Specific: Any , CP** · **Options: Recreational**
+- ⚠ **THE DEFECT IS NOW DOUBLE-SOURCED, WHICH MAKES IT WORSE, NOT BETTER.** ParaSport Ontario's own "Find Us" button on that record **also points at `https://londoncannonballs.ca/`** — the domain that no longer resolves and whose last archived state was a **301 to `masteringonlineprofits.ca`**. **Two independent, respectable surfaces — the children's treatment centre and the provincial parasport body — both send a family to a hijacked domain.** ⚠ **Never ship that URL. Ship the registry record.**
+- **Ages:** *"anyone at any age"* (registry's words). **Disability hook:** explicit — *"Any, CP"* (cerebral palsy), i.e. the club is disability-gated by design, which is what test 4 needs.
+- **Unverified (from search-engine cache of the dead site and a third-party article, NOT first-party live):** practices *Wednesdays 6–8 pm at Stronach Community Centre*; email *londoncannonballs@gmail.com*; annual *Boccia Blast* tournament; an active Facebook page. ⚠ **The cached site still carried a "Boccia Blast 2024" notice, so the site was already stale before the domain lapsed.** Recorded as unverified precisely because a cache is not a source.
+- **Confidence:** **medium-high that the club exists and is disability-specific** (independent registry + a Boccia Canada article on "28 Years of Boccia in London"); **low on current schedule and contact** — no live first-party surface exists.
+- **Correction to my own earlier block in this file:** I recorded the Cannon Balls entry as "status UNSETTLED, web presence dead". **The web presence is dead; the club is not.** Both halves stand, but the emphasis was wrong and the registry settled it.
+
+### ⭐⭐ NEW INSTRUMENT FOR THE WAVE — `parasportontario.ca` is a filterable adapted-sport club and venue registry
+Not named anywhere in the finder brief's tooling section, and it is directly on-population:
+- **`/clubs`** — *"Teams and Clubs. **Sort based on sports, options, location and disabilities served.**"* Club records carry sport, **disabilities served**, recreational-vs-competitive, and a link.
+- **`/venues`** — *"Community centres, sports facilities and other **accessible venues**."*
+- **`/sports`**, **`/services/adaptive-equipment`**, **`/our-services/equipment-rentals`** (*"Adaptive equipment for rent. Daily, weekly or monthly basis."*), **`/play-to-podium-fund`** (**grants**), **`/resource-centre/funding`**, **`/our-services/try-it-sessions`**, and **`/get-involved/join`** — *"**Membership is free**"*.
+- ⚠ **This is the natural registry for the whole adapted-recreation class that TVCC's page only partially and stalely covers**, and it would independently re-derive London Blizzard, LWBA, Track 3 and the Cannonballs with current data. **Strongly recommended for the recreation modality in this and every remaining area.** I did not enumerate it — out of my lane and it deserves a proper pass, including establishing whether `/clubs` caps its result set.
+
+---
+
+# SUMMARY OF THIS MODALITY (my own leg; the two sub-agent legs have their own files)
+
+**My leg — candidates by confidence:**
+- **HIGH (5):** SARI Therapeutic Riding (⭐ physically in **Middlesex Centre**) · Brain Injury Association of London and Region · Hutton House **Passport Administration** · CSCN `/resources` as the area's canonical agency index · Family Service Thames Valley **Passport Program Services** (with the CSCN-referral-only rule)
+- **MEDIUM-HIGH (5):** TVCC **Dental Funding** clinic (county catchment naming Middlesex) · London Blizzard Sledge Hockey · DeafBlind Ontario Services (**3 supported living homes in London**) · FSTV **Family Support Worker** (children's counterpart to the APSW) · London Cannonballs Boccia Club (registry-verified)
+- **MEDIUM (2):** London Track 3 Adaptive Snow School · TVCC's **London-North** site (745 Fanshawe Park Rd W)
+- **NEGATIVE / ENDED (3, and these are the valuable ones):** **Craigwood Youth Services — CLOSED Dec 2024** (Ailsa Craig, North Middlesex) · **Making Waves / SwimAbility — NO London chapter** (verified against the successor's complete enumeration) · **londoncannonballs.ca — domain hijacked**, linked by two respectable surfaces
+- **CORRECTIONS/DEEPENINGS (4):** Alice Saddy's catchment is **per-programme** and one programme is **county-wide** (closes a prior file's "not published") · Alice Saddy's own page names a superseded body ("London/Middlesex Housing Authority") · CSCN's RPAC page cites a superseded statute · RPAC deepened from a one-liner to its statutory terms
+- **LEADS (9):** Intro to ParaSwim · Special Olympics London (JS-only) · London Wheelchair Basketball Association (500s for ~2 years) · N'Amerind Friendship Centre · Women's Rural Resource Centre of Strathroy & Area (county grain, hook unproven) · Victim Services of Middlesex County · Assisted Living Southwestern Ontario (domain not found) · Mnaasged / SOAHAC / Atlohsa · London Family Court Clinic
+
+**My three best finds:**
+1. ⚠⚠ **Craigwood closed** — a 70-year children's mental-health agency **inside one of the eight**, still funded in the most recent published Public Accounts, still serving a 200-status page. It is the sweep's clearest proof that the register the brief recommends for currency **is not currency evidence**.
+2. ⭐⭐⭐ **Five Passport bodies in one service area** (CSCN · VON at 8% · Hutton House · Alice Saddy · FSTV), each with a different role, only one published fee, and **one reachable only by CSCN referral**. Assembled from five agencies' own sites; no source names more than one.
+3. ⭐⭐ **TVCC's Community Recreation Links page** — nine adapted-recreation organisations that exist nowhere else in this sweep, including **SARI in Arva (Middlesex Centre)** — and **three of the nine links are dead, one now pointing at an unrelated commercial site.** The same page is simultaneously the best find and the clearest defect.
+
+**Who covers Adelaide-Metcalfe / Thames Centre / Middlesex Centre** — see `06_snowball_sub_dd.md` §A
+for the full evidence. In short: **the question is malformed at the municipal grain** (DSO South
+West allocates by county and matches by vacancy); **Middlesex Centre is covered outright** (Crest
+Support Services names **Ilderton**); **Adelaide-Metcalfe and Thames Centre are named by no agency
+and excluded by none** — and Thames Centre additionally has a **Community Employment Choices office
+in Dorchester**.
+---
+
+## ⭐⭐ I THEN ENUMERATED THAT REGISTRY, and it holds a parasport club **inside Middlesex County**
+
+`https://parasportontario.ca/clubs` — **LOADED-OK** (200, **326,527 bytes**). ⚠ **Cap test, per the
+brief:** the whole directory renders on **one page** — **225 unique `/clubs/<slug>` hrefs**, no
+pager, no round-number repetition, so this is an enumeration rather than a capped search. (The 225
+mixes individual clubs with sport-category hub pages such as `boccia-clubs`, `sledge-hockey-clubs`,
+`wheelchair-basketball-clubs`.)
+
+**The complete London / Middlesex set in that enumeration — SEVEN clubs:**
+
+| club | sport | what the record says |
+|---|---|---|
+| ⭐⭐ **Ilderton Curling Club** | **Wheelchair Curling** | **Ilderton is in MIDDLESEX CENTRE** — a parasport club physically in one of the eight. Record: *"Sports: **Wheelchair Curling** · **Disability Specific: Any** · **Options: Competitive and Recreational**"*, and *"Be a part of our growing community and join over 3,000 curlers from around the province. See our website for league options and member rates."* **LOADED-OK.** |
+| ⭐ **London Phantoms Goalball** | Goalball | *"Sports: Goalball · **Disability Specific: Any , Blind** · Options: Recreational."* *"London Goalball offers a fun, recreational goalball experience… **NCCP goalball coaches and an experienced referee** run the practices which consist of a mixture of drills and game time."* **LOADED-OK.** **Not named on TVCC's list; new to this sweep.** |
+| ⭐ **London Western Track & Field Club** | Athletics | in the enumeration; record not read. **New to this sweep.** |
+| London Cannonballs Boccia Club | Boccia | worked above |
+| London Blizzard Sledge Hockey | Para ice hockey | worked above |
+| London Track 3 | Adaptive snowsports | worked above |
+| London Wheelchair Basketball Association | Wheelchair basketball | worked above — ⚠ **the registry carries it, so the association is listed as current even though its own server has 500'd for ~2 years.** That is the registry doing exactly the job the brief describes: **STRONG for existence, WEAK for currency.** |
+
+⚠ **Two honest limits on this enumeration.** (1) **SARI is NOT in it** — the province's parasport
+registry does not carry the therapeutic-riding centre in Arva, although it carries five other
+therapeutic-riding bodies (PARD, Prance, Pride Stables, Sunrise, WETRA). **No single registry covers
+this class**, which is the brief's "treat any one alone as a seed set" rule showing up again.
+(2) **No Strathroy, Glencoe, Parkhill, Lucan, Dorchester or Newbury club appears** — *grain:* the
+registry's complete province-wide club enumeration; *method:* single-page enumeration of 225 slugs.
+**Ilderton is the only Middlesex County entry.** That is a "not in this registry" finding, not a
+finding that no adapted sport exists in those towns.
+
+**London Western Track & Field Club — record read (LOADED-OK).** *"We cater to **all ages and
+abilities, including para-athletes**, and across all event disciplines within the sport. Sports:
+Athletics · **Disability Specific: Any** · Options: Competitive and Recreational."* Plus: *"We are
+**London's ONLY full-service track and field club**, meaning we have a full coaching staff to cater
+to all event disciplines."* ⚠ Note the shape of the hook: this is an **inclusive mainstream club**
+rather than a disability-gated programme — a distinction worth preserving in a row, because the two
+answer different caregiver questions.
+
+**N'Amerind Friendship Centre — checked, remains a LEAD.** `https://www.namerind.on.ca/` **LOADED-OK**
+(200, 45,918 b). Self-description: *"a non-profit organization committed to the promotion of
+physical, intellectual, emotional and spiritual well-being of Indige[nous]…"* with four programme
+folders — **Children & Youth · Healing and Wellness · Health and Social · Justice**. ⚠ **No
+disability keyword appears anywhere on the home page** (`disab`, `accessib`, `special needs` all
+return nothing). So: **TVCC lists it on a page for families of children with disabilities, but
+N'Amerind's own front page states no disability stream.** That is exactly the brief's 37%
+eligibility-prose case — the hook, if it exists, will be inside a programme page, and the four
+programme pages were not read. **Handed on with the specific pages named.**
+

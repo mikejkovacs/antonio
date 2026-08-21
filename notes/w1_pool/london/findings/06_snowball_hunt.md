@@ -178,3 +178,37 @@ media — needs a browser) · `indwell.ca` and Participation House London (probe
 PHSS's "You at Home" · Kids Country Club (`kidscountryclub.ca` dead) · CLL's four YouTube resource
 videos. **It did not run out of search.**
 
+## ⭐ A NEW INSTRUMENT THIS MODALITY FOUND — recommend adding it to the shared tooling list
+
+**`parasportontario.ca` — a filterable, uncapped provincial registry of adapted-sport clubs and
+accessible venues.** It is not in the finder brief, it costs **zero WebSearch budget**, and it is
+squarely on-population.
+- `/clubs` — **200, 326,527 bytes, 225 unique club slugs on ONE page, no pager.** Each record carries
+  sport, ⭐ **"Disability Specific"** (e.g. *"Any , CP"*, *"Any , Blind"*), **"Options"**
+  (Recreational / Competitive), a description and an outbound link.
+- `/venues` — accessible community centres and facilities. `/sports` — sport-by-sport.
+- `/services/adaptive-equipment` and `/our-services/equipment-rentals` — *"Adaptive equipment for
+  rent. Daily, weekly or monthly basis."* · `/play-to-podium-fund` — **grants** ·
+  `/resource-centre/funding` · `/our-services/try-it-sessions` · `/get-involved/join` —
+  *"**Membership is free**"*.
+- ⚠ **Its record pages are a soft blocked-200**: a text extract of the first ~2,000 characters returns
+  **navigation only**; the club content sits far down the DOM. Extract by searching the raw HTML for
+  the record marker (`Disability Specific`), not by reading from the top.
+- ⚠ **It is not a complete map of the class** — SARI Therapeutic Riding (Arva) is absent while five
+  other therapeutic-riding bodies are present. Seed set, not enumeration of the field.
+
+## Tool-call count and duration (my own leg only)
+**≈ 55 tool calls** on my leg: 2 file reads, ~8 dedup/greps against the findings tree and `data/`,
+~30 fetch/probe calls (curl + a namespaced Python fetch-and-strip helper), 3 WebSearch, 2 Wayback
+CDX calls, ~9 file writes/appends, 1 commit, 2 sub-agent spawns. Roughly **45 minutes wall clock**,
+overlapping the two sub-agents.
+**Helper files namespaced per the brief**, never bare `/tmp`:
+`…/scratchpad/snowball/` (`pa2324.csv`, `mccss_tp.txt`, `fetch.py`, `clubs.html`, per-host `*.html`).
+**Agent-tree WebSearch total: 3 (mine) + 1 (DD sub-agent) + the SEAC sub-agent's declared count** —
+far under the ~200 ceiling.
+
+## ⚠ "I ran out of search" — **NO.** Neither I nor sub-agent 1 came close. The modality was carried
+almost entirely by sitemap enumeration, direct URL probing, one open-data CSV read end to end, and
+two Wayback CDX calls. Search was used three times, only to (a) identify a closure, (b) resolve a
+rename chain, (c) confirm a successor body — all three disambiguation, exactly as the brief advises.
+
