@@ -531,3 +531,89 @@ The cross-surface X3 check catches it once an area is `covered`; what this adds 
 **Audit every multi-region row for the pattern before the wave's gate.** It is a one-query
 check: any row whose `service_system_region` names an area not present in its own
 `serves_municipalities`.
+
+## 35. ⚠ THE MCCSS RECIPIENT LIST *IS* PUBLISHED — under a name that no search for it will find
+
+**Measured in Ottawa, and it qualifies a measurement made in Durham the same day.** Durham
+reported that **no transfer-payment-agency register is published: all 21 relevant
+`data.ontario.ca` datasets carry zero resources.** Re-confirmed across 15 of them — every
+dataset *literally named* "transfer payment …" does return `res: 0`.
+
+**But the list exists. It is published as "Public Accounts — Detailed Schedule of Payments".**
+Enumerating the MCCSS schedule surfaced **Ottawa-Carleton Lifeskills Inc., receiving
+$17,575,414, with zero mentions across the area's 396 frozen candidates.** Not found by any
+search; found by enumerating a register under its real name.
+
+**The rule, and it generalises to every area: a register's ABSENCE under the name you expect is
+not the register's absence.** Search the publisher's catalogue by what the data IS, not by what
+the programme is called. And re-run this one per area — it is a province-wide instrument.
+
+⚠ The companion caveat stands and both must ship together: the **licensed children's residence**
+register is fully enumerable (423 rows, 28 Ottawa licences, 16 licensees) and **every expiry date
+is 2016–2017**. STRONG for corporate name, useless for currency. A seed set, not a census, and no
+absence may be asserted from it.
+
+## 36. ⚠ AN AGENCY CAN RUN ITS OWN UNENUMERATED INDEX — 229 organisations, 116 of them new
+
+**The single most consequential find of Ottawa's pass 2.** `search.scsonline.ca` is a **44-node
+disability taxonomy** run by Service Coordination Support — the DSO Eastern Region host the
+project already carries as a row. It holds **229 distinct organisations, of which 116 match none
+of the 396 candidates the ten pass-1 modalities produced.**
+
+No result cap observed across 25 paginated nodes. It carries a French filter and an age filter,
+is driven by plain GET against `ajax-topics.php` / `ajax-results.php`, and **costs zero WebSearch
+budget**. The City's own special-needs page links it **four times**.
+
+**Two rules fall out.**
+1. **The DSO host, the CTC and the CMSM may each run an index of their own**, distinct from 211
+   and from the healthline. Check the bodies you are already carrying as ROWS for an index they
+   operate — the project had this one as a provider row and never asked what it published.
+2. **This is what "the sweep did not converge" looks like from the inside.** Ten modalities,
+   396 candidates, and a single unenumerated taxonomy adds 116 organisations. Any absence claim
+   over Ottawa disability services made before this was reachable was unsupportable, and the
+   dry-pass count would never have said so.
+
+## 37. ⚠ `r.jina.ai` DEGRADES OVER A SESSION — and the degraded response looks like the page
+
+**Measured with a control, in Ottawa.** `r.jina.ai` served full bodies early in one agent's run
+(22 KB, 85 KB, 111 KB), then returned **a uniform 242-byte stub for every `ottawa.ca` URL —
+including a page it had itself served in full minutes earlier.**
+
+**The stub is a property of the CLIENT'S STATE, not of the page.** That is a new failure mode: the
+other twelve blocked-200 variants are properties of a host or a client TYPE and are stable within
+a run, so a second attempt reproduces them. This one **changes mid-run**, which means an absence
+recorded late in a session can contradict evidence gathered early in the same session by the same
+agent — and nothing in the output says so.
+
+**The rule: re-fetch one page you already read successfully before recording any absence late in
+a run.** It is a two-second control and it is the only thing that distinguishes "this page is
+empty" from "my proxy has gone stale". (Distinct from Phase A's 212-byte Incapsula stub on bare
+curl — different size, different client, different cause.)
+
+## 38. THE POLICY-CONTRADICTS-THE-PAGE PATTERN, THIRD INSTANCE IN A THIRD AREA — it is a wave-level rule now
+
+Durham gave two (Whitby's MS-410: **100% coverage on ODSP receipt alone**, while the page
+presents an income table; Ajax's snow fee on **page 1 of a PDF and nowhere on the web**). Ottawa
+now gives a third, and it is the sharpest: **the Olde Forge Recreation Fee Assistance Program**
+exists only inside a **3-page application PDF on a community agency's server, with no web page
+anywhere**. Its prose says *"low income **seniors**"* **twice**. Its binding eligibility criteria
+admit **ODSP and CPP-Disability as standalone routes with no age condition**, and the thresholds
+that actually decide it ($25,000 single / $32,000 household) are printed nowhere else.
+
+**A 45-year-old ODSP recipient reads the framing and never applies.**
+
+Three instances, three areas, three different hiding places — a council policy, an application
+PDF, and a community agency's server. **This is no longer a trap to watch for; it is a required
+leg: for any fee-assistance or subsidy programme, find and read the APPLICATION FORM and the
+governing POLICY before writing the row, and where they contradict the public framing, ship the
+binding rule and say the framing misleads.**
+
+## 39. A FALSE ABSENCE MADE IT INTO THE REGISTER, and `sitemap.xml` was never tried
+
+Candidate **O053 recorded "no A–Z index on ottawa.ca"**. `ottawa.ca/sitemap.xml` returns **200
+and 1,906 URLs**. The pass-1 A–Z sweeper had also explicitly dismissed the by-law index as "not
+a services index" — which is why two of pass 2's six angles were wholly unrun until pass 2.
+
+**The absence bar already requires an own-site leg "including its sitemap".** What this shows is
+that the requirement is being read as optional when the sweep feels thorough. It is the cheapest
+leg in the bar and it was skipped on the largest municipal site in the wave.
