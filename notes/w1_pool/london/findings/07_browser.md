@@ -79,3 +79,96 @@ fingerprint, not path), so the site is enumerable at near-zero cost.
 - `/living-london/community-services/city-london-community-grants-program` (+ 3 child nodes).
 - `/living-london/community-services/child-care-early-learning-programs/child-care-fee-subsidy-program`.
 - `/living-london/community-services/ontario-works` + `/ontario-works-application-support-drop`.
+
+---
+---
+
+# ══ FINISHER ADDENDUM (Opus, 2026-08-21) — three of this file's own ⏳ items CLOSED ══
+
+## ⚠⚠ FIRST, A CORRECTION TO THE METHOD CLAIM — BOTH SIDES QUOTED
+**This file says:** *"`london.ca` 403 is USER-AGENT GATED, CONFIRMED… The whole of london.ca is
+therefore reachable"* via *"a real browser"* and same-origin `fetch()`, and my task brief hardened
+that into *"**so london.ca is effectively browser-only**."*
+**What I measured:** a **plain `curl` with a desktop browser User-Agent string clears it outright.**
+`curl -sS --compressed -A '<Chrome UA>' -L https://london.ca/council-policies/financial-assistance-program-activity-fees`
+→ **HTTP 200, 37,558 bytes, 20,921 characters of real policy text.**
+**Both halves stand and the emphasis was wrong:** the gate is real and it *is* on the client
+fingerprint — but it is satisfied by a **UA header**, not by a browser engine. **london.ca is NOT
+browser-only; it is UA-gated**, which is a far cheaper problem, and the distinction matters for
+every remaining area whose municipal host 403s a shell.
+
+## ⭐⭐ ITEM 1 CLOSED — clause 4.11 is an **ODSP AUTO-QUALIFICATION**, and it is the strongest hook on that row
+This file recorded 4.11 as *"⏳ TAIL TRUNCATED IN MY FIRST READ… almost certainly an
+auto-qualification and is the strongest hook on the row."* **It is.** Verbatim and complete:
+
+> **"4.11 Applicants currently receiving Ontario Works (OW) or Ontario Disability Support Program
+> (ODSP) benefits are automatically eligible for financial assistance."**
+
+That converts *Financial Assistance for Program Activity Fees* from an income-tested municipal
+subsidy into an **income-based programme with an explicit ODSP auto-qualification** — precisely
+the category the finder brief puts IN scope. **An ODSP family in London does not have to prove
+income for City recreation fee assistance; receipt of ODSP is the proof.**
+
+## ⭐ ITEM 2 CLOSED — the appeal process, in full, including the sentence that limits it
+This file recorded *"⏳ Appeal terms being extracted."* Verbatim, 4.18–4.19:
+
+> "**4.18** At the time of application, each customer will be notified of the ability to appeal…
+> Customers requesting a reconsideration of their eligibility **or their rate of financial
+> assistance** are required to submit a **letter or email to the Supervisor, Recreation Customer
+> Service**, indicating the following: a) Full name, address, telephone number, **date of initial
+> application** for financial assistance; b) **Reason for request for reconsideration (e.g.,
+> extraordinary expenses)**; and c) All supporting documents (**e.g. receipts, medical notes**, etc.)."
+> "**4.19** Requests will be forwarded to the Supervisor, Recreation Customer Service, **within 5
+> days of receipt** of the appeal. All requests for reconsideration will be examined by the
+> Supervisor, Customer Service (or designate) **in consultation with the customer**. **Appeal
+> decisions will be considered final.**"
+
+⚠ **"Appeal decisions will be considered final" is the half that must ship with the good news.**
+There is one internal reconsideration and no external recourse — unlike the Housing Division's
+reviewable-decision route that `05_news.md` recovered, which does have a further step.
+⚠ Also newly captured from the same read, and worth carrying: **4.14** — *"The fund can be accessed
+prior to the start of each session on a **'first-come, first-served basis' until it is exhausted**.
+Once the fund is exhausted, applicants may have to **wait until the following budget year and
+reapply** when funding permits."* **Currency: "Last modified: Tuesday, April 09, 2024."**
+
+## ⭐ ITEM 3 — the one URL in 3,568 containing "disab", READ
+`https://london.ca/stoptolerhating/experienced-hate/resources-londoners-disabilities` —
+**LOADED-OK (200, 37,626 b). Last modified: Wednesday, June 11, 2025.**
+- ⭐ **A CITY-PUBLISHED, DATED AREA STATISTIC worth carrying verbatim:** *"According to the 2017
+  Canadian Census, **102,650 residents of London identified as having a disability, which
+  represents approximately one in four people (26.8%) over the age of 15** in the city."*
+  ⚠ **The City's own citation is wrong on its face** — there is no "2017 Canadian Census"; this is
+  almost certainly the **2017 Canadian Survey on Disability**. **Quote the number, correct the
+  source, and do not repeat "2017 Canadian Census."**
+- **It is a curated referral list, not a programme**, and the bodies it names are: Canadian
+  Disability Resources Society (Resource Directory) · **Community Living, London** · **Southwest
+  Healthline** (specifically *"respite care services for children with disabilities in the London
+  and Middlesex regions"*) · **211 Ontario** · **ARCH Disability Law Centre** (its students'-rights
+  advocacy toolkit) · Rick Hansen Foundation · **ATN** (*"employment opportunities… pre-employment
+  training workshops… as well as **temporary paid employment opportunities**"* in London) ·
+  **Hutton House Association for Adults with Disabilities** · **AboutFace** (*"children, youth, and
+  adults with **facial differences**… peer support… **micro-retreats**… training workshops"*) ·
+  **Independent Living, London & Area.**
+- ⭐ **AboutFace is genuinely new to this entire sweep** — a condition-specific charity in no other
+  file here, and it is an **axis-5 (condition associations)** entry. ⚠ **National, not local** — the
+  City names it as a resource; I did **not** do the own-site leg or establish a London catchment.
+  **Lead, not a candidate.**
+- ⚠ **The City itself routes to `211 Ontario`.** Recorded because it is a fact about the City's page,
+  not an instruction: ⛔ **we do not enumerate that host** (owner decision), and this is a concrete
+  instance of what the ban costs — the municipality's own disability resource page treats it as the
+  transportation index.
+- ⚠ **This page is NOT a benefits page.** It sits under an anti-hate campaign, which is why it is
+  the only "disab" URL in 3,568 and why a family would never find it. Its value to us is the
+  statistic and the ATN/AboutFace names, not the routing.
+
+## ⚠ EMPTY PROBE, recorded per the brief
+`https://london.ca/living-london/transportation/transit-subsidy-program` → **404 carrying 198,711
+bytes of Drupal chrome** (*"Oops! We can't find any results"*, with a misleading
+*"Last modified: Tuesday, October 06, 2020"* stamped on the 404 template itself). ⚠⚠ **The 404
+template carries its own Last-modified date** — a scraper reading dates off london.ca would record
+2020-10-06 for every dead URL. The live path is the one already in this file,
+`/living-london/community-services/...`, reached from the sitemap.
+⏳ **STILL OPEN:** whether **ODSP receipt auto-qualifies for the Income Related Transit Pass**. The
+recreation policy (4.11) does auto-qualify, and both are administered by the same Discretionary
+Benefits desk at **519-661-5910** — but **the two are different instruments and I will not
+generalise one policy's clause onto the other.** Named gap.

@@ -1202,3 +1202,52 @@ seven are OPP), so it was the highest-value half of the gap I declared.
   obvious one is the wrong one.**
 - ⚠ **Not swept:** the county food banks behind the County's *"Meal Calendar and Food Banks –
   Middlesex County (2025)"* PDF (`middlesex.ca/media/1861/download`). **Named gap.**
+
+---
+
+# ⬛ THE AXIS-1 / AXIS-12 OPEN ITEM IS CLOSED — Elgin-Oxford Legal Clinic, verified FROM THE CLINIC'S SIDE
+*(Sub-agent B, Opus, declared. Full evidence in `08_axes_sub_b.md`. Summarised here because this
+file is where the open item was declared.)*
+
+Part 1 of this file ended with: *"**What I did NOT do:** load Elgin-Oxford Legal Clinic's own site
+to verify the three-Nation catchment from the clinic's side."* **Done, and it is confirmed — and
+the real finding is the SPLIT, which nobody had.**
+
+- **The clinic's real domain is `eolc.ca`.** ⚠ `elginoxfordlegalclinic.ca` is a **DNS failure** —
+  the obvious guess is dead.
+- **Its own words** (page `modified` **2026-03-18**): *"free legal services for low income residents
+  of **Elgin County, Oxford County, Oneida of the Thames First Nation, Chippewa of the Thames First
+  Nation and Munsee-Delaware First Nation**."* And, stronger than a catchment list — an actual
+  service commitment: *"We will meet clients, **by appointment**, in … **Oneida of the Thames FN,
+  Chippewa of the Thames FN and Munsee-Delaware FN**."*
+- **A named human:** **Sara George, Indigenous Justice Coordinator** (page modified **2026-03-19**).
+- **Scope:** takes **ODSP** matters and **Social Benefits Tribunal** appeals; ⭐ **ODSP receipt =
+  automatic financial qualification**; ⚠ **excludes criminal, FAMILY and refugee law.**
+- **Contact: 98 Centre St, St. Thomas N5R 2Z7 · 519-633-2638 / 1-866-611-2311.**
+  ⚠⚠ **Note the address collision:** this is **the same building as Epilepsy Southwestern Ontario**
+  (axis 5, above — *"98 Centre St. St. Thomas, ON N5R 2Z7"*). Two unrelated bodies in this area's
+  candidate set share one address; **a de-duplicator keying on address would merge them.**
+
+## ⭐⭐ THE SPLIT — and it is the answer, not a complication. Both sides quoted.
+| Clinic | Its own catchment sentence |
+|---|---|
+| **Elgin-Oxford Legal Clinic** | *"**Elgin and Oxford Counties**"* (homepage) — ⚠ **Middlesex and London appear NOWHERE** — plus the three First Nations, named individually. |
+| **Neighbourhood Legal Services (London & Middlesex)** | *"low-income residents of **London and Middlesex County**"* (Unit 200-717 Richmond St, London, 519-438-2890). |
+
+**So a Middlesex family goes to NLSLM in London; a member of Oneida, Chippewas of the Thames or
+Munsee-Delaware goes to Elgin-Oxford in St. Thomas — even though the reserves sit inside
+Middlesex's geography.** ⚠ **This is the same shape as the Ontario Works finding at the top of
+this file, and it is the second time the axis-1 trap has fired: the answer that follows from the
+map is wrong for these three communities.** ⚠ Sub-agent B explicitly declined to read NLSLM's
+sentence as an *exclusion* clause — correct, per this area's malformed-question rule.
+
+## ⚠⚠ AND A DEFECT IN THE FUNDER'S REGISTER — the reason an own-site leg was necessary
+**Legal Aid Ontario's clinic list (modified 2026-05-21) OMITS the three Nations from
+Elgin-Oxford's satellite locations** — *while listing Neyaashiinigmiing/Saugeen First Nation as a
+satellite for a different clinic*, so LAO's schema **can** express it and simply doesn't here.
+**A verifier working from LAO alone would have got this wrong.** It is a clean instance of the
+brief's *"an own-site leg is NECESSARY and not sufficient — sweep the HOSTS as well as the owners"*
+rule, running in the other direction: here the **host register** was the defective side.
+⚠ **Failed leg, named honestly:** none of `oneida.on.ca`, `cottfn.com` or `munsee.ca` links to the
+clinic (all three searched via `wp-json`, all three returning 200 with real bodies). **The
+three-Nation relationship is published by the clinic and by nobody else.**
