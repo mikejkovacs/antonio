@@ -350,3 +350,79 @@ and **RAAM walk-in addiction clinics whose days differ per site**.
    for custom post types — the LDANR lesson, unapplied to six agencies.
 6. **One call to LDANR (905-641-1021)** for the HOPE ADHD group's meeting time and venue, and the
    subsidy's actual income test.
+
+---
+
+# PART 3 — sub-agent B returned; final tally
+
+## Sub-agent B — "snowball: health/mental-health/rehab own-sites" — Opus (claude-opus-5), named on the spawn — RETURNED
+**File on disk: `findings/06_snowball_subB_health.md`, 1,490 lines / 118 KB. Nothing committed by
+it.** Self-reported: **~68 tool calls, 4 WebSearch of a 25 cap, "I ran out of search: no", no
+sub-agents of its own.** Counts: **22 candidate blocks meeting the six-test bar** (13 HIGH, 7
+MEDIUM-HIGH/MEDIUM, 2 with a stated LOW leg), **3 corrections with both sides quoted**, **~30 leads
+in a separate section**, and every block labelled **(a) new organisation** vs **(b) new programme
+inside an already-reported agency**, as briefed.
+
+Its three best, as it reported them:
+1. ⭐⭐ **Niagara Ontario Health Team (NOHT-ÉSON), `noht-eson.ca`, and its public Resource
+   Navigator** — **0 hits in `data/` and 0 hits across all 19 prior Niagara findings files.**
+   `wp-json` reports `x-wp-total: 83` with **24 curated public service-category pages** (Caregiver
+   Supports, Rehabilitation & Pain, Mobility, Chronic Disease…), four modified **2026-08-18**.
+   ⚠ **It is not a 211 property.** B reports it as **a direct replacement discovery instrument for
+   the recall the 211 stop removed** — which, if it holds, is the most important structural finding
+   in this whole modality. **B mined 6 of the 24 categories; the other 18 are the largest unworked
+   surface left in this area.**
+2. **West Niagara Mental Health Team** (Grimsby, at the new West Lincoln Memorial Hospital) — found
+   on CASON's partner list, 0 hits anywhere; a **west-Niagara-only** psychiatric clinic with
+   published age bands (EPI 14–35, TAY 16–25, adult 16+) and a verbatim exclusion list that
+   **excludes disability assessments and brain injury**. ⚠ Its catchment boundary is published
+   **only as an untagged image**.
+3. **Family Mental Health Support Network of Niagara** — free **caregiver**-facing workshops since
+   1996 with a forward-dated session; named only on Niagara Health's un-navigated
+   `/site/mental-health-community-partners` page. 0 hits in `data/` and 0 in prior findings.
+
+B also reports it **independently reproduced the brief's measured exclusion trap**: CASON's
+Addiction Supportive Housing states *"Not experiencing a serious mental illness and/or a severe
+Acquired Brain Injury"*. And it **refuted a claim on a live page** — CASON says Pathstone runs "10
+walk-in clinics"; B found five in-person sites in three municipalities, three of them one day a week.
+
+**B could not settle:** `gatewayniagara.ca` and `cssn.ca` both return **HTTP 000** — and B flags,
+correctly, that **it did not take the registry step the brief mandates when a domain probe fails.**
+⚠ **The CSSN dead domain is itself a finding**: a **$2.3M-funded agency whose site is dead and is
+still linked from BICR's live page.** Also unanswered: **young-onset dementia** (Alzheimer Society
+Niagara reached only as a link target), whether Welland belongs to Distress Centre's 905-734-1212
+line (two first-party sources disagree), and a **phone-number swap between two pages of the same
+CASON PDF** (Gillian's Place / Birchway).
+
+B's four most transferable tooling findings: **`ncil.ca`'s 406 is a User-Agent block, cleared by a
+Chrome UA**; **an empty-but-registered WordPress custom post type returns a silent `n=0`** (the
+same class as my trap #9 — a well-formed zero that is not evidence); **the Enfold theme writes
+`href='…'` in SINGLE quotes, so a double-quote `grep` reports "this page links nowhere"**; and
+**Tymbrel-CMS hospital sites (Niagara Health, Hotel Dieu Shaver) hide their partner directories in
+the sitemap with no menu link** — both of B's biggest directory finds came from there.
+
+## ⚠ A LAST DEFECT FOUND ON MY OWN FINAL FETCH
+`https://www.fccniagara.on.ca/contact-us/` rendered via `r.jina.ai` (**200, 5,514 B**) exposes
+`tel:` hrefs that **do not match the printed numbers** — printed 905-937-3226 links to
+`tel:905-937-7731`, printed 1-888-394-3226 links to `tel:1-888-937-7731`. **Tapping the number
+dials a different line than reading it.** Both sides quoted in the candidates file. This also
+settles open item 3: the page names three offices (St. Catharines · Welland · Niagara Falls) and,
+**even after full JS rendering, publishes an address for only one.**
+
+## FINAL AGENT-TREE TALLY
+| | tool calls | WebSearch | ran out of search? | sub-agents |
+|---|---:|---:|---|---:|
+| me (06_snowball) | ~68 | **0** | **no** | 2 |
+| sub-agent A (funders + SEAC), Opus, declared | ~46 (88 harness tool-uses) | **2** | no | 0 |
+| sub-agent B (health cluster), Opus, declared | ~68 (75 harness tool-uses) | **4** | no | 0 |
+| **tree total** | **~182** | **6 of ~200** | **NO** | **2, one level deep** |
+
+**The snowball modality cost SIX WebSearch calls for the whole tree.** It runs on sitemaps, REST
+endpoints, `r.jina.ai` renders and other agencies' link lists. If the sweep is ever search-bound,
+this is the modality to run first, not last.
+
+## The single most important thing to carry forward from this modality
+**Sub-agent B's `noht-eson.ca` finding may be a partial replacement for the 211 index's
+discovery-by-need recall** — a curated, first-party, non-211, currently-maintained service
+directory with 24 category pages, 18 of them unread. **Before anyone writes another Niagara
+absence, those 18 pages should be read.**

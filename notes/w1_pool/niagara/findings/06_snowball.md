@@ -1056,3 +1056,32 @@ an SSAH reimbursement route and two hard exclusions.**
   rendered them properly.** Two lessons for the tree: **(a) a `wp-json` 404 does not mean "not
   WordPress" — try `?rest_route=`; (b) a REST 200 full of shortcodes is not a read.**
 
+
+---
+
+# ⚠ ONE MORE DEFECT, FOUND ON THE LAST FETCH — FCC Niagara's click-to-call numbers do not match its printed numbers
+
+Rendering `https://www.fccniagara.on.ca/contact-us/` through `r.jina.ai` (**200, 5,514 B**) exposes
+the `tel:` hrefs behind the visible text. **They disagree, on both numbers:**
+- printed **905-937-3226** → the link is **`tel:905-937-7731`**
+- printed **1-888-394-3226** → the link is **`tel:1-888-937-7731`**
+- (the fax agrees: printed 905-641-9892 → `tel:905-641-9892`)
+
+**A caregiver reading the page dials one number; a caregiver tapping it on a phone dials another.**
+`905-937-7731` is a real FCC/FACS number — it is the one published on the same page for the Privacy
+Designate (`905-937-7731 ext. 3574`) — so this looks like a copy-paste of the records line into the
+main switchboard's link. **Publish the printed `905-937-3226` / `1-888-394-3226`, and flag the
+mismatch.** Recorded with both sides quoted per the brief.
+
+**And the three-office question is now settled as far as the web can settle it:** the rendered page
+lists *"Location Information — St. Catharines · Welland · Niagara Falls"* as three tab labels, and
+**only the St. Catharines head-office panel has any content, even after full JS rendering.** So
+**FCC Niagara states it has three locations and publishes an address for one.** That is the finding;
+it is not "FCC has one office."
+
+**Footer partner logos on the same page** (a small snowball surface): **Kristen French Child
+Advocacy Centre Niagara** (`kristenfrenchcacn.org`), **FACS Niagara**, **United Way Niagara**,
+**Centre de Santé Communautaire Hamilton/Niagara** (`cschn.ca`, and FCC routes "Services en
+Français" there), and **Caring Dads**. `grep -i 'Kristen French'` → **0 hits in `data/` and 0 in
+every findings file** — a child advocacy centre for abuse investigations; **in scope only if it
+publishes a disability accommodation, which I did not check. Filed as a LEAD, not a candidate.**

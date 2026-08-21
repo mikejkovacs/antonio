@@ -1,5 +1,5 @@
 # 06 SNOWBALL — SUB-AGENT B (health / mental health / rehab agency snowball) — Niagara, Ontario
-Status: IN PROGRESS (written early per brief; re-saved as work proceeds)
+Status: **COMPLETE** (written early per brief; re-saved four times during the run)
 Model: claude-opus-5. No sub-agents spawned (forbidden by task).
 Started 2026-08-21.
 
@@ -458,17 +458,38 @@ not by Pathstone, and is not in any prior findings file.
 - **When/where (Niagara Health's version):** *"Every Tuesday, Wednesday and Thursday, 9:30 – 4:30 pm
   (last appointment will be taken at 3:30 pm). Location: Branscombe Mental Health Centre, 1338 Fourth
   Avenue in St. Catharines."*
-- **⚠ Two first-party sources disagree on SCALE.** Niagara Health describes **one** clinic at
-  Branscombe on three days. CASON's **April-2026** directory says Pathstone runs *"**10 walk-in
-  clinics throughout Niagara (Monday-Friday)**"* plus *"Video counselling by appointment only."*
-  Pathstone's own `/walk-in-clinics/` page is `modified` **2026-08-20 (yesterday)** — the most recent
-  modification on its entire site — so **Pathstone's own page is the authority and the Niagara Health
-  version is likely stale.** ⚠ I could **not** extract the clinic list itself: the page's body is
-  rendered client-side and a plain fetch returns nav only. **Verifier action: load
-  `pathstonementalhealth.ca/walk-in-clinics/` in a browser and take the ten locations.** This is the
-  single highest-value unfinished item in this leg.
-- **Currency evidence:** `modified` 2026-08-20 (wp-json), plus the April-2026 CASON directory.
-- **Confidence:** HIGH on eligibility text and the no-fee/no-card rule; **LOW on the site list.**
+- **⚠ THREE first-party sources disagree on SCALE, and I settled it.** Niagara Health describes
+  **one** clinic at Branscombe on three days. CASON's **April-2026** directory says *"**10 walk-in
+  clinics throughout Niagara (Monday-Friday)**."* Pathstone's own `/walk-in-clinics/` page is
+  `modified` **2026-08-20 — yesterday, the most recent modification on its entire site** — so it is
+  the authority. Its body renders **client-side** and a plain `curl` returns nav only; **one
+  `https://r.jina.ai/https://…` call returned the complete list.**
+
+### ⭐⭐ THE ACTUAL PER-MUNICIPALITY WALK-IN MAP (first-party, `modified` 2026-08-20)
+| Municipality | In-person site | Days / hours, verbatim |
+|---|---|---|
+| **St. Catharines** | **The Pen Centre (Starbucks Entrance)** | *"Monday-Thursday 10:00am - 8:00pm; Friday 10:00am - 6:00pm"* |
+| **St. Catharines** | **The Branscombe Centre**, 1338 Fourth Ave | *"Monday-Thursday 8:30am - 6:00pm; Friday 8:30am - 4:30pm"* |
+| **Welland** | **The Seaway Mall (Near Cineplex Odeon Entrance)** | *"Monday 10:00am - 6:00pm"* — **one day a week** |
+| **Pelham / Fonthill** | **Meridian Community Centre** | *"Wednesday 10:00am - 6:00pm"* — **one day a week** |
+| **Niagara Falls** | **The MacBain Community Centre**, 7150 Montrose Rd | *"Thursday 10:00am - 6:00pm"* — **one day a week** |
+| **Fort Erie** | ⚠ **NONE — virtual only** | *"Please connect with our offices at 905.688.6850 ext 9 to arrange a virtual session OR connect through One Stop Talk."* |
+| **Grimsby** | ⚠ **NONE — virtual only** | same sentence, verbatim |
+| **Beamsville / Lincoln** | ⚠ **NONE — virtual only** | same sentence, verbatim |
+| **Port Colborne · Thorold · Wainfleet · West Lincoln · Niagara-on-the-Lake** | **not named at all** | ⚠ these four+one are absent from the page — *"not named"*, which is weaker than *"excluded"* |
+
+- **⚠ So CASON's "10 walk-in clinics" is WRONG as of 2026-08-20: there are FIVE in-person sites in
+  THREE municipalities**, three of them open one day a week. Do not ingest the "10" figure.
+- **The virtual route, quoted:** *"We also provide **virtual walk in appointments Monday-Friday
+  12:00 pm – 8:00 pm; and Saturday 12:00 pm – 4:00 pm** through our partnership with **One Stop
+  Talk**"* (`onestoptalk.ca`). ⚠ `One Stop Talk` has **1 hit in each CSV** — check whether the
+  carried row's catchment already covers Niagara before authoring anything.
+- **Access rules, quoted:** *"**There is no cost, no referral, and no health card needed to access
+  Walk-In Clinics services.**"* · *"To receive a one-on-one session with a Pathstone counsellor, **no
+  appointments are necessary. Families are served on a first come, first served basis.** There is an
+  option to prebook an appointment by calling **905.688.6850 ext. 9**."*
+- **Currency evidence:** `modified` **2026-08-20**; the page's own icon asset is dated `/2026/08/`.
+- **Confidence:** **HIGH** — first-party, dated yesterday, and it corrects two other sources.
 - **Already carried?** 0 for a Niagara walk-in clinic.
 
 ---
@@ -1258,17 +1279,195 @@ site**, its programme detail and its **sub-regional catchment**.
 
 # HUNT RECORD
 
-*(in progress — full ledger at the end of the run)*
+Run date **2026-08-21**. Model **claude-opus-5**. **Sub-agents spawned: NONE** (forbidden by task).
+Approximate wall time: one continuous session. **Tool calls: ~66. WebSearch calls: 4.**
+
+## **I ran out of search: no.**
+I used **4 of my 25-call WebSearch allowance**, and the whole leg was otherwise driven by direct URL
+probing, `wp-json` REST enumeration, `sitemap.xml` and one `r.jina.ai` proxy call. Nothing in this
+leg was blocked by search budget. **What I ran out of was not search — it was breadth: the NOHT
+Resource Navigator alone has 24 category pages and I read 6.**
+
+## Method, in the order it actually ran
+1. Read the finder brief in full. Enumerated existing Niagara findings headings (19 files) to build a
+   dedupe baseline *before* touching a single agency site.
+2. Wrote the output file with a stub, per the write-early rule, and re-saved it three more times
+   during the run (after Pathstone, after the NOHT/BICR/NCIL wave, after the leads).
+3. Probed all named agency domains in batches with `curl --compressed -L -o /dev/null -w`, recording
+   status **and body size** for every one.
+4. For each live host: `wp-json/wp/v2/pages?per_page=100&_fields=link,title,modified` first, then
+   `wp-json/wp/v2/types` to find custom post types, then `sitemap.xml`, then a raw link-scan.
+5. Went straight for the pages that name OTHER organisations — partner lists, resource pages,
+   community-partner directories — and chased each named body one level onto its own site.
+6. `grep -ic` against `data/local_resources.csv` + `data/programs.csv` and `grep -il` against
+   `notes/w1_pool/niagara/findings/*.md` for **every** name before flagging it, and **read the
+   matching rows** wherever a string hit, rather than trusting the string.
+
+## The wp-json / custom-post-type leg — this is where the value was
+| Host | `wp/v2/pages` | Custom post types found | Yield |
+|---|---|---|---|
+| `pathstonementalhealth.ca` | **200, 66 pages** | `event_listing`, `annual-reports`, `career`, `news`, **`resource`**, **`service`** | ⭐⭐ `service` returned **26 full programme records with `content`** — the single richest pull of the leg. `resource` returned only **2** records, one of which is the whole external-resource directory. |
+| `niagara.cmha.ca` | **200, 52 pages** | `program`, `event`, `award`, `brochure`, `mec-events`, `wpsl_stores` | ⚠ **`program` returned `n=0` — an empty CPT.** The programmes live on ordinary pages. **A registered-but-empty CPT is a silent zero**; had I stopped there I would have recorded CMHA Niagara as having no programmes. |
+| `cason.ca` | **200, 47 pages** | — | ⭐ Exposed `about/partners`, `partnership-programs`, `addictions-supportive-housing-program-ash`, and a page whose slug is a mangled URL (`https-cason-ca-wp-content-uploads-2026-04-community-resources-pdf`) that fronts a **26-page community directory PDF**. |
+| `positivelivingniagara.com` | **200, 51 pages** | — | Harm reduction / HIV; `about/funders-partners`, `priority-populations`, CTS, PrEP clinic, SHaRP. Not chased to candidate depth this pass. |
+| `noht-eson.ca` | **200, `x-wp-total: 83`** | — | ⭐⭐ **24 Resource Navigator category pages with `modified` dates.** |
+| `pbogroup.ca` | **200, 26 pages** | — | Private prosthetics/orthotics chain; `locations/pbo-niagara` modified 2026-07-29. Out of scope. |
+| `www.ncil.ca` | **406 → 200 with browser UA**, 4 pages | — | See the 406 finding. |
+| `bicr.org` | **no wp-json, no sitemap** | — | Flat `.shtml`; recovered 38 internal paths by link-scanning the home page. |
+| `www.bridgeschc.ca` | **404 (840 b)** | — | Wix, not WordPress. The 404 is not a block. |
+| `www.hospiceniagara.ca` | **404 (14,364 b)** | — | ⚠ The 404 body is a styled HTML error page — it looks like content. `sitemap_index.xml` likewise 404s. |
+| `www.niagarafallschc.ca` | **200 but not JSON, 16,936 b** | — | Wrong domain; the live programme host is `nfchc.ca`. |
+| `www.distresscentreniagara.com` | **not JSON** | — | HubSpot CMS. |
+| `www.westniagaramentalhealth.com` | **not JSON** | — | Squarespace; `sitemap.xml` gave 19 URLs, and the nav gave 8 more the sitemap omits. |
+
+## Every source and query I ran, including the empty ones
+**Direct probes that returned a live body:** `bicr.org` (200) · `niagara.cmha.ca` (200) ·
+`www.ncil.ca` root (200) · `www.hoteldieushaver.org` (+`sitemap.xml`, 200, 64 non-blog URLs) ·
+`pathstonementalhealth.ca` (200) · `www.bridgeschc.ca` (200, 132,982 b) · `www.niagarafallschc.ca`
+(200, 16,936 b) · `www.hospiceniagara.ca` (200, 30,130 b) · `positivelivingniagara.com` (200) ·
+`pbogroup.ca` (200) · `www.distresscentreniagara.com` (200, 15,640 b) · `www.eccdc.org` (200) ·
+`cason.ca` (200) · `alzheimer.ca/niagara` (200, via `alzheimerniagara.ca` redirect) ·
+`www.niagarahealth.on.ca/site/sitemap` (200, **125,434 b, 2,994 URLs**) ·
+`www.westniagaramentalhealth.com` (200) · `www.jhs-niagara.com` (200) · `niagaranorthfht.ca` (200) ·
+`aridhomes.ca` (200) · `segueclinic.com` (200, http→https) · `nrnc.ca` (200) ·
+`accesslineniagara.com` (200) · `www.startmeupniagara.ca` (200) · `www.familysupportniagara.com`
+(200) · `noht-eson.ca` (200) · `wellandmcmasterfht.com` (200) ·
+`www.initiativeniagara.ca` **over HTTP only** (200, 31,528 b).
+
+**EMPTY / FAILED PROBES — every one:**
+| URL | Result | Handling |
+|---|---|---|
+| `https://www.pathstone.ca/` | **HTTP 000** — does not resolve | Settled by finding the live domain `pathstonementalhealth.ca`; no registry step needed |
+| `https://www.gatewayniagara.ca/` | **HTTP 000** | ⚠ **Gateway Residential and Community Support Services of Niagara was on my task list and I did NOT settle its domain.** Per the brief the next step is a registry, not another probe. **NOT DONE — stated plainly.** |
+| `https://casoncommunity.ca/` | **HTTP 000** | Wrong guess; correct host is `cason.ca` |
+| `https://www.cssn.ca/` | **HTTP 000** — and BICR's partner page still links `http://www.cssn.ca` | ⚠ **Community Support Services of Niagara's domain does not resolve.** CSSN is on my task list, is on prior findings (`Happy in my Home`, `Snow Buddies`, volunteer driver transport), and carries **$2,332,197** in provincial funding per `03_cmsm.md`. **A dead domain on a funded agency is a finding in itself — and a stale link on BICR's live page.** NOT settled by registry. |
+| `https://csinitiative.ca/` | **HTTP 000** | Resolved via search → real host is `initiativeniagara.ca` |
+| `https://niagaraaphasiacentre.ca/` | **HTTP 000** | Resolved via search to a Niagara Region programme |
+| `https://www.youthresourcesniagara.com/` | **HTTP 000** | Unresolved → LEADS |
+| `https://horsesenseforkids.ca/` | **HTTP 000** | Unresolved → LEADS |
+| `https://www.earlyyearsniagara.org/` | **HTTP 000** | Not chased (children's-services silo, covered by `03_cmsm_sub2`) |
+| `https://www.initiativeniagara.ca/` | **curl (35) TLS handshake failure** | HTTP works. **Host has no working TLS** — recorded as a pipeline hazard, not a death |
+| `https://www.ncil.ca/sitemap.xml` and `/wp-json/…` | **HTTP 406, 300 b** | **Solved with a desktop Chrome UA + Accept headers → 200** |
+| `https://bicr.org/sitemap.xml` | **404, 594 b** | Link-scanned the home page instead (38 paths) |
+| `https://www.hospiceniagara.ca/sitemap_index.xml` | **404 with a styled HTML body, 14,364 b** | Caught by reading the body, not the status |
+| `https://www.niagarapolice.ca/en/what-we-do/coast.aspx` | **200 carrying "Page Not Found"** | ⚠ **A false 200.** The page itself says *"This is most likely because we've launched our **new website**."* Per the brief, **after a relaunch a 404 means "URL moved," never "programme ended"** — COAST is not recorded as gone; the NRP link is recorded as rotten. |
+| `https://wellspring.ca/niagara/` | **200 carrying "Checking your browser…"** | ⚠ **Cloudflare interstitial — a false 200.** Recorded as blocked |
+| `noht-eson.ca/resourcenavigator/caregiver-support/`, `/rehabilitation-and-pain-management/` | **404 rendered as "Sorry, the post you are looking for is not available"** | My guessed slugs. Real slugs came from wp-json: `caregivers`, `rehabilitation_pain` |
+| `niagara.cmha.ca/wp-json/wp/v2/program` | **200, `n=0`** | An empty registered CPT — a silent zero |
+| `pathstonementalhealth.ca/walk-in-clinics/` via plain `curl` | **200, nav-only body** | Solved with `https://r.jina.ai/https://…` which returned the full client-rendered clinic list |
+| `westniagaramentalhealth.com/community-connections`, `/dbtmf`, `/up-group`, `/aboutus` | **200, empty content** | In the nav, render nothing to a fetch. **Recorded as empty, NOT as absences** |
+| `niagaranorthfht.ca/programs/care-for-the-caregiver` | **200, "0 events found"** | **Recorded as unproven currency, not as a verified absence** |
+| `grep -oE 'href="[^"]+"'` on any NOHT page | **returned only theme chrome** | The Enfold theme writes `href='…'` in single quotes. Fixed with `href='[^']+'` |
+
+## WebSearch log — all 4, every one with "Ontario" or an unambiguous Niagara term appended
+1. `"Niagara Aphasia Centre" Ontario` → no such body; surfaced "Niagara Aphasia Program" + phones.
+2. `"Niagara Aphasia Program" 905-984-2621 Ontario who runs` → resolved the operator to **Niagara
+   Region Seniors Community Programs, Gilmore Community Hub, "older adults ages 55 years and up."**
+3. `"Niagara Palliative Care Outreach Team" Ontario` → resolved PCOT to **Hospice Niagara**, and
+   surfaced both `noht-eson.ca/resourcenavigator/` (which became the biggest find of the leg) and a
+   separate **Hamilton Health Sciences – Niagara West Palliative Care Team**.
+4. `"Consumer/Survivor Initiative" Niagara Ontario peer support mental health St. Catharines` →
+   resolved the live own-domain `initiativeniagara.ca` and the four-municipality catchment.
+
+⛔ **211 STOP — OBSERVED.** I did **not** navigate, fetch or enumerate `211ontario.ca`,
+`niagara.211centralsouth.ca` or `ementalhealth.ca` at any point. Search engines returned URLs on
+those hosts in results 1, 3 and 4 above; **I did not follow any of them**, and no fact in this file
+is sourced from them. Where a search *summary* carried a fact I could not verify first-party (CSI
+Niagara's 16+ gate; the aphasia programme's 55+ design) I have said so in the block and marked
+confidence down.
+
+⚠ **STATING THE RECALL LOSS, per the brief.** This modality's normal safety net for "which small
+bodies exist in this area" was the 211 index. Without it, my discovery of *organisations* ran
+entirely through **partner and resource pages published by larger agencies**. That biases toward
+bodies that are well-connected enough to appear on someone else's page, and **systematically misses
+the small, unaffiliated body whose disability hook sits only in its own eligibility prose** — the
+37%/76% class the brief measures. **Two mitigations I did find and would hand to the next area:**
+the **Niagara Ontario Health Team Resource Navigator** (`noht-eson.ca`, 24 curated category pages,
+not a 211 property) and the **dated agency-published PDF directory** (CASON's 26-page April-2026
+Community Resources booklet). Both are outside the stop and both produced first-party bodies.
+
+## Verified absences — with grain and method
+1. **`niagara.cmha.ca` publishes no dedicated COAST page.** *Grain:* the complete `wp/v2/pages`
+   enumeration, **all 52 records**, plus `wp/v2/types` (which showed the `program` CPT is empty).
+   *Method:* full REST enumeration, not keyword search. *What this does and does not mean:* COAST
+   Niagara demonstrably **exists** (Niagara Health's directory and CASON's April-2026 booklet both
+   carry it at 1-866-550-5205); what is absent is a first-party CMHA page for it. **This is an
+   absence about a WEB PAGE, not about a service.**
+2. **Niagara Health's public `/site/sitemap` contains no page for a young-onset dementia programme.**
+   *Grain:* all 2,994 URLs in the sitemap. *Method:* filtered the full URL list. *Caveat:* this
+   settles Niagara Health only. **It does NOT settle the Alzheimer Society of Niagara Region**, whose
+   own site I did not enumerate — so the task's young-onset-dementia question is **NOT answered**.
+3. **NOHT's Mobility Resources page names only two bodies, both private retailers.** *Grain:* the
+   entire `/resourcenavigator/mobility/` page. *Method:* full outbound-link extraction (single-quote
+   corrected). This is a **universal-service-style finding**: the region's own front door offers no
+   public equipment-funding route on that page.
+4. **Pathstone runs no in-person walk-in clinic in Port Colborne, Thorold, Wainfleet, West Lincoln or
+   Niagara-on-the-Lake, and only virtual service in Fort Erie, Grimsby and Beamsville/Lincoln.**
+   *Grain:* the complete municipality list rendered on `/walk-in-clinics/`. *Method:* `r.jina.ai`
+   proxy read of the client-rendered page — the five in-person sites and the three virtual-only
+   municipalities are named, and the other four are not named at all. ⚠ **The last four are "not
+   named," which is weaker than "excluded" — I have not asserted they are excluded.**
+5. **There is no RAAM clinic outside St. Catharines, Niagara Falls and Welland.** *Grain:* the four
+   sites listed in CASON's April-2026 directory. *Method:* dated partner directory. ⚠ **Weak grain —
+   this is a partner's list, not Niagara Health's own page, which did not render to `curl`.**
+
+## What I did NOT reach — stated plainly so no one reads this leg as converged
+- **Gateway Residential and Community Support Services of Niagara** — domain unresolved, **no
+  registry step attempted.** On my task list. **NOT DONE.**
+- **Community Support Services of Niagara (CSSN)** — `cssn.ca` does not resolve. On my task list.
+  **NOT DONE**, and the dead domain is itself worth chasing.
+- **Alzheimer Society of Niagara Region** — reached only as a link target. **The young-onset dementia
+  question in my task is UNANSWERED.** Its own programme guide exists at
+  `alzheimer.ca/niagara/sites/niagara/files/documents/program-guide-niagara.pdf` (surfaced in search,
+  **not fetched**) — that PDF is the obvious next step.
+- **Positive Living Niagara** — 51 pages enumerated, **zero fetched**. Its `about/funders-partners`
+  and `priority-populations` pages are unread snowball surfaces.
+- **18 of NOHT's 24 Resource Navigator categories** — including `children-youth`,
+  `basic-needs-and-social-supports`, `transportation`, `2slgbtq`, `parenting-families-support`,
+  `indigenous-health-and-community-services`, `french-health-and-community-services`,
+  `older-adult-care`, `palliative-care-end-of-life-care` and `mental-health-addictions`. **This is
+  the largest unworked surface I found and I would hand it to a dedicated agent.**
+- **CASON's 26-page Community Resources PDF, pages 23–26** (libraries and misc) — skimmed, not mined.
+- **CSI Niagara's "The Help Book"** — named, not obtained.
+- **Niagara Health's individual clinic pages** — `/site/stroke-centre`, `/cardiac-health-and-
+  rehabilitation`, `/geriatric-assessment-program`, `/eating-disorder-program`, `/hepatitis-c-care`,
+  `/addictionrecoveryservices`, `/childandadolescentoutpatient`, `/diabetes-education-centre`,
+  `/asthma-clinics`, `/kidney-care-program`, `/lung-diagnostic-assessment-program`. **Three of these
+  I fetched and got a nav-only render** — they need a browser or the jina proxy.
+- **Bridges CHC and Niagara Falls CHC beyond one programme each.**
+- **The Pathstone `/innovative-partnerships/`, `/peer-to-peer-support/`, `/family-engagement/` and
+  `/lead-agency/` pages** — all render client-side to `curl`; only `/walk-in-clinics/` was worth a
+  proxy call from my budget.
 
 ## Tooling findings worth propagating to the tree
 1. **`ncil.ca`'s HTTP 406 is a User-Agent block, and a browser UA alone clears it.** Bare `curl
    --compressed` gets **406, 300 bytes** on `/sitemap.xml` and on `/wp-json/…`; the identical
    request with a desktop Chrome UA + `Accept:`/`Accept-Language:` headers returns **200 with a real
-   JSON body**. No proxy, no browser needed. (The root `/` 200s either way — so the *root probe is
-   the misleading one*: it looks like the site is open when the subpaths are not.)
+   JSON body**. No proxy, no browser needed. **The root `/` 200s either way — so the root probe is
+   the misleading one:** it looks like the site is open when the subpaths are not.
 2. **`pathstone.ca` does not resolve** (HTTP 000). The live domain is **`pathstonementalhealth.ca`**.
-   Settled by direct probe, not by registry — no registry step needed.
-3. **`bicr.org` has no `/sitemap.xml`** (404, 594 bytes) and no `wp-json` — link-scan only.
-4. **Hotel Dieu Shaver publishes a real `/sitemap.xml`** (200, 6,490 bytes, 64 non-blog URLs) on the
-   Tymbrel CMS, and it exposes `outpatient-aac-communitypartners` — a partner list that is not
-   linked from any menu.
+3. **`cmhaniagara.ca` is not the live host** — it is `niagara.cmha.ca`.
+4. **`bicr.org` has no `/sitemap.xml`** (404, 594 bytes) and no `wp-json` — link-scan only.
+5. **Hotel Dieu Shaver publishes a real `/sitemap.xml`** (200, 6,490 bytes, 64 non-blog URLs) on the
+   Tymbrel CMS, and it exposes `outpatient-aac-communitypartners` — **a partner list that is not
+   linked from any menu.** Same CMS as Niagara Health, whose `/site/sitemap` is an HTML page listing
+   **2,994 URLs**. ⭐ **Tymbrel sites: go to the sitemap first, always — both of this leg's biggest
+   partner-directory finds were sitemap-only pages.**
+6. ⭐ **A registered-but-EMPTY WordPress custom post type is a silent zero.** `niagara.cmha.ca`
+   declares a `program` CPT and `wp/v2/program` returns `n=0` while the programmes sit on ordinary
+   pages. **Always enumerate `wp/v2/pages` as well as the CPT**, and never read `n=0` as "no
+   programmes."
+7. ⭐ **The Enfold/Avia WordPress theme writes `href='…'` in SINGLE quotes.** A double-quote link
+   extraction returns only theme chrome and reads exactly like "this page links nowhere."
+8. ⭐ **Do not guess WordPress slugs from visible link text.** On `noht-eson.ca` the labels
+   "Caregiver Support" and "Rehabilitation and Pain Management" map to `caregivers` and
+   `rehabilitation_pain` (underscore). The 404 renders as friendly prose, not as an error.
+9. **`x-wp-total` on a `?per_page=1` HEAD request gives the exact page count for free** before you
+   decide whether to page.
+10. **`https://r.jina.ai/https://…` cleanly rendered a client-side WordPress page** that plain `curl`
+    returned nav-only (Pathstone's walk-in clinic map). One call, complete result.
+11. **A styled 404 body can be 14 KB.** `hospiceniagara.ca/sitemap_index.xml` returns a full HTML
+    error page. **Size is not a proxy for success** — read the body.
+12. ⚠ **A host with broken TLS will be recorded as dead by any fetcher that upgrades to HTTPS.**
+    `initiativeniagara.ca` serves fine over HTTP and fails the TLS handshake. This is a hazard for
+    our own freshness pipeline, not just for this sweep.
