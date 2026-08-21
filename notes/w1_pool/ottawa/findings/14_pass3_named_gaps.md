@@ -10,6 +10,58 @@ Pass 1 (396 register rows) + pass 2 (~124) read first. Everything below was chec
 the named gaps I closed myself produced FEW new candidates. Their value this pass is mostly
 METHOD and one CORRECTION, not volume.** Details in `14_pass3_named_gaps_hunt.md`.
 
+## Bottom line
+
+**15 NEW candidates across the whole agent tree — 5 mine, 10 from sub-agent A, 0 from sub-agent B.**
+Plus **2 corrections** and **3 register dispositions that should change**.
+
+**Say the thin part plainly, because it is the convergence evidence this area needs.** Of the six
+named gaps, the two biggest index gaps — the 211 disability taxonomy (gap 1) and `cneo-nceo.ca`
+(gap 2) — between them produced **four** candidates out of **2,309 index records pulled and
+geo-filtered**. Sub-agent B's entire EarlyON sweep produced **zero**: every disability hook it hit
+was already carried (Makonsag = O261, CISS = O046, CHEO playgroups = O283, First Words = O139). A
+never-swept, *disability-named* node (211north 155, Vulnerable Persons Registries) yielded exactly
+one Ottawa record and **we already hold it**. **The Ottawa index layer is converged.**
+
+**Where pass 3 actually paid was NOT the indexes.** It was (a) the seven hosts that had **blocked**
+pass 2 — all seven cracked, and two register absences (O250, O251) turn out to rest on a page
+nobody had read; and (b) two branches of `ottawa.ca` that **no service-directory modality reaches**
+— `living-ottawa/rental-housing/` and `living-ottawa/laws-licences-and-permits/laws/laws-z/`.
+**The lesson for pass 4: the remaining Ottawa gaps are behind CLIENTS and in NON-SERVICE BRANCHES,
+not in directories.**
+
+### Gap-by-gap
+| # | gap | verdict |
+|---|---|---|
+| 1 | `211ontario.ca`'s 12 disability taxonomy nodes | **CLOSED** — all 12 enumerated (ids 16–26, 311), plus an 11-node French tree; records left unswept behind Turnstile, deliberately |
+| 2 | `cneo-nceo.ca` — third index or skin? | **CLOSED — it is a SKIN**, but the skins publish **different subsets**; hunt §2.3 |
+| 3 | `find-earlyon-centre` | **CLOSED** (sub-agent B) — and the live path is not the one in the brief |
+| 4 | the half-done nav crawl | **ADVANCED, NOT CLOSED — and it cannot be closed this way.** Queue went 276 → 63 → **1,235**; verdict and replacement method in hunt §4.4 |
+| 5 | six blocked EarlyON operators + `raredisorders.ca` | **CLOSED — 7 of 7** (sub-agent A) |
+| 6 | `eSanteMentale.ca` | **CLOSED as UNSWEPT-NOT-EMPTY.** CAPTCHA **plus** a `robots.txt` `Disallow` for ClaudeBot; both honoured, no bypass attempted. Needs a human |
+
+### The three best finds
+1. **The O060 upgrade — Ottawa's accessible-taxi mandate, read for the first time.** A LEAD carrying
+   *"none stated — not read by finder"* against every field turns out to be an enforceable rights
+   set: **priority dispatch at the metered fare** for anyone registered with Para Transpo, a duty to
+   come to the accessible entrance and wait three minutes, mandatory mobility-aid securement, a
+   scent ban, guaranteed return-trip booking, and **a 24-hour reporting duty to the Chief License
+   Inspector when a driver refuses**. Zero hits in `data/`.
+2. **Two register ABSENCES built on a page nobody had loaded** (sub-agent A). O250 (Somerset West
+   CHC) and O251 (Centretown CHC) are recorded `absence` at **confidence high**; both are Wix and
+   both publish their catalogues in a dynamic collection visible **only in the sitemap** — **64 and
+   48 programmes**, all 112 read.
+3. **Ontario's own EarlyON feature service, `lastEditDate` TODAY** (sub-agent B) — 95 Ottawa sites,
+   25 operators, addresses, phones and hours; the only list in play that postdates the May 2026 EOI.
+   It should replace the undated uOttawa ArcGIS layer as the site-level source of record.
+
+### Dispositions that should change
+- **O226** — Huntington Society, marked OUT-OF-SCOPE for *"no independently confirmed local Ottawa"*
+  delivery. There **is** an Ottawa & Area Chapter, on the Society's own site, with a named volunteer
+  president and a local phone. **Re-open.** (§B)
+- **O250 / O251** — downgrade both from `absence` / confidence **high**. (§E)
+- **O060** — upgrade from LEAD to a candidate row. (§A, "UPGRADE of register O060")
+
 ---
 
 ## A. NEW candidates from the 211 taxonomy enumeration (gaps 1 + 2)
