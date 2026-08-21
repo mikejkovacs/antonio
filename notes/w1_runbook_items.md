@@ -235,3 +235,44 @@ agency table, per area, every time.
 Ottawa is the second instance in this wave — March of Dimes Canada Eastern Region, reached
 only after DSO Eastern Region transfers the file. **A two-hop route is a fact a family needs
 stated**, not an implementation detail.
+
+## 18. The community-index landscape is a NETWORK OF SKINS OVER SHARED BACKENDS — identify it, don't assume
+
+**Measured in Ottawa**, and it revises v1.13's platform rule rather than merely confirming it:
+
+- **`ottawa.cioc.ca` IS DEAD** — every path, including legacy record paths, 302s to the generic
+  `cioc.ca` homepage. An agent expecting the CIOC pattern from Halton would have recorded a
+  false absence for a whole city.
+- **`211ontario.ca` is WordPress running the Findhelp-family "dataportal" plugin**, 25
+  results/page, and **its cap was established empirically at exactly 500**
+  (`searchTerms=services&sd=Any` returns exactly 500). Third instance, third different cap:
+  Halton's CIOC 145 · Toronto's index 500 · Ottawa's 500.
+- **Several regional "sites" are SKINS OVER ONE PROVINCE-WIDE BACKEND** — 211ontario.ca,
+  211north.ca, cneo-nceo.ca and connectingottawa.com return **identical 8-digit record ids**.
+  So querying four of them is querying one, and the appearance of corroboration is an artifact.
+- **And `211north.ca`, despite "Northern Ontario" branding, genuinely carries Ottawa records** —
+  159 for developmental disabilities alone. A branded index is not a scoped index.
+- **`champlainhealthline.ca` is a genuinely SEPARATE ASP.NET platform with a finer disability
+  taxonomy — 21 leaf topics against 211ontario's 12** — and it surfaced strong finds
+  211ontario.ca missed or under-detailed. This is v1.14's "a taxonomy NULL needs the sister
+  index's same node checked", measured a second time in a second area.
+
+**The rule to write: identify the PLATFORM and the BACKEND separately.** Two sites can be one
+index (no corroboration) or one brand can be two platforms (real corroboration), and only
+probing record ids tells them apart.
+
+## 19. A taxonomy tag is not an eligibility statement — one measured miss
+
+**Measured in Ottawa**: "Wheels for the Wise" sits under `211ontario.ca`'s
+**disability-transportation** taxonomy node and is actually a **Veterans** transportation
+service. Excluded with reason. This is the mirror of the 37% keyword-blindness measurement —
+the index's own classification both under-includes AND over-includes, so **the eligibility
+prose is the filter in both directions**, not just when hunting for missed records.
+
+## 20. The WebSearch ceiling bound a finder again, and it was the index sweep
+
+`02_211index` for Ottawa reported **200/200 used**, partway through verification, and said so —
+which is the mandatory line working as intended. It is the same modality that binds every time
+because an index sweep is search-shaped by nature. **Brief the index finder to lead with
+taxonomy-node enumeration and direct record-id paths rather than search**, and expect to give
+that modality a second agent on a fresh budget rather than a longer leash.
