@@ -288,3 +288,54 @@ reproduced exactly), and **true 404s carrying 34–48 KB of usable site chrome**
 - **My own WebSearch: 4 of the ~200 per-agent-tree ceiling.** **I did NOT run out of search.**
   Sub-agent WebSearch counts are recorded in their own files; the tree total is well under the cap.
 - Sub-agents spawned: **2, both Opus named explicitly, one level deep, neither allowed to spawn.**
+
+---
+
+# ADDENDUM — sub-agent completion, declared
+
+Both sub-agents completed and returned final reports. **Both files were re-checked on disk before
+anything was said about them**, per the rule that delegated work outlives the agent waiting for it.
+
+| | sub-west | sub-east |
+|---|---|---|
+| model named on spawn | **Opus (claude-opus-5)** | **Opus (claude-opus-5)** |
+| final file size | **171,615 bytes** | **201,217 bytes** |
+| tool calls reported | **63** | **~64** |
+| **WebSearch reported** | **0** | **0** |
+| "I ran out of search" | **Not applicable — did not use any** | **Not applicable — "I did not start"** |
+| sub-agents of its own | **none** (prohibited, and complied) | **none** (prohibited, and complied) |
+| candidate blocks | 24 high · 9 medium · 3 low · **48 verified absences** | 23 high · 5 medium · 4 low/unsettled |
+| enumeration volume | 137-URL nav enumeration on notl.com; sitemaps on the other five | **2,546 URLs enumerated**, 59 HTML pages, 9 PDFs, 6 sitemaps |
+
+**Agent-tree WebSearch total: 4 (all mine) of the ~200 ceiling. NOBODY RAN OUT OF SEARCH.**
+Tree tool calls: ~40 (me) + 63 + 64 = **~167**.
+
+### Two process findings worth propagating
+1. **A stable file size is not a finished file.** Both agents wrote early as instructed, but both left
+   their final sections as **`_pending_` / `_(pending)_` placeholders** — NOTL in the west, Port
+   Colborne and Thorold in the east. Both files then went *stable in size for over two minutes*, which
+   is indistinguishable from completion by any size-based check. I grepped for the placeholder tokens,
+   found three unfinished municipalities, and sent each agent a targeted follow-up naming the missing
+   municipalities and the specific questions. **Both then produced their richest work** — Thorold and
+   NOTL ended up among the four most valuable municipalities in the modality. **Check CONTENT for
+   placeholder tokens, not size, before believing a sub-agent is done.**
+2. **Both agents tried and failed to reach me by name.** Sub-west: *"I attempted to message the
+   orchestrator via `SendMessage` but no agent named `general-purpose` was reachable."* Sub-east said
+   the same. Neither lost work — both had written their files, exactly as the brief's write-early rule
+   is designed to guarantee — but **a sub-agent that had held its findings for its final message and
+   also failed to address the orchestrator would have lost everything.** The write-early rule is what
+   made the addressing failure harmless. **When briefing sub-agents, tell them the file is the
+   deliverable and do not rely on agent-to-agent addressing working.**
+
+### The correction I made against a sub-agent
+Sub-west reported the West Lincoln in-town transit question as *"SETTLED 3-to-1 against West Lincoln"*,
+concluding the town's own page was *"almost certainly wrong and is steering disabled residents away
+from the one service that works."* **I overturned it in Part 9.1.** Its supporting quote (Grimsby's
+"travel anywhere within Grimsby, Lincoln, Pelham, Wainfleet, and West Lincoln") is a list of
+destinations reachable **from** Grimsby, not a statement about in-town service **inside** West Lincoln.
+My regional zone data carries West Lincoln with an explicit `notice: 'Travel within West Lincoln is
+not available.'`, and the map's own render function strips the own-zone entry when a notice exists.
+**Three first-party sources agree with West Lincoln's page, including West Lincoln's page. The town is
+telling the truth.** Acting on the sub-agent's version would have sent a disabled resident to book a
+trip that does not exist. **This was catchable only because the legs were run separately and merged
+against each other.**

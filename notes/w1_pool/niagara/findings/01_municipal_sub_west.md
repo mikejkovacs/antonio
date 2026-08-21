@@ -1,6 +1,6 @@
 # Niagara W1 — Modality 01_municipal — WEST/RURAL SUB-SWEEP
 **Scope:** Grimsby · Lincoln · West Lincoln · Wainfleet · Pelham · Niagara-on-the-Lake
-**Agent:** FINDER sub-agent (Opus). Started 2026-08-21. STATUS: IN PROGRESS.
+**Agent:** FINDER sub-agent (Opus). 2026-08-21. **STATUS: COMPLETE — all six municipalities swept, hunt record written.**
 
 > This file is written incrementally. If it ends mid-sweep, the sweep was cut short.
 
@@ -154,8 +154,171 @@
 
 ---
 
-## 2. Lincoln
-_pending_
+## 2. Lincoln (Town of Lincoln — Beamsville, Vineland, Jordan, Campden)
+
+**Site shape:** **Drupal** (`www.lincoln.ca`), path form `/section/sub/page` plus short vanity aliases (`/PropertyTaxRelief`, `/seniors`, `/Parking`). `robots.txt` is the Drupal default. Sitemap is a **sitemap index**: `https://www.lincoln.ca/sitemap.xml` → LOADED-OK 300 bytes → children `?page=1` (LOADED-OK, 40,041 bytes) and `?page=2` (LOADED-OK, 14,193 bytes) = **2,613 URLs**, of which 318 are non-event pages. Index `<lastmod>2026-08-21T12:30:01-04:00`. Drupal serves a real `Last-Modified` per page — used throughout below.
+**Town office:** 4800 South Service Road, Beamsville, ON L3J 1L3 · **info@lincoln.ca** · **905-563-2799** · after-hours urgent infrastructure 905-641-0971 · Mon–Fri 8:30 am–4:30 pm. Public Works: 4800 South Service Rd, **publicworks@lincoln.ca**. Recreation: **recreation@lincoln.ca**, 905-563-2799 ext. 441.
+> ⚠ **LIVE CONTEXT (as of this sweep):** every lincoln.ca page carries a site-wide alert — *"Updated: August 11, 2026 - 8:37am · Alert level: Medium · **The Town remains in a State of Emergency due to recent flooding.**"* Expect flood-related discretionary relief (expanded waste collection is named) that is not in any standing programme.
+
+### Compassionate Relief Due to Sickness or Extreme Poverty ⭐ (the brief's question — ANSWERED)
+- **What it is:** cancellation or reduction of property taxes for an owner who cannot pay because of sickness or extreme poverty.
+- **Who runs it:** **NOT the Town.** The application goes **directly to the Assessment Review Board (ARB)**, a provincial tribunal. Lincoln publishes it and provides an information sheet. Municipal (publisher) + provincial (decider).
+- **Which municipality:** published by the Town of Lincoln; the ARB route itself is province-wide.
+- **Catchment:** property owners.
+- **Disability hook (QUOTED):** > "Property owners who are **unable to pay property taxes due to sickness or extreme poverty** can apply for a cancellation or reduction of property taxes."
+- **THE MECHANISM — this is the brief's open question, settled:** it is **NOT** the s.357/358 municipal route. Lincoln keeps them as two separate items on the same page. Verbatim: > "Applications for this relief must be submitted by the property owner **directly to the Assessment Review Board (ARB)**." The s.357/358 item is separate and is for "damage, fire or demolition," submitted by email to the Tax Clerk.
+- **Deadline (QUOTED):** > "The deadline to file an application to the ARB for relief due to sickness or extreme poverty is **February 28 of the year after the year for which the application is being made. For example, applications for relief for 2026 property taxes must be filed with the ARB by February 28, 2027.**"
+- **How to apply (QUOTED, all three filing methods):** > "Applications on the ARB application form may be submitted using one of the following filing methods: **e-filed at tribunalsontario.ca/arb/e-file-an-appeal** · **emailed to arb.registrar@ontario.ca** · **mailed to: Assessment Review Board, 15 Grosvenor Street, Ground Floor, Toronto, Ontario M7A 2G6**"
+- **URLs:**
+  - Parent: `https://www.lincoln.ca/PropertyTaxRelief` — LOADED-OK (301→200), **204,659 bytes**, `Last-Modified: Fri, 21 Aug 2026 15:37:38 GMT`
+  - Child (Town's own info sheet): `https://www.lincoln.ca/sites/default/files/2025-12/Town%20of%20Lincoln%20-%20info%20sheet%20-%20Property%20Tax%20Relief_0.pdf` — **the path itself carries the date `2025-12`**
+  - Child (ARB's own sheet): `https://tribunalsontario.ca/documents/arb/EN_Info-Sheet-Sickness-or-Extreme-Poverty.pdf`
+  - Child (s.357 form): `https://www.lincoln.ca/sites/default/files/2022-11/Sec.%20357%20Form%20-%20blank.pdf`
+- **Contact:** Tax Clerk / Finance team, Town of Lincoln, 905-563-2799, info@lincoln.ca.
+- **Currency evidence:** the Town's own info sheet is filed under **2025-12**; the worked example on the page uses **2026 / February 28, 2027**; live `Last-Modified` 2026-08-21.
+- **Confidence:** **high.**
+- **Already carried?** No match. New.
+
+### Tax Deferral for Low-Income Seniors and Low-Income People with Disability — Lincoln publishes the FULL eligibility test, and it is the only one of my six that does
+- **What it is:** an annual deferral of all or part of your **property tax increases**.
+- **Who runs it:** Niagara Region (rules) — the Town of Lincoln is the counter and the eligibility contact. Regional + municipal.
+- **Catchment (QUOTED IN FULL):** > "If you are **65 years of age or older and in receipt of the Guaranteed Income Supplement** **or** **a person with disability and in receipt of ongoing benefits under the Ontario Disability Support Program** and **own your principal residence in Niagara**, you may be eligible for an **annual deferral of either all or part of your property tax increases**."
+- **Disability hook:** the ODSP clause above — **ongoing ODSP benefits + own your principal residence in Niagara**. There is no age floor on the disability stream.
+- **Cost / value:** a deferral of tax **increases**, not the whole bill and not a rebate. Amount not published.
+- **How to apply (QUOTED):** > "To determine your eligibility to receive a property tax deferral, **contact the Tax Clerk at the Town of Lincoln**." The Region's page is linked with a precise navigation instruction: > "Visit the Region of Niagara's website, and **under Tax relief programs, click 'Low-income seniors and low-income disabled persons'**."
+- **URLs:** `https://www.lincoln.ca/PropertyTaxRelief` — LOADED-OK, 204,659 bytes, `Last-Modified: 2026-08-21`. Region: `https://niagararegion.ca/government/budget-taxes/default.aspx`.
+- **Contact:** Tax Clerk, Town of Lincoln, 905-563-2799, info@lincoln.ca, 4800 South Service Road, Beamsville L3J 1L3.
+- **Confidence:** **high. This page is the single best municipal tax-relief page in my six and should be the model.** It also carries the Ontario Senior Homeowners' Property Tax Grant (up to $500/yr, income-tested, claimed on the tax return "even if you don't have income to report"), the charity rebate, and the Farm Property Tax Program.
+- **Already carried?** No match. New.
+
+### Lincoln Pre-Authorized Payment Plans — written FOR fixed-income households
+- **What it is:** interest-free spreading of the property tax bill, including a 12-month option added specifically for fixed-income residents.
+- **Who runs it:** Town of Lincoln — municipal.
+- **Disability hook:** none in eligibility, but the Town states the intent verbatim: > "**New for 2024: A 12-month plan** where payments are withdrawn monthly from January to December. This plan allows taxpayers to make monthly payments more evenly throughout the year, interest-free. **It's just one way we are making it more manageable for families or individuals on a fixed income**, looking to plan more easily for regular expenses and manage their household budgets."
+- **Also published:** a 10-month plan (Jan–Oct); an instalment plan (Feb, Apr, Jul, Sep); **and a pre-authorized plan for accounts already in arrears** (with interest; arrangements via the Tax Clerk). Requires the property not be in arrears for the interest-free plans.
+- **How to apply:** application forms on the Town's website, submitted by email with a void cheque.
+- **URLs:** `https://www.lincoln.ca/PropertyTaxRelief` — LOADED-OK, 204,659 bytes. **Confidence:** high. **Already carried?** No match. New.
+
+### Lincoln summer camp — a REAL inclusion route, on the registration form ⭐ (best of my six)
+- **What it is:** Lincoln asks about disability at registration and gives a named phone extension for extra support.
+- **Who runs it:** Town of Lincoln, Recreation — municipal.
+- **Ages:** camps for ages **4–16** (summer, winter break, March break, PA days). Ratios published: **1:6 for ages 4–6, 1:10 for ages 7–12**.
+- **Disability hook (QUOTED IN FULL from the 2026 Summer Camp Parent Handbook):**
+  > "All programs and services offered by the Town of Lincoln strive to be fully accessible and inclusive to all members of our community. **If your child has any type of special consideration** or if there is any information that might help us plan a more inclusive program, be sure to let us know by **filling out the section online or in person during registration**. For our purposes **'special needs and considerations' include intellectual and physical disabilities, attention and behaviour concerns, allergies and medication use.** All information requested will remain confidential and is requested only so that we can provide the best support for your child."
+  > "**If your campers requires extra support to participate in the program please call 905-563-2799 ext. 283.**"
+- **Cost / value:** not published on the page (registration is through PlayLincoln). Off-site trips: "There is **no additional cost** for off site trips."
+- **How to apply:** register on **PlayLincoln**. 2026 residents opened **March 30, 2026** (6 p.m. ages 4–6; 7 p.m. ages 7+); non-residents **April 13, 2026**. Waitlists are used and additional spots may be added: > "If there are enough waitlisted participants, additional camp spots may be added."
+- **Medication route (published, and it matters for a medically complex child):** > "You complete a **medication administration form** · The label on the medication bears the camper's name · You send enough medication for the whole day… All medication is **supervised by the Head Leader**."
+- **Behaviour policy (published, and softer than Pelham's or West Lincoln's):** > "In the case of unacceptable behaviour, **one-to-one discussions, verbal warning/redirection and 'time outs' will be the primary method** of behavioural management… **Continued defiance** of behaviour expectations by a camper **may result in the removal** of… **Behavioural concerns will be treated with confidentiality.**"
+- **URLs:**
+  - Parent: `https://www.lincoln.ca/parks-forestry-recreation-culture/program-registration/camp` — LOADED-OK, **191,400 bytes**, `Last-Modified: Fri, 21 Aug 2026 15:28:14 GMT`
+  - Child (PDF): `https://www.lincoln.ca/sites/default/files/2026-05/2026%20Summer%20Camp%20Parent%20Handbook.pdf` — LOADED-OK, **2,391,282 bytes**, 6 pages, PDF metadata `D:20260508190701+00'00'`
+- **Contact:** **recreation@lincoln.ca**; extra-support line **905-563-2799 ext. 283**; general recreation ext. 441.
+- **Currency evidence:** handbook created **2026-05-08**; the file path itself is `2026-05`; 2026 registration dates on the page.
+- **Confidence:** **high.**
+- **Already carried?** No match. New.
+> **Compare across my six:** Lincoln **asks and offers** (registration field + ext. 283). Pelham **requires the family to supply a support person** or the child is barred. West Lincoln publishes a **behaviour bar with no offer at all**. Same region, three completely different postures.
+
+### Lincoln "Affordable Access" — three named charity routes, ONE OF WHICH IS DEAD ⚠
+- **What it is:** the Town's own page listing outside funders that will pay a child's sport/recreation/culture fees.
+- **Who runs it:** page is the Town's (municipal); the programmes are charity/regional.
+- **URL:** `https://www.lincoln.ca/events-our-community/grant-opportunities/affordable-access` — LOADED-OK, **186,462 bytes**, `Last-Modified: Fri, 21 Aug 2026 15:33:14 GMT`. Sits under **Events & Our Community → Grant Opportunities**, i.e. **nowhere near recreation or camp** — a family looking for camp help will not find it.
+- **Two entries are LIVE:**
+  - **Canadian Tire Jumpstart** — as published: "Financial assistance is available for **children ages 4-18 years** to participate in organized sports and recreation programs." → `https://jumpstart.canadiantire.ca`
+  - **KidSport Ontario** — as published: "grants to **children 18 years or younger** from families facing financial barriers… **grants of up to $250 per eligible child, per year (January 1st – December 31st)** towards sport registration fees." → `kidsportcanada.ca/ontario/provincial-fund/`
+  - **Phase A's "Lincoln → Jumpstart/KidSport" is CONFIRMED first-party.**
+- **⚠ One entry is DEAD, and I have the dated first-party artifact.**
+  - Lincoln still publishes: > "**ProKids** — Niagara's ProKids program supports the participation of eligible children and youth 0 to 17 in the sport, recreational or cultural activity of their choice… It is delivered through a partnership between the Niagara Region and the **YMCA of Niagara**. For information visit `https://ymcaofniagara.org/programs/community-initiatives/prokids/`"
+  - **That URL now 301-redirects to a PDF** — LOADED-OK, 481,608 bytes, `Last-Modified: Fri, 21 Apr 2023 20:55:05 GMT`: `https://ymcaofniagara.org/wp-content/uploads/2023/04/S.03_17_Letter-to-Community-Partners_April-2023.r2.pdf`. It is a **Niagara Region letter on Region letterhead, dated April 21, 2023**, and it says, verbatim:
+    > "Niagara Region is launching the **Niagara Kids Benefit, a rebrand of the ProKids program formerly administered through the YMCA of Niagara**. This benefit continues to support youth up to age 17 who reside in Niagara to participate in sports, recreation and arts programs of their choice. **Eligibility for the Niagara Kids Benefit is specific to Ontario Works recipients** and is part of broader social investments provided by Niagara Region."
+    > "The YMCA will continue to process and serve applicants that applied to ProKids **up until April 21, 2023**."
+    > "**Effective May 1, 2023**, families who are interested in applying for the Niagara Kids Benefit will need to apply by: Completing an application **on-line through the Discretionary Benefits Portal** located at Ontario Works Discretionary Health Benefits (`https://www.niagararegion.ca/social-services/ontario-works/discretionary-benefits.aspx`). **If the portal is not accessible, apply directly through the Ontario Works Discretionary Team by calling 905-641-9960 ext. 6072.**"
+  - **THE ELIGIBILITY TRAP — this is the part that matters most for a disability audience:** ProKids served "low-income families" broadly. **The Niagara Kids Benefit is Ontario Works–specific.** A household on **ODSP but not OW** may no longer qualify. A family that reads Lincoln's page, applies to a dead YMCA programme, and is then told the successor is OW-only has lost a season.
+  - **Successor programme (carry this instead):** **Niagara Kids Benefit**, Niagara Region Community Services / Social Assistance and Employment Opportunities, 1815 Sir Isaac Brock Way, PO Box 344, Thorold ON L2V 3Z3, **905-980-6000 / 1-800-263-7215**; Discretionary Team **905-641-9960 ext. 6072**; apply via the Discretionary Benefits Portal.
+  - **Currency evidence:** the letter's PDF metadata is `D:20230421165408-04'00'`; the redirect target's `Last-Modified` is 2023-04-21. **The stale text has been live on lincoln.ca for over three years.**
+  - **Confidence:** **high** that ProKids-as-published is dead and that the successor is OW-specific — I have the Region's own dated letter.
+  - **Already carried?** No match for ProKids, Niagara Kids Benefit, KidSport or Jumpstart-Niagara. New.
+
+### Lincoln Winter Sidewalk Maintenance — a Town programme that REPLACED the resident-clearing by-law ⭐
+- **What it is:** the Town clears all Town-owned sidewalks, and **residents are explicitly not required to** and **will not be ticketed** — the 1970s by-law is no longer the operative rule.
+- **Who runs it:** Town of Lincoln Public Works, via contractors — municipal.
+- **Catchment:** all Town-owned sidewalks — "28+ km" of Primary (Class 1) and "53.7+ km" of Secondary (Class 2).
+- **Disability hook:** the programme's stated origin is disability/mobility. Verbatim: > "Many municipalities across Ontario have been struggling to meet the needs of **residents that don't rely on the road network for mobility. These residents require more frequent use and clearing of the sidewalks** during the winter months." And: > "the Town has developed a winter maintenance program that will **ensure all community members have access to the transportation network year-round**."
+- **The resident's obligation — QUOTED, and this is the line a family needs:**
+  > "The Town-owned sidewalk in front of your house will be cleared as required under the Ontario Regulations and **our Pilot Program response. Residents can clear their sidewalks in advance of the Town's response, but this is not required. Properties with accumulated snow on the Town-owned sidewalks will not be ticketed.**"
+- **The honest limits — QUOTED:** Primary: "start service when accumulation exceeds 5cm, but service may not start until accumulation exceeds 8cm… **completed within 48hrs of the end of snowfall**." Secondary: "**cleared within 48hrs** after an event's end and meets or exceeds 8cm." Both: "**Significant Winter Events will result in longer response times.**" And: > "**While we are addressing the entire Town, response times may take longer than residents are used to.**"
+- **URLs:** `https://www.lincoln.ca/services/roads-transportation/snow-ice-removal/winter-sidewalk-maintenance` — LOADED-OK, **198,876 bytes**, `Last-Modified: Fri, 21 Aug 2026 16:50:03 GMT`. Parent `…/snow-ice-removal` — LOADED-OK, 187,085 bytes. Siblings `/keep-it-clear`, `/declaring-significant-weather-event`.
+- **Currency evidence:** seven service-area maps all labelled **2025** (Beamsville North B1/B2, Beamsville South, Campden, Jordan, Vineland V1/V2); supporting documents are a **2021** staff report and presentation. Live `Last-Modified` today.
+- **Confidence:** **high** on the content. **Medium on permanence** — the Town's own words call it a "**Pilot Program**" while the narrative calls it "a winter maintenance program," and the only council artifacts are from 2021. Whether it has been made permanent is **not settled from the web**.
+- **Already carried?** No match. New.
+
+### Community Care of West Niagara
+- **What it is:** local social service, homelessness prevention and emergency assistance for west Niagara.
+- **Who runs it:** Community Care of West Niagara — charity. Named first-party by the Town.
+- **Catchment:** Lincoln/west Niagara. **Two locations published:** **4309 Central Avenue, Beamsville** and **3831 Victoria Avenue, Vineland**.
+- **Disability hook:** none published by the Town. Routing knowledge.
+- **How to apply:** **905-563-5822**.
+- **URLs:** `https://www.lincoln.ca/services/social-supports-and-services` — LOADED-OK, **186,716 bytes**, `Last-Modified: Fri, 21 Aug 2026 15:24:27 GMT`. Child page `/housing-and-homelessness`.
+- **Confidence:** medium-high (named + addressed + phoned first-party; the charity's own site not swept). **Already carried?** No match. New.
+- Same page also routes: **2-1-1 / 211.ca** (Niagara Assertive Street Outreach; housing and homelessness; unsheltered-in-cold-weather concerns) and **Niagara Region 1-800-263-7215**. Note this page is **near-identical in structure to Grimsby's** emergency-support page — the west-Niagara towns share a template, with the local charity swapped (GBF Community Services in Grimsby, Community Care of West Niagara in Lincoln, Pelham Cares in Pelham, West Lincoln Community Care in West Lincoln).
+
+### Lincoln Seniors' Club
+- **What it is:** a 55+ social and recreation club at the Lincoln Community Centre.
+- **Who runs it:** Town of Lincoln — municipal.
+- **Ages:** "Older adults **55+** and up."
+- **Cost / value:** > "The **annual $20 membership fee** provides opportunities to participate in daily activities."
+- **How to apply:** buy membership at the Lincoln Community Centre, **4361 Central Avenue**, Mon–Fri 8:30 a.m.–4:30 p.m.; **905-563-2799 ext. 441** or recreation@lincoln.ca.
+- **Accessibility (published):** the Lincoln Community Centre is listed as "**Wheelchair accessible**", fully air conditioned, auditorium with raised stage, kitchen facilities.
+- **URLs:** `https://www.lincoln.ca/seniors` — LOADED-OK, **188,945 bytes**, `Last-Modified: Fri, 21 Aug 2026 16:33:18 GMT`. **Confidence:** high. **Already carried?** No match. New.
+
+### Lincoln accessibility — a NAMED external accessibility consultant (unique in my six)
+- **JAAC membership as Lincoln states it:** > "a partnership between **6** communities in Niagara: Thorold, Pelham, Niagara-on-the-Lake, Lincoln, West Lincoln, and Grimsby." (Pelham says seven, adding Port Colborne — see the Pelham section.)
+- **Named contact, published with direct phone and email:** > "**Donna Herrington, Accessibility Consultant, donna@theherringtongroup.ca, 905-380-4782**" — for the "Accessibility Matters Here" campaign. Also `facebook.com/JAACNiagara`.
+- **Committee composition, published:** > "Having an active Joint Accessibility Advisory Committee, wherein **the majority of the members have a disability**, and who offer diverse perspectives."
+- **Elections commitment, published:** > "Committing to help improve access to municipal elections by considering more accessible voting locations, as well as **directly going to electors when necessary, to enable them to vote**."
+- **URL:** `https://www.lincoln.ca/accessibility` — LOADED-OK, **187,553 bytes**, `Last-Modified: Fri, 21 Aug 2026 15:24:42 GMT`. Confidence high. **Already carried?** No match.
+
+### VERIFIED ABSENCES — Lincoln
+
+**C1. ⚠⚠ LINCOLN'S TRANSIT PAGE IS STALE ON EVERY OPERATIONAL FACT — Phase A CONFIRMED VERBATIM.**
+- **Claim:** the Town of Lincoln's live Transit page publishes a discontinued brand, a discontinued operator's contact details, and **wrong fares**.
+- **Grain:** the single page `/services/roads-transportation/transit` — Lincoln's entire published transit content.
+- **Method:** `curl --compressed` + full-DOM text; cross-checked against `https://nrtransit.ca/microtransit/` (LOADED-OK, 60,597 bytes) and against Grimsby's own transportation page (LOADED-OK, 99,684 bytes).
+- **Source:** `https://www.lincoln.ca/services/roads-transportation/transit` — LOADED-OK, **190,342 bytes**, `Last-Modified: Fri, 21 Aug 2026 15:27:14 GMT`. **⚠ Note the trap: the `Last-Modified` header says TODAY. It is a Drupal render timestamp, not a content-edit date. The header is worthless as a freshness signal here — only the content betrays the staleness.**
+- **The stale facts, verbatim:**
+  > "**NRT OnDemand** — **uLinc has been discontinued in Lincoln** and replaced with Niagara Region Transit OnDemand… NRT OnDemand is a **ridesharing pilot project** for communities in West Niagara."
+  > "**$3 for trips within Lincoln** · **$6 for trips to other communities** (available to residents of Grimsby, Lincoln, Pelham, Wainfleet and West Lincoln)"
+  > "Customer Service — Call **289-302-2172** — Email **support-niagara@ridewithvia.com**"
+  > "NRT OnDemand operates year-round. **Monday to Saturday: 7 a.m. - 10 p.m.** Sunday: Closed"
+- **What is actually true now (per nrtransit.ca and Grimsby's page):** the brand is **Niagara Transit Plus / Microtransit**; the fare is a **single harmonized $3.50** for both intra- and inter-municipal trips; hours are **7 a.m. – 11 p.m.**; the customer line is **1-833-678-5463**.
+- **Cost to a family:** a Lincoln resident budgets $6 for a trip to a Grimsby medical appointment and $3 locally; the real fare is $3.50 either way. They are also given a **third-party operator's phone number and email** that the Region no longer routes through, and told service ends at 10 p.m. when it runs to 11.
+- **The one useful thing on the stale page:** it independently corroborates that microtransit **does** serve trips *within* a west-Niagara town ("$3 for trips **within Lincoln**"), which is evidence **against** West Lincoln's claim that there is no local service (see absence B10).
+- **Also absent:** Lincoln's transit page **never mentions the specialized-transit in-town exclusion at all.** It says only that riders "will not experience any changes to bus routes and schedules as well as OnDemand and **specialized transit services**." A Lincoln resident with a disability is not told, anywhere on lincoln.ca, that specialized transit **cannot** carry them within Lincoln. Confidence: high.
+
+**C2. No windrow / driveway snow-clearing programme, and I could NOT date a discontinuation — the brief's Lincoln windrow lead is UNCONFIRMED.**
+- **Claim as I can support it:** there is **no windrow programme on lincoln.ca today**, and **no page mentions windrows at all**.
+- **Grain:** the full `/services/roads-transportation/snow-ice-removal` branch (parent + Keep It Clear + Winter Sidewalk Maintenance + Declaring a Significant Weather Event) plus the 318 non-event URLs.
+- **Method:** loaded the snow parent and the sidewalk child in full; `grep -ci windrow` over the raw HTML of all three loaded Lincoln winter/transit pages → **0, 0, 0**; keyword-grepped the 318-URL non-event list for `windrow|driveway|snow` → only the four snow pages above.
+- **Source:** `https://www.lincoln.ca/services/roads-transportation/snow-ice-removal` — LOADED-OK, **187,085 bytes**, `Last-Modified: Fri, 21 Aug 2026 15:27:14 GMT`.
+- **"No programme" vs "no help" — and the important distinction from Grimsby/West Lincoln:** Lincoln's snow page **never mentions driveways at all.** It is a **SILENCE**, not a refusal. Grimsby and West Lincoln both wrote "the Town will not remove snow from your driveway; if you have a medical condition contact family, neighbours or contractors." Lincoln wrote nothing. So a Lincoln family has no published answer either way, and there is no evidence of a discretionary route.
+- **What I could NOT settle, stated plainly:** I found **no first-party dated artifact** — no council minute, no staff report, no news post — establishing that Lincoln ever ran a windrow pilot or that it was discontinued. The Town's escribe/agenda archive was not searched (it is JS-driven and outside what direct URL probing reaches). **The discontinuation date is unknown. Do not carry the claim.** The only "pilot" language I found on Lincoln's winter pages attaches to the **sidewalk** programme, not to windrows — it is plausible Phase A conflated the two, but I cannot show that either.
+
+**C3. No MUNICIPAL recreation fee-assistance programme — the help is entirely third-party and one third of it is dead.**
+- **Grain:** the `/parks-forestry-recreation-culture/*` branch plus the Affordable Access page plus the 318 non-event URLs.
+- **Method:** URL-list grep (`fee|subsid|assist|afford|financ|waive|bursar|scholar|discount`) → `/events-our-community/grant-opportunities/affordable-access`, `/build-invest/building-and-renovating/building-fees-charges`, `/council-administration/budget-finance/fees-and-charges`, `/Sanitary-Backwater-Valve-Pilot-Subsidy-Program`, `/services/waterwastewater-billing/refund-requests-or-transfer-payment`; plus full reads of the camp page and handbook.
+- **"No programme" vs "no help":** the Town funds nothing itself. It **points** at Jumpstart (live), KidSport (live, up to $250/child/yr) and ProKids (**dead since 2023**). And it files that page under *Grant Opportunities*, not under Recreation — so the family most likely to need it is least likely to find it.
+
+**C4. No municipal vulnerable-person / special-needs registry — Fire and Emergency Management checked.**
+- **Grain:** the `/services/fire-emergency-services/*` branch (Fire Department, Fire Prevention, Fire Station Locations, Fire Incident Reports, Fire Department Fees & Charges, Non-Emergency Contact, Firefighter Recruitment, Emergency Management + Make a Plan / Build a Kit / Stay Informed, Niagara West Fire shared-services pilot) plus `/EmergencyManagement`, `/EmergencyPreparedness`, `/emergency-updates`, `/EmergencyManagement/cooling-spacesextreme-heat`.
+- **Method:** URL-list grep over 318 non-event URLs for `registry|vulnerab|special.need|register` → no registry page. Confidence medium-high (the fire pages' bodies were not all read; the grain is the URL set).
+
+**C5. No accessible-parking benefit beyond the provincial permit.**
+- **Grain / method:** URL-list grep (`parking`) → `/Parking`, `/paid-parking`, `/services/municipal-law-enforcement/…parking-and-tow-related`. The accessibility page mentions permits only as enforcement: "**Enforcing new penalties for counterfeiting and misuse of Disabled Person Parking Permits.**" No exemption, no free/extended parking, no on-street designated-space request route found. Confidence medium (the two parking pages' bodies were not read line-by-line).
+
+**C6. No standing water/utility hardship relief; no home-accessibility or ramp grant.**
+- **Grain / method:** URL-list grep over 318 URLs. What exists: `/waterrates/*` (rates, billing cycles, bulk water), `/services/water-and-wastewater-services/water/high-consumption`, `/water-leak-prevention`, `/services/waterwastewater-billing/refund-requests-or-transfer-payment`, and a **`/Sanitary-Backwater-Valve-Pilot-Subsidy-Program`** — a **flood-protection plumbing subsidy**, not an accessibility or affordability programme (though a real household subsidy worth noting, and topical given the State of Emergency). Grant pages are `/Events/grant-opportunities/grow-prosper-belong-fund` and `/whipple-trust-fund` — both community/organisation grants. Confidence medium-high.
+
+---
 
 ## 3. West Lincoln (Township of West Lincoln, Smithville)
 
@@ -301,8 +464,106 @@ _pending_
 
 ---
 
-## 4. Wainfleet
-_pending_
+## 4. Wainfleet (Township of Wainfleet)
+
+**Site shape:** **Drupal / "CiviKit"** (`www.wainfleet.ca`). Sitemap `https://www.wainfleet.ca/sitemap.xml` — LOADED-OK, **6,626 bytes, 344 URLs** (a flat urlset, no index). Enumerated + keyword-grepped. Roughly a third of the sitemap is the community calendar and another third is road-closure notices; the substantive page count is small. Drupal serves a real `Last-Modified` but, as with Lincoln, it is a **render** timestamp (everything reads as today) and is useless as a freshness signal — content dates only.
+**Township office:** **31940 Highway #3, PO Box 40, Wainfleet, ON L0S 1V0** · **905-899-3463** · fax 905-899-2340 · Mon–Fri 8:30 a.m.–4:30 p.m., closed holidays. **Tax: taxdept@wainfleet.ca, 905-899-3463 ext. 222** (also `cperri@wainfleet.ca` on the tax page).
+**Structural note that governs everything below:** Wainfleet is the **only one of my six that is not a JAAC member** (Grimsby, Lincoln, NOTL, Pelham, West Lincoln + Thorold, and per Pelham also Port Colborne). It runs an **Age-Friendly Advisory Committee** instead — an age lens, not a disability lens.
+
+### Wainfleet Age-Friendly Advisory Committee — a curated referral list that is the best thing on the site ⭐
+- **What it is:** a Council advisory committee whose page publishes a short, curated list of the outside programmes a Wainfleet older adult or disabled resident actually needs.
+- **Who runs it:** Township of Wainfleet — municipal. "The committee collaborates with the Wainfleet Seniors and **Age-Friendly Niagara**."
+- **Which municipality:** Township of Wainfleet.
+- **Disability hook:** indirect — the committee's mandate is age, but its published resource list is squarely disability/home-support.
+- **The resources it names, with the URLs it publishes (this is the value):**
+  - **Niagara Renovates Program** → `https://www.niagararegion.ca/government/incentive-programs/affordable-housing/renovations.aspx` — **the regional home-repair/accessibility-modification programme.** This is the *only* first-party municipal pointer to a home-accessibility grant I found anywhere in my six.
+  - **Happy In My Home (Community Support Services of Niagara)** → `https://happyinmyhome.ca/`
+  - **Ontario Health atHome** → `https://ontariohealthathome.ca/`
+  - **Niagara Seniors Services** → `https://www.niagararegion.ca/living/seniors/`
+  - Also: Hamilton Niagara Haldimand Brant Health Services, McMaster Optimal Aging Portal, Ministry for Seniors and Accessibility, "A Guide to Programs and Services for Seniors", Ontario Tax Talk Webinars.
+- **Members published by name:** Councillor Van Vliet; Allison Stapleton (Chair); Lynn Gibson (Vice-Chair); Deanna Flagg; Maureen Grace; Katharina Krause.
+- **How to engage:** committee meetings are open to the public; 2026 schedule and agenda packages in the Council and Committee Calendar. A live survey: "Are you a senior living in Wainfleet? We want to hear from you!"
+- **Also on this page:** **2026 Wainfleet Senior of the Year Award** — nominations Feb 1 – Mar 31, 2026 (now closed), partnered by the Township, the Age-Friendly Advisory Committee and the Wainfleet Senior Centre.
+- **URLs:** `https://www.wainfleet.ca/town-hall/committees/age-friendly-advisory-committee` — LOADED-OK, **163,136 bytes**.
+- **Contact:** Township, 905-899-3463.
+- **Currency evidence:** 2026 committee term, 2026 meeting schedule, 2026 Senior of the Year dates. **Fresh.**
+- **Confidence:** high. **Already carried?** grep: no match for Niagara Renovates, Happy In My Home, CSSN, Age-Friendly Niagara. **All new.**
+> **Lead for another modality:** *Niagara Renovates* deserves a full deep-dive — it is a regional forgivable-loan/grant for repairs and **accessibility modifications** and it is the answer to "how do I pay for a ramp" across all twelve municipalities. This finder surfaced it but did not sweep it (regional, out of my municipal scope).
+
+### Wainfleet property tax — the Township DOES point at the disability relief (unlike Grimsby, Pelham and NOTL) ⚠ but in a collapsed accordion
+- **What it is:** the Township's pointer to the regional and provincial tax rebate/deferral programmes.
+- **Who runs it:** Niagara Region and other levels of government (rules); Wainfleet is the counter.
+- **Disability hook (QUOTED IN FULL — this is the whole published text):**
+  > "**Tax Relief Programs** — Niagara Region and other levels of government offer tax rebates and deferral programs for **seniors, low-income, people with disabilities**, registered charities, heritage properties and farmlands. Please visit the Niagara Region site for further information and how to apply."
+- **Cost / value / deadline:** none published. The only link is `https://www.niagararegion.ca/government/budget-taxes/default.aspx?topnav=1` — the Region's generic budget-and-taxes landing page (**same weak target as West Lincoln's**).
+- **How to apply:** not published by the Township.
+- **The municipal counter (what a family actually needs):** **taxdept@wainfleet.ca**, **905-899-3463 ext. 222**, 31940 Highway #3, PO Box 40, Wainfleet ON L0S 1V0.
+- **Related published facts:** interim bill mailed first week of February, instalments due last business day of February and April; final bill mailed first week of July, instalments last business day of July and September. Penalty/interest **1.25% monthly**. MPAC **Request for Reconsideration** is free with a **February 28** deadline; a further **ARB appeal costs money** and must be filed **within 90 days of the RFR decision mailing date**. E-billing "upcoming launch."
+- **URLs:** `https://www.wainfleet.ca/taxes` — LOADED-OK, **182,865 bytes**.
+- **Confidence:** high on the text; low on operational usefulness.
+- **Already carried?** No match. New.
+> ⚠ **TRAP, THIRD INSTANCE:** this text is inside `aria-expanded="false"` / `aria-hidden="true"` accordion markup. Recovered from the DOM by `curl --compressed` + full-DOM extraction. Invisible without a click. (Same pattern found on West Lincoln's tax-relief page and Pelham's camps page.)
+
+### Wainfleet Seniors Drop-in Centre — free, no membership
+- **What it is:** a free twice-weekly drop-in with exercise, euchre and dominoes.
+- **Who runs it:** the Wainfleet Seniors group, at a Township facility. Published on the Township site; the contact is a private individual, so treat as community-run.
+- **Which municipality:** Township of Wainfleet.
+- **Catchment / location (QUOTED):** > "The Wainfleet Seniors Drop-in Centre is located in the **Friendship Room at the Wainfleet Arena**. The center is open **Mondays and Wednesdays from 12:00 - 4:00 p.m.**"
+- **Disability hook:** none; age-oriented.
+- **Cost / value (QUOTED):** > "**refreshments are provided at no charge and no membership is required.**"
+- **How to apply:** just attend. > "For more information contact **Kathy Emery at 905-414-8176** or by email @ **akemery2000@gmail.com**"
+- **URLs:** `https://www.wainfleet.ca/living-here/seniors` — LOADED-OK, **148,844 bytes**.
+- **Confidence:** medium-high (published first-party; the contact is a personal mobile/gmail, which suggests a volunteer group and a real risk of drift). **Already carried?** No match. New.
+- **Also visible in the community calendar (free programming, worth knowing):** *Free Skate — Seniors*, *Free Skate — Tots*, *PA Day Free Skate*, *Public Skating*, *Healthy, Safe, Strong exercise program for seniors (Moore Room)*, *55+ Seniors Information Fair*, *Calling All Seniors*.
+
+### VERIFIED ABSENCES — Wainfleet
+
+**E1. Wainfleet runs NO municipal recreation programmes at all — so there is no fee assistance, and the absence is STRUCTURAL not administrative.**
+- **Grain:** the whole `/recreation-and-culture/*` branch — and it is small: Recreation, Facility Rentals, Parks and Trails, Festivals and Events, Airport, History, Heritage Register, Photo Gallery, Community Flag Raisings, Visiting Wainfleet.
+- **Method:** sitemap enumeration (344 URLs) + keyword grep (`fee|subsid|assist|afford|financ|waive|bursar|scholar|discount|camp|program`) + a full read of the Recreation page.
+- **Source:** `https://www.wainfleet.ca/recreation-and-culture/recreation` — LOADED-OK, **155,615 bytes**.
+- **What the Recreation page actually contains:** the airport commission, NPCA campgrounds, cycling links, fishing and hunting, two golf courses, skydiving, and a list of **volunteer sports groups** — Wainfleet Minor Hockey, Wainfleet Minor Softball, Wainfleet Skating Club, Wainfleet Youth Soccer. **The Township does not run registered programmes or day camps.**
+- **"No programme" vs "no help":** Phase A is correct that Wainfleet has no recreation fee assistance, but the reason matters: **there is nothing to subsidise.** A Wainfleet family's affordability route is the independent sports clubs (each with its own policy), plus **Jumpstart / KidSport / the Niagara Kids Benefit** — none of which Wainfleet publishes. The Township provides free skating instead, which is a real, if narrow, affordability answer. Confidence high.
+
+**E2. ⚠ WAINFLEET'S TRANSIT PAGE IS A THREE-YEAR-OLD PRESS RELEASE AND NOTHING ELSE — Phase A CONFIRMED.**
+- **Claim:** Wainfleet's entire published transit content is the Niagara Transit Commission consolidation announcement. There is **no fare, no service description, no booking route, no microtransit information, and no mention of the specialized-transit in-town exclusion.**
+- **Grain:** the single page `/living-here/transit` — Wainfleet's complete transit content (sitemap grep for `transit` returns this page plus one news notice, "Seeking applications — Niagara Transit Commission Public Advisory").
+- **Method:** `curl --compressed` + full-DOM text extraction; sitemap enumeration; cross-checked against `https://nrtransit.ca/specialized-transit/` (LOADED-OK, 122,940 bytes).
+- **Source:** `https://www.wainfleet.ca/living-here/transit` — LOADED-OK, **148,333 bytes**.
+- **The ENTIRE page body, verbatim — this is all of it:**
+  > "**Consolidated Transit System in Niagara** — Niagara Transit Commission has launched a new consolidated transit system called Niagara Region Transit. Niagara Region Transit will connect all of Niagara through a single transit system by combining the existing Niagara Region Transit, Niagara Falls Transit, St. Catharines Transit, Welland Transit and Fort Erie Transit systems into one transit operator. Although riders will not experience any changes to bus routes and schedules as well as OnDemand and specialized transit services, they might see a change in fare prices and technology helping to align transit fares and services across Niagara. Visit the Niagara Region Transit website for more information or call 1-833-NRT-LINE (1-833-678-5463)."
+- **Dating it:** the consolidation launched in **January 2023**; the text is written in the future/just-happened tense ("has launched", "will connect", "might see a change in fare prices"). **Lincoln's page carries the identical three sentences** — the two towns published the same 2023 Region hand-out and neither has touched it since.
+- **"No programme" vs "no help":** the service exists — `nrtransit.ca/specialized-transit/` lists **Wainfleet** as a Direct Service Zone, and Grimsby's page says NT+ microtransit serves within Wainfleet at $3.50. **Wainfleet tells its own residents none of it.** The only usable fact on the page is the phone number. Confidence: high.
+
+**E3. No municipal snow-clearing assistance — SILENCE, not a refusal, and there are essentially no sidewalks.**
+- **Grain:** the "Winter Control" section of `/living-here/roads` — the Township's only winter-maintenance content (sitemap grep for `snow|winter|sidewalk` returns nothing else).
+- **Method:** `curl --compressed` + full-DOM text (the Winter Control section is inside an "Open all" accordion and **was** recovered); sitemap enumeration.
+- **Source:** `https://www.wainfleet.ca/living-here/roads` — LOADED-OK, **162,003 bytes**.
+- **The entire Winter Control text, verbatim:**
+  > "The Township of Wainfleet is committed to ensuring safe passage for residents, visitors and businesses and ensuring roadways are passable for emergency response vehicles. Please monitor local weather forecasts and **remove all vehicles from Township roads** in order to allow for proper snow clearing and removal operations during storm events. Both the Ontario Highway Traffic Act and the **Wainfleet Parking By-law** include provisions prohibiting vehicles from interfering with snow clearing and removal operations. **When clearing your driveway, please refrain from depositing snow and other debris on any roads, road allowances or in ditches.** This will help keep the view of intersections clear and prevent drifting, damage to small vehicles and blockages that may later cause flooding."
+- **The context that decides the answer:** Wainfleet maintains "approximately **260 centre line kilometres of roadway (37% loose-topped or gravel)**, 400 kilometres of roadside drainage ditches, 220 streetlights" — and its roads are classed **4, 5 and 6** under O. Reg. 239/02, the lowest service classes. **Sidewalks are not mentioned anywhere.** This is a rural township with ditches, not sidewalks.
+- **"No programme" vs "no help":** no programme; **and unlike Grimsby and West Lincoln, no refusal either** — Wainfleet has simply never addressed it in writing. The phrase "When clearing your driveway" assumes the resident does it. There is no exception clause, no medical mention, no charity referral. **Settled as: unpublished silence.** Confidence high (the grain is the Township's complete winter content).
+
+**E4. No sidewalk-clearing obligation or service published — because there is effectively no sidewalk network.**
+- Same grain/method/source as E3. The by-law obligation on a Wainfleet resident is about **not putting driveway snow on the road or in the ditch** and **not parking on the road during a storm** (Wainfleet Parking By-law + Highway Traffic Act). Nothing about clearing a public walk. Confidence medium-high.
+
+**E5. No municipal vulnerable-person / special-needs registry — Fire Services checked page by page.**
+- **Grain:** the whole `/living-here/emergency-services/*` branch, which I enumerated in full from the sitemap: Emergency Services (landing), Calling 911 Tips, Emergency Medical Services, Emergency Preparedness, Police, and Fire Services' six children (Education and Awareness, Fire and Carbon Monoxide Hazards, Fire Safety Equipment, Inspections and Enforcement, Life Safety, Open Air Burning) plus `/fire`, `/fire/about-our-fire-department`, `/fire/volunteer-firefighter-recruitment`.
+- **Method:** sitemap enumeration + keyword grep (`registry|vulnerab|special.need|register`) over all 344 URLs → no registry page.
+- **What exists instead:** the Township's accessibility page links an **"Emergency Preparedness Guide for People with Disabilities and Special Needs"** — a provincial guide, i.e. self-help literature, not a registry. Confidence medium-high (branch bodies not all read; grain is the URL set plus the whole-sitemap grep).
+
+**E6. Wainfleet's accessibility page is the FRESHEST of my six, but publishes no local programme.**
+- It names a **"Township of Wainfleet Multi-Year Accessibility Plan & Report 2026-2031"** — **more current than Grimsby's (2025 reports), Pelham's (2022-2026 plan) or West Lincoln's (2022-2026 plan with a 2022 progress report)**. The sitemap also shows two dated "Public consultation — Wainfleet Multi-Year Accessibility Plan" calendar entries, i.e. the plan was genuinely consulted on.
+- What it offers is process, not programme: a Statement of Commitment, an Accessibility Policy, alternate formats on request, and a feedback route ("in person, by telephone, in writing or by delivering an electronic text by email"). It links AccessOntario, Niagara Facility Accessibility Design Standards, Ontario Accessibility Laws, Planning Accessible Events.
+- **No named accessibility contact person** (contrast Pelham's Clerk with a direct extension, and Lincoln's named consultant). The only route is the general Township line.
+- **Source:** `https://www.wainfleet.ca/accessibility` — LOADED-OK, **153,541 bytes**. Confidence high.
+
+**E7. No accessible-parking benefit, no water/utility hardship relief, no home-accessibility or ramp grant of the Township's own.**
+- **Grain / method:** whole-sitemap keyword grep over 344 URLs (`parking|accessib|ramp|grant|waive|arrear|forgive|credit|hardship|relief|low-income`) plus reads of the tax, accessibility and roads pages.
+- What the grep surfaces: `/parking`, `/living-here/water-services`, `/living-here/user-fees-and-charges`, `/2025fees`, `/2026fees`, and one news notice — **"Restoration and water well decommissioning grant programs"** (an environmental/well grant, not accessibility or hardship). The Township's own fee by-law schedules were not read line-by-line for a discretionary waiver clause, so **that specific question is not settled**.
+- **The one home-accessibility answer for a Wainfleet resident is the regional Niagara Renovates programme**, which the Township publishes on its Age-Friendly Committee page — not on its accessibility page and not on its taxes page. Confidence medium-high.
+
+---
 
 ## 5. Pelham (Town of Pelham — Fonthill, Fenwick, Ridgeville, North Pelham)
 
@@ -433,8 +694,345 @@ _pending_
 
 ---
 
-## 6. Niagara-on-the-Lake
-_pending_
+## 6. Niagara-on-the-Lake (Town of Niagara-on-the-Lake — Virgil, Old Town, St. Davids, Queenston, Glendale)
+
+**Site shape:** **Drupal** (`www.notl.com`), flat-ish paths plus vanity aliases (`/snow`, `/day-camps`, `/accessibility`, `/alarm-assistance-program`).
+> ⚠ **NOTL HAS NO SITEMAP AND NO SITE SEARCH ENDPOINT — and it serves TRUE HTTP 404s carrying ~22 KB of full site chrome.** Probed and confirmed 404-with-chrome on: `/sitemap.xml` (22,034 B), `/sitemap_index.xml` (22,046 B), `/sitemap.xml?page=1` (22,074 B), `/sitemap-xml/` (22,046 B), `/sitemap` (22,034 B), `/jsonapi` (22,035 B), `/jsonapi/node/page` , `/sites/default/files/sitemap.xml` (22,055 B), `/search/node?keys=snow` (22,323 B). Every one is a genuine 404 body — **any length heuristic would score these as "content found."** This is the measured trap from the brief, hit nine times on one host.
+> **Method substituted:** exhaustive link extraction from the homepage DOM (LOADED-OK, 110,237 bytes) → **137 unique internal URLs** recovered, which is NOTL's full primary + secondary navigation. That enumeration is the grain for every NOTL absence below. It is a **weaker grain than a sitemap** — orphan pages not linked from the home nav would be missed — and that limit is stated where it matters.
+**Town office:** **Town Administration Building, 1593 Four Mile Creek Road, P.O. Box 100, Virgil, ON L0S 1T0** · **905-468-3266 ext. 0** · after hours **905-682-2704** · Mon–Fri 8:30 a.m.–4:30 p.m. · **info@notl.com**. Recreation Programs: **programs@notl.com**, **905-468-4FUN (4386)** / 905-468-3266 ext. 402. Fire: **firedepartment@notl.com**. Communications: Marah Minor, communications@notl.com.
+> ⚠ **LIVE CONTEXT:** two site-wide alerts — *Flood Recovery Updates, "Updated: Fri, 08/07/2026 - 20:07, Alert level: High"* and *Flooding Update, "Updated: Fri, 07/31/2026 - 15:22, Alert level: Medium"*. As in Lincoln, expect flood-related discretionary relief outside any standing programme (news items name "expanded flood-related waste collection").
+
+### NOTL Volunteer Talent Bank — Snow Shovelling Assistance ⭐⭐ THE ONLY SNOW HELP IN ALL SIX MUNICIPALITIES
+- **What it is:** the Town matches a resident who needs snow cleared with a registered local volunteer who will do it.
+- **Who runs it:** Town of Niagara-on-the-Lake — **municipal**, run through the Customer Experience team.
+- **Which municipality:** Town of Niagara-on-the-Lake.
+- **Catchment (source's words):** > "**If you or someone you know** could use a helping hand with snow removal, we're here to connect you with local volunteers."
+- **Disability hook — AND THE FINDING IS THAT THERE ISN'T ONE:** the brief asked whether there is a disability or age test. **There is none.** The published text imposes no eligibility criterion at all, and **I loaded the actual request form and read its fields**: `https://www.notl.com/webform/shoveling_assistance` — LOADED-OK (301→200), **150,541 bytes**. Its complete field set is **First Name, Last Name, Address, Phone Number, Email Address**. No disability question, no age question, no income question, no medical attestation. **It is open to anyone who asks.** That is a genuinely unusual and genuinely useful fact.
+- **Ages:** none stated.
+- **Cost / value:** free (volunteer-provided; no fee mentioned anywhere).
+- **How to apply (QUOTED IN FULL):**
+  > "**How it works:** Fill out our **Snow Shovelling Assistance Request Form** online **or give us a call at 905-468-3266 ext. 0**, and our friendly Customer Experience Representatives will help you complete the form. **Once your request is submitted, we'll reach out to our registered volunteers. A willing volunteer will contact you directly to arrange assistance.**"
+  → note the phone path: staff will fill the form out **for** you, which matters for someone who cannot use a web form.
+- **THE EXACT CAVEAT WORDING the brief asked for, verbatim:**
+  > "**Please note: while Town Staff will do their best to match requests with willing volunteers, assistance cannot be guaranteed. Additionally, the Town of Niagara-on-the-Lake is not liable for any actions, omissions, or outcomes related to the volunteer snow shovelling program.**"
+- **What the volunteers actually do (from the volunteer-side copy, which defines the scope):** > "Whether it's **clearing driveways or walkways** during or after a snowfall, your support can make a big impact!" — i.e. **driveways are in scope**, which is precisely what Grimsby and West Lincoln refuse.
+- **How volunteers are recruited (relevant to whether supply exists):** > "Those interested in volunteering to shovel can check the box '**Shovelling Volunteers**' in the form below, and we'll notify you when a resident submits a snow shovelling request." Volunteer sign-up: `https://www.notl.com/form/volunteer-request-form`.
+- **URLs:**
+  - Parent: `https://www.notl.com/recreation-events/volunteer-talent-bank` — LOADED-OK, **163,769 bytes**
+  - Child (the form): `https://www.notl.com/webform/shoveling_assistance` — LOADED-OK, **150,541 bytes**
+  - Also linked prominently from `https://www.notl.com/snow` (LOADED-OK, 187,893 bytes) and from `https://www.notl.com/accessibility` (LOADED-OK, 177,255 bytes) — three separate entry points, which is good information architecture.
+- **Contact:** **905-468-3266 ext. 0**; info@notl.com; Town Administration Building, 1593 Four Mile Creek Road, Virgil.
+- **Currency evidence:** the programme is surfaced as a live feature on the current `/snow` page and on the accessibility page; the request webform is live and accepting submissions (Drupal webform with antibot, POSTing to `/form/shoveling-assistance`). **No dated artifact** — this is the weak point.
+- **Confidence:** **high** that it exists and that the process and caveat are as quoted; **medium** on whether volunteer supply is real in any given winter (the Town says so itself: "assistance cannot be guaranteed").
+- **Already carried?** No match. **New.**
+> **Phase A CONFIRMED and extended.** Phase A had the phone number and the "cannot be guaranteed" phrase. Added here: the actual form URL, its **complete field list** (proving no eligibility test), the phone-assisted intake path, the driveways-and-walkways scope, the liability disclaimer, and the volunteer-recruitment mechanism.
+> **Cross-municipal significance:** this is the **only** programme in my six that answers "I have a disability and cannot clear my snow." Grimsby and West Lincoln refuse in writing, Pelham refuses on resource grounds, Wainfleet is silent, Lincoln is silent on driveways. **NOTL is the outlier and should be named as the model.**
+
+### NOTL Alarm Assistance Program (AAP) — free fire-service home visit, explicit disability eligibility ⭐
+- **What it is:** a firefighter from the Community Risk Reduction Division comes to your home, free, and makes sure your smoke and CO alarms are installed correctly and working.
+- **Who runs it:** **Niagara-on-the-Lake Fire & Emergency Services, Community Risk Reduction Division** — municipal. (The brief said to check the fire service specifically. This is what was there.)
+- **Which municipality:** Town of Niagara-on-the-Lake.
+- **Catchment / disability hook (QUOTED):**
+  > "The Alarm Assistance Program (AAP) is a **free program** intended to assist Niagara-on-the-Lake **homeowners aged 65 and over and anyone with a disability or limited mobility**."
+  > "If you are a senior and own your home **or have a physical disability** and need assistance confirming your home is compliant with the laws surrounding smoke and carbon monoxide alarms, please contact the Niagara-on-the-Lake Fire & Emergency Services Department…"
+  → note the slight inconsistency in the Town's own wording: the headline says "**anyone** with a disability or limited mobility", the how-it-works paragraph narrows to "a **physical** disability". Worth surfacing as-published rather than resolving.
+- **Ages:** 65+, **or** any age with a disability/limited mobility. **Homeowners** — renters are not addressed.
+- **Cost / value:** the **visit and labour are free**. Explicit carve-outs, quoted: > "Please note that there will be a **cost recovery fee for alarms that are supplied and installed by Staff**." and > "Any homes that require new smoke or carbon monoxide alarms to be installed **may be subject to a fee**. For details regarding smoke and carbon monoxide alarm pricing, please call 905-468-3266." Batteries: > "**Please have the necessary batteries ready for our staff to use.**"
+- **What staff will do (published list):** test the alarms; confirm correct locations; **replace batteries including backup batteries in hardwired alarms**; install/replace/relocate **battery-operated** alarms; provide life-safety information.
+- **Hard limit, quoted:** > "if your home contains **hardwired alarms, they must be serviced, replaced or installed by a licensed electrician. CRR staff are not able to replace any defective or expired hardwired smoke or carbon monoxide alarms.**" And hardwired must be replaced with hardwired, not battery.
+- **How to apply:** phone **905-468-3266**, email **firedepartment@notl.com**, or the online **Alarm Assistance Form**. Appointments Mon–Fri 8:30 a.m.–4:30 p.m. > "You will be contacted by Staff **within 2-3 business days**."
+- **It is a STANDING relationship, not one visit (quoted):** > "The Alarm Assistance Program is intended as a **continual program with registered participants receiving an annual phone call** regarding any required assistance to test, check or replace smoke alarms, carbon monoxide alarms, or batteries. **Participants can opt-out or request no further follow-up at any point.**"
+- **URLs:** `https://www.notl.com/alarm-assistance-program` — LOADED-OK, **161,171 bytes**.
+- **Contact:** 905-468-3266; firedepartment@notl.com.
+- **Currency evidence:** live linked from the primary navigation under Fire & Emergency Services; content is operational and internally consistent. No dated artifact.
+- **Confidence:** **high.**
+- **Already carried?** No match. **New.**
+> **This is the closest thing to a "vulnerable person registry" found in any of my six** — participants are *registered* and receive an *annual* call. It is not an emergency-response registry, but for a disabled homeowner it is a recurring, free, in-home safety touchpoint from the fire service.
+
+### NOTL day-camp financial assistance — MUNICIPAL, and it refutes Phase A a second time
+- **What it is:** the Town may cover or reduce camp fees for a NOTL resident who cannot afford them.
+- **Who runs it:** Town of Niagara-on-the-Lake, Recreation Programs — **municipal**.
+- **Catchment (QUOTED IN FULL — this is the whole programme as published):**
+  > "**For Niagara-on-the-Lake residents who may require financial assistance for camp participation, the Town may offer support for those who meet eligibility requirements. Please contact programs@notl.com to inquire.**"
+- **Disability hook:** none. Income/affordability, and the "eligibility requirements" are not published.
+- **Ages:** camp ages as published per programme.
+- **Cost / value:** unpublished. What it offsets is published: **PD Day Camp** resident $44.00 / non-resident $49.25; **March Break Camp (Mar 16–20, 2026)** resident $165.00 / non-resident $183.75; **Winter Break Camp** resident $44.00 / non-resident $49.25 per day — all marked "(2025 rates)". Before Care 7:00–8:45 a.m. and After Care 4:30–6:00 p.m. extra on multi-day camps; **not offered on single-day registrations**.
+- **How to apply:** email **programs@notl.com**. Registration is through **ActiveNet**.
+- **URLs:** `https://www.notl.com/day-camps` — LOADED-OK, **174,728 bytes**.
+- **Contact:** programs@notl.com; **905-468-4FUN (4386)**.
+- **Currency evidence:** 2026 camp dates published (Jan 16 and Feb 13, 2026 PD days; Mar 16–20, 2026 March Break; Dec 22 2025 – Jan 2 2026 Winter Break). **But the fees are labelled "(2025 rates)"** — a small, self-declared staleness.
+- **Confidence:** **high** that the offer exists; **low** on what it delivers (no amount, no test, no form — same shape as Grimsby's).
+- **Already carried?** No match. New.
+> ⚠ **SECOND REFUTATION OF PHASE A.** Phase A recorded no recreation fee assistance in any of the six. **Grimsby has one (in a Canva guide) and NOTL has one (on its Day Camps page).** Both are discretionary contact-us routes rather than named programmes — which is exactly why a keyword sweep for "subsidy"/"fee assistance program" misses them. **The pattern to carry forward: in small Ontario municipalities the fee help is usually an unnamed sentence, not a programme.**
+
+### NOTL Transit Services — the CLEAREST transit page in all six, and it settles the regional contradiction ⭐
+- **What it is:** NOTL's own explanation of both microtransit and specialized transit, including the in-town exclusion.
+- **Who runs it:** Niagara Transit — regional; page is the Town's.
+- **The in-town exclusion IN NOTL'S OWN WORDS (QUOTED):**
+  > "**Important for Niagara-on-the-Lake residents:** Specialized Transit trips can currently be booked **into or out of** Niagara-on-the-Lake **only**. **Specialized Transit trips within Niagara-on-the-Lake are not available currently.** Service levels and hours vary across the Niagara Region."
+- **AND THE REMEDY, on the same page (QUOTED) — this is what the other five towns fail to do:**
+  > "**Microtransit** is an on-demand, shared-ride transit service operated by Niagara Transit. It provides flexible transportation to and from locations **within the Niagara-on-the-Lake community**, helping connect residents to areas not served by fixed bus routes. Microtransit offers **curb-to-curb service within Niagara-on-the-Lake**, meaning riders are picked up and dropped off close to their requested locations."
+- **⚠⚠ THIS SETTLES ABSENCE B10.** West Lincoln's site says "Niagara Region Transit does not provide local transportation within West Lincoln." NOTL's site says microtransit gives **curb-to-curb service within** the town; Grimsby's says riders may "travel anywhere within Grimsby, Lincoln, Pelham, Wainfleet, and West Lincoln"; even Lincoln's stale page prices "$3 for trips **within Lincoln**." **Three first-party municipal sources against one. West Lincoln's statement is almost certainly wrong and is actively steering disabled residents away from the only service that would work for them.** Confidence: high.
+- **Specialized transit eligibility (QUOTED):** > "Specialized Transit is an application-based, shared-ride service for people with **mental or physical disabilities** that significantly impact their ability to use regular transit services. Trained operators provide enhanced support, including **assistance from your door to the vehicle and help with mobility devices**." And: > "Eligibility is determined based on the **practical challenges** a person faces using conventional transit, **not solely on medical diagnosis**. Factors such as **age, income, or the availability of regular transit services do not affect eligibility**."
+- **How to apply for specialized transit (QUOTED — the operational detail nobody else publishes):**
+  > "Applying requires completion of a **two-part application form**: **Part One: Personal information** · **Part Two: Must be completed by a medical professional**. Applications can be: Completed online · Downloaded from the Niagara Transit website · **Picked up at a transit terminal** · **Requested by mail**. **Application processing time is approximately two weeks.**"
+- **SUPPORT PERSON — a high-value, easily-missed entitlement (QUOTED):**
+  > "**Approved riders who require a support person may travel with them at no additional cost, provided this need is indicated by a medical professional on the application. Support persons must use a valid support person pass.**"
+  → the "indicated by a medical professional **on the application**" clause means this must be captured at application time. A family that does not ask their doctor to write it in loses a free companion fare.
+- **Microtransit booking (QUOTED):** NTPlus App · online at **book.niagaratransitplus.rideco.com** · **by phone 1-833-678-5463 (Option 1)**. "Trips can be **pre-booked up to 7 days in advance**." Service hours: **Monday–Saturday 7:00 a.m.–11:00 p.m.; Sundays and Holidays: Closed.** Booking step 2, quoted: > "Select the number of riders and **note any accessibility needs (e.g., seniors, youth, mobility devices)**."
+- **Fares (QUOTED):** > "Microtransit and Specialized Transit in Niagara-on-the-Lake use the **same fares as Niagara Transit bus service**." (No dollar figure on the Town's page — arguably the right choice, since that is what went stale on Lincoln's.)
+- **URLs:** `https://www.notl.com/town-services/roads-infrastructure/transit-services` — LOADED-OK, **165,211 bytes**.
+- **⚠ ONE STALE ELEMENT ON AN OTHERWISE CURRENT PAGE:** the page's sidebar still reads **"Related Links: NRT OnDemand Home Page · Contact: NRT OnDemand Customer Service, support-niagara@ridewithvia.com, 289-302-2172"** — the same discontinued brand and third-party operator contacts that make Lincoln's whole page wrong. **The body is current (Niagara Transit Plus, 1-833-678-5463, 7 a.m.–11 p.m.); the sidebar is not.** A reader who uses the sidebar contact gets the old operator.
+- **Confidence:** high. **Already carried?** No match. New.
+
+### NOTL StopGap Ramp Program — a real municipal ramp programme, but it is BUSINESS-facing
+- **What it is:** free lightweight portable ramps for single-step storefront entrances.
+- **Who runs it:** Town of Niagara-on-the-Lake with the **StopGap Foundation** — municipal + charity.
+- **Which municipality:** Town of Niagara-on-the-Lake ("downtown core" emphasis).
+- **⚠ Who it is NOT for:** **households.** Verbatim: > "**Eligible Niagara-on-the-Lake businesses** are encouraged to apply." Do not surface this to a family looking for a ramp at home — for that, the answer is the regional **Niagara Renovates** programme (surfaced in the Wainfleet section).
+- **Disability hook (QUOTED):** > "These ramps help remove obstacles for **residents and visitors with mobility challenges**… They provide an immediate improvement for **individuals using mobility devices, pushing strollers, or facing other access challenges.**"
+- **Cost / value:** free to the business; "The Town has established funding to support a **limited number** of ramps to eligible businesses free of charge, on a **first-come, first-served** basis."
+- **Deadline (published and precise):** > "**Applications will open on March 27, 2026, and will close on May 15, 2026.**"
+- **Business eligibility, quoted:** located in NOTL · "**Have a single-step entrance between two and seven inches** at the primary public access point" · sufficient clearance · landlord must not object if leasing · submit photos and measurements · sign a StopGap Foundation agreement accepting liability, agreeing to store the ramp when not in use and **maintain it (e.g., snow/ice removal)** · **"Provision of proof of $2 million liability insurance."**
+- **Design constraint worth noting:** the Municipal Heritage Committee required "**one heritage-approved colour**… for all ramps"; no business branding or logos permitted; dimensions customised per location.
+- **How to apply:** online StopGap Ramp Program Application. Help with the photo requirements: **communications@notl.com**.
+- **URLs:** `https://www.notl.com/accessibility` — LOADED-OK, **177,255 bytes**. Also links "StopGap Ramp Accessibility Initiative Information Report to Council" and the StopGap Foundation site.
+- **Currency evidence:** **2026 application window published (Mar 27 – May 15, 2026)**; a report to Council exists. Fresh.
+- **Confidence:** high. **Already carried?** No match for StopGap. New.
+
+### NOTL accessibility page — groups the right things together
+- Groups three items under one heading, which is unusually good practice: **Joint Accessibility Advisory Committee · StopGap Ramp Program · Snow Shovelling Assistance**.
+- Publishes: a Statement of Commitment to Accessibility; alternate formats on request; a **Multi-Year Accessibility Plan 2022-2026**; and older documents including "NOTL Annual Report 2019 of the MYAP 2018-2021" and an **"Emergency Preparedness Guide for People with Disabilities/Special Needs"**.
+- Feedback process, quoted: > "Feedback may be provided by a person with a disability **in the manner deemed most convenient to them**, such as in person, by telephone, in writing, or by delivering an electronic text by email or otherwise."
+- **Staleness note:** the most recent MYAP annual report published is **2019**; the current plan (2022-2026) expires this year with no successor posted. Same pattern as West Lincoln and Pelham.
+- **URL:** `https://www.notl.com/accessibility` — LOADED-OK, 177,255 bytes. Confidence high.
+
+### NOTL youth drop-in Season Passes — an affordability structure worth knowing
+- **What it is:** unlimited-visit season passes for youth drop-in programmes, a cheaper route than per-visit.
+- **Ages / cost (published):** Children's Play Pass (2–7), Junior Youth Rec Pass (8–12), Senior Youth Rec Pass (13–17) — **Resident $75.00 / Non-Resident $110.00**. Single visit **Resident $8.00 / Non-Resident $10.00** (cash or debit, plus signing the **Youth Program Code of Conduct**).
+- **Relevant supervision facts for a disabled child:** "Parents must stay in the room for all children's pass programs." *Creative Mode* and *Sport Jam* (8–12) are "dropped off and **supervised by Town Program Leaders**"; *Open Court* (13–17 and Family 8+) is "**This program is unsupervised.**"
+- **Sensory-adjacent programming (as published, not labelled as accessible):** *Mind & Movement* — > "Designed for calm, creative, and collaborative play, this program invites children to explore at their own pace in a welcoming environment. Participants can enjoy soft climbing blocks, ball pits, balance bikes, **sensory toys**, and building stations…" — a parent of an autistic or sensory-seeking child would want to know this exists, but NOTL never frames it that way.
+- **Family Open Court:** > "Family members (18+) may participate **at no cost**." — i.e. a support person or parent accompanies free.
+- **URL:** `https://www.notl.com/programs-youth-family` — LOADED-OK, **176,101 bytes**. Contact programs@notl.com, 905-468-3266 ext. 402. Confidence high.
+
+### VERIFIED ABSENCES — Niagara-on-the-Lake
+
+**F1. No municipal property-tax relief and NO mention of the regional low-income seniors / persons-with-disabilities relief — Phase A CORRECT.**
+- **Grain:** the full Property Taxes page (NOTL's tax content is a single long page).
+- **Method:** `curl --compressed` + full-DOM text extraction, then read in full; plus keyword grep of the 137-URL home-nav enumeration for `tax|relief|rebate|defer`.
+- **Source:** `https://www.notl.com/council-government/property-taxes` — LOADED-OK, **178,815 bytes**.
+- **The only rebate NOTL publishes is "Tax Rebates for Charitable Organizations."** There is **no** low-income seniors / ODSP deferral, no s.357/358 route, no sickness-or-extreme-poverty pointer, no ARB reference for relief (the page mentions the ARB only in the MPAC/Request-for-Reconsideration context).
+- **The municipal counter (this is the thing a family needs, and NOTL publishes it well):** **Donna Lake, Revenue Coordinator, donna.lake@notl.com, 905-468-3061 ext. 230.** A named person with a direct extension — better than any other of my six.
+- **Dates published:** Interim due **Friday, February 27, 2026** and **Wednesday, May 20, 2026**; Final due **Friday, July 31, 2026** and **Friday, September 25, 2026**. eSend available for e-billing. Tax certificate $75.00 / rushed $105.00; tax information $55.00 / rushed $80.00 (effective January 1, 2026).
+- **"No programme" vs "no help":** the entitlement exists at the Region; NOTL does not tell anyone. **Proactivity finding.** Confidence high.
+
+**F2. No windrow/driveway snow clearing as a Town SERVICE — but this is the one town where "no help" is FALSE.**
+- **Grain:** the `/snow` page (NOTL's complete winter-control content, including its FAQ accordions).
+- **Method:** `curl --compressed` + full-DOM text (accordion contents recovered); keyword grep of the raw HTML for `windrow|driveway|medical|responsib` .
+- **Source:** `https://www.notl.com/snow` — LOADED-OK, **187,893 bytes**.
+- **What is published:** advice, not a refusal — > "**Pile all snow from your driveway and walkways on your property, not on the road. When clearing your driveway pile snow on the right side of your driveway** (if you are facing the street). This will help reduce the amount of snow pushed back into your driveway by a plow." Plus "Keep fire hydrants clear and accessible."
+- **⚠ Unlike Grimsby, West Lincoln and Pelham, NOTL never says "we will not help."** It says the opposite, on the same page: the Snow Shovelling Assistance programme is featured at the top of `/snow`. **So: no plow-based windrow service, but a real, free, no-eligibility-test human alternative.** This is the correct answer for a NOTL family and the wrong answer everywhere else in the west end.
+
+**F3. Sidewalks are cleared for everyone in NOTL — but only after a 75 mm threshold AND after all roads.**
+- **VERBATIM:** > "**Step 4: Sidewalks** — **Once all roads have been plowed, and a minimum of 75 mm (3 inches) of snow has fallen at one time**, Staff begins clearing **all sidewalks** in a priority sequence."
+- **Why this matters and why it is an accessibility finding:** a 60 mm snowfall triggers **no sidewalk clearing at all** in NOTL, and even above the threshold sidewalks come **after every road**. For a wheelchair or walker user this is a longer, harder wait than Pelham's (5 cm, up to 24 hrs) or Lincoln's (5–8 cm, 48 hrs). The Town publishes the threshold honestly; nobody frames it as an access barrier.
+- **The resident's own obligations, published:** do not park on a public roadway during/after a storm — **Parking and Traffic By-Law 4308-09** plus the Repair and Storage Liens Act R.S.O. 1990 c. R25; tickets and towing for interfering with snow removal, parking over 12 hours, No Parking zones, within 10 m of an intersection, within 3 m of a hydrant. Private lots/plazas are the owner's responsibility and dumping their snow on a Town street can attract a fine (Highway Traffic Act s.181).
+- **Useful adjacent tool:** an interactive **Snow Plow Tracker** (DiCan), "updated approximately every 15 minutes," showing roads serviced in the past 48 hours; a **Winter Control Infographic (PDF)**; after-hours winter-control emergencies **905-682-2704**. Confidence high.
+
+**F4. No adapted or inclusive recreation programming, no inclusion support worker, and no camp 1:1 support offer.**
+- **Grain:** the recreation branch as reachable from the home nav — `/day-camps`, `/programs-youth-family`, `/aquatics-programs`, `/arena-programming`, `/recreation-events/programs-activities`, `/recreational-programs-adult-senior-55`, `/recreation-events/facilities`, `/community-guide`.
+- **Method:** loaded and read the camps, youth/family, aquatics and 55+ pages in full; then grepped **every NOTL HTML file I downloaded** for `adapted swim|inclusion support|support worker|1:1 support|sensory-friendly|special needs` → **exactly one hit across all of them**, and it is on the accessibility page, in the title of a provincial document ("Emergency Preparedness Guide for People with Disabilities/Special Needs").
+- **Result:** the aquatics page says "a welcoming and **inclusive** environment" as marketing, and sets a physical prerequisite for some swims ("Demonstrate the ability to jump into shallow water comfortably and swim **unassisted** two widths of the pool"). Day camp publishes **no** accommodation question and **no** support offer. The 55+ programmes page yielded **zero** hits on any accessibility term.
+- **"No programme" vs "no help":** unsettled and worth a phone call to **programs@notl.com / 905-468-4FUN**. The financial-assistance sentence proves the Town will discuss individual circumstances; it publishes nothing about disability accommodation. **Grain caveat: this rests on home-nav enumeration, not a sitemap — an orphaned "inclusive recreation" page would have been missed.** Confidence medium-high.
+
+**F5. No accessible-parking benefit beyond the provincial permit.**
+- **Grain / method:** the three parking pages in the home-nav enumeration — `/town-services/parking`, `/town-services/parking/permits-penalties`, `/town-services/parking/where-park-how-pay`, plus `/paying-or-disputing-parking-ticket` — keyword-grepped, not all read in full. Parking and Traffic By-Law **4308-09** is named on the snow page. No free/extended parking for permit holders and no on-street designated-space request route surfaced. Confidence **medium** (page bodies not read; the by-law text itself was not retrieved).
+
+**F6. No emergency vulnerable-person registry — but the Alarm Assistance Program is the closest substitute in my six.**
+- **Grain:** the `/town-services/fire-emergency-services/*` branch from the home nav (Fire Department, Emergency Management, Emergency Medical Services, Police, Fireworks, Open Air Burns, Fire Dept AMPS) plus `/alarm-assistance-program`.
+- **Method:** home-nav enumeration + keyword grep (`registry|vulnerab|register`) + a full read of the AAP page.
+- **Result:** no emergency-response registry. But **AAP registers participants and calls them annually** — a standing, disability-eligible relationship with the fire service. If the project wants to answer "does my town know I'm here", NOTL's answer is "sort of, through AAP." Confidence medium-high.
+
+**F7. No municipal water/utility hardship relief; no HOUSEHOLD accessibility renovation grant.**
+- **Grain / method:** home-nav enumeration (137 URLs) + keyword grep. The `/town-services/water-wastewater/*` branch (Drinking Water, Water Reports, Irrigation & Drainage, Protecting our Hydrants, Wastewater, Grinder Pumps) shows no arrears, leak-forgiveness or low-income credit.
+- **What exists and must NOT be mistaken for relief:** a **`/service-line-warranty-program`** — an opt-in third-party warranty product, i.e. something residents **pay for**, not assistance. And the **StopGap Ramp Program** is business-facing (above).
+- **The household answer is regional (Niagara Renovates), and NOTL does not publish it.** Confidence medium-high.
+
+
+### ⚠ CORRECTION TO F5 — NOTL DOES have an accessible-parking benefit beyond the provincial permit
+Found only after loading the **2026 Spring/Summer Community Guide PDF**, which is not reachable by URL guessing (`/community-guide` → `https://www.notl.com/media/7973`, a numeric media node). **LOADED-OK, application/pdf, 29,328,045 bytes, 48 pages**, `content-disposition: filename="2026 Spring-Summer Community Guide.pdf"`, PDF metadata `D:20260623095932-04'00'` (created 23 June 2026).
+- **VERBATIM, p.28:** > "**ACCESSIBLE PARKING** — Accessible parking spaces are located throughout Town on the street and in municipal parking lots. All vehicles parking in an accessible space must display a valid Accessible Parking Permit on their dashboard **and are not required to pay for parking**. The fine for parking in an accessible space without a valid permit displayed is **$400.00**."
+- **Why it matters:** NOTL has **paid parking in the Heritage District** ("parking is free at Town facilities and most areas outside the Heritage District, paid parking is in effect within the Heritage District"). A permit holder parking in an accessible space in the paid zone **pays nothing**. That is a real, quantifiable municipal benefit keyed to disability — **the only one found in my six** — and it is published **only in a 29 MB PDF**, not on any HTML page.
+- **Confidence:** high (quoted from the loaded PDF). **Already carried?** No match. New.
+- **Method lesson for the modality:** three of my highest-value finds (Grimsby's fee assistance, Pelham's support-person rule, NOTL's free accessible parking) live in a **guide document, not a web page**. A page-only sweep of any of these six towns returns a confident, wrong absence.
+
+### NOTL Community Palliative Care Service — free, and it lends mobility equipment
+- **What it is:** free community palliative care with volunteer companionship, caregiver relief, counselling, **mobility equipment lending** and **transportation**.
+- **Who runs it:** Niagara-on-the-Lake Community Palliative Care Service — **charity/non-profit**. Published in the Town's Community Guide.
+- **Which municipality:** Town of Niagara-on-the-Lake. **Where:** 1882 Niagara Stone Road, NOTL.
+- **Disability hook (QUOTED):** > "Their service has Palliative Care volunteers available for **companionship and caregiver relief**, as well as professional Psychosocial Spiritual Counsellors available for end-of-life and bereavement support. They also provide peer-to-peer support for all clients. **Their service includes mobility equipment lending, transportation and caregiver support.**"
+- **Cost / value (QUOTED):** > "**All services are free of charge.**"
+- **How to apply:** **905-468-4433**, notlpc@bellnet.ca, www.notlpc.com.
+- **URLs:** `https://www.notl.com/media/7973` (2026 Spring/Summer Community Guide, p.20) — LOADED-OK, 29,328,045 bytes; also listed at p.7 as "NOTL Palliative Care Services - 905-468-4433".
+- **Currency evidence:** PDF created 2026-06-23.
+- **Confidence:** high (first-party municipal publication, dated, with phone/email/web/address). **Already carried?** No match. **New.**
+> **Mobility equipment lending + free transportation, in a town whose specialized transit cannot travel within it.** This is a direct answer to NOTL's in-town gap for a palliative-stream client.
+
+### Niagara Region Adult Day Program — runs INSIDE the NOTL Community Centre
+- **What it is:** planned three-hour daytime programming for adults 60+, explicitly framed as caregiver respite.
+- **Who runs it:** Niagara Region — regional; hosted at a municipal facility.
+- **Which municipality:** delivered at **NOTL Community Centre, 14 Anderson Lane, NOTL**.
+- **Catchment / disability hook (QUOTED):** > "The Adult Day Program offers planned programming in three-hour sessions every weekday, helping **adults 60+ stay physically active, cognitively stimulated and socially connected**. The program offers a safe atmosphere where seniors can socialize and engage in meaningful programming. **Caregivers can benefit from valuable respite and peace of mind.**"
+- **Ages:** 60+.
+- **Cost / value (QUOTED):** > "**$16.20 per half-day session.**"
+- **When:** "Monday - Friday, 9:00 a.m. - 12:00 p.m. and 1:00 - 4:00 p.m."
+- **How to apply:** **905-984-2621**; `www.niagararegion.ca/living/seniors/community-programs.aspx`.
+- **URLs:** `https://www.notl.com/media/7973` (Community Guide p.20) — LOADED-OK, 29,328,045 bytes.
+- **Currency evidence:** PDF created 2026-06-23; the fee is given to the cent, which suggests a current schedule.
+- **Confidence:** high. **Already carried?** grep of `programs.csv` shows `prog_simcoe_adult_day_program` (County of Simcoe) — a **different geography**. The Niagara one is **not carried. New.**
+
+### Other NOTL-published contacts worth carrying (all from the 2026 Community Guide, LOADED-OK 29,328,045 bytes)
+- **Newark Neighbours — 905-468-3519** (NOTL's local food bank / emergency assistance charity; named in the Town's community contacts, p.7).
+- **Community Support Services — 905-682-3800** (p.7; this is the CSSN family of services that also appears on Grimsby's transportation page under a different number).
+- **Meals on Wheels Niagara — 905-356-7548**, mealsonwheels.nf@outlook.com, www.mealsonwheelsniagara.ca (p.20; a second number, 905-356-9194, appears on p.7 — **the Guide publishes two different Meals on Wheels numbers**; flag both, verify before use).
+- **HNHB Healthline — 1-800-810-0000**, hnhbhealthline.ca, "8:30 a.m. and 8:30 p.m., 7 days a week, 365 days a year" (p.20).
+- **Niagara Long Term Care Residence**, 120 Wellington Street, 905-468-2111 ext. 210. **Radiant Care Pleasant Manor**, 15 Elden Street, 905-468-1111 (long-term care, apartments, wellness suites, life lease).
+- **NOTL Community Centre — 905-468-4386 (= 905-468-4FUN), 14 Anderson Lane.** **NOTL Public Library — 10 Anderson Lane, 905-468-2023.**
+
+**F8. NOTL is a JAAC member (per Grimsby, Lincoln, West Lincoln and Pelham) and its own accessibility page confirms the committee, but its most recent MYAP annual report is 2019.**
+
+---
 
 ## HUNT RECORD
-_pending_
+
+### Budget lines (mandatory)
+- **WebSearch calls: 0 (ZERO).** I did not use the WebSearch tool at any point. The entire sweep was direct URL probing, sitemap/nav enumeration, DOM extraction and PDF extraction over `curl --compressed`. **The ~200-call shared agent-tree WebSearch ceiling is untouched by me — my siblings have the whole budget.**
+- **"I ran out of search":** **NOT APPLICABLE.** I did not run out of search because I did not use any.
+- **Total tool calls: 63** (Bash 59, ToolSearch 1, plus 3 file-write Bash calls counted in the 59). No sub-agents spawned (I was instructed not to, and did not).
+- **Sub-agents spawned: 0.**
+
+### Method actually used, in order
+1. `robots.txt` on all six hosts (one batched call) → split the six into two CMS families:
+   - **Umbraco / GovStack** — Grimsby, West Lincoln, Pelham. `Sitemap: https://www.<host>/sitemap-xml/`, paths `/section/page/`.
+   - **Drupal** — Lincoln, Wainfleet, NOTL. Default Drupal robots.txt.
+   (The brief predicted eSolutionsGroup `/en/<section>/<page>.aspx` for Grimsby/Pelham/Wainfleet. **That prediction was wrong.** None of the six uses `.aspx` paths. Grimsby/Pelham/West Lincoln are Umbraco on the GovStack platform with trailing-slash paths; Wainfleet is Drupal on "CiviKit"; Lincoln and NOTL are Drupal built by Upanup.)
+2. Sitemap enumeration + `<loc>` extraction + keyword grep of the URL list (fee|subsid|assist|afford|access|inclusi|financ|waive|bursar|scholar|discount|help|snow|tax|transit|parking|camp|water|grant|registry|relief|senior|disab|recreation|volunteer|ramp|hardship|povert|charit|by-law|winter|road|social|older).
+3. Full-page load with `curl -sL --compressed` + a Python HTML→text extractor that **strips `<script>/<style>` but keeps every `<div>` including `class="collapse"` / `aria-hidden="true"` accordion panels** — this is what caught three hidden findings.
+4. PDF extraction with PyMuPDF (`fitz`), including PDF metadata dates as currency evidence. (`pdftotext`, `mutool`, `qpdf` are all absent on this machine; `pypdf` and `fitz` are present — noted for the next finder.)
+5. Two API shortcuts that cost nothing: **WordPress REST** on `pelhamcares.org` (`?rest_route=/wp/v2/pages&per_page=100&_fields=link,title,modified`) for free `modified` dates, and **Issuu reader3 JSON** (`reader3.isu.pub/<org>/<doc>/reader3_4.json`) to date a Grimsby flipbook.
+6. `grep -i` of `data/local_resources.csv` and `data/programs.csv` for every organisation before flagging it new (one batched call, as required).
+
+### URL LEDGER — every URL I loaded, including the empty ones
+
+**Sitemaps and robots (7 + 6)**
+| URL | Result |
+|---|---|
+| `grimsby.ca/robots.txt` · `lincoln.ca` · `westlincoln.ca` · `wainfleet.ca` · `pelham.ca` · `notl.com` | all LOADED-OK |
+| `https://www.grimsby.ca/sitemap-xml/` | LOADED-OK 165,242 B, 717 URLs |
+| `https://www.westlincoln.ca/sitemap-xml/` | LOADED-OK 128,923 B, 535 URLs |
+| `https://www.pelham.ca/sitemap-xml/` | LOADED-OK 104,006 B, 439 URLs |
+| `https://www.lincoln.ca/sitemap.xml` | LOADED-OK 300 B (index) |
+| `https://www.lincoln.ca/sitemap.xml?page=1` | LOADED-OK 40,041 B, 2,000 URLs |
+| `https://www.lincoln.ca/sitemap.xml?page=2` | LOADED-OK 14,193 B, 613 URLs |
+| `https://www.wainfleet.ca/sitemap.xml` | LOADED-OK 6,626 B, 344 URLs |
+| `https://www.notl.com/sitemap.xml` | **404** (22,034 B of site chrome) |
+
+**Grimsby (10)** — `/living-in/roads-and-sidewalks/snow-removal/` 200 121,966 B · `/living-in/transportation/` 200 99,684 B · `/living-in/transportation/transportation-options-in-grimsby/` 200 95,945 B · `/town-hall/accessibility/` 200 106,001 B · `/living-in/emergency-services-and-safety/emergency-support-and-services-in-grimsby-niagara/` 200 96,822 B · `/town-hall/rates-and-fees/` 200 108,166 B · `/parks-recreation-and-culture/classes-workshops-and-programs/` 200 103,595 B · `/parks-recreation-and-culture/recreation-programs-sports/` 200 74,717 B · `/parks-recreation-and-culture/leisure-guide/` **301→200** 72,024 B · `/living-in/property-taxes/` 200 98,066 B · `/town-hall/municipal-law-enforcement/parking/` 200 101,600 B · `/news/post/the-town-of-grimsby-winter-2026-leisure-guide-is-here/` 200 74,222 B.
+**Grimsby documents:** `media/svwbkrw5/schedule-q-community-services-program-fees-methodology.pdf` 200 203,324 B (1 p) · `media/i4emtlas/schedule-m.pdf` 200 198,454 B (2 pp, **no relevant hits**) · `issuu.com/townofgrimsby/docs/recreation_guide` 200 35,948 B (**SPA shell, useless**) · `reader3.isu.pub/townofgrimsby/recreation_guide/reader3_4.json` 200 401 B (**useful — dated the doc 2020-11-26, 9 pages**) · `canva.link/f05djkg7gulo2hu` → `canva.com/design/DAHQNq4XYEY/…/view` 200 **320,231 B** (**the jackpot**).
+
+**West Lincoln (7)** — `/living-here/property-taxes/property-tax-relief-programs/` 200 85,480 B · `/living-here/roads-and-sidewalks/winter-maintenance/` 200 87,474 B · `/living-here/transit/` 200 78,468 B · `/living-here/social-services-and-housing/` 200 76,867 B · `/recreation-and-leisure/day-camps/` 200 81,531 B · `/recreation-and-leisure/children-and-youth-programs/` 200 73,459 B · `/township-office/accessibility/` 200 81,951 B · `/living-here/fire-services/emergency-planning/cold-weather-relief/` 200 87,854 B · `/living-here/roads-and-sidewalks/parking/` 200 81,977 B.
+**Third-party reached from West Lincoln:** `ymcaofniagara.org/programs/day-camp/helping-hands/` 200 **1,413,325 B** (Last-Modified 2026-08-21) · `ymcaofniagara.org/programs/day-camp/financial-assistance/` 200 **1,420,450 B** (Last-Modified 2026-08-21).
+
+**Lincoln (10)** — `/PropertyTaxRelief` 301→200 204,659 B · `/services/roads-transportation/transit` 200 190,342 B · `/services/roads-transportation/snow-ice-removal` 200 187,085 B · `/services/roads-transportation/snow-ice-removal/winter-sidewalk-maintenance` 200 198,876 B · `/events-our-community/grant-opportunities/affordable-access` 200 186,462 B · `/parks-forestry-recreation-culture/program-registration/camp` 200 191,400 B · `/services/social-supports-and-services` 200 186,716 B · `/accessibility` 200 187,553 B · `/seniors` 200 188,945 B.
+**Lincoln documents:** `/sites/default/files/2026-05/2026 Summer Camp Parent Handbook.pdf` 200 **2,391,282 B** (6 pp, created 2026-05-08) · `ymcaofniagara.org/programs/community-initiatives/prokids/` **301 → a PDF** · `ymcaofniagara.org/wp-content/uploads/2023/04/S.03_17_Letter-to-Community-Partners_April-2023.r2.pdf` 200 481,608 B (1 p, **the dated ProKids-is-dead artifact**).
+
+**Wainfleet (7)** — `/living-here/transit` 200 148,333 B · `/living-here/roads` 200 162,003 B · `/taxes` 200 182,865 B · `/accessibility` 200 153,541 B · `/living-here/seniors` 200 148,844 B · `/recreation-and-culture/recreation` 200 155,615 B · `/town-hall/committees/age-friendly-advisory-committee` 200 163,136 B.
+
+**Pelham (9)** — `/living-in-pelham/roads-parking/winter-operations/` 200 86,695 B · `/living-in-pelham/healthcare-social-services/` 200 65,167 B · `/living-in-pelham/community-guide/` 200 105,836 B · `/arts-events-recreation/camps-youth-programs/` 200 127,487 B · `/living-in-pelham/property-taxes/` 200 85,516 B · `/pelham-government/accessibility/` 200 74,160 B · `/pelham-government/municipal-grants/` 200 77,113 B · `/living-in-pelham/resident-resources/` 200 68,907 B.
+**Pelham documents / third-party:** `media/ayrc1fdi/2023-01-30-youth-program-policies-and-code-of-conduct.pdf` 200 156,808 B (5 pp, `D:20230213130817`) · `pelhamcares.org/` 301→200 410,323 B · `pelhamcares.org/get-help/` 200 229,969 B · `pelhamcares.org/wp-json/wp/v2/pages?per_page=100&_fields=link,title,modified` 200 948 B (**free modified dates**).
+
+**NOTL (12)** — `/` 200 110,237 B · `/recreation-events/volunteer-talent-bank` 200 163,769 B · `/webform/shoveling_assistance` 301→200 150,541 B · `/snow` 200 187,893 B · `/town-services/roads-infrastructure/transit-services` 200 165,211 B · `/alarm-assistance-program` 200 161,171 B · `/council-government/property-taxes` 200 178,815 B · `/accessibility` 200 177,255 B · `/day-camps` 200 174,728 B · `/programs-youth-family` 200 176,101 B · `/aquatics-programs` 200 196,789 B · `/recreation-events/programs-activities/recreational-programs-adult-senior-55` 200 166,702 B · `/community-guide` 200 168,609 B · **`/media/7973` 200 29,328,045 B `application/pdf` (48 pp, created 2026-06-23)**.
+
+**Regional cross-checks (4)** — `niagararegion.ca/transit/niagara-transit-plus/default.aspx` **301 → `nrtransit.ca`** 57,064 B · `niagararegion.ca/transit/` 301 → same · `nrtransit.ca/microtransit/` 200 60,597 B · `nrtransit.ca/specialized-transit/` 200 **122,940 B**.
+
+### EMPTY / FAILED PROBES — every one, and how I handled it
+| Probe | Result | What I did |
+|---|---|---|
+| `notl.com/sitemap.xml` | **TRUE 404, 22,034 B of full site chrome** | fell back to homepage DOM link extraction |
+| `notl.com/sitemap_index.xml` | 404, 22,046 B | same |
+| `notl.com/sitemap.xml?page=1` | 404, 22,074 B | same |
+| `notl.com/sitemap-xml/` | 404, 22,046 B | same |
+| `notl.com/sitemap` | 404, 22,034 B | same |
+| `notl.com/jsonapi` | 404, 22,035 B | Drupal JSON:API is disabled |
+| `notl.com/jsonapi/node/page?page[limit]=50` | 404 (chrome body) | same |
+| `notl.com/sites/default/files/sitemap.xml` | 404, 22,055 B | same |
+| `notl.com/search/node?keys=snow` | 404, 22,323 B | no Drupal core search route |
+| `grimsby.ca/parks-recreation-and-culture/leisure-guide/` PDF hunt | **no PDF exists** — the guide is a Canva flipbook | followed `canva.link` → extracted text nodes from the bootstrap JSON in the DOM |
+| `issuu.com/townofgrimsby/docs/recreation_guide` | 200 but **SPA shell, zero content keywords** — a textbook false 200 | used `reader3.isu.pub/.../reader3_4.json` to date it (2020) and abandoned it as legacy |
+| `ymcaofniagara.org/.../prokids/` | 200 **but the body is a PDF** (silent 301 to a 2023 letter) | read the PDF — it turned out to be the single most valuable currency artifact of the sweep |
+| Grimsby Schedule M (`schedule-m.pdf`) | loaded, **0 hits** on subsidy/assist/waive/inclusion | recorded as an empty leg supporting absence A4 |
+| Wainfleet `/recreation-and-culture/recreation` | loaded, **0 municipal programmes** | that emptiness IS the finding (absence E1) |
+| Pelham whole-sitemap grep for `transit` | **0 matches in 439 URLs** | that zero IS the finding (absence D4) |
+| NOTL 55+ programmes page | loaded, **0 accessibility-term hits** | recorded as an empty leg supporting absence F4 |
+| `nrtransit.ca/microtransit/` zone map | loaded, but the service-area data is in an **interactive JS map** not present in the served HTML | could not settle from the region site; settled instead by triangulating three municipal pages |
+
+### BLOCKS ENCOUNTERED — and there were fewer than expected
+- **No 403s. No bot-blocking. No Cloudflare interstitials. `r.jina.ai` was never needed and was never called.** All six municipal hosts, both YMCA pages, Pelham Cares, `nrtransit.ca` and the Canva/Issuu endpoints served plain content to `curl --compressed` with a desktop UA.
+- **`--compressed` mattered.** It was used on every request from the first call; no raw-gzip binary garbage was ever seen.
+- **The real obstacles were structural, not defensive:** no sitemap on notl.com, no site search anywhere, content hidden in collapsed accordions, and content published only inside flipbooks/PDFs.
+- **Missing local tooling worth recording:** `pdftotext`, `mutool` and `qpdf` are **not installed**; `pypdf` and **`fitz` (PyMuPDF)** are. Python is 3.9.6.
+
+### THE TRAP, MEASURED — collapsed accordions and non-HTML publication
+The brief warned that a fetch-only agent had previously written "this town has no recreation fee-assistance program" while the programme sat in a collapsed JavaScript accordion. **That failure mode is live in this area and I hit it five times.** In every case the content WAS in the served DOM and was recovered by keeping `<div>` contents during text extraction:
+1. **West Lincoln** — the "Low income seniors and low income disabled persons" tax deferral, inside `<div class="collapse">` with `aria-expanded="false"`.
+2. **Pelham** — "My Child may require additional support to attend camp, can they attend?", inside a collapsed camps FAQ.
+3. **Wainfleet** — "Tax Relief Programs… seniors, low-income, people with disabilities", inside `aria-hidden="true"` accordion markup.
+4. **Grimsby** — the entire snow-removal FAQ, including both explicit refusals, inside collapsed panels.
+5. **Pelham / NOTL** — winter-operations and snow FAQs likewise.
+**And a sixth variant the brief did not anticipate:** three of my best findings are not on any HTML page at all —
+- **Grimsby's recreation fee assistance** exists only in a **Canva flipbook** (`canva.link/f05djkg7gulo2hu`);
+- **Pelham's support-person requirement** exists only in a **2023 PDF policy**;
+- **NOTL's free accessible parking for permit holders** exists only in a **29 MB Community Guide PDF**.
+**Recommendation for the modality: a municipal sweep is not complete until the town's recreation/community GUIDE has been opened, whatever format it is in.**
+
+### PHASE A: WHAT HELD AND WHAT DID NOT
+| Phase A claim | Verdict | Evidence |
+|---|---|---|
+| None of the six has recreation fee assistance | **REFUTED for 2 of 6** | **Grimsby** ("If you require financial assistance for program fees, please contact us…", Fall 2026 Leisure Guide) and **NOTL** ("the Town may offer support for those who meet eligibility requirements… programs@notl.com", /day-camps) |
+| Grimsby publishes an explicit snow refusal | **CONFIRMED verbatim** | "The Town will not clean off snow from your driveway entrance. If you have a medical condition, please contact family, neighbours, or contractors…" |
+| West Lincoln publishes an equivalent refusal | **CONFIRMED verbatim, and it is near-identical boilerplate** | "The Township will not remove snow from your driveway. If you have a medical condition, please contact family, neighbours or contractors…" |
+| NOTL Volunteer Talent Bank snow shovelling, 905-468-3266 ext. 0, "assistance cannot be guaranteed" | **CONFIRMED verbatim + extended** | form URL, complete field list (**no disability or age test**), phone-assisted intake, driveways-and-walkways scope, liability disclaimer |
+| Lincoln → Jumpstart / KidSport | **CONFIRMED first-party** | `/events-our-community/grant-opportunities/affordable-access` |
+| Pelham → Pelham Cares | **CONFIRMED first-party, with full charity intake** | Town Community Guide → pelhamcares.org/get-help/ |
+| West Lincoln → YMCA Helping Hands | **CONFIRMED first-party, and it is much bigger than a referral** | 1:1 support, $360/week, waitlist, PSW fallback with a June 1 deadline |
+| Lincoln's "Affordable Access" still lists ProKids as live when it is not | **CONFIRMED, and DATED** | Niagara Region letter, **April 21, 2023**: ProKids → **Niagara Kids Benefit**, moved to the Region, **OW-recipient-specific** from May 1, 2023 |
+| Lincoln transit page stale: NRT OnDemand, uLinc discontinued, ridewithvia, 2022-era $3/$6 fares | **CONFIRMED verbatim, every element** | plus hours wrong (7–10 p.m. vs 7–11 p.m.) |
+| Wainfleet transit page reproduces the Jan-2023 launch announcement verbatim | **CONFIRMED — and it is the WHOLE page** | no fare, no booking route, no exclusion mention |
+| NOTL and Pelham do not advertise the regional tax relief | **CONFIRMED for both** | NOTL publishes only a charity rebate; Pelham publishes only fire/demolition adjustments |
+| Lincoln had a windrow pilot that was DISCONTINUED | **NOT CONFIRMED — could not date it, could not find it at all** | see absence C2. "windrow" appears **0 times** on Lincoln's snow, sidewalk and transit pages. The only "Pilot Program" language attaches to **sidewalk** clearing. **Do not carry the windrow claim.** |
+
+### CROSS-MUNICIPAL CONTRADICTIONS FOUND (all first-party against first-party)
+1. **In-town microtransit — SETTLED 3-to-1 against West Lincoln.** West Lincoln: "Niagara Region Transit **does not provide local transportation within West Lincoln**." NOTL: microtransit "offers **curb-to-curb service within Niagara-on-the-Lake**." Grimsby: "travel anywhere **within** Grimsby, Lincoln, Pelham, Wainfleet, and West Lincoln." Lincoln (stale but corroborating): "$3 for trips **within Lincoln**." → **West Lincoln's page is almost certainly wrong and is steering disabled residents away from the one service that works.** One phone call to 1-833-678-5463 closes it.
+2. **JAAC membership — six or seven?** Grimsby, Lincoln and West Lincoln all say **six** (Grimsby, Lincoln, NOTL, Pelham, Thorold, West Lincoln). Pelham says **seven**, adding **Port Colborne**, and its page is the freshest (2026 awards, JAAC Annual Report 2025). Unresolved; low stakes.
+3. **Meals on Wheels has two different phone numbers on two pages of the same NOTL Community Guide** (905-356-9194 on p.7; 905-356-7548 on p.20).
+4. **NOTL's own transit page contradicts itself:** current body (Niagara Transit Plus, 1-833-678-5463, 7 a.m.–11 p.m.) vs a stale sidebar (NRT OnDemand, support-niagara@ridewithvia.com, 289-302-2172).
+
+### WHAT I COULD NOT SETTLE — stated plainly
+1. **Lincoln's windrow-pilot discontinuation.** No first-party dated artifact found. The escribe/council-minutes archives (Grimsby's `pub-grimsby.escribemeetings.com` and the equivalents) are JS-driven and were **not** searched by any of my six sweeps — that is the obvious next leg for anyone who needs the date.
+2. **Whether Lincoln's Winter Sidewalk Maintenance "Pilot Program" has been made permanent.** The page uses both "pilot" and "program"; maps are 2025, reports are 2021.
+3. **Whether any of the six will waive a recreation or building-permit fee on request.** I read the fee-schedule *pages* but did **not** read every fee by-law schedule line-by-line for a discretion clause. **West Lincoln's full Parking By-law is not published online at all** ("please visit the Township Office…"), so a waiver clause there is unverifiable from the web by design.
+4. **Whether any of the six will support a disabled child in its own day camp.** Lincoln alone publishes a route (registration field + 905-563-2799 ext. 283). Grimsby, Wainfleet and NOTL publish nothing; Pelham publishes the opposite. **This needs four phone calls, not more web work.**
+5. **Whether the Grimsby Red Cross Accessible Transportation Program still runs.** Its page names the dissolved HNHB **LHIN** as funder. Flagged as a lead, not a row.
+6. **CSSN's own operational detail** (fare, notice, extension). Taken from Grimsby's page, which carries two provably dead facts elsewhere; not verified at CSSN itself.
+7. **Whether NOTL has orphan pages** not linked from its home nav. NOTL is the only one of my six with no sitemap, so its absences rest on a **137-URL home-nav enumeration**, a weaker grain than the other five.
+
+### RANKED CALL LIST FOR THE OWNER (highest value per minute)
+1. **Niagara Transit 1-833-678-5463** — "Can a West Lincoln resident book a microtransit trip *within* West Lincoln?" Settles contradiction #1 and unblocks the biggest in-town gap question in the area.
+2. **Pelham Recreation 905-892-2607 (Office of Recreation, Culture and Wellness)** — "My child needs 1:1 support at camp. Do I have to supply the support person, and does Passport/SSAH funding count?" Tests whether the 2023 policy is enforced as written.
+3. **YMCA of Niagara Day Camp office 905-934-9755 ext. 280** — Helping Hands availability and the **June 1** independent-PSW deadline.
+4. **Grimsby Community Services 905-945-1288** — "What are the 'assistance options' for program fees, and is there anything for a child who needs extra support?" (One call answers both Grimsby unknowns.)
+5. **Lincoln Recreation 905-563-2799 ext. 283** — the published extra-support line; confirm what it actually delivers.
+6. **NOTL Recreation programs@notl.com / 905-468-4386** — camp financial assistance eligibility, and whether any accommodation is offered.
+7. **Niagara Region Ontario Works Discretionary Team 905-641-9960 ext. 6072** — is the **Niagara Kids Benefit** genuinely OW-only, or can an ODSP household qualify? This determines whether Lincoln's stale ProKids text has cost families anything.
+8. **CSSN 905-563-9501 ext. 24** — confirm the volunteer-driver service, its fare and its disability stream.
+

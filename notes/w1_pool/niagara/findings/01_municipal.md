@@ -1034,3 +1034,408 @@ extraction** and sat in embedded widgets. The pattern that worked, in order:
   tier for all twelve municipalities**, and per this project's convention we prefer the role and the
   extension over the individual, since the name will churn. Carry as
   *"Niagara Region Accessibility Advisor, 905-980-6000 ext. 3252."*
+
+---
+---
+
+# PART 8 — MERGE: the twelve municipal sweeps, and what they change
+
+Both declared Opus sub-agents completed. **Their files are the primary record and must be read in
+full** — they are far longer than this summary and carry the per-programme blocks, the per-municipality
+verified-absence tables and their own hunt records:
+- `findings/01_municipal_sub_west.md` — **171,615 bytes**, 6 municipalities, **63 tool calls, 0 WebSearch**
+- `findings/01_municipal_sub_east.md` — **201,217 bytes**, 6 municipalities, **~62 tool calls, 0 WebSearch**
+
+**Both reported ZERO WebSearch.** Neither ran out of search; neither started. The entire twelve-
+municipality sweep was done by direct URL probing, sitemap and nav enumeration, raw-DOM extraction and
+PDF extraction. Tree total: **~165 tool calls, 4 WebSearch of the ~200 per-agent-tree ceiling.**
+**Nobody ran out of search.**
+
+⚠ **Process note, recorded because it nearly cost us three municipalities.** Both agents wrote their
+files early as instructed, but both first wrote **`_pending_` placeholders** for their last sections —
+NOTL in the west, Port Colborne and Thorold in the east — and both files then went *stable in size*,
+which reads exactly like completion. I checked the CONTENT rather than the size, found the
+placeholders, and sent each agent a targeted follow-up naming the missing municipalities and the
+specific questions. Both then delivered their richest work: **Thorold and NOTL are now two of the four
+most valuable municipalities in this modality.** **A stable file size is not a finished file** — grep
+for placeholder tokens before believing a sub-agent is done.
+
+## ⭐ THE HEADLINE CORRECTION — "only 3 of 12 have recreation fee assistance" is WRONG
+
+Phase A, and my own task brief, both carried: *"Recreation fee assistance: only 3 of 12"* (Niagara
+Falls ×2, St. Catharines FAIR, Welland Wellness for All), with the other nine to be established as
+verified absences. **The absence bar refuted the premise in two municipalities.**
+
+- **Grimsby HAS fee assistance** — an unnamed discretionary route, found inside a **Canva-hosted
+  recreation guide**, which is why no keyword sweep of the town's own pages could ever have found it.
+- **Niagara-on-the-Lake HAS fee assistance** — an unnamed discretionary route published on its
+  **Day Camps** page: *"For Niagara-on-the-Lake residents who may require financial assistance for camp
+  participation, **the Town may offer support** for those who meet eligibility requirements. Please
+  contact programs@notl.com to inquire."* That is the entire programme as published.
+- **Pelham's answer is real but NOT municipal** — **Pelham Cares** runs a **Youth Sport & Recreation
+  Subsidy**. The Town has none; the town's *residents* are not without help.
+
+**So the count is not 3 of 12.** It is **three named municipal programmes, two unnamed discretionary
+municipal routes, and at least one charity-run subsidy**, plus the charity fallbacks (KidSport Niagara,
+Canadian Tire Jumpstart via The Hope Centre, YMCA of Niagara Helping Hands, Pelham Cares) that several
+towns name in place of a programme of their own.
+
+**The generalisable lesson, and it should go to every other W1 area:**
+> **In a small Ontario municipality the fee help is usually an unnamed SENTENCE, not a programme.**
+> It has no title, no page of its own, no form and no published amount — it is one line saying "contact
+> us" on a camp page or inside a PDF guide. A sweep that searches for *"fee assistance program"*,
+> *"subsidy"* or *"financial assistance"* by name will record a verified absence that is not one.
+> **This is a second, distinct failure mode from the collapsed-accordion trap**, and this sweep is the
+> first time this project has measured it. **The absence bar caught it exactly as designed** — the
+> requirement to distinguish *"no programme keyed to disability"* from *"no help available"* is what
+> forced both agents past the keyword sweep and into the camp pages and the PDF guides.
+
+## ⭐ The regional instrument — MY PART 2 OPEN ITEM IS CLOSED, by the Fort Erie counter
+I recorded in Part 2 that **Niagara Region publishes no by-law number and no Municipal Act section** on
+either its tax page or its 4-page form, and that Phase A's "By-law 87-2001" was uncorroborated.
+**Sub-east found the instrument on a municipal page:**
+> Fort Erie's tax-deferral page links *"To review the Region By-Law: **BY-LAW NO. 96-2006**"* →
+> `https://www.forterie.ca/media/dqqj3yem/regional-by-law-96-2006-seniors-disabled-tax-deferral.pdf`
+
+**`Regional By-law 96-2006` is the legal instrument behind the senior/disabled property-tax deferral in
+all twelve Niagara municipalities.** Phase A's parenthetical was right and its headline number was not:
+**it is 96-2006, not 87-2001** — and the Region itself never says so. A lower-tier municipality
+publishes the upper tier's by-law number that the upper tier omits.
+
+**The $200 threshold is also now confirmed.** I declined to carry Phase A's figure in Part 2 because
+the Region's form prints a blank `Less dollar threshold` field. Fort Erie states it: *"The deferral
+amount is for a year-over-year increase in property taxes that **exceeds $200.00**."* Sub-east reports
+this as the **third independent municipal confirmation** of the Feb 28 deadline and matching terms.
+**Carry: By-law 96-2006 · defers the year-over-year increase above $200 · accumulated deferral capped
+at 50% of CVA · interest-free · repayable on sale, disposition or loss of eligibility · annual
+application to your own Municipal Treasurer · deadline 28 February of the following year.**
+
+## ⭐⭐ THOROLD — the two legs converge on the worst gap in the area
+This is the clearest example in the sweep of why the modality was split and then merged.
+- **My leg:** the Region's July 2024 application form lists **eleven** municipalities on page 4;
+  **the City of Thorold is not one of them.** (Phase A had recorded Thorold as named on that form.)
+- **Sub-east's leg, four independent passes over all 308 `thorold.ca` sitemap URLs:** the City
+  publishes **nothing** — no deferral, no rebate, no relief, no link to the Region.
+- **Together: a Thorold resident on ODSP has no published route to this programme from EITHER side.**
+  Their city does not tell them it exists; the Region's form does not tell them where to send it.
+- **The answer we can give that nobody else can — first-party from the City's own tax page:**
+  **Tax Clerk 905-227-6613 ext. 235 · Taxes@thorold.ca · City of Thorold, 3540 Schmon Parkway,
+  PO Box 1044, Thorold ON L2V 4A7.** Not derivable from the Region's form, because Thorold is not on it.
+- ⚠ **Do not confuse the two Thorold addresses.** The Region's head office (1815 Sir Isaac Brock Way)
+  is *in* Thorold but is **not** the City's tax counter, and is not a municipal Treasurer.
+
+**Welland is the other silent municipality** — sub-east confirms its tax pages say nothing about the
+regional deferral either. Phase A flagged four (NOTL, Pelham, Thorold, Welland); the sweep confirms
+Thorold and Welland at the strongest grain, and Thorold is the only one missing from both sides.
+
+## ⭐ The specialized-transit IVR path — and a discrepancy that needs both sides published
+Sub-east found the exact phone tree on **two independent municipal sites**:
+> Thorold, verbatim: *"call **1-833-678-5463 then select option 2 for specialized transit and 1 for
+> applications**."* Corroborated by Fort Erie's "press 2 for specialized transit".
+
+⚠ **This does not match what the regional site says, and both sides must be quoted.** The live
+`nrtransit.ca` pages I read say **"Option 1"** for specialized transit in three separate places
+(urgent trips during eligibility review, form-by-mail requests, and the appeal PDF's
+*"1-833-678-5463, option 1"*), while **ext. 1** is given for microtransit phone booking. Two
+municipalities say **option 2 → option 1**. **I could not settle which is current without phoning.**
+Publish the number, not a guessed key sequence: **"1-833-678-5463 — ask for specialized transit
+applications."** Log the discrepancy for the Phase B call that also settles the two Niagara Transit
+phone numbers.
+
+## ⭐ The legacy specialized-service names survive ONLY on the regional map — a clean convergence
+My KML read (Part 6) recovered six zone names including **Chair-a-Van**, **WellTrans**, **Thorold
+Paratransit**, **St. Catharines Paratransit** and **Fort Erie FAST**. Independently, sub-east swept the
+municipal sites for those same names:
+- **Niagara Falls: `niagarafalls.ca` has NO transit page at all** — every "Transit" nav item is an
+  external link to `nrtransit.ca`; the expected path 404s; the 576-URL sitemap has no transit page.
+  **"Chair-A-Van" appears nowhere on the City site.**
+- **Thorold: `grep -io 'paratransit|para-transit'` across every fetched page AND the full 308-URL
+  sitemap returned ZERO hits. "Thorold Paratransit" is NOT on thorold.ca.**
+- **Fort Erie: "FAST" IS still alive on the City site** — but sub-east notes it sits *"only on the page
+  nobody reads, and its link has a TYPO."*
+
+**So Phase A's open item #5 resolves precisely:** the legacy names survive **in Niagara Transit's own
+zone data**, and have been almost entirely erased from the municipal sites. Their value to us is
+**recognition, not routing** — when a caregiver, an older letter or a hospital discharge sheet says
+"Chair-A-Van" or "WellTrans", we can now map it to NT+. **Never publish them as the service to ask for.**
+
+## ⭐ Two regional programmes the sub-agents surfaced that I did not have
+
+### Niagara Renovates — regional home-accessibility funding (the sweep's home-modification answer)
+Found on **thorold.ca** with **live regional links** (Fort Erie carries the same programme with **both
+links rotten** — sub-east flagged the rot).
+- *"The Niagara Renovates Program for homeowners is for **low and modest-income households in Niagara**
+  that need: Repairs to bring homes up to a minimum level of health and safety · **Permanent
+  modifications to increase accessibility for the occupant**."* Work must *"**Remove physical barriers
+  and safety risks**"* and *"Improve daily living within the home."*
+- ⚠ **There is a LANDLORD stream, and it is the route by which a DISABLED TENANT gets their unit
+  modified:** *"…provides funding to owners of rental properties in Niagara to help with major repairs
+  of: Major repairs of units · **Accessibility modifications**."* Home-modification money is usually
+  owners-only; this one reaches renters through their landlord. **That is worth telling a family.**
+- Live URLs: `niagararegion.ca/government/incentive-programs/affordable-housing/renovations.aspx` and
+  `.../multi-unit-landlord-renovations.aspx`.
+- **Regional, all twelve. Not carried. A strong Phase B row.**
+
+### Snow Buddies (Community Support Services of Niagara) — the region-wide snow answer
+- *"Snow Buddies volunteers remove snow from residents' **porches, stairs, walkways, and driveways**…
+  If you are an older adult (65+) **or an adult living with a disability** within the Niagara Region who
+  requires support with snow removal, fill out the Client Interest Form…"* Run under CSSN's **Safety at
+  Home** programme as a fall-prevention measure.
+- **Why it matters: it covers more surfaces than any municipal programme** (municipal ones clear a
+  windrow *or* a sidewalk; this clears porch, stairs, walkway **and** driveway), **has no
+  owner-occupier bar so it reaches renters**, and its disability branch has **no upper age limit**, so
+  it sits inside V1's 0–65 band. It is the "no help available" answer for **Port Colborne, Thorold,
+  Welland, Pelham, Wainfleet, Grimsby and West Lincoln** — every municipality with nothing of its own.
+- ⚠ **MEDIUM confidence and NOT first-party.** Every word above is quoted from **niagarafalls.ca**, a
+  municipal third party. CSSN's own site has not been read. The source's own wording makes supply
+  conditional — *"to see if you qualify and **what Snow Buddie is available in your neighbourhood**"*.
+  **Do not publish it as a guaranteed service, and do not publish it at all until CSSN's own site
+  confirms it.** `grep` shows **Community Support Services of Niagara is not carried** — a new
+  organisation, and the highest-priority first-party follow-up in this modality.
+
+## The snow picture, corrected and completed
+- **Fort Erie** — the only **pure windrow** programme; sub-east reports its eligibility is *"far more
+  generous than the brief suggested"*. It **also clears sidewalks for EVERYONE** — a universal service,
+  explicitly **not** an absence.
+- **Niagara Falls** — clears **both** windrow and sidewalk; and a **Sidewalk Snow Clearing By-law comes
+  into force 1 October 2026 — six weeks from today** — putting sidewalk clearing on residents.
+- **St. Catharines** — **city sidewalk only**; windrows, driveways and walkways explicitly excluded;
+  owner-occupier, urban area, physician's statement, **30 November** deadline.
+- **⭐ Niagara-on-the-Lake — the outlier, and the model.** The **Volunteer Talent Bank** matches a
+  resident with a volunteer, and **the finding is that there is NO eligibility test at all.** Sub-west
+  loaded the actual form (`/webform/shoveling_assistance`) and read its complete field set:
+  **First Name, Last Name, Address, Phone, Email.** No disability question, no age question, no income
+  question, no medical attestation. **Open to anyone who asks.** Volunteers clear *"driveways or
+  walkways"* — exactly what Grimsby and West Lincoln refuse. Staff will complete the form for you by
+  phone on **905-468-3266 ext. 0**, which matters for someone who cannot use a web form. The Town's
+  caveat, verbatim: *"while Town Staff will do their best to match requests with willing volunteers,
+  **assistance cannot be guaranteed**."*
+- **Explicit published refusals — the strongest kind of verified absence — now number at least three:**
+  Grimsby, West Lincoln, and **Thorold**, whose FAQ says flatly *"**The City does not provide services
+  to remove the snow from the bottom driveways**"* — no senior exception, no disability exception, no
+  application, no waitlist. Welland's position is also explicit. Pelham refuses on resource grounds.
+- **A Thorold nuance no benefits list could give:** *"The City maintains all **curb-facing** sidewalks…
+  Home owners and business owners are responsible for clearing sidewalks **where a boulevard exists**."*
+  **Whether the sidewalk is your duty depends on whether your property has a boulevard.** Tell the
+  family to check, rather than answering yes or no. Duty is **24 hours** after snowfall ends under
+  **Snow and Ice Removal By-law 169-2015**, enforced by Notice to Comply → **$50 fine** → the City does
+  the work and bills it to the tax roll.
+
+## Other things worth pulling forward from the sub-agent files (read them for the full blocks)
+- **St. Catharines Payment Extension Program** — sub-east: *"**ODSP IS THE ELIGIBILITY**, and it is the
+  only one of my six like this."* A water/wastewater payment extension keyed directly to ODSP receipt.
+- **St. Catharines Boulevard Grass Cutting Service** — a disability-keyed municipal service this
+  project does not carry.
+- ⚠ **St. Catharines' Older Homeowner deferral BLOCKS the disability deferral** — a seniors-only
+  programme that is mutually exclusive with the one our population needs. Exactly the kind of
+  interaction that produces a wrong answer if only one is carried.
+- **Niagara Falls:** the **City deferral window (Aug 1 – Oct 31) is OPEN RIGHT NOW**, and so is the
+  **$102 water rebate for GIS/ODSP TENANTS** — one of the very few relief measures in Niagara that
+  reaches a non-owner. **Both are actionable this month.**
+- **Niagara Falls accessible parking** — a real municipal exemption **beyond** the provincial permit.
+  **St. Catharines** — 3 hours free, plus a paid all-day work permit. **Welland** sells a winter
+  parking exemption ($50/yr) that **Thorold does not offer at all**.
+- **⭐ Pelham camp — the Town says "inclusive," its POLICY says "bring your own support person."**
+  Sub-west's top finding: a published inclusion claim contradicted by the operative policy. **This is
+  the single most important thing to get right for a parent**, and it is the exact shape of defect this
+  project exists to catch.
+- **⭐ West Lincoln — YMCA Helping Hands provides 1:1 inclusion support at day camp**, sub-west's
+  highest-value find, in the township with the fewest municipal services.
+- **Lincoln summer camp** — a real inclusion route **on the registration form itself**; and **Lincoln
+  Winter Sidewalk Maintenance**, a Town programme that **replaced** the resident-clearing by-law.
+- **Lincoln "Affordable Access"** — three named charity routes, **one of which is dead** (the ProKids
+  entry Phase A flagged).
+- **Pelham Cares Medical Drive Program** — Pelham's in-town transport answer, ⚠ **excludes wheelchair
+  users**. A transport option that fails precisely the people most likely to need it.
+- **Port Colborne is the ONLY municipality in the area that surfaces the Universal Support Person
+  Pass** — the free-attendant benefit from my Part 1 that no other municipal site mentions.
+- **NOTL Alarm Assistance Program** — NOTL Fire & Emergency Services, free in-home smoke/CO alarm
+  check, explicitly for *"homeowners aged 65 and over **and anyone with a disability or limited
+  mobility**"*, with **registered participants receiving an annual phone call**. **The closest thing to
+  a municipal vulnerable-person registry found in the west six**, and it sits on the fire service's
+  pages exactly as predicted.
+- **CELA at Port Colborne Public Library** — free accessible-format reading for a print disability.
+- **Joint Accessibility Advisory Committee** — a shared body across five or six municipalities, and
+  ⚠ **the member lists on Grimsby's, West Lincoln's and Pelham's sites DISAGREE with each other.**
+- **Community Support Services of Niagara** also runs **volunteer driver transportation** (Grimsby),
+  and ⚠ **Grimsby's Canadian Red Cross Accessible Transportation page carries a dead reference.**
+
+## Trap catalogue — what the twelve municipal sites added
+- **NOTL has NO sitemap and NO site-search endpoint, and serves TRUE 404s carrying ~22 KB of chrome.**
+  Sub-west probed **nine** candidate sitemap/search paths and every one was a chrome-404 that any
+  length heuristic would score as content. **Method substituted:** exhaustive homepage-DOM link
+  extraction → **137 unique internal URLs**, and sub-west states plainly that this is a **weaker grain
+  than a sitemap** because orphan pages would be missed. That is the right way to handle a degraded
+  grain — substitute, and say so.
+- **A recreation guide hosted on CANVA** (Grimsby) is invisible to every on-site method.
+- **Municipal sites host stale COPIES of another agency's form** — Thorold serves the NRT specialized
+  application from its own CDN (`media-003-ca.cdn.govstack.com/thorold-ca/…/nrt-application.pdf`).
+  **A city-hosted copy does not update when the agency's does.**
+- **Six-year-old live content:** Thorold's tax page still carries a *"2020 MPAC Assessment Postponed"*
+  notice and a 2025 Canada Post strike notice, in August 2026.
+- **Three municipalities publish the SAME pages under multiple parents** — St. Catharines serves its
+  four disability programmes under `disability-assistance-programs`, `senior-assistance-programs` AND
+  `diversity-equity-and-inclusion/disability-assistance-programs`. Use the disability path as canonical,
+  but note the seniors parent carries **one extra page** the disability parent does not.
+- **Rotten links inside live pages** — Fort Erie's Niagara Renovates links are both dead while
+  Thorold's are alive; Fort Erie's FAST link has a typo. **A live page is not a live link.**
+- Plus my own leg's contribution: **HTML comments render as body text in a tag-stripping extractor**
+  (see the hunt record — it manufactures false staleness findings, and it also hid the Niagara Kids
+  Benefit wind-down notice that settled Phase A's open item #6).
+
+## What is still NOT settled after all three legs
+1. **The Voyago contract expiry, 31 August 2026 — ten days out.** Six methods, no extension notice.
+   The both-windows phrasing rule is in Part 4. **Re-check trigger: on or after 1 September 2026.**
+2. **Snow Buddies has no first-party verification.** Highest-priority follow-up; CSSN is a new org.
+3. **The specialized-transit IVR path** — regional pages say option 1, two municipalities say
+   option 2 → option 1. Publish the number, not the key sequence.
+4. **The two Niagara Transit phone numbers** (visible 1-833-678-5463 vs schema.org 1-833-825-3678).
+5. **The identity of the "unique provider" per municipality** — Phase A open item #2. Still unanswered;
+   the page promises it and publishes none of it. The six legacy zone names are NOT twelve operators.
+6. **Whether an ODSP recipient (not just an OW recipient) can claim the ADP co-payment balance** under
+   Niagara Region Discretionary Health Benefits. The page's own two sentences disagree. One call to
+   905-641-9960 ext. 6072 settles it, and the answer is worth real money to a family.
+7. **The Transit Benefit Pass outlet list vs the fare outlet list** is settled, but **whether Grimsby
+   and Lincoln residents can be verified anywhere closer than St. Catharines** is not.
+8. **Project Lifesaver Niagara's cost** is unpublished. Do not infer "free" — its sibling registry on
+   the same site charges $60/yr.
+
+---
+
+# PART 9 — RECONCILIATION: corrections from the sub-agents' final reports, and one I must overturn
+
+Both sub-agents returned final summaries after their files were written. Those summaries carried
+corrections that land on Phase A, on my own task brief, on my Part 1 and on my Part 8. **Each is
+recorded here with both sides quoted, per the correction rule — a correction is a claim about a
+difference and a difference cannot be evidenced from one side.**
+
+## ⚠⚠ 9.1 A CROSS-LEG CONFLICT I AM RESOLVING AGAINST MY OWN SUB-AGENT — West Lincoln in-town transit
+
+**Sub-west's claim** (its file, "CROSS-MUNICIPAL CONTRADICTIONS", and repeated in its final report):
+> *"In-town microtransit — **SETTLED 3-to-1 against West Lincoln.** West Lincoln: 'Niagara Region
+> Transit does not provide local transportation within West Lincoln.' … Grimsby: 'travel anywhere
+> **within** Grimsby, Lincoln, Pelham, Wainfleet, and West Lincoln.' … → **West Lincoln's page is
+> almost certainly wrong and is steering disabled residents away from the one service that works.**"*
+
+**This is wrong, and it is wrong in the dangerous direction. Do not act on it.**
+
+The Grimsby sentence is a list of **destinations reachable FROM Grimsby**. It is not a statement about
+in-town service inside West Lincoln. My regional zone data (Part 1) carries Grimsby as
+`canTravelTo: ['Grimsby','Lincoln','Pelham','Wainfleet','West Lincoln']` with **no notice** — which is
+exactly that sentence, and it means *from Grimsby you may travel within Grimsby and to those four
+neighbours.* West Lincoln appears there as a **place you can go to**, not as a place you can move
+around inside.
+
+**West Lincoln's own record in the same object is the opposite:**
+`West Lincoln: { canTravelTo: ['West Lincoln','Grimsby','Lincoln','Pelham','Wainfleet'],
+notice: 'Travel within West Lincoln is not available.' }` — and the map's own `createPopupContent()`
+**strips the own-zone entry whenever a `notice` exists**, so it renders as travel to the four
+neighbours only.
+
+**Three independent first-party sources agree, and West Lincoln's own page is one of them:**
+1. West Lincoln's site — *"does not provide local transportation within West Lincoln"*
+2. The regional zone data — *"Travel within West Lincoln is not available."*
+3. `nrtransit.ca/specialized-transit/` — *"You cannot travel within West Lincoln."*
+
+**The score is 3-to-0 FOR West Lincoln's page, not 3-to-1 against it.** The town is telling its
+disabled residents the truth. **Had we followed sub-west, we would have told a West Lincoln family that
+their own municipality's accurate warning was wrong and sent them to book a trip that does not exist.**
+
+This is precisely the measured failure the correction rule exists to catch — **six of fifteen
+corrections in one past area were refuted this way, one pointing the opposite way to the truth.** This
+one pointed the opposite way to the truth. It was catchable only because the two legs were run
+separately and then merged against each other, which is the argument for the split.
+
+**West Lincoln and Wainfleet remain the two municipalities with no in-town public transport of any
+kind** (Part 1, absence #3). That finding stands, strengthened.
+
+## 9.2 Corrections that land on Phase A and on my task brief
+
+| claim as carried | what the source says | disposition |
+|---|---|---|
+| **Welland Wellness for All:** *"Grants cannot be awarded in conjunction with other subsidy programs"* (Phase A and my brief both attach this to Wellness for All) | Sub-east: **this is JUMPSTART's rule, not Wellness for All's.** | **CORRECTED.** Do not tell a Welland family their municipal grant blocks other subsidies. The restriction belongs to a different programme on the same page. |
+| **St. Catharines snow deadline: "applications are due annually by November 30"** (Phase A, my brief, and I repeated it in Part 8) | Sub-east: the **application form and the operations page** both say the **last Friday in November**; only the Disability Assistance Programs page says Nov 30. | **CORRECTED — the real deadline is up to three days EARLIER than we were carrying.** A deadline error that runs late is the one that costs a family the year. Publish "the last Friday in November". |
+| **Lincoln: "windrow pilot discontinued"** (Phase A's grid) | Sub-west: **the word "windrow" appears ZERO times** across every Lincoln snow, sidewalk and transit page. The only "Pilot Program" language attaches to **sidewalk** clearing, and no dated wind-down artifact exists. | **WITHDRAWN. Do not carry the claim.** Lincoln does run a **Winter Sidewalk Maintenance** programme that replaced the resident-clearing by-law — a different thing, and a live one. |
+| **"Thorold Paratransit" is Thorold's legacy service name** (my brief, from Phase A) | Sub-east: **zero hits** for `paratransit` across every fetched Thorold page and all 308 sitemap URLs. | **The name is not on thorold.ca.** It survives only in Niagara Transit's own zone KML (Part 6). Fort Erie's **FAST** does survive on the City site — with its link mistyped as `Ntransit.ca`. |
+| **Fort Erie windrow programme requires a disability/medical test** | Sub-east: eligibility is *"far more generous than the brief suggested"*, and **the form accepts an accessible parking permit ALONE as the disability proof — no doctor's note needed.** Invisible on the web page; only the form says it. | **A materially easier door than we thought.** This is the single most useful eligibility detail in the snow set. |
+
+## ⚠ 9.3 A CORRECTION TO MY OWN PART 6 — the Transit Benefit Pass outlet count
+
+In Part 6 I published **ten** Transit Benefit Pass outlets from the Elfsight widget, and named
+**Grimsby, Lincoln and Thorold** as the three municipalities without one.
+
+**Sub-east found an eleventh:** *"Port Colborne has a **second** pass outlet (**Vale Health & Wellness
+Centre**)."* My widget read returned only **Port Colborne City Hall** for that municipality.
+
+- **Both sides:** the live `core.service.elfsight.com` store-locator payload
+  (`w=0c5fb76f-…`, 10 locations) vs Port Colborne's own municipal page naming Vale Health & Wellness
+  Centre as a pass outlet.
+- **This does not change the gap finding** — the three municipalities without an outlet are still
+  Grimsby, Lincoln and Thorold, and Port Colborne already had one. **But it does mean the regional
+  widget is not a complete enumeration of outlets**, and I had implicitly treated it as one.
+- **Disposition:** treat the widget as the **regional view, not the whole truth**; a municipality may
+  publish an outlet the regional widget omits. **Confidence on "these are all the outlets" drops from
+  high to medium.** The gap claim (Grimsby, Lincoln, Thorold have none) is unaffected because it is a
+  claim about municipalities the widget lists zero outlets for **and** which no municipal page
+  contradicts — but it should be re-checked against those three towns' own pages before publishing.
+
+Sub-east also found Port Colborne's sidewalk duty is **48 hours** and binds **occupants, not just
+owners** — which reaches renters, unlike most of the sidewalk by-laws in this area.
+
+## 9.4 Confidence caveats the sub-agents flagged on their own findings — carry these, don't smooth them
+- **St. Catharines Payment Extension Program** — *"the page says ODSP, the form says 'a disability
+  pension'."* Two different eligibility scopes in one programme's own documents. A disability pension
+  is broader than ODSP (it would include CPP-D). **Do not publish either as the test; publish both.**
+- **St. Catharines accessible-meter parking permit** — **two different published prices.** Unresolved.
+- **Welland Wellness for All** — **the City publishes no value, no age brackets and no statement of
+  whether an adult with a disability can qualify.** My brief asked for exactly those three. They do not
+  exist on the site. **That is an absence of published terms, not an absence of a programme** — and it
+  means we cannot tell a Welland adult whether the programme is for them. A phone call to
+  905-735-1700 x4000 settles it.
+- **Niagara Falls Sidewalk Snow Clearing By-law** — the **by-law number** could not be recovered (the
+  by-law directory is JavaScript-rendered). The **1 October 2026 in-force date** stands. It lands in
+  six weeks and changes who is responsible for a sidewalk in Niagara Falls.
+- **Grimsby's Canadian Red Cross accessible transportation page names the dissolved HNHB LHIN** — a
+  dead reference on a live page. LOW confidence; do not route anyone through it.
+- **Snow Buddies** remains **MEDIUM and municipal-sourced only** (see Part 8). Unchanged.
+
+## 9.5 Trap catalogue — variant 7, and the accordion trap measured four more times
+
+**⭐ A SEVENTH false-200 variant, and it is a new SHAPE: the right status, real HTML, WRONG PAGE.**
+Sub-east measured `nrh.ca/homeowners/nrp-fact-sheet.shtml` returning **HTTP 200 with 19 KB of real,
+well-formed HTML — which is the `niagararegion.ca` HOMEPAGE.** Not an error page, not chrome, not a
+block: a genuine page, just not the one requested. Every heuristic this project uses passes it —
+status is 200, the body is substantial, the title is real, and it is not byte-identical to any control.
+**Detection: `curl -w '%{url_effective}'` and compare against what you asked for.** A silent redirect to
+a valid page is the hardest false-200 to see, because nothing about the response looks wrong.
+Add to the catalogue (Phase A contributed 5–7, my leg contributed the HTML-comment extractor trap):
+> **9. A 200 carrying a real, valid, well-formed page that is a DIFFERENT page than the one requested,
+> reached by silent redirect. Detect with `%{url_effective}`, never by inspecting the body.**
+
+**The collapsed-accordion trap fired four more times on the east six**, and once in the worst possible
+way: the **Niagara Falls Activity Subsidy Fund returned an EMPTY body on first extraction and would
+have been logged as a stub** — while its full policy, including the **$500 cap**, the exclusions and
+the **ODSP-signature route**, sat in the raw HTML. Sub-west likewise recovered five findings from
+collapsed accordions, and reports that **three of its top findings live in documents rather than
+pages** — a **Canva flipbook**, a **policy PDF**, and a **29 MB guide PDF**.
+**Together with the unnamed-sentence pattern in 9.0 above, this is the modality's central lesson:
+in small Ontario municipalities, the thing a family needs is usually not on a page. It is in a
+collapsed panel, a PDF, a third-party flipbook, or a single sentence with no heading.**
+
+## 9.6 What the sub-agents deliberately did not do (scope hygiene, recorded so nobody re-reads it as a gap)
+Sub-east notes it did not verify `nrtransit.ca` or `niagararegion.ca` content — **"Homes Built for
+People with Disabilities", Niagara Renovates terms, and the Universal Support Person Pass** — because
+those are regional surfaces and belonged to my leg. **All three are covered above** (Universal Support
+Person Pass in Part 1, the 10% disability-home exemption in Part 2, Niagara Renovates in Part 8).
+**The split worked as intended and nothing fell between the legs.**
+
+Genuinely open across all three legs, added to the Part 8 list:
+9. **Fees & Charges by-laws were enumerated but never fetched on any host** — sub-east names this as
+   **the weakest link in three of its absence bars.** A discretionary fee-waiver clause would most
+   likely live there.
+10. **Fire-service pages were read on only two of the twelve municipalities** (Port Colborne and
+    Thorold in the east; NOTL's Alarm Assistance Program was found in the west). **Nine fire services
+    remain unswept**, and NOTL's find shows that is where a municipal registry-like programme lives.
+11. **Whether any of the twelve supports a disabled child in its OWN camp** — sub-west judges this
+    needs four phone calls, not more web work. Pelham's answer is a documented **no**; Welland's is a
+    **no with a workaround**; Lincoln's and West Lincoln's are routed to the YMCA.
