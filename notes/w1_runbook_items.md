@@ -1566,3 +1566,88 @@ services to residents of the Region of Waterloo at no charge"*, **"regardless of
 self-referral and a caregiver-respite Day Away Program in two cities. The hospice-palliative axis
 exists precisely so this does not happen — evidence that assigning an axis is not the same as
 sweeping it.
+
+## 93. ⭐ THE WAF FILTERS PAGE ROUTES, NOT UPLOADS — and it settled a four-month-stale absence
+
+**Community Care Durham's host 403s `curl` AND `r.jina.ai`.** The route that worked: a **browser**
+read the page, **one JS expression** harvested the PDF `href`s, and those **`wp-content/uploads/`
+paths then served to plain curl**.
+
+**The rule: a WAF that blocks page routes very often leaves the uploads directory open.** Get the
+file paths however you can, then fetch the files directly — no browser session needed for the
+part that carries the content.
+
+**What it settled**: Assisted Transportation is **LIVE**; the index record saying it was suspended
+was **four months stale**. Two dated PDFs did it — a fee schedule *"Effective April 1, 2026"* and
+a 1 August 2026 sheet routing clients **into** the service. It also recovered **an 18+ floor on
+all that agency's transportation**, and a **hardship fee cap ($84 + $0.63/km per round trip) for
+monthly life-sustaining treatment that appears NOWHERE on the website.**
+
+## 94. ⚠⚠ THE PRINTED NUMBER AND THE `tel:` LINK ARE DIFFERENT NUMBERS
+
+**Family Counselling Centre Niagara's own page prints `905-937-3226` and links it to
+`tel:905-937-7731`.** **Tapping dials a different line than reading.**
+
+Half this project's users reach a page on a phone, where the tap is the whole interaction. A
+verifier who reads the number — the correct, diligent thing — records the one a desktop user
+would dial and misses the one a phone user actually gets.
+
+**The rule: for every contact number, read the `href` as well as the text.** It is one grep
+(`tel:`) and it is now a required leg of six-test #5. Sits beside the measured case where a live,
+answered, correct number was published under the wrong label — a patient-relations line shipped
+as intake.
+
+## 95. ⭐ A NON-211 CURATED DIRECTORY — a partial replacement for what the 211 stop cost
+
+**`noht-eson.ca` (Niagara Ontario Health Team) — zero hits in `data/` and zero across all
+nineteen prior Niagara finding files.** A curated service directory, 24 category pages, four
+modified 2026-08-18, 18 still unread.
+
+**This matters beyond Niagara.** The 211 stop (item 78) cost the wave its discovery-by-need
+instrument, and the recorded replacements were the healthline family and the provincial
+registers. **An Ontario Health Team's own curated directory is a third kind** — locally curated,
+recently maintained, and outside the 211 backend entirely. **Check for an OHT directory in every
+remaining area**; there are 57 OHTs province-wide and this is the first one any sweep has looked at.
+
+## 96. THREE MORE WAYS A BODY GETS MERGED OR MISPLACED
+
+- **NTEC Regional Respite serves SIX of twelve municipalities and its own page says so** —
+  *"Resides in Fort Erie, Niagara Falls, Pelham, Port Colborne, Thorold, or Welland"* plus *"No
+  other respite supports are being utilized."* An earlier pass had it at medium with the honest
+  note *"I did not read its full eligibility prose."* **No regional page states the catchment.**
+- **The "twelfth municipality" gap is actually THREE**: Niagara Falls, Niagara-on-the-Lake and
+  Thorold have **no Community Living body**; the five agencies' first-party catchments cover nine.
+- **Niagara has THREE separate brain-injury organisations** — Brain Injury Community Re-Entry, the
+  Brain Injury Association of Niagara, and the Brain Injury Association of Fort Erie. **Do not
+  merge them.** Three bodies with similar names in one region is the mirror of item 91's two
+  populations one word apart.
+- ⚠ **`clnf.ca` resolves to a real, well-built Community Living site 400 km away in North
+  Frontenac** — the domain-probe form of the append-"Ontario" rule. A plausible acronym domain
+  that loads cleanly is not the body you were looking for.
+
+## 97. TWO CONCURRENCY HAZARDS THE WAVE ACTUALLY HIT
+
+- ⚠ **A sibling agent OVERWROTE another's helper script in the shared session scratchpad
+  mid-sweep.** The failure mode is the dangerous one: **silent empty output, exit 0 — not a
+  crash.** The brief already says *namespace every helper file per agent, never bare `/tmp`*;
+  this is that rule being broken and the cost being invisible.
+- **Another agent navigated a browser tab a sibling had reused rather than created.** Second
+  instance this wave. **Always pass a `tabId`, and create your own tab.**
+
+Both were logged by the agents that suffered them rather than discovered later, which is the only
+reason they are recorded at all.
+
+## 98. THE RECALL LOSSES OF THIS WAVE, STATED RATHER THAN ABSORBED
+
+Three, and each was named by the agent that hit it:
+
+1. **The 211 family** — owner decision, and the biggest. Discovery by need, gone.
+2. **`durhamregion.com` is unreachable by this user agent** (hard API error) — **the dominant
+   local-news corpus for all eight Durham municipalities**, removed from the one modality whose
+   job is dated local news.
+3. **Special Olympics Ontario's Niagara communities** — page-builder content invisible to REST,
+   sitemap index 404s at 273 KB. **A blocked source, not an absence.**
+
+**Each is a hole in a specific area's coverage and each dossier must carry it.** The wave's
+convergence claims are only as good as its honesty about what it could not reach — and a sweep
+that absorbs its losses reports convergence it has not earned.
