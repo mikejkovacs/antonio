@@ -232,6 +232,31 @@ NO_BARE_NAME_ACCEPTED = {
 }
 
 
+# ── SHORT MUNICIPALITY NAMES, DECLARED ────────────────────────────────────────────────
+# MIN_BARE_ALIAS_CHARS exists for OBSCURE SETTLEMENT ALIASES that are ordinary English words
+# or word fragments — King, Tiny, Tay, Essa. It is right for those. It is wrong for a real
+# municipality whose short name is a proper noun in every use, and S1 measured what that
+# costs: a family who has already typed where they live gets asked for it again, and nothing
+# anywhere records that they answered.
+#
+# Lowering the constant is NOT the fix — it would re-admit bare king/tiny/tay/essa as a side
+# effect, which is a routing change for four other places at once (S1's own instruction). One
+# declared entry per name, with the reason, is.
+#
+# Entries here skip the LENGTH heuristic only. Everything else still applies: ambiguity,
+# served-beats-unserved, and the cue gate if the name is also in RISKY_BARE_ALIASES.
+SHORT_MUNICIPALITY_NAMES = {
+    "Ajax": "4 chars, and the ONLY name 126,666 people write for where they live — Durham's "
+            "third-largest municipality. Not an ordinary English word and not a word "
+            "fragment: 'Ajax' is a proper noun in every use it has (the town, the Greek "
+            "hero, a cleaning brand, a Dutch football club, a web technique), none of which "
+            "a caregiver writes in a sentence about their family. So it is NOT cue-gated "
+            "either — cue-gating is for ordinary words like Maple and Concord, and gating "
+            "this one would cost an Ajax family their slice to guard against a football "
+            "score. Onboarded W1, 2026-08-21; predicted by S1's reachability check.",
+}
+
+
 def check_reachability(tokens: dict, groups: list) -> list:
     """Every covered municipality must be reachable by SOME token, and the ones reachable only by
     a qualified form must be declared. Returns report lines; raises if the accepted set grew.
@@ -493,7 +518,7 @@ def build() -> dict:
         # KEPT as a token that only counts in a place position. A Maple family reaches York by
         # writing what they actually write, and nobody's maple syrup attaches a slice.
         if bare_name and " " not in key:
-            if len(key) < MIN_BARE_ALIAS_CHARS:
+            if len(key) < MIN_BARE_ALIAS_CHARS and bare_name not in SHORT_MUNICIPALITY_NAMES:
                 risky[key] = f"bare alias shorter than {MIN_BARE_ALIAS_CHARS} characters"
                 continue
             if bare_name in RISKY_BARE_ALIASES:

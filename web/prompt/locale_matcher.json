@@ -348,6 +348,7 @@
     "admaston bromley township",
     "adolphustown",
     "ailsa craig",
+    "ajax",
     "albemarle",
     "alberton",
     "alberton township",
@@ -1705,6 +1706,9 @@
     ],
     "ailsa craig": [
       "Ailsa Craig, a former municipality of the Municipality of North Middlesex, in the County of Middlesex"
+    ],
+    "ajax": [
+      "the Town of Ajax, in the Regional Municipality of Durham"
     ],
     "albemarle": [
       "Albemarle, a former municipality of the Town of South Bruce Peninsula, in the County of Bruce"
@@ -6644,7 +6648,6 @@
     }
   },
   "excluded_risky_bare": {
-    "ajax": "bare alias shorter than 5 characters",
     "bath": "bare alias shorter than 5 characters",
     "blue": "bare alias shorter than 5 characters",
     "dack": "bare alias shorter than 5 characters",
