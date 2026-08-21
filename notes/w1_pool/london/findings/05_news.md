@@ -977,3 +977,141 @@ and, in Thames Centre's updated **LS09 §6.2 Support Person**:
   Therapists. ⚠ **That nine-college list is the useful bit** — a family does not need a physician's
   letter; an OT's or a psychologist's will do. Guide dogs are separately defined under the **Blind
   Persons' Rights Act, R.S.O. 1990, c. B.7**.
+
+---
+
+## ⭐⭐ "MIDDLESEX SUPPORTS" IS A COUNTY PROGRAMME, NOT A MUNICIPAL ONE — and the funding agreement is on the table
+
+This corrects the structure Phase A and the municipal modality inferred, and it comes with the
+County's contract, its dollar figure and two named humans.
+
+### Middlesex Supports Program — County of Middlesex, delivered by lower-tier municipalities
+
+- **What it is:** a **County of Middlesex** funding programme under which a **lower-tier
+  municipality signs an annual "Middlesex Supports Program Funding Agreement" as the County's
+  "Service Provider"** and runs the local recreation-fee assistance. In Strathroy-Caradoc the
+  operating name is **"Can I Play Too?"**.
+- **Who runs it:** **County of Middlesex, Human Services** (upper tier) funds and administers;
+  the **municipality delivers**. The agreement's own recital: *"THE CORPORATION OF THE MUNICIPALITY
+  OF STRATHROY CARADOC **operating the "Can I Play Too?" program** (the "Service Provider")"*, and
+  *"The Service Provider has expressed its willingness to participate in **the County's "Middlesex
+  Supports" program**."*
+- **Which municipality (this agreement):** Strathroy-Caradoc. ⚠ Southwest Middlesex also runs a
+  "Can I Play, Too?" (Phase A §4), so **at least two** lower tiers are Middlesex Supports service
+  providers; the County's programme is county-wide by design and **the other six should be tested
+  against it rather than recorded as having nothing.**
+- **Disability hook — honest reading:** ⚠ **there is none in the agreement's own words.** It says
+  *"eligible **low-income** individuals and families in accordance with the Program Guidelines
+  established by the County"*, and the council report says *"supporting families experiencing
+  financial difficulties by helping offset registration fees."* Under the brief's
+  disability-relevance rule this is **income-based with no stated disability hook** → **routing
+  knowledge, not a row on its own** — but it is the mechanism behind a recreation subsidy a disabled
+  child's family will use, and it must be described correctly. **The Program Guidelines (referenced
+  but not attached) are where any disability stream would be, and they are not published.**
+- **Cost / value — the County's side, exactly:**
+  > "The program is approved for funding up to a maximum of **TEN THOUSAND DOLLARS ($10,000.00)**,
+  > subject to the Service Provider's submission of **quarterly reports outlining the number of
+  > families and children served**… disbursed in **five equal installments of TWO THOUSAND DOLLARS
+  > ($2,000.00)**: $2,000 on execution; $2,000 on the first quarterly report **due June 30, 2026**;
+  > $2,000 on the second **due September 30, 2026**; $2,000 on the third **due December 31, 2026**;
+  > $2,000 on the final **due March 31, 2027**."
+- **Term:** *"commence on the **1st day of April, 2026** and shall expire on the **31st day of March,
+  2027**"* — **a one-year agreement, renewed annually.** Made 2026-04-01; **signed at the City of
+  London on May 27, 2026**; authorised by **Strathroy-Caradoc By-law No. 55-26** on **June 15, 2026**.
+- ⚠ **IT DOES NOT SETTLE THE RATE, AND I AM SAYING SO.** Phase A flagged that Strathroy-Caradoc's
+  web pages say "up to 50% of registration costs" while its own Jan-2020 application PDF says "up to
+  75%, max $500 per child/yr and $1,000 per family/yr". **The 2026-27 agreement contains no
+  percentage and no per-family cap** — only the $10,000 County pool. **Ship the phone number, as
+  Phase A recommended.** But the $10,000 ceiling is itself informative: a whole-municipality pool of
+  $10,000 cannot be paying $500 per child to many families.
+- **Contacts — first-party, and both in plain text** (⚠ notable, because `middlesex.ca`
+  **ROT13-obfuscates every email on its web pages**; the council PDFs do not):
+  - County: **Joe Winser, Director, Human Services, County of Middlesex, 399 Ridout Street North,
+    London ON N6A 2P1 · jwinser@middlesex.ca**
+  - Municipality: **Paul Lattimore, Manager of Community and Culture, Municipality of
+    Strathroy-Caradoc, 52 Frank Street, Strathroy ON N7G 2R4 · plattimore@strathroy-caradoc.ca**
+  - Report author: **Robert Lilbourne, Director of Community and Development Services**, approved by
+    **Rob Browning, CAO**; signatories **Colin Grantham, Mayor** and **Jennifer Pereira, Clerk**.
+- **Longevity, quoted:** *"For **more than 14 years**, Middlesex County has provided ongoing support
+  for the Can I Play Too Program."*
+- **URLs (all LOADED-OK):** `https://pub-strathroy-caradoc.escribemeetings.com/FileStream.ashx?DocumentId=33949`
+  (staff report **CS-2026-40**, 223,412 b, 2 pp) · `…DocumentId=33951` (the **funding agreement**,
+  231,940 b, 10 pp, incl. Appendix A fee schedule) · `…DocumentId=33950` (**By-law No. 55-26**,
+  144,464 b). Meeting: Council, **2026-06-15**.
+- **Confidence: HIGH** on structure, term, dollar figure and contacts; **LOW** on the per-family rate,
+  which remains unsettled.
+- **Already carried?** `Middlesex Supports` **0 hits in `data/`**; one mention in
+  `01_municipal_sub_eight.md`. `Can I Play` **0 hits in `data/`**. **The County-programme structure,
+  the $10,000, the term and the two named contacts are new.**
+
+---
+
+## ⭐⭐ A COUNTY-WIDE HOMELESSNESS-PREVENTION ROADSHOW, Dec 2025 – Feb 2026 — six named programmes, none of them in the repo
+
+`Winser` searched across all eight lower-tier portals returned the same presentation being given to
+council after council: **North Middlesex 2026-02-04 · Southwest Middlesex 2026-01-14 · Thames Centre
+2026-01-12 · Lucan Biddulph 2026-01-13 · Adelaide-Metcalfe 2026-02-02 · Middlesex Centre 2026-01-14**
+(two items) — plus the County's own. The deck's closing slide says why: *"**Presentation at each local
+municipality**."* This is the County telling every one of its towns what it runs, and it is the
+single densest list of Middlesex human-services programmes I found anywhere.
+
+**Source:** *"Homelessness Prevention — Connecting Journeys: Home within Community"*, **December
+2025**, **Joe Winser – Director of Human Services (acting)**, 12 slides.
+`https://pub-adelaidemetcalfe.escribemeetings.com/FileStream.ashx?DocumentId=9526` — **LOADED-OK**,
+698,094 bytes.
+
+**Programmes named, with repo status:**
+
+| programme | detail from the deck | in `data/`? |
+|---|---|---|
+| **Middlesex Accommodations Program (MAP)** | *"Over **250 individuals supported since 2021** · **77 in 2024** · **65 so far in 2025** · **Consistent waitlist**"* | **0 — NEW** |
+| **Whatever It Takes Fund** | under HPP: *"(rental arrears, utilities arrears)"* | **0 — NEW** |
+| **Middlesex Paramedic Outreach Program** | under HPP | **0 — NEW** |
+| **Middlesex Homeless Action Committee** | *"**12 organization** · Monthly meetings · Review and development of processes"* | **0 — NEW** |
+| **Middlesex Situation Table** | named in the extreme-weather response chain | **0 — NEW** |
+| **Food Insecurity Supports** · **Training Opportunities** | under HPP | 0 |
+| **Community Navigators** | **519-930-1012 · communitynavigator@middlesex.ca** | org already in Phase A |
+
+**Extreme Weather Response for Homeless Individuals** — the chain, quoted: *"Unsheltered individual
+identified → Community outreach program → Support plan developed and implemented → **Potential
+limited stay at local motel/hotels** → Potential participation in the Middlesex Accommodations
+Program (MAP) → Wrap around supports → Connection with community partners."* Contact points listed:
+*"Middlesex Situation Table · Middlesex Homeless Action Committee · **Local Middlesex County
+Libraries**"* — ⚠ **libraries again as the rural service front door**, the same pattern as EarlyON
+and the INsite walk-in clinics.
+
+**The data slide, and why it is in scope.** Middlesex County **PIT Count 2024**: *"**68 individuals
+identified as unsheltered**; average age **39**, oldest **71**"*; top reasons *"Income – Lack of
+affordable housing · Relationship breakdown · Conflict with landlord"*; **income sources "OW, ODSP,
+CPP, EIB"**. From HIFIS (partners: *"Community Navigators, **YOU-Strathroy**, **WRRC**, **CMHA**"*):
+*"66% Male · Average age **44** (10 over 50) · **33% would benefit from supportive housing**."*
+⚠ **The ODSP line and the 33%-supportive-housing line are the disability hooks**, stated by the
+County about its own caseload.
+
+**Contacts, all first-party from the deck's contacts slide:**
+- Website **www.middlesex.ca/humanservices**
+- **Community Navigators: 519-930-1012 · communitynavigator@middlesex.ca**
+- **Human Services: 519-434-7321 press 2 · humanservices@middlesex.ca**
+- **Outreach supports: 519-930-1012 · outreach@middlesex.ca**
+⚠ *"519-434-7321 **press 2**"* is a menu option nobody had; Phase A carried extension numbers only.
+
+**Dated forward-looking items — refresh triggers, not rows:**
+- *"**Housing Stability Action Plan 2026-2031** … **Plan to be completed by May 2026**"*, with a
+  survey on the County website and *"Community Open House: **Coming to a library near you!**"*
+  ⚠ **Today is 2026-08-21, so that plan should now exist** — it is the single highest-value
+  follow-up from this deck and I did not find the finished document. Note the City of London has a
+  separately named *"Housing Stability Action Plan (2026-2031) Update"* at CPSC **2026-05-04**; the
+  two are different documents for different bodies and **must not be conflated**.
+- *"What's next: **24 hour services review** · Collaboration of resources · Continuous improvement:
+  use of data · Presentation at each local municipality · Distribution of promotional material."*
+- A **website rebuild** was in progress at presentation time (*"Website updates — New Look! … Language
+  used · Education section · Myths and facts of rural homelessness · Useability – reorganized"*).
+  ⚠ Per the brief's rule, **after a relaunch a 404 on a `middlesex.ca/humanservices` URL means "moved",
+  not "ended"** — re-verify every County human-services URL rather than recording a death.
+
+**Phrasing that survives its date:** *"As of a County presentation given to every Middlesex council
+between December 2025 and February 2026, Middlesex County Human Services runs the Homelessness
+Prevention Program with Community Navigators, the Middlesex Accommodations Program, food-insecurity
+supports, a paramedic outreach program and a 'Whatever It Takes' fund for rental and utility
+arrears; its 2024 point-in-time count found 68 unsheltered people and a third of those in its
+database would benefit from supportive housing."*
