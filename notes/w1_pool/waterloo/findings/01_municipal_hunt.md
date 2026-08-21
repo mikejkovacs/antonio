@@ -185,3 +185,30 @@ Approximately **45 tool calls** by me: ~20 curl fetch batches covering ~55 disti
 - `notes/w1_pool/waterloo/findings/01_municipal_sub_cambridge.md` / `_hunt.md` — sub-agent 1
 - `notes/w1_pool/waterloo/findings/01_municipal_sub_kw.md` / `_hunt.md` — sub-agent 2
 Committed by named path only; never `git add -A`.
+
+---
+
+## POST-SUBAGENT ADDENDUM — one open question closed after both sub-agents returned
+
+The Kitchener/Waterloo sub-agent returned with this unsettled: "the Woolwich/Thunder Bay PAL reciprocity claim — **neither city's own accordion lists Thunder Bay**, so it needs woolwich.ca." I held woolwich.ca, so I closed it.
+
+- **Loaded:** `https://www.kitchener.ca/recreation-and-sports/accessibility-and-inclusion/personal-assistance-for-leisure-activities-pal/` — **200, 91,557 bytes**, body read, all six partner accordions extracted from raw HTML.
+- **`grep -oic 'thunder'` over the whole page → 0.** The page's scope line is "across Waterloo and Wellington Region."
+- **Result — three findings, written up in `01_municipal.md`:**
+  1. **Woolwich's Thunder Bay claim is unsupported by the very list it cites.** Do not ship it.
+  2. **Phase A's Wilmot absence is refuted on BOTH its legs** — the list has a dedicated Township of Wilmot accordion. Two independent signals agreed and both were wrong, because both were looking in the wrong place.
+  3. **The Wellesley and North Dumfries absences get stronger**, because the list demonstrably does carry townships that have programs (Wilmot, Woolwich) and carries no entry for either of those two.
+- **Method note for the runbook:** the partner list is **crowd-maintained** — "If you are aware of a program that accepts the PAL card and it is not listed, please let us know and we'll add it to our list." A crowd-maintained index is **weak evidence of absence by construction**. Phase A's inference failed on exactly that property. Worth generalising: *a list that invites additions is not an enumeration.*
+
+## Corroboration between the three agents on the single most important document
+The Region of Waterloo tax-relief instrument (**By-law 98-048**) was extracted **independently and from different hosts** by two agents:
+- **Me:** `https://wellesley-017-ca.govstack.com/media/kqzhqide/regional-tax-relief.pdf` (Wellesley's GovStack CMS origin), 2 pages, `pypdf`.
+- **The Kitchener/Waterloo sub-agent:** from both cities' own copies, and it reports the same conclusion — deferral only, interest-free, **ODSP recipients under 65 DO qualify** (the disabled-person limb carries no age clause), first 3.0% at the owner's cost, $50 floor, repayable on sale, **November 1 annual deadline**. It adds one term I did not record: **renters excluded** (consistent with the policy's own owner-and-occupier requirement).
+- **Two agents, two hosts, same reading.** This is the strongest-evidenced item in the modality. It also confirms the sub-agent's framing: **one Regional program with seven lower-tier front doors — model it ONCE, with per-municipality application contacts**, not as seven rows.
+
+## Sub-agent 2 final status (was "still running" above)
+**Completed.** 14 high / 5 medium confidence, **7 verified absences**, 8 live-page defects. **~34 tool calls by its own count; the harness recorded 49 tool uses / 261,927 tokens / ~1,091 s. ZERO WebSearch calls — it did not run out of search.** No sub-agents of its own. Files `01_municipal_sub_kw.md` (547 lines) and `01_municipal_sub_kw_hunt.md` (131 lines), both on disk and committed.
+Its headline items: the By-law 98-048 extraction above; **Waterloo's Hidden Disability Sunflower program** (free lanyard, honour system, launch release dated 25 May 2026, "the first municipality in Waterloo Region", no Kitchener equivalent — verified); and the seasonal gating of both snow programs — Waterloo *"Applications for the 2025–2026 program are now closed. Applications will reopen for next winter on **September 1**"* (the reopen date Phase A missed), against Kitchener's page still showing a **September 8, 2025** deadline, eleven months stale. It also caught a blocked-200: **Kitchener's site search returns 200 with an identical 10,787-byte body for four unrelated queries** — a JS-only shell. And it surfaced a 12-member roster of Waterloo Region disability agencies off Kitchener's "Life Made Accessible" page, **none of which is in `data/local_resources.csv`** — a ready-made provider set for the charity finder.
+
+## Final tool-call count (mine only)
+Approximately **52 tool calls**, roughly 55 minutes wall-clock. **ZERO WebSearch calls.** Across all three agents in this modality tree: **~123 tool uses, and ZERO WebSearch calls in total.** The shared ~200-call agent-tree WebSearch budget is **completely untouched by modality 01_municipal**.
