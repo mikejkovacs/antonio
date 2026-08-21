@@ -570,3 +570,41 @@ Durham, The Market, Christian Faith Outreach Centre). **Generic low-income or no
 services with no disability hook = routing knowledge, not rows.** Also noted and not pursued:
 Ajax **Crisis Care Facility By-law #92-2025** (approved 8 December 2025) and the **Ajax Locker
 Program** (administered by Salvation Army Hope, 905-427-7123) — homelessness infrastructure.
+
+### ⭐⭐ Whitby policy MS-410 — an ODSP recipient qualifies for 100%, and the web page does not say so
+Reading the council-approved policy rather than the web page changes the answer for the most
+common Durham case a caregiver will present with. **Both sides quoted.**
+
+- **The policy, verbatim (Recreation Fee Assistance Policy, Policy Number MS 410, 2 pages):**
+  > "**1.1** Fee Assistance will be provided based on financial need **and availability of funds** under one of the following two categories:
+  > **a) Currently receiving Ontario Works or Ontario Disability Support Program AND/OR the total family income is below the Low Income Cut-offs; fee assistance of 100% will be provided.**
+  > **b)** Total family income is within 25% of Low-Income Cut-Offs; fee assistance of **50%** will be provided."
+  > "**1.2** Approval will be given for one eligible* municipal recrea[tion]…"
+
+- **The web page, by contrast**, presents the two tiers purely as an **income table** ("This chart shows the maximum household income to qualify… You will receive either 100% coverage or 50% coverage… if you meet these values") and mentions ODSP only in the *proof of income* list — "Most current Government Social Assistance statement through Ontario Works or Ontario Disability Support Program listing eligible family members."
+
+- **⚠ The difference, and why it matters:** on the **policy's** wording, **currently receiving ODSP is by itself a qualifying route to the 100% tier** — the "and/or" makes ODSP receipt an independent alternative to being under LICO. On the **web page's** wording, a family would reasonably conclude they must fall under the published income figure (e.g. $27,478 for a household of one) and that the ODSP statement is merely how they prove it. **An ODSP household in Whitby should be told they qualify for 100% coverage on their ODSP statement.** This is the single most useful correction in the Whitby set.
+
+- **⚠ A rationing condition the web page omits entirely:** the policy conditions assistance on "**availability of funds**." The web page promises coverage to anyone meeting the income test with no funding caveat.
+
+- **URLs:** policy landing page `https://www.whitby.ca/media-manager/media-pages/policies/municipal-services/ms-410-recreation-fee-assistance-policy/` — **LOADED-OK** (200, 70,167 b) · policy PDF `https://www.whitby.ca/media/dhehrv1m/ms-410-recreation-fee-assistance-policy.pdf` — **LOADED-OK** (200, `application/pdf`, **150,269 bytes, 2 pages**), extracted with `pypdf`.
+  ⚠ **Fetch note for the next agent:** the PDF href on the landing page is **root-relative** (`/media/dhehrv1m/…`), so a naive harvester passes `curl` a hostless URL and gets `curl: (3) URL rejected: No host part in the URL` — which is easy to misread as a dead link. Prefixing `https://www.whitby.ca` resolves it at 200. (The Fees and Charges by-law, by contrast, exposed an **absolute CDN** href at `media-003-ca.cdn.govstack.com`. **Whitby emits both forms on the same site.**)
+- **Confidence:** **high** — read from the council-approved policy document.
+- **Modality + provenance:** `01_municipal`; whitby.ca sitemap → **policy library** branch → landing page → PDF.
+
+### ⚠ Second register enumerated, same result — MS-410 also carries NO support-person provision
+Searched the full MS-410 text for `support person` · `attendant` · `Access 2` · `drop-in` ·
+`drop in` · `admission` · `inclusion` — **zero hits**; the only match in the whole policy was
+`disab` inside "Ontario **Disab**ility Support Program."
+
+**So the Whitby support-person question has now been tested against TWO council-approved registers
+and neither creates an entitlement:**
+1. **Fees and Charges By-law 7220-17**, all **78 pages** enumerated — no support-person, Access 2, inclusion, caregiver, companion or disability-concession line.
+2. **Recreation Fee Assistance Policy MS-410**, both pages — same, nothing.
+
+**The honest conclusion, at its grain:** Whitby's free support-person admission exists **only** as
+a departmental practice statement on the Inclusion Services web page ("The worker is admitted to
+the program free of charge"), scoped to a **family-provided outside worker in a registered
+program**. **It is not backed by by-law or policy, and neither register addresses drop-in or
+Access 2 admission at all.** That remains an unpublished-policy gap for Whitby and still needs a
+phone call — 905-430-4300 or the recreation subsidy line 905-655-2010.
