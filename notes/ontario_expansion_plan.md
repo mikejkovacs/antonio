@@ -1361,6 +1361,11 @@ crosswalk corrections · the Autism Ontario served-field fix. **Layer 1: 337 →
 192 → 244 local resources.** Symmetry audit down to ONE honest phone-pending (Halton HARP) —
 `peel/oh_athome_branch`, the last deliberately-open cell, is CLOSED.
 
+**Review brief for a frontier read before W1: `notes/r1_review_brief.md`** — carries the four
+questions R1 wants challenged (reversing the owner's retrieval decision · whether "inherit the
+full-arm result transitively" is safe now that the arm expires · whether a cross-surface
+consistency check is needed · the assertion-probe rule), plus where R1 was wrong.
+
 **Gate record: `notes/gate_runs/r1_GATE_RECORD.md`. Spend ≈$36** (≈$8–9 of it an execution error:
 gate arms were run concurrently and 15 calls timed out — **run gate arms sequentially**).
 
@@ -1384,6 +1389,11 @@ gate arms were run concurrently and 15 calls timed out — **run gate arms seque
   model *correctly refusing* an unpublished figure, which is #11's defect verbatim.
 - **The sibling-analogue instrument** (`scripts/audit_sibling_analogues.py`) is built and its own
   blind spot is fixed; run it per area during W1.
+- **~46 phone calls queued**, six time-critical: `notes/phone_call_list_2026-08-20.md`.
+- **Two execution lessons, both R1's own:** run gate arms SEQUENTIALLY (concurrent arms cost
+  ≈$8–9 in timed-out calls and forced cold rewrites), and **a subagent's output file appearing
+  is not the subagent finishing** — wait for the completion notification, or you apply an
+  intermediate script (R1 did, and landed a dangling foreign key the validator caught).
 
 ---
 
