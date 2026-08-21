@@ -1447,3 +1447,56 @@ This is runbook v1.14's *"a catchment fix can over-claim exactly as the original
 caught before it shipped. **When an org states its catchment with a qualifier in brackets, the
 qualifier IS the catchment** — and the agent that found it flagged the trap rather than proposing
 the tidy value.
+
+## 86. ⭐⭐ THE COUNCIL MODALITY EARNED THE WHOLE WAVE — twice in one sweep
+
+**Two facts, both invisible on every public-facing page, both found only by enumerating agenda
+packages.**
+
+1. **The Voyago contract is EXTENDED to 31 August 2027**, not expiring in ten days as three
+   earlier passes had recorded. Found in a memorandum inside a 107-page agenda package.
+   ⭐ **And a SERVICE EXPANSION nobody was hunting for came with it: Sunday and holiday
+   specialized transit from September 2026.**
+2. **⚠ NT+ is re-certifying its ENTIRE specialized-transit user base with a 30 AUGUST 2026
+   deadline** — *"if you do not reapply by August 30, 2026, you are off the program"* — reported
+   in a municipal accessibility-committee's minutes by a member who is herself a rider. **The
+   transit operator's own public pages carry no warning of it.**
+
+The second is the argument for this modality in one sentence: **a deadline that removes a
+family's transit, announced in committee minutes and nowhere a family looks.**
+
+⚠ **AND THE SEARCH WOULD HAVE MISSED BOTH.** Searching the eSCRIBE corpus for "Voyago" returned
+**zero 2026 hits.** The answer was reachable only by **enumerate → download → grep**. Two more
+measured defects in that endpoint, on top of item 75's GET-returns-zero:
+- **multi-word queries OR-match and return the whole corpus** (3,448 "hits" against a 3,452-item
+  corpus — a result set that is not a result set);
+- **a large `iTotalRecords` can serve ONE row, with `iDisplayStart` ignored.**
+
+**The rule: on eSCRIBE, ENUMERATE VIA `PastMeetings` — DO NOT SEARCH.** Download the packages and
+grep them locally. Search on that platform is worse than useless: it returns zero when the answer
+is there, and the whole corpus when it is not.
+
+## 87. FOUR MORE INSTRUMENTS AND ONE NAMESAKE TRAP INSIDE ONE MUNICIPALITY
+
+- **BLOX/TownNews `f=rss` site search is a free local-news endpoint** — worth trying on any
+  regional paper before spending WebSearch.
+- **WebFetch refused a host `curl` loaded fine** — the client-fingerprint rule (item 30) running
+  in a fourth direction. Vary the client; never conclude from one.
+- ⚠ **"Windrow" in a Lincoln by-law means a TREE LINE in a woodlot**, not a snow ridge. A
+  keyword that is a term of art in one domain and a different term of art in another will produce
+  confident, wrong hits — and "windrow" is the standard search term for municipal snow assistance
+  across this entire wave.
+- **`niagararegion.ca` has a REBUILD IN FLIGHT** — every URL gathered from it in this wave needs a
+  re-verification pass before the gate, per the standing relaunch rule (a 404 after a relaunch
+  means "URL moved" until proven otherwise, never "programme ended").
+
+## 88. A ROW THAT MUST NOT SAY WHAT IT KNOWS — three allocated places
+
+**Fairview, Grimsby** (Inclusion West Niagara, 21 August 2026): a licensed home built so that
+**three eighteen-year-olds ageing out of children's services can stay together.** It is exactly
+the kind of thing families search for, and **the three places are already allocated.**
+
+**Publishing it as available capacity would be cruel and false.** The row exists — the home is
+real, the model is real, and a family should know Inclusion West Niagara builds this way — but it
+ships **with the allocation stated**, not as a vacancy. Filed alongside the standing rule that a
+row can be factually right and still wrong on the day someone reads it.

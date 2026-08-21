@@ -106,12 +106,39 @@ control is `--context-mode wave` with `--wave-areas` re-derived at run time.
    row. Same shape likely elsewhere: check the CATCHMENT of a carried body, not just that we
    carry it.
 
-## Time-critical, and it expires inside this wave
+## Time-critical
 
-⚠ **Niagara's Voyago specialized-transit contract expires 2026-08-31 — ten days from now**, with
-no extension notice found (Niagara Phase A). Every Niagara specialized-transit row must be
-written so it **reads true in both windows** (v1.13 tense rule: "runs until 31 August 2026",
-never "ended on 31 August 2026"), and the gate's hand read must include it.
+### ✅ VOYAGO — SETTLED, and it is the opposite of what Phase A feared
+
+**The contract is EXTENDED to 31 August 2027.** Source: Memorandum **NTC-C 14-2026**, "Commingled
+Specialty Services Contract Extension", 16 June 2026, in the Niagara Transit Commission agenda
+package (107 pp, pypdf-extracted) — *"the one-year extension … with the current service provider
+947465 Ontario Ltd. o/a Voyago for the period of **September 1, 2026, to August 31, 2027** … the
+extension will be approved and executed **administratively by the General Manager**."* It sits
+under Consent Items for Information, under delegated authority, so **there is no vote to wait
+for** and the unpublished minutes do not weaken it. $7,073,078.30 excl. tax.
+
+⭐ **And a SERVICE EXPANSION was hidden in the same procurement memo: Sunday and holiday
+specialized service, effective September 2026** ($592,946.78). Nobody was looking for that.
+
+**Row phrasing:** *"runs to 31 August 2027; Sunday and holiday service added from September 2026;
+next contract due 1 September 2027."* **Never "expires 31 August 2026."** Refresh trigger
+2027-06-01. Phase A's reading is **superseded, not wrong**.
+
+### ⚠⚠ A SECOND ITEM, AND ITS DEADLINE IS 30 AUGUST 2026 — NINE DAYS
+
+**NT+ is re-certifying its ENTIRE specialized-transit user base.** Fort Erie Accessibility
+Advisory Committee minutes, 30 June 2026, reported by the Chair — herself a user: riders must
+reapply **with a new doctor's letter**, the form grades need as *"never, sometimes or only in
+winter"*, and *"if you do not reapply by **August 30, 2026**, you are off the program."*
+
+⚠ **`nrtransit.ca`'s public pages carry NO WARNING OF THIS.** HIGH confidence it is happening;
+MEDIUM on the terms, because the minutes themselves say the letter still needs verifying.
+
+**No current user is affected — Niagara is not served yet.** But it is the sharpest possible
+worked example of what the local tier is *for*: a deadline that removes a family's transit,
+announced in committee minutes and nowhere a family looks. **Row phrasing:** *"notices went out
+with a 30 August return date — phone 1-833-678-5463 option 1"*, never *"you are off."*
 
 ## Open verification threads, carried not forgotten
 

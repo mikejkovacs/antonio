@@ -924,3 +924,105 @@ exists on exactly one bigger agency's page.
   **0 hits in `data/`.** Not local delivery, so not a Niagara row, but `ldathome.ca` is a genuinely
   useful free parent resource we do not carry anywhere.
 
+## F. Two bodies `02_211index.md` found at DIRECTORY depth — read first-party, they carry hard exclusions the directory record does not
+
+### ⭐⭐ Red Roof Retreat — Weekend Respite: the fee, the SSAH route, and **two exclusions that change the answer**
+`02_211index.md` has this body from the healthline with *"Cost: 'Varies per program' · How to apply:
+'Call or visit website'"*. **The agency's own page publishes the fee, the ratios, the waiting list,
+an SSAH reimbursement route and two hard exclusions.**
+- **What it is:** weekend overnight respite on a farm in Niagara-on-the-Lake.
+- **Who runs it:** Red Roof Retreat (charity)
+- **Which municipality:** based **Niagara-on-the-Lake (Virgil)**; serves the region
+- **Ages (quoted):** *"**For children aged 3-18 years and adults aged 19 years and over.**"*
+- ⚠⚠ **EXCLUSION 1 — adults are effectively CLOSED to new applicants, quoted:** *"Respite spots are
+  available for children ages 3 to 18 and **adults aged 19+ (providing they are clients previously
+  enrolled with us)**."* An adult who has never used Red Roof **cannot start**. Nothing in the
+  directory record says this, and it inverts the answer for an adult caregiver.
+- ⚠⚠ **EXCLUSION 2 — no 1:1 support, with the reason and the referral, quoted:** *"**As we are a
+  charity, we are not funded by the government, therefore, we are unable to provide one-on-one
+  support. Clients who require one-to-one support due to severe behavioural issues, should get in
+  touch with Contact Niagara.**"* This is the single clearest statement in the whole sweep of why a
+  charity respite cannot serve the highest-need children — **and it names where to go instead.**
+- **Ratios (quoted):** *"The staff-to-child ratio is **4 clients and 2 staff** and staff-to-adult
+  ratio is **3 clients and 2 staff**."*
+- **Cost / value (quoted):** *"**Cost is $200 for children and $275 for adults per weekend.**
+  (subject to change with notification.)"*
+- ⭐ **The money fact that matters most, quoted:** *"**Receipts will be issued upon payment and can
+  be submitted to Special Services at Home for reimbursement.**"* **SSAH is a programme we already
+  carry.** This is a Niagara respite whose fee is explicitly SSAH-reimbursable — the kind of
+  join between a provincial fund and a local service that a family never makes on their own.
+- ⚠ **Waiting list, quoted:** *"**please note there is a waiting list for respite**"*
+- **How to apply (quoted):** an **online Intake Application**; *"The form is lengthy, so to be able
+  to save your progress, please create an account"*; *"If you have any trouble, please contact
+  **Christa at christa@redroofretreat.com**"*; then a second set of admission forms after
+  acceptance. *"Once it is completed, the **Program Coordinator** will be in contact with you."*
+- **URLs:** `https://www.redroofretreat.com/respite` — **rendered LOADED-OK via `r.jina.ai`**
+  (the site is Wix; `wp-json` 404s). `https://www.redroofretreat.com/sitemap.xml` — **LOADED-OK**
+  (200, 214 B) → `pages-sitemap.xml` (200, 593 B, **46 pages**), which is how I found `/respite`,
+  `/dayprogram`, `/saturdaycamp`, `/summercamp`, `/socialnight`, `/redrovers`, `/paren-workshops`,
+  `/horsebackriding`, `/locations`, `/respite-program-links`, `/day-program-links` — **none of
+  which are in any findings file.**
+- **Contact:** 1594 Concession 6 Rd, RR 2, Niagara-on-the-Lake L0S 1J0 · 905-684-9000
+  (corroborated by `02_211index`); programme email christa@redroofretreat.com
+- **Currency evidence:** the healthline record was updated **2026-08-07** (per `02_211index`), and
+  the site's page sitemap is live with 46 pages. **HIGH.**
+- **Confidence:** **HIGH.** This is a **DEEPENING of a body `02` already reported**, not a new
+  body — flagged as such per the task's "NEW candidates only" rule, because the exclusions are new
+  and they reverse the answer for two whole groups of families.
+- **Not yet read (named here so the next pass has them):** `/dayprogram`, `/saturdaycamp`,
+  `/summercamp`, `/socialnight` (a teen/adult social night), `/redrovers`, `/paren-workshops` (note
+  the typo in the slug), `/horsebackriding` (therapeutic riding), `/locations`.
+
+### Down Syndrome Niagara — the New Parent Liaison, and Parent Coffee Nights
+`02_211index.md` has the body and the `$25 annual membership * new members free for one year`.
+**What it does not have is the thing a family actually needs at the moment of diagnosis.**
+- **What it is:** a **free, immediate, parent-to-parent contact at the birth or prenatal diagnosis
+  of a baby with Down syndrome**, plus a recurring parent group.
+- **Disability hook + the offer, quoted:** *"We are here to talk with you at any time, **whether it
+  is in the hospital, at your home or over the phone**. **New Parent Liaison, Bonnie Jankowski, can
+  be reached at bonniejankowski1977@gmail.com or 905-928-7728** and she is looking forward to
+  talking with you when you are ready. **She has two children with Down syndrome and has a package
+  of information** to support you as you begin this new journey."*
+  And: *"Congratulations on the **arrival or expected arrival** of your new baby!… **We also have
+  members who have joined the Down Syndrome community via adoption.**"*
+- **Parent Coffee Nights, quoted:** *"a great opportunity to connect with other parents with a
+  child with Down syndrome. It is a safe place to share celebrations, struggles and goals; and to
+  access practical information and resources… Join our mailing list and our FaceBook page to learn
+  **when and where** the next Coffee Night"* — ⚠ **date and venue are NOT published on the site**;
+  they are announced only by mailing list and a Facebook group.
+- **Membership benefits, quoted (this is a small benefits row in itself):** *"Free admission and
+  transportation to R.O.M. (When participating in the group event only) · Free or discounted
+  tickets to various venues (previous outings included Ice Dogs game, Safari Niagara, Disney on
+  Ice) · Invitation to free workshops/seminars throughout the year · **Access to subsidies for Down
+  syndrome related conference fees** · Social gatherings, picnics and parties · Voting privileges"*
+- **Ages:** from prenatal / birth upward; the caregiver is the client
+- **Cost:** the liaison and Coffee Nights are free; membership $25/yr, first year free for new
+  members (per `02_211index`'s healthline record)
+- **How to apply:** email **downsyndromeniagara@gmail.com**, or the liaison directly on
+  **905-928-7728**
+- **URLs:** `https://www.downsyndromeniagara.ca/?page_id=401` (New Parents) and `?page_id=222`
+  (Contact) — **rendered LOADED-OK via `r.jina.ai`**;
+  `https://www.downsyndromeniagara.ca/index.php?rest_route=/wp/v2/pages&per_page=100` —
+  **LOADED-OK, 14 pages** (see the trap note below)
+- **Contact:** **PO Box 20067, St. Catharines, Ontario L2M 7W7** (a PO box — there is no office);
+  downsyndromeniagara@gmail.com
+- **Currency evidence:** the healthline record updated **2026-07-29**; the site's Trivia Night page
+  `modified` **2026-02-24**. ⚠ The **board list page is stamped 2020** and names a 2020 slate —
+  do not read it as current, and **prefer the liaison's role over her name.**
+- **Confidence:** **MEDIUM-HIGH** — the liaison's phone and email are published and specific;
+  the Coffee Night has no published time or venue.
+- **Already carried?** the body: 0 hits in `data/`; the liaison and Coffee Nights: **0 hits
+  anywhere**, including in `02_211index.md`.
+- ⭐ **A SEAC corroboration, free:** DS Niagara's own board page lists officer roles including
+  **"Special Education Advisory Council (SEAC, NCDSB)"** and **"Special Education Advisory Council
+  (SEAC, DSBN): VACANT"** — i.e. **Down Syndrome Niagara holds SEAC seats on BOTH Niagara school
+  boards.** That independently corroborates sub-agent A's SEAC roster leg from a completely
+  unrelated source.
+- ⚠ **A MEASURED TRAP, and it is the brief's own #4 variant confirmed in a new form:**
+  `downsyndromeniagara.ca/wp-json/…` **404s**, because the site runs **plain permalinks** — the
+  working route is **`index.php?rest_route=/wp/v2/pages`**. And what that route returns is
+  **HTTP 200 carrying RAW `[vc_row]` PAGE-BUILDER SHORTCODES**, not rendered text — the brief's
+  "wp-json 200 returning raw shortcodes" variant, hit here on 11 of 14 pages. **`r.jina.ai`
+  rendered them properly.** Two lessons for the tree: **(a) a `wp-json` 404 does not mean "not
+  WordPress" — try `?rest_route=`; (b) a REST 200 full of shortcodes is not a read.**
+
