@@ -1134,7 +1134,24 @@ no website, reachable by no other modality).
 ## Corroboration on the 34 single-witness SHIP proposals
 
 **17 taken by me, 17 by sub-agent A** (`_subagent_p13a_corroborate.md` is authoritative for its
-half). Of my 17: **4 CORROBORATED** — O320 TROtt *(with a catchment correction: the source says
+half). **COMBINED RESULT: 21 of the 34 now have a second witness; 2 are named as not reachable
+by index at a stated grain; 11 are named as NOT ATTEMPTED, not as uncorroborable.**
+
+**Sub-agent A returned 17/17 CORROBORATED-WITH-CORRECTION — and ZERO clean.** Every one of its
+seventeen carried a correction or a material addition. That is the most important number in this
+pass: **the register's single-witness SHIP rows are not mostly wrong, they are systematically
+INCOMPLETE**, which is a different remedy — they need a second read before authoring, not
+re-adjudication. Three of its corrections change what a family would do: **O107 Horizons' camp is
+current-clients-only** (the row as written sends families to a closed door); **O102 Miracle
+League's `.ca` is a hijacked 200 pointing at a content farm**, dead since mid-2023, the org alive
+on `.com`; and **O172's CHEO Access Team IS Ottawa's SmartStart Hub**, while the two SmartStart
+rows already in `data/` cover Peel and Hamilton and not Ottawa.
+
+⚠ **A's read supersedes one of mine.** In Part 8 I re-read healthline 212545 and pinned MCCSS
+Eastern to **347 Preston St, K1S 2T7**. A worked both sides and found **K1S 2T7 belongs to 351
+Preston**, with the Regional Office at **K1S 3H8** (ontario.ca plus healthline 212548). A
+correction is a claim about a difference and cannot be evidenced from one side — I read one side,
+A read two. **Take A's.** Of my 17: **4 CORROBORATED** — O320 TROtt *(with a catchment correction: the source says
 "Eastern Ontario ; Québec")* · O324 Roger Neilson *(referral runs through the CHEO Palliative Care
 team, not self-referral)* · O325 Hospice Care Ottawa *(18+, **no 65 floor** — it stays in
 population, and it has two doors on two numbers)* · O370 CGDB *(from the org's own front page —
