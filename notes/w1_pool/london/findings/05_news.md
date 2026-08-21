@@ -838,3 +838,142 @@ in programs and volunteering at the Club"* ($40,000, capital).
 by **MNP** was presented to Council **June 24, 2026** (audit dated June 18, 2025), and its
 recommendations — scoring thresholds and documented panel decision-making — **were implemented in the
 2026 Capital decision-making process.**
+
+---
+
+## ⭐ OPEN ITEM 3 — TVCC STRATHROY: address and phone CONFIRMED CURRENT, a move history recovered, and what runs there STILL not published
+
+The task brief called 114 Albert St "the area's single highest-value open item — unpublished on two
+independent indexes." I could not make TVCC publish its Strathroy service list. I did settle the
+things a caregiver needs first, and I found a move nobody had.
+
+### What is now confirmed — from TVCC's own live site
+
+**TVCC's "Maps and Directions" page lists Strathroy as a current TVCC site:**
+> "**Strathroy** — **114 Albert St., Strathroy ON N7G 1V5. Phone: 519.245.0999**"
+
+- **URL:** `https://www.tvcc.on.ca/maps-and-directions` — read via `r.jina.ai`, 7,730 bytes of real
+  text. Footer carries **"TVCC Copyright 2026"**.
+- ⚠ **THE PHONE NUMBER IS NEW.** `519-245-0999` is a Strathroy-local number, distinct from the
+  London switchboard (519-685-8700 / 1-866-590-8822) that everything else routes through. **A
+  Strathroy family can call the Strathroy site directly** — that is the practical value of this find.
+- The full current TVCC site list, for the crosswalk: **London-South** 779 Base Line Road East N6C 5Y6
+  · **London-North** 745 Fanshawe Park Road West Unit 4 N6G 5B4 (519.930.2533) · **Chatham-Kent** 220
+  Riverview Drive N7M 5Z8 · **Owen Sound** · **St. Thomas** 34 Churchill Crescent · **Sarnia** ·
+  **Stratford** 59 Lorne Ave E · **Strathroy** · **Windsor**.
+
+### ⚠⚠ THE MOVE — recovered from a page TVCC has since UNPUBLISHED
+
+A TVCC news item, live in March 2024 and **now removed**:
+
+> "**Temporary Strathroy office - 51 Front Street East.** The TVCC Strathroy office will be moving to
+> 51 Front Street East **temporarily**. This space is located in the **Middlesex London Health Unit
+> (MLHU) office in The Sydenham Shops**. We will move on **February 26** until a longer-term solution
+> is found. **TVCC has been a part of the Strathroy community since 2005** and we value the community
+> partners and relationships that we have established. As we search for a permanent home, our
+> foremost commitment is to minimize any disruptions to both TVCC clients and staff. If you are a
+> TVCC client in Strathroy and you have any questions, **please contact your therapist/clinician.**"
+
+- **URL:** `https://www.tvcc.on.ca/news/temporary-strathroy-office` — **now 403 "Access denied /
+  You are not authorized to access this page"** on the live site. Recovered from Wayback:
+  `https://web.archive.org/web/20240329144834id_/https://www.tvcc.on.ca/news/temporary-strathroy-office`
+  — LOADED-OK. CDX capture timestamp **2024-03-29**, so "February 26" is **2024-02-26**.
+- ⚠ **A TOOLING DISTINCTION WORTH RECORDING.** That 403 is **not** bot-blocking and **not** a dead
+  link — it is Drupal's *unpublished-node* response, and it arrives with the site's full chrome and
+  navigation, so it reads like a working page that refuses you. On the same host, `/contact-us`,
+  `/maps-and-directions` and `/search/node` all return 200. **The brief's rule "a 403 on an agency
+  host is usually bot-blocking" has a third case: an unpublished CMS node.** Distinguishing them
+  matters, because this one means *"the notice was retired"*, which is itself the finding.
+- **Read together with the live Maps page: the temporary move ended and TVCC is back at (or never
+  permanently vacated) 114 Albert St.** The address we would ship is right — but for eighteen months
+  it would have sent a family to a building TVCC was not in, and nothing on TVCC's site now records
+  that. **Phrasing that survives its date:** *"TVCC's Strathroy site is at 114 Albert St. and has
+  been in Strathroy since 2005; it operated temporarily out of the Middlesex-London Health Unit
+  office at 51 Front Street East from 2024-02-26 while a permanent home was sought."*
+
+### ⚠ VERIFIED ABSENCE — what runs at 114 Albert St is not published by TVCC either
+
+- **Grain:** TVCC's own website, whole-site.
+- **Method:** (1) `https://www.tvcc.on.ca/sitemap.xml` — LOADED-OK, 8,538 bytes, **272 URLs**;
+  the only Strathroy-adjacent entries are the retired news item and a `strathroy.JPG` image.
+  (2) TVCC's **own site search**, `https://www.tvcc.on.ca/search/node?keys=Strathroy` via r.jina.ai
+  — LOADED-OK; **one substantive result**, and it is the Maps and Directions line.
+  (3) Wayback CDX over `tvcc.on.ca*` filtered on `strathroy` — **two captures total**, the news item
+  and the image.
+- **Result:** TVCC names Strathroy as a site and gives it a phone number, and **publishes no service
+  list, no clinic schedule and no programme page for it anywhere.** This is now a *third* independent
+  index confirming the absence, and it is an own-site leg rather than a directory record.
+- **What IS known, from three separate places:** **tykeTALK** is confirmed at the Strathroy site via
+  Wayback (already established by the CMSM modality at `03_cmsm.md:472`); the retired notice's line
+  *"contact your therapist/clinician"* implies **therapy caseloads** are carried there; and the
+  Middlesex EarlyON find above shows **TVCC occupational therapists, physiotherapists and an Autism
+  & Behavioural Services Family and Community Consultant travelling to rural library sites on a
+  published schedule** — a different delivery mode from the Strathroy office, and one that is
+  actually documented.
+- **What would close it:** a call to **519-245-0999**. That number is the find; use it.
+
+---
+
+## ⭐ THE MIDDLESEX ACCESSIBILITY ADVISORY COMMITTEE (MAAC) — a JOINT committee for the County and its towns, and a fee waiver inside it
+
+### MAAC — Middlesex Accessibility Advisory Committee
+
+- **What it is:** a **single accessibility advisory committee serving the County of Middlesex AND
+  its lower-tier municipalities jointly** — the eight do not each run their own. Lower-tier clerks
+  bring their municipality's accessibility policies and election accessibility plans to it for
+  review. It is the route by which a resident's accessibility complaint or suggestion about a
+  municipal service reaches a council in this county.
+- **Who runs it:** County of Middlesex (Legislative Services). Upper-tier, serving all eight lower tiers.
+- **Where it meets:** *"Tuesday, July 28, 2026, 10:00 AM, **Middlesex County Building, 399 Ridout
+  Street North, London**"*, **livestreamed**.
+- **Evidence it is genuinely joint** — three different municipalities' items on one 2026-07-28 agenda:
+  - **Municipality of Thames Centre** — *"Review of Updated Accessibility Policy LS09"*, report from
+    **Jana Nethercott, Director of Legislative Services/Clerk**. The new **LS09** replaces
+    **CP-A-3.1** (effective **May 9, 2016**, revised **January 9, 2017**).
+  - **Municipality of Middlesex Centre** — *"2026 Municipal Election Accessibility Plan"*, report from
+    **Brianna Hammer-Keidel, Manager of Legislative Services & Municipal Clerk**.
+  - **Municipality of Southwest Middlesex** — *"2026 Municipal Election Accessibility Plan"*, updated
+    **May 21, 2026**, report from **Colleen Kelly, Manager of Legislative Services/Clerk**, with
+    **Appendix A – Southwest Middlesex Accessibility Policy** attached.
+- **URLs:** `https://pub-middlesexcounty.escribemeetings.com/FileStream.ashx?DocumentId=18659` —
+  **LOADED-OK, 291 pages**. Earlier: DocumentId **17745** (2026-04-09), **3836** (2022-04-27, then
+  named "MAAC"/"AODA"), **17788** (post-meeting minutes 2025-11-20).
+- **Currency evidence:** an agenda dated **2026-07-28**, three weeks before today.
+- **Confidence: HIGH.** **Already carried?** No MAAC row in `data/` — see hunt record.
+
+### ⭐ The concrete family-facing benefit buried in it: **support-person admission fees are WAIVED**
+
+Every municipal accessibility policy in that package carries it, in near-identical words:
+
+> "**Admission fees will be waived for support persons who accompany a person with a disability.**"
+
+and, in Thames Centre's updated **LS09 §6.2 Support Person**:
+
+> "The Municipality allows persons with disabilities to be accompanied by a support person **in all
+> municipal owned and operated public facilities**. **Where fees are charged, employees shall ensure
+> the fee is waived for the support person.**"
+
+- **Which municipalities:** confirmed in this package for **Thames Centre**, **Middlesex Centre** and
+  **Southwest Middlesex**. ⚠ **Do not generalise to all eight from this document** — three policies
+  were before the committee, not eight. That said, the waiver is an **AODA Customer Service Standard
+  requirement (O. Reg. 191/11, the IASR)**, so the prior should be that every municipality has it;
+  the honest line for a family is *"ask — it is required province-wide."*
+- **Why it matters:** Phase A found recreation fee assistance in only **3 of 9** municipalities. This
+  is a *different and universal* mechanism — it does not reduce the disabled person's own fee, it
+  means **the person who has to come with them gets in free**, at pools, arenas, community centres
+  and programmes. For a family paying two admissions to every swim, that is the larger saving, and
+  it appears on no recreation page in this county.
+- ⚠ **Read the whole clause, including the part that cuts the other way.** The same policies say:
+  *"The Municipality reserves the right to **request** a person with a disability to be accompanied
+  by a support person… if it is considered necessary to protect the health and safety of the person
+  with a disability or others on the premises"* — i.e. a municipality can **require** a support
+  person, but only after consulting the person and only where there is no other reasonable way. That
+  is a real constraint on independent participation and belongs in the row beside the waiver.
+- **Service animals, same policies:** admitted to all municipally owned/operated public facilities
+  except where excluded by law; where the animal is not obviously a service animal, documentation is
+  accepted from **any of nine regulated colleges** — Audiologists and Speech-Language Pathologists,
+  Chiropractors, Nurses, Occupational Therapists, Optometrists, Physicians and Surgeons,
+  Physiotherapists, **Psychologists**, and Registered Psychotherapists and Registered Mental Health
+  Therapists. ⚠ **That nine-college list is the useful bit** — a family does not need a physician's
+  letter; an OT's or a psychologist's will do. Guide dogs are separately defined under the **Blind
+  Persons' Rights Act, R.S.O. 1990, c. B.7**.
