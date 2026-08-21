@@ -100,6 +100,26 @@ def already_present(name, row_texts):
     return any(lead in rt and sum(1 for w in strong if w in rt) >= need for rt in row_texts)
 
 
+CONF_ENUM = ("medium-high", "medium-low", "high", "medium", "low")
+
+
+def norm_confidence(raw):
+    """Map the finder's free-text confidence onto the enum, keeping the qualification.
+
+    Finders write "high — two independent first-party confirmations", which is better than the
+    bare word and must not be thrown away; but `low` = does not ship is a GATE, and a gate
+    cannot read prose. Returns (enum_value, note_to_preserve_or_None).
+    """
+    t = re.sub(r'[*_]', '', raw).strip().lower()
+    for k in CONF_ENUM:
+        if t.startswith(k):
+            return k, (raw if len(raw) > len(k) + 2 else None)
+    if t.startswith("lead"):
+        # A lead is not a confidence. It triages as `low`, which does not ship.
+        return "low", raw
+    return "medium", (raw or None)
+
+
 def clean_name(head):
     """Trim a finder heading down to the ORGANISATION NAME.
 
@@ -111,7 +131,7 @@ def clean_name(head):
     'already present'. Cut at the first em-dash/en-dash separator, always.
     """
     head = re.sub(r'[⭐⚠✅❌🔴🟡🟢]', '', head)
-    head = re.split(r'\s+[—–]\s+|\s+-\s+(?=[a-z])', head)[0]
+    head = re.split(r'\s+[—–]\s+|\s+-\s+(?=[a-z])|\s{2,}', head)[0]
     head = re.sub(r'^\s*(P\d+-\d+|PASS\s*\d+|[A-Z]\d{3})\s*[·:.\)]\s*', '', head, flags=re.I)
     head = re.sub(r'\*+', '', head).strip().rstrip(':,;—–-').strip()
     return head
@@ -136,55 +156,125 @@ def parse_blocks(path):
         yield head, fields
 
 
-# The four bugs this script shipped and had to have beaten out of it, frozen as probes. Each
-# name below was measured against the real Ottawa register with grep before it was written down:
-# the MISSES are `grep -ic` = 0, the PRESENT are `grep -ic` > 0. If a future edit to the matcher
-# re-suppresses a miss or re-surfaces a present, this fails instead of quietly mis-reporting.
-SELFTEST_MISSING = ["AccessMHA (Regional Coordinated Access)",       # masked by a generic pair
-                    "City of Ottawa Tenant Support Registry",        # masked by a rare token
+# ---------------------------------------------------------------- matcher self-test
+# The four bugs this script shipped, frozen as probes against a FIXED FIXTURE.
+#
+# ⚠ The first version of this self-test ran against the LIVE register, and it passed until the
+# moment the recovered rows were appended — at which point the confirmed misses were, correctly,
+# present, and the test began failing on its own success. A test whose expected answer changes
+# when the data changes is measuring the data, not the code. The fixture below reproduces both
+# masking traps in eight rows and never moves.
+FIXTURE_ROWS = [
+    "cheo access team single coordinated door for children's rehab",   # masks "AccessMHA" on
+    "cheo extensive needs service integrated coordinated access pathway",  # generic co-occurrence
+    "social housing registry of ottawa rent-geared-to-income assistance",  # owns the rare token
+    "city of ottawa inclusive recreation fee support and 1:1 staffing",
+    "ontario renovates homeowner program city of ottawa delivery",
+    "medicalert connect protect ottawa police service",
+    "ottawa rotary home parent relief children's respite adult respite",
+    "essential health and social supports ehss discretionary benefits",
+]
+# grep-confirmed ABSENT from that fixture — each was suppressed by one of the four bugs.
+SELFTEST_MISSING = ["AccessMHA (Regional Coordinated Access)",   # bug 3: flat-blob co-occurrence
+                    "City of Ottawa Tenant Support Registry",    # bug 4: rare-token shortcut
                     "Roberts/Smart Centre", "Parents' Lifeline of Eastern Ontario (PLEO)",
                     "Ottawa-Carleton Lifeskills Inc. (OCL)"]
+# present in that fixture — bug 1 re-reported all of these as missing.
 SELFTEST_PRESENT = ["City of Ottawa Inclusive Recreation", "Ontario Renovates — Homeowner Program",
                     "MedicAlert Connect Protect", "Ottawa Rotary Home",
                     "Social Housing Registry of Ottawa"]
 
 
-def selftest(row_texts):
+def selftest():
     bad = []
     for n in SELFTEST_MISSING:
-        if already_present(n, row_texts):
-            bad.append(f"SUPPRESSED a confirmed miss (grep=0 in the register): {n}")
+        if already_present(n, FIXTURE_ROWS):
+            bad.append(f"SUPPRESSED a candidate absent from the fixture: {n}")
     for n in SELFTEST_PRESENT:
-        if not already_present(n, row_texts):
-            bad.append(f"RE-REPORTED a confirmed present row (grep>0): {n}")
+        if not already_present(n, FIXTURE_ROWS):
+            bad.append(f"RE-REPORTED a candidate present in the fixture: {n}")
     for line in bad:
         print("  selftest FAIL:", line, file=sys.stderr)
     if bad:
         raise SystemExit(f"matcher self-test failed on {len(bad)} probe(s) — do NOT trust the output")
-    print(f"  selftest OK: {len(SELFTEST_MISSING)} misses surfaced, "
-          f"{len(SELFTEST_PRESENT)} present rows correctly suppressed")
+    print(f"  selftest OK: {len(SELFTEST_MISSING)} absent surfaced, "
+          f"{len(SELFTEST_PRESENT)} present suppressed")
+
+
+# The bite-proof: each historical bug re-introduced, and the self-test must reject it. Run with
+# --prove. Recorded honestly — bug 3 (flat blob) in ISOLATION is no longer detectable, because
+# the lead-token anchor added for bug 3b already saves AccessMHA whether the register is read
+# per-row or flattened. Per-row matching is kept anyway: it is the semantically correct question
+# ("is there a row that IS this thing"), and it stops carrying the anchor alone as a single
+# point of failure. Claiming this fixture isolates four independent bugs would be the same
+# phrasing-vs-behaviour overclaim the golden suite keeps measuring.
+def prove():
+    orig = already_present
+    def strong_of(n):
+        return [w for w in tokens(n) if len(w) >= 5] or tokens(n)
+    variants = {
+        "bug 1 — normalise away program/services/centre before comparing":
+            lambda n, rt: (lambda k: bool(k) and any(k in r.replace(" ", "") for r in rt))(
+                re.sub(r'[^a-z0-9]+', '', re.sub(
+                    r'\b(the|inc|of|and|program|services?|centre|association)\b', ' ', ascii_lower(n)))),
+        "bug 2 — keep the whole heading, descriptive tail and all":
+            lambda n, rt: orig(n + " a regional coordinated access service centre for ottawa", rt),
+        "bug 3b — drop the lead-token anchor":
+            lambda n, rt: any(sum(1 for w in strong_of(n) if w in r) >= 2 for r in rt),
+        "bug 4 — treat a rare token as decisive":
+            lambda n, rt: (any(0 < sum(1 for r in rt if w in r) <= 2
+                               for w in strong_of(n) if len(w) >= 6) or orig(n, rt)),
+    }
+    ok = True
+    for label, fn in variants.items():
+        globals()["already_present"] = fn
+        try:
+            selftest()
+            print(f"  NOT CAUGHT: {label}", file=sys.stderr)
+            ok = False
+        except SystemExit:
+            print(f"  caught: {label}")
+    globals()["already_present"] = orig
+    if not ok:
+        raise SystemExit("the self-test does not bite on every historical bug")
+    print("  all historical bugs rejected by the self-test")
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--area", required=True)
+    ap.add_argument("--area", required=False, default="ottawa")
     ap.add_argument("--append", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--prove", action="store_true",
+                    help="re-introduce each historical bug and require the self-test to reject it")
     a = ap.parse_args()
+    if a.prove:
+        import io, contextlib
+        with contextlib.redirect_stdout(io.StringIO()):
+            pass
+        prove()
+        return 0
 
     fdir = ROOT / "notes" / "w1_pool" / a.area / "findings"
     reg = ROOT / "notes" / "w1_pool" / a.area / f"{a.area}_pool_v2.csv"
     if not reg.exists():
-        reg = ROOT / "notes" / "w1_pool" / a.area / f"{a.area}_pool.csv"
-    rows = list(csv.DictReader(reg.open(encoding="utf-8")))
+        alt = ROOT / "notes" / "w1_pool" / a.area / f"{a.area}_pool.csv"
+        reg = alt if alt.exists() else reg
+    # BOOTSTRAP. Ottawa is the only area whose sweeps were ever consolidated; the other four ran
+    # their finder passes and produced no register at all. Building the first one here is the
+    # right call rather than a fifth delegated consolidation — three attempts at Ottawa's are
+    # what proved that job is parsing wearing a judgement costume.
+    bootstrap = not reg.exists()
+    rows = [] if bootstrap else list(csv.DictReader(reg.open(encoding="utf-8")))
+    if bootstrap:
+        print(f"{a.area}: NO REGISTER — bootstrapping {reg.name} from {len(list(fdir.glob('*.md')))} finder files")
     row_texts = [ascii_lower(r["name"] + " " + r.get("rationale", "") + " "
                              + r.get("provenance", "") + " " + r.get("urls", "")) for r in rows]
     seen = []
-    if a.area == "ottawa":
-        selftest(row_texts)   # probes are Ottawa-specific; other areas rely on the same code path
+    selftest()   # fixture-based, so it runs for every area and never depends on register state
 
     prefix = a.area[0].upper()
-    nxt = max(int(r["cand_id"][1:]) for r in rows) + 1
+    nxt = max((int(r["cand_id"][1:]) for r in rows), default=0) + 1
 
     new = []
     for path in sorted(fdir.glob("*.md")):
@@ -210,7 +300,10 @@ def main():
             row["kind"] = "resource"
             for col, vals in f.items():
                 row[col] = " · ".join(vals)[:4000]
-            row["confidence"] = (row["confidence"] or "medium").split(".")[0].strip()[:40]
+            conf, note = norm_confidence(row["confidence"])
+            row["confidence"] = conf
+            if note:
+                row["rationale"] = (row["rationale"] + f" [finder's confidence note: {note}]").strip()
             row["proposed_disposition"] = "VERIFY-FIRST"
             row["provenance"] = f"{path.name} :: {head[:160]}"
             row["rationale"] = ("EXTRACTED MECHANICALLY by w1_extract_pool_candidates.py after "
@@ -224,8 +317,11 @@ def main():
     if len(new) > 80:
         print(f"   … and {len(new)-80} more")
     if a.append and new:
-        with reg.open("a", encoding="utf-8", newline="") as fh:
+        exists = reg.exists()
+        with reg.open("a" if exists else "w", encoding="utf-8", newline="") as fh:
             w = csv.DictWriter(fh, fieldnames=COLS, lineterminator="\n")
+            if not exists:
+                w.writeheader()
             w.writerows(new)
         print(f"\nappended {len(new)} rows to {reg.relative_to(ROOT)}")
     return 0
