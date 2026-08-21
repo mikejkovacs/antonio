@@ -80,3 +80,37 @@ _(in progress — this file is written early and re-saved as the sweep runs)_
 - **Why it matters:** this is the operational layer the depth rubric keeps asking for — a *named person and direct line* for converting Passport dollars into a real placement, not a general switchboard.
 - **Confidence:** high (first-party, both pages) · **Already carried?** the register holds OCAPDD (O088/O169/O348) but `grep -i MyCommunityHub` → **0** register; the Passport-purchase route and Sarah Rado's line are not in it.
 
+### John Howard Society of Ottawa — Community Employment Resource Centre (CERC)
+- **What it is:** A 30-year-old employment-services centre run by John Howard Society of Ottawa, contracted into the Employment Ontario / IESD system by Ottawa's Service System Manager.
+- **Who runs it:** John Howard Society of Ottawa (charity), under contract to WCG (EO Service System Manager for Ottawa, register O164)
+- **Which municipality:** City of Ottawa
+- **Catchment:** SSM list's own words — "providing high quality employment services to the **Ottawa community**"
+- **Disability hook:** **NOT ESTABLISHED, and I am saying so rather than inferring it.** The SSM listing carries no disability language. The reason it is worth a verifier's call anyway: the SSM contracts it alongside the named disability-stream providers, JHS Ottawa's clientele is justice-involved (register O339 Court & Detention reintegration, O137 Red Maple / Justice Transition Home), and the register's whole Axis 6 justice section is a stub (O395). A justice-and-disability employment door is precisely the intersection this area is thinnest on.
+- **URLs:** `https://eoworks.ca/about-us/service-providers/` LOADED-OK (200, 62,150 b, plain curl); `https://johnhoward.on.ca/ottawa/` (listed, **not loaded this pass**)
+- **Contact:** info@cercottawa.ca (from the SSM list)
+- **Currency evidence:** presence on the Service System Manager's current provider list; **registry-grade — STRONG for existence and catchment, WEAK for currency**
+- **Confidence:** medium on existence and contract; **low** on in-scope disability relevance
+- **Already carried?** `grep -i 'CERC\|Community Employment Resource Centre'` → **0** register, **0** `data/`. (Register holds John Howard Society twice, neither as CERC.)
+
+---
+
+## What this pass did NOT settle
+
+- **The 116 new organisations at `search.scsonline.ca`** — the index is verified real (browser),
+  its taxonomy is curl-enumerable, but the results layer is JS-only and I could not reproduce the
+  count. **Highest-value open item in the area.** See the hunt record.
+- **JFS Kosher Meals on Wheels (O301)** — sub-agent B established the page carries **no
+  eligibility clause at all**, so the register's disability hook is uncorroborated *in either
+  direction*. Not provably 65+-only, not provably in scope. It needs a phone call (Gilda Cohen,
+  613-608-9891) or a read of the `KMOW.png` graphic and two KMOW PDFs. **I did not phone and did
+  not open the graphic.**
+- **`accesscss.ca`** — register row **O256**, a `LEAD` never independently loaded. Sub-agent B
+  independently re-surfaced it as a shared multi-agency **central intake for Ottawa Community
+  Support Services** (Glebe Centre routes three programmes to it; SEOCHC publishes it as an
+  intake line, 1-844-726-5115). Two finders arriving at it separately raises its priority; still
+  not loaded.
+- **The Barrhaven Family Resource Centre, Centre communautaire Franc-Ouest, Parents for
+  Diversity, and the Childcare Providers Resource Network** — four more bodies on the City's own
+  CRC table absent from the register, none swept to own-site depth by me.
+- **Whether O. Reg. 398/93's Ottawa items beyond item 7 change any carried row** — I enumerated
+  the Ottawa-area items but only adjudicated Andrew Fleck.
