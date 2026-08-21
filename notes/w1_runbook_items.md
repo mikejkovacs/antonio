@@ -2064,3 +2064,38 @@ to die.
 summary is where the convergence curve lives, and **stating the curve is what would have exposed
 the 13-rows-against-140-names gap to the agent itself.** A verification artefact scheduled last
 is a verification artefact that never runs. **Write the count first, then reconcile to it.**
+
+---
+
+## 120. Convergence is a counting claim; a pass may not certify itself dry
+
+**Measured 2026-08-21, W1, all five areas.** Ottawa's pass 3 was recorded dry and yielded 10
+candidates (4 `high`). It read as dry because the register append silently dropped 42 of 55
+pass-2/3 blocks, so "no new rows" was mistaken for "no new findings". Meanwhile durham,
+waterloo, london and niagara had run 45/44/27/26 finder files each and had **no register file
+at all** — nothing to count, so nothing to notice was missing.
+
+**Rule.** An area's convergence is read off the register's growth curve, never off a pass's own
+report. A pass whose output has not been mechanically folded into a register **has not been
+assessed**, however confident its summary reads. `scripts/w1_convergence_report.py` prints the
+curve; run it before scheduling any critic.
+
+**Why it recurs.** A pass that honestly found nothing new and a pass whose output was dropped
+produce the identical sentence. This is the assertion phrasing-vs-behaviour class again: a
+report about the work is not the work.
+
+## 121. A consolidation of fixed-format blocks is parsing, not judgement — script it
+
+**Measured 2026-08-21.** Three agent attempts at Ottawa's register rebuild: two died to
+transient 529s, one finished silently incomplete (13 of 55). The finder brief *fixes* the block
+format, so the mapping is mechanical. `scripts/w1_extract_pool_candidates.py` did all five
+areas idempotently in seconds and reports what it cannot see.
+
+**Corollary — an extractor is an instrument and must be calibrated in BOTH directions before
+its output is trusted.** The first version reported 177 missing candidates; the first six
+spot-checked were all already in the register. Four successive matcher bugs followed. The
+calibration that settled it was cheap and should be standard: take a handful of names
+`grep`-confirmed ABSENT and a handful `grep`-confirmed PRESENT, and require the instrument to
+get both sets right. 5/5 and 0/5 here. Freeze it as a fixture-based self-test — **not** against
+live data, which makes the test pass until the moment the fix lands and then fail on its own
+success.

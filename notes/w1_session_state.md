@@ -222,3 +222,38 @@ Five cells are `municipal`-tier (snow · recreation fee subsidy · adapted/inclu
 camp subsidy · municipal accessible parking) and four are `either`. Those nine are where the
 per-municipality work concentrates: **37 municipalities × 9 = the real size of the grid job**,
 against 25 area-level answers.
+
+
+---
+
+# RESUME ANCHOR — 2026-08-21 (supersedes the anchors above)
+
+## Where W1 actually is
+
+`python3 scripts/w1_convergence_report.py` is the live answer. As of this anchor:
+
+**5 of 5 areas NOT converged.** 986 candidates on the shelves, all `VERIFY-FIRST`, none
+dispositioned. Registers: ottawa 451 · durham 173 · waterloo 135 · london 107 · niagara 120.
+
+- **ottawa** — three passes run, none dry (p3 gave 11 candidates, 4 `high`). 67 prose-only
+  leads in `ottawa_prose_only_leads.csv` still untriaged.
+- **durham / waterloo / london / niagara** — **pass 1 only**. Passes 2 and 3 not run.
+
+## What changed at this anchor
+
+1. `scripts/w1_extract_pool_candidates.py` — mechanical block->register parser, with a
+   fixture-based self-test and `--prove` (re-introduces each historical bug, requires rejection).
+2. Ottawa's register completed: 409 -> 451 (the append had dropped 42 of 55).
+3. The other four registers **bootstrapped** — they had never been consolidated at all.
+4. `scripts/w1_convergence_report.py` + `notes/w1_convergence_status.md`.
+5. Method items 120 and 121.
+
+## The open decision
+
+The wave is **earlier than previously believed** and the remaining research is large: four areas
+need pass 2 + pass 3 + two dry passes, and Ottawa needs at least one more pass. Given
+`expansion-research-cost` (71M effective tokens measured for ONE area, research = 74% of spend),
+this is a real spend fork and was put to the owner rather than absorbed silently.
+
+**Nothing downstream should start until that is answered** — the critic, verification, the grid,
+the scenarios and both gates all sit behind convergence.
