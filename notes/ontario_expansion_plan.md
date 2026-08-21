@@ -1758,6 +1758,40 @@ scope; the plan's 40–50% estimate is ASSUMED) · this plan updated.
 
 ## SESSION W1 — Ottawa · Durham · Waterloo · London · Niagara
 
+### ⏳ W1 IN FLIGHT (2026-08-21) — three corrections to THIS BLOCK, recorded now rather than at close-out
+
+*Written while the wave is running, because a correction held in a session's context is a
+correction that can be lost. The DONE record replaces this section at close-out.*
+
+1. **"Carry the deferred ODSP-ES core encoding on this wave's full gate" is STALE — it already
+   shipped.** Checked against `data/` and the artifacts rather than against the note: commit
+   **`1498e4e`** ("ODSP-ES delivery encoding applied … CORE edit"). `prog_odsp_employment`
+   carries it in both `administering_body` and `plain_language_summary`, `last_verified_date`
+   2026-08-18, and the phrase appears **twice** in the live `alpha_context_core.txt`. W1 did
+   not redo it. This is W0's own *"a stale 'what is left' line is how a session does the same
+   work twice"*, happening again and caught the same way — by checking the data before starting.
+2. **"W1 has several" area-name aliases is wrong; the manifest lists ONE.** `Middlesex` →
+   `london`. Ottawa, Durham, Waterloo and Niagara are all `—`. Carried as a single declared
+   entry in `build_locale_matcher.AREA_NAME_ALIASES`. (W2's Windsor adds `Essex`.)
+3. **R1's Burlington record quotes FSAs at the Ontario Health atHome router, and the router
+   does not accept them.** A bare FSA returns **HTTP 404 with a zero-length body** — which
+   reads exactly like a dead endpoint. It needs a full six-character code, it is
+   **suffix-sensitive** (a made-up suffix on a real FSA can return a confident WRONG answer),
+   and **its own table has errors** (two Brock towns misroute; Durham triangulated it rather
+   than accepting it). Full record: `notes/w1_runbook_items.md` items 1 and 16.
+
+**Step 0 found one real defect on its first run** and it is fixed (`268670f`): Adjala-Tosorontio,
+Bradford West Gwillimbury and New Tecumseth named a home-care region that **no body served** —
+three Simcoe towns with no branch to call at all.
+
+**⚠ The budget number W2 and E2 need: exact counts, not the validator's estimate.** After the
+south-Simcoe fix and Phase A: core 236,197 → **237,647 est.** · **simcoe 118,436 exact, 1,564
+tokens of real headroom** — the wave's binding constraint, and Durham shares
+`loc_dso_central_east` with it. **Peel's standing amber is an ESTIMATOR ARTIFACT**: exact 86,063,
+below the 90K warn the validator flags it against. Compact **737,120**, confirming that this
+wave's gate cannot have a full arm.
+
+
 *Paste from here. Nothing to edit — the parameters are already filled.*
 
 **⚠ UPDATED 2026-08-14. Two changes from the block as originally written:**
