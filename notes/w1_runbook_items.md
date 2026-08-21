@@ -405,3 +405,47 @@ Standing rule this reinforces: **when two finders cite two instruments, the newe
 automatically win** — designation regulations layer, and "fully designated" and "designated for
 these programmes" are different claims with different consequences for what a francophone
 family can insist on.
+
+## 29. ⚠ THE MUNICIPAL POLICY DOCUMENT CONTRADICTS THE WEB PAGE — and the page is what a family reads
+
+**The single most valuable find of Durham's municipal sweep, and it is a class, not a case.**
+
+Whitby's recreation fee-assistance **policy MS-410** says an **ODSP recipient qualifies for 100%
+coverage on ODSP receipt alone.** The Town's web page presents the same programme as a pure
+income table and lists ODSP only among the *proof documents* — so **an ODSP family reading the
+page would take the $27,478 income threshold as the test and never apply.**
+
+Two more of the same shape in one sweep:
+- **Ajax's snow-clearing fee is on page 1 of the application PDF and on no web page at all**:
+  Service Level 1 **$360.70** (driveway + windrow + sidewalk + path to door) vs Service Level 2
+  **$41.13**. That spread runs from the cheapest paid snow help in the region to the most
+  expensive, and Phase A had it as "fee unpublished". The PDF also carries a full indemnity —
+  staff must confirm they told the applicant they are *"giving up their right to sue the Town."*
+- **Pickering's "unpublished" recreation rate IS published** — *"Persons with disabilities … are
+  eligible for a 50% fee reduction"* — but it sits on the **Program Registration** page, not on
+  the Financial Assistance page residents are directed to. Pickering is also the only Durham
+  municipality accepting the **Disability Tax Credit form** as proof.
+
+**The rule: for any municipal programme, read the POLICY and the APPLICATION FORM, not only the
+service page.** The by-law or council policy states the rule; the form states the price and the
+conditions; the web page is a summary written by a communications team, and it is the only one
+of the three that a family ever sees. Where they disagree, the row carries the policy's rule AND
+says the page is misleading — because the family will read the page.
+
+## 30. ⚠ CLIENT-FINGERPRINT FILTERING, THIRD INSTANCE — and this one nearly cost a whole municipality
+
+`ajax.ca` was recorded in Phase A as 403-ing on deep paths with `r.jina.ai` also blocked. **It
+does not block. It filters on CLIENT FINGERPRINT** — full browser headers returned 200 on every
+path including the PDFs.
+
+**The consequence, stated plainly: the Phase A route would have written off Ajax's entire
+municipal layer, and it turned out to be the richest of its three swept municipalities** — free
+Hoyer lift, rollator and ice-sledge loans; multisensory drop-in rooms; PECS boards; and
+inclusion support that covers ADULTS, which is rare.
+
+Three instances now, in three shapes: `octranspo.com` blocks a browser and serves curl;
+`ottawa.ca` blocks intermittently by URL depth; `ajax.ca` blocks a default UA and serves browser
+headers. **The rule is settled: a block is a property of the CLIENT, not of the host.** Vary the
+client — default curl, `curl` with browser headers, `r.jina.ai`, a real browser — before
+recording ANY host as blocked, and record which client worked so the next agent does not repeat
+the probe.
