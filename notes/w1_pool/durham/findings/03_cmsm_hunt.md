@@ -284,3 +284,94 @@ noting eScribe search is **OR-matched, date-sorted, corpus starting ~2019** — 
 **It could not settle:** the by-law number · whether interest accrues · a first-party 2026 MPAC
 reassessment status · whether HSP covers a homeowner's water bill · Clarington's local grant
 (raw-HTML grep of its tax page found nothing).
+
+### Sub-agent 1 — `03_cmsm_sub_ow` (Opus)
+Files on disk: `03_cmsm_sub_ow.md` (27 KB) and `03_cmsm_sub_ow_hunt.md` (7.5 KB).
+**~30+ tool calls, 0 WebSearch calls at last hunt-record update (one "Ontario"-appended query is
+cited in a provenance line), no sub-agents of its own, did not commit.** Its verdicts:
+
+**(A) The discretionary layer.** Headline, its words: *"the Region publishes NO dollar figures and
+NO eligibility thresholds for any discretionary benefit on its public website. The dollar layer
+exists only inside council budget books, and even there it is a BUDGET LINE, not a rate schedule."*
+- ⭐ **Funerals and Burials IS a named Region budget line**, and it recovered the eligibility
+  sentence verbatim from the *Proposed 2024 Business Plan and Budget*, "Major Programs and
+  Services", p.9: *"**Funerals and Burials** — Assist with the cost of funerals and burials for
+  low-income residents of Durham Region **who are not in receipt of Ontario Works or Ontario
+  Disability Support Program Assistance.**"* Budget scale ~**$275K gross / ~$174K net**, stable
+  across the 2023 and 2024 books. **The per-funeral maximum is published nowhere reachable.**
+  Intake is **before the funeral**, estate-assessed, funeral home usually coordinates.
+  This closes my own finding that the OW page names "Funeral and burial" and links nowhere: **there
+  are TWO doors — a non-recipient stream in the Region's budget, and the OW/ODSP assistance stream
+  — and a family must be told which applies.**
+- ⭐ **"Ontario Works Client Benefits"** is the Region's own budget name for the discretionary
+  money: *"basic needs, shelter allowance, **mandatory/discretionary supports** and employment
+  benefits."* Dollars read off a machine-extracted table and flagged **MEDIUM** by the sub-agent
+  itself, with a named re-read step — correct discipline, and I am not upgrading them.
+- ⚠ **The ODSP question is NOT SETTLED and it points AGAINST the brief's framing.** durham.ca says
+  flatly "To receive additional benefits, you must already be an Ontario Works client"; the budget
+  book carves ODSP recipients *out* of the funeral line; and the Region demonstrably names ODSP
+  when it means to (the HSP consent sentence). Its disposition: *"Durham publishes no ODSP route to
+  these benefits; an ODSP recipient should ask their ODSP caseworker (the provincial office), not
+  Durham's OW line"* — **settling it needs a phone call, not a fetch.**
+- **Grain-named absence:** prosthetics/orthotics (`prosthetic`/`orthotic` = **0 documents each** in
+  eSCRIBE), ADP co-payment top-ups, hearing aids, moving costs, wheelchair batteries/repairs
+  (`wheelchair` = 31 documents, all LTC equipment procurement) — absent from durham.ca, the 2,407-URL
+  sitemap, and every HSSC agenda item Dec 2022 → Jun 2026. Its own caveat, which I endorse: *"This is
+  not evidence the benefits are unavailable… It is evidence that the answer for a Durham family is
+  'ask your caseworker', and Antonio should say exactly that rather than quote another region's rate
+  table."*
+
+**(B) The domiciliary-hostel class — EXISTED, first-party, and is NOT settled for today.**
+- ⭐ It recovered the **Region's own archived page** via Wayback CDX
+  (`url=durham.ca*&filter=urlkey:.*hostel.*`), captured **30 July 2012**, LOADED-OK:
+  *"**Domiciliary hostels provide long-term, supervised shelter for adults with psychiatric or
+  related disabilities, who require supervision of their daily living activities. Residents must be
+  able to live co-operatively with others.**"* and *"**Funding is provided to Durham Mental Health
+  Services, which operates 13 domiciliary hostel beds at two locations in Durham Region.**"*
+  Region contact published as DMHS **905-666-0831**.
+- ⭐ **A correction with both sides quoted:** a 2014 Frontenac Youth Services page says "there are
+  13 hostel beds **in each** location"; the Region's own page says "**13 domiciliary hostel beds at
+  two locations**". **13 total, not 26. Do not carry 26.**
+- **Two verified absences at named grains:** (i) the live 2,407-URL durham.ca sitemap — no
+  domiciliary/hostel/residential-care/room-and-board page; (ii) the **eSCRIBE council agenda corpus,
+  Dec 2022 → 21 Aug 2026, full text** — `domiciliary` = **0**, `hostel` = **0**, `hostels` = **0**,
+  established after empirically proving the index does not stem, does not support quoted phrases,
+  and OR-matches. Its reading, which is the right one: *"in four years of council business the
+  Region has not used the word 'domiciliary' or 'hostel' once. That is a strong signal the NAME is
+  retired. It is NOT proof the MONEY is gone"* — the province folded domiciliary-hostel funding into
+  CHPI, and Durham's live budget carries **"Homelessness Prevention Program (HPP)"** and **"Regional
+  Investment in Homelessness Supports"** lines that could contain it.
+- **It explicitly declined to call 211central a source of absence** ("the index visibly OR-matches
+  and caps at 20 per page, exactly the documented trap") and **handed that cell to `02_211index`.**
+- **Operator status:** DMHS no longer exists independently — it is now **"Lakeridge Health, Durham
+  Mental Health Services"**. Operator survived by merger; the beds are the open question.
+- **Named next steps it did not take:** the Lakeridge Health / DMHS surface, and a call to
+  **905-666-0831**.
+
+**Method contributions worth carrying forward.**
+- ⭐ **The eSCRIBE full-text endpoint is the way into Durham council business.**
+  `POST /GetSearchData.asmx/GetSearchMeetingData` at `pub-durhamregion.escribemeetings.com`, read out
+  of the portal's own JS. It then drove
+  `POST /MeetingsCalendarView.aspx/PastMeetings?Year=YYYY` for 2021–2026, pulled **30** Health and
+  Social Services Committee meetings (Dec 2022 → Jun 2026), fetched all 30 agendas (3.8 MB) and
+  extracted **147 attachment records and 180 distinct agenda-item descriptions** — a genuine
+  enumeration, not a search. **This is the register `03_cmsm` should lead with in the next area.**
+- ⚠ **`apps.durham.ca/MinutesAgendaSearch` returns a 502 / blocked-200 legacy 404 body**; eSCRIBE's
+  `SearchResult.aspx`, `Search.aspx`, `Documents.aspx` and `/api/Search` are all real 404s. The
+  `.asmx` endpoint is the only search surface.
+- ⚠ **Some `FileStream.ashx?DocumentId=` ids returned BY THE SEARCH INDEX 404** (8425, 8503) while
+  siblings 200 — "the search index carries ids for documents that are no longer streamable.
+  **Always HEAD before GET.**" New failure mode; worth adding to the shared trap list.
+
+**Two silo-6 items it recovered that my own leg missed** — the **Homemakers Program** (Region
+Social Services Community Support Programs; named on HSSC DocumentId 4298, 3 Oct 2024, but its
+eligibility slide is headings-only so no operational detail exists) and the **18+ age rule for the
+Adult Day Programs**. Both are written up in `03_cmsm.md` above with their caveats.
+It also independently reproduced, from its own reads, my Housing Stability Program thresholds, the
+per-municipality housing-outreach map, the Supports-in-the-Community table (including the same
+Cannington-under-Uxbridge oddity) and the MHOP/PCOP/Street Outreach set — **independent
+corroboration of five of my blocks.**
+**Context figure worth carrying:** Report **2023-SS-5** *Basic Income to Support the Economy*
+(HSSC 4 May 2023) gives Durham's January 2023 caseloads as **OW 7,358 cases / 12,835 beneficiaries;
+ODSP 14,769 cases / 19,952 beneficiaries** — i.e. **ODSP is twice the size of OW in Durham**, which
+is the strongest single argument for settling the ODSP-discretionary-benefits question by phone.
