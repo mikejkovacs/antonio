@@ -263,3 +263,189 @@ state that the published outcome data is scoped by its own author to the whole L
 area (London **and** Middlesex), and route a Middlesex family to **the County's Human Services
 office, asking by name**, rather than either asserting or denying access. ⚠ Do **not** write it as
 a London-residents-only programme and do **not** write it as automatically available county-wide.
+
+---
+
+## ⭐⭐ OPEN ITEM 4 — CLOSED. London's appealable-but-undocumented "eligibility for special needs housing"
+
+**The Housing Division Notices index is at
+`https://london.ca/business-development/resources-community-housing-providers`** — LOADED-OK,
+238,840 bytes with a browser User-Agent. It is filed under **`/business-development/`**, not under
+housing or community services, which is why nobody had found it. It carries **97 distinct PDFs**,
+including the numbered HDN series (currently up to **HDN 2026-278**), the local rules, the forms
+and the review procedures. ⚠ It is a **provider-facing** page — a family would never reach it — and
+it is where the rules that decide their application actually live.
+
+### The reviewable-decision list — quoted from the Housing Division Notice
+
+**HDN#2013-194, "NOTICES AND REVIEWS OF DECISIONS" (Replaces HDN#2002-04), dated September 3, 2013**,
+authorised by the **Director, Municipal Housing**, 15 pages.
+`https://london.ca/sites/default/files/2020-08/HDN%20Notices%20and%20reviews%20of%20decisions.pdf`
+— LOADED-OK, 1,393,776 bytes.
+
+> "The specific areas addressed by this review system are outlined in the HSA, Section 155 to 159
+> and Regulations… These include: a) Eligibility for RGI assistance; b) Size and type of unit for
+> which a household is eligible; c) Priority category (for applicants and transfer requests);
+> d) Amount of RGI rent payable; **e) Eligibility for special needs housing applicants;**
+> f) Cessation of eligibility; and g) Any other decisions subsequently prescribed by legislation."
+
+and Appendix 2's list of decisions requiring a written notice:
+
+> "Determining Eligibility for Assistance; Type and Size of Accommodation; Waiting List Category;
+> Amount of geared-to-income rent; Deferral of geared-to-income rent; **Eligibility for Special
+> Needs Housing; Type of Accommodation – Special Needs Housing; and Waiting Lists for Special Needs
+> Housing.**"
+
+### ⭐ AND THE CRITERIA EXIST — they are on a FORM, not on any page
+
+### Independent Living Assessment — Housing Access Centre (City of London & County of Middlesex)
+
+- **What it is:** the assessment that decides whether an applicant is eligible for rent-geared-to-income
+  / community housing at all. It is the operational form of the Housing Services Act's
+  "able to live independently" test, and it is **the gate that a disability application turns on**.
+- **Who runs it:** **City of London Housing Access Centre (HAC)**, acting for housing providers in
+  **both the City of London and the County of Middlesex**. Municipal (Service Manager).
+- **Which municipalities:** **all nine.** The form's own header says
+  *"Housing Access Centre (HAC) **for the City of London & County of Middlesex**"* and the collection
+  notice repeats it: *"collected by the City of London Housing Access Centre on behalf of Housing
+  Providers in the City of London and the County of Middlesex, pursuant to the Housing Services Act
+  (2011) Sections 169-176."*
+- **Disability hook — the eligibility prose, quoted in full because it is the whole point:**
+  > "In order to be eligible, the applicant must be able to live independently in a housing unit with
+  > or without support services. **If support services are required they must be arranged for by the
+  > applicant prior to housing.**
+  > An applicant who can cope in an independent living situation must be able to meet the following
+  > requirements:
+  > 1. **Able to manage the activities of daily living such as:** Mobility · Budgeting · Housekeeping
+  >    · Cooking · Personal hygiene
+  > 2. **Able to assume the responsibility of a tenant/member** under the Residential Tenancies Act
+  >    (2006) and/or The Co-operative Corporations Act, which includes paying rent/member charge and
+  >    maintaining the unit in a good state of repair.
+  > 3. **Be in receipt of any needed support services**, such as: Case management · Life skills
+  >    training · Social or vocational/rehabilitation services · Treatment program, such as assessment
+  >    and counseling"
+  It also asks, on the applicant's side: *"Is there a **substitute decision-maker** in place for your
+  financial affairs?"*
+- ⚠ **READ AS AN EXCLUSION, WHICH IS WHAT IT IS.** Requirement 3 plus "must be arranged for **prior
+  to housing**" means a person whose supports are not yet in place is not eligible *yet* — the
+  family has to line up case management or life-skills support **before** the housing application can
+  succeed. That sequencing is the single most useful thing on this form and it appears on no web page.
+  The April 2026 RGI report says the same thing from the other end: *"Households with assessed
+  higher support needs will continue to be **redirected toward alternative affordable options**."*
+- **The physician's section** (page 2) is completed by a doctor and asks: *"What are the medical
+  diagnosis, duration and level of disability?"*, whether the applicant is *"in a hospital or other
+  medical facility and able to return to their place of residence"*, and *"Will the applicant require
+  any special features such as: wheelchair access, grab bars, other?"* ⚠ Operational trap on the form
+  itself: **"Physician may give this form directly to the patient or mail to the address at the top
+  of this form. Do not fax, original form is required."**
+- **A third section** is completed by the support-service agency, confirming *"what services and
+  frequency your agency is presently or will be providing"* — **on agency letterhead**, separately.
+- **Ages:** none stated. **Cost:** none.
+- **How to apply:** the form goes to the Housing Access Centre with the community-housing application.
+- **URLs:** `https://london.ca/sites/default/files/2020-08/Independent%20Living%20Assessment.pdf`
+  — **LOADED-OK**, 63,731 bytes, 2 pages, **"Form no. 3008 (rev. 2017.06)"**.
+  Parent: `https://london.ca/business-development/resources-community-housing-providers` — LOADED-OK.
+- **Contact (from the form's own letterhead):** **Housing Access Centre, Citi Plaza, 355 Wellington
+  Street, Suite 248, 2nd Floor, London ON N6A 3N7 · Tel 519-661-0861 · hac@london.ca.**
+- **Currency evidence:** the form is rev. 2017.06 and cites the Housing Services Act (2011) and the
+  Residential Tenancies Act (2006); the RGI Implementation Update to CPSC **2026-04-13** discusses
+  this exact test as live and under review. **Confidence: HIGH.**
+- **Modality + provenance:** london.ca sitemap (3,568 URLs, `lastmod` 2026-08-21) → the
+  `/business-development/resources-community-housing-providers` index → its 97 PDFs.
+- **Already carried?** No `Independent Living Assessment` or `Housing Access Centre` form row —
+  see hunt record.
+
+### ⚠⚠ A STALE COMPANION DOCUMENT SITS DIRECTLY BESIDE IT ON THE SAME PAGE, AND IT WILL MISDIRECT
+
+The index links the current form and, immediately under it as "Attachment", an **older version**:
+`…/2020-08/Independent%20living%20asset%20attachment.pdf` — LOADED-OK, 42,585 bytes. It cites the
+**Social Housing Reform Act (2000), O. Reg. 298/01** (repealed — replaced by the Housing Services
+Act, 2011) and the **Tenant Protection Act** (repealed — replaced by the Residential Tenancies Act,
+2006), and it gives a **different address and a fax number**:
+
+| | current form (rev. 2017.06) | the stale attachment |
+|---|---|---|
+| address | **Citi Plaza, 355 Wellington Street, Suite 248, 2nd Floor, London ON N6A 3N7** | 379 Dundas St. Suite 116, London ON N6B 1V5 |
+| contact | Tel **519-661-0861** · **hac@london.ca** | Tel 519-661-0861 · **Fax 519-661-4466** |
+| statute cited | Housing Services Act (2011) ss. 169-176 | Social Housing Reform Act (2000), O. Reg. 298/01 |
+
+Both are live City of London URLs on the same City page today. **Ship the Citi Plaza address; do not
+let the Dundas Street one propagate.** (This is the brief's "a carried agency's own LIVE page can
+itself be the stale source" — here it is one page serving two versions of the same form.)
+
+### The appeal route, with its timelines — a caregiver can act on this
+
+Three stages, all from HDN#2013-194 Appendix 1:
+1. **Informal review** — "The Applicant/Tenant can call and speak informally with decision-maker to
+   determine if a resolution is possible." ⚠ **"This step cannot be skipped; it needs to be completed
+   before, or parallel to, the formal request."** Any revised decision must be confirmed in writing.
+2. **Internal review** — a **Request for an Internal Review Form**, by the date on the original
+   decision letter. "Internal Review is completed within 10 days of receipt"; response issued
+   "within 5 days of decision (or 15 days of request received)". Conducted by someone not involved
+   in the original decision.
+3. **Final review** — a **Request for Final Review Form**
+   (`https://london.ca/sites/default/files/2023-04/Request%20for%20Final%20Review%20Form.pdf`,
+   LOADED-OK, 121,885 b) to a review body of "person/people who was/were not involved in the original
+   decision or the Internal Review decision", with a Chair who can dismiss matters outside
+   jurisdiction. Clerk notifies the requestor of the date within 10 days; final decision within 10
+   days of the review; letter within 5 days.
+   > "Applicant is notified that decision is **FINAL within a month of applying for a Final Review
+   > and within 2 months of Notice of Decision.**"
+
+Statutory basis: **Housing Services Act, 2011, ss. 155–159**, and **O. Reg. 367/11 ss. 138 and 139**.
+s. 138 bars anyone who participated in the original decision from sitting on the review.
+⚠ Historical note carried in the same notice: *"the Opportunities to Comment was eliminated in
+HDN 2011-168"* — so older advice telling a family to file an "opportunity to comment" is dead.
+**Notices must be given within 5 days after the decision** and must carry, in various languages,
+*"this letter is important; if you can't understand it, then please have it translated."*
+
+---
+
+## ⭐ A PROGRAMME THAT ENDED — new Urgent status applications for community housing, discontinued September 2024
+
+This is the modality's own kind of find: **a real, permanent-side change that a family will not learn
+from any public page.**
+
+- **What changed:** *"**Acceptance of new Urgent status applications was discontinued in September
+  2024.**"* Prioritisation is now: **Special Priority Policy (SPP) → over-housed households →
+  everyone else through a 20% urgent / 80% chronological placement ratio.**
+- **Who:** City of London Housing Access Centre, as Housing Services Manager **"for the City of
+  London and the County of Middlesex"** (the report says so in its own words), so this binds all nine.
+- **Authority + date:** resolved by **Municipal Council on September 24, 2024** (from CPSC
+  2024-09-09, *"Housing Stability Services – Housing Access Centre: Rent-Geared-to-Income (RGI)
+  Waitlist Placement Ratio"*), with a directed report-back by end of March 2026.
+- **The report-back:** *"Report Back: Rent-Geared-to-Income (RGI) Implementation Update"*, Kevin
+  Dickins, Deputy City Manager, Social & Health Development, to CPSC, **April 13, 2026**.
+  `https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=123048` — LOADED-OK, 186,718 b,
+  6 pages. ⚠ Invisible to eSCRIBE's full-text search; reached via the calendar API.
+- **Measured effect on the waitlist (the report's own table, "As of September"):**
+  | | total | chronological | special priority | over-housed | urgent |
+  |---|---|---|---|---|---|
+  | 2023 | 6,737 | 4,926 | 176 | 116 | **1,519** |
+  | 2024 | 7,255 | 5,919 | 142 | 127 | 1,067 |
+  | 2025 | **7,282** | 6,474 | 99 | 132 | **577** |
+  | change | +545 | +1,548 | −77 | +16 | **−942** |
+  Households actually housed from the waitlist: 454 (2023) · 360 (2024) · 406 (2025); of those,
+  urgent placements fell **203 → 54 → 64**.
+- **Why it matters to this population, in the report's words:** *"The need for additional supportive
+  housing in the city is driven by a combination of rising homelessness, long waitlists for
+  affordable housing, and the complex needs of vulnerable populations… many individuals require not
+  just housing, but wraparound supports which standard housing does not provide."* And on the
+  independent-living test: *"There is **no clear guidance** on what the minimum of informal or formal
+  supports include. This has resulted in difficulties in assessing an applicant…"*
+- **What is coming:** an updated assessment/triage tool is under review, but **"recommendations on
+  these next steps are not expected until early to mid 2027"**, and a System Area 4 – Housing
+  Supports current-state review is scheduled for **Q2 2027**.
+- **Ruling check:** this is a **permanent policy change confirmed by council**, not a paused intake —
+  it belongs in a row, and the 2027 dates are a dated refresh trigger.
+
+**Phrasing that survives its date:** *"London stopped accepting new 'Urgent status' applications for
+the community-housing waitlist in September 2024; since then priority runs Special Priority Policy,
+then over-housed households, then a 20/80 urgent-to-chronological placement ratio. A report to
+council on 2026-04-13 confirmed the change was still in force and that a revised assessment tool is
+not expected before 2027."*
+
+⚠ **One figure in that report is internally impossible and should not be shipped as written:** *"The
+average income for a single household on the waitlist is **$1091.27 per year**, 30% of this amount
+provides for **$327.38/month** to go towards rent."* $327.38 is 30% of $1,091.27 **per month**, so
+"per year" is a typo for per month. Quote the $327.38/month figure, not the annual one.
