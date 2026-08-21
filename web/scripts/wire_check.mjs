@@ -45,8 +45,8 @@ const limit = Number(process.argv[2] ?? 6);
 // from 235,650 and every slice grew a little. Do not re-derive core from a share of the compact
 // prefix: since E0 the two move in opposite directions as areas are added, which is the whole
 // point of the change (notes/retrieval_design.md §10.7).
-const PREFIX_TOKENS = 358066;   // the unserved compact artifact, for reference only
-const CORE_TOKENS = 230908;
+const PREFIX_TOKENS = 737032;  // unserved compact, measured 2026-08-20 (R1)   // the unserved compact artifact, for reference only
+const CORE_TOKENS = 236197;   // measured 2026-08-20 (R1)
 const near = (a, b, tol = 0.12) => b > 0 && Math.abs(a - b) / b < tol;
 
 const rows = await sql`
@@ -101,7 +101,8 @@ for (const r of rows.reverse()) {
 }
 
 console.log(
-  `\nreference (measured 2026-08-11, post-E0): core ${CORE_TOKENS.toLocaleString()} tok · slices ` +
-  `14.9k-29.2k tok · unserved compact ${PREFIX_TOKENS.toLocaleString()} tok. A turn is COLD only if ` +
-  `its own row shows cw>0 with cr=0. Rows before 2026-08-11 read against the OLD core (235,650).`,
+  `\nreference (measured 2026-08-20, post-R1): core ${CORE_TOKENS.toLocaleString()} tok · slices ` +
+  `49.6k-117.9k tok · unserved compact ${PREFIX_TOKENS.toLocaleString()} tok. A turn is COLD only if ` +
+  `its own row shows cw>0 with cr=0. Rows before 2026-08-11 read against the OLD core (235,650); 2026-08-11 to 08-20 against ` +
+  `230,908-236,038. The slice band TRIPLED in R1 when the tier-2 shelf shipped.`,
 );

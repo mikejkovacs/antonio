@@ -1344,7 +1344,52 @@ their fail line; the cost-to-serve plan already sequenced recall-first retrieval
 Retrieval-first converts the shelf into shipped value from work already paid for. W1
 (Ottawa · Durham · Waterloo · London · Niagara) follows retrieval.
 
-## SESSION R1 — ⏳ IN FLIGHT (2026-08-20). **ITS STEP 1 WAS ANSWERED THE OTHER WAY — read this first.**
+## SESSION R1 — ✅ DONE (2026-08-20) — SHIPPED + LIVE + WIRE-VERIFIED
+
+**Gate PASSED, pushed `84fc5c8..e5072e7`, deploy verified from the wire.** Post-deploy probe: a
+Barrie family behind on rent → `areas=simcoe`, `cr=0 cw=354,040` against a local measurement of
+354,047 (core 236,197 + simcoe 117,850) — **7 tokens apart**, cold by its own row, ratio 1.33
+(thinking-off). The answer surfaced the **County of Simcoe Housing Retention Program** — one of
+this session's five sibling-analogue finds — with the $1,500/$3,500 rolling-24-month cap and the
+phone-only intake, and bridged *"Barrie's social services are delivered by the County"*, which is
+the `covered`-flag flip working live.
+
+**What shipped:** 218 tier-2 rows + 1 interaction + 14 edits across hamilton/peel/york/simcoe ·
+the declared budget raise (slice 90K/120K, prefix 360K/400K) · Barrie and Orillia `covered=true` ·
+5 sibling-analogue gap rows incl. the York accessible-parking roll-up · two live-wrongness
+crosswalk corrections · the Autism Ontario served-field fix. **Layer 1: 337 → 508 programs,
+192 → 244 local resources.** Symmetry audit down to ONE honest phone-pending (Halton HARP) —
+`peel/oh_athome_branch`, the last deliberately-open cell, is CLOSED.
+
+**Gate record: `notes/gate_runs/r1_GATE_RECORD.md`. Spend ≈$36** (≈$8–9 of it an execution error:
+gate arms were run concurrently and 15 calls timed out — **run gate arms sequentially**).
+
+### The three questions R1 answered
+
+1. **Retrieval was measured and NOT built** — 27% of served bytes, and it costs MORE per turn
+   ($0.088 vs $0.061) because the second pass re-reads the cached prefix. `retrieval_design.md` §11.
+2. **The budgets are safe at this magnitude** — +16.7% context, 218 more rows, zero sustained
+   regressions. The measurement the 2026-08-17 raise never had.
+3. **Sharding preserves recall against the whole corpus** — core+slice at 354K reproduces the full
+   737K arm; proactivity canary #3 surfaced *more* sharded than full. ⚠ **This was the LAST
+   runnable full arm** (§11.5) — standing evidence W1 inherits, not a one-batch result.
+
+### What W1 inherits
+- **Budgets: slice 90K/120K, prefix 360K/400K.** Hamilton (113,668) and Simcoe (117,850) sit
+  permanently amber and have ~2K of headroom each; a further Hamilton or Simcoe depth pass needs a
+  tier-3 shelf, not a budget conversation.
+- **W1's gate CANNOT have a full arm** — compact is 737,032 and reaches ~1.06M after five areas.
+- **Paydown queue (away from any gate):** #41's `offers to go wider` and #71's two Fair Transit
+  items — the **seventh and eighth** phrasing-vs-behaviour instances. #71's `must_not` fires on the
+  model *correctly refusing* an unpublished figure, which is #11's defect verbatim.
+- **The sibling-analogue instrument** (`scripts/audit_sibling_analogues.py`) is built and its own
+  blind spot is fixed; run it per area during W1.
+
+---
+
+*Original in-flight header follows.*
+
+## SESSION R1 — the block as pasted. **ITS STEP 1 WAS ANSWERED THE OTHER WAY.**
 
 **Owner decision, taken 2026-08-20 on R1's own measurement: per-query retrieval is NOT built.**
 The block below is kept verbatim as the brief that was pasted; this header records what happened to
@@ -1994,8 +2039,8 @@ file tracks only session status:
 | E0c — blind Halton validation | ✅ DONE 2026-08-12 — **GO. Row recovery 25/25 = 100%; grid 28/28 dispositioned.** Crosswalk columns shipped store-only (core + all slices byte-identical); tokens 406→288. Sweep did NOT converge → runbook v1.9/v1.10. **$0 golden, but ~71M effective tokens of research — see the corrected spend section.** |
 | **S1 — the municipality spine + the ask** | ✅ **DONE 2026-08-17 — SHIPPED + LIVE.** Spine 34→414 rows at zero served cost · aliases 233→46 · `york` resolved (1.17M) · served-beats-unserved · ask plumbed + fuzzy with guards (59 parity fixtures) · **0 live locale tokens lost across the remaining arc.** Two gates, zero sustained regressions, $14.66. Bought the Bramalea grounding finding → prompt v0.9.4 + reachability check. Two assertions deliberately red → W0 step 0 |
 | **W0 — retro the six covered areas** | ⏸ **PART 1 DONE + SHIPPED 2026-08-17.** Halton 25 → **83 rows**; grid 9 unbacked cells → 1 `phone-pending`. Two gates, 0 sustained regressions, ~$19–20 (corrected 2026-08-18; was misrecorded ~$26). Symmetry audit fixed; E0d's pool recovered; funder register built; runbook v1.12. **Slice budget 45K/50K → 60K/80K on the first measurement of a completed area.** **Locked decision 4 REVERSED** — 180 everyday names re-admitted, fuzzy attach now gap-based, risky bare names cue-gated not dropped. **PART 2 COMPLETE (2026-08-20): all six areas retro'd and LIVE across three wire-verified deploys** — Toronto corrections ($3.34) · Toronto row build 37→84 local rows + 2 core rows (w0p2b ≈$14–16) · four-area tier-1 178 rows + 7 interactions + ~79 edits + the CDCP core fix (w0p2c ≈$15.1). Convergence labels honest and non-uniform: Hamilton converged · Peel/Simcoe accepted by ruling · York swept-not-converged. Retro cost a RANGE, 29–79%; breaker never tripped. Verification movement 32–64% (×4). **Structural trigger → owner fork A: ~193 verified items shelved as tier-2 → RETRIEVAL BEFORE W1. W0 total ≈$52–54** |
-| **R1 — recall-first retrieval + ship the shelf** | **NEXT — block written, paste-ready (2026-08-20).** Stable-cached-core constraint · full-vs-retrieval golden diff (proactivity is the bar; carries the #52 watch) · tier-2 shelves as first cargo · budgets stay until the diff is green · Barrie/Orillia flag decision carried. W1 unblocks when the diff is green |
-| W1 — Ottawa · Durham · Waterloo · London · Niagara | READY after **R1** (was "after W0" — retrieval ships first, owner 2026-08-20) — block written. **Ottawa runs Sonnet finders as E0d's second sample**; retro + Halton batch moved out to W0 |
+| **R1 — retrieval measured (not built) + the shelf shipped** | ✅ **DONE 2026-08-20 — SHIPPED + LIVE + WIRE-VERIFIED.** Retrieval measured at 27% of served bytes and cost-NEGATIVE → not built; budgets raised as the declared change instead; **218 tier-2 rows + 5 sibling-analogue rows shipped** (Layer 1 337→508 programs). Gate PASS, 0 sustained regressions, proactivity intact vs the 737K full arm (**the last runnable one**). Probe wire-verified to 7 tokens. ≈$36. Symmetry audit → 1 honest phone-pending. ~~NEXT — block written, paste-ready (2026-08-20).~~ Stable-cached-core constraint · full-vs-retrieval golden diff (proactivity is the bar; carries the #52 watch) · tier-2 shelves as first cargo · budgets stay until the diff is green · Barrie/Orillia flag decision carried. W1 unblocks when the diff is green |
+| W1 — Ottawa · Durham · Waterloo · London · Niagara | ✅ **UNBLOCKED — R1 shipped 2026-08-20.** READY (was "after W0" — retrieval ships first, owner 2026-08-20) — block written. **Ottawa runs Sonnet finders as E0d's second sample**; retro + Halton batch moved out to W0 |
 | **W2 — Windsor** | READY after W1 — block written. Final onboarding wave; completes the 12 areas at 76.1% of Ontario |
 | ~~W3 … W7~~ | ⚠ **OUT OF SCOPE 2026-08-14.** Partition kept in `notes/ontario_wave_manifest.md` for reference only. Re-entering them is a new owner decision |
 | E2 — refresh method | PENDING — runs after W2 (was "after wave 3"; the arc is now four sessions long) |

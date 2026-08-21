@@ -18,6 +18,20 @@ Logged deliberately rather than chased — see memory `model-and-runtime-config`
   samples per arm, either raise the cap for this orientation scenario or nudge progressive disclosure. Do
   not decide it on two samples.*
   - ✅ **#37 SETTLED in W0** at 16 samples: retired to human review with a 6000-char runaway guard.
+  - 🔧 **PAYDOWN QUEUE from the R1 gate (2026-08-20) — instances SEVEN and EIGHT.** Both found by
+    the gate, both deliberately NOT fixed there (loosening an assertion against the run it grades
+    is what E0 refused to do). Fix against banked runs, with paired negatives, the way #11 was
+    fixed earlier that day (3/19 → 19/19 on the bank):
+    - **#41 `offers to go wider / expand once it knows more`** — fails in BOTH arms; a
+      phrasing-graded `must_include`. Already measured missing on 3 of 21 banked samples.
+    - **#71's two Fair Transit items, and one of them is the worse kind.** `must_include` "says
+      the discount size is not published" wants `does ?n[o']t (say|publish|specify)` and the model
+      says *"hasn't published"*. And `must_not_include` "doesn't state a Fair Transit discount
+      figure" is `Fair Transit[^.?!]{0,120}(50\s?%…)` — which **fires on the model correctly
+      REFUSING the unpublished figure**, exactly as its row instructs. That is #11's defect
+      verbatim: a `must_not` matching the number being declined rather than the act of asserting
+      it. The treatment arm was the ONLY arm to raise the discount question at all, and was
+      penalised twice for it.
   - ⏳ **#41 EXAMINED 2026-08-20 (session R1) and DELIBERATELY LEFT AT 3200.** The w0p2c record
     queued it for the same treatment; measured across all 21 banked samples the evidence does not
     support that. **19 of 21 are under the cap** (median 2631, min 2127), and both breaches are in

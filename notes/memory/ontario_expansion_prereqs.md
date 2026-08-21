@@ -367,3 +367,26 @@ The tier-2 shelf is the forcing function. **SESSION R1** block in
 rides its diff, Barrie/Orillia flag decision carried, budget-retirement mechanics named).
 Sequence now **R1 → W1 → W2 → E2; W1 unblocks when the full-vs-retrieval diff is green.**
 Anchor: `notes/w0p2b_session_state.md`.
+
+## R1 DONE 2026-08-20 — SHIPPED + LIVE + WIRE-VERIFIED. W1 IS UNBLOCKED.
+
+**Retrieval was measured and NOT built** (see [[cost-to-serve-efficiency-plan]]): 27% of served
+bytes and cost-NEGATIVE. What shipped instead: the declared **budget raise** (slice 90K/120K,
+prefix 360K/400K) and the **whole ~193-item tier-2 shelf** — 218 rows + 1 interaction + 14 edits,
+plus 5 sibling-analogue gap rows and two live-wrongness crosswalk corrections.
+**Layer 1: 337 → 508 programs, 192 → 244 local resources.**
+
+**Gate PASS**, 0 sustained regressions, ≈$36. Probe wire-verified to **7 tokens**
+(cw=354,040 vs a local 354,047). Symmetry audit → **one** honest phone-pending (Halton HARP);
+`peel/oh_athome_branch` CLOSED.
+
+**Three things W1 must carry:**
+1. **The budgets are 90K/120K and 360K/400K**, and they are now MEASURED safe at +16.7% context.
+   Hamilton (113,668) and Simcoe (117,850) have ~2K headroom each — a further depth pass there
+   needs a tier-3 shelf, not another raise.
+2. **W1's gate CANNOT have a full arm.** Compact is 737,032 and reaches ~1.06M after five areas,
+   past Sonnet's window. R1's full-vs-sharded result is the standing evidence W1 inherits —
+   it was the last runnable one ([[retrieval-sharding-decision]], `retrieval_design.md` §11.5).
+3. **Run `scripts/audit_sibling_analogues.py` per area.** It found 5 real gaps in the six covered
+   areas that every prior sweep missed — and its own first version had a false-absence blind spot,
+   now fixed, which is why it prints the nearest-named local rows under every flag.
