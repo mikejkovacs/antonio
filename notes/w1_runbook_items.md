@@ -1241,3 +1241,68 @@ successor, and say the Region's funding role is unresolved.
 This is item 42's *"before recording a dissolution, look for a live successor"* applied to a
 programme rather than an organisation, and the joining evidence is worth naming: **a shared phone
 number is stronger provenance than a shared name.**
+
+## 74. ⚠⚠ THE FORM NARROWS THE DISABILITY AND EXEMPTS THE RDSP — and neither fact is on any web page
+
+**The single most consequential row-level finding of the wave.** London/Middlesex's Ontario
+Renovates application form carries two conditions that appear on **no** public page:
+
+1. **"All requested accessibility modifications must be directly related to a household member's
+   *PHYSICAL* disability."** Every web page says only *"persons with disabilities"*. That is a
+   scope fact — it decides whether the programme reaches this project's population at all.
+2. **"Total household assets (*excluding RRSP's, RDSP's*, RRIF's, RESP's…) cannot exceed
+   $30,000."** ⚠ **The RDSP is very often a disability household's LARGEST asset.** A family
+   reading the web page — which states the $30,000 ceiling without the exemption — concludes they
+   are over the line and does not apply.
+
+**This is what the read-the-form rule is FOR.** Items 29, 38 and 45 established that the policy
+and the form carry terms the page omits; this is the case where the omission both **excludes** our
+population on one axis and **wrongly excludes** them on another. A row built from the web pages
+alone would be wrong in both directions at once.
+
+⚠ **And the same programme's second defect is page-specific, not house style**: the County's page
+drops the word "forgivable" (`grep -ci forgiv` = **0** on the page, **7** in its own linked form)
+AND splits the envelope so accessibility work reads as capped at $5,000, where the form is one
+$25,000 forgivable loan for repairs *and/or* accessibility. The County's Down Payment page *does*
+say "forgivable" — so this is one page written badly, not a publisher convention, and the row
+should say so.
+
+## 75. ⚠ eSCRIBE'S GET SEARCH RETURNS A CONVINCING `iTotalRecords:0` — use the hidden POST
+
+**Measured the same day eSCRIBE was promoted into the shared brief, which is the useful part.**
+Its **GET search form returns a well-formed `iTotalRecords:0`** while a **hidden POST full-text
+search returns real results** — and the defect **transfers unchanged to another municipality's
+eSCRIBE portal**, so it is a property of the platform, not of one deployment.
+
+Fourth mechanism in this wave that manufactures a well-formed empty answer, after the live-shell
+CIOC index, the AJAX endpoint missing a required parameter, and the JS-shell site search. **A zero
+from a search you did not verify against a known-present term is not evidence.** The brief now
+carries the correction alongside the instrument.
+
+## 76. ⭐ A DRUPAL SITEMAP OMITS THE ENTIRE DOCUMENT LAYER — HEAD-scan `/media/<N>/download`
+
+**2,460 files, 485 of them PDFs, indexed in about two minutes**, producing three of one sweep's
+best findings. A municipal sitemap enumerates **pages**; the fee schedules, application forms,
+policies and staff reports are **files**, and on Drupal they are addressed by numeric id.
+
+This is the counterpart to the Waterloo finding that `forms.<town>.ca` and CMS origin hosts are
+absent from the sitemap. **Stated generally: the sitemap is an index of the narrative layer, and
+every number a family needs lives in the document layer.** Now in the shared brief.
+
+## 77. TWO FINDINGS THAT ARE NOT ROWS BUT CHANGE WHAT AN ANSWER SHOULD SAY
+
+- **London is the ONLY covered service manager without a residential-care per-diem programme** —
+  a verified absence established with positive controls (the same method found it present
+  elsewhere). That is a grid cell answered honestly rather than left blank, and it is the kind of
+  cross-area fact only the symmetry audit would otherwise surface.
+- **The City's own committee report on the OW psycho-vocational assessment route: "230 individuals
+  had a psycho-vocational assessment… 155 were granted ODSP… average length of time in receipt of
+  Ontario Works prior to grant was 13.7 YEARS."** Published in one committee report and nowhere
+  else. It does not become a row — but it is exactly the kind of fact that should shape how the
+  system talks about the OW→ODSP route, and E2's refresh method should know where it lives.
+
+⚠ **And a retraction recorded rather than tidied away**: a sub-agent asserted a COHB absence and
+then **refuted it itself later in the same run** — COHB sits on the County's richest page,
+**linked from nothing**. The self-refutation was kept in the file. An unlinked page on a live site
+is a standing hazard for every sitemap-driven sweep, and the honest record of the miss is worth
+more than a clean file.

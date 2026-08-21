@@ -129,6 +129,16 @@ JavaScript accordion on another page. Before you write an absence:
   `PastMeetings` enumerates committee meetings and agenda items directly — one sweep pulled 30
   meetings and 180 agenda items. **This is the answer whenever a municipal site search turns out
   to be a JS shell**, and three such shells have been measured in this wave.
+  ⚠⚠ **BUT eSCRIBE HAS ITS OWN TRAP, measured the same day: its GET search form returns a
+  convincing `iTotalRecords:0` while a HIDDEN POST full-text search returns real results.** The
+  zero is well-formed, plausible and wrong, and it **transfers unchanged to other municipalities'
+  eSCRIBE portals** — so it is not one site's quirk. Use the POST. A zero from the GET form is
+  not evidence of anything.
+- ⭐ **DRUPAL MUNICIPAL SITEMAPS HIDE THE ENTIRE DOCUMENT LAYER.** A sitemap enumerates pages and
+  omits files. **HEAD-scanning `/media/<N>/download` indexed 2,460 files including 485 PDFs in
+  about two minutes** and produced three of one sweep's best findings. Where the numbers live —
+  fee schedules, application forms, policies, staff reports — is precisely the layer the sitemap
+  does not list.
 - ⭐ **THREE PROVINCIAL REGISTERS, and the wave believed none of them existed:**
   **`dsontario.ca/funded-services`** lists MCCSS-funded agencies **BY COUNTY** — the grain you
   actually need. **`public-accounts-detailed-schedule-of-payments`** on data.ontario.ca (NOT
