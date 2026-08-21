@@ -559,3 +559,69 @@ evidence is not lost between us.
    *"No restrictions"* would be wrong.
    Also excluded from these nodes: **NeuroGym Rehabilitation** and **NeuroLogic Physiotherapy
    and the Centre for Myofascial Release** — private-pay clinics.
+
+---
+
+# PART 5 — three more, including a catchment trap that points the WRONG way
+
+### Journey House — **NEW**
+- **What it is:** an integrated community-living house — residents *"live and learn together"*
+  under a stated "Relational Model," with facilitator support, aimed at independent-living skills
+  and relationship building.
+- **Who runs it:** a **registered charity**, operating out of the same office as Destiny's Way
+  (38 Auriga Dr Suite 200, `info@destinysway.ca`) — the two are related but their catchments are
+  NOT the same (see below).
+- **Which municipality:** City of Ottawa.
+- **Catchment:** `Area Served`, verbatim: **"Ottawa (City of) and area."**
+- **Disability hook (quoted):** **"Adults with developmental disabilities * Case by case basis."**
+- **Cost:** **"$1200 per month including rent, food cost and facilitator fee"** — an all-in
+  published figure, unusual and directly comparable against Passport/ODSP shelter maths.
+- **How to apply:** **"Application available online at journeyhouse.ca/application"** — a direct
+  door, not a DSO-allocated one, which for adult DD housing in Ontario is notable in itself.
+- **URLs:** `…displayService.aspx?id=212785` (LOADED-OK 200); `journeyhouse.ca` published.
+- **Contact:** 1-888-540-2555, `info@destinysway.ca`.
+- **Currency evidence:** record last completely updated **May 21, 2026**.
+- **Confidence:** medium-high. **Already carried?** 0 hits in `data/` and 0 in the register.
+
+### Destiny's Way — Support Services (respite) — **⚠ AN OTTAWA-ADDRESSED PROVIDER THAT DOES NOT SERVE OTTAWA**
+Record 211868, LOADED-OK 200, updated **April 2, 2026**. Respite care; eligibility
+**"Individuals diagnosed with cognitive, intellectual, and/or developmental disabilities"**;
+Ottawa address (38 Auriga Dr Suite 200, K2E 8A5); 613-226-6222.
+
+**But its `Area Served` field reads, verbatim: "Frontenac, Hastings, Lanark, Leeds and Grenville,
+Renfrew, and Stormont, Dundas and Glengarry."** Ottawa is not in it.
+
+This is worth recording as its own finding because it is the **inverse** of the defect this
+project normally guards against. The usual trap is a body whose catchment is wider than we carry
+it. Here an Ottawa **postal address** — the very field I used to shortlist 177 records out of
+470 — would have put a provider into an Ottawa row that **explicitly excludes Ottawa**, while its
+sister organisation at the identical address and email **does** serve Ottawa. Address is not
+catchment, and two records from one office can differ. Dispositioned **OUT-OF-SCOPE for Ottawa,
+recorded so it is not re-found and re-litigated.**
+
+### CECCE and CEPEO — the two francophone boards' special-education service doors — **DEPTH ADDITION**
+The register carries the **SEAC rosters** (18 rows, its largest axis) — the advisory committees.
+These are different records: the boards' **operational special-education services**, with
+eligibility prose, a contact and a route.
+
+- **CECCE — Service du soutien à l'apprentissage / Enfance en difficulté** (record 211461,
+  updated **October 29, 2025**). Eligibility, verbatim: **"French-speaking children between 3-21
+  years of age within the school board's jurisdiction who require special programs because they
+  are autistic, have a physical, developmental or learning disability or a behavioural
+  disorder."** Fees **"None."** Multidisciplinary team named: speech therapists, social workers,
+  psychologists, educational advisers. **613-744-2555 / 1-888-230-5131**, Centre éducatif, 4000
+  Labelle St. ⚠ **`Area Served` enumerates NINE counties** — Lanark, Prince Edward, Renfrew,
+  Frontenac, Hastings, South Algonquin, Lennox and Addington, Leeds and Grenville, **and Ottawa
+  (City of)** — so any row must not imply Ottawa-only.
+- **CEPEO — Services éducatifs, volet des élèves ayant des besoins particuliers** (record 211463,
+  updated **June 5, 2026**). Eligibility enumerates the **four statutory anomaly categories**
+  verbatim — behavioural, communication (autism, hearing impairment, speech/language, learning
+  disabilities), intellectual (**including gifted**), physical (physical or visual). Fees
+  **"None."** Route, and this is the operational fact: **"The identification, placement and
+  review committee determines the child's needs in order to make a proper placement"** — i.e.
+  **IPRC**, the process a francophone Ottawa parent has to navigate and will not be told the name
+  of. **613-742-8960 / 1-888-332-3736**, 2445 St Laurent Blvd. `Area Served`: "Eastern Ontario."
+
+`grep -i "Enfance en difficult"` → 1 hit in `data/`; `grep -i "besoins particuliers"` → 3 hits —
+so the project already models this *class*, and the Ottawa francophone boards' own doors are the
+part missing. **Depth addition, medium-high confidence.**
