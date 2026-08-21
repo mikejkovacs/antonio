@@ -680,3 +680,117 @@ This is the most valuable navigational row in this modality after TVCC's Strathr
 - **Confidence: HIGH.**
 - **Already carried?** `grep -ic 'CPRI\|Child and Parent Resource'` → **0 hits in both CSVs.** NEW —
   and it is a provincially-operated tertiary tier the project has never modelled anywhere.
+
+---
+
+## H. Further local delivery agents, from the Ontario Health atHome directory's TAXONOMY
+
+Enumerated `listServices.aspx?id=10448` ("Financial Assistance for People with Disabilities",
+**8 in-area + 24 outside-but-serving**) and `id=10286` ("Hearing Aids and Communication Devices",
+**31 in-area + 1**). The federal/provincial programmes in the second run (CRA disability tax
+credits, RDSP, ADP, Passport, SSAH, Service Canada, Veterans Affairs, Canadian Dental Care Plan)
+are all already carried; the **first** run is where the local delivery agents are.
+
+### ⚠ VON Middlesex-Elgin — PASSPORT ADMINISTRATION, at an 8% fee. The biggest operational
+### surprise in this modality, and it changes what "the Passport agency" means here.
+Phase A and my §B both say CSCN is *the* Passport agency, and that is true — CSCN is the **funder /
+administering agency**. But a Passport recipient still has to *manage* the money, and this area has
+a named local option for that:
+- **Programme:** "Passport Program". **Organisation:** Victorian Order of Nurses – Middlesex-Elgin.
+- **Service description, verbatim:** "**Community participation supports and respite supports for
+  adults with intellectual disabilities** * plans for support based on each person's needs and
+  goals * **help arrange services eligible for the funding including: personalized support plans,
+  finding support workers, arranging caregivers respite**."
+- ⚠ **Fees, verbatim: "8% administrative fee."** That is a real number that comes straight out of a
+  family's Passport allocation, and it appears nowhere on CSCN's or passportfunding.ca's pages.
+- **Application, verbatim:** "**Call 519-657-4570 ext 22336 or ext 22353 for program intake.**"
+  (A different number from VON's main London line.)
+- **Eligibility:** "Adults with intellectual disabilities." **Area Served: "London, Middlesex and
+  Elgin"** — all nine municipalities.
+- **Address:** 1151 Florence St, Suite 100, London N5W 2M7 · Administration 519-659-2273 ·
+  toll-free 1-866-865-6711 · fax 519-659-6191 · Wheelchair Accessible · Mon–Fri 8:30–4:30.
+  **Senior Manager, Community Support Services: Cherry Groulx** (cherry.groulx@von.ca);
+  **Manager, Home and Community Care: Eric Nigh** (eric.nigh@von.ca).
+- **URL:** `von.ca/en/von-care/family-supports-passport-program…` ·
+  `southwesthealthline.ca/displayService.aspx?id=134727` LOADED-OK.
+- **Currency:** "last completely updated **October 24, 2025**."
+- **Confidence: HIGH** on the record; **medium** on my reading that this is fund *administration*
+  rather than a second Passport agency — the record's own "Related Service: Ontario. Ministry of
+  Community and Social Services – Passport Program" supports the brokerage reading, and CSCN's
+  ten-county agency designation is unambiguous. **A verifier should not print "VON is the Passport
+  agency."**
+- **Already carried?** `grep -i 'VON '` → 3 hits in local_resources, 6 in programs — **none is this
+  programme**; check catchment before authoring.
+
+### MCCSS West Region office — the ACSD/SSAH body, with the fields the office finder omits
+Cross-corroborates §D from a completely independent index, and adds three things.
+- **Organisation:** "Ontario. Ministry of Children, Community and Social Services – **West Region**."
+- **Address:** **PO Box 5217, London N6A 5P9** · **street address 217 York St, Suite 203, London**
+  (London Central, Wellington St and York St). **Wheelchair Accessible. Mon–Fri 8:30am–5pm.**
+- **Contacts:** 519-438-5111 · toll-free 1-800-265-4197 · ⚠ **TTY 519-907-0205** (not on the office
+  finder) · fax 519-672-9510 · **mcsinfo@mcys.gov.on.ca** (a second mailbox alongside
+  `acsdssah.london@ontario.ca`).
+- **"Services and Programs", verbatim: "Assistance for Children with Severe Disabilities · Special
+  Services at Home · Youth Justice Services."** That is the province's own statement of what this
+  office delivers — **so SSAH and ACSD for all nine municipalities are administered from 217 York
+  St, London.**
+- **Area Served, verbatim:** "**London, Middlesex**, Elgin, Oxford, Grey, Bruce, Huron, Perth,
+  Chatham-Kent, Sarnia-Lambton, Windsor-Essex" — the same ten-county+London shape as DSO SWR and
+  CSCN Passport.
+- **Fees: "Free."** **Languages: English * French**, "Interpretation available upon request."
+- **Currency: "last completely updated June 2, 2026."** URL `…displayService.aspx?id=14064`
+  LOADED-OK. **Confidence: HIGH. Already carried? 0 hits. NEW.**
+
+### Canadian Hearing Services – London Region, Communication Devices Program
+The local delivery point for ADP-class communication/hearing devices — which matters because §A
+found only **5 ADP communication-aid vendors in London and ZERO in Middlesex.**
+- **Address:** 301 Oxford St W, Unit 4, London N6H 1S6 · toll-free **1-866-518-0000** ·
+  **TTY 1-877-215-9530** · fax 1-855-259-8152 · sales@chs.ca · `chs.ca/shop-chs` ·
+  Wheelchair Accessible · Mon–Fri 9am–5pm.
+- **Disability hook, verbatim:** "**People with hearing loss, or with an interest in hearing loss.**"
+- **Application:** "Call, fax, email * **no referral required**." **Fees:** "Cost of devices vary."
+- **Area Served, verbatim:** "**London, Middlesex**, Bruce, Elgin, Grey, Huron, **Lambton**, Oxford,
+  and Perth" — ⚠ note this catchment includes **Lambton**, which DSO SWR's and CSCN's do not, and
+  excludes Chatham-Kent and Windsor-Essex, which theirs do. **Another distinct catchment; do not
+  reuse a neighbouring row's.**
+- **Languages: English * French * American Sign Language (ASL).**
+- **Currency:** last completely updated **September 9, 2025**. Confidence **HIGH**. NEW.
+
+### Easter Seals Ontario – London Office
+- **2265 Oxford St W, Unit 1, London N6K 4P1 · 519-432-9669 ext 221 · 1-888-278-7797** ·
+  Wheelchair Accessible. **Public contact: Stacey Law, Development Officer, slaw@easterseals.org.**
+- **What it delivers locally:** "Supports for children and youth with physical disabilities ·
+  **assistive devices funding** · **incontinence supply grants** · summer camps · scholarships ·
+  parent resource information."
+- ⚠ **Disability hook is a FILTER, not a label** (the brief's measured trap): "**Children and youth
+  with physical disabilities**" — a child with a developmental disability and no physical
+  disability does not qualify. **Area Served: "Southwestern Ontario"** (vague — the weakest
+  catchment statement I found in this area).
+- **Currency:** last completely updated **November 21, 2025**. Confidence **medium-high** (catchment
+  is not enumerated). ⚠ **Easter Seals Ontario IS carried in `data/` provincially — this London
+  office is the local branch, not a new org. Duplicate risk.**
+
+### Independent Living Centre London and Area (ILCLA)
+- **500 South St, Unit 6, London N6B 1C3 · 519-660-4667 · info@ilcla.ca · `ilcla.ca`.**
+  **Executive Director: Gigi Aggarwal (ed@ilcla.ca).** Fees: **Free.** Braille or large print on
+  request.
+- **What it delivers:** "Resource centre for adults with disabilities · information and referral ·
+  research and development · independent living skills · peer support · **self-managed attendant
+  care – DIRECT FUNDING**." ⚠ **The Direct Funding programme is the operationally significant one**
+  — it is the provincial self-managed attendant-services scheme, and this is its local door.
+- ⚠ **Eligibility here is BROADER than the brief's measured "Independent Living" trap:** the record
+  says "**Adults with a disability, and their families and friends**", not "permanent physical
+  disability". **But the Direct Funding programme itself has its own tighter eligibility that this
+  record does not state** — a verifier must read Direct Funding's own criteria before shipping.
+- **Area Served, verbatim:** "**Kent, Elgin County, Essex County, Huron County, Lambton County,
+  Middlesex County**, Oxford County, and Perth County" — ⚠ **it names Middlesex County but does NOT
+  name the City of London**, despite being called "London and Area" and being located in London.
+  Almost certainly an index artefact, but **do not print "serves London" from this record alone.**
+- **Currency: last completely updated August 19, 2026 — two days before this pass.** The freshest
+  record I found in the whole area. Confidence **HIGH**. **Already carried? 0 hits. NEW.**
+
+### Also surfaced in the same node, handed on rather than worked (out of my lane)
+`PHSS Medical and Complex Care in Community – Family Resource` (id 12139) — the London
+complex-care/residential agency; **belongs to the MCCSS sub-agent's seed set.**
+`London (City of) – Ontario Renovates Program for Homeowners` (id 192422) and `Municipal Property
+Assessment Corporation – Regional Assessment Office 23 (London)` (id 13857) — municipal modality.
