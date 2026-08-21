@@ -1,0 +1,340 @@
+# London (City of London + County of Middlesex's eight) — modality 04_provlocal
+# Provincial/federal programme → its LOCAL DELIVERY AGENT
+
+STATUS: IN PROGRESS (started 2026-08-21). Written early per the brief; re-saved as work proceeds.
+
+⚠ AREA SHAPE (governs every finding below): the City of London is a single-tier city AND the
+CMSM/Service System Manager for the County of Middlesex's eight lower-tier municipalities
+(Adelaide-Metcalfe, Lucan Biddulph, Middlesex Centre, Newbury, North Middlesex, Southwest
+Middlesex, Strathroy-Caradoc, Thames Centre). **A family in the eight is in MIDDLESEX COUNTY,
+never "part of London."** Phase A measured that the designation is not the counter: OW and the
+child-care fee subsidy for the eight are delivered by the COUNTY OF MIDDLESEX; social housing
+routes to the CITY's Housing Access Centre.
+
+## Repo pre-check (required by the brief)
+`grep -i` against `data/local_resources.csv` + `data/programs.csv` for: CSCN, Thames Valley,
+TVCC, Middlesex, Hutton, Dale Brain, McCormick, Cheshire, Four Counties, Community Networks of
+Specialized Care, Passport agency, DSO. **Result: ZERO London/Middlesex bodies carried.** Two
+apparent hits are false positives (a Hamilton-area note that names "Cheshire Independent Living
+Services" only to REJECT it as an alias of an Ontario-wide body; a Hamilton note using the
+phrase "four counties"). The only Community Networks of Specialized Care row carried is
+`loc_cnsc_central_east`. So every entity below is NEW to Layer 1 unless marked otherwise.
+
+(candidates follow)
+
+---
+
+## A. ADP (Assistive Devices Program) — the vendor map, enumerated not grepped
+
+### ADP vendor coverage across the nine municipalities — FULL ENUMERATION of all 13 registries
+- **What it is:** ADP is a provincial programme (75% of the cost of most device classes) but it is
+  *consumed* locally: a family must physically reach a **registered vendor**. Ontario publishes the
+  vendor registries — and only the vendor registries — as open data.
+- **Who runs it:** Ministry of Health, Assistive Devices Program (provincial). The local layer is
+  the private/retail vendor network.
+- **Method (per the brief — enumerate a register, never grep it for the area name):** I pulled the
+  CKAN package list from `data.ontario.ca` (`/api/3/action/package_search`), enumerated every ADP
+  vendor package, downloaded **all 13 English CSVs** (the French mirrors are duplicates), parsed
+  **4,908 vendor rows**, and grouped by the `City` column — 230 distinct city values — then matched
+  against the full community-name list for all nine municipalities from Phase A (Strathroy, Mount
+  Brydges, Melbourne, Glencoe, Wardsville, Appin, Newbury, Parkhill, Ailsa Craig, Nairn, Lucan,
+  Granton, Clandeboye, Ilderton, Komoka, Kilworth, Arva, Delaware, Coldstream, Dorchester,
+  Thorndale, Putnam, Nilestown, Mossley, Crampton, Kerwood, Napier, Muncey, and ~20 more hamlets).
+- **Refresh date on the registries:** every one of the 13 CSVs carries `last_modified`
+  **2026-03-25**, filename stem `…_en_march_2026.csv`. That is the currency evidence, and it is
+  **five months old** — treat as STRONG for existence/catchment, WEAK for currency (a vendor that
+  closed in June 2026 is still listed).
+
+**Result by device class:**
+
+| ADP device class | vendors in the City of London | vendors anywhere in the eight Middlesex municipalities |
+|---|---|---|
+| Respiratory equipment & supplies | 50 | **ZERO** |
+| Communication aids | 5 | **ZERO** |
+| Hearing aids & FM systems | 36 | **7** |
+| Cochlear-implant replacement speech processor | 5 | **ZERO** |
+| Teletypewriters (TTY) | 1 | **ZERO** |
+| Ocular / maxillofacial (facial) prosthetics | 3 | **ZERO** |
+| Mobility aids | 53 | **1** |
+| Home oxygen therapy | 5 | **ZERO** |
+| Pressure garments & pumps | 3 | **ZERO** |
+| Custom orthotic braces | 4 | **ZERO** |
+| Limb prosthetics — conventional | 4 | **ZERO** |
+| Limb prosthetics — myoelectric | 3 | **ZERO** |
+| Visual aids | 7 | **ZERO** |
+
+⚠ **ELEVEN of the thirteen device classes have ZERO registered ADP vendor anywhere in Middlesex
+County.** Only hearing aids and mobility aids exist outside the city at all.
+
+**Every Middlesex vendor, in full (these are all of them):**
+
+| Vendor | Class | Address | Municipality | Postal | Phone |
+|---|---|---|---|---|---|
+| Amplifon | Hearing aids | 2135 Dorchester Rd | **Dorchester** (Thames Centre) | N0L 1G2 | 519-494-1132 |
+| Amplifon | Hearing aids | 248 Main St | **Glencoe** (Southwest Middlesex) | N0L 1M0 | 519-287-5757 |
+| Amplifon | Hearing aids | 9909 Glencoe Dr | **Komoka** (Middlesex Centre) | N0L 1R0 | 519-471-1115 |
+| Amplifon | Hearing aids | unit B3, 10 Metcalfe St W | **Strathroy** (Strathroy-Caradoc) | N7G 3Z1 | 519-685-0002 |
+| Connect Hearing – Strathroy | Hearing aids | unit A9, 70 Carroll St E | **Strathroy** | N7G 4G2 | 519-205-2007 |
+| HearingLife | Hearing aids | unit E, 39 Front St E | **Strathroy** | N7G 1Y5 | 519-245-8406 |
+| Ridgetown Hearing Healthcare Inc. | Hearing aids | 77 Anishinaabeg Dr | **Muncey** — ⚠ Chippewas of the Thames First Nation, not an ordinary municipal locality | N0L 1Y0 | 519-289-0325 |
+| Paul Bossons Pharmacy Ltd. | Mobility aids (ambulation aids) | 35 Front St W | **Strathroy** | N7G 1X5 | 519-245-3810 |
+
+⚠ **VERIFIED ABSENCE, named per municipality — FOUR of the eight have ZERO ADP vendors of ANY
+class: Adelaide-Metcalfe · Lucan Biddulph · Newbury · North Middlesex.**
+- **Grain:** the province's own complete vendor registry for each of 13 device classes, City column.
+- **Method:** full enumeration of 4,908 rows, not a name grep.
+- **Source:** data.ontario.ca CKAN, 13 CSVs, refreshed 2026-03-25.
+- **Why this matters here and nowhere else:** cross-referenced against Phase A's transit finding,
+  **Adelaide-Metcalfe, Newbury, North Middlesex and Southwest Middlesex are also the four
+  municipalities touched by NO County Connect route.** Three of those four (Adelaide-Metcalfe,
+  Newbury, North Middlesex) therefore have **neither a vendor nor a bus**. A Newbury family
+  (pop. 439) collecting a wheelchair, a CPAP or a walker has no vendor in the village, none in the
+  county for that class, and no transit — the nearest of any class is a hearing-aid office in
+  Glencoe. **The real answer for them is London (≈55 km) plus VON Accessible Transportation or
+  Four Counties Community Transit** (see §F).
+- **Confidence: HIGH** for the enumeration and the zero-counts; **medium** for currency (5-month-old
+  registry).
+- **Already carried?** `grep -i` on `data/local_resources.csv` / `data/programs.csv`: **no ADP
+  vendor rows and no London/Middlesex vendor of any kind.** ADP itself is carried as a programme.
+
+### ⚠ ADP AUTHORIZERS — the register the province does NOT publish
+- Ontario publishes **vendor** registries as open data. It publishes **no authorizer list** — for
+  any device class. This is a real answer, not a failed search: the 13 CKAN packages are vendors
+  only, and the `assistive-devices-application-management-adam-system` package (the ADP's own
+  application system) carries **zero resources**.
+- Consequence for a family: **the authorizer is found through the clinical route, not a directory**
+  — an ADP-registered OT/PT for mobility and seating, an audiologist for hearing, a designated
+  clinic for communication and visual aids. See §A2 below for the London-area clinics that hold
+  those designations.
+
+---
+
+## B. Developmental services — CSCN, DSO SWR, Passport
+
+### ⚠ REFINEMENT TO PHASE A: CSCN and DSO SWR are ONE ADDRESS WITH TWO DIFFERENT PHONE NUMBERS
+Phase A wrote the pairing as "**1-519-438-4783 ext. 1, toll-free 1-855-437-6797** — one agency for
+all nine". That collapses two lines that CSCN's own contact page keeps apart, and a family that
+dials the wrong one gets the wrong queue. **Both sides quoted:**
+- **Phase A (our carried note):** "CSCN / DSO = 171 Queens Ave Suite 750, London N6A 5J7,
+  1-519-438-4783 ext. 1, toll-free 1-855-437-6797".
+- **CSCN's own contact page (`https://www.cscn.ca/contact`, via r.jina.ai, LOADED-OK), verbatim
+  and as two separate headed blocks at the SAME address:**
+  > "**Community Services Coordination Network** — 171 Queens Avenue, Suite 750, London, Ontario,
+  > N6A 5J7 · Phone: 519.438.4783 · Toll-free Phone: **1.877.480.2726**"
+  > "**Developmental Services Ontario - South West Region** — 171 Queens Avenue, Suite 750,
+  > London, Ontario, N6A 5J7 · Phone: **519.963.1891** · Toll-free Phone: 1.855.437.6797"
+- **Verdict:** both numbers Phase A gives are real, but they belong to different services.
+  **CSCN/Passport/Children's Intake = 519-438-4783 · 1-877-480-2726.**
+  **DSO SWR (the eligibility + application door) = 519-963-1891 · 1-855-437-6797.**
+- ⚠ **A live defect on CSCN's own Passport page:** the visible toll-free text reads
+  "1-877-480-2726" but the `tel:` href behind it is `tel:1.855.437.6797`, and the visible
+  "519-438-4783" sits on `tel:519.963.1891`. **A mobile user tapping the number on
+  `cscn.ca/passport-program-1` is dialled to the DSO line, not the Passport line.** Take the
+  numbers from `/contact`, not from `/passport-program-1`.
+
+### ⚠ THREE CSCN SERVICE AREAS, NOT ONE — and only one of them is the ten-county area
+This is the measured "three different service areas and no row may give them one" trap, and it
+fires inside a single agency here. All three quotes are first-party:
+- **Passport (`/passport-program-1`):** "Community Services Coordination Network is the Passport
+  Agency serving people who live in the following communities: Bruce County · Chatham-Kent · Elgin
+  County · Grey County · Huron County · **London-Middlesex** · Oxford County · Perth County ·
+  Sarnia-Lambton · Windsor-Essex" — **ten**.
+- **DSO South West Region (`/developmental-services-ontario-1`):** "DSO South West Region includes
+  **London/Middlesex**, Windsor/Essex, Chatham/Kent, Sarnia/Lambton, Elgin, Oxford, Huron, Perth,
+  Grey and Bruce Counties." — **ten**.
+- **Children's Services (`/children-s-services`):** "Our Children's Services team offers services
+  to the following areas: Elgin County · Huron County · **London-Middlesex** · Oxford County ·
+  Perth County" — **FIVE**. Chatham-Kent, Sarnia-Lambton, Windsor-Essex, Grey and Bruce are NOT in
+  the children's catchment.
+- **All three include London-Middlesex, so all nine municipalities are covered by all three.** The
+  distinction matters for a row's catchment field, not for this area's answer.
+
+### Community Services Coordination Network (CSCN) — Passport agency + DSO SWR + Children's Services
+- **What it is:** the single non-profit that holds three separate MCCSS mandates for this area —
+  Passport agency, DSO application/eligibility office, and children's complex-needs coordination.
+- **Who runs it:** CSCN, an MCCSS transfer-payment agency (provincial programme delivered locally).
+- **Which municipalities:** **all nine** — City of London and all eight Middlesex municipalities.
+  **A Strathroy-Caradoc, Newbury or Parkhill family deals with the SAME London office as a London
+  family.** There is no county-tier alternative and no satellite: CSCN's contact page lists five
+  locations (London, Owen Sound, Stratford, Windsor — the last three are DSO offices for other
+  parts of the region) and **none of them is in Middlesex County.**
+- **Passport intake mechanics (the thing the task asked for):** you do **not** apply to CSCN. From
+  `passportfunding.ca`: "If you are interested in applying to the Passport Program and live in one
+  of the ten county areas … please contact the **DSO South West Region (DSO-SWR)**." So the
+  sequence is **DSO SWR confirms developmental-disability eligibility → the person is put forward
+  for Passport → CSCN administers the funding**. Passport-side questions afterwards go to CSCN on
+  519-438-4783 (its own page: "please leave us your contact information and a detailed message …
+  and one of our Passport Coordinators will contact you").
+- **Hours:** "Services available from 8:30 a.m. to 4:30 p.m. Monday to Friday" (`/contact`).
+- **URLs:** `https://www.cscn.ca/sitemap.xml` LOADED-OK (Wix sitemap index, `pages-sitemap.xml`
+  lastmod 2026) · `https://www.cscn.ca/contact` LOADED-OK via r.jina.ai ·
+  `https://www.cscn.ca/passport-program-1` LOADED-OK via r.jina.ai (**direct curl + r.jina.ai
+  first attempt returned a CAPTCHA warning and an EMPTY body — a sixth blocked-200 variant; a
+  second r.jina.ai call returned the full text**) · `https://www.cscn.ca/children-s-services`
+  LOADED-OK · `https://www.cscn.ca/developmental-services-ontario-1` LOADED-OK ·
+  `https://www.cscn.ca/coordinated-services-planning` LOADED-OK.
+- **Currency evidence:** the Wix `pages-sitemap.xml` and `member-profiles` sitemap carry
+  **lastmod 2026-08-18** — three days before this pass. The DSO page links a "**DSO 2025-2026 Year
+  In Review**" PDF.
+- **Confidence: HIGH.**
+- **Already carried?** `grep -i CSCN` → **0 hits** in both CSVs. NEW.
+
+### CSCN Children's Services — five distinct provincial programmes delivered from London
+All five are first-party from `https://www.cscn.ca/children-s-services` (LOADED-OK). None is
+carried in `data/`. **Route for all five: phone CSCN 519-438-4783 / 1-877-480-2726 and "ask for
+Children's Intake"** (that phrasing is verbatim from the CSP page).
+1. **Coordinated Service Planning (CSP)** — Ontario's named programme for "children and youth with
+   complex needs"; CSCN is the local lead. "A dedicated Service Planning Coordinator who will be
+   your main point of contact… You won't need to repeat your story or goals to multiple providers."
+2. **Residential Placement Advisory Committee (RPAC)** — "Ensuring that children and youth in
+   out-of-home care receive the quality of services and support they need."
+3. **Access to inpatient services at CPRI** — "Coordinates referrals for developmental disability
+   inpatient services at CPRI." ⚠ **CPRI (the Child and Parent Resource Institute) is a
+   Ministry-OPERATED facility physically in London** — see §C.
+4. **Complex Special Needs (CSN) funding** — "Supports families of children and youth with complex
+   special needs."
+5. **Future Ready** — "Supporting youth with complex needs as they transition to adulthood" — the
+   local 18-transition door.
+Plus **FASD Services Coordination** — "Connecting children, youth, and their families affected by
+Fetal Alcohol Spectrum Disorder to short term supports."
+
+### ⚠ REACH OUT — the local crisis line, found on CSCN's "Need Help Now" page
+- **What it is:** the 24/7 mental-health crisis and information line for this area.
+- **Catchment, in CSCN's own words:** "**Elgin, Middlesex, Oxford and London – REACH OUT
+  519-433-2023 or 1-866-933-2023**" (`https://www.cscn.ca/need-help-now`, LOADED-OK). One line for
+  all nine municipalities.
+- **Also on that page — CSCN's own urgent line:** "If you are in urgent need of support (i.e. your
+  **unpaid caregiver is no longer able to care for you**, you are homeless, or your well-being is
+  at risk), please call us at **1-877-480-2726**." That is the developmental-services urgent-response
+  door for this area, and the caregiver-breakdown trigger is stated explicitly.
+- **Already carried?** `grep -ic 'REACH OUT'` → 3 hits in local_resources.csv, 1 in programs.csv —
+  ⚠ **but `519-433-2023` and `1-877-480-2726` both return ZERO hits**, so the existing hits are the
+  English phrase "reach out", not this agency. Treat as NEW; the verifier should confirm.
+
+---
+
+## C. Children's treatment centre — Thames Valley Children's Centre (TVCC)
+
+### ⚠ THE HEADLINE FIND OF THIS MODALITY: **TVCC HAS A SITE IN STRATHROY**
+Phase A carried TVCC as one London address (779 Base Line Road East). **It is not one site — it is
+nine, and one of them is inside Middlesex County.** From `https://www.tvcc.on.ca/maps-and-directions`
+(LOADED-OK, 8,213 bytes, browser UA, direct curl — tvcc.on.ca never blocked me):
+
+| TVCC site | address | phone | in this service area? |
+|---|---|---|---|
+| **London – South** (main) | 779 Base Line Road East, London N6C 5Y6 | 519.685.8700 · toll-free 1.866.590.8822 | ✅ City of London |
+| **London – North** | 745 Fanshawe Park Road West, Unit 4, London N6G 5B4 | 519.930.2533 | ✅ City of London |
+| **Strathroy** | **114 Albert St., Strathroy ON N7G 1V5** | **519.245.0999** | ✅ **Strathroy-Caradoc — the only children's-treatment site in Middlesex County** |
+| Chatham-Kent | 220 Riverview Drive, Chatham N7M 5Z8 | 519.352.8248 | outside |
+| Owen Sound | 1717 Second Ave E, Suite 200 Box 206 N4K 6V4 | 519.370.0777 | outside |
+| St. Thomas | 34 Churchill Crescent, St. Thomas N5R 1N9 | 519.633.6388 | outside |
+| Sarnia | 1086 Modeland Road, 1020 Building Suite 100 South N7S 6L2 | 519.542.2644 | outside |
+| Stratford | 59 Lorne Ave E (Units C&D), Stratford N4Z 1A1 | 519.275.2562 | outside |
+| Windsor | 3295 Quality Way, Suite 401, Windsor N8T 3R9 | 519.967.9214 | outside |
+
+**What a family in the EIGHT actually deals with:** the London main site for intake and most
+clinics, but **Strathroy for what is delivered there** — and Strathroy is ~35 km closer for a
+Strathroy-Caradoc, Southwest Middlesex, Adelaide-Metcalfe or Newbury family. ⚠ I could not
+establish **which services run at the Strathroy site**; the page gives address and phone only.
+That is the single highest-value unresolved item in this modality — see the hunt record.
+- ⚠ Note the Chatham-Kent site is **N7M 5Z8 — the same postal code as the Erie St. Clair
+  Ontario Health atHome office** in Phase A's Newbury split. A Newbury family's atHome branch and
+  a plausible TVCC site are in the same building complex in Chatham.
+
+### TVCC intake — one door, and parents CAN self-refer
+- **Route (verbatim, `https://www.tvcc.on.ca/tvcc-referral-forms`, LOADED-OK):** "Download, print
+  and complete the PDF referral form and **fax it to TVCC at 519.685.8705** or mail to TVCC, 779
+  Base Line Road E., London ON N6C 5Y6 **Attention: INTAKE**."
+- **Three referral tracks, and they use different forms:**
+  - "**Self-refer my Child/Youth or Community Referral**" → TVCC Self Referral Form (+ the
+    Preschool Speech and Language form if the child is preschool-aged with speech concerns).
+    **No physician needed.**
+  - "**Physicians Making a Referral**" → TVCC Physicians Referral Form (+ a PABICOP supplementary
+    form for the Paediatric Acquired Brain Injury Community Outreach Program).
+  - "**Refer for School Therapy Services**" → TVCC STS Referral Form + a discipline form (OT/PT or
+    SLP) + Student Background / Update forms.
+- **Intake Coordinator: 519.685.8716 (London calling area) · 1.866.590.8822 ext 58716 (toll free).**
+  Quoted: "If you have any questions about eligibility criteria, please contact an Intake
+  Coordinator at…"
+- **Confidence: HIGH.** **Already carried?** `grep -i 'Thames Valley'` / `'TVCC'` → **0 hits.** NEW.
+
+### School Therapy Services — the route is THROUGH THE SCHOOL, not the parent
+This is the specific thing the task asked me to settle, and the answer is a constraint a caregiver
+needs to hear. From `https://www.tvcc.on.ca/program/school-therapy-services` (LOADED-OK):
+- Catchment, first-party: "TVCC provides School Therapy Services in publicly funded schools in
+  **London, Middlesex**, Elgin, Oxford, Huron, Perth, Grey and Bruce counties."
+- ⚠ Plus, and this is not in Phase A: "**TVCC also provides OT, PT and SLP services for students at
+  Standing Stone School on the Oneida Nation of the Thames and Antler River School on the
+  Chippewas of the Thames First Nation.**" Both First Nations sit inside the geography of this
+  service area (Chippewas of the Thames = the Muncey area within Strathroy-Caradoc).
+- ⚠ **A parent cannot self-refer to School Therapy.** Verbatim: "School Therapy Services need to be
+  initiated through your child's school. **Speak to your School Principal** to access these
+  services." Step 2: "**With consent from you, the school team will make a referral** … Referrals
+  are **prioritized based on urgency/severity of need**."
+- **Waitlist, in TVCC's own words:** "If the student is **placed on a waitlist for service**, the
+  school will receive confirmation. Before service will start, the family and school will be
+  contacted by the therapist." ⚠ **No wait time is published anywhere on the site** — and note the
+  confirmation goes to the SCHOOL, not the family, so a parent can be waiting without knowing it.
+- Structural context TVCC states: "In Ontario schools, Children's Treatment Centres **either
+  provide or contract other agencies** to provide OT, PT and some SLP services."
+
+### SmartStart Hub at TVCC — the coordinated-access door, and it covers all nine
+- **What it is:** Ontario's SmartStart Hub programme; TVCC holds the designation for this region.
+  "a **clear entry point** to services for children and families".
+- **Eligibility, verbatim:** "Children aged **0 – 19, (or up to age 21 if they are in school)**,
+  living in **London/Middlesex**, Elgin, Oxford, Huron, Perth, Grey, and Bruce counties may be
+  eligible."
+- **Route:** "calling an Intake Coordinator at **519.685.8716** (in London calling area) /
+  **1.866.590.8822 ext 58716** (toll free). Or fill out the online referral form, check the box
+  '**SmartStart Hub Services**'."
+- **Disability hook:** the hub's stated focus areas are the child's ability to "move around,
+  perform daily activities such as feeding or getting dressed, understand other people or tell
+  people what they want, get along with others, understand how behaviour impacts their ability to
+  participate."
+- **URL:** `https://www.tvcc.on.ca/smartstart-hub-tvcc` LOADED-OK. Also
+  `/resource/smartstart-hub-questions-answers`.
+- **Confidence: HIGH.** So the answer to "is there a SmartStart Hub in this area?" is **YES, at
+  TVCC, one hub for all nine municipalities.**
+
+### TVCC Seating and Mobility Service (SAMS) — the paediatric ADP authorizer for this area
+This is the local answer to "who authorizes an ADP wheelchair for a child here?", and it closes
+half of the ADP authorizer gap in §A.
+- **Catchment, verbatim (`https://www.tvcc.on.ca/program/seating-and-mobility`, LOADED-OK):**
+  "Seating and Mobility Services (SAMS) covers the Southwestern Ontario Counties of **Middlesex**,
+  Elgin, Huron, Perth, Grey, Bruce, Oxford **and the City of London**." — note it names Middlesex
+  and London *separately*, exactly the distinction this area needs.
+- **Scope:** "assessment and recommendations for seating (positioning) and wheeled mobility devices
+  including manual and power wheel chairs". ⚠ **Explicit exclusion, quoted:** "There are other
+  mobility aids such as **walkers and crutches, but these are not prescribed through our Seating
+  and Mobility Service**."
+- **Route:** existing TVCC clients go through their own therapist; **non-clients fill out a TVCC
+  Referral form and "Check the box for Seating and Mobility"**, then complete the SAMS referral
+  with a community therapist. "If you don't have a community therapist and you need assistance
+  completing the questionnaire, contact us at **519-685-8700 ext 53395**."
+- **What to expect:** "Initial appointments are **one and a half hours** long… you will meet with
+  one or more seating therapists and a **seating technician**."
+
+### TVCC Adaptive Technology Service (ATS) — custom-built equipment, at cost
+- "We design and custom make equipment… custom bath seats, slant boards for school work,
+  wheelchair trays, and various positioning devices"; modifies "school chairs, standers, bicycles,
+  toboggans".
+- **Cost, verbatim:** "Equipment customization and fabrication are offered **at cost** for the
+  technicians time and the supplies and materials. **TVCC does not make a profit** from the
+  equipment." Funding "may be available through … school boards, employer extended benefits,
+  **Easter Seals** or Community and Social Services."
+- **Contact:** 519-685-8700 ext 53395 · ATS@tvcc.on.ca (`/program/adaptive-technology-ats`,
+  LOADED-OK).
+
+### TVCC's other named programmes in this area (enumerated from its sitemap, 272 URLs)
+`/program/` nodes, all reachable: preschool-speech-and-language (**tykeTALK**, its own micro-site
+at `/tyketalk` with 40+ pages) · infant-hearing-program · blind-low-vision-eip · school-therapy-
+services · seating-and-mobility · adaptive-technology-ats · splinting-and-casting · social-work-
+service · therapeutic-recreation · adapted-fitness · parent-mentor-service · acquired-brain-injury
+(**PABICOP**) · cleft-lip-and-palate · amputee · cerebral-palsy · continence · orthopaedic ·
+neuromuscular-clinic · **developmental-paediatric-assessment-clinic** · rett-syndrome ·
+spina-bifida · velopharyngeal-dysfunction · torticollis · brachial-plexus · **dental-funding** ·
+kids-block · horizons-towards-future (transition) · and the OAP-adjacent behavioural set
+(pivotal-response-treatment, JASPER, social-abcs, talk-me).
+⚠ **`/program/dental-funding` and `/resource/funding-families` / `/resource/funding-guide` /
+`/resource/funding-mobility-equipment` are exactly the "operational tail" this project keeps
+missing** — flagged for the verifier, not opened in full here.
