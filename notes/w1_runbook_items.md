@@ -412,6 +412,24 @@ stale banner read as live is exactly how a row tells a family a service is close
 open — the same harm shape as the Fair Pass "ENDED on August 31" defect, arriving by a
 different route.
 
+### ⚠ THIRD MEASUREMENT (2026-08-21), and it retires a live finding of ours
+
+Niagara's *"facilities are closed to the public"* banner — which this wave recorded as a **stale
+COVID banner on all six Community Service Office pages**, and which I reported to the owner as a
+real thing needing confirmation — **is a well-formed HTML COMMENT.** The doors are open, the page
+renders clean, and *"closed to the public"* appears nowhere in the rendered DOM. The service-
+disruptions page reads *"no major service disruptions."*
+
+**Three found in this wave, all three disabled code.** So the rule sharpens into a slogan worth
+remembering: **A STALE BANNER CAN BE YOUR EXTRACTOR'S ARTIFACT.** Before reporting any banner —
+closure, suspension, "temporarily unavailable" — confirm it renders. A regex tag-stripper fakes
+all three of these, and so did my summary.
+
+⚠ **And a companion trap from the same run: the fake-200 POISONS THE WAYBACK CDX INDEX.** On a
+host that serves 404 bodies under HTTP 200, the CDX **status column is useless** — every capture
+reads 200. **Diff the capture LENGTHS instead.** That undercuts the standing "registries settle
+liveness" remedy on exactly the hosts where it is most needed.
+
 ## 27. The WAF asymmetry can run the OTHER WAY — a browser blocked where curl succeeds
 
 `octranspo.com` **403s a real browser session persistently (Azure App Gateway) while `curl`
@@ -1790,3 +1808,56 @@ standing instrument list. And **three new axes are proposed for the checklist**:
 accessible-communication status · the upper-tier municipality as a **direct clinical provider** ·
 national charities' local chapters **enumerated alphabetically** (which is how Parkinson Canada –
 Durham Region surfaced with **zero hits in `data/` and zero across all 42 prior pool files**).
+
+## 105. THE NT+ DEADLINE IS REAL, AND IT IS ON NO NT+ SURFACE
+
+Corroborated first-party: the application PDF (`Last-Modified 4 Aug 2026`) asks **"Are you an
+existing customer (Y/N): If yes, enter your Client ID"**, names **"eligibility renewals"**, and
+carries the graded eligibility the committee Chair described as check-boxes — *"Cold, icy, and/or
+snowy weather"… "I can never ride."* The re-certification is happening.
+
+⚠ **The 30 August date appears on NO NT+ surface.** Four pages read; the news index covers all of
+2026; nothing. **The only place a rider is told is a municipal accessibility committee's
+minutes** — which is precisely the shape that makes this the wave's best worked example of what
+a local tier is for.
+
+⚠ **And the operator's own site contradicts itself on where to send the application** —
+`@nrtransit.ca` and `@niagaratransit.ca`, **three times each**. That refutes an earlier finder's
+ruling on the address. **Publish the phone, not the email.** Plus the rule a family must know:
+an incomplete application *"will not be assessed, and Niagara Transit will not follow up."*
+
+## 106. FOUR CARRIED-ROW AND CROSS-AREA CORRECTIONS FROM ONE AXIS SWEEP
+
+- ⚠ **`loc_cnsc_central_east` is the WRONG NETWORK for Niagara** — Niagara is **Southern**, not
+  Central East. A carried row pointing a family at the wrong specialized-care network.
+- ⚠ **Niagara is NOT a French-designated area — only Port Colborne and Welland are** (O. Reg.
+  272/25) — **and Niagara is not in the 2029 expansion while HAMILTON IS**, which is a correction
+  to our Hamilton rows, found from Niagara.
+- ⚠ **The service-dog gap is PROJECT-WIDE**: `data/` carries **no service-dog provider in any
+  area.** Second independent confirmation, after London's. Alongside the missing
+  Alzheimer/Dementia Society row and the missing provincial/demonstration schools, that is three
+  province-wide gaps this wave has surfaced that no area sweep would name.
+- **MonAvenir's Special Education Advisory Committee is legally under-composed — 3 of 9.** Not a
+  row, but it bears on how much weight a SEAC roster carries as an instrument in that board.
+
+⭐ **Best hand-off out of the area**: `hnhbhealthline.ca` node
+`listCategories.aspx?id=10014` is a free, uncapped **"People with Disabilities"** taxonomy with
+**19 of 20 child nodes unswept, × 2 region values.** Given the 211 stop, that is the largest
+un-enumerated discovery surface left in this wave.
+
+## 107. "RIGHT AT THEIR GRAIN AND WRONG ABOUT THE AREA" — the grain rule, stated as a verdict
+
+Niagara's axis sweep found **three prior municipal absences that are correct as written and
+misleading as recorded**: each was established at MUNICIPAL grain, and each is wrong as a
+statement about the AREA, because a regional or cross-municipal body provides the thing.
+
+This is the same shape as the Durham self-refutation (item 82) and the London malformed-question
+finding (item 99), and together they are one rule with three faces:
+
+> **An absence carries the grain it was established at, and the grid must not promote it.** A
+> municipal "no" is not an area "no"; an organisation's own "no" is not a place's "no"; and a
+> municipal-grain cell for a service with no municipal grain manufactures a false absence.
+
+**Three areas, three independent measurements, one rule.** It belongs in the absence bar as its
+own line, because every instance so far was produced by a diligent agent doing the check
+correctly and recording the answer at the wrong scope.
