@@ -108,3 +108,27 @@ serves is indistinguishable from a correct single-area row unless the manifest i
 **⚠️ Session 2A correction that changes Session 3's premise (2026-08-10, `b175442`).** 2A was planned as a v3→**v4** major on the belief that v4 was needed for the two-`cache_control`-breakpoint request Session 3 builds. **False, and v4 was not taken.** The multi-block system conversion (`case "system"`: accumulate consecutive system messages, per-block `cache_control` via `validator.getCacheControl`) is **byte-identical** in `@ai-sdk/anthropic` 3.0.107 and 4.0.36. **Session 3's caching prerequisite is already satisfied on the version now running** — no SDK work is a blocker for the seam. (v4 would have forced `ai` 6→7 and `@ai-sdk/groq` 3→4, the STT path, for zero behavioural gain.) What 2A *did* ship: thinking set natively, the wire hack retired, and both routes consolidated onto `web/lib/anthropic.ts` — where `PREFIX_CACHE_CONTROL` now lives and which the seam should reuse for both marked blocks. Details in [[model-and-runtime-config]].
 
 **PLAN CLOSED 2026-08-11 — all five sessions of `notes/next_session_swap_then_sharding.md` shipped** (swap · sharded renderer · SDK guard · seam+gate · runbook/skills). Next arc: Ontario-wide expansion — cross-area duplication fix, 41 remaining service areas in waves, refresh method — briefing `notes/spec_ontario_expansion_prereqs.md`.
+
+## R1 (2026-08-20) — sharding's recall MEASURED against the whole corpus, on the last runnable arm
+
+**Core + one slice at 354,047 tokens reproduces what the model does with the entire 737,032-token
+corpus in front of it.** Three-arm gate, 70 scenarios each, `thinking=disabled` verified from the
+stamped config. Proactivity canaries sharded vs full: **#3 PASS/PASS with sharded surfacing MORE**
+(8 program mentions vs 7), **#7** flat at 5, **#28** fails in BOTH so it is not a slicing loss.
+Raw 5 regressions → 2 after attribution, both explained.
+
+⚠ **THIS CAN NEVER BE RE-MEASURED.** The full-context arm serves the compact artifact, which is
+730K–737K today and reaches **~1,060,000 tokens after W1's five areas — past Sonnet's 1M window**
+(`retrieval_design.md` §11.5). W1 and everything after inherit this result transitively and must
+use `--context-mode wave` for their control. **Do not plan a full arm after R1.**
+
+**One open question, deliberately not overclaimed.** #40 (Passport payee exclusions) passes 5/5
+full and 4/10 pooled across both sharded builds — but control and treatment are IDENTICAL at 2/5,
+so it is pre-existing. The mechanism was looked for and NOT found: the payee rule appears 30× in
+core and ~5× across all six slices combined, so local reinforcement does not explain it. Across 70
+scenarios that split is near what chance yields somewhere; recorded as an unexplained asymmetry,
+not as "sharding costs recall", and recorded at all only because it cannot be re-measured.
+
+**Budgets, now measured rather than reasoned:** slice warn 90K / fail 120K, served prefix warn
+360K / fail 400K. Validated at +16.7% context and 218 more rows with zero sustained regressions.
+Hamilton (113,668) and Simcoe (117,850) sit permanently amber with ~2K headroom each.
