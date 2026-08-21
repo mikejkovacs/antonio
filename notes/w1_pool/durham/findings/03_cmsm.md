@@ -594,3 +594,92 @@ Memorial Public Library is live and hosts a weekly Regional social-services coun
   or other community agencies can start it.
 - **URL:** `https://www.durham.ca/living-here/counselling/adults-with-developmental-disabilities-services/`
   — LOADED-OK (200, 134,039 b). **Confidence:** high.
+
+### ⭐ ID and Benefits Access Hubs (Region of Durham) — and the per-area ID-clinic map
+- **What it is:** Region-run mobile hubs that bring Service Canada, banks and tax-filing
+  volunteers into one room. "there are more than 40 government credits and benefits that could
+  boost your income… To unlock benefits, you need to file your taxes, even if you have low
+  income or no income."
+- **Disability hook, quoted:** attendees can "Learn about benefits that can boost your income,
+  such as… **Disability Benefits**", and can **"Sign up for the new Canadian Dental Care Plan
+  (CDCP)… Eligible seniors, children under 18, and **adults with a valid Disability Tax Credit
+  certificate** who have received a letter in the mail… can get help at a hub to sign-up for
+  this benefit. **Bring your Social Insurance Number and the letter to the hub.**"
+  ⭐ For an adult with a DTC certificate this is a staffed, in-person CDCP enrolment desk — a
+  genuinely hard task made concrete.
+- **Also at a hub:** SIN, Ontario Health Card, Photo Card and Driver's Licence, birth
+  certificates; a free RESP opened on-site with a bank present and the **Canada Learning Bond**
+  ("Eligible children can receive up to **$2,000**"); free tax filing at some events (CVITP).
+- ⭐ **The standing ID-clinic map — different agency in each part of the region:**
+  | area | who | when / how |
+  |---|---|---|
+  | **Whitby, Oshawa, Clarington** | **John Howard Society** offices | last Monday of each month, **08:30–11:00**; bring a completed Birth Certificate application + proof of income |
+  | **Ajax, Pickering** | **Community Development Council Durham (CDCD)** | **every Thursday**; book on **905-686-2661 ext. 147** or outreachservices@cdcd.org |
+  | **Uxbridge, Scugog, Brock** | **North House** | **year-round** ID replacement, birth certificates and Ontario Photo Cards; service navigator **289-640-1929** or **705-432-8654 ext. 103** |
+- **URL:** `https://www.durham.ca/living-here/living-with-low-income/id-and-benefits-access-hubs/`
+  — LOADED-OK (200, 161,831 b). **Confidence:** high.
+- **Already carried?** `grep -i "North House\|ID and Benefits Access" data/` — no Durham row.
+  **NEW**, and North House is again a body based outside Durham (705/289) serving into it.
+
+### ⭐ Community Paramedicine for Long-Term Care (Durham) — found ONLY in the by-law register
+Not on the paramedic services page, not in the LTC tree, not in the sitemap's service pages.
+It exists as **By-law 014-2022**, adopted **23 February 2022**, in the Region's by-law register
+(`https://www.durham.ca/media-manager/media-pages/bylaw/community-paramedicine-for-long-term-care-prgoram/`
+— LOADED-OK, 200, 14,002 b; note the Region's own typo "Prgoram" in the slug and title).
+Region's description, verbatim: *"A by-law to authorize the Regional Chair and Regional Clerk to
+execute an agreement with respect to the **Community Paramedicine for Long-Term Care Program**…
+with the Province of Ontario – **Ministry of Long-Term Care** to provide funding for paramedics
+and resources to support the **High Intensity Supports at Home Program** to assist **individuals
+with high care needs at home or in a community setting**."*
+- **Why it matters:** this is a Region-delivered in-home clinical support programme for people
+  with high care needs — exactly the class a family caring for someone at home needs — and the
+  public Paramedic Services page (LOADED-OK, 143,754 b, full text read) describes **only**
+  emergency response, a Tactical Paramedic Unit, a Public Safety Unit, a Peer Support Team,
+  contract event coverage and careers. **There is no public-facing page for it at all.**
+- **Confidence:** **medium** — the by-law is first-party and dated, but I could not establish
+  from Durham sources whether the programme is still running in 2026 or how a family refers in.
+  Flagged as unsettled; **do not ship an intake route we do not have.**
+- **Method note:** the by-law register is **enumerable** — 813 `media-pages/bylaw/` entries in
+  the sitemap. I enumerated it rather than searching it, per the brief's register rule.
+
+### Durham Greener Homes — ⚠ NOT the home-accessibility grant, and worth saying so explicitly
+Region-backed retrofit programme (`https://durhamgreenerhomes.ca/`, LOADED-OK 200, 26,603 b;
+loan page LOADED-OK 200, 10,943 b; enabling **By-law 2026-001**, adopted **28 January 2026**).
+- **What it is:** a **local improvement charge LOAN** — "up to a **$125,000** loan"; "low-interest
+  rate of only **2%**"; 15-year fixed repayment; initial disbursement up to 50%.
+- ⚠ **Why it is not the grid cell:** "**At least 80 percent of project costs must be for
+  energy-efficiency**"; the remaining 20% is limited to "weather resiliency measures (flooding,
+  heat, wind)" and water efficiency. **There is no accessibility, mobility, disability or
+  low-income stream, and it is a loan, not a grant.** It also requires a pre- and post-retrofit
+  EnerGuide evaluation and **"Mandatory participation in case studies"** and **"Mandatory data
+  sharing — at least 24 months of energy and utility data"**.
+- ⚠ **Municipal exception, Region's own words:** "The Durham Greener Homes Loan Program is
+  **currently not available for properties located in the City of Pickering**." Also live:
+  a **Brock** free rain-barrel programme, and **Whitby Weather-Ready rebates "up to $5,000"**.
+- **Recommendation:** **routing knowledge, not a family row** — but it must be recorded, because
+  it is what a Durham search for "home renovation help" will surface, and a caregiver could
+  reasonably mistake it for an accessibility grant. **Already carried?** 0 hits. 
+- **Confidence:** high.
+
+### ⭐ The Region is itself an MCCSS-funded developmental-services agency — "Adult Community Support Services"
+From the **`dsontario.ca/funded-services` county register** (LOADED-OK, 200, 18,337 b), which
+publishes MCCSS-funded agencies under 45 county/region headings. Durham's heading is
+**"Durham Region:"** and carries **10 entries**, enumerated in full:
+Community Living Ajax, Pickering and Whitby · Community Living Durham North ·
+**Community Living Oshawa/Clarington** · Durham Association for Family Resources and Support ·
+**Karis Disability Services** · **Kerry's Place** · Lake Ridge Community Support Services ·
+Ministry of Children, Community and Social Services · Participation House ·
+⭐ **"The Regional Municipality of Durham, Adult Community Support Services"**.
+- **The find in my silo:** the register names the Region's own service line
+  **"Adult Community Support Services"** — a name that appears **nowhere on durham.ca's current
+  pages**, where the same service is titled "Adults with Developmental Disabilities - Services"
+  and attributed to Family Services Durham. Carry the alias; a family told "call Adult Community
+  Support Services" will not find it on durham.ca.
+- ⚠ The register's link for it is the **pre-relaunch legacy URL**
+  `https://www.durham.ca/en/living-here/adults-with-developmental-disabilities---services.aspx`
+  — a stale pointer on a provincial register, not a dead programme.
+- **Already carried?** "Adult Community Support Services" → **0 hits in `data/`. NEW alias.**
+  Community Living Oshawa/Clarington → 0 in `data/` (4 sibling files mention it); Karis (3) and
+  Kerry's Place (18) are already carried.
+- **Register currency caveat, per the brief:** a registry is STRONG for existence and catchment,
+  **WEAK for currency** — and this one proves it by carrying a URL that 404s.
