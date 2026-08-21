@@ -754,3 +754,25 @@ Both from `https://www.durham.ca/living-here/housing-and-homelessness/homelessne
 - **Confidence:** high. **Already carried?** 0 hits in `data/` for any of the three. **NEW.**
 - ⚠ Two links on this page still point at legacy `/en/…aspx` paths (the By-Name List resources
   page and the emergency-shelters page) — which, per the correction above, still resolve.
+
+## Swept and deliberately NOT claimed (recorded so a later sweep does not redo them)
+- `/living-here/living-with-low-income/disability-tax-credits-and-benefits/` (LOADED-OK, 200,
+  143,173 b) — a well-maintained but **entirely federal** routing page: DTC, **Canada Disability
+  Benefit** (18–64, DTC-gated, Service Canada), Child Disability Benefit, RDSP + Canada
+  Disability Savings Bond ($1,000/yr to $20,000) and Grant ($3,500/yr to $70,000). All already
+  carried. **Its one useful contribution is currency**: it carries live 2026-27 CDB re-review
+  prose ("Starting in June, Service Canada will review clients' information to confirm they are
+  still eligible… must file their tax return before the April 30 deadline"), which shows the
+  Region maintains this page. No Durham-specific delivery fact on it.
+- `/living-here/emergency-social-services/` (LOADED-OK, 200, 144,080 b) — evacuation and
+  reception centres, Canadian Red Cross registration, pets ("No animals, **except for service
+  animals**, are permitted in the public areas"). Emergency-management, **no disability hook and
+  no benefit**. Out of scope as a row.
+- `/living-here/housing-and-homelessness/housing-supports/renters-toolkit/`,
+  `/regional-review-panel/`, `/affordable-housing-development/`, `/doing-business/housing/*` —
+  landlord/developer/self-help surfaces, no family-facing disability benefit.
+- **Water and sewer relief** and the **regional property-tax instrument** were delegated to
+  sub-agent 2 and are written up in `03_cmsm_sub_tax.md` — not repeated here.
+- **The OW/ODSP discretionary rates, the funeral-and-burial rate, and the
+  domiciliary-hostel / residential-care class** were delegated to sub-agent 1 and are written up
+  in `03_cmsm_sub_ow.md` — not repeated here.
