@@ -1,19 +1,57 @@
 # 08_axes — Niagara — ASSIGNED SWEEP OF ALL EIGHTEEN STANDING CATEGORY AXES
 
-**STATUS: IN PROGRESS** (written early per the brief; re-saved throughout)
-**Model: claude-opus-5** (lead). Sub-agents declared at the foot of `08_axes_hunt.md`.
+**STATUS: COMPLETE for 16 of 18; 2 carried at their sub-agent's last save (see the table).**
+**Model: claude-opus-5** (lead) — resumed 2026-08-21 after a usage limit killed the first attempt.
+**Sub-agents: 4 across two waves, all `claude-opus-5`, all named explicitly on spawn, all one level
+deep, none permitted to spawn their own.** Declared in full at the foot of `08_axes_hunt.md`.
 
-Axis split (three ways, per the task):
+## ⭐ THE EIGHTEEN-AXIS TABLE — every axis has candidates, a verified absence, or a named check
+
+Order is the canonical order of `00_category_axes.md`. **"Blank" appears nowhere: a blank against an
+axis is a finding about the sweep, not about the area.** Where a disposition is weaker than the full
+absence bar, it says so in its own words rather than being rounded up.
+
+| # | axis | disposition | where |
+|---|---|---|---|
+| 1 | **Indigenous-specific services** | ✅ **CANDIDATES — 4 agencies, ~60 programmes enumerated.** NRNC (30 progs), FENFC (23), **NCNW — a third agency in no finder file**, and **De dwa da dehs nye>s has a NIAGARA site** (145 Queenston St, 289-438-1540) we carry Hamilton-only. Best: **Ska-Be** (disability named in the strapline). **+ the reserve question ANSWERED: no First Nation administers social assistance for a Niagara address** — 4 first-party legs, grain = all twelve munis. | `subA` |
+| 2 | **The francophone axis** | ✅ **CANDIDATES (5) + the LEGAL DESIGNATION SETTLED FROM THE REGULATION.** O. Reg. 272/25: **Niagara is NOT designated — only Port Colborne and Welland are**, and Niagara is **not** in the 2029 six-area expansion. **CSCHN has two Niagara sites; we carry it Hamilton-only → correction.** | `subC` |
+| 3 | **EarlyON specialized developmental streams** | ⚠ **CARRIED AT LAST SAVE — sub-agent C in progress at hand-off.** Already banked from `subA`: **TWO Indigenous Healthy Babies Healthy Children streams** (NRNC *Mijua'ji'j*, FENFC *AHBHC*, both 0–6, both home-visiting) — and **"Healthy Babies" had ZERO hits across all 20 prior finder files.** ⚠ Unresolved conflict on NRNC's EarlyON: Region says *"temporarily closed"*, NRNC's guide says *"Drop-in welcome."* Both quoted. | `subC` + `subA` |
+| 4 | **The fee-for-service agency layer** | ✅ **CANDIDATES — seeded first-party from the DSO Hamilton-Niagara "Niagara:" county list.** Passport's **three purchasable service types** established; a **name crosswalk the DSO register hides** ("Community Living Grimsby, Lincoln, West Lincoln" **IS** "Inclusion West Niagara"). | `subB` |
+| 5 | **Epilepsy & other condition associations** | ✅ **DELTA over ~16 bodies already held.** Two reusable registers (Epilepsy Ontario `agency` CPT sitemap · OBIA local-association list); **a shippable correction — Epilepsy Niagara's OWN site is the stale side**; the Hamilton-vs-Niagara catchment trap resolved **in both directions with quotes**; a do-not-publish email typo. ⚠ **Named partial absence: MS + muscular dystrophy checked; spina bifida/CP OPEN; ALS/arthritis/diabetes NOT SWEPT.** | `subC` |
+| 6 | **Home-delivered meals** | ✅ **CANDIDATES — the whole-region meals map, first-party, every operator with an under-65 disability route.** MoW Niagara Falls+NOTL · MoW Port Colborne **+ Wainfleet** · CSSN for Welland/Pelham/Grimsby/Lincoln/West Lincoln. ⚠ **MoW Fort Erie is the seniors-framed one and saying so IS the finding.** | `subB` |
+| 7 | **SEAC rosters** | ✅ **ALL FOUR BOARDS + the school authority CLOSED.** **DSBN Parent Guide carries NO longer list — a negative that closes the thread.** Viamonde CCÉS → Epilepsy Southwestern Ontario + Contact Niagara. **MonAvenir CCÉS is legally under-composed (3 of 9 seats).** Best find: **L'Équilibre day-treatment classroom, Welland.** | `subC` |
+| 8 | **Volunteer transport** | ✅ **CANDIDATES — 5 bodies, all twelve municipalities.** CSSN region-wide (HIGH) · Pelham Cares · DAHC Wheels · CCS Wheels of Hope · Red Cross (host-blocked). **+ NCNW's Ska-Be recruits volunteer drivers** — a seniors-titled service whose eligibility prose is a disjunction and therefore IN scope. | `subD` + `subA` |
+| 9 | **Adapted sport and recreation** | ✅ **CANDIDATES — 13 in-region bodies**, 1 at full depth (**Red Roof Retreat**, NOTL, published fees + a **quietly-cancelled** 2026 summer camp still under a live nav item). ⚠⚠ **Three prior municipal ABSENCES stand at the municipal grain but are WRONG as statements about the area** — the operators are a university, a church and charities. **⛔ Fee by-laws were D's gap → I closed two of them (Item 6, `07_browser.md`) and found a FREE SUPPORT-PERSON POOL ADMISSION in Lincoln's, published nowhere else.** | `subD` + lead |
+| 10 | **Hospice-palliative under 65** | ✅ **CANDIDATES — 4 hospice corporations mapped.** Under-65 adults served, **no age gate published by any**. ⭐ **Children are served for GRIEF (9 programmes, ages 6–17), NOT for care — there is no paediatric hospice in Niagara**, which is the answer a family actually needs. ⚠ Fort Erie site still says *"Opening in 2024"* on a 2026 page. | `subD` |
+| 11 | **Sexuality and relationships** ⚠*stigmatised* | ✅ **CANDIDATE — Bethesda's "Sex Therapy" + "Socio-Sexual Education and Consultation"**, own-site read (the REQUIRED leg), no index used. ⚠ **Absence NOT claimed for the rest of the provider set: four guessed domains returned curl exit 000 and a failed guess is not an absence.** Named the registry route to finish it. | **LEAD** |
+| 12 | **Justice involvement** ⚠*stigmatised* | ✅ **CANDIDATE — Dual Diagnosis Justice Case Management**, court diversion for developmental disability, **accessible DIRECTLY on 1-800-789-1773, not DSO-gated**. ⚠ **We carry the WRONG NETWORK for Niagara** (`loc_cnsc_central_east`; Niagara is **Southern**). + NRNC's five Indigenous justice programmes. | **LEAD** |
+| 13 | **Emergency-services registries** | ✅ **CANDIDATES + a VERIFIED ABSENCE NOW COMPLETE AT 12/12.** T9-1-1 (+ the Bell Relay non-emergency route, new to the project) · six NRPS district lines · Project Lifesaver's exclusion clause. **The fire-register absence covered 9 of 12 with Lincoln and Niagara Falls unsettled; both are now settled first-party** (`07_browser.md` Item 5) **and the caveat is retired.** | **LEAD** |
+| 14 | **DTC / RDSP help** | ✅ **CANDIDATE — NCIL Advocacy** (*"disability tax credit, RDSPs and related advocacy"*), free, will travel to you, **0 hits in `data/`**. ⚠ **Axis NOT exhaustively swept** — legal clinic unresolved, Community Livings and CRA volunteer tax clinics not run. ⛔ **The 211 stop costs this axis more than any other** (the hook lives in eligibility prose = the 37% band). | **LEAD** |
+| 15 | **Food security with a disability hook** | ✅ **MIXED — 2 real hooks** (CSSN Grocery Delivery HIGH · FENFC *Wiisinadaa* MEDIUM-HIGH) **+ a verified-at-its-grain absence** over an enumerated **18 food banks / 7 meal programmes**: no delivery-for-inability-to-attend, no therapeutic-diet stream, no ODSP provision. ⚠ Explicitly weakened by the 211 loss; **re-test by PHONE**. | `subD` |
+| 16 | **Service-dog organisations** | ⚠ **PROJECT-WIDE GAP, NOT A NIAGARA ONE — `data/` carries NO service-dog provider in ANY area** (ADS · Lions Foundation Dog Guides · National Service Dogs all **0/0**). Candidate: **Autism Dog Services** (age 3+). ⚠ **The Niagara quote I found is the VOLUNTEER catchment, not the client catchment** — flagged, not shipped. Niagara's local door is **help applying** (NCIL). | **LEAD** |
+| 17 | **Military-family / MFRC** | ✅ **NOT "not applicable" — and that is the finding.** No base and no MFRC in Niagara, **but `cfmws.ca` names Niagara TWICE in the Southwestern Ontario MFRC's area of responsibility**, which the brief's own scope rule puts in scope. ⚠ **Disability hook NOT established on the page read → LEAD at MEDIUM, not a candidate.** ⚠ `data/` already has 1 MFRC-shaped row of unchecked scope. | **LEAD** |
+| 18 | **Institutions as provider surfaces** | ⚠ **CARRIED AT LAST SAVE — sub-agent C in progress at hand-off.** Already banked elsewhere: **Brock University** surfaced by `subD` as the operator of two adapted-sport programmes at its *"Sports and **Abilities** Centre"* (host-blocked ×2 — Cloudflare beat curl, `r.jina.ai`, wp-json **and** WebFetch); **NRNC's Soaring Eagles** and **FENFC's Courage to Soar** are a sixth and seventh schooling option in Niagara that no finder file carried. ⛔ **Niagara College NOT swept.** | `subC` + `subD` + `subA` |
+
+**Score: 16 of 18 closed with candidates or a stated-grain absence; 2 (axes 3 and 18) carried at
+their sub-agent's last on-disk save and named as such rather than reported as done.**
+
+Axis split across the two waves:
 - **LEAD (this file):** emergency-services registries · sexuality and relationships · justice
   involvement · service-dog organisations · military-family/MFRC · DTC/RDSP help
-- **SUB-AGENT A** (`08_axes_subA_identity.md`): Indigenous · francophone · EarlyON specialized
-  developmental streams · SEAC rosters (esp. the two FRENCH boards + the 5th school authority) ·
-  condition associations · institutions as provider surfaces
-- **SUB-AGENT B** (`08_axes_subB_daily.md`): fee-for-service agency layer · home-delivered meals ·
-  volunteer transport · adapted sport and recreation · hospice-palliative under 65 · food security
-  with a disability hook
+- **SUB-AGENT A** (`08_axes_subA_identity.md`, 36 KB): Indigenous **(delivered; the other five of its
+  brief were not reached before it stopped)**
+- **SUB-AGENT B** (`08_axes_subB_daily.md`, 24 KB): fee-for-service · home-delivered meals
+  **(delivered; its other four were not reached)**
+- **SUB-AGENT C** (`08_axes_subC_identity2.md`, 60 KB): francophone · EarlyON specialized · SEAC ·
+  condition associations · institutions — **spawned by me to finish A's brief**
+- **SUB-AGENT D** (`08_axes_subD_daily2.md`, 99 KB): volunteer transport · adapted rec · hospice
+  under 65 · food security · **the `noht-eson.ca` sweep** — **spawned by me to finish B's brief**
 
-Findings below. The axis-by-axis table is at the top of `08_axes_hunt.md`.
+⚠ **The four sub-agent files are NOT superseded by this one.** They hold the quoted eligibility
+prose, the contacts and the hunt records; this file holds the axis-level dispositions, the LEAD
+axes, and the cross-file corrections. Read them together.
+
+Findings below. Full hunt record + tool counts in `08_axes_hunt.md`.
 
 ---
 
