@@ -307,3 +307,136 @@ buy from, which is the half of the axis nobody had swept.
   Unit 20, Oshawa** + `durham@autismontario.com` — which independently corroborates the Durham
   chapter address `06_snowball_sub_seac` reached from the DDSB SEAC roster. **Two independent
   sources, one address.**
+
+---
+# AXIS 13 — EMERGENCY-SERVICES REGISTRIES → **2 CANDIDATES (top-3 finds) + a grain-named absence + a routing DEFECT**
+
+⭐ **This axis was a hole the earlier finders explicitly flagged and could not fill.** Three prior
+files say the same thing in their own words: *"⚠ **NOT SWEPT: Durham Regional Police Service.**
+DRPS is regional and outside my two-municipality scope; neither municipal site routes to a DRPS
+registry. **Hand to the regional agent**"* and *"⚠ DRPS is regional and was outside my grain —
+this absence must NOT be read as 'Durham has [no registry]'."* **I swept it. Durham has two.**
+
+**The class is a standing pattern in `data/` and Durham was blank:** `grep` returns
+`prog_hrps_vulnerable_person_registry` · `prog_yrp_vulnerable_person_registry` ·
+`prog_yrp_project_lifesaver` · `prog_barrie_vulnerable_person_registry` ·
+`prog_project_lifesaver_simcoe` · `prog_mississauga_vulnerable_person_registry` ·
+`prog_brampton_vulnerable_persons_registry` · `prog_peel_police_vpr` ·
+`prog_tps_vulnerable_person_registry` — **nine rows across five areas, zero for Durham.**
+
+### C1. ⭐ **Autism Registry — Durham Regional Police Service** (I have not seen this as a SEPARATE registry in any carried area)
+- **What it is:** a registry a guardian fills in so that responding officers already know how to
+  communicate with, and what to expect at the home of, a specific autistic person.
+- **Who runs it:** Durham Regional Police Service — **regional police tier**, serving all eight
+  municipalities (DRPS is Durham's single police service; there is no municipal force).
+- **Which municipalities:** **all eight** — Ajax, Brock, Clarington, Oshawa, Pickering, Scugog,
+  Uxbridge, Whitby.
+- **Disability hook — VERBATIM, and it is the whole programme:** *"This registry provides a
+  platform for guardians to share information with police about **communicating with, attending a
+  residence of, or dealing with an emergency involving an individual with Autism**."*
+- **Ages:** not stated. **Cost:** **no fee is stated anywhere on the page** — ⚠ and per the task's
+  warning that two PAID registries ($129.99/yr, $60/yr) turned up elsewhere in this wave, I looked
+  for a fee and **found none**; DRPS's registries read as free, which is the norm for a police-run
+  registry and is the opposite of the paid-vendor model. **State "no fee published", not "free".**
+- **How to apply:** a "Click here to register a person with autism" button → see the ⚠ defect below.
+- **URLs:** `https://www.drps.ca/online-services/online-reporting-and-registries/autism-registry/`
+  — **LOADED-OK** (60,833 bytes, full body). Parent
+  `https://www.drps.ca/online-services/online-reporting-and-registries/` — **LOADED-OK**.
+- **Contact:** non-emergency **1-888-579-1520, press 0** (printed in the site header on every
+  page); DRPS HQ **605 Rossland Rd E, Whitby, ON L1N 0B8**.
+- **Currency evidence:** the page is in the **live `sitemap.xml` (886 URLs, fetched today)**, and
+  sits in the current site's primary nav alongside the CAMSafe and Security Camera registries.
+- **Confidence:** **HIGH** for existence and purpose; **MEDIUM** for the application route.
+- **Modality/provenance:** axis sweep → `drps.ca/sitemap.xml` enumerated (886 `<loc>`) and filtered
+  locally on `vulnerab|regist|autism|disab|lifesaver` — **no WebSearch spent.**
+- **Already carried?** **NEW.** No DRPS row in `data/` at all.
+
+### C2. ⭐ **Vulnerable Person Registry — Durham Regional Police Service**
+- **What it is:** a photo-and-description record held in advance so police can start searching
+  immediately if a person who is at risk of wandering goes missing.
+- **Disability hook — VERBATIM:** *"This registry will ensure a photo and descriptive information
+  is on file, allowing police too [sic] immediately coordinate search efforts and commence
+  searching should the person go missing. This service will **compliment [sic] any registration
+  done with the Alzheimer's Society or the Medic Alert Program**."*
+  ⚠ **Quote it with the two typos intact** — they are in the source, and a verifier re-reading the
+  page needs to match on the real text.
+- ⭐ **The Medic Alert sentence is the load-bearing one for the PAID-REGISTRY question this axis
+  was asked to test:** DRPS positions its own registry as a **free complement to** the paid
+  MedicAlert product, not a substitute for it. **That is the exact cost distinction the task said
+  is "the whole value of the row"** — a Durham family does not need to buy MedicAlert to be in the
+  police registry, and the police page says so itself.
+- **Same tier / municipalities / contact / currency as C1.**
+- **URLs:** `…/vulnerable-person-registry/` — **LOADED-OK** (61,004 bytes).
+- **Confidence:** **HIGH.** **Already carried?** **NEW.**
+
+### ⚠⚠ C3. A ROUTING DEFECT — both registries point at the SAME generic form, and the destination is not a registry
+This is the brief's *"check a routing page's DESTINATION, not that it 200s"* rule paying off.
+- **Raw-HTML extraction** of the "Click here to register" anchors on **both** pages returns the
+  **identical href**: `https://www.coplogic.ca/dors/startreport/118182700`. One report-type id,
+  two different registries.
+- **I loaded that destination.** It resolves to
+  `https://www.coplogic.ca/dors/en/startreport;jsessionid=…?dynparam=…` — **HTTP 200, 1,964 bytes**,
+  and the body is: *"LexisNexis Desk Officer Reporting System - Start Report … This is the starting
+  page to file an **incident report**."* **The report-type parameter does not survive the redirect,
+  so the family lands on a generic online crime-report start page with no visible registry form.**
+- **Disposition:** record both registries as real (the police service publishes them in its own
+  nav), but **the row must carry the phone route — 1-888-579-1520, press 0 — as the reliable way
+  in**, and must not promise a working online form. ⚠ **Two possibilities I cannot separate from
+  outside: (a) DORS presents a report-type picker after an interstitial, or (b) one of the two
+  pages carries a copy-pasted link and that registry's form is unreachable.** A verifier settles
+  it in a browser in one minute. **Do not resolve it from one side.**
+
+### C4. VERIFIED ABSENCE — **no municipal FIRE service in Durham runs a vulnerable-person / special-needs registry**
+- **Grain:** the **eight lower-tier municipalities' own websites**, fire-services and
+  emergency-preparedness sections. NOT the Region, NOT DRPS (which is where the registries are).
+- **Method: sitemap enumeration and local filtering — no search, no keyword guessing at the site
+  search box.** Every one of the eight was enumerated and filtered on
+  `vulnerab|registr|special-need|disab|accessib|lifesaver|medicalert|fire|emergency`:
+  - Ajax — `sitemap.xml` is a **WordPress/Yoast sitemap INDEX**, so its 13 `<loc>` are sub-sitemaps,
+    not pages. ⚠ **A naive read records "Ajax has 13 pages."** Followed through to
+    `page-sitemap.xml` (**151 URLs**) and `az-services-sitemap.xml` (**64 URLs**). Fire hits:
+    request-a-fire-truck, records search, **residential smoke/CO alarm inspection request**, public
+    education. **No registry.**
+  - Brock — 318 URLs. Fire hits: `farm-fire-safety` only. **No registry.**
+  - Clarington — 752 URLs. Fire hits: emergency-preparedness, fire-safety, and
+    **`/vulnerable-occupancies/`** — ⚠ **a FALSE FRIEND: "vulnerable occupancy" is the Ontario Fire
+    Code term for care homes, retirement homes and group homes as BUILDINGS**, an operator
+    compliance regime. It is **not** a registry a family joins. Anyone keyword-matching
+    "vulnerable" records a Clarington registry that does not exist.
+  - Oshawa — 757 URLs. **No registry** (but see C5 — Oshawa has the disability fire page).
+  - Pickering — 685 URLs. **No registry.**
+  - Scugog — 679 URLs. **No registry.**
+  - Uxbridge — `sitemap.xml` is a **WebGuide sitemap INDEX with 2 entries**; followed through to
+    `/sitemap-xml/pages` (**179 URLs**). Fire hits: emergency-planning, fire-and-life-safety
+    education, station tours, fireworks, open-air burning. **No registry.**
+  - Whitby — 847 URLs. **No registry.**
+- **"No programme keyed to disability" vs "no help available" — the distinction, stated:** the
+  municipal fire grain is **not** empty of disability help. **Oshawa Fire Services publishes a
+  dedicated "People with Disabilities" fire-safety page** and delivers **Think Ahead** free home
+  visits; **Ajax Fire** offers a free residential smoke/CO-alarm inspection to anyone who asks
+  (a **universal service**, not an absence). What is absent is the *registry instrument* at the
+  municipal-fire grain — **and it is absent because Durham puts it at the police grain instead.**
+
+### C5. Two ADDITIONS to an already-recorded row (`01_municipal_clarosh_subagent`'s **Think Ahead**)
+`06_snowball`/`01_municipal` already carry Think Ahead well. Two things they did not have:
+1. ⭐ **A direct, published, pre-filled sign-up route:** the page's own anchor is
+   `mailto:thinkahead@oshawa.ca?subject=I'd like to sign up for a **free THINK AHEAD home visit**`.
+   **A dedicated programme mailbox — `thinkahead@oshawa.ca` — beats the Service Oshawa switchboard
+   number the existing record carries**, and the word **"free"** is in Oshawa's own anchor text.
+2. **It is a HOST-surface find, and it validates the task's own warning.** Think Ahead is
+   *"Created by **Grandview Kids**"* (the page links `https://grandviewkids.ca/`) but it is
+   published on a **municipal fire department's** page. Grandview's own site is not where a family
+   finds it. **Sweep the hosts as well as the owners — measured again, here.**
+
+### C6. **Text with 9-1-1 (T9-1-1)** — recorded as ROUTING KNOWLEDGE, not a Durham row
+- Oshawa's *"Emergency Planning and Accessibility"* page (**LOADED-OK**) publishes it verbatim:
+  *"For community members who are **deaf, deafened, hard of hearing or speech impaired**, during an
+  emergency, Text with 9-1-1 provides 9-1-1 call centres with the ability to talk with you using
+  text messaging. To use this service … **1. register for Text with 9-1-1 with your wireless
+  service provider · 2. have a compatible cell phone.** Learn more and register at
+  **textwith911.ca**."*
+- **Disposition:** this is a **national** service registered through the carrier, so per the scope
+  rule it is not a local candidate. ⚠ **But it is an in-population emergency service that requires
+  ADVANCE registration and that families do not know exists**, and the local fact worth verifying
+  is whether **Durham's 9-1-1 PSAP (run by DRPS Communications) is T9-1-1-enabled**. **Unsettled —
+  I did not confirm the Durham PSAP's status.** Flagged rather than assumed.
