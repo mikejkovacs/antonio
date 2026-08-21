@@ -689,3 +689,90 @@ own words, dated three weeks ago.
   **Lead, not a find.**
 - **"Concerned about disability barriers in Ontario schools? Virtual town hall gives parents, students
   a chance…"**, 9 June 2026 — provincial, not local. Out of scope, recorded so it is not re-chased.
+
+---
+
+# 8. Late finds (added after the hunt record was first written)
+
+### ⭐⭐ ACCESSIBLE TAXIS IN NIAGARA — a right a caregiver can actually use, and evidence it is being breached
+- **The event, verbatim** — Town of Fort Erie **Accessibility Advisory Committee minutes, 2 June
+  2026**, item 9.4 "Accessible Taxi Service"
+  (`https://pub-forterie.escribemeetings.com/FileStream.ashx?DocumentId=36633` — LOADED-OK):
+  > "Dennis advised that he recently had to **call for an accessible taxi to take him to a medical
+  > appointment in St. Catharines and he was charged $150.00 one way and $140.00 back home**.
+  > Councillor Noyes advised that **accessible taxis are not supposed to charge for the ride to pick
+  > someone up and the legislation states that a person with a disability cannot be charged more for
+  > a trip than what it would cost someone without a disability**. Dennis will be following up with
+  > the Region on this matter. Lori asked if Dennis had tried to arrange specialized transit and he
+  > advised that **with the uncertainty on trips he chose to use a taxi service to guarantee he would
+  > make the appointment**."
+- **Why this belongs in Layer 1, and why it is unusually valuable:** it is a **right**, not a
+  programme, and rights are exactly what families do not know they hold. The rule the councillor is
+  describing is the AODA Integrated Accessibility Standards' taxicab provision — **no higher fare for
+  a person with a disability, and no charge for stowing a mobility aid or for the trip to collect the
+  passenger**. **A Niagara family being quoted $290 for a return accessible-taxi trip to a medical
+  appointment has grounds to challenge it, and the door is Niagara Region's business-licensing
+  function** (the Region's own MYAP names *"business licencing presentation and discussion with
+  Niagara Region AAC"* as its accessible-taxi action).
+- **⚠ Phrasing:** state the **rule** as the durable fact and the **incident** as the illustration.
+  Write: *"Accessible taxis may not charge a person with a disability more than the same trip would
+  cost a passenger without one. If you are quoted more, raise it with Niagara Region's licensing
+  function."* Do **not** publish the $150/$140 figures as a fare schedule — they are one member's
+  reported experience, minuted, not a tariff.
+- **And note the operational reason he used a taxi at all**, because it is a candid judgement on the
+  specialized service from someone who uses it: *"with the uncertainty on trips he chose to use a taxi
+  service to guarantee he would make the appointment."* That is the same anxiety the 75-minute lead
+  time and the re-certification letter produce, from a second member of the same committee.
+- **Confidence:** **high** that the incident and the councillor's statement of the rule are on the
+  record; **medium** on the precise legal citation, which the minutes do not give. Phase B should pin
+  the regulation reference before publishing the right.
+- **Already carried?** `grep -i 'accessible taxi' data/local_resources.csv data/programs.csv` → 0 hits. **NEW.**
+
+### StopGap in Fort Erie — the town runs its own programme and is at RAMP #20
+Correcting the impression left by section 5 above, where Fort Erie looked like a bystander. From the
+**2 June 2026** Fort Erie AAC minutes, item 8.6, verbatim:
+> "Bev advised that she still has one business on the wait list and was waiting for the City of
+> Niagara Falls to start their program but received an email from Niagara-on-the-Lake that they are
+> starting Round Two and will include the wait-listed ramp with their program. Bev will be out
+> tomorrow to take pictures and measurements – **this will make it ramp #20 for the Town!**"
+So: **Fort Erie has an established StopGap ramp programme with a waiting list, approaching 20 ramps;
+NOTL is in its second round; Niagara Falls has not yet started.** Three municipalities, three stages,
+both dates first-party. Fort Erie's staff contact is **Bev Bradnam, Manager of Corporate and Community
+Initiatives**.
+
+### Hidden Disabilities Sunflower — the scope of what Fort Erie declined
+For completeness alongside the verified absence in section 5, the same committee's **2 June 2026**
+description of what the programme covers, verbatim:
+> "The goal behind the program is to **raise awareness about disabilities that are not immediately
+> obvious to others, including brain injury, chronic pain, poor vision, deafness or hearing loss,
+> autism, mental health conditions and learning differences.**"
+Wearers *"do not have to explain their disability or show proof."* Recorded because it names the
+population precisely, and because if any Niagara municipality does adopt it, this is the eligibility
+prose.
+
+### ⚠ A DISCREPANCY TO RESOLVE, NOT A CORRECTION — seven Regional LTC homes or eight?
+Both sides quoted, per the correction rule, because a difference cannot be evidenced from one side:
+- **We carry** (`03_cmsm.md`, "SILO 6"): *"**EIGHT** municipally-operated LTC homes, 1,053 beds, and
+  eligibility is 18+."*
+- **The source says** (Report **COM 35-2025**, *Medical Directors Annual Report 2024*, PHSSC
+  2 December 2025, `pub-niagararegion` Doc 45985, LOADED-OK): *"The purpose of this report is to
+  provide a summary of the 2024 Annual Reports submitted by the Medical Directors (MD's) of **Niagara
+  Region's seven long-term care (LTC) homes**."*
+**I am NOT recording this as a correction**, for a reason on the face of the document: it reports the
+**2024** year, so a home that opened or was absorbed during 2025 would legitimately be outside it, and
+"seven Medical Directors' reports" is not identical to "seven homes" if two homes share a director.
+**Phase B should settle it against the Region's own current LTC home list before either number
+ships.** The 18+ eligibility finding in 03_cmsm is untouched by this.
+
+### City of Niagara Falls "Level Up" pilot — checked, and it is NOT a disability programme
+Recorded so nobody re-chases it. Memorandum **COM-C 23-2025**, 2 December 2025, from Henri Koning,
+Commissioner, Community Services, verbatim in full on the substance:
+> "The City of Niagara Falls is excited to announce the successful outcome of a pilot program entitled
+> the '**Level Up Program**.' This initiative aims to **increase employment pathways for individuals
+> through workplace experience and skill development**."
+Presented to PHSSC by **Jason Burgess, CAO, City of Niagara Falls**, as a video
+(`https://www.youtube.com/watch?v=9En83cYenVk`). **No disability hook is stated anywhere in the
+memorandum** — it is a general municipal employment-pathways pilot. Per the finder brief's rule that
+disability relevance must be stated by the source and not inferred, **this is OUT of scope as a row**.
+It is flagged here only because its title and its appearance before the health-and-social-services
+committee make it look in-scope at a glance, and a later sweep will trip over it again.
