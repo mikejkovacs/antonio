@@ -1115,3 +1115,132 @@ Prevention Program with Community Navigators, the Middlesex Accommodations Progr
 supports, a paramedic outreach program and a 'Whatever It Takes' fund for rental and utility
 arrears; its 2024 point-in-time count found 68 unsheltered people and a third of those in its
 database would benefit from supportive housing."*
+
+---
+
+## ⭐⭐ A CLOSURE — London CARES' **House of Hope**, 45 high-acuity supportive-housing residents, shutting at the end of November 2026
+
+This is the permanence-side event the ruling asks for: **not a strike, not a paused intake — a
+programme being wound up**, with a named operator, a named address, a named cause and a date.
+
+- **What it is:** a supportive-housing programme providing housing plus wraparound health and case
+  management to people with the highest acuity in London — homelessness combined with addiction and
+  mental-health needs.
+- **Who runs it:** **London Cares Homeless Response Services**. Charity. Executive Director **Chris Moss**.
+- **Which municipality:** **City of London.**
+- **Detail, quoted:** *"The House of Hope, operated by **London Cares at 362 Dundas St.**, is home to
+  **45 high-acuity residents**, with '**some of the highest needs in the community**,' according to a
+  media release, as well as **24 staff members who work there around the clock**. **The program will
+  now shut down at the end of November.**"*
+- **Why it is closing, quoted:** *"London Cares had been trying for the past year to secure long-term
+  funding to cover the roughly **$3 million operating cost**… **The City of London and London Health
+  Sciences Centre (LHSC) had previously funded the program together, but LHSC pulled the majority of
+  its funding last year.**… A **one-time funding bridge from the Health and Homelessness Fund for
+  Change** allowed the program to continue until now… **Moss said they heard last week that no
+  funding would be provided**"* (Ministry of Health).
+- ⚠ **The part a caregiver most needs, quoted:** *"about **half of the current residents will be
+  ready to find stable housing** when the House of Hope closes… **The other half of residents are not
+  yet at that stage** and are at risk of losing the progress they've made."* And Moss on the
+  alternatives: *"**we know that everything's full**… we know **waiting lists are very long**, and we
+  know that the people that we have living with us would **likely not be able to get through an
+  intake process for some of the programs that are out there**."*
+  That last sentence is the exact failure mode the RGI Implementation Update describes from the City
+  side — the independent-living/assessment gate — and the two documents corroborate each other.
+- **URL:** `https://www.cbc.ca/news/canada/london/london-ont-s-house-of-hope-set-to-close-after-province-denies-funding-9.7211511`
+  — ⚠ **403 to WebFetch, LOADED-OK via `r.jina.ai`** (7,144 bytes of article text). CBC News,
+  **Jack Sutton**, **Posted May 25, 2026 7:13 PM EDT** (`Published Time: 2026-05-25T23:13:24.862Z`).
+  Corroborated by an aggregator, `ontariochronicle.ca/london/london-ont-s-house-of-hope-set-to-close-after-province-denies-funding/`.
+- **Already carried?** `House of Hope` **0 hits** in `data/` and **0 in any London findings file**.
+  `London Cares` appears once, in `03_cmsm_sub_city.md`. **The closure is new.**
+- **Ruling check:** ✅ **permanent** — a programme wind-up, not a disruption. **It is a correction now.**
+  ⚠ But note the ordering trap: **the closure is prospective as of the article and effective "the end
+  of November"** — i.e. **2026-11-30, which is still in the future today (2026-08-21)**. So the
+  correct Layer 1 treatment is *not* "closed"; it is a **row with a dated end**, plus a refresh
+  trigger at the end of November.
+  **Phrasing that survives its date:** *"London Cares' House of Hope supportive-housing programme at
+  362 Dundas St., home to 45 high-acuity residents, was announced on 2026-05-25 as closing at the end
+  of November 2026 after the province declined ongoing funding."*
+
+**Two numbers from the same article worth carrying, both attributed:**
+- **Michael Minzak**, spokesperson for **Minister of Municipal Affairs and Housing Rob Flack**:
+  *"This year, we are investing **over $21.8 million in the City of London through the Homelessness
+  Prevention Program**, an increase of **63 per cent since 2022**."*
+- And the sentence that explains the City/County HPP split found above: *"**Specific allocations of
+  provincial funding, such as the Homelessness Prevention Program, are made by the municipality, not
+  the province.**"* — which is exactly why the County's HPP money arrives as a **$210,246 base
+  allocation from the City** under the 2025 agency agreement, not from Queen's Park.
+- **Mayor Josh Morgan:** *"we need another significant funding partner… **the city does not have the
+  capacity to do these things on its own**."*
+
+---
+
+## The County's own newsroom — the 2026 budget and the Middlesex Supports totals
+
+`middlesex.ca/news/*` is a real first-party newsroom and it is **not** in the trap Phase A recorded
+for menu paths. Both pages below returned real bodies to a browser User-Agent.
+
+### Middlesex Supports 2026-2027 — the whole-programme numbers
+
+From *"Middlesex County Council Meeting Highlights – May 26, 2026"* (posted **May 29, 2026**),
+`https://www.middlesex.ca/news/middlesex-county-council-meeting-highlights-may-26-2026` — LOADED-OK,
+24,669 bytes:
+
+> "**Last year, Middlesex Supports program funding helped community partners serve 87 children and
+> 276 families.** During the **2026-2027** cycle, **approximately $97,000** will support community
+> partners that provide direct services to Middlesex County residents… The funding will support a
+> range of community programs, including **expanded family counselling services, targeted supports
+> for young mothers and families, improved access to municipal sports programs, swim passes for
+> children**, and initiatives that promote awareness of post-secondary education opportunities."
+
+**So the $10,000 Strathroy-Caradoc agreement is roughly a tenth of a ~$97,000 county-wide pool**, and
+**Middlesex Supports funds more than recreation** — family counselling and young-parent supports are
+in it. ⚠ **That widens the programme well beyond "recreation fee assistance", which is how Phase A
+and the municipal modality both characterise it.** The underlying *"Middlesex Supports 2026-2027
+report"* is linked from that page and is the next thing a verifier should pull.
+
+### 2026 County budget — the one dated figure set for the County
+
+From *"Middlesex County Adopts 2026 Budget…"* (posted **January 13, 2026**),
+`https://www.middlesex.ca/news/middlesex-county-adopts-2026-budget-focused-essential-services-and-long-term-financial`
+— LOADED-OK, 24,474 bytes:
+- **By-law 7389**, adopted **2026-01-13**. **3.87% levy increase** = **$17.89 per $100,000** of MPAC
+  assessed value. Total **~$201 million** — **$170M operating + $27.2M capital**.
+- Named enhancements: *"**expanded EarlyON programming** and a **five-year extension of Middlesex
+  Connect** to maintain vital interregional transportation access"*; *"restores leadership within the
+  **Middlesex County Library**"*; *"strengthens supports for community well-being, particularly for
+  **vulnerable residents**."*
+- ⚠ **The EarlyON expansion is budget-confirmed** — corroborating the Library Board's account of
+  County funding for evening/weekend programming, and upgrading it from "temporary staff" to a
+  budgeted enhancement.
+- ⚠ **"a five-year extension of Middlesex Connect"** — Phase A recorded provincial OTIF funding
+  "$3.4M approved Dec 2025 through March 2030". This is the County's own matching commitment, and the
+  City of London approved its side at ICSC **2026-01-12** (*"Middlesex County Connect Inter-Community
+  Transit Service Funding Agreement"*, `filestream.ashx?DocumentId=120982`, LOADED-OK, 2,010,151 b).
+  **Three bodies, three dated instruments, same service — the transit rows are on solid ground to 2030.**
+- Warden: **Sue Clarke**. County population given as **81,700**.
+- ⚠ **The ROT13 email trap, seen in the wild:** the media-contact line renders as literal
+  **"@email"** — the address is obfuscated and never resolves in a fetched body. Council PDFs give
+  the same people's addresses in plain text (see `jwinser@middlesex.ca` above). **Take County emails
+  from the agenda PDFs, not the web pages.**
+
+### 2027 tax policy is already moving — a dated refresh trigger
+
+Same highlights page: the Committee of the Whole recommended, on **2026-05-26**, *"removing tax
+discounts for vacant or excess commercial and industrial land"* and *"**reducing the tax ratio for
+multi-residential properties like apartment buildings to better align with residential properties and
+support housing affordability**"*, for **2027**. The multi-residential change is the one that touches
+tenants. Recommendations went to County Council **2026-06-16**.
+
+### Ontario Renovates — a small but load-bearing correction to the age gate
+
+`https://www.middlesex.ca/departments/social-services/ontario-renovates-program` states the programme
+is **"now accepting applications for 2026"** and is for **"low-to-moderate income seniors aged 60 or
+older and individuals with disabilities"**, *"administered by the City of London Municipal Housing"*
+and extending *"to homeowners in the City of London and Middlesex County."*
+⚠ **Note the URL path is `/departments/social-services/…`, not `/departments/human-services/…`** —
+a second live path prefix on middlesex.ca that Phase A's sitemap-only rule would not have predicted.
+⚠ **The "60 or older" is the SENIORS stream's age floor; the disability stream is stated separately
+and carries no age floor** — so this remains in scope for a 0–65 care receiver who owns their home.
+The CMSM modality already carries Ontario Renovates and flagged a defect there
+(`03_cmsm.md:32`); **this is corroboration of the two-body delivery and of a 2026 intake being open,
+not a new row.**
