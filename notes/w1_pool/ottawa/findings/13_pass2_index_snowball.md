@@ -957,6 +957,130 @@ highest-value thread, and the recipe above makes it cheap.
 
 ---
 
+# PART 10 — all TEN of 211north's disability nodes swept
+
+Having found the recipe, I took the rest of the tree rather than stopping at the one node. The
+node ids are not published anywhere; I recovered them by scanning `topicPath` and reading each
+response's `<title>`. **The Disabilities branch is topicPath 33–42:**
+
+| tp | node | pages | records |
+|---:|---|---:|---:|
+| 33 | Disabilities Employment Programs | 1 | 21 |
+| 34 | Developmental Disabilities | 3 | 58 |
+| 35 | Assistive Devices | 2 | 48 |
+| 36 | Home Repairs | 1 | 6 |
+| 37 | Disability Associations | 3 | 59 |
+| 38 | Ontario Disability Support Program | 1 | 10 |
+| **39** | **Learning Disabilities** | 1 | **0** |
+| 40 | Physical Disabilities | 7 | 154 |
+| 41 | Parking Permits for People with Disabilities | 1 | 6 |
+| 42 | Transportation for People with Disabilities | 1 | 17 |
+
+**266 distinct records; every node terminated naturally (a short final page then zero), so no cap
+was hit anywhere.** Of the 266, **102 match nothing in the frozen register and nothing in my
+healthline sweep.**
+
+⚠ **Node 39, Learning Disabilities, returns ZERO Ottawa records** — and per the brief's rule I
+checked the sister index's same node rather than writing an absence: **champlainhealthline node
+10728 (Learning Disabilities) has 5 in-region records**, and the register already holds
+**LDAO-C (O119)** at three modalities. **The null is a filing artifact on this skin, not an
+absence.** Same shape as the empty Indigenous Friendship Centres node in Part 4.
+
+## Honest scoping of the 102
+The great majority are correctly **out of scope** and I did not write them up: **~40 national
+condition associations** with no Ottawa delivery (Ataxia Canada, Lupus Ontario, Melanoma Canada,
+PKD Foundation, Thalassemia Foundation, Dystonia, Loeys-Dietz, Barth Syndrome, Endometriosis
+Network, Canadian Addison Society, Spondyloarthritis, Hemochromatosis, Alopecia Areata, Brain
+Tumour Foundation, Concussion Legacy…), **~15 cancer bodies** (out on the same illness-not-
+disability precedent `06_snowball` set for the CHEO camp cluster), and **~25 private clinics and
+retailers** (Anatomy Physiotherapy ×4, Apollo, BioPed, Kent Chiro-Med, House of Kraft, Solea,
+ReVive, Echo Audiology, Appletree, SenseToys, Fdmt, Social-Ability, Handyman Connection). The
+condition-association block is worth one line to the critic: the register's condition-associations
+axis holds 10 rows, and this node alone lists roughly forty — **the axis is a sampling, not an
+enumeration**, and it should be described that way.
+
+## The finds that matter
+
+### ⚠ ABLE2 — Fetal Alcohol Resource Program — **the register has ABLE2's LEGAL arm and not ABLE2**
+`grep -i ABLE2 ottawa_pool.csv` → **4 hits, all of them O110 "Reach Legal Services / ABLE2."**
+ABLE2 is one of Ottawa's principal disability organisations and the pool reaches it only through
+its legal service. Meanwhile **O240 (FASD/ONE) sits at LEAD** — and this is the actual local FASD
+door:
+- **What it is:** *"support, **in partnership with Children's Hospital of Eastern Ontario**, for
+  children and youth who have or may have Fetal Alcohol Spectrum Disorder"* — education,
+  training, **community navigation**, advocacy support.
+- **Eligibility, verbatim:** *"Children/youth under 18 years of age (**or 21 years old if in
+  school**) with **or suspected of having** Fetal Alcohol Spectrum Disorder."* The
+  *or-suspected-of* clause matters enormously — it is a pre-diagnosis door, and pre-diagnosis
+  doors are rare in this landscape.
+- **Residency requirement, verbatim:** *"Ottawa, Prescott and Russell, or Stormont, Dundas, and
+  Glengarry."* Service Areas confirm the same three.
+- **Cost: "None."  Route: "Fill out the self-referral form"** — no professional referral needed.
+- 312 Parkdale Ave K1Y 4X5 (record notes *"online service only"*); **613-761-9522**; bilingual;
+  Mon–Fri 9–5. **Last Verified April 30, 2026.**
+- **Confidence: high. This is my single strongest recommendation from Part 10** — and it also
+  gives the verifier the evidence to lift O240 off LEAD.
+
+### Ancoura — Residential Mental Health Program — **NEW**
+Volunteer-supported affordable housing for adults with psychiatric illness, based at the First
+Unitarian Congregation, 30 Cleary Ave. **Eligibility is long and exclusionary and must be quoted
+in full, because the title does not warn a family:** *"Adults 25 years and older diagnosed with a
+psychiatric illness | Residents are: able to live autonomously with support | able to live with
+others | receptive to involvement with volunteers | willing to participate in social activities |
+are connected to a health professional for on-going medical support | have a good understanding
+of their mental illness | **are not abusing alcohol or drugs nor have a history of violence**."*
+613-233-8130. Service Area Ottawa. **Last Verified July 6, 2026.** Confidence high.
+
+### Belong Ottawa — Centre 454 — **NEW, and the eligibility is the reason**
+A drop-in with meals, showers, laundry, phones, Wi-Fi, hygiene items and **respite cots**.
+Eligibility, verbatim: *"Adults 18 years and older … Some of the people served include
+individuals who are: homeless or at risk of homelessness | **psychiatrically disabled** | lonely
+and isolated | unemployed | dealing with drug/alcohol addiction | recently discharged from
+hospital or jail."* **"Psychiatrically disabled" named in the eligibility is the disability hook**
+— this is not a generic low-income drop-in on its own words. Free. 454 King Edward Ave;
+613-235-4351; **Last Verified August 11, 2026** — the freshest record in the entire pass.
+
+### National Educational Association of Disabled Students (NEADS) — **NEW, and it is IN Ottawa**
+National office **at Carleton University, 1125 Colonel By Dr, Room 514 Unicentre**. Information
+and referral for post-secondary students with disabilities, skill-training resources, research on
+access to post-secondary education and employment. **Fees: None.** 613-380-8065 /
+1-877-670-1256. `Service Area(s)`: **Canada** — so **national grain, like The War Amps**, not an
+Ottawa-local row. But the post-secondary transition is a live gap in this pool (the four
+institution-surface singletons O374/O377/O381/O383 are all unconverged), and NEADS is the
+national body sitting physically inside one of those institutions. **Last Verified December 23,
+2025.**
+
+### Two operational corrections to rows the register already holds
+- **Para Transpo (O008, three modalities) — the ELIGIBILITY ASSESSMENT IS OUTSOURCED.**
+  211north record 68969666, Last Verified **March 4, 2026**, states the application route
+  verbatim: **"Apply via Lifemark to determine individuals functional ability,"** with a distinct
+  phone — **613-218-8417 (Lifemark)** — separate from **613-560-5000** for booking, cancellation
+  and registration. It also states the support-person rule: *"customers must provide a letter
+  from their doctor to Para Transpo Administration, the letter must indicate whether they require
+  a support person occasionally, or all the time."* A family told only "call Para Transpo" will
+  not reach the assessor. **Both numbers belong on the row.**
+- **Ottawa's MCCSS/ODSP presence is FOUR records, not one.** Node 38 (ODSP) plus nodes 33/35/40/42
+  carry four distinct MCCSS Eastern records (ids 68972585, 68972587, 72359434, 72359463), all on
+  1-800-267-5111. The register holds one (O162 ODSP Ottawa office) plus the O184 address conflict.
+  The four should be reconciled rather than collapsed.
+
+### Named, not written up, so the enumeration is consumed
+**Hôpital Montfort** (two employment records, 613-746-4621 — francophone hospital, and the
+register holds Montfort at only 2 mentions) · **CMHA Ottawa** employment stream (two records,
+613-737-7791 — distinct from the Dual Diagnosis programme in Part 1) · **TRAC Group**
+(1-866-526-0877) · **CommuniCare Therapy** (1-877-738-2871) · **EnviroCentre** (1-877-580-2582,
+Home Repairs node) · **uberASSIST** (accessible ride option, Transportation node) ·
+**Asperger Counselling & Therapy Services** · **Hopewell Eating Disorder Support Centre**
+(613-241-3428) · **Douleur Chronique Outaouais** (francophone chronic pain, 819-663-4494) ·
+**A Child's Voice Foundation** (1-888-837-3354) · **Military Police Fund for Blind Children** ·
+**Ottawa Ostomy Support Group**, **Ottawa Anaphylaxis Support Group**, **National ME/FM Action
+Network** (613-829-6667) · **five further "Ottawa. City Operations" records** under Assistive
+Devices, Home Repairs, Parking Permits and ODSP · **SMILE Canada**, **St Joe's Women's Centre**,
+**Rideau Family Health Team**, **ByWard Family Health Team**, **West End Family Care Clinic**.
+
+
+---
+
 # TALLY
 
 **NEW candidates surfaced by this modality: 34 bodies** (plus 3 depth additions and ~30
