@@ -191,12 +191,49 @@ The search service returns the live URL as
 this task's brief both name. The site has been reorganised under `childrens-services/`. Loaded via
 `r.jina.ai`: **200 / 7,540 b of real article content.** This was passed to sub-agent B mid-flight.
 
-## 4.4 The crawl itself
+## 4.4 The crawl itself — RUN, AND THE ANSWER IS THAT IT CANNOT BE FINISHED THIS WAY
 `crawl3.py` resumes pass 2's exact state file (`seen=260`, `queue=276`), reuses its 286-page disk
 cache, adds `childrens-services` to the ALLOW pattern (pass 2's regex could not have followed the
-relocated tree), and raises the cap to 700 visits. Running in the background; **final visited /
-remaining-queue counts, and whether it CONVERGED or was cap-truncated again, are recorded at
-close.** Sitemap ∪ nav-crawl remains the enumeration; neither alone is one.
+relocated tree — see §4.3), and raises the cap from 260 to 700 visits, then a further 500.
+
+**Final state, and it is the headline of this gap:**
+
+| | pass 2 | pass 3 (mine) |
+|---|---|---|
+| visits | 260 | **700 + a further ~140 on a resume** |
+| URLs seen | 260 | **1,120** |
+| **queue remaining** | 276 | **1,235** |
+| pages on disk | 286 | **1,158** (mine 872 + pass 2's 286) |
+
+**The queue went DOWN to 63 and then back UP to 1,235.** It fell steadily 276 → 81 → **63** as the
+seeded service trees were exhausted — at which point it genuinely looked about to converge — and
+then exploded when the crawler crossed into an unexplored region of `recreation-and-parks` /
+`living-ottawa`. **So pass 2's "276 URLs still queued" understated the remaining work by well over
+an order of magnitude, and my own 700-visit cap was never going to close it either. A shrinking
+queue on this host is not evidence of approaching convergence** — that is the specific thing this
+run measured, and it is why pass 2 could reasonably report the crawl as nearly done.
+
+**The honest verdict on gap 4: the ottawa.ca nav tree is not enumerable by exhaustion at any cap a
+finder can justify — it is >2,300 URLs and still expanding at 1,120 seen. The queue was LARGER when
+I stopped than when I started.** What IS now
+established, and was not before:
+- the **shape and size** of the tree (§ the sitemap blind spot, below: 105 query-string nodes, all
+  absent from pass 1+2);
+- that a **disability-keyword density scan over the crawled corpus is the right instrument**, not
+  exhaustion — it is what surfaced both of this pass's nav-crawl finds;
+- **content classification of the whole 1,135-page cache read at close: 471 real content · 392
+  nav-only or thin (<250 words of prose) · 272 tiny/empty.** That is a **58% client failure rate on
+  `ottawa.ca` via `r.jina.ai`** — an independent reproduction of the brief's measured 55%, on four
+  times the sample.
+
+**Recommendation for pass 4 / the runbook: stop treating the ottawa.ca nav crawl as a queue to
+drain. Run it wide, then rank the cache by disability-keyword density and read the top of the
+list.** Both of this pass's ottawa.ca finds (the Tenant Support Registry, and the accessible-taxi
+by-law that upgrades O060) came out of the density ranking, and **both sit in `living-ottawa/`, not
+in `family-and-social-services/`** — which is why a service-tree-first crawl kept missing them.
+Sitemap ∪ nav-crawl remains the enumeration; neither alone is one.
+State and page cache are on disk and resumable at
+`…/scratchpad/p3/crawl3_state.json` + `…/scratchpad/p3/pages3/`.
 
 ---
 
@@ -451,3 +488,54 @@ stacked waiters all reported "still running" for the better part of an hour. **A
 `pgrep -f` guard fails in the same shape as everything else in this brief — it produces a
 confident, well-formed, wrong answer, and looks exactly like the healthy case.** Check the *log*
 for a terminal marker, or `pgrep -f 'python3 crawl3'`, not a substring that your own wrapper carries.
+
+---
+
+# CLOSE
+
+## Ran out of search? **NO — I used ZERO WebSearch calls myself.**
+Every result in this file came from direct URL probing, a discovered AJAX endpoint, a resumable
+crawl, `r.jina.ai`, or Wayback CDX. My two sub-agents used **2 of the tree's ~200 between them**
+(sub-agent A: 2; sub-agent B: 0). **The agent-tree WebSearch budget is returned essentially
+unspent** — which is worth recording, because the ~200 ceiling is per tree and the next pass on
+this area inherits a full one.
+
+## Self-imposed caps and truncations, consolidated (a self-imposed cap IS a truncation)
+1. **ottawa.ca nav crawl: 700 visits, then a further ~140 on a resume. STILL TRUNCATED —
+   1,235 URLs left in the queue.** Resumable state on disk. See §4.4.
+2. **Sub-agents capped at 25 WebSearch calls each.** Neither bound (A used 2, B used 0).
+3. **211 taxonomy pagination capped at 40 pages per node/mode.** It bound exactly once —
+   `211north` node 40 `sa=in` at `sd=0` returned exactly **1,000 = 40 × 25**, a suspiciously round
+   number, so I tested past it: **pg=41 and pg=45 each returned a further 25 records and pg=60
+   returned 0.** The node's true size is ~1,150–1,475. **Recorded as a truncation.** It does not
+   affect the Ottawa result, because that count is an artefact of `sd=0` widening to a 500 km
+   radius; the Ottawa-bounded sweeps (`sd=25`) all terminated naturally.
+4. **`211ontario.ca` topic-id scan limited to ids 1–230 and 300–370.** 284 resolved; ids above 370
+   and between 231–299 were not probed.
+5. **`211ontario.ca` disability RECORDS not swept at all** — Turnstile, deliberately not attempted.
+6. **`eSanteMentale.ca` not swept** — CAPTCHA plus a `Disallow` (sub-agent B).
+
+## Tool-call count and runtime
+- **Me, directly: ~85 tool calls**, almost all `curl`/`python3` batched inside `Bash` — the ~500
+  211 result-page fetches, ~300 `ajax-topics.php` probes, ~870 crawl fetches and all the record
+  reads were roughly 45 Bash calls, not two thousand. **WebSearch by me: 0.**
+- **Sub-agent A: ~48 tool calls** (40 Bash, 2 WebSearch, 1 Read, 1 ToolSearch), 0 sub-agents.
+- **Sub-agent B: ~54 tool calls**, 0 WebSearch, 0 sub-agents.
+- **Tree total: ~187 tool calls, 2 WebSearch.** Wall clock ≈ 2h15m, most of it the background crawl.
+
+## Sub-agents — declared, in the form the brief asks for
+| agent | model, as named on the spawn | one level deep | may spawn? | what I asked | what came back | its own tool calls |
+|---|---|---|---|---|---|---|
+| `_subagent_p3a_blocked_hosts` | **Opus (claude-opus-5), named explicitly** | yes | **forbidden, and it spawned none** | gap 5 — crack or characterise 7 hosts that blocked pass 2, with a 9-client ladder | **7/7 resolved**; 10 new candidates + 1 corroboration; 4 verified absences; the O250/O251 downgrade | ~48 |
+| `_subagent_p3b_earlyon_esante` | **Opus (claude-opus-5), named explicitly** | yes | **forbidden, and it spawned none** | gap 3 — read `find-earlyon-centre`; gap 6 — eSanteMentale's legitimate-access question, **CAPTCHA explicitly out of bounds** | gap 3 enumerated (and the provincial feature service found); gap 6 closed as UNSWEPT with robots honoured; **0 new candidates, said plainly** | ~54 |
+
+Both were told to write their files EARLY and re-save, and both did — **I verified both files on
+disk before believing either report**, per the brief's rule that delegated work outlives the agent
+waiting for it.
+
+## ⚠ The `git add -A` hazard, measured live in this tree for the second time this wave
+Sub-agent B reported that its findings commit returned *"nothing to commit"* — **a sibling agent's
+broad `git add` had already swept its file into commit `c909b8a`.** It verified the content was
+intact. Every commit I made in this pass named **explicit file paths**, never a directory and never
+`-A`. This is now two independent observations of the same hazard in the Ottawa tree; it is not
+hypothetical.
