@@ -82,11 +82,29 @@ What "moves" has looked like, concretely:
 
 ## Output
 
+⚠ **BEFORE YOU START: VERIFICATION HERE IS EDITING, NOT TRIAGE.** A corroboration pass in this
+wave took **17 single-witness SHIP proposals and returned 17 corroborated-WITH-CORRECTION and
+ZERO clean.** Not one was refuted; not one was right as written. W0's measured "32–64% of a
+curated SHIP pile moves" reads as *rejection* — that pass says the movement is mostly
+**COMPLETION**: a missing second site, an unstated eligibility clause, an administrative fee, a
+wrong extension. **A verifier who sorts ship-from-reject will mark 17 of 17 "confirmed" and lose
+every correction.** The `what moved` line is the load-bearing field on your verdict, not the
+verdict itself.
+
+⚠ **AND CHECK THE CORROBORATION BEFORE YOU TRUST IT.** `211ontario.ca`, `211north.ca`,
+`211central.ca` and `cneo-nceo.ca` are **skins over ONE dataset** — identical 8-digit record ids —
+so a candidate marked "found in two indexes" may have **one witness published twice** (the Ottawa
+register makes that claim explicitly on at least two rows). And a **detail endpoint is not
+portal-scoped**: a record id from another region's portal resolves in full on this one's URL.
+**Corroboration is by BACKEND, not by hostname** — record-id shape is the cheap test (healthline
+family 5–6 digits; 211 skins exactly 8). **Catchment comes from the record's own `Service Area(s)`
+and eligibility prose, never from the URL it was reached by.**
+
 For every candidate you are handed, one verdict:
 
 ```
 ### <cand_id> <Name>
-- **VERDICT:** SHIP · SHIP-THIN · EDIT <row_id> · REJECT · ABSENCE · PHONE
+- **VERDICT:** SHIP · SHIP-WITH-CORRECTION · SHIP-THIN · EDIT <row_id> · REJECT · ABSENCE · PHONE
 - **Six tests:** one line each, with what you loaded and what it returned
 - **What moved:** what the finder said vs what you found. If nothing moved, say so.
 - **Catchment, per municipality** where the area is two-tier
@@ -94,9 +112,16 @@ For every candidate you are handed, one verdict:
 - **If REJECT:** the evidence, not the impression
 ```
 
+**`SHIP-WITH-CORRECTION` is the EXPECTED verdict, not an exception** — see the note above; it is
+what 17 of 17 came back as. Use `SHIP` only when the candidate is right as written, and say so
+explicitly, because a clean pass is now the surprising outcome.
+
 `SHIP-THIN` is legitimate — thin-where-real is the locked decision. A row ships thin with the
 gap tracked, and every phone-only fact goes to `notes/phone_ledger.md`. `low` confidence still
 does not ship.
 
 **Your final message is data for the orchestrator.** Return: counts by verdict, **the percentage
-of the pile that MOVED**, the three most consequential changes, and anything you could not settle.
+of the pile that MOVED and how much of that movement was CORRECTION versus REJECTION** (they are
+different findings and only the split is actionable), the three most consequential changes, how
+many candidates' claimed corroboration turned out to be one backend, and anything you could not
+settle.
