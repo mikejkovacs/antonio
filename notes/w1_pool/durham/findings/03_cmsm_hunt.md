@@ -203,3 +203,84 @@ Both were told **not** to git commit — this parent commits. Their returns are 
 **No.** I used **2 WebSearch queries** in total, both with "Ontario" appended per the trap-1
 rule. Everything else was direct URL probing, sitemap and by-law-register enumeration, the
 Wayback CDX API, and local PDF extraction. Sub-agent budgets were capped at ~12 queries each.
+
+---
+
+## Sub-agent returns
+
+### Sub-agent 2 — `03_cmsm_sub_tax` (Opus) — COMPLETE
+Files on disk: `03_cmsm_sub_tax.md` (29 KB) and `03_cmsm_sub_tax_hunt.md` (5 KB).
+**~47 tool calls (75 tool uses reported), 4 of ~12 WebSearch queries, no sub-agents of its own,
+did NOT run out of search, did not commit.** Its verdicts, condensed:
+
+**The regional property-tax instrument is SETTLED except for the by-law number.**
+- **Statute = Municipal Act s.319**, settled first-party off a *lower-tier* staff report —
+  Clarington FND-008-20 (Treasurer, 14 Apr 2020): *"Section 319 … does not apply to the
+  Municipality of Clarington as it applies to a municipality other than a lower-tier
+  municipality… **Any relief under this section is determined by the Region of Durham.**"*
+  Corroborated by Pickering: *"Deferred amounts represent a lien against the property, under
+  provisions established under **Section 319**… must be repaid when the property is sold."*
+- ⭐ **This dissolves the Oshawa-s.319-vs-Whitby-s.365 conflict Phase A recorded.** They are two
+  different instruments: **s.319 = the REGIONAL reassessment deferral**; **s.365 /
+  s.357(1)(d.1) = a separate, locally-run "sickness or extreme poverty" cancellation.**
+  **Whitby by-law #7856-22 is NOT the enabling by-law for the deferral** and must not be
+  recorded as such.
+- **It is a DEFERRAL** — a lien on the home, repaid in full on sale or transfer. ⚠ **The Region's
+  own page mislabels it**, filing it under the heading *"Property tax **rebate** program for low
+  income seniors and persons with disabilities"* while the body says *defer*. Three different
+  things to a family; do not let that heading leak into an answer.
+- **The disability arm is real, current, and has NO age bar** — ODSP eligibility alone; the
+  65+/GIS test attaches only to the seniors arm. Pickering and Whitby each add a **1-year
+  ownership + principal-residence** condition the Region omits.
+- **Amount:** only the reassessment-related increase **above 5% or $100, whichever is greater**
+  (Pickering's wording). ⚠ **Whitby drops the 5% on both its pages** — narrower relief than the
+  Region publishes.
+- **Deadline: the Region publishes none** — no form, no date, only "contact your local area
+  municipality."
+- **Dormant: YES on the available evidence, but NO REGION SOURCE SAYS SO.** The only claim is
+  Whitby's, and only on its *seniors* page: *"This program is currently closed and will re-open
+  when the next Province wide re-assessment takes place with MPAC."* ⚠ **Whitby's *disability*
+  page carries no closure notice and presents it as live** — a caregiver reading the disability
+  page is told to apply for something Whitby's own seniors page says is closed. MPAC (first-party,
+  2021) confirms the reassessment postponement, so there is no reassessment-related increase to
+  defer.
+- **Interest: UNKNOWN.** No Durham source states it. **Do not inherit "interest-free" from the
+  carried York row.**
+- **By-law number: NOT FOUND**, and the absence is scoped honestly — *"this is an absence on the
+  Region's website, NOT an absence of the by-law… Durham's digitised library skews 2014-2026;
+  this by-law almost certainly predates it. Do not record 'no by-law exists.'"* Needs the
+  Regional Clerk.
+- **Bonus correction, both sides quoted:** the Region claims eligibility and rebates "are the
+  same in all local area municipalities"; the towns' own pages disagree — **Pickering $620 (due
+  Aug 19) · Scugog $375 (Aug 31) · Oshawa (Apr 30) · Whitby (Dec 31) · Brock (Sept 30, seniors
+  only, no disability arm) · Uxbridge and Ajax none.**
+
+**Regional water/sewer = a UNIVERSAL SERVICE with NO disability hook** (the brief's own
+distinction, applied). The entire published offer, out of the collapsed accordion: payment
+arrangements · a **due-date extension at age 60+** · referral to Housing Help Durham. It
+extracted **all 44 pages of Water By-law 089-2003** (consolidated Jan 2026) with pypdf: **zero
+hits** for `relief`, `senior`, `disab`, `low income`, `hardship`, `forgive`. **No leak
+forgiveness — the by-law runs the other way:** s.26(3) lets the Region *"estimate the amount of
+water lost from leaks and charge the Consumer accordingly."* Operationally: after **44 days**
+arrears can be *"transferred to the municipal tax roll or water service shut off."* The one real
+instrument is the **Housing Stability Program** (two months' utility arrears) — but its prose is
+rental-framed and **it is unproven that it pays a homeowner's water arrears.**
+
+**Method contribution worth carrying forward, and it partly amends my own hunt record above.**
+I recorded Durham's *Cludo* site search as unusable (401, no key) — the sub-agent independently
+confirmed that (`data-cludo-customer-id=10000003` … "needs an API key not present in
+`/scripts/GOV/cludo-search.js`. Not used."). But it found a **different, usable endpoint**:
+the by-law library's own Umbraco surface controller, recovered from inline `loadData()` JS —
+**`POST /umbraco/surface/DocumentManager/GetDocumentsByFilters`** with the hidden
+`pagekey=39600`, `contentkey`, `settingskey` and a `__RequestVerificationToken`, replayed with
+curl. **It proved the endpoint live with a control query** (`keyword=water` → real by-laws;
+`keyword=elderly` → "No results match your search"), so its empty results are real rather than
+a broken call. It also recovered eScribe's `POST /GetSearchData.asmx/GetSearchMeetingData`
+(DataTables server-side) at `https://pub-durhamregion.escribemeetings.com/` (200, 41,775 b),
+noting eScribe search is **OR-matched, date-sorted, corpus starting ~2019** — quoted
+`"reassessment deferral"` → **0**, unquoted → 116 one-word hits.
+**Net: durham.ca has a queryable by-law API even though its front-door search does not.**
+
+**It could not settle:** the by-law number · whether interest accrues · a first-party 2026 MPAC
+reassessment status · whether HSP covers a homeowner's water bill · Clarington's local grant
+(raw-HTML grep of its tax page found nothing).
