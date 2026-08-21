@@ -21,6 +21,7 @@ Deliberately NOT validated (known, intentional divergences from schema.md's stat
 """
 import argparse
 import csv
+import json
 import re
 import sys
 import unicodedata
@@ -358,6 +359,206 @@ def _check_designation(row, name, candidates, area_slug):
             f"{official_tier!r} by the province.")
 
 
+# ════════════════════════════════════════════════════════════════════════════════════════
+# CROSS-SURFACE CONSISTENCY  (session W1, step 0, 2026-08-21)
+# ════════════════════════════════════════════════════════════════════════════════════════
+# R1's Burlington/HNHB error survived every check we run because TWO SURFACES INSIDE ONE
+# SYSTEM DISAGREED and nothing joined them: `geography_crosswalk.oh_athome_region` said
+# "Mississauga Halton" for Burlington while `loc_oh_athome_hnhb.serves_municipalities`
+# already carried Burlington — and the right answer had been sitting in
+# `notes/coverage_grid_dispositions.csv` since 2026-08-12. Both URLs were live, both rows
+# looked verified, and no freshness check can see a contradiction; only a reader could.
+#
+# These joins run over STRUCTURED surfaces only. Prose notes are deliberately not parsed —
+# a check that reads prose is a check that guesses.
+#
+#   X1  every municipality named in `serves_municipalities` is a real crosswalk municipality
+#   X2  the crosswalk's service-system partition agrees with the bodies' catchments
+#   X3  every covered municipality naming a service system has a body that serves it
+#   X4  every coverage-grid disposition joins to data/ (area · cell · row_ids)
+#
+# `local_resources.service_system_role` exists so X2/X3 need no name matching and no
+# hand-maintained id list in this file. It is store-only — not in
+# build_alpha_context.COMPACT_FIELDS — so tagging a row moves no served byte.
+
+SERVICE_SYSTEM_ROLES = {
+    # role value on local_resources  ->  the geography_crosswalk column it must agree with
+    "cmsm": "cmsm",
+    "dso_region": "dso_region",
+    "oh_athome_region": "oh_athome_region",
+    "ctc_name": "ctc_name",
+}
+
+# Tokens in `serves_municipalities` that are deliberately NOT municipality names. Each needs
+# a reason. Keep the list short: a token here is a catchment X2/X3 cannot join, so it is a
+# hole in the check, not a convenience.
+NON_MUNICIPALITY_CATCHMENT_TOKENS = {
+    "Niagara": "the Niagara REGION as a whole, on bodies whose catchment predates onboarding "
+               "it municipality-by-municipality. Replace with the 12 lower-tier names when "
+               "Niagara is covered.",
+    "Haldimand": "Haldimand County — out of scope; named on regional bodies so the row states "
+                 "its real catchment. MMAH spells the municipality 'Haldimand County'.",
+    "Norfolk": "Norfolk County — out of scope; same reason and same spelling caveat.",
+}
+
+GRID_FIXTURE = ROOT / "scripts" / "fixtures" / "coverage_grid.json"
+GRID_DISPOSITIONS = ROOT / "notes" / "coverage_grid_dispositions.csv"
+VALID_GRID_DISPOSITIONS = {"row", "verified-absence", "not-applicable", "phone-pending"}
+
+
+def _pipe(v):
+    return [x.strip() for x in (v or "").split("|") if x.strip()]
+
+
+def check_cross_surface_consistency(geo, local, programs):
+    """Four joins over structured surfaces. Appends to errors/warnings; returns report lines."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import shard_classify
+
+    lines = []
+    xw_names = {r["municipality"] for r in geo}
+    covered = [r for r in geo if (r.get("covered") or "").strip() == "true"]
+
+    # ── X1 — catchment name integrity ──────────────────────────────────────────────────
+    # A municipality misspelt in `serves_municipalities` narrows a catchment silently: the
+    # row still classifies, the family still fails to reach it. W1 adds 37 names, several
+    # of which invite a typo (Niagara-on-the-Lake, St. Catharines, Adelaide-Metcalfe).
+    unknown = {}
+    for rows, idcol, table in ((local, "resource_id", "local_resources"),
+                               (programs, "program_id", "programs")):
+        for r in rows:
+            for m in _pipe(r.get("serves_municipalities")):
+                if m in xw_names or m in NON_MUNICIPALITY_CATCHMENT_TOKENS:
+                    continue
+                unknown.setdefault(m, []).append(f"{table}:{r[idcol]}")
+    for m, who in sorted(unknown.items()):
+        err(f"cross-surface X1: {m!r} appears in serves_municipalities "
+            f"({', '.join(who[:3])}{'…' if len(who) > 3 else ''}) but is not a municipality "
+            f"in geography_crosswalk. A misspelt catchment name narrows the catchment "
+            f"silently — fix the spelling, or declare the token in "
+            f"validate_data.NON_MUNICIPALITY_CATCHMENT_TOKENS with a reason.")
+
+    # ── X2 — service-system PARTITION agreement (the Burlington class) ─────────────────
+    # Municipalities the crosswalk puts in the same service-system group must be served by
+    # the SAME role-tagged body. The converse is NOT an error: one row may legitimately roll
+    # two branches together (loc_oh_athome_peel_halton covers both the Mississauga Halton
+    # and Central West branches on purpose), which is why this checks the crosswalk's
+    # partition against the resources' and not the other way round.
+    role_rows = {}
+    for r in local:
+        role = (r.get("service_system_role") or "").strip()
+        if not role:
+            continue
+        if role not in SERVICE_SYSTEM_ROLES:
+            err(f"local_resources: {r['resource_id']!r} has service_system_role={role!r}, "
+                f"not one of {sorted(SERVICE_SYSTEM_ROLES)}")
+            continue
+        role_rows.setdefault(role, []).append(r)
+    tagged = sum(len(v) for v in role_rows.values())
+
+    for role, col in sorted(SERVICE_SYSTEM_ROLES.items()):
+        serves = {b["resource_id"]: set(_pipe(b.get("serves_municipalities")))
+                  for b in role_rows.get(role, [])}
+        groups = {}
+        for r in covered:
+            val = (r.get(col) or "").strip()
+            if val:
+                groups.setdefault(val, []).append(r["municipality"])
+        for val, munis in sorted(groups.items()):
+            byset = {}
+            for m in munis:
+                byset.setdefault(frozenset(rid for rid, s in serves.items() if m in s),
+                                 []).append(m)
+            nonempty = {k: v for k, v in byset.items() if k}
+            if len(nonempty) > 1:
+                detail = " · ".join(f"{', '.join(sorted(v))} → {', '.join(sorted(k))}"
+                                    for k, v in sorted(nonempty.items(),
+                                                       key=lambda kv: sorted(kv[1])))
+                err(f"cross-surface X2: geography_crosswalk puts these municipalities in the "
+                    f"SAME {col} ({val!r}), but the {role}-tagged bodies serving them DIFFER "
+                    f"— {detail}. Two surfaces inside one system disagree about who delivers "
+                    f"here; one is wrong and a family is being routed to a branch that does "
+                    f"not serve them. (R1's Burlington/HNHB defect, made commit-blocking.)")
+            elif nonempty and len(byset) > 1:
+                blank = sorted(byset.get(frozenset(), []))
+                served_by = ", ".join(sorted(next(iter(nonempty))))
+                warnings.append(
+                    f"cross-surface X2: {', '.join(blank)} share {col}={val!r} with "
+                    f"municipalities served by {served_by}, but no {role}-tagged row lists "
+                    f"them. Either that body's catchment under-claims or the crosswalk value "
+                    f"is wrong. (Runbook v1.14: catchment fixes are per-row verdicts, never "
+                    f"a sweep — the fix can over-claim exactly as the original under-claimed.)")
+
+    # ── X3 — service-system COMPLETENESS ──────────────────────────────────────────────
+    # A covered municipality naming a service system that no body serves is a family with no
+    # "who do I call". This is what fires when a wave onboards an area and forgets to extend
+    # the shared regional body (runbook principle §2.11).
+    for role, col in sorted(SERVICE_SYSTEM_ROLES.items()):
+        serves = set()
+        for b in role_rows.get(role, []):
+            serves |= set(_pipe(b.get("serves_municipalities")))
+        gap = sorted(r["municipality"] for r in covered
+                     if (r.get(col) or "").strip() and r["municipality"] not in serves)
+        if gap:
+            warnings.append(
+                f"cross-surface X3: {len(gap)} covered "
+                f"municipalit{'y' if len(gap) == 1 else 'ies'} name a {col} but no "
+                f"{role}-tagged local_resources row serves them ({', '.join(gap[:8])}"
+                f"{'…' if len(gap) > 8 else ''}). Extend the existing body's "
+                f"serves_municipalities rather than authoring a duplicate row.")
+
+    # ── X4 — the coverage grid joins to data/ ─────────────────────────────────────────
+    # `audit_coverage_symmetry.py` already checks row_ids, but only when someone runs it. A
+    # `row` disposition naming a row nobody shipped is how nine Halton cells read green with
+    # nothing behind them (W0). At commit time it cannot rot.
+    if GRID_DISPOSITIONS.exists() and GRID_FIXTURE.exists():
+        cells = {c["id"] for c in json.loads(GRID_FIXTURE.read_text(encoding="utf-8"))["cells"]}
+        area_slugs = set(shard_classify.area_slugs())
+        classified = shard_classify.classify_all()
+        idx = {}
+        for table, keycol in (("programs", "program_id"), ("local_resources", "resource_id"),
+                              ("program_interactions", "interaction_id")):
+            for row, dests in classified.get(table, []):
+                idx[row[keycol]] = set(dests)
+        n = 0
+        for d in csv.DictReader(GRID_DISPOSITIONS.open(encoding="utf-8")):
+            n += 1
+            area, cell = (d.get("area") or "").strip(), (d.get("cell") or "").strip()
+            disp = (d.get("disposition") or "").strip()
+            where = f"coverage_grid_dispositions.csv {area}/{cell}"
+            if area not in area_slugs:
+                err(f"cross-surface X4: {where} names area {area!r}, which is not a covered "
+                    f"service area ({', '.join(sorted(area_slugs))})")
+            if cell not in cells:
+                err(f"cross-surface X4: {where} names cell {cell!r}, which is not in "
+                    f"scripts/fixtures/coverage_grid.json")
+            if disp not in VALID_GRID_DISPOSITIONS:
+                err(f"cross-surface X4: {where} has disposition {disp!r}, not one of "
+                    f"{sorted(VALID_GRID_DISPOSITIONS)}")
+            if disp != "row":
+                continue
+            ids = [i.strip() for i in (d.get("row_ids") or "").split(";") if i.strip()]
+            if not ids:
+                err(f"cross-surface X4: {where} is disposition=row but names no row_ids. A "
+                    f"cell that claims a row and names none reads green and serves nothing "
+                    f"(W0's nine Halton cells, HARP among them).")
+                continue
+            missing = [i for i in ids if i not in idx]
+            if missing:
+                err(f"cross-surface X4: {where} names row_ids not present in data/: "
+                    f"{', '.join(missing)}")
+                continue
+            wrong = [f"{i} → {', '.join(sorted(idx[i])) or 'nowhere'}"
+                     for i in ids if area not in idx[i] and shard_classify.CORE not in idx[i]]
+            if wrong:
+                err(f"cross-surface X4: {where} names row_ids that render nowhere near "
+                    f"{area}: {'; '.join(wrong)}")
+        lines.append(f"CROSS-SURFACE — {n} grid disposition(s) joined to data/ · {tagged} local "
+                     f"resource(s) carry a service_system_role across "
+                     f"{len(role_rows)}/{len(SERVICE_SYSTEM_ROLES)} service-system classes")
+    return lines
+
+
 def check_shard_classification():
     """Classification totality + the duplication report + the absolute-token size budgets.
     Appends to `errors` / `warnings`; returns report lines."""
@@ -592,6 +793,9 @@ def main():
 
     # --- sharding: classification totality + slice-size drift ---
     shard_lines = check_shard_classification()
+
+    # --- cross-surface consistency (W1 step 0): join the surfaces that assert the same fact ---
+    shard_lines = check_cross_surface_consistency(geo, local, programs) + shard_lines
 
     counts = (f"{len(programs)} programs · {len(requirements)} requirements · {len(evidence)} evidence "
               f"· {len(pre)} joins · {len(interactions)} interactions · {len(local)} local resources "

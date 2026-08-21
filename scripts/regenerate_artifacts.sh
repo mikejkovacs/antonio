@@ -57,6 +57,14 @@ python3 scripts/test_shard_reconstruction_negatives.py
 # load-bearing real negative. Also proves each canary is SATISFIABLE by a correct answer.
 python3 scripts/test_grounding_assertion_negatives.py
 
+# And one layer sideways: the CROSS-SURFACE joins (W1 step 0). R1's Burlington/HNHB defect
+# lived because two structured surfaces inside one system disagreed and nothing joined them.
+# The join now runs in validate_data.py, so these probes prove it BITES rather than merely
+# passing on clean data: the live defect reconstructed, its mirror authored from the resource
+# side, a misspelt catchment name, two grid dispositions that claim rows nothing shipped, and
+# a role tag outside the enum — plus a satisfiability check that today's data still passes.
+python3 scripts/test_cross_surface_negatives.py
+
 # Prompt-version sidecar for the turn log. The version changelog lives ABOVE the
 # served sentinel in alpha_system_prompt.md, so it is deliberately not in the
 # artifact the model sees — which meant web/lib/context.ts had nothing real to
