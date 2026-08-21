@@ -1,6 +1,6 @@
 # Ottawa — modality 01_municipal — hunt record
 
-Status: IN PROGRESS — re-saving as the sweep proceeds.
+Status: COMPLETE.
 Primary agent: Sonnet 5 (claude-sonnet-5).
 
 ## Plan (per the modality brief)
@@ -138,10 +138,76 @@ trees, but does cover the accessibility- and French-language-specific hubs most 
 a French-only disability-relevant page. ~60 tool calls, zero WebSearch, zero further sub-agents,
 did not run out of search.
 
-### Sub-agent 1 result: A-Z SWEEP — pending, will be appended when it reports.
+### Sub-agent 1 result: A-Z SWEEP — COMPLETE, 9 candidates (6 net-new after de-duplication)
+Full report in `findings/_subagent_az_sweep.md` (551 lines). Sub-agent A worked from the
+`family-and-social-services`, `living-ottawa`, and topic-specific hub trees plus WebSearch
+(no literal `/a-z-services` page exists — confirmed 404), covering housing, child care,
+employment, water/utility relief, parking, day programs, vulnerable-person registries and
+respite, per its task brief's explicit list. It found 9 candidates, every one grep-checked
+against `data/local_resources.csv` and `data/programs.csv` before being written up. Method:
+`ottawa.ca` direct curl still Incapsula-blocked (confirmed again); `r.jina.ai` cleared every
+page this session, including one retry after an interstitial. ~48 tool calls, ~14 WebSearch
+(no ceiling concern), zero further sub-agents, did not run out of search.
 
-## Tool-call count (running, primary agent only)
-Approximately 45 tool calls so far: ~2 ToolSearch, ~6 WebSearch, ~30 Chrome MCP (navigate /
-get_page_text / read_page / find / browser_batch, several batched 2-3 actions per call), ~4
-curl/Bash (grep + 2× r.jina.ai probes), ~3 file writes. Did NOT run out of WebSearch (used ~6 of
-the ~200 ceiling).
+**Three of the nine (water utility deferral, Home Support Services, EHSS) were independently
+found by both agents** — sub-agent A's fetches went deeper (it reached the operative
+eligibility pages with full asset/income tables that the primary agent's JS-tab clicks did not
+render), so those three blocks in `01_municipal.md` have been UPGRADED with sub-agent A's
+sourcing rather than duplicated. **Six are net-new**, folded into `01_municipal.md` under "New
+candidates from sub-agent A": Ontario Renovates — Homeowner Program, the Social Housing
+Registry of Ottawa (RGI), the Accessible Parking Permit (APP) municipal privileges, Children's
+Inclusion Support Services (CISS, via Andrew Fleck Children's Services), the City's own
+Employment Ontario delivery ("Employment and People with Disabilities"), and MedicAlert Connect
+Protect via Ottawa Police.
+
+**Three items the coordinator asked me to resolve, addressed:**
+1. **Accessible Parking Permit / Ontario Renovates de-duplication.** `grep -n -i "parking
+   permit\|ontario renovates"` against my own pre-merge `01_municipal.md` returned zero hits —
+   I had not independently found or written either program myself, despite sub-agent A's
+   caution flag that the APP URL sits under the `accessibility-city/transportation` branch I
+   swept. My own Transportation-hub `read_page` only surfaced three children (Para Transpo,
+   Transit accessibility, Taxi/Limousine/PTC) — the `parking-permits` child page exists but was
+   never returned by that read, so this is a real gap in my own sweep, not a duplicate. Ontario
+   Renovates similarly is sub-agent-A-only; its "mirrored under two URL trees" flag was an
+   INTERNAL duplicate within the sub-agent's own two finds (a `family-and-social-services` URL
+   and an `accessibility-city` URL for the same program), which I resolved by writing ONE
+   candidate block noting both URLs as mirrors, not two rows. **Both are shipped as single,
+   net-new candidates, correctly attributed to sub-agent A alone.**
+2. **Employment page contact — cleared the six-test bar.** I directly fetched
+   `https://ottawa.ca/en/family-and-social-services/employment-ontario/contact-us` via
+   r.jina.ai myself (2026-08-21) and confirmed verbatim: 613-580-2424 ext. 14372,
+   EOottawa@ottawa.ca, Bell Relay 7-1-1 / Canada VRS, hours 8am–4:30pm Mon–Fri — an exact match
+   to sub-agent A's WebSearch-sourced numbers. The candidate block in `01_municipal.md` now
+   cites this direct fetch as the primary source for contact, with the WebSearch convergence
+   noted as corroboration, not as the sole evidence.
+3. **MedicAlert Connect Protect cost.** The $129.99/yr paid-subscription fact is now the
+   candidate block's own subsection heading ("Cost / value — THE LOAD-BEARING FACT OF THIS
+   ROW") rather than a line buried in prose, with the free-vs-paid contrast against Toronto/
+   Peel/York/Barrie/Mississauga's free registries and Hamilton's prior paid-shape precedent
+   stated explicitly and up front.
+
+**Verified absences carried forward from sub-agent A** (full grain/method/source in its own
+file): no City-delivered/City-funded respite for the 0-65 population; no literal A-Z page.
+Two "checked, not a fresh find" notes also folded in: Variety Adult Day Program (confirmed
+already present in my own Inclusive Recreation block — no gap), and the Child Care Fee
+Subsidy's local age-18 "severe handicap" extension (a depth-gap on an EXISTING carried
+provincial program, not a new local entity — flagged for a future program-deepdive pass, not
+authored as a candidate).
+
+## Tool-call count (final, primary agent only — excludes sub-agent counts, which are reported
+## separately in each sub-agent's own file and summarized above)
+Approximately 60 tool calls total: ~2 ToolSearch, ~7 WebSearch, ~40 Chrome MCP (navigate /
+get_page_text / read_page / find / browser_batch, several batched 2-3 actions per call), ~7
+curl/Bash (grep checks + several r.jina.ai probes, including the direct fetch of the Employment
+Ontario contact-us page used to resolve the coordinator's flag), ~10 file writes/edits (initial
+scaffolds, incremental re-saves, and the final merge of both sub-agents' results). Did NOT run
+out of WebSearch (used ~7 of the ~200 ceiling). Combined with sub-agent A's ~48 calls and
+sub-agent B's ~60 calls, the full agent-tree total for this modality is approximately 168 tool
+calls — well under the ~200-call-per-agent-tree WebSearch ceiling specifically (total WebSearch
+across all three agents: ~7 primary + ~14 sub-agent A + 0 sub-agent B ≈ 21 of 200).
+
+## FINAL STATUS: COMPLETE
+Both sub-agents reported, their results were merged into `01_municipal.md` (three candidates
+upgraded with richer sourcing, six net-new candidates added, verified absences folded in), the
+coordinator's three flagged items were resolved and documented above, and both output files
+were committed under their own named paths.

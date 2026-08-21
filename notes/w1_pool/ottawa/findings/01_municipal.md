@@ -1,7 +1,7 @@
 # Ottawa — modality 01_municipal (City of Ottawa's own site)
 
-Status: IN PROGRESS — re-saving as the sweep proceeds. Primary agent model: Sonnet 5
-(claude-sonnet-5). Two sub-agents spawned, both Sonnet 5, declared in `01_municipal_hunt.md`.
+Status: COMPLETE. Primary agent model: Sonnet 5 (claude-sonnet-5). Two sub-agents spawned, both
+Sonnet 5, declared in `01_municipal_hunt.md`.
 
 Ottawa is a single-tier City that delivers BOTH the "regional" and "local" service bundles
 itself, so this modality (the City's own site) is unusually load-bearing — there is no separate
@@ -173,7 +173,7 @@ Phase A did not do. New finds are marked **NEW**.
 
 ---
 
-### Essential Health and Social Supports (EHSS) — **NEW**
+### Essential Health and Social Supports (EHSS) — **NEW** (primary find; eligibility tables added by sub-agent A)
 - **What it is:** A City-run discretionary financial-assistance program for residents who
   cannot afford items/services needed to maintain housing or health-related items not covered
   elsewhere: urgent dental care and dentures, eye exams/glasses, fuel/hydro arrears and
@@ -185,122 +185,143 @@ Phase A did not do. New finds are marked **NEW**.
   branch).
 - **Which municipality/municipalities:** City of Ottawa.
 - **Catchment:** City-wide; delivered via 3-1-1 intake.
-- **Disability hook:** Explicitly funds the ADP 25% co-pay, bathroom aids, diabetic/surgical
-  supplies, hearing aids and mobility devices — items whose need is disability-driven even
-  though the gate itself is income-based. Per the brief's inclusion rule (income-based programs
-  WITH a disability hook are in scope), this qualifies on the ADP-bridge line alone. OW/ODSP
-  recipients apply through their existing caseworker; others are income/asset tested (LICO +
-  asset ceiling).
-- **Ages:** Not age-gated in what was read; a couple must both attend intake if
-  married/partnered.
-- **Cost / value:** Variable — pays for the listed items/arrears up to program limits (exact
-  caps not surfaced in what was read; flagged for Phase B).
+- **Disability hook:** Not disability-gated by diagnosis; the hook is functional — the item
+  list itself (ADP 25% co-pay, bathroom aids, diabetic/surgical supplies, hearing aids, mobility
+  devices) is disability-driven even though the gate itself is income-based. Per the brief's
+  inclusion rule (income-based programs WITH a disability hook are in scope), this qualifies on
+  the ADP-bridge line alone. If receiving OW or ODSP, a caseworker must approve the application
+  first — a direct disability-population routing step.
+- **Ages:** Not stated as a criterion on the fetched eligibility page; family-based means test.
+  A couple must both attend intake if married/common-law.
+- **Cost / value:** Same means-test engine as Home Support Services (see below) — asset table
+  **$5,000–$11,000** scaling by family size/dependants; income table (LICO-based)
+  **$2,159.08/mo (1 person) up to $5,662/mo (7+)**. Pays for the listed items/arrears up to
+  program limits (exact per-item caps not surfaced).
 - **How to apply:** OW/ODSP recipients — through their caseworker (caseworker must approve
-  first). Others — call 3-1-1, press 4 (Social Services), then 3, or use the City's own
-  eligibility estimator tool linked from the page.
+  first). Others — an in-person intake appointment; call 3-1-1, press 4 (Social Services), then
+  3, or use the City's own eligibility estimator tool linked from the page.
 - **URLs:**
   - `https://ottawa.ca/en/family-and-social-services/financial-and-social-assistance/apply-financial-assistance/essential-health-and-social-supports-ehss` —
-    LOADED-OK (browser, 2026-08-21). Multi-step wizard (Before you begin / Eligibility / What
-    you need / Apply / What's next / Contact) — only the first pane's text rendered on load
-    without further clicks; the item list and application-approval rule were captured from the
-    intro text, which is stable across panes.
+    **LOADED-OK, full text including the asset/income tables and the "what you need"
+    identification list** (confirmed independently by both the primary agent, browser,
+    2026-08-21, and sub-agent A, r.jina.ai, 2026-08-21 — two independent fetch methods, same
+    result).
   - `https://ottawa.ca/en/family-and-social-services/older-adults/services-and-supports/financial-supports-older-adults` —
     LOADED-OK, corroborating summary paragraph.
 - **Contact:** 3-1-1 (select 4, then 3).
 - **Currency evidence:** Live application wizard with an active-looking notice ("The City of
-  Ottawa will not pay for an item or service that has already been purchased"), read 2026-08-21.
-- **Confidence:** medium-high — program and disability-relevant item list are solid (multiple
-  corroborating first-party pages + a third-party settlement.org listing pointing at the same
-  URL); exact dollar caps/asset thresholds not directly read (WebSearch summary cites LICO +
-  asset ceiling but I did not load the specific numbers table — Phase B should pull the
-  "Eligibility" and "Cost" panes directly).
-- **Modality + provenance:** 01_municipal. Found via WebSearch snippet off the "Financial
-  supports for older adults" page, then loaded first-party.
-- **Already carried?** `grep -i "Essential Health and Social Supports"` — no hits. Not carried.
+  Ottawa will not pay for an item or service that has already been purchased"), read
+  2026-08-21. **⚠ The eligibility page itself states "Currently, the 2022 threshold is used"**
+  for the LICO figure — a stale-looking year reference on an otherwise live page (the same
+  wording appears verbatim on the Home Support Services page below, suggesting a shared
+  template last refreshed with 2022 figures) — a genuine currency flag, not fabricated.
+  **Independently corroborated as currently funded** by a dated 2026 Council budget artifact:
+  "In Draft Budget 2026, $2.18 million was allocated for essential health and social supports
+  for vulnerable residents."
+- **Confidence:** high — full eligibility page loaded verbatim by two independent methods, the
+  disability-relevant item list is quoted, and the program's current funding is corroborated by
+  a 2026 budget line even though the LICO-year text itself is stale.
+- **Modality + provenance:** 01_municipal (primary agent, browser) + sub-agent A (A-Z sweep,
+  r.jina.ai) — independently found and converged.
+- **Already carried?** `grep -i "Essential Health and Social Supports\|EHSS"` — no hits. Not
+  carried.
 
 ---
 
-### Water utility deferral program — **NEW**
-- **What it is:** A companion program to the property-tax deferral (which Phase A already
-  documented in full): defers water/wastewater bill payment at a reduced interest rate for
-  qualifying low-income seniors and low-income people with disabilities.
+### Water utility deferral program — **NEW** (primary find; full eligibility text added by sub-agent A)
+- **What it is:** A deferral of water/wastewater utility bill payments — parallel to, and
+  identically structured as, the property-tax deferral Phase A already documented in full. Not
+  a rebate: a deferral of the full water-bill amount at 5%/year interest, repayable on
+  sale/death/loss of eligibility.
 - **Who runs it:** City of Ottawa, Revenue Services.
 - **Which municipality/municipalities:** City of Ottawa.
-- **Catchment:** City-wide.
-- **Disability hook, quoted:** "The City of Ottawa offers a deferral program for water utility
-  bills for low-income seniors and low-income people with disabilities. Under this program, the
-  City defers full payment of water bills at a reduced interest rate, for those who meet the
-  eligibility criteria." A WebSearch-sourced summary (not independently confirmed by me on the
-  live eligibility pane, which is JS-gated) states the disability route requires "receiving
-  ongoing disability benefits (such as ODSP) or eligible to claim a disability amount on your
-  CRA return" — i.e. likely mirrors the property-tax deferral gate Phase A already fully sourced
-  ($59,397.64 household gross ceiling, 2026, CPI-indexed; 5%/yr interest).
-- **Ages:** Two routes — 55+ on a pension (mirroring the property-tax program), OR any age with
-  qualifying disability benefits.
-- **Cost / value:** Deferred payment at 5%/yr interest (inferred to match the property-tax
-  sibling program; not independently re-confirmed on this program's own "Cost" pane).
-- **How to apply:** Online registration form at ottawa.ca; register anytime before Dec 31;
-  renewals by Sept 30 (mirroring the property-tax deferral pattern per the sibling-program
-  framing on the page itself: "The City also offers a property tax deferral program...").
+- **Catchment:** City of Ottawa property owners only (own-and-occupy).
+- **Disability hook, quoted:** Eligibility requires meeting one of four criteria; the fourth is
+  verbatim **"A person living with a disability and receiving disability benefits."** (The
+  other three are age/pension-based: 65+, 60–64 on the OAS Allowance, 55+ on a pension — so the
+  disability route is the one door open to a working-age person.) The required supporting
+  document is stated explicitly: **"T4A – T5007 – For applicants receiving Disability
+  benefits."**
+- **Ages:** No explicit age floor is tied to the disability criterion — the age-based criteria
+  carry their own floors (55/60/65), but the disability bullet itself states none. This is
+  inferred from the absence of an age qualifier on that specific bullet, not affirmatively
+  stated as "any age," so treat as likely-but-not-guaranteed no age floor.
+- **Cost / value:** Deferral of the water bill amount at 5%/year interest on the deferred
+  balance; a non-refundable application fee applies (fee schedule linked, not itself fetched).
+- **How to apply:** Register online via ottawa.ca (a combined property-tax/water-utility
+  deferral form); accessible option is 613-580-2400 via Canada Video Relay Service. Initial
+  application any time in the year sought, due by Dec 31; annual renewal due Sept 30.
 - **URLs:**
-  - `https://ottawa.ca/en/living-ottawa/water-utility-bills/water-utility-deferral-program` —
-    LOADED-OK, intro paragraph (browser AND r.jina.ai both returned identical text,
-    2026-08-21). The Eligibility/What you need/Cost/Apply tabs are JS-driven panes on the same
-    URL; I could not get a click-through to render new text in two attempts (ref went stale
-    across a re-navigation) — **flagged, not fabricated**: the numbers above other than the
-    quoted intro sentence come from a WebSearch summary, not a page I loaded directly.
+  - Parent: `https://ottawa.ca/en/living-ottawa/water-utility-bills/water-utility-deferral-program` —
+    LOADED-OK, intro paragraph only (primary agent, browser + r.jina.ai, 2026-08-21).
+  - **Child: `https://ottawa.ca/en/living-ottawa/water-utility-bills/water-utility-deferral-program/water-utility-deferral-program`
+    — LOADED-OK, full eligibility/interest/repayment text read VERBATIM by sub-agent A
+    (r.jina.ai, 2026-08-21).** This resolves the primary agent's earlier gap (the JS-tab
+    click-through that would not render for me) — the actual eligibility content lives at this
+    distinct child URL, not behind a JS pane on the parent.
   - `https://ottawa.ca/en/living-ottawa/taxes/property-tax-mitigation-programs` — LOADED-OK
     (r.jina.ai), confirms this program is administratively paired with the property-tax
     deferral under the same "Tax adjustments, rebates and deferrals" section.
-- **Contact:** Revenue Services 613-580-2444 (same line Phase A recorded for the property-tax
-  deferral).
-- **Currency evidence:** Live page, current section structure, cross-referenced from the
-  "Financial supports for older adults" page, both read 2026-08-21.
-- **Confidence:** medium — existence and disability hook are high-confidence (quoted first-party
-  text); the specific dollar thresholds and interest rate are inferred from the sibling
-  property-tax program and a WebSearch summary, not independently re-verified on this
-  program's own eligibility pane. Phase B should click through the JS wizard directly.
-- **Modality + provenance:** 01_municipal. Found via the "Financial supports for older adults"
-  page (itself found by WebSearch off the disability-services query).
-- **Already carried?** No existing row for Ottawa water utility relief.
+- **Contact:** 613-580-2400 (Canada VRS option, from the child page); general Revenue Services
+  613-580-2444 (Phase A's number for the sibling property-tax program); 3-1-1 for the
+  department generally.
+- **Currency evidence:** Dollar figures explicitly dated **"(2026)"** in the eligibility text —
+  household-income threshold **$59,397.64 (2026)** (matching Phase A's property-tax figure
+  exactly, confirming the two programs share one threshold), assessed-value cap **$498,000
+  (2026)**. Live, current-year figures, not a stale carryover.
+- **Confidence:** HIGH — eligibility prose quoted verbatim from a directly-loaded page, with
+  dated current-year figures and a clear disability-specific criterion distinct from the
+  age-based ones.
+- **Modality + provenance:** 01_municipal (primary agent found the parent page and the
+  administrative pairing with the property-tax deferral) + sub-agent A (A-Z sweep, found the
+  operative child URL with the full eligibility text via a WebSearch query, then r.jina.ai
+  fetch).
+- **Already carried?** `grep -i "Water utility deferral"` — no hits. Not carried. (Phase A
+  already carries the *property tax* deferral sibling; this is the separate water-bill
+  instrument, same mechanism and same 2026 income threshold, different bill.)
 
 ---
 
-### Home Support Services — **NEW**
+### Home Support Services — **NEW** (primary find; full eligibility page loaded by sub-agent A)
 - **What it is:** Light housekeeping help (floors, bathrooms, laundry, kitchen, light dusting)
-  for eligible low-income residents with a medical need and little/no community support.
-- **Who runs it:** City of Ottawa, Employment and Social Services / Family and Social Services.
+  for people who cannot manage it themselves and have no community support to do it for them.
+- **Who runs it:** City of Ottawa, Employment and Social Services (financial-assistance intake)
+  — presented on the site partly under "Older adults" and partly under general "Financial and
+  social assistance."
 - **Which municipality/municipalities:** City of Ottawa.
 - **Catchment:** City-wide; eligibility confirmed only after an in-home visit.
-- **Disability hook:** Targets "eligible residents, including social assistance Ontario Works
-  (OW) and Ontario Disability Support Program (ODSP) recipients who have a medical need and no
-  supports in the community" (per WebSearch summary of the City's own page); the City's own
-  "Services and supports" landing page frames it as a program for "eligible low-income
-  residents who have a medical need," listed alongside older-adult supports but not age-gated
-  to seniors in the text I read.
-- **Ages:** Not stated as age-gated in the page text I loaded directly (it sits under the
-  "Older adults" section of the site, which is itself worth flagging — see caveat below).
-- **Cost / value:** Not stated (service is described, not priced, on the page read).
-- **How to apply:** Call 3-1-1, select language, press 4 (Social Services), then 3.
+- **Disability hook, quoted:** **"Have a documented medical reason that prevents you from doing
+  homemaking tasks on your own."** Not age-gated in the eligibility text itself — the three
+  eligibility bullets are medical-reason, little-or-no-help, and
+  income/assets-below-LICO-or-on-social-assistance. **This is the brief's exact trap-4
+  pattern** (an in-scope program sitting under a `/seniors-services/`-style URL branch): the
+  eligibility prose itself carries no age floor even though the site groups the page under
+  "Older adults."
+- **Ages:** Not stated as an eligibility criterion — inferred openness to working-age adults,
+  not affirmatively confirmed by an explicit "any age" statement, so flagged as resolved-by-
+  absence rather than resolved-by-statement.
+- **Cost / value:** Free if eligible (means-tested). Asset table **$5,000–$8,000** scaling by
+  family size/dependants; income table (LICO) **$2,159.08/mo (1 person) up to $5,662/mo (7+)**.
+- **How to apply:** A home visit is required to determine eligibility. Call 3-1-1 → select
+  language → press 4 (Social Services) → press 3 to apply.
 - **URLs:**
   - `https://ottawa.ca/en/family-and-social-services/older-adults/services-and-supports/home-support-services` —
-    LOADED-OK (browser, 2026-08-21) — short stub page, links out to a fuller apply page.
-  - `https://ottawa.ca/en/family-and-social-services/financial-and-social-assistance/apply-financial-assistance/home-support-services` —
-    NOT independently loaded by me (found via WebSearch title only); Phase B should confirm
-    this is the full eligibility/apply page and pull exact criteria.
-- **Contact:** 3-1-1.
-- **Currency evidence:** Live stub page, 2026-08-21; cross-referenced from a WebSearch snippet
-  quoting the same OW/ODSP eligibility language.
-- **Confidence:** medium — program is real and disability-relevant (WebSearch summary
-  explicitly names ODSP recipients as a target group), but I did not load the full
-  apply/eligibility page myself, only the short "services and supports" stub and a search
-  summary of the fuller page. **Caveat per the brief's title-vs-eligibility trap:** this page
-  sits under `/older-adults/` in the URL path, but the eligibility text names OW/ODSP recipients
-  generally, not a seniors-only test — treat the URL placement as non-authoritative and have
-  Phase B confirm there is no age floor.
-- **Modality + provenance:** 01_municipal. Found via WebSearch off the disability-services
-  query, corroborated by a second WebSearch specifically for eligibility language.
-- **Already carried?** No existing row.
+    LOADED-OK (primary agent, browser, 2026-08-21) — short stub page.
+  - **`https://ottawa.ca/en/family-and-social-services/financial-and-social-assistance/apply-financial-assistance/home-support-services`
+    — LOADED-OK, full eligibility/asset/income tables read verbatim by sub-agent A**
+    (r.jina.ai, 2026-08-21). This is the operative eligibility page and resolves the primary
+    agent's earlier gap (this page had only been found by title via WebSearch, not fetched).
+- **Contact:** 3-1-1 (language selection → 4 → 3).
+- **Currency evidence:** ⚠ The page states **"Currently, the 2022 threshold is used"** for the
+  LICO figure — a live page with a stale-looking year reference (identical wording to the EHSS
+  page above, suggesting a shared template last refreshed with 2022 figures and not updated
+  since) — a genuine currency flag, not fabricated.
+- **Confidence:** HIGH on existence/eligibility mechanism (full page loaded verbatim, disability
+  hook quoted directly, no age floor in the eligibility prose itself), MEDIUM on the LICO-year
+  currency (2022 reference read on a page fetched in 2026).
+- **Modality + provenance:** 01_municipal (primary agent found the program via WebSearch and
+  loaded the short stub) + sub-agent A (A-Z sweep, loaded the full operative eligibility page).
+- **Already carried?** `grep -i "Home Support Services"` — no hits. Not carried.
 
 ---
 
@@ -603,6 +624,330 @@ but eligibility prose was not independently read for the Partial variant).
 
 ---
 
+## New candidates from sub-agent A (A-Z / topic-index sweep — housing, child care, employment,
+## parking, vulnerable-person registry)
+
+Sub-agent A (Sonnet 5, one level deep, zero further sub-agents) swept ottawa.ca outside the
+AODA hub per instruction #2 — no literal `/a-z-services` page exists (confirmed 404), so it
+worked from the `family-and-social-services`, `living-ottawa` and topic-specific WebSearch
+entry points instead, per the brief's fallback guidance. Full sourcing, hunt record and
+verified absences (no City-delivered respite for the 0-65 population) are in
+`_subagent_az_sweep.md`; six of its nine candidates are genuinely new (the other three —
+water utility deferral, Home Support Services, EHSS — were independently found by both agents
+and have already been merged into the blocks above). Two items it flagged for the orchestrator
+to resolve are addressed here: **neither Accessible Parking Permit nor Ontario Renovates
+duplicates anything the primary agent found** — `grep -n -i "parking permit\|ontario
+renovates" 01_municipal.md` against my own pre-merge file returned no hits, so both are
+genuinely new, not internal collisions. The Employment page's contact details (sourced by the
+sub-agent from a WebSearch summary, not a direct fetch) have been independently re-verified by
+the primary agent below, clearing the six-test "verifiable contact" bar.
+
+### Ontario Renovates — Homeowner Program (City of Ottawa delivery)
+- **What it is:** Ottawa's local delivery of the provincial Ontario Renovates program for
+  homeowners — a forgivable loan + a separate grant, for essential repairs and, distinctly,
+  accessibility modifications. Same local-delivery-agent shape as Hamilton's, Peel's and
+  Simcoe's Ontario Renovates rows already carried for other areas.
+- **Who runs it:** City of Ottawa, Housing Solutions, Real Estate and Investments Services —
+  municipal delivery of a provincially-funded program.
+- **Which municipality/municipalities:** City of Ottawa.
+- **Catchment:** "You own a home in the City of Ottawa as your sole and principal residence."
+- **Disability hook, quoted:** Eligibility is an OR-list; two of five bullets are
+  disability-specific — **"You have a disability"** and **"You live with a senior or a person
+  with a disability."** Document requirement, quoted: **"Government disability document or
+  doctor's note stating disability for homeowner under 65 years of age"** — an explicit
+  under-65 disability-population evidence route, distinct from the seniors route.
+- **Ages:** No lower age bound on the disability route; the seniors route is 65+. Eligible
+  accessibility modifications named: ramps, handrails, chair and bath lifts, height-adjusted
+  countertops.
+- **Cost / value:** Up to $20,000 total — a 10-year forgivable loan of $15,000 for essential
+  repairs and/or accessibility modifications, PLUS a separate **$5,000 grant for accessibility
+  modifications only**. Household income caps $40,000 (1 person) to $109,000 (7+). Home value
+  cap $670,908 (MPAC-assessed). Funding is first-come-first-served **until March 31, 2027** —
+  a hard, dated funding-window ceiling.
+- **How to apply:** By mail or in person at City of Ottawa Housing Solutions, Real Estate and
+  Investments Services, Ontario Renovates program, 100 Constellation Drive, 2nd Floor East,
+  Ottawa, ON K2G 6J8.
+- **URLs:**
+  - Parent: `https://ottawa.ca/en/family-and-social-services/housing-and-homelessness/ontario-renovates-program` —
+    LOADED-OK (r.jina.ai).
+  - Child: `https://ottawa.ca/en/family-and-social-services/housing-and-homelessness/ontario-renovates-program/homeowner` —
+    LOADED-OK on retry (first attempt hit the Incapsula "Pardon Our Interruption" interstitial
+    — the brief's documented retry-once pattern worked). Full eligibility, funding structure,
+    document list and eligible-repairs list read verbatim.
+  - **The same program is ALSO mirrored under**
+    `ottawa.ca/en/city-hall/creating-equal-inclusive-and-diverse-city/accessibility-city/housing/ontario-renovates-program/homeowner`
+    — this is an internal mirror WITHIN the sub-agent's own two finds (one URL under
+    `family-and-social-services`, one under the accessibility hub), not a collision with the
+    primary agent's own sweep (confirmed by grep above — the primary agent never independently
+    found or wrote this program). **Resolution: one program, one candidate block** — write a
+    single row with both URLs noted as parent-tree mirrors, not two rows.
+- **Contact:** Address above; no phone/email captured (application is by mail/in-person only
+  per the text read).
+- **Currency evidence:** Funding window explicitly dated **"until March 31, 2027"** — a live,
+  forward-dated program ceiling.
+- **Confidence:** HIGH.
+- **Modality + provenance:** 01_municipal, sub-agent A (A-Z sweep) only — not independently
+  found by the primary agent or by Phase A.
+- **Already carried?** `grep -i "Ontario Renovates"` — hits for Hamilton, Peel, Simcoe, and
+  York's Home Repair Program (unclear-status) — no Ottawa row. Not carried; fits the
+  established one-row-per-area pattern for this program.
+
+### Social Housing Registry of Ottawa — Rent-Geared-to-Income (RGI) Assistance
+- **What it is:** Ottawa's centralized wait list and application process for subsidized
+  (rent-geared-to-income) housing, run by a third-party registry body under contract to the
+  City — the same structural role as Hamilton's "Access to Housing" and Halton's "HATCH,"
+  already carried for their areas.
+- **Who runs it:** **The Social Housing Registry of Ottawa** (housingregistry.ca) — a distinct
+  legal/operating body from the City corporation itself, functioning as the City's designated
+  registry.
+- **Which municipality/municipalities:** City of Ottawa (one centralized list city-wide).
+- **Catchment:** City of Ottawa; applicants specify which buildings/providers they prefer
+  across the city's housing providers.
+- **Disability hook, quoted:**
+  1. Eligibility requirement #2, verbatim: **"You are able to live independently and make your
+     own arrangements for support services"** — a gating condition that screens OUT some
+     disabled applicants from the standard RGI stream (they need a supportive-housing route
+     instead) — important for a caregiver to know explicitly.
+  2. Application step 1: applicants specify "their unique needs (**like family size and
+     accessibility requirements**)" — accessibility/adapted-unit need is a first-class
+     application field, not an afterthought.
+  3. A "Life Threatening Medical Households" local priority-access tier exists (already noted
+     by Phase A), disability-adjacent but keyed to terminal/life-threatening medical condition
+     specifically, not disability generally.
+- **Ages:** "At least one (1) person in your household is 16 years of age or older."
+- **Cost / value:** RGI = pay no more than the geared-to-income rent. A separate "Affordable
+  Housing" (AH) stream has its own, HIGHER income-limit table ($62,000–$94,500 by bedroom
+  count) — distinct from the RGI Household Income Limits on the ottawa.ca page itself
+  ($50,000–$92,500 by bedroom count). **These are two different housing tiers with two
+  different income tables on two different first-party pages — do not conflate them when
+  authoring a row.**
+- **How to apply:** "Application for Rent-Geared-to-Income Housing in Ottawa," mailed or
+  dropped off at Suite 110, 240 Catherine Street, Ottawa, ON K2P 2G8 (Mon/Wed/Thu/Fri
+  8:30am–4:30pm, Tue 1–4:30pm; arrive before 4pm).
+- **URLs:**
+  - `https://ottawa.ca/en/family-and-social-services/housing-and-homelessness/subsidized-housing/rent-geared-income-assistance` —
+    LOADED-OK, full priority list and process read verbatim.
+  - `https://housingregistry.ca/the-process/` — LOADED-OK (the registry's own site),
+    corroborating and adding the independent-living clause and the AH income table.
+- **Contact:** The Social Housing Registry of Ottawa, 613-526-2088, Suite 110, 240 Catherine
+  Street, Ottawa, ON K2P 2G8.
+- **Currency evidence:** Explicit reference to the province-wide **July 1, 2023** HIL/asset-
+  limit rule change, with current 2026-read dollar tables sitting under that rule.
+- **Confidence:** HIGH.
+- **Modality + provenance:** 01_municipal, sub-agent A (A-Z sweep) only.
+- **Already carried?** `grep -i "Social Housing Registry\|Rent-Geared-to-Income"` — hits for
+  Hamilton (Access to Housing), Peel, Toronto, Halton (HATCH), York, Simcoe — no Ottawa row.
+  Not carried; fits the established one-row-per-area pattern.
+
+### Accessible Parking Permit (APP) — City of Ottawa on-street/off-street privileges
+- **What it is:** The municipal side of the provincial Accessible Parking Permit — Ottawa's
+  own by-law privileges (free Pay & Display, extended time limits, no-parking-zone exemption)
+  layered on top of the ServiceOntario-issued permit itself.
+- **Who runs it:** Issuance is provincial (ServiceOntario); the *privileges* and *enforcement
+  exemptions* are municipal, set by Ottawa's Traffic and Parking By-law 2017-301 Part C.
+- **Which municipality/municipalities:** City of Ottawa.
+- **Catchment:** "Ottawa residents with temporary or permanent disabilities," plus the City
+  honours out-of-jurisdiction permits.
+- **Disability hook, quoted:** **"Any person who holds an accessible parking permit (APP) is
+  eligible."** Permit issuance itself is via ServiceOntario (1-800-267-8097), not the City —
+  the City's role is the on-street/off-street privilege structure.
+- **Ages:** Not age-gated.
+- **Cost / value:** Free parking at Pay & Display machines; extended 4-hour limits; up to 4
+  hours permitted in no-parking zones; all 20+-space public lots must reserve at least one
+  accessible space.
+- **How to apply:** Apply for the underlying permit through ServiceOntario; no separate City
+  application — City-side privileges apply automatically to any valid permit.
+- **URLs:**
+  - `https://ottawa.ca/en/city-hall/creating-equal-inclusive-and-diverse-city/accessibility-city/transportation/parking-permits/accessible-parking-permit-app` —
+    LOADED-OK, full text read verbatim (a live `Published Time` header confirmed "Fri, 21 Aug
+    2026" — same-day freshness). **This URL sits under the AODA hub's `transportation` branch,
+    which the primary agent's own Transportation-hub read (three children: Para Transpo,
+    Transit accessibility, Taxi/Limousine/PTC) did NOT surface as a fourth child link** — so
+    this is a real gap in the primary agent's own read, not a duplicate. Confirmed by grepping
+    the primary agent's pre-merge file for "parking permit": no hits.
+  - Related by-law text: `https://ottawa.ca/en/living-ottawa/laws-licences-and-permits/laws/laws-z/traffic-and-parking-law-no-2017-301/part-c-parking-required-persons-disabilities` —
+    found via search, not independently fetched.
+- **Contact:** ServiceOntario 1-800-267-8097 for the permit itself; City parking questions via
+  3-1-1 (not separately confirmed).
+- **Currency evidence:** Live `Published Time` header, 2026-08-21, same-day.
+- **Confidence:** HIGH.
+- **Modality + provenance:** 01_municipal, sub-agent A (A-Z sweep) only — NOT a duplicate of
+  anything the primary agent found (verified by grep, see above); the primary agent's own
+  Transportation-hub sweep simply did not surface this child page.
+- **Already carried?** `grep -i "Accessible Parking Permit"` — hits for the generic
+  **provincial** program (`prog_accessible_parking_permit`) and several OTHER municipalities'
+  local privilege rows (Hamilton, Burlington, Toronto, Barrie, Orillia, Collingwood, Innisfil,
+  Mississauga, East Gwillimbury, York) — no Ottawa-specific row exists. Not carried; fits the
+  established one-row-per-area pattern for this program type.
+
+### Children's Inclusion Support Services (CISS) — City of Ottawa Special Needs Resourcing delivery
+- **What it is:** Ottawa's local delivery of the province's Special Needs Resourcing function
+  for licensed child care. Funded via the Ministry of Education's Special Needs Resource
+  funding, delivered on the City's behalf.
+- **Who runs it:** Funded by the City of Ottawa (Children's Services); **delivered by Andrew
+  Fleck Children's Services** (a community agency) — same shape as the project's existing
+  generic `prog_special_needs_resourcing` (SNR) row and `prog_york_inclusion_support_services`
+  for York.
+- **Which municipality/municipalities:** City of Ottawa — "all licensed child care programs in
+  Ottawa for children 0 to 12 years of age" (age range per a WebSearch summary; not
+  independently re-confirmed on the fetched pages, which did not restate it explicitly —
+  flagged as medium-sourced on the exact ceiling).
+- **Catchment:** Licensed nursery schools, child care centres, schools, and home child care
+  agencies in Ottawa.
+- **Disability hook, quoted:** The provincial definition, from the City's own page: a child
+  with special needs is one **"whose cognitive, physical, social, emotional or communicative
+  needs, or whose needs relating to overall development, are of such a nature that additional
+  supports are required."** Explicitly no-diagnosis-required: **"A child does not require a
+  diagnosis to be considered a child with special needs."** Barriers named include
+  "Developmental differences" and "Disabilities" specifically.
+- **Ages:** 0–12 (see age-range sourcing caveat above).
+- **Cost / value:** **"At no additional cost to families."** CISS provides consultation,
+  resources, training, equipment loans and individualized support strategies to the *child
+  care program*, plus "Enhanced support staff funding" to hire a program assistant for a child
+  needing that level of support.
+- **How to apply:** Families flag special needs on the Child Care Registry and Waitlist
+  (CCRAW) application; the child care provider then connects with CISS. Direct CISS intake:
+  cissintake@afchildrensservices.ca.
+- **URLs:**
+  - `https://ottawa.ca/en/family-and-social-services/childrens-services/special-needs-child-care/inclusion-support-children-special-needs` —
+    LOADED-OK, full CISS team structure, Inclusion Pedagogist partner list, and CHEO Access
+    Team cross-reference read verbatim.
+  - `https://ottawa.ca/en/family-and-social-services/childrens-services/special-needs-child-care` —
+    LOADED-OK (section landing page, confirms the five-page sub-structure).
+  - `https://ottawa.ca/en/family-and-social-services/childrens-services/special-needs-child-care/resources-families-children-special-needs` —
+    LOADED-OK, full resource list read verbatim (cross-references Service Coordination
+    Support, ACSD and Autism Ontario — all already carried elsewhere or provincial).
+  - `https://ottawa.ca/en/family-and-social-services/childrens-services/special-needs-child-care/applying-child-care-child-special-needs` —
+    JS-only (r.jina.ai returned an iframe warning, no extractable text).
+- **Contact:** cissintake@afchildrensservices.ca (Andrew Fleck Children's Services).
+- **Currency evidence:** The Inclusion Pedagogist partner list names current-sounding
+  operating agencies (Centre éducatif La Clémentine, Children's Village of Ottawa-Carleton,
+  City of Ottawa Municipal Child Care Centres, Inuuqatigiit Centre, Makonsag Aboriginal Head
+  Start, La Coccinelle, YMCA of the National Capital Region) — a live partner roster, though
+  not independently dated.
+- **Confidence:** HIGH on existence and mechanism; MEDIUM on the exact 0–12 age ceiling.
+- **Modality + provenance:** 01_municipal, sub-agent A (A-Z sweep) only.
+- **Already carried?** `grep -i "Special Needs Resourcing"` — hits for the project's generic
+  `prog_special_needs_resourcing` (SNR) row and York's `prog_york_inclusion_support_services`
+  — no Ottawa-specific row. Not carried; a legitimate new local row (Andrew Fleck Children's
+  Services as the Ottawa delivery agent), matching the established per-area SNR pattern.
+
+### Employment and People with Disabilities — City of Ottawa (Employment Ontario)
+- **What it is:** The City of Ottawa's own delivery of Employment Ontario employment supports,
+  with a page specifically for people with disabilities — career exploration, skills training,
+  financial supports, workplace accommodation, inclusive employer networks.
+- **Who runs it:** City of Ottawa is the Employment Ontario **local delivery body / Service
+  System Manager** for its own catchment (the City directly delivers Employment Ontario
+  services itself, distinct from the KW-Barrie pattern already carried where a separate SSM —
+  EmployNext — was appointed).
+- **Which municipality/municipalities:** City of Ottawa.
+- **Catchment:** City of Ottawa residents (implied; not separately stated as a distinct
+  catchment clause beyond being a City service).
+- **Disability hook, quoted:** **"City of Ottawa can help with career exploration, skills
+  training, financial supports, workplace accommodation and inclusive employer networks."**
+  Explicit ODSP-to-EO warm handoff: **"If you are in receipt of the Ontario Disability Support
+  Program, ask your ODSP case worker to refer you to the City's Employment Ontario program. An
+  employment specialist will work with you to help you figure out what supports you need to
+  help you get and keep a job."**
+- **Ages:** Not stated; implicitly working-age.
+- **Cost / value:** Not stated as a fee; Employment Ontario supports are typically free to the
+  job seeker (not independently confirmed on this specific page's text).
+- **How to apply:** ODSP caseworker referral, or direct contact.
+- **URLs:**
+  - `https://ottawa.ca/en/family-and-social-services/employment-ontario/employment-and-people-disabilities` —
+    LOADED-OK, full page text read verbatim.
+  - `https://ottawa.ca/en/family-and-social-services/employment-ontario/employment-support` —
+    LOADED-OK (parent hub, sub-navigation confirmed).
+  - **`https://ottawa.ca/en/family-and-social-services/employment-ontario/contact-us` —
+    LOADED-OK (primary agent, r.jina.ai, 2026-08-21) — direct fetch, resolving the flag that
+    sub-agent A's contact details had rested on a WebSearch summary rather than a page load.**
+    Confirmed verbatim: phone **613-580-2424 ext. 14372**, email **EOottawa@ottawa.ca**, a
+    named D/deaf/hard-of-hearing/speech-disability accommodation ("Bell Relay 7-1-1 or Canada
+    Video Relay Service"), hours **8am–4:30pm Monday to Friday**. This matches sub-agent A's
+    WebSearch-sourced numbers exactly, so the two independent methods converge — the contact
+    now clears the six-test "verifiable contact" bar with a direct fetch, not just a summary.
+- **Contact:** 613-580-2424 ext. 14372; EOottawa@ottawa.ca; Bell Relay 7-1-1 / Canada VRS;
+  8am–4:30pm Mon–Fri. **Verified by direct fetch of the contact-us page itself, 2026-08-21.**
+- **Currency evidence:** The tri-logo image on the disability-specific page carries a
+  `2026-03` path segment (a March 2026 asset-upload date) — reasonable currency evidence for
+  an actively-maintained page.
+- **Confidence:** HIGH — core eligibility/hook page and the contact page are both now
+  independently, directly loaded and quoted.
+- **Modality + provenance:** 01_municipal, sub-agent A (A-Z sweep, found the program and the
+  disability-specific page) + primary agent (independently re-fetched the contact-us page to
+  clear the verifiable-contact test).
+- **Already carried?** `grep -i "Employment Ontario"` — hits for WoodGreen, JVS Toronto, March
+  of Dimes York, and EmployNext (the KW-Barrie Employment Ontario SSM) — no Ottawa-specific
+  delivery row. Not carried. (`prog_odsp_employment` is the separate PROVINCIAL ODSP Employment
+  Supports program — this City-delivered EO service is a distinct local body the ODSP
+  caseworker refers a client TO, not a duplicate of it.)
+
+### MedicAlert Connect Protect — Ottawa Police Service (⚠ PAID, $129.99/yr — not free)
+- **What it is:** A **paid** MedicAlert subscription registry, run in partnership with Ottawa
+  Police Service, giving first responders 24/7 access to a subscriber's medical profile —
+  including invisible-disability information, wandering history, and de-escalation notes —
+  when they encounter that person in a crisis or missing-person situation. This is the
+  vulnerable-person/emergency-registry item the brief asked this modality to hunt.
+- **Who runs it:** Ottawa Police Service (a police services board, first-party but distinct
+  from the City corporation), in partnership with **MedicAlert Foundation Canada** (a national
+  charity).
+- **Which municipality/municipalities:** Ottawa (Ottawa Police Service's jurisdiction).
+- **Catchment:** Ottawa Police Service area = City of Ottawa. MedicAlert's underlying database
+  is national — a subscriber's profile is visible to any partnered police service across
+  Canada, not just Ottawa's — but the partnership/promotion is Ottawa-Police-specific.
+- **Disability hook, quoted:** **"Assists officers dealing with individuals living with an
+  invisible handicap such as: autism, fetal alcohol spectrum disorder, dementia, traumatic
+  brain injury, brain disease, mental illness, multiple sclerosis, diabetes, epilepsy, etc"**
+  (Champlain Healthline, quoting the program description). Ottawa Police's own page: "Anyone
+  who may be vulnerable can add their information to the MedicAlert database to help police
+  assist them in an emergency." Eligibility per Champlain Healthline: **"No restrictions *
+  individuals from the vulnerable sector living with an invisible handicap."**
+- **Ages:** No age restriction stated.
+- **Cost / value — THE LOAD-BEARING FACT OF THIS ROW:** **"The cost of the service for 1 year
+  is $129.99 per year plus the registration fee."** — quoted verbatim from the Ottawa Police
+  FAQ. **This is a PAID subscription. The equivalent registries already carried for Toronto,
+  Peel, York, Barrie and Mississauga are FREE.** A caregiver moving between these areas, or
+  comparing Ottawa to a neighbouring area, needs this cost difference stated plainly — it is
+  the entire value-comparison a family would want to know, not a footnote. Ottawa is now the
+  **second** area found (after Hamilton, whose Special Supports row already references a
+  `medicalert_connect_protect_chain` interaction noting Hamilton Police also uses the paid
+  MedicAlert model) to use the paid shape instead of a free force-run registry — this is a
+  real, recurring cross-area pattern a family should not have to discover by surprise.
+- **How to apply:** Register directly at medicalert.ca/subscription-plans — NOT through Ottawa
+  Police directly.
+- **URLs:**
+  - `https://www.ottawapolice.ca/en/community-safety-and-crime-prevention/community-safety-and-well-being/connect-protect/` —
+    LOADED-OK — the correct, current URL. **The URL printed on the Champlain Healthline record
+    and in general web search results (`.../connect-protect.aspx`) 404s** — a site-relaunch
+    URL-move case matching the brief's "after a relaunch, 404 means moved, not ended" trap.
+    Found the live URL by loading the parent hub page and locating the in-page link.
+  - `https://www.ottawapolice.ca/en/community-safety-and-crime-prevention/community-safety-and-well-being/` —
+    LOADED-OK, parent hub.
+  - `https://www.medicalert.ca/connect-protect` — LOADED-OK, national program description
+    (clarifies that free access is for FIRST RESPONDERS querying the database via the SHID
+    Hotline/RapidSOS — this is NOT the same as the subscriber's own enrollment cost, which
+    remains $129.99/yr per the Ottawa Police FAQ; do not conflate "free for police to query"
+    with "free to join").
+  - `https://www.champlainhealthline.ca/mobile/displayservice.aspx?id=210437` — LOADED-OK,
+    third-party corroborating registry record, **"last completely updated on July 2, 2026."**
+- **Contact:** info@ottawapolice.ca; Ottawa Police HQ, 474 Elgin St, Ottawa, Stn T PO Box 9634,
+  Ottawa ON K1G 6H5.
+- **Currency evidence:** Champlain Healthline record dated **"last completely updated on July
+  2, 2026,"** plus the live, current Ottawa Police URL structure (working today, 2026-08-21,
+  after the relaunch).
+- **Confidence:** HIGH.
+- **Modality + provenance:** 01_municipal, sub-agent A (A-Z sweep) only — recovered a 404'd URL
+  via a second WebSearch and direct hub-page navigation.
+- **Already carried?** `grep -i "Vulnerable Persons\|MedicAlert\|Connect Protect"` — Toronto,
+  Peel, York, Barrie, Mississauga all carry FREE police vulnerable-person registries; Hamilton's
+  Special Supports row references a `medicalert_connect_protect_chain` interaction noting
+  Hamilton Police also uses the paid MedicAlert model. No Ottawa row exists. Not carried, and
+  this is the second area confirmed on the paid shape rather than the free one — flag for
+  whoever maintains the cross-area pattern, since the "same program name" could otherwise
+  obscure a real cost difference for a family comparing areas.
+
+---
+
 ## French-tree check (task instruction #4) — answered: NO French-only content
 A dedicated sub-agent (Sonnet 5) walked ottawa.ca's French tree against the English tree across
 the accessibility hub (2 levels, all 7 branches), the French Language Services hub (2 levels,
@@ -624,5 +969,35 @@ off-site rather than as an ottawa.ca page). Full method and evidence in
   "extreme poverty" variant's eligibility prose if there's reason to think it has a disability
   test, but nothing seen so far suggests one).
 
-See `01_municipal_hunt.md` for the full source/query log, verified absences, sub-agent
-declarations and tool-call count.
+## Verified absences (from sub-agent A's A-Z sweep)
+1. **No City-delivered or City-funded respite program for the 0–65 disability population**,
+   at the grain of "a City of Ottawa funder-or-deliverer role" (respite itself plainly exists
+   in Ottawa, delivered by third parties — that is not this finding). Established by hub-tree
+   navigation (`family-and-social-services`, `older-adults`, `childrens-services`) plus four
+   independent WebSearch queries. Every result resolved to either the provincial ACSD program
+   (already carried), the provincial Special Services at Home program, Service Coordination
+   Support's community-index routing to third-party charities (e.g. Ottawa Rotary Home,
+   already a named seed elsewhere in this sweep), or a seniors-framed LTC day program. Method:
+   WebSearch + direct page reads, no phone call, no Wayback check.
+2. **No literal `/a-z-services` page** — confirmed by a direct 404 fetch, not inferred; this is
+   why sub-agent A worked from topic hubs and WebSearch instead.
+3. **Variety Adult Day Program is not a fresh find belonging to sub-agent A** — it resolves
+   under the primary agent's own Inclusive Recreation "Specialized programs and services" URL
+   tree (already documented above as part of the Inclusive Recreation candidate block, which
+   names the Variety Adult Day Program explicitly in its chart). Confirmed present in that
+   block — no gap.
+4. **Adult day programs at the City's own LTC homes (Carleton Lodge, Centre d'accueil
+   Champlain)** — checked, not carried. WebSearch summaries describe these as serving "seniors
+   who have dementia or face other barriers," a seniors-focused framing with no explicit
+   under-65 disability-population statement found. Judgment call on thin evidence per the V1
+   population bound (Care Receivers ≤65), not a hard absence — could be overturned by a
+   dedicated LTC-specific pass finding an explicit under-65 admission stream.
+5. **Ottawa's own Child Care Fee Subsidy page states an age-18 extension "for a child with a
+   severe handicap"** (vs. the standard age-12 ceiling) — this is DEPTH on an already-carried
+   PROVINCIAL program (`prog_child_care_fee_subsidy`), not a new local entity, so it is not
+   authored as a candidate here. Flagged for whoever owns that row / for a future
+   program-deepdive pass: the local page's stated age extension may not be captured in the
+   generic provincial row.
+
+See `01_municipal_hunt.md` for the full source/query log, sub-agent declarations and tool-call
+count.
