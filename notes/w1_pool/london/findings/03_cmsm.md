@@ -259,8 +259,47 @@ This is the brief's "read the policy, not the service page" lesson firing exactl
 - **⚠ But the waitlist and the SUBSIDY are different queues with different owners.** One list;
   two subsidy administrators (§3.1). A family can be on the shared list and be applying for money
   to the wrong body.
-- **Confidence:** HIGH on the shared registry; MEDIUM on the alias claim (two sources, both
-  describing the same host).
+- **⚠ THE SHARED SYSTEM ITSELF RENDERS THE TWO-BODY ANSWER — third independent corroboration,
+  and the strongest place it could come from, because this is the one surface both bodies
+  co-own.** OneHSN's "Helping Pay for Child Care" page, verbatim:
+  > *"**The City of London and the County of Middlesex** Child Care Fee Subsidy **programs** help
+  > families pay for licensed child care so they can go to work or school."*
+  followed by **two separate links, one per body** — *"City of London Fee Subsidy"* → london.ca,
+  *"Middlesex County Fee Subsidy"* → middlesex.ca. **Plural "programs", two doors, one list.**
+- **⚠ A HARD SEQUENCING RULE nobody publishes on either service page.** The system's own modal:
+  > *"**You must apply for child care prior to completing your child care subsidy application.**
+  > To Continue, click Apply to Programs below or Cancel to return to the Home screen."*
+  **A family that goes to the City or the County first, asking for subsidy, is in the wrong order**
+  — they must be on the waitlist first. Combined with §3.1's rule that *"Your waitlist date is the
+  date all required documents are received"*, the order genuinely costs time.
+- **Service-manager contact block, as the shared system publishes it:**
+  *"City of London & County of Middlesex Child Care · Suite 248 - 355 Wellington St, London, N6A
+  3N7 · Contact Name: **Manager of Client Services** · Number: **519-661-4834** · Fax: **(519)
+  661-5821** · Hours: **Mon to Fri 8:30 to 4:30, 3rd and 4th Tuesday 8:30 to 6:00** ·
+  childcare@london.ca"*. ⚠ The **extended Tuesday hours to 6:00 p.m. on the third and fourth
+  Tuesday** are published nowhere else I loaded, and they are exactly what a working caregiver
+  needs.
+- **⚠ THE POSTAL-CODE DISCREPANCY OF §3.1 IS NOW RESOLVED — three sides, and the province is the
+  one that is wrong.** OneHSN's own collection notice reads *"Questions about this collection
+  should be addressed to the **Manager of Children's Services 151 Dundas St., London, ON N6A
+  4L6**"*, while its service-manager block gives *"Suite 248 - 355 Wellington St, London, **N6A
+  3N7**"*. So **N6A 4L6 belongs to 151 Dundas St**, and **N6A 3N7 belongs to 355 Wellington St** —
+  and Ontario's Service System Managers page has **merged them**, printing *"355 Wellington
+  Street, Suite 248… N6A 4L6"*. **Ship 355 Wellington St Suite 248, N6A 3N7. Do not propagate the
+  provincial pairing.**
+- **⚠ A STALE STATUTE CITATION, both sides quoted.** OneHSN's notice of collection cites *"the
+  authority of the Municipal Act, 2001 and the **Day Nurseries Act, R.S.O. 1990**"*. The **Day
+  Nurseries Act was repealed** and replaced by the **Child Care and Early Years Act, 2014** — and
+  the City's own council policy correctly cites *"Section 8 Ontario Regulations 138/15"* under the
+  CCEYA. Low family-facing impact, but it dates the form text.
+- **Currency evidence:** the page footer renders a live server timestamp — *"Timestamp: **8/21/2026
+  6:42:24 PM +00:00**"* — and *"Copyright © **2026** OneHSN"*, *"Version: 3.133.0.4"*.
+- **URLs:** `https://london.onehsn.com/` — **LOADED-OK** 200, `<title>City of London &amp; County
+  of Middlesex | Child Care Waitlist</title>` ·
+  `…/ux_2_0/Content/Page?alias=ServiceManager&categoryAlias=Parent%20Site` — **LOADED-OK** 200 ·
+  `…?alias=FeeSubsidy…` — **LOADED-OK** 200.
+- **Confidence:** **HIGH** on the shared registry, the two-door subsidy split, the sequencing rule
+  and the contact block; MEDIUM on the OneList/OneHSN alias claim (two sources, one host).
 
 ### 3.3 ⚠ SPECIAL NEEDS RESOURCING — **All Kids Belong (AKB), at Merrymount** — the headline find of this silo
 **Neither service manager publishes this on its own site.** `london.ca`'s entire child-care tree
@@ -292,11 +331,13 @@ licensed child care gets nothing from the Service System Manager's own website.*
   community supports and share community information. They deliver training, **facilitate
   transitions**, support **developmental screening**, and support the overall integrated system of
   services."*
-- **Ages:** not stated on Merrymount's own page. Secondary sources give **birth to 12**. **Treat
-  the age range as MEDIUM confidence** until a first-party statement is found.
-- **Cost:** not stated on the AKB page. Provincially, SNR is *"provided at no additional cost to
-  parents."* — **do not ship "free" on that basis alone**; it is a provincial framework statement,
-  not this operator's.
+- **Ages:** ⚠ **STILL NOT SETTLED, and I looked in three places.** Not on Merrymount's own AKB
+  page, not in the familyinfo.ca description, and **not in the 2025–2026 annual report's AKB
+  section** — which does state ages for Merrymount's other programmes (0–5, 0–6, "all ages"),
+  making the omission conspicuous rather than accidental. Secondary sources give **birth to 12**,
+  which is coherent with the fee subsidy's 0–12 and with "before and after-school programs".
+  **MEDIUM. One phone call closes it.**
+- **Cost:** **free to the family — now first-party.** See the annual-report quote below.
 - **How to apply — and this is the good part:** *"A family **or** service provider can make a
   referral to the program by calling All Kids Belong… The Resource Consultant assigned to your
   child's program will discuss your situation with you and explore the support options
@@ -312,11 +353,42 @@ licensed child care gets nothing from the Service System Manager's own website.*
 - **URLs:** `https://www.merrymount.on.ca/all-kids-belong-program` — **LOADED-OK** (200, content
   verified by the presence of the programme prose) · `https://familyinfo.ca/en/88/Child_Care_in_Middlesex_County/`
   — **LOADED-OK** (200) · `https://www.merrymount.on.ca/how-to-access-our-services` — LOADED-OK.
-- **Currency evidence:** the page carries a parent testimonial and a **© 2024 Merrymount** notice;
-  the organisation's charitable registration is live. ⚠ **This is the weakest link in the block** —
-  I have no dated 2025/2026 artifact for AKB specifically. A verifier should get one.
-- **Confidence:** **HIGH** that AKB is the SNR service and that one agency covers both bodies;
-  **MEDIUM** on ages and on 2026 currency.
+- **⚠ CURRENCY AND COST ARE NOW BOTH CLOSED, FIRST-PARTY AND DATED — I went and got the annual
+  report.** `https://www.merrymount.on.ca/s/2025-2026-AnnualReport-4bkm.pdf` (**LOADED-OK**, 200,
+  8,833,275 b, `application/pdf`, 12 pp, extracted with `pypdf`) carries a dedicated **All Kids
+  Belong (AKB)** section. Verbatim:
+  > *"**In 2025, we supported 762 children in London-Middlesex and 190 children in St.
+  > Thomas-Elgin.**"*
+  **That is a dated, quantified, first-party operating statement — the strongest currency evidence
+  available for this programme, and it also settles the catchment as TWO distinct service areas,
+  of which London-Middlesex is ours.**
+- **⚠ COST — first-party, and it settles it.** The annual report, verbatim: the teams *"promote the
+  inclusion of children with special needs in licensed child care centres, licensed home child
+  care, EarlyON Child and Family Centres, before and after-school programs, children's camps, and
+  authorized recreational and skill-building programs—**at no additional cost to parents and
+  guardians**."* **Ship "free to the family" on this sentence, not on the provincial framework
+  statement.** Note the settings list is first-party here and **wider than Merrymount's own web
+  page**, which names only licensed child care and before/after-school.
+- **⚠ AND THERE ARE TWO SERVICE TIERS, NOT ONE — nobody's web page says this.** Annual report,
+  verbatim: *"Our **Resource Consultation** services equip educators with strategies and
+  information to meet the diverse needs of children in their care, while our **Enhancement
+  Facilitators** provide **more intensive support** to programs **in London-Middlesex**."*
+  **So there is an escalation tier above the Resource Consultant, and it is specific to our
+  service area.** A family whose child needs more than consultation should be told to ask for
+  Enhancement Facilitator support by name.
+- Also from the report: AKB runs **educator workshops** community-wide (Just Breathe mindfulness,
+  Universal Design for Learning, Circle of Security – Classroom Educator, self-regulation) and is
+  a named partner in a **Western University** research project, *"All Kids Belong: Co-Creating
+  Inclusive Preschool Practices Through Universal Design for Learning"*.
+- **⚠ The settings list matches the fee subsidy's.** The report's *"authorized recreational and
+  skill-building programs"* is the same phrase as the City's council policy §4.12 (*"licensed
+  child care agencies and accredited recreation programs and camps"*) and its definition clause
+  (*"authorized recreational and skill building programs"*). **So AKB inclusion support reaches
+  the same set of settings the fee subsidy pays for** — the two programmes are designed to sit
+  together, and an answer should pair them.
+- **Confidence:** **HIGH** that AKB is the SNR service, that one agency covers both service-manager
+  surfaces, that it is free to the family, and that it was operating at scale in 2025 (762 children
+  in London-Middlesex). **MEDIUM** on the age range only.
 - **Already carried?** `grep -i 'merrymount\|all kids belong'` on `data/programs.csv` and
   `data/local_resources.csv` → **no hits**. New.
 - **⚠ The measured "one of four rendered, three HTML-only" trap: TESTED AND NOT REPRODUCED HERE.**
