@@ -401,3 +401,29 @@ Recorded with their County-published contacts so the services modality does not 
 - **Ontario Electricity Support Program (OESP)** and **Low-Income Energy Assistance Program (LEAP)** — provincial utility programmes, no disability hook, **routing knowledge**; both already the sort of thing Layer 1 carries provincially.
 - **Canada-Ontario Housing Benefit (COHB)** — routed through the County at **519-930-1012** (the Community Navigator's number).
 - ⚠ **A local contact worth keeping: the County publishes a LOCAL extension for ODSP — (519) 434-7321 x2236.** ODSP is provincially delivered, so a county extension for it is unusual and is the kind of thing a caregiver cannot find on ontario.ca.
+
+---
+
+# WHAT I COULD NOT SETTLE (my three surfaces only)
+
+Stated plainly rather than papered over.
+
+1. **The lower age bound on the Dearness Adult Day Program.** Its eligibility prose names *"physical frailty, disability or chronic illness"* and says "individuals", never "seniors" — but it sits under a `/senior-supports/` path and inside the City's long-term-care home. **Whether it accepts a 45-year-old with an acquired brain injury decides whether it is a 0–65 row or out of scope, and no age is published anywhere on the page.** One phone call to Dearness Home settles it. Same call gets the **fee schedule and current space availability**, neither of which is published either.
+2. **Whether CMS Dental Hygiene Services is in scope at all**, and whether it still attends Strathmere Lodge. It is a private fee-for-service practice, which the brief excludes — but it is published by the County, it answers a gap Strathmere Lodge itself documents, and it names ODSP as a payer. **I have deliberately left the scope call to a verifier.** Its currency evidence is a May-2024 file path and nothing else.
+3. **Whether the City of London runs an emergency home-repair grant** comparable to Hamilton's carried `prog_hamilton_emergency_repair` (up to $5,000, OW/ODSP gate, MPAC ≤ $330,000). Nothing in london.ca's 3,570 URLs matched — **but London's tax-deferral programme is not on london.ca either and demonstrably exists, so I will not call this an absence.**
+4. **Whether Middlesex EarlyON is currently running programmes, and where.** The County page is undated and its only temporal reference is 2016. **The library event calendar and the separate Middlesex EarlyON website would settle it; I swept neither.**
+5. **Whether the CPLTC+ community paramedicine pilot is still operating.** The only evidence is a **September 2024** release describing a pilot, and `mlps.ca` publishes **no service page and no referral route** for community paramedicine at all. **I also could not establish whether the broader CP@LTC stream — the one that serves people at home on the LTC waitlist, and therefore the one that could reach under-65 adults — operates here.** That is the in-scope half and it is unresolved.
+6. **The currency of the London Police ASD Registry.** The page carries **no date at all**. Its coplogic-hosted registration form was not loaded. The programme's terms are well documented; its liveness is inferred from a current sitemap and a current unit phone number, which is **medium evidence, and I have labelled it medium.**
+7. **What the County's Discretionary Benefits actually pay for.** The ODSP route is explicit, but the County publishes **no benefit list** — no dental, vision, prosthetics, diabetic-supply or mobility-device schedule. **A caregiver cannot find out what to ask for without phoning.** This is the single largest content gap on the County's surface.
+8. **INsite's currency.** Five Thursday walk-in clinics across rural Middlesex is potentially one of the most useful facts in this whole area for a family that cannot travel — **but I have it only from a County directory record, and I did not do the own-site leg on Vanier.** Per the brief that makes it strong for existence and catchment and **weak for currency**. It needs `vanier.com` loaded before it ships.
+9. **Whether the City's "Request to Waive or Reduce Facility Rental Fees" policy contains a disability or community-group provision.** The application page has no hook; the governing council policy (`/council-policies/request-waive-or-reduce-facility-rental-fees`) was in the sitemap and **I did not load it.**
+
+# ⚠ ONE PATTERN WORTH CARRYING OUT OF THIS SWEEP
+
+**Every single City of London assistance fund I found is a finite annual allocation that closes when it is exhausted, and each one says so in its own words:**
+- **Play Your Way Fund** — *"first-come, first-served basis until it is exhausted. Once the fund is exhausted, applicants may have to wait until the following budget year."*
+- **Ontario Renovates** — *"processed on a first-come, first-served basis until funds are depleted."*
+- **Water Customer Assistance** — *"if the money from these funds has been used-up at any point in the calendar year, then the program will be suspended until January 1st."*
+- **Child Care Fee Subsidy** — *"If funding is not available, eligible children will be placed on a waitlist,"* and **your waitlist date is the date your last document arrives, not the date you applied.**
+
+**None of these is a guaranteed benefit; all four are allocated ones, and in every case timing changes the outcome.** An answer that describes any of them without the "apply early, it runs out" fact is materially incomplete — and for the child-care subsidy specifically, the document-completeness rule is the actionable detail, because an incomplete upload silently moves you back in the queue.
