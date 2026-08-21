@@ -64,6 +64,16 @@ METHOD and one CORRECTION, not volume.** Details in `14_pass3_named_gaps_hunt.md
 - **How to apply:** *"Call for more information * Appointment is strongly encouraged"*.
 - **URLs:** `https://cneo-nceo.ca/record/68968946/` — **LOADED-OK** (200, 11,890 b).
   `https://aco-cso.ca/` — **LOADED-OK** (200, 80,552 b, real article prose read).
+  `https://aco-cso.ca/support/` — **LOADED-OK** (200, 15,099 b), the own-site leg on the actual
+  service, quoted: *"**Advocacy** — We can provide assistance of an advocate to communicate on your
+  behalf and/or to support you"*; *"**Practical Assistance** — printing / faxing / photocopying ·
+  internet access · telephone access · **bus tickets** (subject to availability)"*;
+  *"**One-to-one Support** … Support staff can provide **referrals to other medical professionals
+  and available social supports** … **Intake assessments** … **Counselling for newly diagnosed
+  individuals**"*; plus monthly **foot care**, Reiki and haircuts in The Living Room, with a named
+  booking contact (**Kirk, 613-238-5014 ext 242**). **This is the operational layer, and it reads
+  as a disability-support agency rather than a health-promotion charity** — which is what moves the
+  in-scope call from "inferred from the condition" toward "stated in the service".
 - **Contact:** **613-238-5014**, toll-free **1-800-461-2182**, fax 613-238-3425;
   19 Main St, Ottawa, ON K1S 1A9; named staff contact **Cory Wong, Manager of Support Services**,
   613-238-5014 ext 227. Languages Arabic, English, French, Mandarin. Accessibility, verbatim:
