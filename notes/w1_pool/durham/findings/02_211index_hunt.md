@@ -343,3 +343,100 @@ result counts:
 | term | supported independent living | 90 | 90 | 89 | 89 | 90 | 90 | 90 | 90 |
 | term | transition to adulthood | 162 | 161 | 161 | 162 | 162 | 161 | 161 | 161 |
 | term | wheelchair | 30 | 31 | 31 | 30 | 30 | 31 | 31 | 30 |
+### What blocked me, and how I got round it
+
+| URL | what happened | resolution |
+|---|---|---|
+| `https://211ontario.ca/search/` and `/results/` | **HTTP 200, 757 bytes, `<title>Verification</title>`**, loading `https://check.search211.ca` — a Cloudflare Turnstile gate | **Not solved** (out of bounds, and not attempted). Not needed: `211central.ca` is Durham's own surface and is ungated. A sibling agent measured 211ontario's cap at **500** (25/page × 20 pages) — recorded here as *sibling-measured*, not as my own measurement. |
+| `https://211central.ca/wp-content/plugins/dataportal/ajax-results.php?…` without `sd`/`ss`/`l` | **HTTP 200** with `<div class="message">No Resources Found</div>` on every page — a manufactured empty result set | Added the full parameter set. Ruled out a session/cookie cause: a cookie jar stays empty, the site sets none. |
+| `POST ajax-topics.php` with `id=0` | 200, **zero bytes** | The tree root is rendered server-side into `/durham-region/` as `getSubTopics(<id>)` calls; scraped the 18 top ids from the page, then POSTed each. |
+| `https://volunteerdurham.net/` | curl exit 6 / HTTP 000 — could not resolve host | **Not re-checked from a second client. Recorded as unresolved, NOT as dead** (rule: a block is a property of the client). Out of scope anyway — volunteering, not a disability service. |
+| `https://durham.cioc.ca/tresults.asp?TC=…` | 200 with "There are no records that match your criteria" | Correctly read as an **empty database**, not an absence — see §1a. |
+
+**No 403s and no bot-blocking encountered on `211central.ca`.** Every request in the sweep
+succeeded with a plain Chrome User-Agent and `curl --compressed`. `r.jina.ai` was never needed.
+
+### Two false leads I nearly recorded as facts
+
+1. **"The cap is exactly 1200."** Four unrelated queries returned exactly 1,200 — the textbook
+   round-number cap signature. It was my own `maxpages=60` ceiling. Re-run at 200 pages,
+   `service` → 2,113 and `support` → 1,727. **A repeating round number is a cap only if the
+   harvester's own ceiling is above it.**
+2. **"Community Connection's ids are 9-digit, so it is a different id space."** The `id=100071270`
+   I first grabbed off `cc.search211.ca` was a **Facebook profile id in a social-media link**, not
+   a record id. Re-pulled from an actual result set: 8-digit, same range as Durham's, and the
+   cross-portal resolution test in §1d then settled it the other way.
+
+---
+
+## 4. Verified absences
+
+Stated at the grain the source covers, with the method.
+
+- **There is no Durham-run CIOC community index any more.** *Grain:* the whole region.
+  *Method:* browser-equivalent `curl` against `durham.cioc.ca` root + `results.asp` + `tresults.asp`,
+  each returning a real body; the site's **own** published retirement notice names the successor.
+  *Not* inferred from a failed fetch.
+- **Durham's 211 operator is NOT Community Connection (211 Central East Ontario).** *Grain:* the
+  eight municipalities. *Method:* `durham.211central.ca` 301 → `211central.ca/durham-region/`; the
+  Durham search page's own community list; United Way Durham Region's own notice. Settles Phase A
+  open question 13.
+- **The portal offers no location autocomplete for Beaverton, Cannington, Sunderland, Port Perry,
+  Courtice or Newcastle.** *Grain:* the search UI, not the data. *Method:* read the portal's own
+  `locations` array out of `dataportal-config-1.js`. **This is a findability absence, not a service
+  absence** — records for those places exist and are reachable by the township name.
+
+**Absences I explicitly do NOT assert:** anything about whether a programme exists in Durham. An
+index is not the network — 41% of the Durham records carry no taxonomy tag at all, and the
+sister-index sub-agent found in-region bodies this index does not carry (and vice versa). Every
+"not in the index" line in the findings file is written as *not in this index*, never as
+*does not exist*.
+
+⚠ **Caveat on my own supplement.** A sibling sub-agent measured that **multi-word `searchTerms`
+manufactures false absences on this platform** (`Lakeridge Health` → nothing, `Lakeridge` → 17
+records) and that a nonsense token still returns ~5 plausible records — i.e. the keyword matcher
+is fuzzy and OR-ish, exactly as rule 2 says. **14 of my 37 need-terms are multi-word** ("supported
+independent living", "attendant care", "Special Services at Home", "acquired brain injury",
+"transition to adulthood", "accessible transportation", "developmental disability", "special
+needs", "Down syndrome", "speech language", "summer camp", "legal clinic", "adult protective",
+"day program"). Those may have under-recalled. **They were a supplement, not the driver** — the 51
+taxonomy nodes plus the per-municipality location sweep carry the coverage claim — but no absence
+in this modality rests on a multi-word term.
+
+---
+
+## 5. Did I run out of search?
+
+**NO. I used ZERO WebSearch calls, and so did both sub-agents — 0 of the ~200 shared agent-tree
+budget was spent by this modality.** The entire sweep ran on `curl --compressed` against the
+portal's own `ajax-topics.php` / `ajax-results.php` / detail endpoints plus local parsing.
+This is the modality that burned 200/200 in Ottawa; the difference is that Durham's index is
+**ungated and server-side rendered**, so taxonomy enumeration replaces search entirely. **This
+sweep is CONVERGED on the 211 arm, not truncated.**
+
+The reusable rule, restated with Durham's evidence: **probe for an open sibling surface before
+spending budget on the gated one.** `211ontario.ca` is behind Turnstile; `211central.ca` — the
+portal that actually owns Durham's records — is open, and `centraleasthealthline.ca` is a second
+open platform with a finer taxonomy.
+
+---
+
+## 6. Tool-call count and run time
+
+~85 tool calls in this agent (the great majority `Bash`, driving batched `curl`/Python harvesters
+rather than one call per URL — the 704 index queries and 695 detail fetches are ~1,900 HTTP
+requests inside a handful of tool calls). Roughly 2 hours wall-clock, most of it waiting on the
+two background harvests and the two sub-agents.
+
+**Sub-agents:** 2, one level deep, neither permitted to spawn its own. Model **Opus
+(claude-opus-5)** named explicitly on both spawns.
+- `02_211index_ceh_subagent` — `centraleasthealthline.ca`. Returned: separate backend confirmed
+  (5–6 digit ids vs 211's 8-digit, zero collisions); **no cap**; 1,081 unique records, 403
+  in-region, ~40 live candidates; 35 candidate blocks (high 17 · med-high 4 · med 8 · low-med 2);
+  3 EDITs; **34 tool calls; 0 WebSearch.**
+- `02_211index_smartstart_subagent` — the Grandview/SmartStart children's-layer roster
+  cross-checked record-by-record against this index. Returned: 31 bodies with a verdict, **6
+  missing from the 211 index by name**; 1 EDIT (`loc_kerrys_place`); the three recipe corrections
+  quoted in §4 above; **21 tool calls; 0 WebSearch.**
+Both wrote their two files to `notes/w1_pool/durham/findings/` before returning; both files
+verified on disk.
