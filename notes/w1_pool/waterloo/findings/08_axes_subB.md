@@ -2,7 +2,12 @@
 
 Axes: (1) SEAC minutes/agendas + French boards' CCÉS · (2) Volunteer transport · (3) Adapted sport & rec (club/charity layer) · (4) Hospice-palliative under 65 · (5) Service dogs · (6) Institutions as provider surfaces
 
-STATUS: IN PROGRESS (skeleton written first per unconditional write-early rule)
+STATUS: ⚠ **INCOMPLETE — TERMINATED BY A HOST USAGE LIMIT.** Of the six axes this sub-agent was
+assigned it reached **only axis 3 (adapted sport)**. SEAC rosters, volunteer transport,
+hospice-palliative under 65, service dogs and institutions-as-provider-surfaces were **never
+started here** — they were reassigned to **sub-agent C** in the resumed run and are in
+`08_axes_subC.md`. See the eighteen-axis table in `08_axes.md` for the per-axis disposition.
+(Skeleton written first per the unconditional write-early rule, which is why this file survives.)
 
 ---
 # AXIS 3 — ADAPTED SPORT & RECREATION (club / charity layer)

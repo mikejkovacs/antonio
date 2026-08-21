@@ -1,6 +1,8 @@
 # Waterloo — modality 08_axes — the eighteen standing category axes
 
-STATUS: IN PROGRESS (started 2026-08-21). Parent agent model: **Opus** (claude-opus-5).
+STATUS: **COMPLETE** (started 2026-08-21, finished in a resumed run the same day after a host
+usage limit killed the first). Parent agent model: **Opus** (claude-opus-5). **The eighteen-axis
+table is at the foot of this file.**
 Sub-agents: 2, one level deep, both **Opus**, declared in `08_axes_hunt.md`.
 
 Axis split (three ways):

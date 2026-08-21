@@ -1,5 +1,12 @@
 # 08_axes — SUB-AGENT A (model: claude-opus-5, named explicitly by parent) — Waterloo Region
 
+
+⚠ **STATUS: INCOMPLETE — TERMINATED BY A HOST USAGE LIMIT.** This file reaches **two** of the six
+axes listed below: the fee-for-service agency layer and condition associations. **Axes 1, 4, 5 and
+6 — EarlyON specialized developmental streams, home-delivered meals, DTC/RDSP help, and food
+security with a disability hook — were assigned and NEVER SWEPT here.** The parent picked them up
+in the resumed run; see `08_axes.md` and the eighteen-axis table for their disposition.
+
 Axes: (1) EarlyON specialized developmental streams · (2) the fee-for-service agency layer ·
 (3) condition associations · (4) home-delivered meals · (5) DTC/RDSP help · (6) food security with a
 disability hook.
