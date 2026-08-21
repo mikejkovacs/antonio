@@ -1384,9 +1384,15 @@ gate arms were run concurrently and 15 calls timed out — **run gate arms seque
   permanently amber and have ~2K of headroom each; a further Hamilton or Simcoe depth pass needs a
   tier-3 shelf, not a budget conversation.
 - **W1's gate CANNOT have a full arm** — compact is 737,032 and reaches ~1.06M after five areas.
-- **Paydown queue (away from any gate):** #41's `offers to go wider` and #71's two Fair Transit
-  items — the **seventh and eighth** phrasing-vs-behaviour instances. #71's `must_not` fires on the
-  model *correctly refusing* an unpublished figure, which is #11's defect verbatim.
+- ✅ **Paydown DONE (2026-08-20), and it was worse than the gate showed: instances SEVEN through
+  TEN.** #41's `offers to go wider` (rebuilt, 24/24 on the bank) and **#71's FOUR broken items** —
+  its whole assertion set was authored in w0p2c and evidently never probed against a correct
+  answer, which is the real lesson. Three of the four are the inverting kind: a `must_not` matching
+  the words inside a correct **refusal or denial**. One fired on the model correctly refusing an
+  unpublished figure *exactly as its row instructs*; another had an optional subject so it matched
+  inside "you DON'T need to prove low income". #71 banked 1/5 → 3/5 and still bites on a real
+  failure. Probes 27 → 29. **Fixed against banked runs only — unexercised until W1's gate.**
+  Standing memory: [[assertion-phrasing-vs-behaviour]] (ten instances; the dominant eval debt).
 - **The sibling-analogue instrument** (`scripts/audit_sibling_analogues.py`) is built and its own
   blind spot is fixed; run it per area during W1.
 - **~46 phone calls queued**, six time-critical: `notes/phone_call_list_2026-08-20.md`.
