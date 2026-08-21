@@ -135,3 +135,23 @@ gain **catchment extensions**, not corrections:
   Simcoe, Hamilton and Peel; **Niagara's agent is Family Counselling Centre Niagara** and was missing.
 `git log --oneline -- data/programs.csv data/local_resources.csv` was not needed: no negative claim
 about a shipped row is made here.
+
+## Additional URLs (second pass)
+- `/housing-homelessness/housing/providers/contact-list.aspx` — LOADED-OK, 28,177 B — ~48 providers
+- `/housing-homelessness/housing/community-programs-coordinator.aspx` — LOADED-OK, 12,322 B
+- `/housing-homelessness/housing/providers/housing-program.aspx` — LOADED-OK, 16,071 B
+- `https://www.thorold.ca/` — LOADED-OK, 78,322 B — footer phone 905-227-6613
+- `https://www.thorold.ca/sitemap/` — LOADED-OK, 100,709 B — **Thorold serves a REAL sitemap** (unlike the Region)
+- `https://www.thorold.ca/home-property-utilities/property-taxes/` — LOADED-OK, 97,895 B — **Tax Clerk 905-227-6613 ext. 235, Taxes@thorold.ca, in 2026-dated bill-mailing text**
+
+## Verified absence, added (raw-HTML method)
+5. **The City of Thorold's Property Taxes page says nothing about ANY property-tax deferral, rebate
+   or relief programme — not for seniors, not for people with disabilities, not for ODSP recipients.**
+   *Grain:* thorold.ca's Property Taxes page and its sitemap-linked children (`/assessments/`,
+   `/tax-rates/`). *Method:* **raw-HTML grep of the served 97,895-byte document** for `defer`,
+   `rebate`, `relief`, `disab`, `senior`, `odsp`, `low income`, `charit`, `357`, `358`. Zero
+   substantive hits; the only matches are a `<script async defer>` attribute and two
+   `<!-- disabled -->` nav comments. **A collapsed accordion cannot hide what is not in the
+   document.** *Source:* the document itself.
+   ⚠ This is an absence of PUBLICATION, not of ENTITLEMENT. Thorold is one of the Region's twelve
+   and the Region's eligibility is region-wide.

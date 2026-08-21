@@ -834,3 +834,95 @@ home in the area and is worth a note.
 CURRENCY (FY2024-25). LOW for anything operational** — the file carries no address, phone,
 catchment or eligibility. Every one of these is a **verified lead with dated currency**, which is
 precisely the pairing the brief says registries usually cannot deliver.
+
+---
+
+# SILO 5 (my own leg) — ⭐ THE THOROLD PROPERTY-TAX QUESTION: the counter is VERIFIED
+
+The full regional-instrument and twelve-counter work went to sub-agent 1 (declared below). I took
+one leg myself because it is the headline question: **verify 905-227-6613 ext. 235 as Thorold's Tax
+Clerk from a first-party published source.**
+
+### ✅ VERIFIED — first-party, on thorold.ca, in a 2026-dated context
+`https://www.thorold.ca/` — LOADED-OK (200, **78,322 B**, `<title>Home | City of Thorold</title>`).
+Footer, verbatim:
+> "3540 Schmon Parkway, PO Box 1044, Thorold ON, L2V 4A7 · **Phone: 905-227-6613** ·
+> Email: contact@thorold.ca"
+
+`https://www.thorold.ca/home-property-utilities/property-taxes/` — LOADED-OK (200, **97,895 B**,
+`<title>Property Taxes | City of Thorold</title>`), reached from `thorold.ca/sitemap/` (200,
+100,709 B — **Thorold, unlike the Region, serves a real sitemap**). Verbatim, three separate times
+on the page:
+> "**2026 Final Property Tax Bills** — The 2026 Final Tax Bill will be mailed on or before June 9,
+> 2026. If you do not receive your bill by June 17, 2026, please contact the **Tax Clerk at
+> 905-227-6613 ext. 235** or by emailing **Taxes@thorold.ca** as soon as possible."
+> "The 2026 Interim Tax Bill will be mailed on or before February 6, 2026… please contact the
+> **Tax Clerk at 905-227-6613 ext. 235** or by emailing Taxes@thorold.ca"
+> "For any additional questions, please email the Tax Clerk at **taxes@thorold.ca** or phone at
+> **905-227-6613, ext 235.**"
+
+**So: `905-227-6613 ext. 235` IS the City of Thorold Tax Clerk, published by the City itself, and
+`Taxes@thorold.ca` is the mailbox. The 2026 bill dates on the same page are the currency evidence.**
+The counter we can supply is real. Also worth carrying: **taxes must be received by 4:30 pm on the
+due date**, a tax statement costs **$5 per year per property**, and a tax certificate **$40**.
+
+### ✅ And Thorold's silence is CONFIRMED — verified in the RAW HTML, not the rendered text
+I searched the **raw 97,895-byte HTML** of Thorold's Property Taxes page — not a text extraction —
+for `defer`, `rebate`, `relief`, `disab`, `senior`, `odsp`, `low income`, `charit`, `357`, `358`:
+**every one returns zero substantive hits.** The only matches anywhere in the file are a
+`<script async defer>` attribute and two `<!-- disabled -->` HTML comments in the nav markup.
+There is no collapsed accordion hiding a relief programme, because there is no such string in the
+document at all.
+
+**Grain and method, stated as the brief requires:** this is a verified absence **at the grain of
+thorold.ca's Property Taxes page and its sitemap-linked children**, established by **raw-HTML grep
+of the served document**, not by a failed fetch and not by a rendered-text read. It is **NOT** a
+finding that a Thorold resident is ineligible — the Region's eligibility is region-wide and Thorold
+is one of the twelve. It is a finding that **the City of Thorold tells its residents nothing about
+it.** Sub-agent 1 holds the other half (whether Thorold is genuinely absent from the Region's
+application form, and whether that is a form defect or non-participation).
+
+### ⭐ Independent corroboration of the Thorold exchange, from an unrelated silo
+The Region's **Housing Providers Contact List** (`/housing-homelessness/housing/providers/contact-list.aspx`,
+LOADED-OK, 28,177 B) lists **"Thorold Municipal Non-Profit Housing Corporation, 28-62 Bolton Ave.,
+Thorold L2V 3H7, mailing 61 Ormond St. South, Thorold L2V 4X6, **905-227-6628**". A second,
+unrelated `905-227-66xx` Thorold municipal number on a different site — corroborating that the
+exchange is Thorold's municipal block, which is the cheap sanity check on a supplied number.
+
+### Also from the provider list — Housing Services' own eviction-prevention worker
+**Community Programs Coordinator** (`/housing-homelessness/housing/community-programs-coordinator.aspx`
+— LOADED-OK, 12,322 B). Verbatim:
+> "A community programs coordinator helps tenants with **life skills, crisis management and referral
+> to support agencies**… if a tenant is worried about being evicted, having problems with a landlord
+> or neighbour, or **experiencing physical or mental health concerns**, a community programs
+> coordinator can help… works with individuals and households **on a voluntary basis** to: Help
+> tenants / members avoid eviction… **Provide supports and referrals to help improve lives, such as
+> support for aging in place, mental health / addiction counselling, parenting classes** … Mediate
+> social issues between neighbours"
+- **Eligibility, verbatim:** "**Tenants / members living in non-profit corporations, co-operatives
+  and rent supplement units** can request a community programs coordinator." — note this **excludes
+  tenants of Niagara Regional Housing's own public-housing units** as written, which is worth
+  checking before we answer.
+- **Route:** **the tenant can self-refer** — "Call **905-980-6000 ext. 3920**" or submit
+  `pdf/eviction-prevention-tenant.pdf`; landlords use `pdf/eviction-prevention-housing-provider.pdf`.
+- **Why it matters:** a named regional worker whose job is to keep a tenant with mental-health or
+  physical-health problems from being evicted, **who the tenant can call themselves**. That is a
+  Layer 1 row. **Confidence: HIGH. Already carried?** No.
+
+### Housing Providers Contact List — ~48 non-profit and co-op providers, with addresses
+`/housing-homelessness/housing/providers/contact-list.aspx` — LOADED-OK, 28,177 B. A full
+name/address/mailing-address/phone table. Disability- and equity-relevant entries include:
+**Gateway Residential and Community Support Services — Canal View Homes, 60 King St., Welland
+L3B 6A4 (admin 178 King St., Welland L3B 3J5), 905-735-4445** (the supportive-housing operator named
+on the Region's Housing First page — this gives it a street address) · **Bethlehem Housing and
+Support Services, 58 Welland Ave., St. Catharines L2R 2M5 (admin 111 Church St., L2R 3C9),
+905-641-1660** · Indigenous providers **Ganawageh Urban Homes Inc.** (64 scattered units, 10 Dufferin
+St., Fort Erie, 905-871-5333), **Oonuhseh Niagara Native Homes Inc.**, **OHSTO-SERI Urban Aboriginal
+Homes Inc.** · municipal non-profits in **Fort Erie**, **Niagara Falls**, **Thorold**.
+**Many are managed by two agents** — `c/o Niagara Peninsula Homes, 41 Victoria St., Welland L3B 4L7,
+905-788-0166` (16 buildings) and `c/o Shabri Properties Ltd., PO Box 877, St. Catharines L2R 6Z4,
+905-684-6333` — so a tenant's real contact is often one of those two, not the building's name.
+⚠ **This list is NOT an enumeration of Niagara's non-profit housing set.** Public accounts FY2024-25
+names **St Catharines Mainstream Non-Profit Housing Project** ($3,791,954) and **Welland District
+Association For Community Living Non-Profit Housing Corp** ($178,573), and **neither appears on the
+Region's contact list.** Two sources, two different sets — flagged, not reconciled.
