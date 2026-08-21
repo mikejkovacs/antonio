@@ -209,9 +209,56 @@ the `curl -L` 301-body hazard, the read-the-policy-and-the-form rule, the append
 the both-sides correction rule, a mandatory `grep` against `data/` before flagging, a **25-call
 WebSearch cap**, and an unconditional write-early instruction to
 `03_cmsm_subA_tax.md`.
-*What came back:* **pending at the time of writing — see that file on disk, which is authoritative
-over anything said here.** Per the brief, delegated work outlives the agent waiting for it: read
-`03_cmsm_subA_tax.md` before concluding anything about the tax silo.
+*What came back* (reported: **~35 tool calls, ~2,975 pages + 6 PDFs + 8 sitemaps swept,
+2 of its 25 WebSearch cap, did not run out of search, spawned nothing**), written to
+`03_cmsm_subA_tax.md` — **that file is authoritative over this summary**:
+- **Only FIVE of the seven front doors exist in public.** Kitchener, Waterloo, Wellesley, Wilmot
+  and Cambridge publish something; **North Dumfries and Woolwich publish nothing at all** —
+  verified by whole-site sweeps (North Dumfries **183 pages + 600 PDF names**, Woolwich
+  **162 pages + 399 PDF names**), with zero empty bodies. The programme still binds those two
+  municipalities; it is the **published route** that is missing, so a family there must phone
+  cold: **North Dumfries 519-632-8800** · **Woolwich 519-669-1647 / tax@woolwich.ca** (named
+  staff: Treasurer Colm Lynn ext. 6026, Manager of Revenue Teresa Armstrong ext. 6016).
+- **Two live application forms located**, both off the service page:
+  **Kitchener** `kitchener.ca/media/nd4l52nn/fin_rev_tax_deferral_application.pdf` (+ policy
+  `/media/1dxbqfqq/fin_rev_tax_deferral_policy.pdf`) and **Waterloo**
+  `media-002-ca.cdn.govstack.com/waterloo-013-ca/media/phqf5brl/tax-deferral-application.pdf`.
+  **Wellesley's policy is served only from the CMS ORIGIN host**,
+  `wellesley-017-ca.govstack.com/media/kqzhqide/regional-tax-relief.pdf` — exactly the
+  origin-host hazard in the brief.
+- **Cambridge — the open one — is answered: it DOES participate**, and the content sits **in a
+  collapsed accordion** on `cambridge.ca/resident-services/taxes/`, while the
+  `/property-tax-account-billing/` page Phase A checked genuinely carries none. **Cambridge is
+  also the one municipality that does NOT present it as regional** — it frames it as "programs
+  the City of Cambridge offers" — and it states **no deadline**, only "once the City issues the
+  final tax bills". 519-623-1340 / servicecambridge@cambridge.ca / 50 Dickson St.
+- ⚠ **Wilmot's page mislabels the POLICY as an application form.** No application form exists there.
+- **Only Kitchener states the November 1 deadline on its page.** Waterloo and Wellesley carry it in
+  the PDF only; Wilmot and Cambridge state none.
+- **THRESHOLD VERDICT: still administered as written — no drift.** Triple-sourced, both sides
+  quoted: policy §4 "the first **3.0%** … deferrals where the impact exceeds **$50.00**"; the
+  **live Kitchener form** computes "(d) Owners cost (First 3% = 3% of previous year tax) …
+  (e) *must exceed $50.00*"; the **live Waterloo form** repeats it. The policy self-dates its last
+  amendment: "amended **June 27, 2001**." The **ODSP limb carries no age condition** — the 65 floor
+  sits only in the GIS/senior limb, and the disabled-person stream requests no proof of age.
+- **New eligibility material Phase A did not carry:** 1-year prior ownership · principal residence ·
+  **arrears block it** · one dwelling only · prorated in 2–6-unit buildings · and **the spouse of an
+  eligible person may be the applicant**, with spouse defined to include one-year cohabitation and
+  co-parenthood — **so a caregiving spouse on title qualifies.**
+- It independently found **WREAP** and greped it to 0 hits in `data/` and 0 in the pool —
+  **corroborating my own WREAP find from a different page.**
+- Its unsettled: the Region's eScribe agenda archive has JS-only full-text search, so a browser
+  agent should search it for "98-048" (it rates the risk low: three municipalities serve the
+  identical 2001-dated policy and two live forms compute the same numbers); and it flags — without
+  asserting — that **the policy triggers relief only in a REASSESSMENT year, and Ontario's
+  reassessment cycle has been postponed since 2016**, which could make the deferral dormant in
+  practice. That is a significant caveat for row-writing and it is correctly left open.
+- **Process note it volunteered, worth propagating:** its first sweep regex returned **zero hits for
+  Wellesley** — a municipality it had already manually confirmed carries the programme — because
+  Wellesley's wording ("tax relief for low income seniors and/or disabled persons") matched none of
+  its terms. It caught this and re-grepped every cached dump with a wider **14-term fixed-string
+  list** before recording any absence. **All three of its absences rest on the second pass. Had it
+  trusted the first, it would have shipped a false absence.**
 
 ### Sub-agent B — **Opus** — Children's Services / Special Needs Resourcing
 *What I asked:* every SNR/resource-consultation agency serving Waterloo Region with municipalities
@@ -298,3 +345,14 @@ search, spawned no sub-agents**), written to `03_cmsm_subB_children.md`, 835 lin
    this excludes people in supervised settings from discretionary benefits. Unverified against any
    current policy.
 10. **I did not phone anyone.** Several of the items above are one phone call each.
+
+## Late additions after the sub-agents reported
+- **`rowcas-form-f027-request-for-additional-bedroom-form.pdf`** — opened after all. 200,
+  218,010 bytes, Document Number 4391298 Version 2. It carries three exhaustive disability grounds
+  and three exclusions (non-remitting conditions only; **scooters/outside mobility aids excluded**
+  from the equipment ground; **a live-in caregiver cannot be a relative**) that appear on **no web
+  page**. Written up in the findings file. Unsettled item 7 is now CLOSED.
+- Sub-agent A's WREAP find and mine were reached from **different pages** and agree — the
+  strongest corroboration in this run.
+- Sub-agent A's tax-silo output **supersedes** anything in this file about the seven front doors;
+  read `03_cmsm_subA_tax.md`.

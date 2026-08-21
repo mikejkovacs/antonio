@@ -308,6 +308,42 @@ Sub-agent files (declared at the bottom of the hunt record):
   rent-assistance detail is inside **collapsed accordions** and is not in the visible page flow.
 - **Already carried?** No Waterloo housing rows in `data/`. **New.**
 
+
+### Request for Additional Bedroom (community housing) — the disability route to a bigger unit
+**Found by opening the PDF, not the web page — the criteria appear nowhere on the site.**
+`/media/oe1no1kg/rowcas-form-f027-request-for-additional-bedroom-form.pdf` — **LOADED-OK**
+(200, 218,010 bytes; **Document Number 4391298, Version 2**).
+It is addressed to the **clinician**, not the applicant ("Your patient has applied…"), and it
+publishes three exhaustive grounds, verbatim:
+
+1. "The applicant or their spouse requires a separate bedroom because of a **significant
+   disability or diagnosed chronic (long-term) and serious medical condition, with symptoms that
+   do not go away - no periodic relapse or remission**. (**This does not include conditions like
+   sleep apnea, snoring, restless leg syndrome, insomnia or frequent urination**)"
+2. "An additional bedroom is required to **store life sustaining assistive devices or medical
+   equipment** required due to a significant disability or a diagnosed chronic … condition.
+   (**This does not include exercise equipment or mobility aids, such as scooters used outside
+   the unit.**)"
+3. "To accommodate a **caregiver, who will reside with the household full time** for the purpose of
+   providing required daily and/or overnight support services to a member of the household with a
+   significant disability or a diagnosed chronic … condition. (**Note: The caregiver cannot be a
+   relative and will not be included on the lease/occupancy agreement.**)"
+
+⚠ **Three eligibility facts a family would otherwise learn only on refusal:**
+- the condition must be **non-remitting** — a relapsing-remitting condition (MS, many mental-health
+  and autoimmune diagnoses) is excluded on the face of the form;
+- **mobility aids used outside the unit — scooters — are explicitly excluded** from the
+  equipment-storage ground, which is the ground most families would assume covers them;
+- **the live-in caregiver cannot be a relative.** A family member providing overnight care does
+  not qualify the household for the extra bedroom.
+The form also asks whether the extra bedroom is "such an absolute necessity that the lack of the
+additional bedroom would result in **extreme hardship**" — the standard applied.
+Collected under the **Housing Services Act, 2011**.
+**Contact on the form:** Community Housing Access Centre, **519-575-4400**, TTY **519-575-4608**,
+housingapplication@regionofwaterloo.ca, **20 Weber St E, Kitchener N2H 1C3**, and the short URL
+**www.regionofwaterloo.ca/chac**.
+**Confidence: HIGH.** **Already carried?** New.
+
 ### Canada-Ontario Housing Benefit (COHB) — Region of Waterloo local administration
 - **What it is:** a **portable** monthly rent benefit usable anywhere in Ontario, provincially
   administered but with the Region processing applications for Waterloo Region residents.
