@@ -1053,14 +1053,30 @@ which means a record's ABSENCE from a municipality's result set is not evidence,
 searches per-community (correctly) will miss exactly the region-wide services that matter most.
 **Search per community AND region-wide, and diff the two.**
 
-## 63. ⭐ THE PUBLIC-ACCOUNTS REGISTER IS CURRENCY EVIDENCE FOR A WHOLE PROVIDER SET
+## 63. ⭐ THE PUBLIC-ACCOUNTS REGISTER IS FUNDED-YEAR EVIDENCE — ⚠ AND I OVERCLAIMED IT AS CURRENCY
 
 Item 49 found the register. Niagara found what it is actually *for*: the FY2024-25 schedule
 (15,571 rows, `Payment Detail` = programme name) is **dated first-party proof that a body was
 operating in the funded year** — for every provider at once, in one fetch.
 
-That matters because **currency is the six-test bar's weakest leg** and the usual remedy is a
-per-org hunt for a dated artefact. Niagara got it wholesale: Brain Injury Community Re-Entry
+### ⚠ CORRECTION (2026-08-21) — this item said the register "attacks the six-test bar's weakest leg". It does not.
+
+**Measured in London, and it is a clean refutation.** **Craigwood Youth Services closed in
+December 2024 after seventy years — and it sits in the 2023-24 Public Accounts as a funded MCCSS
+recipient.** Both its domains now serve an **HTTP 200 cPanel default page**.
+
+Nothing about the register was wrong: Craigwood *was* operating in the funded year. **The
+overclaim was mine.** A public-accounts schedule proves operation **in a fiscal year that ended
+one to two years before you read it** — which is precisely the trust window that the standing
+rule about registries already rejects (*"a provider registry is STRONG for existence and
+catchment, WEAK for currency"*).
+
+**Restated correctly: the register is a strong ENUMERATION instrument and an EXISTENCE instrument
+at a stated past date. It is not currency evidence, and a body's presence in it must never
+substitute for a dated first-party artefact.** Its real value is that it names bodies no index
+carries — which is what it did.
+
+That matters because it enumerates a whole provider set in one fetch. Niagara got it wholesale: Brain Injury Community Re-Entry
 $7.28M under `Acquired Brain Injury`; five Community Living bodies at $9.3M–$24.7M; CMHA Niagara
 $8.2M — **none carried**. Plus the Region's own lines, invisible on any Region page: **$102.8M
 Long-Term Care · $980,991 Assisted Living in Supportive Housing · $6.78M Community Support
@@ -1651,3 +1667,64 @@ Three, and each was named by the agent that hit it:
 **Each is a hole in a specific area's coverage and each dossier must carry it.** The wave's
 convergence claims are only as good as its honesty about what it could not reach — and a sweep
 that absorbs its losses reports convergence it has not earned.
+
+## 99. ⚠⚠ "WHO COVERS THIS MUNICIPALITY?" CAN BE A MALFORMED QUESTION — and answering it wrongly writes a false absence
+
+**The best structural finding of London's snowball, and it changes how the grid gets filled.**
+Asked which developmental-services agency covers Adelaide-Metcalfe, Thames Centre and Middlesex
+Centre, the honest answer is that **the question does not have a municipal-grain answer**:
+
+- **DSO South West's own area list is COUNTY-grain**, and placement is **vacancy-matched** —
+  proven first-party: *"The name may or may not be a 'local' candidate."*
+- **Every agency's catchment prose is DESCRIPTIVE of where its houses are, not exclusionary.**
+  Adelaide-Metcalfe is **named by no agency and excluded by none**; 73 sitemap-enumerated agency
+  pages plus a 140-URL sitemap and two annual reports contain **no exclusion clause anywhere.**
+- ⚠ **Community Living London's catchment is a published NULL — not "London only".** (An earlier
+  brief of mine said "London". Corrected. Its live host is `cll.on.ca`;
+  `communitylivinglondon.ca` is a 114-byte parked lander.)
+
+**Writing "uncovered" for those three municipalities would be the absence-vs-universal-service
+failure in its purest form** — recording a gap where what actually exists is a system that
+allocates by vacancy across a county.
+
+**The rule: before filling a municipal-grain cell, establish that the SERVICE HAS A MUNICIPAL
+GRAIN.** Some do — recreation, snow, property tax are municipal by construction. Residential
+developmental services are not, and a grid that forces them into a municipal cell manufactures
+false absences at exactly the towns with the fewest services.
+
+And the counter-example from the same sweep, so the rule does not become a licence: **Middlesex
+Centre IS covered outright**, first-party — *"Supports are provided in the communities of
+**Ilderton**, Ailsa Craig, Granton, and Lucan"* — plus therapeutic riding and an adult day
+programme physically in Arva. That is a municipal-grain answer where one genuinely exists.
+
+## 100. FIVE PASSPORT BODIES IN ONE SERVICE AREA, AND NO SOURCE NAMES MORE THAN ONE
+
+**Assembled from five agencies' own sites** in London/Middlesex: **CSCN** (the agency) · **VON
+Middlesex-Elgin** (**8% fee** — the only published one) · **Hutton House** · **Alice Saddy** (two
+modes) · **Family Service Thames Valley** (⚠ **referral via CSCN only — a family cannot approach
+it directly**).
+
+**No single source lists more than one.** A family told "your Passport agency is CSCN" has been
+given a true and badly incomplete answer: who *administers* the money, who may be *chosen* to
+administer it, at what *fee*, and which doors are reachable directly are four different facts.
+
+This is the fourth distinct shape of the administrative layer this wave has found, after the 8%
+and 10% fees and the two-hop DSO→agency route. **The Passport question is not "who is the
+agency" — it is "what are my options and what do they cost."**
+
+## 101. ⭐ `parasportontario.ca` — an uncapped 225-club registry with a disability-specific field
+
+New standing instrument, zero search cost: an **uncapped 225-club registry** carrying a
+**"Disability Specific"** field, plus **accessible venues, equipment rentals and grants**. It
+directly serves the adapted-sport axis, which every area must sweep.
+
+⚠ **With two measured caveats, both from the same pass**: its records can be **wrong about the
+operator** (a club titled for one municipality with no operator named turned out to be a
+different body serving an entire region), and **both it and a children's-treatment-centre page
+link a club domain that now redirects to an unrelated commercial site** — the club is alive, per
+a registry record, but **that URL must never ship**.
+
+⚠ **And a province-wide gap it surfaced:** the repo carries **no provincial or demonstration
+school anywhere in Ontario.** Amethyst School and the Robarts School for the Deaf share one
+London campus. Like the missing Alzheimer/Dementia Society row, this is a cross-area finding an
+area sweep would never name.
