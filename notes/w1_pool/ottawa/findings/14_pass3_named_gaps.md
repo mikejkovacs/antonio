@@ -188,6 +188,65 @@ METHOD and one CORRECTION, not volume.** Details in `14_pass3_named_gaps_hunt.md
 
 ---
 
+## A2. NEW candidate from the ottawa.ca nav-crawl (gap 4) — the one the sitemap could not reach
+
+### City of Ottawa **Tenant Support Registry** — Rental Housing Property Management By-law 2020-255
+- **What it is:** A municipal by-law requirement that **every licensed landlord in Ottawa maintain
+  a registry of tenants who ask for support because of a disability** — and the City enforces it.
+  A tenant puts their name on it voluntarily and names what they need.
+- **Who runs it:** City of Ottawa, By-law and Regulatory Services, under **Rental Housing Property
+  Management By-law (2020-255)**. Tier: **municipal**, and it is a *regulatory* entitlement rather
+  than a service — which is why every service-directory modality missed it.
+- **Which municipality:** Ottawa (single-tier).
+- **Catchment (source's words):** tenants in rental housing covered by the by-law, city-wide.
+- **Disability hook — quoted, and it is the whole point of the page:** *"Under the Ontario Human
+  Rights Code, landlords may be required to provide additional supports for **tenants living with a
+  disability**, unless doing so would create undue hardship. The City of Ottawa has also included
+  requirements in the Rental Housing Property Management By-law (2020-255) for **landlords to
+  maintain a registry for tenants who request support**."*
+- **What a tenant can actually ask for (verbatim list):** *"evacuation from the building in case of
+  an emergency · preparing their unit for pest treatment · explaining complex rental documents ·
+  any other accommodations that may be required under the Ontario Human Rights Code, Accessibility
+  for Ontarians with Disabilities Act, 2005 or Residential Tenancies Act, 2006."*
+  **The emergency-evacuation line is the load-bearing one** for a family with a member who cannot
+  self-evacuate, and no other Ottawa source in this pool carries it.
+- **Ages:** not age-gated.
+- **Cost / value:** free; it is a by-law right, not a program.
+- **How to apply:** *"The tenant support registry is **voluntary** for tenants and you can request
+  to have your name added or removed at any time."* Ask the landlord to add you. Enforcement route,
+  quoted: *"Information provided for the tenant support registry may be collected by the City of
+  Ottawa for the purpose of **investigating and enforcing landlord compliance** with the Rental
+  Housing Property Management By-law (2020-255)"* — **so a landlord who refuses is a 3-1-1
+  complaint**, which is a materially different answer from "ask nicely".
+- **URLs:** parent `https://ottawa.ca/en/living-ottawa/rental-housing/tenants-rights-and-responsibilities`
+  — LOADED-OK; child
+  `https://ottawa.ca/en/living-ottawa/rental-housing/tenants-rights-and-responsibilities/requesting-support-due-disability`
+  — **LOADED-OK via `r.jina.ai`, 497 words of real article prose** (⚠ direct `curl` on this host
+  returns the Incapsula blocked-200; see the hunt record's client table).
+- **Contact:** **3-1-1** (the page's own stated route), City of Ottawa.
+- **Currency evidence:** the by-law number and the live City page are the artefact; the section sits
+  inside the current "Tenants - rights and responsibilities" guide with an "Accessible formats"
+  sibling. ⚠ **No date is printed on the page** — recorded as a gap rather than glossed.
+- **Confidence:** **MEDIUM-HIGH.** First-party municipal page, quoted by-law number, explicit
+  disability eligibility prose and a named enforcement route. Held below HIGH only because the page
+  carries no date and I have not read by-law 2020-255 itself.
+- **Modality + provenance:** the **resumed `ottawa.ca` nav crawl** — this URL is in the
+  `living-ottawa/rental-housing` tree, not in `family-and-social-services`, and **no pass-1 or
+  pass-2 finder reached it**. It is the concrete payoff for finishing the queue, and the concrete
+  argument for *sitemap ∪ nav-crawl*.
+- **Already carried?** **No.** `grep -i '2020-255\|Rental Housing Property Management\|tenant support
+  registry'` → **0 hits** in `data/local_resources.csv`, `data/programs.csv`, `ottawa_pool.csv` and
+  every pass-1/pass-2 findings file.
+
+**Checked from the same tree and NOT new:** the City's **full and partial property tax deferral
+programs for low-income people with disabilities** (`…/tax-adjustments-rebates-and-deferrals?page=2237006`,
+a query-string node absent from `sitemap.xml`) — already held at 4 register hits and 5 findings
+files. A `?page=` node that the sitemap cannot see but the register already covers is itself
+useful: it says the sitemap gap has been partly compensated by other modalities.
+
+
+---
+
 ## B. CORRECTION — register **O226** rules out a Huntington chapter that demonstrably operates in Ottawa
 
 **Both sides, as the rule requires.**
