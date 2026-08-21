@@ -985,3 +985,87 @@ done to the required standard and every member association has been dispositione
 The one residual I note: **DDSB SEAC's own page says it may seat up to 12 associations and "is
 looking to expand"** — so **the roster is UNDER-FULL and its silence is not evidence a body does
 not exist.** That caveat belongs on any absence derived from a SEAC roster.
+
+---
+# AXIS 18 — INSTITUTIONS AS PROVIDER SURFACES → **mostly swept by `06_snowball_sub_inst`; I add the one institution it did not treat as a provider — THE REGION ITSELF**
+
+**What the sibling file already did, to the bar, so I did not repeat it:** `06_snowball_sub_inst.md`
+read **Ontario Shores** (Dual Diagnosis Service, Dual Diagnosis Outreach, IPS Vocational
+Rehabilitation with self-referral, Grove School), **Lakeridge Health** (FASD Diagnostic Clinic,
+FUNN Feeding and Swallowing Clinic, General Genetics, Durham Amaze EPI, DASIY, Stroke-Botox,
+Amputee Clinic), **Durham College** (DC Kids Speech and Language Clinic, public Dental Clinic,
+and a currency trap on the OTA/PTA fine-motor clinic), and recorded **grain-named verified
+absences of a community-facing clinic surface at Ontario Tech and at Trent Durham GTA**.
+`07_browser_sub_lakeridge.md` then took the hospital layer much further after the `lh.ca`
+relaunch. `06_snowball_sub_seac.md` read the **four school boards** as provider surfaces. The
+**library** systems are covered across `01_municipal*` (Uxbridge's home-library service for people
+"unable to visit the library … due to disability, illness, or surgery"; Books+ Express; the
+Clarington library domain move to `cplma.ca`). **Axis substantially COVERED.**
+
+**The gap: nobody read THE REGIONAL MUNICIPALITY ITSELF as a direct clinical/casework provider.**
+Every finder read `durham.ca` as a *policy and subsidy* surface. It is also an *operator*, and the
+page below is the proof.
+
+### G1. ⭐⭐ Adult Protective Services (APS) — **Family Services Durham**, a division of the Region
+- **What it is:** A free, MCCSS-funded case-management and advocacy service in which an **Adult
+  Protection Service Worker (APSW)** is matched one-to-one with an adult who has a developmental
+  disability, and works with them **in their own home**.
+- **Who runs it:** ⭐ **Family Services Durham — the Region of Durham's own social-services
+  division.** Regional/municipal tier, delivering a provincially funded developmental-services
+  programme directly rather than contracting it out.
+- **Which municipalities:** all eight (a regional service).
+- **Catchment:** Durham Region (the Region's own service page).
+- **Disability hook — verbatim, and it is a hard diagnostic gate:** *"These services are for adults
+  who are **age 18 or older with diagnosed developmental disabilities**. This program provides
+  supports to help people reach their full potential, **live as independently as possible** and
+  participate in the community."*
+- **Programme list, verbatim (the "we carry the body ≠ what it does" leg):** *"We provide the
+  following services: **Advocacy · Help with finding resources to meet basic needs · Case
+  management · Service co-ordination · Support developing strategies for healthy living ·
+  Individual assessment and goal-setting · Individual and family education · Life-skills
+  development · Supportive counselling · Information and referrals to other resources**."* And the
+  delivery model: *"We match each person in the program with an Adult Protection Service Worker
+  (APSW). The client and APSW will: Work together to identify goals and develop a plan to reach
+  them. Meet regularly to work towards these goals. Services may be short-term or long-term…
+  **Appointments take place at the client's home or at other locations in the community.**"*
+- **Ages:** **18+** (stated). Within the 0–65 population from 18 up; no upper age published.
+- **Cost:** *"The Ministry of Community and Social Services funds this program. **There is no fee
+  for service.**"* ⚠ Note the ministry name on the page is the **pre-2018 "Community and Social
+  Services"**, not MCCSS — a small staleness signal on an otherwise current page.
+- **How to apply — ⭐ and this is the operational fact:** *"You must apply with **Developmental
+  Services Ontario** to be in the APS Program. The following people can start the application:
+  **The person in need of services · Their family members · Physicians · Other community
+  agencies**. Developmental Services Ontario will confirm eligibility and identify the needs. They
+  will send the application to APS staff. APS will contact the person. **Call 1-855-277-2121 to
+  apply.**"* **You cannot self-refer to Family Services Durham; the door is DSO.**
+- **URLs:** `https://www.durham.ca/living-here/counselling/adults-with-developmental-disabilities-services/`
+  — **LOADED-OK** (200, 134,667 bytes, 467 text lines, full body incl. accordions) · parent
+  `https://www.durham.ca/living-here/counselling/` — in the enumerated sitemap.
+- **Contact:** **1-855-277-2121** (DSO, the application route) · the Region, **605 Rossland Road
+  East, Whitby, Ontario L1N 6A3**, **311** within region / **905-668-7711** / **1-800-372-1102**.
+- **Currency evidence:** the page sits in the live `durham.ca/sitemap.xml` (2,409 `<loc>`, fetched
+  today); site footer *"© 2026 The Regional Municipality of Durham"*. ⚠ **Weakest leg — no dated
+  artifact on the page itself**, and the stale ministry name argues the prose has not been revised
+  recently. **The programme's existence is solid; the page's last revision is not evidenced.**
+- **Confidence:** **HIGH** for existence, eligibility, cost and route; **MEDIUM** for currency.
+- **Modality + provenance:** axis sweep → `durham.ca/sitemap.xml` enumeration → the Counselling
+  branch, which no prior finder opened. **No WebSearch spent.**
+- ⭐⭐ **THIS CLOSES AN OPEN QUESTION A SIBLING FINDER LEFT.** `08_axes_sub_stigma_hunt.md`
+  established, first-party, that **Canopy Support Services' Adult Protective Services programme is
+  NOT available in Durham** — Canopy's own eligibility reads *"Currently living in Peterborough,
+  City of Kawartha Lakes, Northumberland, or Haliburton"* — while Canopy IS Durham's Passport
+  agency. That left "then who runs APS in Durham?" hanging. **Answer: the Region does, through
+  Family Services Durham.** Both sides quoted; nothing is being corrected, a hole is being filled.
+- **Already carried?** `grep -ic 'Family Services Durham\|Adult Protective'` → `local_resources.csv`
+  **3**, `programs.csv` **6**. Read individually, **not one is Durham**: the generic `prog_apsw`,
+  `prog_catulpa_apsw` + `prog_catulpa_apsw_resource_days` (**Simcoe**),
+  `loc_family_services_peel` (**Peel**), `loc_catulpa_passport` (Simcoe), `loc_banyan` (Hamilton),
+  `prog_dso`, `prog_passport_baseline`, `prog_passport_full`. ⭐ **We carry the APSW concept and two
+  other regions' delivery agents, and NOT Durham's. NEW, and it is the exact shape of row we
+  already ship elsewhere.**
+
+### ⚠ One routing observation for the hunt record, not a candidate
+`durham.ca`'s own "Living Here" navigation leads with **"211 – Connect with local community
+services"** as its first item, above "311". **The Region's own front door for community services
+is the index the owner has withdrawn as OUR discovery instrument.** That does not change the
+ruling — it is a reason to state the recall loss plainly, which `08_axes_hunt.md` does.
