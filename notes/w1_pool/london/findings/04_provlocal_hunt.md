@@ -1,11 +1,256 @@
-# 04_provlocal — hunt record (London / Middlesex)
-STATUS: IN PROGRESS 2026-08-21. Written early per the brief.
+# 04_provlocal — hunt record (City of London service area: London + Middlesex County's eight)
 
-## Repo pre-check
-`grep -i` on data/local_resources.csv + data/programs.csv:
-CSCN 0 · Thames Valley 0 · TVCC 0 · Middlesex 0 · Hutton 0 · Dale Brain 0 · McCormick 0 ·
-Four Counties 1 (false positive, Hamilton prose) · Cheshire 1 (false positive — carried only as
-a REJECTED alias claim) · Community Networks of Specialized Care: only `loc_cnsc_central_east`.
-Clean onboarding: no London/Middlesex delivery agent is carried under any other area.
+Modality: **provincial/federal programme → its LOCAL DELIVERY AGENT.** Written early per the
+brief and re-saved throughout. Lead agent: **Opus (claude-opus-5)**. Two sub-agents, both
+**Opus**, both one level deep, neither permitted to spawn children — declared at the end.
 
-(log follows)
+---
+
+## Repo pre-check (required before flagging anything as new)
+`grep -i` against `data/local_resources.csv` and `data/programs.csv`:
+
+| term | local_resources | programs | verdict |
+|---|---|---|---|
+| CSCN | 0 | 0 | new |
+| Coordination Network | 1 | 0 | ⚠ false positive — the Toronto `loc_lumenus_griffin` row |
+| Thames Valley / TVCC | 0 / 0 | 0 / 0 | new |
+| Middlesex | 0 | 0 | new |
+| Hutton | 0 | 0 | new |
+| Dale Brain | 0 | 0 | new |
+| McCormick | 0 | 0 | new |
+| Cheshire | 1 | 1 | ⚠ **false positive** — both hits are a Hamilton-area note that names "Cheshire Independent Living Services" only to **reject** it as an alias of another org |
+| Four Counties | 0 | 1 | ⚠ **false positive** — a Hamilton note using the English phrase "four counties" |
+| Community Networks of Specialized Care | 2 | 0 | only `loc_cnsc_central_east` — a different region |
+| CPRI / Child and Parent Resource | 0 | 0 | new |
+| LEADS Employment / leadsservices | 0 | 0 | new |
+| Youth Opportunities Unlimited | 0 | 0 | new |
+| Community Employment Choices | 0 | 0 | new |
+| empsol | 0 | 0 | new |
+| London Regional Employment | 0 | 0 | new |
+| acsdssah / 217 York | 0 | 0 | new |
+| 519-433-2023 (REACH OUT) / 1-877-480-2726 (CSCN) | 0 | 0 | new |
+| ODSP offices carried | `loc_odsp_burlington_office` only | — | no London office carried |
+| Passport agencies carried | `loc_catulpa_passport`, `loc_cwsds_passport`, `loc_passport_hn`, `loc_yssn_passport` | — | **no South West / CSCN row** |
+| DSO offices carried | `loc_dso_central_east`, `loc_dso_toronto`, `loc_dsocwr`, `loc_dsohnr` | — | **no DSO SWR row** |
+
+⚠ **The one real duplicate risk I found: March of Dimes**, which is an Employment Ontario provider
+in London AND is already carried in `data/` under other areas. Its **catchment field** must be
+checked before anything is authored. Autism Ontario and AccessOAP are similarly already carried
+(delegated to sub-agent 2, which was warned).
+
+**Timestamp guard on the negative claims above:** `git log --oneline -- data/local_resources.csv`
+head is the W0 Part-2 series (2026-08-18/19); the file I grepped is HEAD as of 2026-08-21.
+
+---
+
+## Sources loaded, in order, with what they returned
+
+### data.ontario.ca CKAN (ADP vendor registries)
+- `/api/3/action/package_search?q=assistive+devices&rows=50` → 200, **12 packages**; `q=vendors&rows=100`
+  → 200, 34 packages; then targeted `q=` probes for ostomy · insulin+pump · enteral · orthotic ·
+  visual+aid · hearing+aid · limb+prosthes · diabetic+supplies to be sure nothing was missed.
+  **Empty results worth recording:** `ostomy` → 0 packages with resources; `limb+prosthes` → 0.
+- `package_show` on all **9** ADP vendor packages → **13 English CSVs** (plus 13 French mirrors).
+  Downloaded all 13 with `curl --compressed`; **4,908 data rows**, 230 distinct `City` values,
+  every file `last_modified` **2026-03-25**.
+- ⚠ `assistive-devices-application-management-adam-system` → **200 with ZERO resources.** That is
+  the ADP's own application system, and it is the closest thing to an authorizer register. **There
+  is no published ADP authorizer list, for any device class.** Recorded as a REAL ANSWER.
+- ⚠ **A sibling agent had already written these CSVs into the shared session scratchpad** (12:39
+  timestamps against my 14:03). I namespaced mine under `scratchpad/adp/` with my own filenames
+  and re-downloaded rather than trusting the existing files — the brief's shared-`/tmp` warning
+  firing in practice.
+
+### Ontario Social Assistance Office Finder (ODSP · SSAH/ACSD · OW)
+- `https://www.ontario.ca/page/social-assistance-office-locations` → **307 redirect** to
+  `http://www.officelocator.mcss.gov.on.ca/`. The three obvious guesses **404**:
+  `/locations/socialassistance`, `/locations/socialassistance/index.php`,
+  `/page/find-your-local-odsp-office`. So does
+  `/page/ministry-children-community-social-services-regional-offices`.
+- Read the locator's page source → found `jx.load("connector.aspx?lang=en_CA&q=" + _search …)`.
+  `/Offices.xml`, `/offices.xml`, `/App_Data/Offices.xml` and `/connector?q=` all **404**.
+  `connector.aspx` is the endpoint.
+- ⚠ **SILENT-FAILURE BUG, new to the brief's list:** the endpoint **requires a lower-cased term**.
+  `q=Strathroy` returns *"The information entered has resulted in no match. Please ensure correct
+  spelling…"* — a confident, polite absence. `q=strathroy` returns the full office table. 19 of my
+  first 19 queries were wasted this way. **Case-sensitivity that manifests as a semantic "no
+  match" is indistinguishable from a real absence.**
+- Swept **41 terms**: `london` + 17 London FSAs + kerwood, napier, `n0m 2b0`, lucan, granton,
+  clandeboye, ilderton, komoka, arva, delaware, coldstream, kilworth, newbury, `n0l 1z0`, parkhill,
+  ailsa craig, nairn, glencoe, wardsville, appin, strathroy, mount brydges, melbourne, muncey,
+  dorchester, thorndale, putnam, nilestown. **All returned results; none returned "no match".**
+- ⚠ **The locator sorts by DISTANCE and returns the nearest few, not an exclusive catchment.**
+  Evidence: downtown-London FSAs return the **Windsor** ACSD office; `muncey` returns the **Sarnia**
+  ODSP office. Do not read a returned office as a catchment claim.
+
+### CSCN / DSO South West Region / Passport
+- `https://www.cscn.ca/sitemap.xml` → 200, Wix **sitemap index**; `pages-sitemap.xml` lastmod
+  **2026-08-18**, `member-profiles_p_first-chunk-sitemap.xml` lastmod 2026-08-18. **35 pages
+  enumerated** rather than guessed.
+- ⚠ **A NEW BLOCKED-200 VARIANT (the sixth):** the first r.jina.ai read of
+  `https://www.cscn.ca/passport-program-1` returned **HTTP 200** with the body
+  *"Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this
+  page. Markdown Content:"* **and nothing else.** A second identical call returned the full 4.8 KB
+  page. It is neither a hard block nor a stable one — **retry before concluding.**
+- ⚠ **A second trap on the same host:** every CSCN page routed through r.jina.ai prepends ~2 KB of
+  an **All-in-One Accessibility widget's own menu text** ("Blind profile activates features such
+  as: Talk & Type…"). Truncating at 2,000 chars returns the widget and none of the page. Cut at the
+  `top of page` / `Use tab to navigate` marker.
+- Loaded: `/contact`, `/passport-program-1`, `/children-s-services`,
+  `/developmental-services-ontario-1`, `/coordinated-services-planning`, `/need-help-now` — all
+  full bodies.
+- ⚠ **Live defect on `cscn.ca/passport-program-1`:** the *visible* phone text and the `tel:` href
+  disagree — "519-438-4783" links to `tel:519.963.1891` and "1-877-480-2726" links to
+  `tel:1.855.437.6797`. A mobile user tapping the Passport number reaches the DSO queue.
+
+### TVCC
+- `https://www.tvcc.on.ca/sitemap.xml` → 200, 8,538 b, Drupal Simple XML Sitemap, **272 URLs**
+  enumerated. `robots.txt` → 200. **tvcc.on.ca never blocked me; plain curl with a browser UA
+  worked on every path.**
+- Loaded in full: `/maps-and-directions` (**the Strathroy site**), `/tvcc-referral-forms`,
+  `/about-your-visit`, `/program/school-therapy-services`, `/program/seating-and-mobility`,
+  `/program/adaptive-technology-ats`, `/smartstart-hub-tvcc`.
+
+### Employment Ontario
+- WebSearch (1 call) to identify the SSM → City of London.
+- `https://london.ca/sitemap.xml` → 200 but **only 299 bytes: it is a sitemap INDEX.** Paginated
+  `?page=1..3` → **3,570 URLs**. Grepped for `lres` → **19 LRES pages**, including
+  `/lresnetwork/service-providers/county-middlesex` which I would never have guessed.
+- ⚠ **THE london.ca RULE, retested and settled in the direction the task brief states.** Every
+  london.ca path I loaded with a **browser User-Agent returned 200 first time** —
+  `/newsroom/city-london-selected-service-system-manager-london-catchment-area`, `/lresnetwork`
+  (35,581 b), `/lresnetwork/job-seekers` (40,934 b), `/lresnetwork/service-providers` (36,408 b),
+  `/lresnetwork/service-providers/county-middlesex`, `/lresnetwork/service-providers/city-london`,
+  `/sitemap.xml?page=1..3`. **Zero 403s across ~10 requests. Phase A's "the 403 is transient,
+  retry it" is not what I observed; the task brief's UA rule is.**
+- `https://london.ca/sites/default/files/2026-02/London Regional Employment Services Secured.pdf`
+  via **r.jina.ai** → PDF rendered as text, carried the verbatim catchment sentence.
+- **Dead ends recorded:** `eosearch.tcu.gov.on.ca` (http and https) → **connection failure, code
+  000** — the old Employment Ontario provider locator host no longer resolves.
+  `ontario.ca/page/find-employment-ontario-services` → **404**. `lres.ca` → 200 but it is an
+  **unrelated "LRS" link portal**, not London Regional Employment Services.
+  `londonregionalemploymentservices.ca` → does not resolve.
+
+### southwesthealthline.ca (the Ontario Health atHome regional directory)
+- `https://www.southwesthealthline.ca/` → 200, 13,707 b. Platform is a **custom ASP.NET index, NOT
+  CIOC** — `listCategories.aspx?id=`, `listServices.aspx?id=`, `displayService.aspx?id=`,
+  `alphaListing.aspx?filter=`, `advancedSearch.aspx`. Region parameter `?region=London`, whose
+  label is literally "**London and Middlesex**".
+- **Taxonomy driven, not keyword searched** (per the brief). Enumerated
+  `listCategories.aspx?id=10014` (**People with Disabilities — 22 service nodes**) and `id=10012`
+  (**Home Health and Community Supports — 61 nodes**). Full node lists are in the findings file's
+  §F preamble and are a ready-made worklist for the remaining modalities.
+- Enumerated in full: `listServices.aspx?id=10109` (Transportation – Accessible, **18 records**)
+  and `id=10321` (Transportation – Non-Accessible and Volunteer, **10 records**).
+- ⚠ **The brief's "two alphabetical runs" warning is exactly right, and this platform LABELS the
+  break**: "These services are **located in** London and Middlesex" / "These services are **located
+  outside of** London and Middlesex, **but provide service to** London and Middlesex." Reading the
+  two runs as one list would have recorded **Four Counties Community Transit (Rodney, West Elgin)**
+  as a Middlesex-based operator, and **Hope Air (Toronto)** and **MedEvac (Mississauga)** as local
+  ones. **No result-set cap was hit** — no round number repeated across nodes.
+- Individual records pulled in full: VON Middlesex-Strathroy (id=10862), VON Middlesex-Dorchester
+  (id=164615), Four Counties Community Transit (id=11127), London Middlesex Community Support
+  Services Network (id=192067). Each carries a dated "last **completely** updated" stamp —
+  2025-09-24, **2026-06-15**, 2025-10-21, **2026-06-09** — which is first-party currency evidence,
+  not registry-schedule evidence.
+- **Blocked/odd:** `von.ca/en/locations/607/services` → **HTTP 400, 67-byte body**;
+  `von.ca/en/locations/middlesex-elgin/services` and `/local-services` → **404**;
+  `von.ca/sitemap.xml` → 200 but contains **no location sub-pages**. VON's per-location service
+  list is not reachable by URL guessing — the healthline records substituted for it, and were
+  better.
+- `https://www.mhalliance.on.ca/sitemap.xml` → ⚠ **404 carrying a 268,510-byte WordPress theme
+  body.** A very large body on a 404 reads like a successful read to any size-based heuristic.
+
+### CPRI
+- `https://cpri.ca` → **301** to `https://www.ontario.ca/page/child-and-parent-resource-institute-cpri`
+  (200, 32,592 b). ⚠ `https://www.ontario.ca/page/child-and-parent-resource-institute` — the same
+  path **without the `-cpri` suffix** — **404s**. Guessing the tidy slug loses the page.
+- `https://www.ontario.ca/page/make-referral-child-and-parent-resource-institute-cpri` → 200,
+  30,449 b, "Updated: April 20, 2026".
+
+---
+
+## Verified absences (grain · method · source)
+1. **ELEVEN of thirteen ADP device classes have ZERO registered vendor anywhere in Middlesex
+   County.** *Grain:* the province's complete vendor registry per device class, City column.
+   *Method:* full enumeration of 4,908 rows across all 13 English CSVs. *Source:* data.ontario.ca
+   CKAN, refreshed 2026-03-25.
+2. **FOUR of the eight municipalities have ZERO ADP vendors of ANY class: Adelaide-Metcalfe ·
+   Lucan Biddulph · Newbury · North Middlesex.** Same grain/method/source.
+3. **No published ADP AUTHORIZER register exists, for any device class.** *Grain:* the whole of
+   data.ontario.ca's ADP holdings. *Method:* CKAN package enumeration; the one package that would
+   hold it (`assistive-devices-application-management-adam-system`) carries **zero resources**.
+4. **No ODSP office anywhere in Middlesex County.** *Grain:* the province's per-address social
+   assistance office register. *Method:* 41-term enumeration of `connector.aspx`. *Source:*
+   officelocator.mcss.gov.on.ca, 2026-08-21.
+5. **No county-tier alternative to the London MCCSS office for SSAH/ACSD.** Same grain/method.
+6. **No accessible or volunteer transportation provider is located in, or names, Adelaide-Metcalfe,
+   Lucan Biddulph, Middlesex Centre, Newbury, North Middlesex or Southwest Middlesex.** *Grain:*
+   BOTH transportation taxonomy nodes of the Ontario Health atHome regional directory for the
+   London-and-Middlesex region, both alphabetical runs. *Method:* taxonomy enumeration + each named
+   operator's own record. *Source:* southwesthealthline.ca, records dated 2025-09 → 2026-06.
+   ⚠ **Qualified deliberately:** this is an absence of a *named* service, not of service. VON
+   Strathroy's own "Area Served" field says "Elgin and Middlesex" and VON Dorchester's says "Rural
+   Middlesex and area". **"No provider names your town" and "no help available" are different
+   findings** and the second is not what I found.
+7. **CSCN has no office in Middlesex County.** *Grain:* CSCN's own `/contact` page, which lists all
+   five of its locations (London, Owen Sound, Stratford, Windsor — the last three being DSO offices
+   for other parts of the region). *Method:* first-party page, sitemap-enumerated.
+8. **TVCC has no site in any Middlesex municipality except Strathroy.** *Grain:* TVCC's own
+   "Maps and Directions" page listing all nine sites. *Method:* first-party page.
+
+---
+
+## What I could NOT settle
+1. ⚠ **Which services actually run at the TVCC Strathroy site (114 Albert St, 519-245-0999).**
+   The maps page gives address and phone only; no programme page names Strathroy. **This is the
+   single highest-value open item in this modality** — a Strathroy-Caradoc or Southwest Middlesex
+   family being told "London, 45 minutes" when the answer is "Strathroy, 10 minutes" is exactly the
+   failure this product exists to prevent. One phone call to 519-245-0999 settles it.
+2. **Whether VON will actually travel to Adelaide-Metcalfe, North Middlesex, Lucan Biddulph or
+   Middlesex Centre.** The area-served field says yes (county-wide); the accessible-vehicle
+   statement names only Strathroy-Caradoc, Thames Centre, Dorchester and Thorndale. One call to
+   519-245-3170 settles it, per municipality.
+3. **Whether `1-800-265-7058` and "Liz Dupuis, ext. 248" (Phase A's VON contacts) were ever right.**
+   Both are absent from VON's own current pages and from the Ontario Health atHome record, which
+   names **Kelly Noakes, 519-245-3170 ext 6410**. I could not find the Phase A source to compare,
+   so I am recording a *do-not-ship*, not a *refutation*.
+4. **Whether the Muncey → Sarnia ODSP result is a proximity artefact or a real First-Nations
+   routing rule.** Chippewas of the Thames members may genuinely be served differently; the
+   locator cannot distinguish.
+5. **The ADP authorizer route for ADULTS.** TVCC/SAMS closes the paediatric seating question
+   (0–18); I did not establish the adult equivalent (an ADP-registered OT/PT clinic, or Parkwood
+   Institute's seating service). Flagged rather than guessed.
+6. **Whether the London-Middlesex ADP vendor counts are stable.** The registry is five months old
+   (2026-03-25) and I did not verify a single vendor's own currency. STRONG for existence and
+   location, WEAK for currency, per the brief.
+
+---
+
+## Tool-call count and budget
+- **Me (lead): ~55 tool calls** — roughly 30 Bash (each batching several curl/python operations;
+  the ADP pull alone was 13 downloads inside one call and the office-locator sweep 41 HTTP requests
+  inside one call), ~10 file writes/commits, 2 Read, 1 ToolSearch, **1 WebSearch**, 0 WebFetch.
+- **WebSearch used by me: 1.** Direct URL probing, sitemap enumeration and register-driving did
+  everything else, exactly as the brief advises.
+- **I did NOT run out of search.** (Sub-agent WebSearch counts are in their own files and in the
+  declaration below.)
+- Wall time: roughly one working session, run concurrently with two sub-agents.
+
+## Sub-agents declared
+Both **Opus (claude-opus-5), named explicitly on the spawn**; both **one level deep**; both
+**explicitly forbidden to spawn children**; both **instructed to write their file EARLY and re-save**
+(the brief's rule that may not be briefed away).
+1. **`04_provlocal_sub_mccss`** — MCCSS transfer-payment agencies (residential · respite · day ·
+   community participation) as an explicit SEED SET, the dead `respiteservices.com` registry and
+   its named host agency for this area, Community Networks of Specialized Care (South West) and the
+   adult dual-diagnosis pathway, and the adult DD crisis/urgent-response door. Output:
+   `notes/w1_pool/london/findings/04_provlocal_sub_mccss.md`.
+2. **`04_provlocal_sub_children`** — Infant and Child Development, preschool speech (tykeTALK),
+   Blind-Low Vision and Infant Hearing (three different lead agencies, three different catchments),
+   the coordinated-access door and SmartStart Hub, children's mental-health lead agency, the
+   Ontario Autism Program's LOCAL core-clinical-services providers, and the community legal clinic
+   with an ODSP/appeals practice **including whether it holds satellite clinics in the county
+   towns**. Output: `notes/w1_pool/london/findings/04_provlocal_sub_children.md`.
+
+Returns from both are summarised at the end of this file once received.

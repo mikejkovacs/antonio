@@ -626,3 +626,57 @@ This is the most valuable navigational row in this modality after TVCC's Strathr
   Supports' directory lists County Connect as the ONLY transportation option." The Ontario Health
   atHome directory lists **eight** accessible-transport operators serving this area plus a
   no-referral central intake. **A caregiver relying on middlesex.ca would conclude wrongly.**
+
+---
+
+## G. CPRI — a provincial facility that IS in this area, and a whole tier this project has never held
+
+### Child and Parent Resource Institute (CPRI)
+- **What it is:** Ontario's tertiary assessment-and-treatment institute for children and youth with
+  complex combinations of developmental disability, autism and severe behavioural/mental-health
+  needs — **inpatient and outpatient**.
+- **Who runs it — and this is the unusual part:** "**CPRI is directly operated by the Ministry of
+  Children, Community and Social Services (MCCSS).**" Not a transfer-payment agency. **A provincial
+  programme whose local delivery agent is the province itself, physically in London.**
+- **Where:** **600 Sanatorium Rd., London, Ontario N6H 3W7.**
+- **Contact:** intake coordination clerk **519-858-2774 ext. 2024** · fax **519-858-2115** ·
+  **CPRI.Intake@ontario.ca**.
+- **Which municipalities:** London plus the eight — via the **Single Point Access agency**, which
+  for this service area is **CSCN** ("Access to Inpatient Services at CPRI — Coordinates referrals
+  for developmental disability inpatient services at CPRI", `cscn.ca/children-s-services`). Some
+  named programmes state their own catchment; the clearest is:
+  > **Home Visiting Program for Infants (HVPI)** — "For children up to age 6 that have or are at
+  > risk of having a developmental delay in **London-Middlesex, Oxford, Elgin, Huron and Perth
+  > counties**."
+- **How to apply (the operational tail):** "All inpatient referrals and some outpatient referrals
+  must be made through the **local Single Point Access agency**." "**All referral forms must be
+  signed by the child or youth's doctor.**" "Referrals for Inpatient services should be submitted
+  through **your county's Single Point Access Agency**." Tertiary Medical Consultation "**will only
+  be accepted from a medical specialist**."
+- **Ages:** "children and youth **up to age 18**" (Dual Diagnosis Behaviour & Anxiety Clinic: "age
+  2 up to age 18").
+- **Disability hook, quoted:** "children and youth who experience complex and often co-occurring
+  combinations of developmental and mental health challenges. They may have a **dual diagnosis** …
+  **CPRI clients are at significant risk of, or have already experienced, displacement from home,
+  school and/or their community.**"
+- ⚠ **Two constraints a caregiver must be told:** "**All of our services are voluntary**" (informed
+  consent required for every part), and "**We do not do risk assessments, emergency or crisis
+  intervention or parent or custody assessments**" — CPRI is explicitly NOT the crisis door (that
+  is REACH OUT, §B).
+- **The named programmes:** Inpatient Services · Agency-to-Agency Community Consultation ·
+  Attachment Consultation and Education Service (ACES) · **The Brake Shop** (tic and disinhibition
+  disorders: OCD, BFRB) · **Dual Diagnosis Behaviour & Anxiety Clinic** · General Clinical Services
+  · **Homeshare** ("For children and youth with multiple disabilities who **aren't able to remain
+  with their own families**") · **HVPI** · **Interdisciplinary Autism Services (IAS)** · Mood &
+  Anxiety Clinic · **Pratten 1 Complex Care** ("medically fragile and/or dependent on technology";
+  the one programme that **accepts outpatient referrals directly**) · Sexual Behaviours Team ·
+  Tertiary Medical Consultation Services.
+- **URLs:** `https://cpri.ca` **301s to** `https://www.ontario.ca/page/child-and-parent-resource-institute-cpri`
+  LOADED-OK 32,592 b · `https://www.ontario.ca/page/make-referral-child-and-parent-resource-institute-cpri`
+  LOADED-OK 30,449 b. ⚠ `https://www.ontario.ca/page/child-and-parent-resource-institute` (without
+  the `-cpri` suffix) **404s** — the suffix is load-bearing.
+- **Currency evidence:** referral page footer "**Updated: April 20, 2026** · Published: July 26,
+  2021". Accreditation Canada accredited.
+- **Confidence: HIGH.**
+- **Already carried?** `grep -ic 'CPRI\|Child and Parent Resource'` → **0 hits in both CSVs.** NEW —
+  and it is a provincially-operated tertiary tier the project has never modelled anywhere.
