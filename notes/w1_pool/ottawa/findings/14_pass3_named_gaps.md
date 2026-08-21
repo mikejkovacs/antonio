@@ -109,6 +109,51 @@ METHOD and one CORRECTION, not volume.** Details in `14_pass3_named_gaps_hunt.md
   previous pass ran. It is the clearest single justification for that leg.
 - **Already carried?** **No** — 0 hits anywhere in `data/`, the register, or any findings file.
 
+### Ottawa-Carleton Headstart Association for Preschools (OCHAP) — an 8-site operator with an explicit developmental-identification stream
+- **What it is:** A licensed preschool Head Start operator running **eight Ottawa sites**, whose
+  published service list includes early identification of developmental needs and in-house
+  speech-and-language assessment.
+- **Who runs it:** Ottawa-Carleton Headstart Association for Preschools (OCHAP), a non-profit.
+  Tier: charity / non-profit, municipally subsidised.
+- **Which municipality:** Ottawa — all eight addresses in-city: 755 Somerset St W · 429 Parkdale
+  Ave · 250 Anna Ave · 1550 Caldwell Ave · 2330 Don Reid Dr Suite 102 · 2244 Russell Rd ·
+  2860 Ahearn Ave · 1065 Ramsey Cres.
+- **Catchment:** Ottawa (each record is a city site; Location field "Ottawa").
+- **Disability hook (quoted, and it is in the SERVICE list, not the title):** *"Services for
+  Children: **early identification for children with developmental needs**; **visits and
+  assessments through OCHAP's Speech and Language Pathologist**; … **First Words program**"*.
+  ⚠ This is the brief's 37% case exactly — **the record carries no disability keyword in its name
+  or its classification** (it is filed under `Family services – School Readiness Programs`), and is
+  unreachable by any disability-term search. It was found only by driving the taxonomy.
+- **Ages:** *"Children from 18 months to 4 years old."*
+- **Cost / value:** *"Each licensed Headstart program has full or partial subsidies for families
+  who qualify * Parents may apply for a subsidy through the City of Ottawa Childcare Registry and
+  Waitlist * For help applying for a subsidy call the program."*
+- **How to apply:** *"Parents may make self-referrals or children may be referred by social service
+  agencies."* Documents: immunization record + proof of subsidies if applicable.
+- **URLs:** `https://cneo-nceo.ca/record/70076793/` — **LOADED-OK** (200, 11,304 b).
+  `http://ochap.ca/nanny-goat-hill-nursery/` — child URL as published in the record (not
+  independently loaded by me; ⚠ see the overlap note below, where the same site is reachable on a
+  second operator's live page).
+- **Contact:** **613-235-7561**, fax 613-288-2436; named manager **Cori Thompson-Smith**;
+  755 Somerset St W, Ottawa K1R 6R1.
+- **Currency evidence:** **"Last Verified On July 24, 2026"** — four weeks old.
+- **Confidence:** **MEDIUM-HIGH.** Eight dated index records with distinct addresses and a named
+  manager; the disability hook is quoted first-party service prose. Held below HIGH because I did
+  not load `ochap.ca` myself.
+- **Modality + provenance:** `cneo-nceo.ca` taxonomy leaf **361 (Family services → School Readiness
+  Programs)** at `sa=in&sd=25` — a leaf **outside** the Disabilities category that no prior pass
+  swept.
+- **Already carried?** **No.** `grep -i 'headstart\|head start' data/` = 0/0. The register's one
+  hit is **O261 Makonsag Aboriginal Head Start**, a different (Indigenous) operator.
+  ⚠ **Overlap to reconcile, flagged rather than hidden:** my sub-agent `_subagent_p3a_blocked_hosts`
+  independently cracked `swchc.on.ca` and filed *"SWCHC Headstart Programs — Nanny Goat Hill
+  Nursery School & Queensway Preschool"* at **the same 755 Somerset St W site**. So OCHAP and
+  Somerset West CHC both publish the Nanny Goat Hill programme. The verifier must decide which is
+  the operating body before authoring a row — **this is precisely the ~18% duplicate-provider
+  defect the brief warns about, caught before it was written.**
+
+
 ---
 
 ## B. CORRECTION — register **O226** rules out a Huntington chapter that demonstrably operates in Ottawa
