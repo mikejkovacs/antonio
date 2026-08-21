@@ -89,6 +89,23 @@ JavaScript accordion on another page. Before you write an absence:
   zero-byte body, and a `wp-json` 200 returning raw shortcodes. Quote content you actually read.
   Use **`curl --compressed`** — some municipal hosts return raw gzip without it and the binary
   reads exactly like a block.
+- ⛔ **THE 211 FAMILY IS NO LONGER A DISCOVERY INSTRUMENT (owner decision, 2026-08-21).**
+  `211ontario.ca` serves `User-agent: ClaudeBot` / `Disallow: /`; `ementalhealth.ca` and
+  `esantementale.ca` carry the same plus `Content-Signal: ai-train=no, use=reference`. **Do not
+  automate enumeration of `211ontario.ca`, `211north.ca`, `211central.ca`, `cneo-nceo.ca`,
+  `niagara.211centralsouth.ca`, `durham.211central.ca`, eMentalHealth or eSantéMentale, and do
+  not look for an unprotected endpoint behind their gates.** Candidates already surfaced from
+  them stay — but every one is confirmed FIRST-PARTY on the organisation's own site, which the
+  six-test bar required anyway (a directory record was never permitted as the stored URL).
+  **The replacements, all unaffected:** the **healthline family**
+  (`champlainhealthline.ca` · `wwhealthline.ca` · `southwesthealthline.ca` ·
+  `centraleasthealthline.ca` · `hnhbhealthline.ca` — genuinely separate ASP.NET platforms with
+  finer taxonomies, uncapped taxonomy leaves, and zero search cost), the **three provincial
+  registers** above, **municipal sites**, and the **provider-own-site leg**.
+  ⚠ **State the recall loss in your hunt record rather than absorbing it.** What the index gave
+  was discovery BY NEED — it reached bodies whose disability hook sits only in eligibility prose,
+  measured at **37% of records in one area and 76% in another**. An absence you would previously
+  have tested against the index is now weaker, and must say so.
 - **A community-index keyword search silently CAPS its result set, and the cap is
   INSTANCE-SPECIFIC.** Halton's CIOC instance caps at 145; Toronto's index is not CIOC at all
   and caps at 500. **Identify the platform first, then establish ITS cap empirically** — look
@@ -139,6 +156,11 @@ JavaScript accordion on another page. Before you write an absence:
   about two minutes** and produced three of one sweep's best findings. Where the numbers live —
   fee schedules, application forms, policies, staff reports — is precisely the layer the sitemap
   does not list.
+- ⚠ **`search.ottawa.ca/svc/v1/Search` is CAPPED AT 100 while reporting `"totalResults": 969`**
+  (`number`>10 → 503; `start`>90 → 503), and **the 503 reads like end-of-list**. The endpoint is
+  still the best way into that site — but page it carefully and never read its 503 as exhaustion.
+  Generalises: a REST endpoint you found by inspection has no documentation, so **establish its
+  paging limits the same way you establish an index's cap**.
 - ⭐ **THREE PROVINCIAL REGISTERS, and the wave believed none of them existed:**
   **`dsontario.ca/funded-services`** lists MCCSS-funded agencies **BY COUNTY** — the grain you
   actually need. **`public-accounts-detailed-schedule-of-payments`** on data.ontario.ca (NOT

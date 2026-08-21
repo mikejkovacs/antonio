@@ -1306,3 +1306,81 @@ then **refuted it itself later in the same run** — COHB sits on the County's r
 **linked from nothing**. The self-refutation was kept in the file. An unlinked page on a live site
 is a standing hazard for every sitemap-driven sweep, and the honest record of the miss is worth
 more than a clean file.
+
+## 78. ⛔ OWNER DECISION (2026-08-21): the 211 family stops being a discovery instrument
+
+`211ontario.ca` serves `User-agent: ClaudeBot` / `Disallow: /`; `ementalhealth.ca` and
+`esantementale.ca` carry the same plus `Content-Signal: ai-train=no, use=reference`. Four sibling
+hostnames return **403 on `robots.txt` itself**, so their directives are unknown — recorded as
+unknown, not assumed.
+
+**Decision: stop.** No automated enumeration of the 211 family, and no hunting for an
+unprotected endpoint behind their gates. Full record and the options considered:
+`notes/w1_robots_compliance.md`.
+
+**What survives, and why it is not a workaround:** candidates already surfaced stay, confirmed
+**first-party on the organisation's own site** — which the six-test bar always required, since a
+directory record was never permitted as the stored citation. The index was a POINTER; it is now
+only a pointer we no longer generate.
+
+⚠ **The cost, stated rather than absorbed.** The community index was **the single biggest
+shippable contributor of any modality measured** (31 finds in one area). Its irreplaceable
+property was **discovery BY NEED** — reaching bodies whose disability hook exists only in
+eligibility prose that no keyword search touches, measured at **37% of records in one area and
+76% in another.** Every affected area's dossier must say that its absences are weaker than they
+would have been, and the runbook's modality table needs `02_211index` rewritten rather than
+deleted: the healthline family, the three provincial registers, municipal sites and the
+provider-own-site leg are the replacements, and they have their own gaps.
+
+**The finder's conduct is the standard to keep**: it stopped on discovery, did not look for a way
+around, attached an own-site URL to every affected candidate, noted that its own requests carried
+a browser UA so no directive addressed to its client had been violated — and raised it anyway.
+
+## 79. ⚠ ONE DATASET, SEVERAL PUBLISHED SUBSETS — a skin is one WITNESS but not one ENUMERATION
+
+Item 52 said the 211 hostnames are skins over one dataset, so "two-index corroboration" can be one
+witness twice. **Pass 3 refines that, and the refinement cuts the other way for RECALL:**
+
+`cneo-nceo.ca` is confirmed a skin — same 8-digit ids, verbatim-identical record bodies. **But the
+skins do not serve the same SET.** Nine of twenty-five records one skin returned for a node are
+**absent from another skin's complete 134-record enumeration of that node**, because the taxonomy
+trees and the record→topic mappings differ per skin. And the id spaces are three-way different:
+on one skin `id=4` is "Crisis lines for abused people"; on another it is the entire Disabilities
+category.
+
+**So: one dataset, several published subsets. One witness for CORROBORATION — not one enumeration
+for RECALL.** Both halves matter and they point opposite ways: you may not count two skins as two
+sources, and you may not treat one skin as having covered the dataset.
+
+## 80. A NAV-CRAWL CANNOT CLOSE A LARGE MUNICIPAL SITE — rank the cache instead
+
+**Measured, and it is the honest end of a thread the wave chased through three passes.** The
+ottawa.ca crawl queue went **276 → 63** (apparently converging) **→ 1,235** the moment the
+crawler crossed into unexplored sections. Pass 2's "276 queued" understated the work **by over an
+order of magnitude**, and pass 3's verdict is that **the gap cannot be closed this way at all.**
+
+**The replacement method, which produced both of that pass's ottawa.ca finds: crawl wide, then
+RANK THE CACHE BY DISABILITY-KEYWORD DENSITY.** Both finds sat in `living-ottawa/` — **not** in
+`family-and-social-services/`, which is where three passes had been looking.
+
+Also quantified on the same crawl: **105 `?page=` query-string nodes, none of them in the
+pass-1+2 corpus**, and a **58% client failure rate over 1,135 pages** — independently reproducing
+the 55% from item 46.
+
+## 81. TWO ROWS THAT ARE RIGHTS, NOT SERVICES
+
+Pass 3's best finds are both by-laws, and neither is a programme anyone applies to:
+
+- **Ottawa's Vehicle-for-Hire By-law 2016-272** — 21,201 words, and an enforceable rights set for
+  anyone registered with Para Transpo: **priority dispatch at the metered fare** (s.45), a duty to
+  come to the accessible entrance and wait three minutes (s.41), mandatory mobility-aid
+  securement, a scent ban (s.42), guaranteed return-trip booking (s.43), and **a 24-hour duty to
+  report a driver's refusal to the Chief License Inspector** (s.74). The register had carried it
+  as a LEAD reading *"none stated — not read by finder"* in every field.
+- **The Tenant Support Registry (By-law 2020-255)** — landlords **must** maintain a registry of
+  tenants requesting disability support, covering emergency evacuation, pest-treatment
+  preparation and complex documents, enforced by the City.
+
+Zero hits for either in `data/`. **A right a family can invoke is worth as much as a service they
+can apply for, and the by-law layer is where those live** — which is the third distinct thing the
+by-law modality has now produced, after the policy-vs-page contradictions and the fee schedules.
