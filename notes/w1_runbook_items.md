@@ -2207,3 +2207,38 @@ disagrees.
 **Add to the finder brief: run the extractor against your own output before you report.** It
 costs one call. It is the only check that closes the loop between "I wrote it down" and "the
 system can see it", and this wave has now measured that gap at ~204 KB.
+
+## 127. `niagararegion.ca` serves SOFT 404s at exactly 9,913 bytes
+
+**Measured 2026-08-22**, and confirmed against a deliberately nonsense URL:
+
+```
+/government/budget-taxes/tax-relief.aspx   200   9,913 b   <- soft 404
+/this-page-cannot-exist-xyz                200   9,913 b   <- soft 404
+/government/budget-taxes/default.aspx      200  23,539 b   <- the real page
+```
+
+Two verifiers hit this independently — one reported "four Region URLs returned HTTP 200 with the
+9,913-byte soft-404 body", the other called the same URL "a real 404". Both were right about the
+substance and the byte count is what settles it.
+
+**A body is not a status, and the body SIZE is often the cheapest discriminator on a host.** Where
+a host serves soft 404s, measure its fingerprint once and reuse it for every URL on that host
+instead of re-reading each page.
+
+## 128. "Absent from `data/`" is NOT "absent from the pool" — three agents have now conflated them
+
+**Measured three times in this wave.** A Waterloo verifier reported KidsAbility and the Waterloo
+Region Family Network as appearing "nowhere as a candidate"; a Niagara verifier reported Contact
+Niagara, Pathstone and Niagara Children's Centre as spine gaps with "three leaf rows hanging off
+missing parents". In every case the bodies **were in the area's pool** — KidsAbility on four rows,
+Contact Niagara as N058, Pathstone as N159.
+
+What they measured was absence from `data/local_resources.csv` and `data/programs.csv`. **For an
+area that has not shipped yet, that absence is the expected state, not a defect** — it is what
+"not onboarded" means.
+
+**Rule for the briefs:** when checking whether something is already carried, `grep` the area's own
+`<area>_pool_v2.csv` as well as `data/`. `data/` answers "does the live product know this"; the
+pool answers "did this wave find it". Only the second is a finding about the sweep, and it is the
+one an agent inside the wave is usually trying to make.
