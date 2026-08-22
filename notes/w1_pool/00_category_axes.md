@@ -10,6 +10,14 @@ How it accumulated: Toronto's four blind axes → Hamilton added epilepsy + home
 → York added SEAC rosters, attendant services and camps-geography → Simcoe added service dogs
 and military families. W1 inherits all of it and is expected to export more.
 
+⚠ **2026-08-22 — the checklist had LOST TWO AXES ITS OWN PREAMBLE CLAIMS.** The line above
+credits York with SEAC rosters, **attendant services** and **camps-geography**; only SEAC rosters
+ever reached the table. Two W1 critics found this independently. Camps-geography had **zero
+deliberate sweep in any area**, and the moment it was looked at it yielded Easter Seals Camp
+Woodeden. **A checklist whose narrative and whose table disagree is worse than no checklist**,
+because the narrative is what a reader trusts and the table is what an agent runs. Both now
+agree, and W1's four new axes are appended.
+
 ## The axes — every one gets an assigned sweep, never left to a dry-pass count
 
 | axis | what to look for, and the trap |
@@ -32,6 +40,12 @@ and military families. W1 inherits all of it and is expected to export more.
 | **Service-dog organisations** | Local training, funding, or handler support. |
 | **Military-family / MFRC** | Where there is a base or a Military Family Resource Centre in or near the area. |
 | **Institutions as provider surfaces** | A base, a school board, a college, a hospital, a home-grown charity each run services and **none appears in any index as a provider**. Read their own sites as provider surfaces. |
+| **Attendant services (self-directed and agency)** | Self-managed attendant care (Direct Funding), agency attendant services, supportive-housing attendant hours. **The trap: this is the axis a physically disabled adult's whole independence rests on, and it is delivered by a handful of bodies that appear in no municipal index.** RESTORED 2026-08-22 — York exported this axis and it never reached the table. |
+| **Camps — by GEOGRAPHY, not by operator** | Accessible and integrated camps serving the area, **including camps physically outside it that draw from it**, and the fee-subsidy route into each. **The trap: sweeping camp OPERATORS in the area misses the camp next door that half the area's families actually attend.** RESTORED 2026-08-22 — it had zero deliberate sweep in any W1 area, then immediately yielded Easter Seals **Camp Woodeden** at London's edge, absent from all 20 London finder files. |
+| **Fiscal intermediaries / funding brokerage** | Bodies that ADMINISTER someone else's funding contract — SSAH, Passport, OAP — usually for a percentage fee. **The trap: a family holding an approved allocation still needs someone to run the payroll and the receipts, and no index lists "we will do your paperwork" as a service.** NEW from Ottawa: three brokerages measured in one area, one missed by the sweep. |
+| **Abuse prevention** | *stigmatised class — see the rule below.* Prevention and response programming aimed at people with disabilities. NEW from Waterloo. |
+| **The agency training / workshop layer** | Time-limited courses and workshops agencies run for families — sexuality education, behaviour, transition planning. Real services that appear in no directory because they are not "programs". NEW from Waterloo. |
+| **Interprovincial / borderland funding portability** | For an area on a provincial border: what a family loses, keeps, or must re-apply for when care, school or work sits on the other side. NEW from Ottawa (Gatineau); applies to any future border area. |
 
 ## ⚠ The stigmatised-class rule
 
