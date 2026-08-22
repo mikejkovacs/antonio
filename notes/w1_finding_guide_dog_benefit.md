@@ -69,3 +69,59 @@ entitlement that a family will not think to ask about, and York's own row record
 **Sequencing:** deliberately NOT applied while the five area critics are running — they `grep`
 `data/` to check what the repo already carries, and changing it under them would make their
 findings unreproducible.
+
+---
+
+## The wider audit — and a correction to my own first pass
+
+The obvious follow-up: if ONE province-wide mandatory benefit was modelled municipally, were its
+siblings? Ontario Works directive 7.1 lists **fourteen mandatory benefits**. Audited against
+`data/programs.csv`:
+
+| mandatory OW benefit | prov | local | fed | verdict |
+|---|---:|---:|---:|---|
+| prescription drug coverage | 3 | 2 | 0 | OK |
+| dental (children / First Nations) | 3 | 20 | 3 | OK |
+| diabetic / surgical supplies / dressings | 1 | 2 | 0 | OK |
+| medical transportation ≥ $15 | 1 | 7 | 0 | OK |
+| ADP consumer contribution | 5 | 14 | 0 | OK |
+| mobility device batteries / repairs | 1 | 7 | 0 | OK |
+| routine eye exam (20–64) | 1 | 3 | 0 | OK |
+| vision care (dependent children) | 0 | 7 | 0 | ⚠ local only — **lead** |
+| extended health benefits | 0 | 4 | 0 | ⚠ local only — **lead** |
+| **Guide Dog Benefit** | **0** | **3** | **0** | ⚠ **confirmed defect** |
+| Transition Child Benefit | 0 | 0 | 0 | ⚠ no row — **lead** |
+
+### ⚠ My first run of this audit said ELEVEN of fourteen were wrong. It was wrong.
+
+The first pass matched benefit names against each row's `name` and `description` and reported
+that diabetic supplies, medical transportation, mobility-device repairs and routine eye exams had
+**no row at all**. They do. All four are carried by **`prog_mandatory_special_necessities`** — a
+correctly-modelled `provincial_on` row whose summary reads:
+
+> "…covers four kinds of ongoing medical costs: travel to recurring treatment (when it reaches
+> $15+ a month), diabetic supplies, surgical and dressing supplies, and incontinence supplies.
+> Because it's mandatory, the office must pay it once an approved health professional confirms
+> the need."
+
+**The audit was searching for the province's NAMES for things, and Layer 1 files them under the
+PROGRAM that delivers them.** That is not a modelling error — it is arguably better modelling,
+because Mandatory Special Necessities is what a caseworker and a form actually call it. But it
+means any name-based coverage audit of this data will systematically under-report, and will do so
+most for exactly the benefits that are bundled — the ones a family is least likely to know about.
+
+**Rule that follows: a coverage audit keyed on an external source's vocabulary measures the
+vocabulary gap, not the coverage gap.** Check what the delivering program covers before calling
+anything missing. Had this gone out as measured, it would have sent a wave chasing seven
+non-existent holes.
+
+### What survives verification
+
+**One confirmed defect** — the Guide Dog Benefit, verified against both directives above, with
+nothing for ODSP anywhere.
+
+**Three leads, not findings.** Vision care and extended health benefits may legitimately be local
+(adult vision care *is* discretionary and local; "extended health on leaving OW" has real
+municipal delivery variation). The Transition Child Benefit genuinely has no row and is income
+support rather than a disability benefit — an in-scope question, not an obvious defect. **None of
+the three should be acted on without the same both-directives check the guide dog benefit got.**
