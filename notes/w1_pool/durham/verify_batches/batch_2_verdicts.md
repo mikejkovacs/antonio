@@ -2195,3 +2195,74 @@ infrastructure; MSIFN flows by member-community).
   should not be used as a currency signal in either direction.
 
 ---
+## Phone-ledger items raised by this batch
+
+Per the brief, every phone-only fact goes to `notes/phone_ledger.md`. This batch generated:
+
+| Row | Question that only a phone call settles |
+|---|---|
+| D113 | The **per-funeral maximum** for Durham's Funerals and Burials benefit — unpublished on durham.ca (2,409-URL sitemap grep), in the budget books, and in HSSC agendas. Call 905-666-6239. |
+| D130 / D131 / D132 | Ontario Shores publishes **no phone** on any of the three service pages, and none in the served body of `/contact-us`. Route is a referral form only. |
+| D247 | Whether the DRPS **Vulnerable Person Registry is free** — the page never says. Also whether the Autism Registry is separate or a sub-form. |
+| D004 | The Whitby Accessibility Improvement Grant's **dollar maximum and deadline** — on neither the policy page nor the site; only in the 183 KB PDF or by phone. |
+| D016 | **Adapted swim times** at Diane Hamre — not published; call 905-623-3379 or read the swim schedule. |
+| D015 | Whether Clarington still accepts **Access 2 cards** — the claim rests on a December 2024 news post and is not restated on any current page. |
+| D093 | Whether DWWAP is **taking new registrations** — its home page and its events page contradict each other. Call 905-430-1665. |
+| D129 | The **current class price** — two witnesses give $9.75 and $10/$13, and the organisation's own site no longer publishes one. |
+| D239 | Whether the Distress Centre line is genuinely **24/7** — the phrase is not on the page the row cites. Also when the suspended **call-out program** resumes. |
+| D277 | The GAP Clinic's **referral route and qualifying criteria** — both unpublished. |
+| D105 | The **financial criteria** for child-care fee subsidy — the page says they exist and does not state them. |
+
+---
+
+## Leads and new candidates surfaced (for the orchestrator, not shipped here)
+
+- **North House** — the Region's named year-round ID-replacement service for **Uxbridge, Scugog and
+  Brock**; 289-640-1929 / 705-432-8654 ext. 103. The only northern door on the D264 page. *(0 hits
+  in `data/`.)*
+- **DRPS Autism Registry** — a second, separate police registry, arguably more useful to our
+  population than the VPR.
+- **Precious Minds — Fitness Zone Gym Program, with Curves, Uxbridge** — funded 2025 by the Region's
+  parasport fund; northern, disability-specific. *(0 hits in `data/`.)*
+- **Ajax Snow Removal Assistance Program** — the Ajax counterpart to D008 (Pickering), with an
+  explicit physical-disability route by doctor's note.
+- **Community Care Durham Adult Day Program** — Clarington, Whitby, Pickering and **Uxbridge** at
+  $40.75/day; folded into D106 here but deserves its own row.
+- **Grove School Secondary Support Program (17-21)** — Ontario Shores with the DDSB, self-referral.
+- **Community Living Durham North** — the northern developmental-disability agency, named on the
+  DCDSB list; the reason D203 must not be written as Durham-wide.
+- **Durham Rowing Club (Port Perry)** — adaptive rowing, northern.
+- **Durham Attack sitting volleyball** — free Friday-night drop-in, age 10+, Oshawa area.
+- **All Abilities League – Oshawa Kicks Soccer Club**, **Challenge League Sports**.
+- **Abilities Centre Membership Assistance Program**, **Sensory Room**, **Therapeutic Recreation**
+  stream — three separable rows inside D087.
+- **MNO Developmental Services and Support Program** — the clinical sibling of D244.
+- **CDCD "North Durham Social Development Council"** — a northern arm of the Region's social
+  planning council.
+- **AAARD Committee** — 24 named member organisations including all eight municipalities; the
+  single best cross-municipal lead list found in this batch (see D177).
+- **DTC navigation organisations** — seven federally funded bodies named on the Region's own DTC
+  page (see D264).
+
+---
+
+## Instrument notes for the wave
+
+1. **A strict `Accept-Encoding` header makes live sites look dead.** Sending an explicit
+   `Accept-Encoding: gzip, deflate, br` alongside `curl --compressed` produced **200 responses with
+   ZERO-BYTE bodies** on `oakridgeshospice.com`, `cfmws.ca`, `johnhoward.on.ca`,
+   `metisnation.org`, `danceinclusionprog.wixsite.com`, `dwwap.com` and `dogguides.com` — seven
+   live sites, including a residential hospice. Omitting the header fixed all seven. **A sweep with
+   that header set would have recorded seven false deaths in one batch.**
+2. **A body is not a status, again, in both directions.** Measured here: a **53,911-byte 404**
+   (durham.ca), an **8,393-byte 404** (drps.ca), a **28,623-byte 404** (ajax.ca), a **24,035-byte
+   404** (dogguides.com) — and a **167-byte 404** on the same CCD host that serves 183 KB PDFs.
+3. **The uploads directory beats the WAF.** `communitycaredurham.on.ca` 403s every page route to a
+   full browser header set *and* to WebFetch (Cloudflare-class), but serves
+   `/wp-content/uploads/**` at 200. That is how the CCD Adult Day Program fact sheet was recovered.
+4. **Sitemaps re-derive dead URLs at zero search cost.** Three of this batch's 404s
+   (`drps.ca/vulnerable-person-registry/`, `dogguides.com/programs/`, and the missing Ajax PECS URL)
+   were repointed from `sitemap.xml` / `page-sitemap.xml` without spending a WebSearch.
+5. **Two register rows (D122, D277) are extractor defects** — their `name` fields are sub-headings
+   and their `rationale`/`already_carried` fields concatenate several unrelated findings. Both were
+   recoverable only by opening `05_news.md`, exactly as the wave brief predicted.
