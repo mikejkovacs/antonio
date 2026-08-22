@@ -2242,3 +2242,36 @@ area that has not shipped yet, that absence is the expected state, not a defect*
 `<area>_pool_v2.csv` as well as `data/`. `data/` answers "does the live product know this"; the
 pool answers "did this wave find it". Only the second is a finding about the sweep, and it is the
 one an agent inside the wave is usually trying to make.
+
+## 129. `ottawa.ca` is Imperva-fronted: HTTP 200 with a challenge body, at every header level
+
+**Measured 2026-08-22** on `https://ottawa.ca/en/family-and-social-services/childrens-services`:
+
+```
+plain curl                 200,   212 bytes    <- challenge stub
+full browser header set    200, 1,052 bytes    <- still the challenge
+curl with a cookie jar     200,   212 bytes    <- still the challenge
+r.jina.ai                  200, 5,884 bytes    <- the real page
+```
+
+**A "LOADED-OK 200" note on any `ottawa.ca` URL is very likely a challenge page, not evidence.**
+This is the most consequential instance of "a body is not a status" the wave has found, because
+ottawa.ca is the primary source for a large share of Ottawa's rows and the failure is silent at
+every header level a finder would normally escalate through.
+
+Working route: `curl -sS "https://r.jina.ai/https://ottawa.ca/<path>"`. Use it as one client in a
+rotation, not a default — it has six measured failure modes in this project, and a load-bearing
+fact (a dollar figure, a deadline, an eligibility gate) should be confirmed verbatim rather than
+trusted to its layout.
+
+**Also relocation, not closure:** the City has moved two whole subtrees — Community Funding, and
+Long-term care + Residential Services Homes, both now under `/housing-and-homelessness`. Several
+finder-typed URLs are dead by relocation. **Check the new location before writing an absence.**
+
+**Escalation ladder for a blocked host, now measured three ways in this wave** — they are
+genuinely different and trying them in order costs almost nothing:
+1. **plain curl** → the branded 15,482-byte 403 (`epilepsysco.org`, `vswr.ca`) needs only step 2;
+2. **full browser header set** → clears that class, and does nothing for the next two;
+3. **`r.jina.ai`** → clears Imperva on ottawa.ca;
+4. **a real browser** → the only thing that clears Cloudflare (`wrfn.info`, `dafrs.com`), and even
+   then it timed out three times on one host.

@@ -1875,3 +1875,231 @@ domain is `scugogfirstnation.com`; Grandview Kids is the LEAD AGENCY for prescho
   Scugog, Uxbridge, Whitby.** DRPS is the police service for the entire Region, so this claim needs
   no northern-township corroboration; jurisdiction supplies it.
 - **Dated facts:** none.
+
+### D251 Parkinson Canada — Durham Region
+- **VERDICT:** SHIP-THIN
+- **Six tests:**
+  1. *Entity* — Parkinson Canada, a national charity. Two witnesses: the healthline record (id
+     161028) and the charity's own live site. PASS for the national body; **see test 3 for the
+     Durham grouping.**
+  2. *URLs* — healthline record **200, 19,513 bytes**, full record read.
+     **⚠ The row's path-move finding is CONFIRMED first-hand:** `parkinson.ca/support-groups/`
+     **200 but redirects to `parkinson.ca/resources/support-groups/`** — my fetch of the old path
+     recorded `url_effective = https://www.parkinson.ca/resources/support-groups/`. **Store the
+     destination.** PASS.
+  3. *Catchment* — record's *"Area Served: **Durham Region**"* confirmed verbatim, and it lists the
+     sibling groupings (Durham Region · Brighton · Haliburton · Northumberland · Peterborough ·
+     Kawartha Lakes). ⚠ **No meeting town, address or time is published anywhere** — not on the
+     record, not on parkinson.ca. So "Durham Region" is a service-area label with no located
+     service behind it. **Under the Durham addendum this cannot be written as reaching Brock,
+     Scugog or Uxbridge.**
+  4. *Population* — *"For people living with Parkinson's disease and their **carepartners**"*, and
+     the row's key sentence is confirmed verbatim: *"Some groups are subject specific (**young
+     onset**, newly diagnosed and care partners) while others are more general."* **Young onset is
+     what puts a body usually read as seniors-facing inside the 0–65 bound**, and the reasoning is
+     sound. ⚠ Small drift worth carrying: **parkinson.ca's own current page says "early onset"**
+     where the healthline record says "young onset". Same thing, two labels — carry both so a
+     search on either finds it. PASS.
+  5. *Contact* — **1-888-664-1974** and **support@parkinson.ca** confirmed on **both** the record
+     and parkinson.ca ("Toll free support line: 1-888-664-1974 **Mon. to Fri. 9 a.m. to 4 p.m.
+     ET**"). Admin address c/o Parkinson Canada, 4211 Yonge St, Suite 316, Toronto M2P 2A9;
+     *"Wheelchair Accessible"*; **Karen Lee, President and CEO, ceo@parkinson.ca**.
+     ⚠ **Read the labels — parkinson.ca also publishes 1-888-664-1973 and 1-800-565-3000 on the
+     same page.** Only **1-888-664-1974** is the support line. Publish that one and nothing else.
+     PASS.
+  6. *Currency* — **improved on the row, but still the weak leg.** The record carries its own
+     review date: *"This information was **last completely updated on April 17, 2026**"*, footer
+     *"© 2026, **Ontario Health atHome**"*. So it is a four-month-old registry review, not an
+     undated one. **But a registry is strong for existence and weak for currency, and there is
+     still no dated first-party artifact for the Durham grouping.** `low` on the located service is
+     why this ships THIN.
+- **What moved:**
+  - **The redirect is confirmed and the destination path must be stored** (test 2).
+  - **The review date April 17, 2026 is new evidence the row did not have** — it partially answers
+    the finder's "verifier must confirm the group still meets", but only partially: a directory
+    reviewing its own record is not the group confirming it meets.
+  - **"Young onset" vs "early onset" naming drift** — carry both.
+  - **Two decoy phone numbers on the charity's own page** — carry only 1-888-664-1974.
+  - **The route sentence is the row's most valuable content and it is confirmed verbatim:**
+    *"Application: **Call for information or to connect with the current local volunteer contact
+    for the support group**"* and *"Meetings: **Contact Parkinson Canada for both in-person and
+    online support group listings**."* The local contact is a rotating volunteer and is
+    deliberately unpublished — **a family cannot self-serve and must call.** Say that plainly
+    rather than implying a listing exists.
+  - *"Fees: **No fees**"* confirmed verbatim.
+  - **Language detail worth keeping:** *"English * French * Chinese (Mandarin)"*, with *"French
+    reception, programs, and publications"* — a genuine French-language route, and the only other
+    one in this batch besides D252.
+  - **Corroboration collapses to one backend for the Durham grouping.** The healthline record is
+    the only source that says "Durham Region" at all; parkinson.ca's page describes a national
+    network with no Durham entry I could read. **Fourth row in this batch resting on the Ontario
+    Health atHome healthline backend** (with D089, D204, D095).
+- **Catchment, per municipality:** "Durham Region" per the index. **No town, venue or time is
+  published for any Durham group.** Write it as "Parkinson Canada says it runs groups in Durham
+  Region; where and when is not published — call 1-888-664-1974 to be connected to the local
+  volunteer." Do **not** assert northern access.
+- **Dated facts:** the record's own *"last completely updated April 17, 2026"* — carry it as the
+  freshness stamp, not as a service date. **Whether a Durham group is currently meeting is not
+  settled** — see the final message.
+
+### D266 Lions Foundation of Canada Dog Guides
+- **VERDICT:** SHIP-WITH-CORRECTION
+- **Six tests:**
+  1. *Entity* — Lions Foundation of Canada Dog Guides, a national charity, Oakville. Two
+     witnesses: its own site and the Central East Healthline record (id 13414) filing it under both
+     Durham West and Durham North East. PASS.
+  2. *URLs* — **⚠ this row is a live demonstration of test 2 and the finder handled it correctly.**
+     `dogguides.com/get-a-dog-guide/` **200, 44,432 bytes** — the working page. `dogguides.com/`
+     **200, 41,652 bytes**. **`dogguides.com/programs/` — 404, with a 24,033-byte body.** I
+     re-confirmed the 404 independently; a fat body is not a status, exactly as the wave brief
+     says. ⚠ Also note: **the apex serves an empty body over HTTP/2 with brotli and only yields
+     content over HTTP/1.1** — an `https`-only, HTTP/2 check would have recorded this live national
+     charity as dead. PASS.
+  3. *Catchment* — **all of Canada**, so all eight Durham municipalities. Training is **residential
+     in Oakville**, which is the real constraint. PASS.
+  4. *Population* — **confirmed verbatim, all seven programmes with their published ages**, and
+     they differ by programme: *Hearing* **16+** deaf or hard of hearing · *Seizure Response*
+     **14+** with intractable epilepsy · *Service* **14+** with a physical or medical disability ·
+     *Autism Assistance* **children ages 3–12** · *Diabetes Alert* **14+** with type 1 diabetes ·
+     *Canine Vision* **14+** blind or visually impaired · *Facility Support* for professional
+     agencies, not individuals. PASS.
+  5. *Contact* — ⚠ **the row gives only a street address. The site publishes a phone: (905)
+     842-2891.** Add it. Address **152 Wilson St, Oakville ON L6K 0G6** confirmed. PASS after
+     correction.
+  6. *Currency* — site footer **"© 2026 Lions Foundation of Canada Dog Guides"** — a current-year
+     first-party date. PASS.
+- **What moved:**
+  - **The phone number, per test 5.**
+  - **⚠ THE ROW'S OWN AGE CORRECTION IS CONFIRMED, AND IT MATTERS.** The earlier finder file
+    recorded *"Seizure Response **10+**"*; the organisation's own current programme page says
+    **"14 years or older"**. **Both sides quoted, and the live page wins: carry 14+.** A family
+    told 10+ would apply for a 10-year-old and be refused.
+  - **The Autism Assistance ceiling of 12 is the cruellest published fact in the batch and must be
+    stated up front, not buried:** *"Autism Assistance Dog Guides assist **children (ages 3-12)**
+    on the autism spectrum."* **A Durham parent of a 13-year-old autistic child cannot apply to
+    that programme at all** — and, because Service and Seizure Response start at 14, a 13-year-old
+    is in a **one-year gap where no Dog Guides programme is open to them**. Nobody has written that
+    down and a family will hit it.
+  - Confirmed as written: **free of charge**, residential training in Oakville, follow-up care
+    provided, and the three-step route (*applicant's online application → an online application
+    completed by a **physician** → wait list*), with waits *"often between 4 months – 1.5 years."*
+    The physician-completed second application is the step families do not expect.
+  - The row's framing of value is right and worth keeping: a placement worth tens of thousands of
+    dollars, where **the family's only real cost is getting to and staying in Oakville**.
+- **Catchment, per municipality:** national, therefore all eight — but the **service is delivered
+  in Oakville**, so for a Brock or Uxbridge family this means residential training roughly 130 km
+  away. Say the travel out loud rather than reporting "serves all of Durham."
+- **Dated facts:** the wait of "4 months – 1.5 years" is a duration; phrase as a range from
+  application, true in any window.
+
+### D271 Community Care Durham — Community Food Box (Fresh Food Box)
+- **VERDICT:** SHIP-WITH-CORRECTION
+- **Six tests:**
+  1. *Entity* — Community Care Durham, a charity. Three witnesses: its own site, the Central East
+     Healthline record (id 194634), and **its named membership in the Durham Ontario Health Team's
+     19 signatories** (D242) — the third is independent of both the first two. PASS.
+  2. *URLs* — **⚠ method correction, and it removes a dependency.** The row says the origin *"403s
+     to curl (Cloudflare)"* and had to be read through `r.jina.ai`. **Today the origin loads
+     directly: `communitycaredurham.on.ca/services/community-food-box/` returns 200, 47,446 bytes
+     to a plain curl with a complete browser header set over HTTP/1.1** — and the `r.jina.ai`
+     proxy the row depends on now returns **403** itself. **Retype the origin URL and drop the
+     proxy.** Also live: `/services/` **200, 44,999**, `/` **200, 56,809**, and the Caredove intake
+     `search.caredove.com/service/23904/request` **200, 22,373**. PASS.
+  3. *Catchment* — **region-wide, and this one genuinely passes the northern test** on the
+     operator's own words plus a physical northern office: *"**Available for all residents of
+     Durham Region!**"*, with an office at **Port Perry/Scugog, 16100 Old Simcoe Rd, 905-985-2294**.
+     Delivery is free region-wide. PASS.
+  4. *Population* — **the row's conflict-handling is correct and I confirm both sides.** The
+     operator's own page says **"Available for all residents of Durham Region!"** with no gate at
+     all. The healthline record narrows it to *"Adults with needs related to aging or physical or
+     mental health."* **Carry the operator's sentence for the food box; carry the index's as the
+     agency-level population.** CCD's own framing of the agency is people **16 and over** and their
+     caregivers. PASS.
+  5. *Contact* — **1-888-255-6680** confirmed verbatim on the operator's page, twice.
+     ⚠ **A second number appears on the same page — 905-668-6223 — which the row does not carry
+     and which I could not label from the page.** Do not publish it until its label is known; send
+     it to `notes/phone_ledger.md`. Office list confirmed as in the row. PASS.
+  6. *Currency* — re-read live today; a current seasonal produce list and named current suppliers.
+     PASS.
+- **What moved:**
+  - **The Cloudflare/proxy dependency is gone** (test 2) — the most useful change for whoever
+    maintains this row, because a row that can only be read through a third-party proxy will
+    silently rot when the proxy blocks.
+  - **The second unlabelled phone number** (test 5).
+  - **Everything else in the row reproduces exactly**, and it is one of the best-written rows in
+    the batch. Confirmed verbatim: **Regular box $39.00 · Small box $25.00 · "There is no charge
+    for delivery"**; delivered **every Friday** by CCD staff and volunteers or picked up at the
+    **Whitby** location; **orders by Thursday at noon a week before delivery**; available
+    **weekly, bi-weekly or as needed**; contents **1 dozen fresh eggs from White Feather Farms, 1
+    litre of 1% Kawartha Dairy milk, 1 loaf of freshly baked whole wheat bread from Bun King (not
+    in the Small Food Box)**, plus locally sourced seasonal produce.
+  - **The route is confirmed as low-barrier and that is the point:** call **1-888-255-6680** or
+    request a telephone intake through Caredove. **No referral required for the food box** — the
+    Ontario Health atHome referral applies to CCD's adult day programme, not to food. The page's
+    own line: *"Order a Food box by Thursday at noon for FREE delivery the following Friday."*
+  - One small precision the row could add: the bread exclusion is the only difference the page
+    publishes between the $39 and $25 boxes, so a family choosing on price is choosing bread.
+- **Catchment, per municipality:** **all eight, delivered.** Pick-up is Whitby only. Offices:
+  Pickering/Ajax (1420 Bayly St #6, 905-837-0896) · Whitby/Oshawa (20 Sunray St #1, 905-430-1506) ·
+  Clarington (2440 Hwy 2 #1, inside Garnet B. Rickard Rec Complex, Bowmanville, 905-623-8210) ·
+  **Port Perry/Scugog (16100 Old Simcoe Rd, 905-985-2294)**. ⚠ **Brock and Uxbridge have no CCD
+  office**; they are served from Port Perry and by region-wide delivery. That is the honest
+  northern statement.
+- **Dated facts:** the order cycle is **Thursday noon → the following Friday**, recurring weekly.
+  Phrase as a recurring cycle, never as a single date.
+
+### D233 Durham Region Para Sport & Recreation Opportunities Fund (+ the Legacy Fund)
+- **VERDICT:** SHIP-WITH-CORRECTION — as **routing knowledge**, not a family row, exactly as the
+  finder recommends
+- **Six tests:**
+  1. *Entity* — Durham Community Foundation, **registered charity 898797931RR0001**, in partnership
+     with the Region of Durham. Registry-grade. PASS.
+  2. *URLs* — parent `durhamcommunityfoundation.ca/` **200, 76,246 bytes**; `/parasport/` **200,
+     90,511**; `/parasport-application/` **200, 479,615**. All three checked individually.
+     ⚠ All three returned **empty bodies over HTTP/2 with brotli** and only yielded content on an
+     HTTP/1.1 retry — same trap as D266. PASS.
+  3. *Catchment* — *"**Durham Region-based organizations supporting residents of Durham Region**"*,
+     confirmed verbatim, and **the published grantee list evidences the north directly** — see
+     below. PASS.
+  4. *Population* — disability-scoped throughout: *"to support **parasport** activities, programs,
+     equipment and events offered within the Region of Durham"*, with the criterion *"Application
+     will **increase opportunities for participation in para or adapted sport** for residents of
+     Durham Region."* PASS.
+  5. *Contact* — **905-430-6507**, 2-157 Harwood Avenue North, Box 250, Ajax, Ontario L1Z 0B6.
+     PASS.
+  6. *Currency* — `wp-json` modified **2026-05-30**; a **2025** grantee list published; next
+     application stream stated. PASS.
+- **What moved:**
+  - **The finder's central judgement is right and should be honoured: this is ORGANISATION-FACING.**
+    Eligible applicants are *"Charitable organizations (non-profit organizations must partner with
+    a registered charity)"*. **A family cannot apply.** Ship it as routing knowledge — "the
+    programme your child uses may be funded from here; ask the programme, not the foundation."
+  - **The grantee list is the actual asset, and it is northern-township evidence.** Confirmed
+    verbatim from the live page: *Abilities Centre* (Eagles wheelchair basketball — latex-free
+    basketballs and a youth wheelchair basketball tournament) · *Golf Canada* (equipment and coach
+    training for First Tee) · *ParaSport Ontario* with **Pickering Pickleplex** (pilot Para
+    Pickleball with paddles and sport wheelchairs) · **Precious Minds Support Services — the
+    *Fitness Zone Gym Program*, "an accessible workout initiative for youth and adults with
+    developmental disabilities, in partnership with **Curves, Uxbridge**"** · *WindReach Farm*
+    (cycling, archery, bocce and yoga). Earlier round: *Abilities Centre* · *Durham College
+    Athletics* (sitting volleyball equipment) · **J. Clarke Richardson Collegiate — a racing
+    wheelchair for a Grade 9 student with cerebral palsy** · *Lacrossing Barriers* · *Precious
+    Minds* (Fitness Zone **Swim** Program).
+    **Precious Minds' Uxbridge gym partnership is a concrete, funded, named northern service** —
+    and it corroborates the Durham addendum's statement that Precious Minds is the north's
+    footprint. **Precious Minds is not a row in this batch and should be.**
+  - **The two funds are different instruments and the row runs them together.** The **Opportunities
+    Fund** is a *flow-through* fund (*"has already provided **$22,616.20** in grants since
+    inception"*); the **Legacy Fund** is a *permanent endowment* *"to be invested by DCF with
+    interest earned to be granted annually in perpetuity."* One spends, one endows.
+  - The **$145,579 raised against a $60,230 target** is a fundraising figure, not a grant pool —
+    do not let it read as money available to applicants.
+  - The fund exists as *"a legacy of hosting the **Durham Region 2023 Ontario Parasport Games**"* —
+    useful provenance.
+- **Catchment, per municipality:** grants evidenced in **Whitby (Abilities Centre), Ashburn/Whitby
+  (WindReach), Pickering (Pickleplex), Ajax (J. Clarke Richardson CI), Oshawa (Durham College) and
+  Uxbridge (Precious Minds/Curves)**. **Six of eight; Brock and Scugog have no evidenced grant.**
+  That is the honest per-municipality statement and it should not be rounded up to "all eight".
+- **Dated facts:** ⚠ *"The application stream will open **September 1, 2026**."* That is **ten days
+  from today** and **has not happened yet**. Phrase as **"the next application stream opens 1
+  September 2026"** — and note it is a date organisations act on, not families.

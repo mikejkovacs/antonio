@@ -1885,3 +1885,565 @@ north-west Durham runs on York-region health infrastructure; MSIFN by member-com
   assistance shelter maximums that the Region re-posts each July; the figures in the October 2023
   Guidelines are illustrative, not current."* Do not quote $1,284 or $556 as today's numbers, and do
   not quote the register's AMRs without the year they were read.
+
+---
+
+### D178 — AMENDMENT discovered while verifying D213 (fold into the D178 verdict above)
+⚠ **The Region of Durham now runs its own Hidden Disabilities Sunflower programme, and it is the
+answer for a northern family.** Found in durham.ca's own navigation while verifying D213, then read
+first-party at `durham.ca/living-here/accessibility/sunflower-program/` (**200, 24,396 b**):
+- *"Region of Durham offers Sunflower pins **free of charge**. Customers can request a pin by
+  completing the online Hidden Disabilities Sunflower Program Service Request, emailing
+  **311@durham.ca** or by **calling 3-1-1**."*
+- *"Requests are **limited to one per person** and are available to **Durham Region customers
+  only**."* A staff member may contact you to confirm.
+- ⭐ **Recognised at four Regional front counters, and one of them is in the north:** 605 Rossland
+  Road East, **Whitby** · 140 Commercial Avenue, **Ajax** · 200 John Street Unit C1a, **Oshawa** ·
+  **2 Campbell Drive, Unit 301/305, UXBRIDGE.**
+- **Consequence for D178:** Ajax's row stands ("first municipality in Durham to adopt", pin/lanyard/
+  wristband, 905-619-2529 ext. 3347) — **but a Brock, Scugog or Uxbridge family should be routed to
+  3-1-1, not to Ajax.** The Region gives **pins only**; Ajax gives a **choice of three items**. Write
+  both, and do not let "Ajax was first" imply "Ajax is the only place."
+- This is the DURHAM addendum working in the family's favour: the region-wide claim is real here
+  because the Region publishes a **northern counter and a toll-free-equivalent 3-1-1 route**.
+
+---
+
+### D125 Durham Region Challenger Baseball (DRCB)
+- **VERDICT:** SHIP-WITH-CORRECTION
+- **Six tests:**
+  1. Entity — **Durham Region Challenger Baseball**, constituted as **a Division of the Whitby Minor
+     Baseball Association**, in partnership with **Little League Canada, Baseball Canada and
+     JaysCare**. Two independent backends: WMBA's own site and the **ParaSport Ontario club
+     registry** (a recognised provincial sport federation). ✓
+  2. URLs — `whitbybaseball.ca/` **200, 18,217 b** · `/content/challenger-baseball` **200, 16,232 b**
+     · `/content/financial-assistance` **200, 16,430 b** · `parasportontario.ca/clubs/whitby-challenger-baseball`
+     **200, 99,692 b** (the finder saw a 406-with-full-body; it serves 200 to a full browser header
+     set — the wave brief's "branded 403/406 yields to complete headers" case).
+  3. Catchment — *"We are very excited to offer Challenger Baseball to **all our young athletes in
+     Durham Region**."* See Catchment — this is a welcome sentence, not an eligibility rule.
+  4. Population — *"specifically designed to empower **children and youth living with physical and/or
+     cognitive disabilities**."* In-population.
+  5. Contact — **durhamregionchallengerbaseball@gmail.com** (Lynn Greco, League Coordinator DRCB);
+     Jeff Canning, President WMBA; WMBA, P.O. Box 81, Whitby L1N 5R7. ⚠ **The register's caution
+     about "a stray space" in the address is an HTML line-wrap artifact** — the page breaks it as
+     `durhamregionchallenger` / `baseball@gmail.com`. **The real address has no space.** Resolved.
+  6. Currency — ⭐ news items dated **Monday, 17 August 2026** — **five days before this check** —
+     and 12 August 2026. Footer © 2026.
+- **What moved:**
+  - ⭐ **The cost picture was "not published" and is now four named routes.** WMBA's own financial
+    assistance page lists: **KidSport** · **Canadian Tire Jumpstart** · **Their Opportunity** · and
+    the **WMBA Subsidy Policy** — *"funds used by the WMBA towards a specific player's registration
+    and/or **surcharge** fees for a specific reason."* The Challenger programme's own fee is still
+    unpublished, but a family now has four doors instead of none.
+  - ⚠ **A condition attached to one of those doors, and it is exactly the Waterloo-class clause:**
+    *"Their Opportunity hosts a unique **Giveback Program where children receiving funding are
+    required to 'pay it forward' within their community**."* Accepting the money creates an
+    obligation. Their Opportunity's own site confirms it with a **"SUBMIT YOUR GIVEBACK"** function.
+  - ⭐ **A live, actionable dated fact the register treats only as currency evidence:
+    "2027 Registration is open"**, posted 17 August 2026. A family reading this row today can act.
+  - **Completion — the programme's own description of what it teaches**, which is what a parent is
+    deciding on: *"teamwork, communication, determination, resiliency, inclusion, support and
+    courage"*, with *"buddies who are assigned on a **one for one basis**"*, on *"our **new accessible
+    diamond**"*, and *"the focus is on having fun instead of **keeping score**."*
+  - **Confirmed:** the ParaSport Ontario registry does carry the entity as *"**Whitby** Challenger
+    Baseball"* — the finder's correction of the registry's name and scope is right, and the
+    first-party WMBA announcement (*"DRCB will be a Division of WMBA"*) is the authority.
+  - **Confirmed:** ages still published only as *"children and youth"* — no numeric band. The
+    finder's `medium` on ages stands; do not import the Barrie sibling's numbers.
+- **Catchment, per municipality:** ⚠ **Whitby in fact; "Durham Region" in aspiration.** The only
+  geographic sentence is a welcome — *"to all our young athletes in Durham Region"* — and there is
+  **no eligibility rule excluding or including anyone by municipality**. Games are played on one
+  accessible diamond in Whitby. Under the DURHAM addendum this is a 21%-class claim: **there is no
+  Brock, Scugog or Uxbridge evidence, and a northern family plays only if they drive to Whitby
+  weekly.** Write it as *"based in Whitby, open to families from across Durham; all play is in
+  Whitby."*
+- **Dated facts:** **2027 registration is open as of 17 August 2026** — phrase with the date, because
+  it will close. Season references should carry their year.
+
+---
+
+### D162 Parasport Games Legacy Fund Grant
+- **VERDICT:** SHIP-THIN
+- **Six tests:**
+  1. Entity — ⭐ **the finder's open leg is now closed, and a second backend exists.** The finder
+     insisted a first-party page *"MUST be [loaded] before this ships."* I loaded the administrator's
+     own site: **theiropportunity.com 200, 258,271 b**, publishing **charitable registration
+     843051459 RR0001** and describing itself as *"a **national children's charity** that delivers &
+     subsidizes local sport."* Separately, a **Region of Durham news release** exists titled *"New
+     Parasport Games Legacy Fund Grant to help children and youth participate in parasport
+     programs."* Org domain + CRA charity number + a government release. ✓
+  2. URLs — `pickeringfc.ca/page/show/6291281-all-abilities-grants-and-subsidies` **200, 13,367 b**
+     (second-party) · `theiropportunity.com` **200** (first-party administrator) · ⚠
+     **`sportdurham.ca` redirects to `durham.ca/tourism/explore-engage/sport-tourism/` (200, 17,014 b)
+     and that page carries NO mention of parasport, the Legacy Fund or Their Opportunity.** The
+     founding body publishes nothing about its own grant.
+  3. Catchment — *"to help alleviate registration costs for children and youth to participate in
+     Parasport programs **in Durham Region**."* All eight in principle.
+  4. Population — *"allowing more **children with disabilities** to enjoy the benefits of
+     participating in Parasport programs."* In-population.
+  5. Contact — **program@TheirOpportunity.com**, plus — new — an **"APPLY FOR SUBSIDY / LOG IN"
+     online portal** on the administrator's own site. The register had only the email.
+  6. Currency — ⚠ **the weak leg, and now precisely characterised.** The grant *"was created
+     following the **2019** Durham Region Ontario Parasport Games"*; the administrator is
+     unambiguously live; but **Sport Durham's own current page does not mention the fund**, so no
+     first-party page confirms it is still open.
+- **What moved:**
+  - ⚠ **A confusable second fund, and this is the most useful thing I can add.** Durham has **TWO**
+    parasport funds and they are easy to merge by mistake:
+    - **This one** — Parasport Games Legacy Fund Grant, from the **2019** Games, Sport Durham +
+      Their Opportunity, **up to $500 annually per child**, paid **to FAMILIES** for registration.
+    - **A different one** — the Region of Durham with the **Durham Community Foundation**: a **Para
+      Sport & Recreation Opportunities Fund (~$25,000 available)** and a **Legacy Fund with a maximum
+      $3,000 per ORGANIZATION per year**. That one funds **clubs, not families**, and there is also a
+      **2023** Ontario Parasport Games legacy in the mix.
+    **Do not let a family apply to the organisation fund.** Keep them as separate rows with the
+    beneficiary named in each.
+  - **Completion — a processing time, published first-party:** *"due to the high volume of
+    applications, it may take **up to 6 weeks** for us to complete the evaluation process."* A family
+    registering for a season needs to apply six weeks out.
+  - **Completion — the Giveback obligation** (same as D125): Their Opportunity *"promote[s] a
+    lifestyle of giving back"* and runs a **"SUBMIT YOUR GIVEBACK"** process. Money with a condition.
+  - **Why SHIP-THIN rather than SHIP-WITH-CORRECTION:** the fund's specific terms — the name, the
+    **$500 annually per child**, the Sport Durham origin — still rest on **one witness**, and it is a
+    **second-party** page (a soccer club's grants list). The administrator's site confirms the
+    administrator, the application route and the charity number, but **does not name this fund**. Ship
+    thin with the amount flagged as single-witness, and put a call to program@TheirOpportunity.com
+    on `notes/phone_ledger.md` to confirm the fund is still open and the $500 still current.
+  - ⭐ **A rich adjacent set on the same Pickering FC page, all disability-keyed, none in this batch:**
+    **For the Love of a Child** (assistive devices not fully covered by ADP or private insurance;
+    bath/car/feeding chairs; day camps) · **KidSport Ontario** (18 and under) · **Holland Bloorview
+    Family Support Fund** (usable *"for program registration outside of Holland Bloorview"*) ·
+    **Easter Seals Recreational Choices Funding** (*"children and youth with physical disabilities
+    **5 to 18** years of age who are **not** attending an Easter Seals camp… **up to $250** per
+    child/youth"*) · **Ontario Federation for Cerebral Palsy** assistive-devices and activity funding
+    for registered members · **PFC All Abilities Soccer Subsidy** · the **Lucas MacIsaac Memorial
+    Volunteer Scholarship**. The last two are Durham-local and worth raising.
+- **Catchment, per municipality:** Durham Region for the grant; **no northern evidence and none
+  needed** — it is a subsidy applied for online and paid toward a registration fee, so a Brock family
+  applies the same way. What varies in the north is whether there is a parasport programme nearby to
+  spend it on. Say that rather than implying uniform benefit.
+- **Dated facts:** *"created following the 2019 Durham Region Ontario Parasport Games"* — a past
+  origin, phrase in the past. **$500 annually per child** carries no effective date and is
+  single-witness; attach "as published on the Pickering FC grants page, read 22 August 2026."
+
+---
+
+### D167 Sunshine Learning Centre Inc.
+- **VERDICT:** SHIP-THIN
+- **Six tests:**
+  1. ⚠ **Entity — this is the failing leg and it is why the verdict is THIN.** The only witness is the
+     organisation's **own domain**. It is a private company (`Inc.`), so no CRA charity number exists;
+     the correct second leg is an **Ontario Business Registry entry**, which I did not obtain. Two
+     published street addresses and a named collaboration (**The PsychoEd Clinic**) are suggestive but
+     are not a registry. **The one thing this row needs before it is fully verified is a business
+     registry check.** Recorded as the open gap rather than papered over.
+  2. URLs — `sunshinelearningcentre.com/` **200, 7,084 b**. ⚠ Note: the finder recorded **22,459 b**;
+     my fetch served **7,084 b** of the same content — a size difference, not a content difference.
+     Size is not a fingerprint; the prose matches.
+  3. Catchment — **Ajax and Whitby**, two published addresses: *"Located in Ajax and Whitby."*
+     504 Kingston Road West, Ajax L1T 3A3 · 24 Baldwin St, Whitby L1M 1A2.
+  4. Population — ⚠ **narrower than "disabilities": it is autism-centric.** ABA is *"especially for
+     individuals with **autism**"*; group programmes are *"children with **autism** (ages 7-17)"*; OT
+     *"helps your child **with autism**."* In-population, but do not describe it as a general
+     disability clinic.
+  5. Contact — two street addresses in the footer; a published **`/waitlist`** route. No phone in the
+     served body. Thin.
+  6. Currency — a live `/waitlist` route and an active `Join Our Team` hiring page; ⚠ **no date
+     anywhere on the page.** The finder's "weakest leg" call is right.
+- **What moved:**
+  - **Completion — the register lists three or four services; the site publishes EIGHT lines:**
+    **ABA/IBI Therapy** · **Group Programs (autism, ages 7–17** — emotional regulation, understanding
+    others' emotions, coping strategies, social interaction, relationships) · **Speech Therapy**
+    (registered SLP, standardized assessments) · **Occupational Therapy** (registered OT — fine and
+    gross motor, **sensory regulation**, core strength) · **Behaviour Consultation** (*"Whether you
+    are a **parent** facing challenges at home or a **professional**"*) · ⭐ **Psychoeducational
+    Assessments** · **Psychotherapy Services** (Registered Psychotherapist; **CBT, DBT and EFT**;
+    autism, ADHD, anxiety, OCD) · **Life Skills** (*"teens and young adults"* — bus riding, shopping,
+    cooking, managing schedules, **self-advocacy, creating resumes, applying to school, jobs"*).
+  - ⭐ **The psychoeducational assessment line is the one to flag upward.** *"In collaboration with
+    **The PsychoEd Clinic**, these comprehensive assessments help identify academic challenges,
+    **learning disabilities, and/or ADHD**, providing valuable insight into learning profiles, IQ
+    levels, and academic strengths and challenges."* Psychoeducational assessment is a standing
+    priority for this project, and a named Durham private provider of it is a material find that the
+    register's one-line rationale buries.
+  - ⭐ **Completion — an at-home, no-travel route, which matters for the northern three:** *"We provide
+    **online training videos** designed to help you bring ABA practices into your home. Whether you're
+    a parent or a professional."* A Brock family can use that without driving to Ajax.
+  - ⚠ **Completion — the Life Skills line is a transition programme in all but name**: resumes, job
+    applications, applying to school, self-advocacy, for *"teens and young adults."* It belongs
+    alongside D101 in the 18-transition JTBD.
+  - ⚠ **A negative fact worth carrying, because a family is comparing providers:** **no BCBA or
+    supervision credential is published anywhere on the front page.** Contrast D295 (explicit *"oversight
+    by a Board Certified Behaviour Analyst"*) and D098 (the Region stating its consultants *"do not
+    require staff to be Behaviour Analysts with The College of Psychologists and Behaviour Analysts of
+    Ontario"*). Three providers, three different disclosure levels — that comparison is the useful
+    output.
+  - **Confirmed — the cost gap is real:** no fee schedule, no rate card, **and no statement anywhere
+    that it bills OAP, Passport or private insurance**. The finder's `LOW` on cost and funding routes
+    is correct and must survive into the row.
+- **Catchment, per municipality:** **Ajax and Whitby** only, for in-person services. The online course
+  library is the only part that reaches the rest of the region. No Durham-wide claim should be made.
+- **Dated facts:** none published — which is itself the currency weakness. Attach "read 22 August
+  2026" and set a short re-check interval.
+
+---
+
+### D202 Participation House Project Durham Region
+- **VERDICT:** SHIP-WITH-CORRECTION
+- **Six tests:**
+  1. Entity — Participation House Project (Durham Region). Two backends: **`phdurham.com` 200,
+     27,670 b** (re-verified live today) and the **Central East Healthline record 51147** — which is
+     published *"as a health and community service by **Ontario Health atHome**"*, a Crown agency, so
+     it is the governmental leg rather than merely an index. ✓ The register's *"8 hits, all
+     Toronto/Markham"* check is right: this Durham body is new.
+  2. URLs — `centraleasthealthline.ca/displayService.aspx?id=51147` **200, 22,013 b**;
+     `phdurham.com` **200**. Record id is **5 digits → healthline family, not a 211 skin.**
+  3. Catchment — *"Area Served: Durham Region."* See Catchment.
+  4. Population — ⚠ **the triple gate, now read in full and it contains a hard exclusion the register's
+     truncated field hid:** *"Individuals must have a physical or developmental disability **since
+     birth** and be receiving **Ontario Disability Support Program (ODSP)** and must at least **18**
+     years old."* **"Since birth" excludes any acquired disability** — a brain injury at 20, a
+     stroke, an accident. That is a decisive filter and it was cut off mid-word in the register.
+  5. Contact — ⭐ **two named staff with direct extensions, neither in the register:** **Michelle
+     Brooks, Executive Director, 905-579-5267 ext 209, mbrooks@phdurham.com** and **Sharri-Ann
+     Edmunds, Director of Operations, ext 225, sannedmunds@phdurham.com**. Main 905-579-5267, fax
+     905-579-5281, contact@phdurham.com. East Administrative Tower, 1 Jim Flaherty St, Suite 1,
+     Whitby L1N 0J2 (Gordon St and Victoria St W). Wheelchair accessible, Mon–Fri 8am–4pm.
+  6. Currency — ⚠ **the record stamp is 26 August 2025, the oldest in the sweep and now ~12 months
+     old. The finder asked for re-verification before shipping; I did it: `phdurham.com` is live and
+     serving current service content today.** So **identity and existence are confirmed as of
+     2026-08-22; the record's operational detail is a year old.** Ship on that split, not on the
+     stamp alone.
+- **What moved:**
+  - ⭐ **The register compresses this to "group homes, supported independent living and fee-for-service
+    community activation." The record publishes FOUR distinct programmes, and the fourth is the one
+    this project most needs:**
+    1. **Group Home** — *"24 hour, non-medical support to individuals in fully accessible homes.
+       Individuals are supported to **direct their own care**."*
+    2. **Supported Independent Living (SIL)** — *"Individuals live in their apartment or house and
+       receive limited staff support to increase their independent living skills including cooking,
+       budgeting, housekeeping and grocery shopping."*
+    3. **Community Activation** — fee-for-service, *"supported volunteer, life skills and recreational
+       opportunities."*
+    4. ⭐ **LIFE READINESS** — *"A **5-day summer respite program** that combines lessons, practical
+       life experiences and demonstrations. The goal is to prepare for a more independent lifestyle by
+       providing opportunities to **live away from home**, plan and direct care."* **An overnight
+       respite-plus-transition-rehearsal week.** Nothing else in this batch does that.
+  - ⭐ **Two more service lines on the organisation's own site that the healthline record omits:
+    Employment Services and FAMILY RESPITE SERVICES.** The record is not the complete picture; the
+    own site adds caregiver-facing respite.
+  - **Completion — the own site's framing is a transition frame:** *"Are you looking for services to
+    help **transition from youth into adult living**? We have organized our supports and services into
+    an easy **step-by-step service model**."*
+  - **Confirmed:** *"Most programs offered are a fee-for-service"* and *"Waiting Period - Fluctuates
+    depending on availability"*, both verbatim.
+- **Catchment, per municipality:** the record says *"Durham Region"*; the administrative site is in
+  **Whitby**. Under the DURHAM addendum: **no northern evidence.** Group homes and SIL are
+  address-bound and no addresses are published, so a Brock family cannot tell from any source whether
+  a placement exists near them. Write it as *"Whitby-based, serving Durham; specific residence
+  locations not published"* → `notes/phone_ledger.md`.
+- **Dated facts:** the record's **26 August 2025** stamp is a record date. Say *"directory record last
+  updated August 2025; the organisation's own site was confirmed live 22 August 2026."*
+
+---
+
+### D091 Enhanced Day Program (Enhanced Center)
+- **VERDICT:** SHIP-WITH-CORRECTION
+- **Six tests:**
+  1. Entity — ⭐ **the finder asked a verifier to "verify non-profit status." Answered: it is NOT a
+     non-profit.** The record's own words: *"a **fee for service provider**"*, and the organisation
+     names itself **"Enhanced Day Program Inc."** on its own site. **Private company, sliding-scale
+     fees — not charity tier.** Two backends: `edayprogram.com` **200, 122,518 b** and the Ontario
+     Health atHome healthline record 172737 (6-digit id → healthline family).
+  2. URLs — both loaded above. ✓
+  3. Catchment — *"Area Served: Durham Region"*; **Location: Pickering.** See Catchment.
+  4. Population — ⚠ **the record contradicts itself and the row must not smooth it.** *Service
+     Description*: *"support services to **youth and adults** with various disabilities and
+     developmental challenges."* *Eligibility / Target Population*: *"**Adults** with disabilities."*
+     And the Youth Camp is *"open to ages **14 years and older**."* **Youth from 14 are served
+     despite the eligibility line saying adults.** Say both.
+  5. Contact — 905-831-3103 · info@edayprogram.com · Enhanced Center, 940 Brock Rd, Unit 6, Pickering
+     L1W 2X9 (Brock Rd and Bayly Rd). Wheelchair accessible.
+  6. Currency — record stamp **18 February 2026** (weak per the brief) **plus a live 122,518-byte own
+     site read today** — a materially better currency position than the register's "WEAK".
+- **What moved:**
+  - ⭐⭐ **The register reduces this to "fee-for-service adult day program." The record publishes a
+    school-break youth camp and Saturday respite, and neither is in the register.** Verbatim:
+    *"**The Youth Camp is open to ages 14 years and older during the following school breaks:
+    summer, March break, Christmas, PA days.**"* And: *"Also offered is **transportation**,
+    **Connections Work Training program** and **Saturday respite**."* **School-break and PA-day
+    coverage plus Saturday respite is one of the hardest gaps a working caregiver faces**, and this
+    row was carrying none of it.
+  - **Completion — hours and early drop-off:** Mon–Fri **9am–3:30pm**, with **early drop off at 8am**.
+    That hour is the difference between usable and unusable for a parent starting work at 8:30.
+  - **Completion — languages: English and ASL.** An ASL-capable adult day programme is a specific,
+    scarce thing.
+  - **Completion — the route is richer than "call to apply":** *"Visit the website to complete an
+    application and **book a facility tour** time."* A tour is offered.
+  - **Completion — what the adult day programme actually contains:** *"activities to engage
+    participants in **social interaction, arts, and life skills**"*, delivered through *"a
+    family-person-centered approach"* in collaboration with families and health professionals.
+  - **Confirmed:** *"**Sliding scale**"* fees — genuinely notable, as the finder said, because most
+    peers are flat fee-for-service.
+- **Catchment, per municipality:** **Pickering** (one site, 940 Brock Rd) with *"Durham Region"* as
+  the record's area tag. Under the DURHAM addendum: **no northern evidence**, and this is an
+  attendance-based day programme in the region's south-west corner — the farthest possible point from
+  Brock. Transportation *is* offered, which is the only thing that could make a northern claim real,
+  **but its range is not published.** → `notes/phone_ledger.md`: does the transportation reach north
+  Durham?
+- **Dated facts:** record stamp 18 February 2026. The Youth Camp's break periods (summer, March
+  break, Christmas, PA days) are recurring school-calendar windows — phrase as recurring, and note
+  that as of 22 August 2026 the **summer** session is ending and the next is **PA days / Christmas**.
+
+---
+
+### D097 Arthritis Rehabilitation and Education Program (AREP) — Durham
+- **VERDICT:** SHIP-WITH-CORRECTION — **four separate register facts are wrong**
+- **Six tests:**
+  1. Entity — ⚠ **the register names the body as "AREP." It is the ARTHRITIS SOCIETY.** The record's
+     own fields give `Email: arep@arthritis.ca` and `Website: www.arthritis.ca`. AREP is a *programme*
+     of a national registered charity, not an agency. Two backends: the Ontario Health atHome
+     healthline record 176487 (6-digit) and `arthritis.ca`.
+  2. URLs — `displayService.aspx?id=176487` **200, 21,407 b**, read in full.
+  3. Catchment — ⚠ **NOT Durham.** See below.
+  4. Population — ⚠ **NOT adults.** See below.
+  5. Contact — ⚠ **incomplete in the register.** See below.
+  6. Currency — record *"last completely updated **April 8, 2026**"*. Weak per the brief, but the
+     Arthritis Society is unambiguously live.
+- **What moved — four corrections, each with both sides:**
+  - ⚠ **AGES. Register: *"ages: adults."* Record: *"**Ontario residents of all ages (including
+    children)** with a suspected or confirmed arthritis diagnosis."*** Juvenile idiopathic arthritis
+    is squarely in this project's 0–65 population, and the register as written would have excluded
+    every child.
+  - ⚠ **COST. Register: *"cost: not published."* Record: *"Fees: **Free to Ontario residents with a
+    valid OHIP card**."*** It is published, and it is free.
+  - ⚠ **CATCHMENT. Register: *"Durham. · 'Durham Region'."* Record: *"Ontario residents"* and
+    *"clients are matched on registration to the **closest available site** to their home **or
+    virtually**."*** The *"Area Served: Durham Region"* line is the **portal's own regional tagging**
+    — this is the brief's rule in the flesh: *catchment comes from the record's own eligibility prose,
+    never from the URL it was reached by.* AREP is a **province-wide programme with site-matching**,
+    not a Durham service.
+  - ⚠ **CONTACT. Register: *"1-800-321-1433."* Record: *"Toll-Free: 1-800-321-1433 **ext 3307**."***
+    Without the extension the caller lands on the Arthritis Society's general line. Also missing and
+    now added: fax 1-888-519-6869 and **arep@arthritis.ca**.
+  - **Completion — the route.** Register: *"route: phone."* Record: *"**Self-referral** or referral
+    from a health care provider. Call or **download referral form**."* **Self-referral is permitted** —
+    that is the fact that decides whether a family can act today.
+  - **Completion — what it is:** services from **Occupational Therapists, Physiotherapists and Social
+    Workers**, including *"consultation and guidance on arthritis self-management in the community/
+    home/**workplace**"*, a **customized arthritis service plan**, and group education. Delivered
+    *"individually (in person, by telephone, or videoconferencing) or in a **virtual group
+    setting**."* **By appointment only.**
+  - **Completion — languages:** English and French, with *"French services available for **virtual**
+    appointments and for in-person appointments in **select regions**."*
+- **Catchment, per municipality:** ⭐ **all eight, and for once the region-wide claim is properly
+  founded rather than asserted.** The programme is province-wide, clients are *"matched on
+  registration to the closest available site to their home **or virtually**"*, and delivery is
+  available by telephone and videoconference. **A Brock, Scugog or Uxbridge family can be served
+  without travelling** — which is precisely the evidence the DURHAM addendum asks for, supplied by the
+  service's own delivery model rather than by a location list.
+- **Dated facts:** record updated **8 April 2026**. No dated service facts.
+
+---
+
+### D112 Federally-administered community housing in Durham — 13 providers outside the DASH list
+- **VERDICT:** SHIP-THIN — as a routing set, with an explicit unknown
+- **Six tests:**
+  1. Entity — the Region of Durham publishes the list on its own site; each provider is a named
+     co-operative or non-profit with a street address and phone. ✓
+  2. URLs — `…/housing-supports/apply-for-housing/other-community-housing-providers/` **200,
+     24,247 b**, read in full and the 13-provider table confirmed.
+  3. Catchment — ⚠ **see below; this is where the row moves.**
+  4. Population — ⚠ generic only: *"units that have been **modified for accessibility**"* — **which
+     providers hold them is not published.** The finder recorded this honestly as *"a routing set with
+     an explicit unknown, not 13 disability rows"*, and that judgement is right. `low` on the
+     disability leg, which is why this is THIN and not a set of rows.
+  5. Contact — each provider's own address and phone, Region-published.
+  6. Currency — live Region page. ✓
+- **What moved:**
+  - ⭐ **The value proposition is confirmed verbatim and it is real:** *"Some social housing providers
+    in Durham Region are **not funded by the Region of Durham**. They **keep their own wait lists** and
+    may offer [market rent units, subsidized or RGI units, units that have been modified for
+    accessibility]. **Contact the federal housing provider directly to apply.**"* A family that applies
+    through DASH is on **one** list; these thirteen are **thirteen more**.
+  - ⚠⚠ **THE CATCHMENT FINDING, and it is the DURHAM addendum's exact shape.** I checked each
+    provider's municipality against the Region's own table: **Ajax 1 · Oshawa 9 · Whitby 3.** **There
+    is not one provider in Brock, Scugog, Uxbridge, Clarington or Pickering.** So *"a second, parallel
+    route"* is **a south-Durham-only route** — an Oshawa family gets ten wait lists, a Brock family
+    gets none. This is "true in Oshawa, false in Brock" precisely, and it must be written into the
+    row rather than left as "13 providers in Durham."
+  - **Confirmed — the Region-published list:** Ajax — Frazer Heights Co-op (1 Hayward Lane,
+    905-428-6245). Oshawa — Cordova Co-op · Faith Place · Father Lawlor Co-op · Harmony Creek Co-op ·
+    Marion Place · Ormond Woods Co-op · Oshawa Creek Co-op · Oshawa Valley Park Co-op · Rossland Ridge
+    Co-op. Whitby — Athol Green Co-op · East Whitby Co-op · Pringle Creek Co-op.
+- **Catchment, per municipality:** **Ajax, Oshawa and Whitby only.** Explicitly **not** Brock,
+  Clarington, Pickering, Scugog or Uxbridge.
+- **Dated facts:** none. Wait-list status is inherently volatile — never imply availability.
+
+---
+
+### D219 Fare Alignment and Seamless Transit Act (Schedule 4 of Bill 98)
+- **VERDICT:** SHIP-WITH-CORRECTION — as a **watch item**, never as a current entitlement
+- **Six tests:**
+  1. Entity — Durham Region Transit, reporting to its **Transit Executive Committee**; the underlying
+     instrument is provincial legislation. Governmental. ✓
+  2. URLs — `durhamregiontransit.com/news/posts/highlights-from-the-may-2026-transit-executive-committee-meeting/`
+     **200, 15,443 b**, read in full. All three powers verified verbatim.
+  3. Catchment — Durham Region Transit serves all eight; the Act is provincial.
+  4. Population — reaches this project's population through **DRT Specialized Services**, the
+     **Transit Assistance Program** (an ODSP/OW fare discount) and the **Support Person Card**.
+  5. Contact — n/a; this is a policy watch item, not a service with a door.
+  6. Currency — meeting **6 May 2026**, release **12 May 2026**. ✓
+- **What moved:**
+  - **Confirmed verbatim, all three powers:** *"Setting up a **common fare structure and fare
+    prices**, as well as rules for discounts, transfers and related matters"* · *"Making regulations
+    to identify new or existing routes as **priority routes**, set service standards and service
+    integration requirements"* · ⭐ *"**Creating a unified trip-booking system approved by the Minister
+    and requiring transit systems to provide specialized transportation service to a prescribed
+    distance outside their primary service area**."*
+  - ⭐ **Completion — the Committee's own published position, which the register does not carry and
+    which is the best evidence that implementation is not imminent.** Quoted on the same page:
+    *"**TEC fully supports efforts to enhance transit ridership across municipal boundaries, but it is
+    critical that the province fund all operating, and capital pressures related to their decisions
+    for fares, service integration and prescribed service standards, or mandatory trip booking
+    systems.** The Province of Ontario One Fare Program works because they reimburse transit agencies
+    for all lost fare revenue."* Durham's own committee is conditioning its support on funding. Carry
+    it — it is why nothing has changed on the ground.
+  - **Confirmed:** no prior Durham findings file mentions Bill 98 or the Act. Genuinely new.
+- **Catchment, per municipality:** all eight, if and when a regulation is made. ⚠ **The cross-boundary
+  specialized-service power is the one that would most change life in the northern three**, where
+  trips routinely cross into York or Peterborough — which is exactly why it must not be described as
+  already in force.
+- **Dated facts:** ⚠ **this is the batch's forward-dated fact and the register's own phrasing rule is
+  correct — I am ratifying it with today's date substituted.** Required wording: *"**as at 22 August
+  2026 this is enabling authority reported to DRT's Transit Executive Committee on 6 May 2026; no
+  regulation setting a common fare structure or a cross-boundary specialized-service distance had
+  been made**."* **NEVER** *"specialized service now extends outside the service area"*, and **never**
+  *"TAP has been replaced."*
+
+---
+
+### D166 EDIT — `prog_mno_community_support_services_simcoe` (MNO Community Support Services)
+- **VERDICT:** EDIT `prog_mno_community_support_services_simcoe` — **but NOT the edit the register
+  proposes**
+- ⚠ **Register defect — fourth instance of the malformed-name class.** The row's `name` field is the
+  bare words *"EDIT candidate"*. Its `kind` is `resource`; it should be `amendment` targeting
+  `AMEND-prog_mno_community_support_services_simcoe`. Fix before merge.
+- **Six tests:**
+  1. Entity — Métis Nation of Ontario; the CSS Program is *"**funded by the province of Ontario**."*
+     Org domain + provincial funding + a representative-body status. ✓ ⚠ **Do not conflate with
+     MSIFN** — the DURHAM addendum's Indigenous rule concerns the **Mississaugas of Scugog Island
+     First Nation** at `scugogfirstnation.com`, a different people and a different body. MNO is Métis
+     and province-wide; MSIFN services flow by member-community. Two separate rows, no cross-wiring.
+  2. URLs — `metisnation.org/programs-and-services/healing-wellness/community-support-services-program/`
+     **200** (34,309 b once brotli was dropped — an `Accept-Encoding: br` probe returns 0 bytes on
+     this host). Read in full.
+  3. Catchment — ⚠ **this is where the proposed edit is wrong.** See below.
+  4. Population — *"available to **all Indigenous people** who wish to access our services"*, but
+     ⚠ *"The Program's **primary focus** is to help people who are **elderly and/or chronically ill**
+     and who may be experiencing isolation or are having difficulty managing their disease or dealing
+     with a terminal illness."* The finder's exclusion warning is correct and verified: **a purely
+     developmental disability is not the stated primary focus.** Under-65 chronic illness is in.
+  5. Contact — CSS Supervisor **Caitlyn Morris, 437-449-3112, caitlynm@metisnation.org**, verified
+     first-party. (A separate volunteer-driver line, 807-276-6993, is published for that purpose only
+     — read the label.)
+  6. Currency — WP REST `modified` **2026-07-23**. Strong.
+- **What moved:**
+  - ⚠⚠ **THE PROPOSED EDIT IS HALF RIGHT AND WOULD CREATE A DURHAM CLAIM THAT THE SOURCE REFUTES.**
+    Both sides. The register/finder proposes widening the row because CSS is *"province-wide and
+    disability-hooked"* (HIGH), with MEDIUM confidence *"that a Durham [site delivers it]"*. **MNO's
+    own page enumerates every community where CSS is available, and Durham is not among them:**
+    *"The Community Support Services Program is available in the following Métis Communities across
+    Ontario: **Fort Frances · Kenora · Dryden · Thunder Bay · Sault Ste. Marie · Sudbury · Timmins ·
+    North Bay · Ottawa · Bancroft · Midland · Toronto · Thorold · Windsor · Kingston · Kitchener**."*
+    **No Whitby, no Oshawa, no Durham municipality.** The nearest sites are **Toronto** and
+    **Midland** — which is, note, the very community the carried row is already scoped to.
+  - **The staffing link is real but does not carry the weight put on it.** Caitlyn Morris is verified
+    as the **province-wide CSS Supervisor** on MNO's own page. A province-wide supervisor appearing on
+    a Whitby office's directory record does not make Whitby a CSS delivery site when MNO's own site
+    lists sixteen sites and Whitby is not one.
+  - ⭐ **The edit that IS supported:** widen `prog_mno_community_support_services_simcoe` from
+    Midland/Simcoe-only to **the sixteen named Métis Communities**, with eligibility stated as *"all
+    Indigenous people"* across Ontario and the primary-focus caveat attached. **Do not add a Durham
+    delivery site.** This is the DURHAM addendum catching a claim that would have been true in Midland
+    and false in Whitby.
+  - ⭐ **Completion — a direct hit on this project's benefits-navigation wedge, verified verbatim:**
+    *"CSS Coordinators can also provide support with **filling out forms, applying for Old Age
+    Security, the Guarantee Income Supplement, ODSP Forms**, and other such needs. CSS Coordinators
+    are there to **advocate on their client's behalf** to help get them the services they need."*
+  - ⭐ **Completion — a zero-barrier door:** *"CSS Coordinators also work with some of our sister
+    programs to provide workshops and community events. **You do not need to be a CSS client in order
+    to attend. All workshops and community events … are open to the community at large.**"*
+  - **Completion — Medical Transportation's conditions**, which the register does not carry:
+    transport by *"volunteer driver or a CSS coordinator"*, using *"**mobility bus services**, regional
+    bus services, **Via Rail, Hope Air**"*; ⚠ *"clients will need to provide **proof of appointment
+    AND attendance** in the form of a prescription copy, stamped appointment card, doctor's note,
+    discharge papers, or admittance bracelet."*
+  - ⭐ **Completion — Caregiver Support Services includes bereavement support for the caregiver**:
+    *"In the event that your loved one passes away we are also able to provide bereavement supports
+    for caregivers. This includes providing caregivers with the names of funeral homes, **helping with
+    applications for death benefits**, and providing referrals."*
+  - **Completion — the assessment instruments:** *"The CSS team uses the **Common Assessment Tool**
+    that is used by all Community Support Services in the Province of Ontario… The majority of our
+    sites use the **InterRAI Screener Tool**."*
+  - **Completion — referral network named:** *"referrals to other agencies and programs such as **Meals
+    on Wheels, Adult Day Programs, Nursing, and Home Care**"* — which links this row to D263 and D091.
+- **Catchment, per municipality:** ⚠ **for Durham: NOT SERVED at any named site.** Eligibility reaches
+  Indigenous people across Ontario, but the sixteen delivery communities exclude every Durham
+  municipality. A Durham Métis family would be routed to **Toronto**. Say that plainly rather than
+  implying local access.
+- **Dated facts:** page `modified` **2026-07-23**; the community list should be re-read on refresh,
+  since it is the field most likely to change.
+
+---
+
+### D294 "NOT verified absences" (named gaps) — Durham
+- **VERDICT:** ABSENCE — recorded as **UNVERIFIED**, which is what the source itself says
+- ⚠ **Register defect — fifth instance of the malformed-name class.** The row's `name` is the
+  truncated heading *"NOT verified absences (named gaps"*, and its `hook` field carries two orphaned
+  fragments (*"— no ontario.ca record located; hook unverified. · — same."*) that belong to two
+  different bullets. The row is unusable as extracted; I verified against
+  `04_provlocal_sub1.md :: NOT verified absences`.
+- **Six tests:** not applicable — this is not a candidate entity. What binds instead is the brief's
+  absence rule: *"A fetch-only 'not found' is NOT a verified absence. Drive a browser, or find the
+  absence stated by a source, and NAME THE METHOD."*
+- **What moved:**
+  - **Nothing is refuted, and nothing is confirmed. The finder's own framing is the correct verdict
+    and I am ratifying it: *"do not treat these as 'nothing there'."*** Each item below is an **open
+    question with a named method**, not an absence:
+    1. **CNIB / Vision Loss Rehabilitation Ontario in Durham** — *"one 404 on one URL. **Fetch-only
+       not-found. Needs browser or phone.**"* ⚠ Grain: one URL, not the organisation. Method needed:
+       browser or CNIB's national line. **Do not record CNIB as absent from Durham.**
+    2. **Ontario Shores IES eligibility prose** — no ontario.ca record located; hook unverified.
+    3. **John Howard Society of Durham IES eligibility prose** — same. (Note: John Howard Society of
+       Durham **is** independently evidenced in this sweep as an alternative-housing provider —
+       *"Houses youth aged 16 to 22 years"*, 298-300 Anderson St., Oshawa, 905-579-8482 — so the gap is
+       the **IES eligibility prose**, not the organisation.)
+    4. **Agilec Courtice, Durham College Bowmanville / Uxbridge, YMCA Pickering and four itinerant
+       sites** — no ontario.ca location record retrieved within budget. ⚠ Grain: location records, not
+       services.
+    5. **Durham hospital audiology / seating clinics** — **not searched at all.** This is not even a
+       not-found; it is an unexplored area. It must never be reported as an absence.
+    6. **ACSD Oshawa-vs-Newmarket FSA boundary** — *"inferred from 18 lookups, not confirmed by the
+       ministry. **One phone call to 905-440-1030 settles it.**"* ⚠ Note that 905-440-1030 is
+       independently corroborated in this batch: **the Town of Whitby's tax page publishes it as the
+       number to "call ODSP directly"** (D005). Two sources, one number — good.
+    7. **ODSP provincial intake phone number** — the office locator does not carry it, and the finder
+       *"deliberately did not state a number I had not read on a live page."* **That restraint is
+       correct and must survive**; do not let a later pass fill this from memory.
+  - ⭐ **A pipeline finding worth more than the row.** The same finder file's summary already carried
+    *"Grandview Kids (6 sites) + Grandview Family Support Fund (**$2,000/2yr**)"* — **the exact
+    amount that D100's register row was missing and that I re-derived first-party today from
+    grandviewkids.ca.** So D100's biggest gap was **extractor loss, not a research failure**. That is
+    the wave brief's *"a third of all movement was pipeline lossiness"* measured live in this batch,
+    and it argues for opening finder files by default rather than only when a row looks thin.
+  - **Also visible in that file and not in this batch — flagged upward, not verified by me:** three
+    EDITs (`loc_dso_central_east`, `loc_cnsc_central_east`, `loc_kinark_central_east`) that *"all name
+    Durham in `service_system_region` but carry **zero** Durham municipalities in
+    `serves_municipalities`"*, with the finder's warning that *"this shape probably repeats on other
+    multi-region rows."* If that is right it is a systemic data defect, not a Durham one.
+- **Catchment, per municipality:** n/a. ⚠ But note **item 4 names Uxbridge** (Durham College
+  Uxbridge), and under the DURHAM addendum's rule 2 a Lakeridge-scoped or Durham-scoped sweep is
+  structurally thin there anyway. Any Uxbridge absence from this list is doubly weak.
+- **Dated facts:** none.
