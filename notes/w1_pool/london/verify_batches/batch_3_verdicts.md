@@ -2888,3 +2888,262 @@ three known parked London domains is in it. One real failure: `crestsupportservi
   - ⚠ The practical answer for both is identical anyway: **it starts at CSCN, not at FSTV.**
 - **Dated facts:** *"Annual Report **2022/2023**"* — three years old; if we cite the 28,500 hours /
   2,764 clients figure it must carry that year. Footer **© 2023**. **No forward-dated fact.**
+
+---
+
+### L092 Challenger Baseball London
+- **VERDICT:** SHIP-WITH-CORRECTION — ⚠ **the register row's own provenance heading, "2026 season
+  open, priced", is FALSE TODAY. The season is closed, full, and over.**
+- **Six tests:**
+  1. *Entity* — ⚠ **THIN AND I AM SAYING SO.** The only first-party surface is a **free
+     WordPress.com blog** (*"Create a free website or blog at WordPress.com"*) with no charity
+     number, no incorporation, no address for the organisation and no named body behind it beyond a
+     first name and a Gmail address. The finder's second witness is a **Community Living London
+     newsletter (April 2026)**. Challenger Baseball is a **Jays Care Foundation** national programme,
+     which would be the federation witness — **I did not verify the Jays Care listing** and am not
+     asserting it. **Two weak witnesses; no registry.** CONDITIONAL PASS. (Note the repo already
+     carries `prog_challenger_baseball_barrie`, so the pattern is modelled — **this is a NEW row,
+     not an EDIT**, and the Barrie row may show how the federation leg was evidenced there.)
+  2. *URLs* — `/` **200, 152,483 B** · `/register-a-player/register-a-player-2/` **200, 155,741 B**
+     · `/contact/` **200, 165,545 B**. ⚠ **`/about-cbl/` → 404 carrying 136,730 bytes**, and
+     **"About CBL" is a live item in the site's own menu** — the nav links to a page that does not
+     exist. Another body-is-not-a-status case; a size check calls it healthy. PASS with the broken
+     nav item recorded.
+  3. *Catchment* — *"Making baseball accessible for all in the **London ON area**!"* — the only
+     statement, and it is loose. PASS as stated.
+  4. *In-population* — **verbatim, re-read today:** *"Challenger Baseball is a league designed to
+     provide fun athletic and social activities for **physically and/or cognitively challenged
+     youth** in an encouraging, supportive atmosphere."* PASS.
+  5. *Contact* — ⚠ **THE ROW HAS NONE AND THE PAGE HAS ONE:** *"For more info please contact
+     **Sean at Challengerlondon@gmail.com**."* Plus a working contact form. ⚠ **A first name and a
+     Gmail address is the entire published contact** — no phone, no organisation address. Ship it
+     as-is and label it: this is a volunteer-run league, not an agency.
+  6. *Current operation* — **live and dated, and the dating is the problem.** PASS.
+- **What moved:** ⚠⚠ **the single most time-sensitive correction in the batch.**
+  - ⚠⚠ **VERBATIM, ON THE REGISTRATION PAGE TODAY (2026-08-22): "REGISTRATION FOR THE 2026 Season is
+    CLOSED. **Registration is FULL** for the 2026 Challenger Baseball London season."** The finder's
+    provenance heading reads *"⭐ Challenger Baseball London — **2026 season open, priced**"* and the
+    row's `route` field points at the registration page. **A family sent there today finds a closed,
+    full season.** Both sides quoted; the source has changed under the row.
+  - ⚠ **AND THE SEASON HAS ALSO FINISHED.** *"We will be returning to Tuesday nights. Our first
+    Tuesday night will be **May 26th, at 6pm** … During the **first two weeks** we will aim to teach
+    the kids about the game through fun drills and activities. For the **six weeks following** we
+    will divide into two groups and play games."* Two weeks plus six is an **eight-week season
+    starting 26 May 2026** — it ended in mid-July. This is the *"a row saying a still-existing pass
+    had ENDED"* rule running the other way: the **league** is alive and well; **its 2026 season** is
+    over. Both halves must be in the sentence.
+  - ⚠ **A VENUE AND TIME, first-party, and the row has neither:** *"We will be returning to the
+    **Northridge Fields (1400 Adelaide St N, London)** from **6pm-8pm**."* **Tuesday evenings.**
+  - ✅ **THE FEE IS NOW FIRST-PARTY.** The finder sourced *"$60 per player"* to a **CLL April 2026
+    newsletter** — a second-hand route. The league's own page says *"The registration cost for the
+    season is **$60/player**."* **Same number, better source**, so the row's corroboration is
+    genuine and not a single witness.
+  - ⚠ **A PAYMENT-TIMING NOTE:** *"Registration payments deadline will be **closer to our start
+    date**"* — i.e. you register first and pay later, which lowers the barrier and is worth saying.
+  - ⚠ **Ages remain unbounded.** The site says *"youth"* and nothing numeric — unchanged, still a
+    gap, and worth an email to Sean rather than an inference.
+- **Catchment, per municipality:**
+  - **City of London family:** yes — the field is at 1400 Adelaide St N, London, and the league
+    describes itself as serving *"the London ON area"*.
+  - **All eight Middlesex municipalities:** ⚠ **"the London ON **area**" is deliberately loose and I
+    will not narrow it.** Nothing published excludes a Middlesex family, and *"area"* reads
+    inclusively — but it is a Tuesday-evening 6–8pm commitment at a north-London field for eight
+    weeks, which is a real barrier from Glencoe or Newbury and an easy drive from Arva or Lucan.
+    **Say: not excluded; entirely a travel question.** Do not write "London only."
+- **Dated facts:** ⚠ **This row must be phrased to survive its dates and the current draft does
+  not.** Correct phrasing: *"Challenger Baseball London runs an eight-week season on Tuesday
+  evenings, 6–8 pm, at Northridge Fields (1400 Adelaide St N). **The 2026 season began 26 May 2026
+  and registration for it closed as full**; the cost was $60 per player. Email Sean at
+  Challengerlondon@gmail.com to ask about the next season."* Never *"registration is open"*, and
+  never *"the league has ended"*.
+
+---
+
+### L206 Merrymount Family Support and Crisis Centre
+- **VERDICT:** SHIP-WITH-CORRECTION
+- **Six tests:**
+  1. *Entity* — own site footer: **"1064 Colborne Street, London, ON N6A 4B3 · 519-434-6848 ·
+     Charitable registration number 107692303RR0001"**, plus **Vanier's lead-agency page names
+     Merrymount as one of the seven funded CYMH agencies** (verified live today), plus the **County
+     of Middlesex's familyinfo.ca** describes its All Kids Belong arm. **Three independent
+     witnesses, one governmental.** PASS.
+  2. *URLs* — `/` **200, 227,811 B** · `/child-mental-wellness-program` **200, 111,215 B** ·
+     `/how-to-access-our-services` **200, 129,352 B** · the **2025–2026 annual report PDF 200,
+     8,833,275 B**. ⚠ **CORRECTION: `/programs-services` is NOT a distinct page — it 301s to
+     `/how-to-access-our-services`.** The finder's URL list treats them as two. PASS after
+     correction.
+  3. *Catchment* — see below; the two sources disagree and both must ship. PASS with correction.
+  4. *In-population* — ⚠ **the finder's own hedge is right and I am keeping it:** the **Child Mental
+     Wellness Program** is mental-health-shaped, not disability-keyed; the **disability-explicit arm
+     is All Kids Belong (L110)**. Under the disability-relevance rule, **this row ships on the
+     strength of the population the pool already serves** (crisis/child mental wellness, alongside
+     Reach Out 24/7 and Vanier), **not on a disability hook it does not have.** Say so on the row.
+     CONDITIONAL PASS.
+  5. *Contact* — **519-434-6848 ext. 253** for Intake. ⚠ **Read the label against L110: ext. 253 is
+     general Intake; ext. 270 is All Kids Belong**, with its own mailbox `akb@merrymount.on.ca`.
+     Two extensions, two desks, one number. Also *"If you or someone you know is experiencing a
+     family crisis call us: **519 434 6848**"* — the bare number is the crisis route. PASS after
+     correction.
+  6. *Current operation* — ⚠ **MUCH STRONGER THAN THE ROW, and it corrects a bad signal.** Live news
+     posts dated **19 August 2026** (three days before this pass), **5 August 2026**, and **17 July
+     2026 — "Highlights from Our 2026 Annual General Meeting"**. ⚠ **Against a site footer that
+     still reads "© 2024 Merrymount."** **A footer year is not a currency signal; the news feed is.**
+     PASS, emphatically.
+- **What moved:**
+  - ⚠⚠ **THE CHILD MENTAL WELLNESS PROGRAM INCLUDES AN OVERNIGHT STAY, AND NOTHING IN THE ROW SAYS
+    SO.** From the live homepage, describing an orientation video: *"It's Freddy's first time at
+    Merrymount, and this video follows along from the moment Freddy arrives for programming through
+    a typical day **and overnight stay**. Along the way, Freddy gets familiar with the space, enjoys
+    meals, takes part in activities, **gets ready for bed**, and experiences the morning routine."*
+    **This is residential/overnight care for children — i.e. genuine caregiver respite** — and it
+    reframes the row entirely. The row currently reads as an outpatient crisis service.
+  - ⚠ **AND THERE IS AN ORIENTATION RESOURCE BUILT FOR EXACTLY OUR USER:** *"The video was created
+    to help **children and caregivers** become more familiar with what to expect **before coming**
+    to Merrymount's Child Mental Wellness Program, making **the intake process and first visit** a
+    little easier to understand."* Funded by an **Engagement Grant from the Knowledge Institute on
+    Child and Youth Mental Health and Addictions**. For a product whose job is reducing a family's
+    burden, "there is a video that shows your child what will happen" is a first-class answer.
+  - ⚠ **THE FULL PROGRAMME SET, from the live nav, and the row names two of seven:** **Child Mental
+    Wellness Program · Parenting Groups · Children's Groups · Community Outreach · Supervised Access
+    Program · All Kids Belong · Community Partners**, plus **"Services sont disponibles en
+    Français."** ⚠ **The Supervised Access Program** (court-ordered/supervised parenting time) and
+    **French service** are both absent from the row.
+  - ⚠ **Address precision:** the row says *"1064 Colborne St, London"*; the footer gives
+    **N6A 4B3**. ⚠ Note this differs from the postal code implied elsewhere — use the footer's.
+  - ⚠ **Founded 1874**; *"2024 is the 150th anniversary."* Deep institutional continuity, and useful
+    for trust.
+  - ⚠ **Cost is still not stated on any page I read** — the row says so and it remains true. **Named
+    gap, phone question for ext. 253.**
+- **Catchment, per municipality:** ⚠ **Two sources, two different catchments, and the row carries
+  both without resolving them — which is right, but it should say which is which.**
+  - **Own site:** *"Families throughout **London and the surrounding communities**"* — loose,
+    inclusive, unbounded.
+  - **The community-index record** (per `02_211index.md`): *"**London, Middlesex, Elgin and
+    Oxford**"*, children **13 and younger**.
+  - **The 2025–2026 annual report**, on the All Kids Belong arm: **"London-Middlesex"** and **"St.
+    Thomas-Elgin"** as **two distinct service areas.**
+  - **City of London family:** yes, all sources.
+  - **All eight Middlesex municipalities:** **yes** — named by the index record and by the annual
+    report, and **corroborated from the County's own side** (familyinfo.ca publishes Merrymount's
+    AKB under a Middlesex County heading). ⚠ **But note the arms differ**: AKB is evidenced
+    county-wide; the **Child Mental Wellness Program's** own pages state no catchment at all, and
+    the building is in London. Per the addendum's rule 2, **verify the arm, not the organisation** —
+    ship AKB as county-wide and Child Mental Wellness as *"London and surrounding communities,
+    unbounded"*.
+  - **Elgin and Oxford** appear in the index record but are **outside our area** — do not import
+    them.
+  - ⚠ **Ages diverge across arms too:** 0–5 (Sunrise), 4–12 (Skyscrapers), **≤13** per the index
+    record, while AKB's ages are still unpublished. Do not print a single age range for the
+    organisation.
+- **Dated facts:** *"**2024** is the 150th anniversary"* is a past statement about a past year —
+  phrase as *"founded 1874; it marked its 150th anniversary in 2024"*, not as a current campaign.
+  The **2025–2026 annual report** covers a fiscal year that **is still running**. News to
+  **19 August 2026**. Footer **© 2024** — explicitly not a currency claim in either direction.
+
+---
+
+## Batch 3 roll-up
+
+**Counts:** 44 rows · **SHIP-WITH-CORRECTION 36 · SHIP-THIN 5 · REJECT 2 · EDIT (duplicate) 1 ·
+SHIP (clean) 0.**
+
+**Moved: 44/44 = 100%.** Split: **CORRECTION 42/44 = 95.5%** (36 SWC + 5 SHIP-THIN, every one of
+which carries substantive completions, + 1 EDIT) · **REJECTION 2/44 = 4.5%** (L087, L095).
+**Zero rows were refuted as non-existent** — consistent with Waterloo. **Zero clean SHIPs**, and I
+looked for them: the closest were **L119** (a government form that read true line-for-line, and even
+it was missing the witness-signature requirement) and **L189** (a provincial office record that was
+right and incomplete).
+
+**City ≠ county:** **26 of 44 rows (59%) give a different answer to a City of London family than to
+a Middlesex township family** — above the addendum's 56% and consistent with it.
+
+**Corroboration collapsed to ONE backend on 5 rows:** L141 (Diversified Dynamic Care — a private
+company's own domain; the LDCSB link was not reproduced) · L140 (Humana Parkhill — no own domain
+found; board-published only) · L092 (Challenger Baseball — a free WordPress blog plus a partner
+newsletter; no registry) · L077 (Crest — the `.ca`/`.com`/525 tangle; the second witness is the
+finder's Healthline leg, which I could not reproduce from the JS-rendered site) · L038 (the
+**intake number** specifically — 519-673-6617 appears on the Healthline record and **not** on
+Cheshire's own site). **No 211 skins appeared in this batch:** every corroborating record id was
+**five or six digits (healthline family)** — 192067, 10763, 13885, 14333, 14630, 13765, 14064 — and
+none was the 8-digit 211 shape.
+
+**Three most consequential changes**
+1. **L040 Meals on Wheels London / Wheels for Wellness is NOT wheelchair-accessible**, and the row
+   as written — *"door-to-door rides for adults 18+ with disabilities"* — would send a wheelchair
+   user to a service that refuses them. Confirmed on **both** backends (*"program vehicles are not
+   wheelchair-equipped"*; *"wheelchairs cannot be accommodated"*), plus a second capacity gate only
+   on the record (*"must be able to get in and out of a vehicle on their own **and left on their
+   own**"*), plus an undisclosed-on-the-site parking charge and a one-week minimum booking the site
+   does not mention.
+2. **The County of Middlesex child-care fee subsidy — recorded by the structural addendum as
+   "missing entirely" — exists and I found it**, with its eligibility verbatim
+   (`middlesex.ca/…/childcare-fee-subsidy-program`: *"aged 0-12 · resident of Middlesex County ·
+   working or attending school · **a referral from a professional who is recommending childcare**"*),
+   a live application form and a working subsidy calculator. **It differs materially from London's:
+   the County's list does NOT name OW or ODSP as a qualifying category, where London's does.** One
+   shared **OneList** waitlist spans both; two separate subsidies sit behind it.
+3. **L004's age bound is wrong in a way that costs families a service.** The row says *"4 to 12, no
+   age exceptions"*; the same City page carries **Surprise Day Camp — "youth between the ages of 12
+   to 21 years old with differing abilities", 1:3 staffing, staff who "can support lifts/transfers,
+   feeding, changing, and toileting"** (and cannot support GI tubes). Both 1:1 inclusion options are
+   also **capped at two weeks per summer**, which the row omits.
+
+**Runners-up worth the orchestrator's attention:** **L143** is a lossy merge that would send a
+London family to the **Elgin-Oxford** legal clinic (*"low-income residents of Elgin and Oxford
+Counties"*) — it must be split, and the London-Middlesex clinic (NLSLM) handles **OW, ODSP and
+CPP-D appeals** with automatic eligibility for OW/ODSP households. **L092** advertises a 2026
+season that is **closed, full and finished**. **L043**'s catchment is wrong-by-narrowing — the index
+says "Strathroy-Caradoc", the agency's own site says *"Strathroy and the northern and western areas
+of Middlesex County"*.
+
+**New candidates surfaced that are not in the register** (each first-party, each worth authoring):
+**Homeshare for children with multiple disabilities** (CPRI/ontario.ca) · **CSCN's Complex Special
+Needs Funding** and **Future Ready** · **CLL's Summer Leisure Program** (a specialized day camp for
+school-aged children and teens with developmental disabilities, **no waiting list**) · **County of
+Middlesex child-care fee subsidy** · **VON Accessible Transportation (Middlesex-Elgin)**, buried as
+an unlabelled `/node/1435` link · **FSTV's Developmental Services "Family Services" and "Individual
+Services"**.
+
+**What I could not settle**
+- **L077 Crest** — catchment. The finder's provenance promises *"AND IT NAMES FOUR OF THE EIGHT"*;
+  the register row's catchment field is empty and the live Wix site renders no extractable content.
+  **Read `04_provlocal_sub_mccss.md` CANDIDATE 15 before shipping any catchment sentence.**
+- **L105 N'Amerind** — whether Life Long Care serves a non-senior disabled adult. Two adjacent
+  sentences on one page disagree; unresolvable without a call.
+- **L141 DDC** — whether the Arva adult day programme takes adults under 65 with a developmental
+  disability, given the page's own seniors framing; and whether Passport pays.
+- **L196 By-law 5576** — the by-law text is unpublished. Unsettled: whether the **$150,000**
+  threshold binds all eight municipalities, and **whether s.319 relief here is a grant or a deferral
+  that becomes a debt.** The second question is the one that could hurt a family.
+- **L110 All Kids Belong** — ages, checked in four places and stated in none.
+- **L029** — whether the published "cannot provide one to one care" refusal, which sits under the
+  PA-Day/March-Break heading, also binds the summer camps.
+- **L017** — who actually performs the developmental screening a Family Centre "connects" you to.
+- **L094** — whether the Robarts/Amethyst addresses were sourced through `viamonde.ca` (a parked
+  for-sale domain per the verifier brief) rather than `csviamonde.ca`. **Re-cite before shipping.**
+
+**Phone ledger items raised:** L038 (confirm 519-673-6617 first-party) · L105 (×2, eligibility and
+catchment) · L110 (AKB ages) · L141 (age + Passport) · L148 (whether the London-residency line is
+enforced) · L158 (the nine centre addresses) · L131 (Passport administration fee) · L206 (cost) ·
+L029 (summer-camp 1:1) · L056 (VON fees, published May 2024) · L196 (grant or deferral).
+
+**Method notes for the wave**
+- `london.ca` UA gate cleared with a full Chrome header set — **no browser needed**, and two rows
+  (L098, L118) carry finder notes claiming a browser or an `r.jina.ai` proxy was required. It was
+  not.
+- **On `middlesex.ca` a 404 looks exactly like a page**: `…/human-services/ontario-works` → **404 at
+  90,475 B**, `…/legislative-services/accessibility` → **404 at 90,500 B**. Also measured this
+  batch: a **404 at 191,206 B** (laribambelle), **136,730 B** (challengerbaseball), **13,3xx B**
+  (leadsservices), and a **403 at 40 bytes** (lucanbiddulph root, while an article path 200s).
+- **`middlesexcl.on.ca` resolves on the APEX ONLY — `www.` is NXDOMAIN.** The inverse of the wave
+  brief's warning; a `www`-normalising checker records a live agency as dead.
+- **Three different email-obfuscation schemes in one area**: `[email protected]` placeholders
+  (Quad County, CEC, ESWO), `[at]`/`[dot]` (Vanier, LEADS), and **ROT13 on every `middlesex.ca`
+  page**. Never store the placeholder; the second backend usually decodes it.
+- **Byte size is not content on Wix/Squarespace**: CSCN's pages are ~750 KB of payload yielding
+  ~2 KB of text, and **CLL's Social Sexual Awareness Classes only appear in the RAW HTML** — a
+  text-extraction pass returns the list truncated and would record the programme as absent.
+- **Tool calls: ~60. Elapsed: roughly 2 hours.** Two bulk `curl` passes (66 + 12 URLs) carried most
+  of it, at well under 1.5 calls per row. **WebSearch: zero calls used — I did not run out, I did
+  not need it.** Everything was reached by direct fetch, sitemap/href traversal, the two index
+  backends, `pypdf` on three PDFs, and four finder files opened where the register row was lossy.
