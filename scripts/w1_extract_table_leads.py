@@ -68,6 +68,34 @@ def main():
            if not X.GAP_ROW.search(r["name"])]
 
     out, seen = [], []
+    # CLASS 2 — NAMED BLOCKS THAT CARRY NO REQUIRED FIELD.
+    # The register requires a block to carry catchment / hook / urls / contact, which is what
+    # keeps section headings out of it. But finders also describe real bodies in PROSE under a
+    # heading, with only a stray labelled field: Hotel Dieu Shaver, Pathstone Walk-In Clinic,
+    # Fedcap, SmartStart Hub, Niagara Gatekeepers, Work Link and BICR are all like this, and
+    # London's 131 KB narrative file contributed zero rows for the same reason.
+    # They are not candidate rows — nobody has attached six-test evidence to them — but they are
+    # certainly not nothing. Same treatment as tables: visible, and honestly labelled as leads.
+    ORGISH = re.compile(r'\b(Centre|Center|Services?|Society|Association|Foundation|Clinic|'
+                        r'Hospital|Network|Alliance|Council|House|Home|Institute|Agency|Program|'
+                        r'Inc\.?|Hub|Team|Living|Support|College|School|Board|Ontario|Canada)\b')
+    SECTIONISH = re.compile(r'^(headline|summary|counts?|log|scope|method|the |what |why |how |'
+                            r'three most|top |results?|verdicts?|dispositions?|notes?|appendix|'
+                            r'coverage|findings?|new-row|corrections?)\b', re.I)
+    for p in sorted((ROOT / "notes" / "w1_pool" / a.area / "findings").glob("*.md")):
+        for head, f in X.parse_blocks(p):
+            if X.REQUIRED_ANY & set(f):
+                continue                        # a real candidate; the register handles it
+            name = X.clean_name(head)
+            if len(name) < 8 or SECTIONISH.match(name) or not ORGISH.search(name):
+                continue
+            if X.already_present(name, hay) or X.already_present(name, seen):
+                continue
+            seen.append(X.ascii_lower(name))
+            out.append({"name": name, "detail": "narrative block, no candidate fields · "
+                        + " · ".join(f"{k}: {v}" for k, v in f.items())[:400],
+                        "source_file": p.name, "table_header": "(narrative block, not a table)"})
+
     for p in sorted((ROOT / "notes" / "w1_pool" / a.area / "findings").glob("*.md")):
         for hdr, cols, cells in tables(p):
             name = cells[0]

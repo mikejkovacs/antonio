@@ -1,4 +1,50 @@
 name,detail,source_file,table_header
+Middlesex-London Paramedic Service,"narrative block, no candidate fields · ",01_municipal_hunt.md,"(narrative block, not a table)"
+Municipality of Middlesex Centre,"narrative block, no candidate fields · ",01_municipal_sub_eight.md,"(narrative block, not a table)"
+Other Middlesex Centre notes,"narrative block, no candidate fields · ages: ['— municipal plan ""for people through all life stages'] · cost: ['— ⚠ **for community organizations and groups renting']",01_municipal_sub_eight.md,"(narrative block, not a table)"
+Newbury Service Departments,"narrative block, no candidate fields · ",01_municipal_sub_eight.md,"(narrative block, not a table)"
+Municipality of Thames Centre,"narrative block, no candidate fields · ",01_municipal_sub_eight.md,"(narrative block, not a table)"
+Is the instrument a COUNTY by-law or a Middlesex Centre by-law?,"narrative block, no candidate fields · ",01_municipal_sub_eight.md,"(narrative block, not a table)"
+d. 211 Ontario,"narrative block, no candidate fields · ",02_211index_hunt.md,"(narrative block, not a table)"
+SILO 2 — HOUSING: the Ontario Renovates defect is now settled to the page-vs-form level,"narrative block, no candidate fields · ",03_cmsm.md,"(narrative block, not a table)"
+A1.2 — THE REAL SOURCE: the Ontario Works service page's Discretionary Benefits accordions,"narrative block, no candidate fields · ",03_cmsm_sub_city.md,"(narrative block, not a table)"
+"A1.7 — Income Related Transit Pass Program (adjacent, City-run, found on the OW page)","narrative block, no candidate fields · ",03_cmsm_sub_city.md,"(narrative block, not a table)"
+"A1.8 — Other Ontario Works operational facts worth carrying (same page, LOADED-OK)","narrative block, no candidate fields · route: ['(a routing fact families get wrong): ""The City of London is now participating in the Ministry of Community and Social Services **Centralized Ontario Works Intake Expansion**. The Ministry now assumes responsibility for making initial eligibility decisions and issuing the initial payment for eligible applicants for most Ontario Works applications. Payments will be issued through the local ",03_cmsm_sub_city.md,"(narrative block, not a table)"
+A1.9 — ESCALATION TO eSCRIBE: the annual Ontario Works Participant and Service Delivery Profile,"narrative block, no candidate fields · ",03_cmsm_sub_city.md,"(narrative block, not a table)"
+A3.7 — Rental Housing Support (City's landlord-licensing / property-standards lever),"narrative block, no candidate fields · ",03_cmsm_sub_city.md,"(narrative block, not a table)"
+f. Canada-Ontario Housing Benefit (COHB),"narrative block, no candidate fields · ",03_cmsm_sub_county.md,"(narrative block, not a table)"
+A. ADP (Assistive Devices Program),"narrative block, no candidate fields · ",04_provlocal.md,"(narrative block, not a table)"
+CSCN Children's Services,"narrative block, no candidate fields · ",04_provlocal.md,"(narrative block, not a table)"
+"D. ODSP, SSAH/ACSD, Ontario Works","narrative block, no candidate fields · ",04_provlocal.md,"(narrative block, not a table)"
+"H. Further local delivery agents, from the Ontario Health atHome directory's TAXONOMY","narrative block, no candidate fields · ",04_provlocal.md,"(narrative block, not a table)"
+Easter Seals Ontario,"narrative block, no candidate fields · currency_evidence: ['last completely updated **November 21, 2025**. Confidence **medium-high** (catchment']",04_provlocal.md,"(narrative block, not a table)"
+Independent Living Centre London and Area (ILCLA),"narrative block, no candidate fields · currency_evidence: ['The freshest']",04_provlocal.md,"(narrative block, not a table)"
+Ontario Social Assistance Office Finder (ODSP · SSAH/ACSD · OW),"narrative block, no candidate fields · ",04_provlocal_hunt.md,"(narrative block, not a table)"
+southwesthealthline.ca (the Ontario Health atHome regional directory),"narrative block, no candidate fields · ",04_provlocal_hunt.md,"(narrative block, not a table)"
+Register enumerated: Legal Aid Ontario's clinic directory,"narrative block, no candidate fields · ",04_provlocal_sub_children.md,"(narrative block, not a table)"
+TVCC Autism & Behavioural Services,"narrative block, no candidate fields · rationale: ['TVCC\'s present-day autism service, listed on its own Services page as ""**Autism & Behavioural Services** — We are passionate about helping children and youth with autism be at their best!""'] · confidence: ['**MEDIUM-HIGH** that TVCC is the principal local OAP delivery agency for core clinical services, caregiver-mediated early years (JASPER/PRT/Social ABCs) and Entry to School. **I d",04_provlocal_sub_children.md,"(narrative block, not a table)"
+TVCC — Core Clinical Services and Foundational Family Services (partially settled),"narrative block, no candidate fields · confidence: ['**HIGH** that TVCC delivers both streams; **catchment UNKNOWN for both.**'] · already_carried: ['NO.']",04_provlocal_sub_children.md,"(narrative block, not a table)"
+Complex Support Coordination (CSC) and CANDIDATE 13,"narrative block, no candidate fields · route: ['DSO SWR initiates.'] · confidence: ['HIGH. **Already carried?** No.']",04_provlocal_sub_mccss.md,"(narrative block, not a table)"
+"Other bodies surfaced on node 10883 (Community Support Services, region=London) worth routing to other modalities","narrative block, no candidate fields · ",04_provlocal_sub_mccss.md,"(narrative block, not a table)"
+City of London Community Grants Program,"narrative block, no candidate fields · ",05_news.md,"(narrative block, not a table)"
+London Wheelchair Basketball Association,"narrative block, no candidate fields · ",06_snowball.md,"(narrative block, not a table)"
+Hutton House Passport Administration Program,"narrative block, no candidate fields · ",06_snowball.md,"(narrative block, not a table)"
+Assisted Living Southwestern Ontario,"narrative block, no candidate fields · ",06_snowball.md,"(narrative block, not a table)"
+FSTV Family Support Worker,"narrative block, no candidate fields · rationale: ['*""Supporting families who have **a child with a developmental disability** to link to natural community supports, crisis and case management, and referrals to community services.""*'] · route: ['*""Please call **519-433-0183 x 8512** to speak with the Family Support Worker.""*'] · cost: [""none published (FSTV's APSW is documented free by prior modality work).""] · confidence: ['**medium-h",06_snowball.md,"(narrative block, not a table)"
+Agency own-sites walked,"narrative block, no candidate fields · ",06_snowball_hunt.md,"(narrative block, not a table)"
+A3. Community Living London's own catchment statement,"narrative block, no candidate fields · ",06_snowball_sub_dd.md,"(narrative block, not a table)"
+"§C14 ""Community-School Transitions"" resource","narrative block, no candidate fields · rationale: ['a local cross-sector transition framework published in **two versions, a PARENT', '*""The Community-School Transitions resource, **parent version and service provider']",06_snowball_sub_seac.md,"(narrative block, not a table)"
+§C4 Ontario Parents Advocating for Children with Cancer (OPACC),"narrative block, no candidate fields · ",06_snowball_sub_seac.md,"(narrative block, not a table)"
+§C8 London Autism Developmental Disabilities Support Group,"narrative block, no candidate fields · ",06_snowball_sub_seac.md,"(narrative block, not a table)"
+§C20 Ontario Parents for Visually Impaired Children,"narrative block, no candidate fields · ",06_snowball_sub_seac.md,"(narrative block, not a table)"
+"§C21 Children's Hospital, LHSC","narrative block, no candidate fields · ",06_snowball_sub_seac.md,"(narrative block, not a table)"
+"Independent-living list: All & Every · CNIB · Community Living London ""Facilitating Your","narrative block, no candidate fields · ",06_snowball_sub_seac.md,"(narrative block, not a table)"
+Board surfaces,"narrative block, no candidate fields · ",06_snowball_sub_seac.md,"(narrative block, not a table)"
+Agency own-site leg,"narrative block, no candidate fields · ",06_snowball_sub_seac.md,"(narrative block, not a table)"
+Service list at 114 Albert St,"narrative block, no candidate fields · ",07_browser_sub_tvcc.md,"(narrative block, not a table)"
+Atlohsa Family Healing Services,"narrative block, no candidate fields · ",08_axes.md,"(narrative block, not a table)"
+Le Carrefour des Femmes du Sud-Ouest de l'Ontario,"narrative block, no candidate fields · ",08_axes.md,"(narrative block, not a table)"
+Elgin-Oxford Legal Clinic,"narrative block, no candidate fields · ",08_axes_hunt.md,"(narrative block, not a table)"
 Community Living South Huron,"Area Served, in the source's words: ""South Huron, North Lambton and North Middlesex"" · address / phone: 392 Main St S, Exeter N0M 1S6 · 226-735-2574",02_211index.md,"| agency | Area Served, in the source's words | address / phone |"
 London – South (main),"address: 779 Base Line Road East, London N6C 5Y6 · phone: 519.685.8700 · toll-free 1.866.590.8822 · in this service area?: ✅ City of London",04_provlocal.md,| TVCC site | address | phone | in this service area? |
 London – North,"address: 745 Fanshawe Park Road West, Unit 4, London N6G 5B4 · phone: 519.930.2533 · in this service area?: ✅ City of London",04_provlocal.md,| TVCC site | address | phone | in this service area? |
@@ -46,10 +92,9 @@ Food Insecurity Supports · Training Opportunities,detail from the deck: under H
 Community Navigators,detail from the deck: 519-930-1012 · communitynavigator@middlesex.ca · in `data/`?: org already in Phase A,05_news.md,| programme | detail from the deck | in `data/`? |
 Intro to ParaSwim,as TVCC gives it: introtoparaswim at gmail.com · 519-494-0628,06_snowball.md,| organisation | as TVCC gives it |
 London Cannon Balls Boccia Club,as TVCC gives it: www.londoncannonballs.ca,06_snowball.md,| organisation | as TVCC gives it |
-London Wheelchair Basketball Association,as TVCC gives it: www.lwba.ca · 519-281-4337,06_snowball.md,| organisation | as TVCC gives it |
 Making Waves,as TVCC gives it: www.makingwaveslondon.org,06_snowball.md,| organisation | as TVCC gives it |
 SARI (horseback riding),as TVCC gives it: www.sari.ca · 519-666-1123,06_snowball.md,| organisation | as TVCC gives it |
-Special Olympics,as TVCC gives it: www.soolondon.com · 519-455-3323,06_snowball.md,| organisation | as TVCC gives it |
+Track 3 Ski School,as TVCC gives it: www.londontrack3.ca · 519-657-2554,06_snowball.md,| organisation | as TVCC gives it |
 Community Living South Huron (Exeter),"Its own words: ""operates 7 residential homes in the South Huron region"" — and nothing else geographic on the entire 25-page site · What that does and does not settle: ⚠ CORRECTION TO MY OWN TASK BRIEF. The brief told me CLSH ""reaches into North Middlesex"". CLSH's own site never says that. The North Middlesex claim is a directory claim (familyinfo/southwesthealthline record 12766: ""serves South Huron, North Lambton and North Middlesex""). Per the finder brief, a registry is STRONG for catchment, WEAK for currency, and it is not first-party. Record it at that grain: directory-asserted, not agency",06_snowball_sub_dd.md,| Agency | Its own words | What that does and does not settle |
 "Cathy Dufort-Gibbs, orthophoniste",Body: Pathways Health Centre for Children – Lambton (out of area),06_snowball_sub_seac.md,| Member | Body |
 "Emily Powell, Responsable des services de thérapie en milieu scolaire","Body: Thames Valley Children's Centre (emily.powell@tvcc.on.ca) — in area, carried",06_snowball_sub_seac.md,| Member | Body |
@@ -57,11 +102,9 @@ Erica Robertson,Body: Children Treatment Center Chatham-Kent (out of area),06_sn
 Faten Khanafer,"Body: Children First (Windsor-Essex, out of area)",06_snowball_sub_seac.md,| Member | Body |
 Ginette Lamothe,Body: FASDWorld — see §C8b,06_snowball_sub_seac.md,| Member | Body |
 Solange Mikanagu,Body: Parent (no organisation),06_snowball_sub_seac.md,| Member | Body |
-"Children's Hospital, LHSC","Address / phone as published: Victoria Hospital, 800 Commissioners Rd. E., London N6A 5W9 — rep Carol Fortnum · Note: ⚠ see §C21",06_snowball_sub_seac.md,| Body | Address / phone as published | Note |
+CAS of London & Middlesex,"Address / phone as published: 1680 Oxford St., London N5Y 5R8 · (519) 455-9000 · Note: out of scope (child protection)",06_snowball_sub_seac.md,| Body | Address / phone as published | Note |
 Fetal Alcohol Spectrum Disorder Network,"Address / phone as published: fasdelmo@gmail.com · fasdelmo.wordpress.com — reps Craig Read, Tracy Grant · Note: ⭐ §C7, still live in 2026",06_snowball_sub_seac.md,| Body | Address / phone as published | Note |
-London Autism and Disabilities Group,"Address / phone as published: ⚠ ""No email"" — reps Suzanne Young, Christina Devlin · Note: §C8, and the 2026 plan RENAMES it",06_snowball_sub_seac.md,| Body | Address / phone as published | Note |
 London Health Sciences Centre — Child and Adolescent Mental Health Care Program,Address: 800 Commissioners Road East N6A 5W9 · Phone: 519-685-8500 · New?: ⚠ the named program is new,06_snowball_sub_seac.md,| Agency / site | Address | Phone | New? |
-⭐ Youth Centre for Change (YCFC),"Address: 1233 Dundas Street East, London N5W 3B1 · Phone: 519-455-6317 · New?: ⭐ NEW — §C24",06_snowball_sub_seac.md,| Agency / site | Address | Phone | New? |
 Humana Community Services — King Street,"Address: 583 King Street, London N6B 1T4 · Phone: 519-433-0695 · New?: site-level detail is new",06_snowball_sub_seac.md,| Agency / site | Address | Phone | New? |
 Humana — Belton House,"Address: 70 Riverside Dr, London N6G 5R3 · Phone: — · New?: new site",06_snowball_sub_seac.md,| Agency / site | Address | Phone | New? |
 Humana — Maitland Street Residence,"Address: 372 Maitland Street, London N6B 2Y9 · Phone: 519-432-2209 x3601 · New?: new site",06_snowball_sub_seac.md,| Agency / site | Address | Phone | New? |

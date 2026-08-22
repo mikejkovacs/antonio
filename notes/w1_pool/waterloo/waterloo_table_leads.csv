@@ -1,26 +1,65 @@
 name,detail,source_file,table_header
+EDIT 1 — `loc_dsocwr` (Developmental Services Ontario Central West Region),"narrative block, no candidate fields · ",02_211index.md,"(narrative block, not a table)"
+EDIT 3 — `loc_karis` (Karis Disability Services),"narrative block, no candidate fields · currency_evidence: ['August 6, 2026** — the freshest disability']",02_211index.md,"(narrative block, not a table)"
+EDIT 5 — `loc_epilepsy_sco` (Epilepsy South Central Ontario),"narrative block, no candidate fields · ",02_211index.md,"(narrative block, not a table)"
+Wilmot Adult Day Program (id 208351),"narrative block, no candidate fields · cost: [''] · route: [""— ⚠ note Phase A's finding that""] · confidence: ['Sibling: **Woolwich Adult Day Program (208350)**, 112 Oriole Pkwy W, Elmira,']",02_211index.md,"(narrative block, not a table)"
+Community Support Connections (id 100543),"narrative block, no candidate fields · confidence: ['on the body; **HIGH** on the parent-vs-child contradiction (both quoted).']",02_211index.md,"(narrative block, not a table)"
+Wilmot and Wellesley Resource Centre (id 214885),"narrative block, no candidate fields · confidence: ['on existence; **the disability hook is WEAK** — this is a general resource']",02_211index.md,"(narrative block, not a table)"
+Elmira District Community Living (id 214710) + Residential Supports (id 214737),"narrative block, no candidate fields · confidence: ['on the body; the routing line is a flagged index defect, not our data.']",02_211index.md,"(narrative block, not a table)"
+Waterloo Region Family Network (id 216090) + Education Support (216869) + Family Resource Coach (216868),"narrative block, no candidate fields · ",02_211index.md,"(narrative block, not a table)"
+Bridges to Belonging Waterloo Region (id 213779) + Be at Home Creative Housing (id 216272),"narrative block, no candidate fields · confidence: ['⚠ Note 91 Moore Ave is shared with **Extend-A-Family Waterloo Region** —']",02_211index.md,"(narrative block, not a table)"
+Extend-A-Family Waterloo Region (id 214679) + Special Services at Home (214693) + Supported Independent Living (214694) + Teen Hangout (214692),"narrative block, no candidate fields · already_carried: ['`grep -i ""Extend-A-Family""` → 3 hits, but they are']",02_211index.md,"(narrative block, not a table)"
+Parents for Community Living Kitchener-Waterloo (id 214497),"narrative block, no candidate fields · ",02_211index.md,"(narrative block, not a table)"
+Independent Living Waterloo Region (id 211471) + Attendant Services (211457) + Supportive Housing (209258),"narrative block, no candidate fields · ",02_211index.md,"(narrative block, not a table)"
+Waterloo Region Community Legal Services (id 213296),"narrative block, no candidate fields · ",02_211index.md,"(narrative block, not a table)"
+Community Living Cambridge (id 214241) + Community Participation Supports,"narrative block, no candidate fields · confidence: ['']",02_211index.md,"(narrative block, not a table)"
+Light House Adult Day Program (id 167633),"narrative block, no candidate fields · ",02_211index.md,"(narrative block, not a table)"
+Central Ontario Developmental Riding Program,"narrative block, no candidate fields · ",02_211index.md,"(narrative block, not a table)"
+National Service Dogs (id 13880),"narrative block, no candidate fields · cost: ['']",02_211index.md,"(narrative block, not a table)"
+Waterloo Wellington Down Syndrome Society (id 214714),"narrative block, no candidate fields · ",02_211index.md,"(narrative block, not a table)"
+Woolwich Community Health Centre (id 208343) + Wellesley Township CHC (id 208347) + Youth Centre (212923),"narrative block, no candidate fields · confidence: ['on existence/siting. **Disability hook not established in this modality** —']",02_211index.md,"(narrative block, not a table)"
+Building Better Futures Program (BBFP) rent assistance,"narrative block, no candidate fields · ",03_cmsm.md,"(narrative block, not a table)"
+Homemaking Support Services Program (HSSP),"narrative block, no candidate fields · ",03_cmsm.md,"(narrative block, not a table)"
+"WebSearch calls: 4 (all with ""Ontario"" appended, per the brief)","narrative block, no candidate fields · ",03_cmsm_hunt.md,"(narrative block, not a table)"
+NEW — Waterloo Region Energy Assistance Program (WREAP),"narrative block, no candidate fields · ",03_cmsm_subA_tax.md,"(narrative block, not a table)"
+Extend-A-Family Waterloo Region / KidsAbility / Waterloo Region Family Network,"narrative block, no candidate fields · ",03_cmsm_subB_children.md,"(narrative block, not a table)"
+G. Waterloo Region Community Legal Services (WRCLS),"narrative block, no candidate fields · ",04_provlocal.md,"(narrative block, not a table)"
+Sunbeam Community & Developmental Services,"narrative block, no candidate fields · ",04_provlocal.md,"(narrative block, not a table)"
+"EDIT 3 — `loc_employnext` (EmployNext, Employment Ontario SSM)","narrative block, no candidate fields · ",04_provlocal.md,"(narrative block, not a table)"
+Home oxygen therapy,"narrative block, no candidate fields · ",04_provlocal_subA_adp_odsp.md,"(narrative block, not a table)"
+Ontario Works offices (Region of Waterloo as CMSM),"narrative block, no candidate fields · ",04_provlocal_subA_adp_odsp.md,"(narrative block, not a table)"
+Grand River Hospital,"narrative block, no candidate fields · confidence: ['(first-party ministry open data, March 2026 snapshot). **Already carried? NO** — 0 grep hits for ""Grand River Hospital"" in either CSV.']",04_provlocal_subA_adp_odsp.md,"(narrative block, not a table)"
+c. Foundational Family Services (FFS),"narrative block, no candidate fields · ",04_provlocal_subB_children.md,"(narrative block, not a table)"
+e. Entry to School (ETS),"narrative block, no candidate fields · ",04_provlocal_subB_children.md,"(narrative block, not a table)"
+g. ASD Diagnostic Hub,"narrative block, no candidate fields · ",04_provlocal_subB_children.md,"(narrative block, not a table)"
+h. School Based Rehabilitation Services (SBRS),"narrative block, no candidate fields · ",04_provlocal_subB_children.md,"(narrative block, not a table)"
+"NEW BODY — the Developmental Services Planning & Advisory Council of Waterloo Region (DSPAC), a nine-agency council, in neither the pool nor the repo","narrative block, no candidate fields · ",05_news.md,"(narrative block, not a table)"
+SETTLED (as a negative): By-law 98-048 has NOT been before Regional Council at any point in the eSCRIBE record,"narrative block, no candidate fields · ",05_news.md,"(narrative block, not a table)"
+"Woolwich Community Health Centre now has FOUR sites, and the fourth is in WILMOT","narrative block, no candidate fields · ",06_snowball.md,"(narrative block, not a table)"
+Wellesley Hospice / Woolwich Community Health Centre,"narrative block, no candidate fields · ",06_snowball.md,"(narrative block, not a table)"
+CMHA WW — Mental Health and Justice Services (with a Waterloo-only sub-clause),"narrative block, no candidate fields · ",06_snowball_subA_funders.md,"(narrative block, not a table)"
+EDIT 1 — `loc_epilepsy_sco` (Epilepsy South Central Ontario): Waterloo is in its own published catchment and is missing from `serves_municipalities`; and its K-W phone number is unrecorded,"narrative block, no candidate fields · currency_evidence: ['the site\'s WordPress REST `/wp-json/wp/v2/pages` returns `modified` timestamps to **2026-05-26** (the EPI Buddy page) — first-party and dated. ⚠ The footer still reads ""© 2022""; per our own carried note, **a copyright-year footer is not a currency signal in either direction**.']",06_snowball_subB_seac.md,"(narrative block, not a table)"
+Pioneer Youth Services / Pine Grove Section School,"narrative block, no candidate fields · ",06_snowball_subB_seac.md,"(narrative block, not a table)"
+Learning Disabilities Association of Wellington County (LDAWC),"narrative block, no candidate fields · ",06_snowball_subB_seac.md,"(narrative block, not a table)"
+Family and Children's Services of Waterloo Region,"narrative block, no candidate fields · ",06_snowball_subB_seac.md,"(narrative block, not a table)"
+Waterloo Region is NOT a designated area under the French Language Services Act. Two independent legal sources plus a first-party corroboration.,"narrative block, no candidate fields · ",08_axes_subC.md,"(narrative block, not a table)"
+Centre communautaire francophone de Cambridge (CCFC),"narrative block, no candidate fields · ",08_axes_subC.md,"(narrative block, not a table)"
+"AXIS 18 — A NAMING CORRECTION THAT AFFECTS TWO CARRIED POOL BLOCKS: ""Grand River Hospital"" and ""St. Mary's General"" are now ONE body, `wrhn.ca`, and `grhosp.on.ca` IS DEAD","narrative block, no candidate fields · ",08_axes_subC.md,"(narrative block, not a table)"
+Cambridge Memorial Hospital,"narrative block, no candidate fields · ",08_axes_subC.md,"(narrative block, not a table)"
+Service dogs (axis 16),"narrative block, no candidate fields · ",08_axes_subC_hunt.md,"(narrative block, not a table)"
+"there is NO Friendship Centre in Waterloo Region, and I enumerated the register rather than grepping it","narrative block, no candidate fields · confidence: ['']",15_pass2_thin_axes.md,"(narrative block, not a table)"
+Which Autism Ontario mega-region serves Waterloo is STILL unresolved (carried-row consequence),"narrative block, no candidate fields · ",16_critic.md,"(narrative block, not a table)"
 Group Home,resources DECLARED to DSO 25/26: 10 · service REQUESTS: 445,04_provlocal.md,| service type | resources DECLARED to DSO 25/26 | service REQUESTS |
-Supported Independent Living,"resources DECLARED to DSO 25/26: 27 · service REQUESTS: 1,295",04_provlocal.md,| service type | resources DECLARED to DSO 25/26 | service REQUESTS |
-Community Participation Support,resources DECLARED to DSO 25/26: 3 · service REQUESTS: 470,04_provlocal.md,| service type | resources DECLARED to DSO 25/26 | service REQUESTS |
 March of Dimes Canada (MODC),"address: 493 Lancaster St. West, Suite 205, N2K 1L8 · municipality: Kitchener · phone: 1-833-612-6632",04_provlocal.md,| provider | address | municipality | phone |
 Agilec,"address: 385 Fairway Road South, Unit 205, N2C 2N9 · municipality: Kitchener · phone: 519-576-3033",04_provlocal.md,| provider | address | municipality | phone |
 The Working Centre,"address: 58 Queen St. S., N2G 1V6 · municipality: Kitchener · phone: 519-743-1151",04_provlocal.md,| provider | address | municipality | phone |
 YMCA of Three Rivers — Employment Services,"address: 800 King St. W., 3rd Floor, N2G 1E8 · municipality: Kitchener · phone: 519-579-9622",04_provlocal.md,| provider | address | municipality | phone |
 Cambridge Career Connections (John Howard Society),"address: 40 Ainslie Street South, N1R 3K1 · municipality: Cambridge · phone: 519-622-0815",04_provlocal.md,| provider | address | municipality | phone |
 Reception House Waterloo Region,"address: 101 Frederick St., Suite 700, N2H 6R2 · municipality: Kitchener · phone: 519-743-0445",04_provlocal.md,| provider | address | municipality | phone |
-Extend-a-Family Waterloo Region,"what it offers, verbatim: ""Respite is obtained by matching individuals with host families in the community.""",04_provlocal.md,"| agency | what it offers, verbatim |"
-Parents for Community Living,"what it offers, verbatim: ""Respite is offered for children 5 years to 18 years, overnight on weekends, Friday to Sunday at a children's group home located in Waterloo.""",04_provlocal.md,"| agency | what it offers, verbatim |"
-Sunbeam Community & Developmental Services,"what it offers, verbatim: ""Respite guests are primarily individuals who are medically fragile/technologically dependent. Respite is accessed overnight on weekends.""",04_provlocal.md,"| agency | what it offers, verbatim |"
-KW Habilitation Services,note: slug k-w-habilitation-services,04_provlocal.md,| agency | note |
-Community Living Cambridge,,04_provlocal.md,| agency | note |
-Elmira District Community Living,note: ⚠ the only DS agency in this set based in a township (Woolwich),04_provlocal.md,| agency | note |
-Karis Disability Services,"note: province-wide; HQ 26 Peppler St, Waterloo N2J 3C4 (already carried as loc_karis)",04_provlocal.md,| agency | note |
 Waterloo (head office),"Address: 500 Hallmark Drive, Waterloo, ON N2K 3P5 · In Waterloo Region?: yes (City of Waterloo)",04_provlocal_subB_children.md,| Site | Address | In Waterloo Region? |
 Guelph,"Address: 503 Imperial Road North, Unit 7, Guelph, ON N1H 6T9 · In Waterloo Region?: no — Wellington",04_provlocal_subB_children.md,| Site | Address | In Waterloo Region? |
 SLP / OT / PT / Social Work / Therapeutic Recreation (early years AND school years),"Who may refer: family self-referral · Route: online ""Submit a Referral"" (Caredove)",04_provlocal_subB_children.md,| Service | Who may refer | Route |
 Augmentative Communication Services (ACS),"Who may refer: ""All new referrals for ACS must come from a professional"" — Communication Needs by an SLP; Writing Aids by an OT · Route: ACS referral forms. Re-referral: ""Parents may re-refer any time up to age 18 or high school exit.""",04_provlocal_subB_children.md,| Service | Who may refer | Route |
-ASD Diagnostic Hub,"Who may refer: ""Referrals to the ASD Assessment Team must be made by a physician."" · Route: signed form by fax to 519-886-7292, ""Attention: Client Information Systems""; questions 519-886-8886 ext. 1373",04_provlocal_subB_children.md,| Service | Who may refer | Route |
-School Based Rehabilitation Services (SBRS),"Who may refer: ""Schools must submit a referral to KidsAbility directly. Parents/caregivers must speak with a school principal or teacher to initiate services at school."" · Route: Caredove SBRS referral + ""SBRS SLP additional information form … completed by the school board SLP""",04_provlocal_subB_children.md,| Service | Who may refer | Route |
 Enhanced Support Services (ESS) & SPOT (Waterloo Region),"Who may refer: ""must be made by an Early Learning Educator or by a home childcare provider""; SPOT referrals ""must come from licensed Early Learning and Childcare Programs … in collaboration with the Resource Consultant and SPOT clinician"" · Route: via the childcare programme",04_provlocal_subB_children.md,| Service | Who may refer | Route |
 OAP Foundational Family Services (FFS),"Who may refer: family, but ""Child/youth must be registered for Ontario Autism Program (OAP) and have an OAP number"" · Route: see Entity 4",04_provlocal_subB_children.md,| Service | Who may refer | Route |
 OAP Entry to School (ETS),"Who may refer: ""The ETS program is by invite only."" + OAP number required · Route: AccessOAP invitation",04_provlocal_subB_children.md,| Service | Who may refer | Route |

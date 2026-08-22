@@ -122,7 +122,12 @@ def already_present(name, row_texts):
     brief asks for. A duplicate is one row a critic deletes; an omission is a family that never
     hears about a service.
     """
-    t = [w for w in tokens(name) if len(w) >= 4]
+    # FLOOR 3, not 4. At 4, "Autism Dog Services (ADS)" reduced to [autism, services] and was
+    # masked by "Autism Spectrum Disorder (ASD) Registry"; "CLL Fee For Service" reduced to the
+    # single word [service] and was masked by "Ontario Renovates". Acronyms and short words —
+    # `dog`, `ads`, `cll`, `fee` — are frequently the ENTIRE distinguishing content of a name,
+    # and a length floor is one more proxy that throws away what identifies the thing.
+    t = [w for w in tokens(name) if len(w) >= 3]
     if not t:
         return True
     return any(all(w in rt for w in t) for rt in row_texts)
@@ -198,6 +203,48 @@ def clean_name(head):
     return lead.strip().rstrip(':,;—–-').strip()
 
 
+# Ordered concept rules, tried in order; first match wins. These REPLACE exact label lookup.
+#
+# ⚠ THE TENTH AND LARGEST INGEST DEFECT, found by the Niagara critic 2026-08-21. Labels were
+# matched by exact string after stripping a trailing parenthetical, and LABELS holds 21 of them.
+# The corpus uses **5,483 distinct labels**, and 7,612 of 20,459 label instances — 37% — matched
+# nothing. Finders qualify their labels exactly as the brief encourages them to write evidence:
+# "catchment, in the source's own words", "disability hook — eligibility, verbatim",
+# "which municipalities". Every one of those is the required field, spelt like a person.
+#
+# The cost was measured on real bodies: Hotel Dieu Shaver, Pathstone Walk-In, Fedcap, SmartStart
+# Hub, Niagara Gatekeepers, Work Link and BICR are all fully-written blocks that failed
+# REQUIRED_ANY and so were never candidates at all.
+#
+# Order matters: `disability hook — eligibility, verbatim` must hit the hook rule, not the
+# eligibility one.
+LABEL_RULES = [
+    (r'disability\s*hook|eligibility[, ]*(verbatim|quoted|prose)', "disability_hook"),
+    (r'^catchment|^which\s+municipalit|^municipalit|^serves|^service\s*area|^geograph', "catchment"),
+    (r'^urls?\b|^links?\b|^web\b|^site\b', "urls"),
+    (r'^contact|^phone|^tel\b|^email|^address', "contact"),
+    (r'^ages?\b|^age\s*(range|band)', "ages"),
+    (r'^cost|^fee|^price|^value\b', "cost"),
+    (r'^how\s+to\s+apply|^route\b|^apply\b|^referral|^access\b|^intake', "route"),
+    (r'currency|last\s*verified|as\s+of\b|dated', "currency_evidence"),
+    (r'^confidence', "confidence"),
+    (r'already\s*carried|^new\?|^in\s*`?data|^carried\b', "already_carried"),
+    (r'^modality|provenance|^how\s+i\s+found', "modality"),
+    (r'^what\s+it\s+is|^who\s+runs|^what\s+the\s+source\s+says|^why\s+it\s+matters|'
+     r'^what\s+it\s+adds|^description|^summary|^notes?\b|^quoted\b|^verbatim\b', "rationale"),
+]
+
+
+def map_label(label):
+    """Which column does this finder's field label mean? None if it is not a candidate field."""
+    t = re.sub(r'\s*\(.*?\)\s*$', '', label.strip().rstrip(':').strip().lower())
+    t = re.sub(r'\s+', ' ', t)
+    for pat, col in LABEL_RULES:
+        if re.search(pat, t):
+            return col
+    return None
+
+
 def parse_blocks(path):
     text = path.read_text(encoding="utf-8", errors="replace")
     # ⚠ DEPTH IS 2-4, NOT 3-4. This matched `#{3,4}` until 2026-08-21, and Durham's pass-2
@@ -220,9 +267,7 @@ def parse_blocks(path):
             m = re.match(r'^\s*[-*]\s*\*\*(.+?)\*\*:?\s*(.*)$', ln)
             if not m:
                 continue
-            label = m.group(1).strip().rstrip(':').strip().lower()
-            label = re.sub(r'\s*\(.*?\)\s*$', '', label)
-            col = LABELS.get(label)
+            col = map_label(m.group(1))
             if col:
                 fields.setdefault(col, []).append(m.group(2).strip())
         yield head, fields
