@@ -10,6 +10,25 @@ Method notes that bind on several rows below:
   `curl --compressed` with a full browser header set — two *different* regulations, same bytes.
   Any e-Laws "LOADED-OK (curl)" in this register is a **misleading-200** and proves nothing about
   the regulation's text. Settled per row via the e-Laws REST/print surfaces instead (below).
+- **ottawa.ca cannot be read by any headless client, and a 200 from it is NOT evidence.** Measured
+  this session, three ways: plain `curl` with a full browser header set → **HTTP 200, 1,049 bytes**
+  (Imperva challenge stub); `curl --http1.1` with the same headers → **200, 1,048–1,053 bytes**
+  (still the challenge, on three separate paths); `r.jina.ai` → **403 on all ten** ottawa.ca URLs on
+  my first pass, then **200 with the real page** an hour later, i.e. intermittent and
+  rate-limited. **Every ottawa.ca fact in this file was read by driving a real Chrome browser and
+  fetching same-origin from a loaded ottawa.ca tab** — bodies of 3,000–5,300 characters containing
+  the actual dollar figures, phone extensions and boundary streets quoted below. Any
+  "LOADED-OK 200" note against an ottawa.ca URL anywhere in this register is almost certainly a
+  challenge stub and proves nothing.
+- **"A body is not a status", measured again in both directions this session:** a **50,750-byte
+  404** on `ottawapolice.ca`, a **24,678-byte 404** on `cfmws.ca`, an **11,568-byte 404** on
+  `aphasiaottawa.org`, and — the opposite — a **211,524-byte 200** on `swchc.on.ca` yielding only
+  5,464 characters of text with the real programme catalogue absent from it entirely.
+- **HTTP/2 + brotli silently produced ten zero-byte bodies** from live hosts (`scsonline.ca`,
+  `afchildrensservices.ca`, `sparkcares.ca`, `tamir.ca`, `ottawatherapeuticriding.ca`,
+  `horizonsbehaviourconsulting.com`, `neilsquire.ca`, `archdisabilitylaw.ca` among them) because
+  `curl` advertised `br` it could not decode. All ten are alive. An `https`-only liveness check
+  would have recorded eight real agencies as dead. `cfmws.ca` yielded only to `--http1.1`.
 - Corroboration counted **by backend**: 211ontario / 211north / 211central / cneo-nceo are one
   dataset (8-digit ids); champlainhealthline is the healthline backend (5–6 digit ids).
 
@@ -1781,3 +1800,372 @@ Method notes that bind on several rows below:
   serving the west end and Maison de l'Est the east/francophone community.
 - **Dated facts:** HTTP `Published Time` header dated the read; MAiD board decision **2020-05-26**
   (past, still the stated policy). No expiring facts.
+
+---
+
+### O161 Zero High-Tech visual-aid ADP vendors in Ottawa
+- **VERDICT:** ABSENCE — confirmed, **and the row undercounts what IS there by three vendors**
+- **Six tests:** 1 PASS (Ontario CKAN open-data, a Crown source). 2 PASS — I pulled the dataset
+  itself, not the landing page: `data.ontario.ca` package *"Visual aid services"*,
+  `metadata_modified` **2026-03-25T15:57:13** (exactly the row's date), resource
+  `visual_aids_vendors_en_march_2026.csv`, 200, 41,732b, **198 rows**. 3 see below. 4 n/a — absence.
+  5 n/a. 6 PASS — dated to March 2026.
+- **What moved:**
+  - **THE ABSENCE IS CONFIRMED EXACTLY, FROM THE PRIMARY DATA.** The `Device` column carries only
+    two values province-wide: **`Visual Aids (Low-Tech)` — 175 rows** and **`Visual Aids
+    (High-Tech)` — 23 rows**. Filtering `City == "Ottawa"` returns **5 rows, all Low-Tech**:
+    *Dr. J.M.C. Martineau Optometry Professional Corporation, 19 Clarence St, K1N 5P4, 613-241-3937*
+    · *Eye Institute Opticians, 501 Smyth Rd, K1H 8L6, 613-737-8794* · *Grenville Goodwin O.D., 171
+    Sparks St, K1P 5B9, 613-235-6550* · *Ocutech Management Inc., 680 Montreal Rd, K1K 0T3,
+    613-745-7844* · *Raman Tuli Medicine Professional Corporation, 2211 Carling Ave, K2B 7E9,
+    613-226-5455*. **Zero High-Tech.** ✓
+  - **⚠ BUT THE GRAIN IS WRONG, AND THAT CHANGES THE POSITIVE HALF OF THE ROW.** The row says
+    *"All **5** Ottawa visual-aid vendor rows are 'Low-Tech'."* The CSV's `City` field is the
+    municipality **as the vendor typed it**, and it still carries pre-amalgamation names:
+    **Nepean** — *Barrhaven Optometric Centre* and *De Vries and Ladage Optometry Professional
+    Corporation* — and **Orleans** — *Drs. Pogue & Trenholm*. Those three are **inside the City of
+    Ottawa** (amalgamated 2001). The true count within the city is **8 Low-Tech vendors, not 5**.
+    The High-Tech absence survives (all eight are Low-Tech), but a row that tells a family there
+    are five vendors sends them past three nearer ones. This is the brief's "catchment comes from
+    the record, not the label" failure, applied to a `City` string.
+  - **THE MOST USEFUL FACT IS THE ONE THE ROW GESTURES AT WITHOUT SUPPLYING — WHERE TO GO INSTEAD.**
+    The row says only that a family *"must go outside the city"*. The nearest High-Tech visual-aid
+    vendor in eastern Ontario is ***Altair Electronics Ltd., Kingston*** — the only one east of
+    Toronto in the whole dataset, ~2 hours from Ottawa. Province-wide the 23 High-Tech vendors sit
+    in Toronto (6), Windsor (3), London (2), Waterloo (2), and one each in Sudbury, Belleville,
+    Kingston, Port Elgin, Hamilton, Mississauga, Kapuskasing and St Catharines. **This is a scarce
+    device class everywhere, not an Ottawa gap** — and saying so is more honest and more useful
+    than framing it as an Ottawa deficiency.
+  - **A structural note for whoever models ADP vendors:** a vendor can hold **both** classes —
+    Altair Electronics appears twice for Kingston, once Low-Tech and once High-Tech. The rows are
+    vendor-×-device pairings, not vendors. Do not de-duplicate by name.
+  - **Francophone:** the province publishes a parallel French resource
+    (`visual_aids_vendors_fr_march_2026.csv`) — the vendor list is bilingually published, which is
+    a small but real instance of the parallel-system pattern.
+- **Catchment, per municipality:** n/a — single-tier, but this row is the case where **the
+  amalgamated municipality names matter**: Ottawa, Nepean and Orleans are all the City of Ottawa in
+  this dataset, and Gatineau (Quebec) is out of scope entirely.
+- **Dated facts:** dataset `metadata_modified` **2026-03-25**; resource filename says *March 2026*.
+  Phrase as *"as published in the province's March 2026 vendor list"* — vendor lists churn, and the
+  absence must be dated to its snapshot, not asserted as permanent.
+
+---
+
+### O203 Ontario-wide OPSEU community/developmental-services strike from 2026-05-25
+- **VERDICT:** EDIT — **a dated refresh trigger, not a row**; the row's own framing is right and
+  its dated facts have moved
+- **Six tests:** n/a in the usual sense — this is not a service. 1 PASS (the strike is real and
+  reported across independent outlets and the union's own site). 6 PASS.
+- **What moved:**
+  - **THE OWNER'S LABOUR-DISRUPTION RULING IS CORRECTLY APPLIED AND I ENDORSE IT.** This does not go
+    into rows and it does **not** downgrade any Ottawa agency's confidence. The agencies exist and
+    are current regardless of whether their staff are on a picket line. Nothing in this batch —
+    OCAPDD, L'Arche Ottawa, Tamir, AISO, SCS — should be marked lower-confidence because of it.
+  - **⚠ THE COUNT OF SETTLED AGENCIES HAS CHANGED SINCE THE ROW WAS WRITTEN.** Row, as of 2026-08-06:
+    *"still running … with ~21 agencies on picket lines (**two**, in Hamilton and Peterborough, had
+    settled)."* As of this verification the settled list is **three**: **Lynwood Charlton Centre**
+    (Hamilton) and **Community Living Trent Highlands** (Peterborough) via mediation-arbitration,
+    plus **Central West Specialized Developmental Services** (Oakville, OPSEU Local 249), settled
+    after two days of mediation. Roughly **21 agencies remain on picket lines**. The strike is
+    **still running** as of 2026-08-22 — three months in.
+  - **THE PHRASING THAT SURVIVES ITS DATE.** Not *"a strike began on 25 May 2026"* and not *"the
+    strike is over"*, but: ***"A province-wide OPSEU strike at community and developmental services
+    agencies began 25 May 2026 and was still running on 22 August 2026, with roughly 21 agencies
+    still out and three settled. Whether any specific agency is affected must be checked against
+    that agency, not assumed."***
+  - **THE CATCHMENT CAVEAT IN THE ROW IS THE IMPORTANT PART AND IT HOLDS.** Picketing was confirmed
+    in the **Ottawa Valley / Renfrew–Arnprior** — inside DSO Eastern Region's catchment (see O153:
+    the region spans Ottawa, SD&G, Prescott-Russell and Renfrew) but **not confirmed inside the City
+    of Ottawa**. None of the three settled agencies, and none of the named struck agencies I found
+    (Surrey Place, Sistering, Aptus Treatment Centre, Salvation Army Broadview Village), is in
+    Ottawa. Do not write an Ottawa service disruption from a provincial strike.
+  - Scale confirmed: ~4,000–4,500 OPSEU-represented workers; demands are retroactive Bill 124 pay
+    redress and stable funding. ✓
+- **Catchment, per municipality:** n/a — provincial, agency-by-agency. The only Ottawa-region
+  confirmation is Renfrew County, which is **outside the City**.
+- **Dated facts:** as above. Set the refresh trigger on this and re-read it before any Ottawa
+  developmental-services agency is deep-dived in the next 6–12 months.
+
+---
+
+### O346 No Ottawa "Blue Envelope"-style police communication-card program
+- **VERDICT:** ABSENCE — confirmed, **but the row's method URL is dead and I re-derived it**
+- **Six tests:** 1 n/a — absence. 2 ⚠ **the row's evidence URL no longer exists.** OPS has
+  restructured: `/en/safety-and-crime-prevention/community-safety-and-well-being.aspx` returns a
+  **50,750-byte HTTP 404** — a textbook "a body is not a status", and large enough that a
+  size-based check would call it healthy. The live path is
+  `/en/**community-safety-and-crime-prevention**/community-safety-and-well-being/` (200, 21,317b).
+  3 PASS (OPS jurisdiction = City of Ottawa). 4 n/a. 5 n/a. 6 PASS.
+- **What moved:**
+  - **THE ABSENCE IS CONFIRMED BY A BETTER METHOD THAN THE ROW USED — an own-site sitemap
+    enumeration rather than a nav walk.** `ottawapolice.ca/sitemap.xml` (200, 11,766b) contains
+    exactly two children under Community Safety and Well-Being — `/connect-protect/` and
+    `/operation-access/` — and **no page matching a communication card, a Blue Envelope, an autism
+    driver programme, or any equivalent**. The strings *"Blue Envelope"*, *"communication card"* and
+    *"autis…"* return **zero hits** on the CSWB page. Grain: *a police communication-card programme
+    branded or operated by Ottawa Police Service for autistic or developmentally disabled drivers.*
+    Method: OPS's own sitemap plus its own CSWB page, 2026-08-22.
+  - **⚠ THE ROW OVER-READS OPERATION ACCESS.** Row: *"OPS's own … page lists full vulnerable-persons
+    support set (Connect Protect + Operation Access)"*. Operation Access, verbatim: *"This program
+    helps our **officers and other first responders access apartments and multi-d[welling
+    buildings]**."* That is a **building-key programme for responders**, not a vulnerable-persons
+    service. Only Connect Protect belongs in the substitute set.
+  - **Connect Protect is confirmed and its operator is the important part:** *"The Ottawa Police
+    Service (OPS) is **partnered with MedicAlert Foundation Canada** … MedicAlert Connect Protect
+    service aims to enhance the safety of the most vulnerable [individuals] in our community."* So
+    the functional substitute is a **MedicAlert subscription**, i.e. it has a third-party enrolment
+    path and, in general, a fee — materially different from a free card handed out by a police
+    service. That difference should ship with the absence.
+  - **AN OPS UNIT NEITHER PASS NAMED, AND IT IS IN-POPULATION:** the **Elder and Vulnerable Adult
+    Investigations Section**, a standing investigative unit at
+    `/en/sections-and-units/investigative-units/elder-vulnerable-adult-investigations-section/`.
+    Worth carrying as routing knowledge for a family facing abuse or exploitation of a disabled
+    adult — this is the "no programme keyed to this modality is not no help available" rule applied
+    properly.
+  - The row's *"WebSearch found only U.S. jurisdictions"* is consistent with what I see; Blue
+    Envelope programmes are largely a US state-DMV construct.
+- **Catchment, per municipality:** n/a — single-tier; OPS's jurisdiction is the City of Ottawa.
+- **Dated facts:** none. But **record the site restructure as a URL-freshness trigger** — every
+  `ottawapolice.ca/en/safety-and-crime-prevention/*.aspx` URL anywhere in our data is now dead.
+
+---
+
+### O359 MFS-NCR Sensory Lending Library
+- **VERDICT:** SHIP-WITH-CORRECTION — **the page is alive on a migrated domain; the register's
+  contact address does not match it**
+- **Six tests:**
+  1. *Entity* — Military Family Services, National Capital Region, under **CFMWS** (Canadian Forces
+     Morale and Welfare Services). PASS.
+  2. *URLs* — ⚠ **the register types `urls: not stated`, and the host has moved.**
+     `cafconnection.ca/National-Capital-Region/…/Sensory-Lending-Library.aspx` no longer resolves —
+     it lands on `cfmws.ca/National-Capital-Region/`, and `cfmws.ca/National-Capital-Region/
+     Family-Services` is a **404 (24,678 bytes — another large 404)**. I recovered the real page
+     from `cfmws.ca/sitemap.xml` (147,943b, fetched with `--http1.1`): ***https://cfmws.ca/
+     national-capital-region/military-family-services/family-navigation/sensory-lending-library***
+     — **200, 36,073 bytes, real body.** PASS after repointing.
+  3. *Catchment* — National Capital Region; gate is military affiliation, not residence. PASS.
+  4. *In-population* — verbatim: *"adults and children who are members of military families"* —
+     assistive devices and sensory equipment. PASS.
+  5. *Contact* — ⚠ **conflict**, below. PARTIAL.
+  6. *Current operation* — *"© 2026 CFMWS"* on the live page. PASS.
+- **What moved:**
+  - **THE INVENTORY IS CONFIRMED VERBATIM AND THE REGISTER HAS IT EXACTLY** — all twelve categories,
+    in order: *Fidget Items · Classroom · Focus · Homework Aids · Deep Pressure Therapy · Sensory
+    Processing · Weighted Items · Gross and Fine Motor Aids · Sleeping Aids · Sensory Lights ·
+    Auditory Items · Assistive Devices.* So is the borrowing rule: *"Once a user is registered, they
+    can reserve and sign-out **3 items at a time for a 2-week period**."*
+  - **⚠ "OVER 100 ITEMS AVAILABLE TO ALL MILITARY FAMILIES" IS NOT ON THE LIVE PAGE.** The register
+    quotes it; the current page does not contain it. It was presumably on the retired
+    `cafconnection.ca` version. **Do not ship the item count** — ship the categories, which are
+    current.
+  - **⚠ THE CONTACT ADDRESS IS IN CONFLICT, AND THE DIFFERENCE IS A TWO-LETTER TRANSPOSITION — THE
+    QUIETEST KIND OF FAILURE.** Register: ***mfsncr-sensorylibrary@cfmws.com***. The live page's own
+    contact block, under **Family Navigation**, reads ***"Contact msfncr@cfmws.com"*** — **msf**,
+    not **mfs**, and no `-sensorylibrary` suffix. One of these is wrong and a mistyped mailbox
+    bounces silently or, worse, does not bounce. **Ship the page's address with the conflict flagged
+    to `notes/phone_ledger.md`**, and have someone confirm before it reaches a caregiver.
+  - **THE BIGGER FIND IS THE PARENT PAGE, AND NEITHER PASS SAW IT.** The library sits under
+    ***Family Navigation — "Supporting navigation of services and resources"***, whose own copy
+    reads: *"Reach out to our main inbox to find out **what community resources are available to you
+    and your family in the National Capital Region**."* MFS-NCR runs a **navigation service** for
+    military families in Ottawa — structurally the same job this project does, for a defined
+    population. That is worth a row of its own, not a footnote under a lending library.
+  - **The page publishes three distinct actions the register does not record**: *"Register for the
+    Library"*, *"**Visit the Library**"* and *"Meet with our Team"* — so there is a **physical
+    location**, which the register's Microsoft-Forms-only framing hides. The address is not in the
+    page text; get it from "Visit the Library".
+  - **Adjacent MFS-NCR services found in the same sitemap subtree, several directly caregiver-facing
+    and none of them carried anywhere**: a **Veterans** stream including ***care-for-the-caregiver***,
+    ***COPE (Couples Overcoming PTSD Everyday)***, Legion Family Support and Mental Health First Aid;
+    plus *goodnight-bags*, *child-care-in-the-ncr*, *deployment-support-for-families*, and
+    *celebrating-the-military-children-in-ncr*.
+  - The site is bilingual (FR toggle; the French estate is `sbmfc.com`).
+  - **Why this is no longer thin:** the operator's own page loads, the eligibility sentence and the
+    borrowing rule are verbatim first-party, and the currency stamp is 2026. The only unresolved
+    items are the item count (dropped) and the mailbox (flagged).
+- **Catchment, per municipality:** n/a — single-tier for Ottawa, but the real gate is **military
+  family membership**, and the geography is the **National Capital Region**, which crosses into
+  Gatineau, Quebec. Not an Ottawa-residency service, and a Quebec-side military family is served by
+  it while being outside V1's Ontario scope.
+- **Dated facts:** *"© 2026 CFMWS"* — current, non-expiring. **Record the `cafconnection.ca →
+  cfmws.ca` migration as a URL-freshness trigger** for every other row pointing at cafconnection.
+
+---
+
+### O379 The READ Initiative — verified absence as a family-facing service
+- **VERDICT:** ABSENCE — confirmed, **and the finder's precise claim is right to the word**
+- **Six tests:** 1 n/a — absence. 2 PASS — `carleton.ca/accessibility-institute/` 200 (27,279b) and
+  `/about/` **302s to `/about-us/`** 200 (26,411b); note the redirect, since typing `/about/` in a
+  row would be fragile. 3 n/a. 4 **this is the finding** — see below. 5 n/a. 6 PASS.
+- **What moved:**
+  - **THE FINDER'S CLAIM IS CONFIRMED EXACTLY, WHICH IS UNUSUAL AND WORTH RECORDING.** The register
+    says the READ name *"now only survives as a historical reference on the Institute's own
+    'About/Onley Initiative' page."* That is precisely what I found. The **main Institute page**
+    carries no mention of READ at all — its nav is About / Research (Projects and Initiatives,
+    Active, Completed) / Training (Training and Certifications, **Professional Education for
+    Accessibility Competence, PEAC 100, PEAC 200**), and its own copy speaks only of *"Accessibility
+    Institute continues Carleton University's commitment to advancing accessibility"* and being
+    *"steadfastly focused on a barrier-free future."* The **About-us page** is where the history
+    lives: *"**READ Initiative (Research, Education, Accessibility, and Design)**"*, *"[David] Onley
+    announced the creation of the READ Initiative"*, *"the **Onley Initiative** or DCOI, the first
+    major project to be led by REA[D]"*, and the renaming sentence: *"…it became **Accessibility
+    Institute** in recognition [of]…"*. Historical reference only, on the About page, exactly as
+    stated.
+  - **THE ABSENCE, AT ITS GRAIN:** *no family-facing disability service is offered by the READ
+    Initiative or its successor.* The Accessibility Institute is a **research, policy and
+    professional-training unit** — its outward-facing product is PEAC, a certification for
+    professionals, not a service a caregiver can be referred to. That is the shippable finding.
+  - **⚠ AND IT IS NOT "NO HELP AT CARLETON."** The brief's universal-service rule applies: Carleton,
+    like every Ontario university, runs a **student accessibility office** that serves enrolled
+    students with disabilities. The absence here is about *this named unit*, not about the
+    university. A future sweep reading "READ Initiative — absent" must not conclude Carleton offers
+    nothing; record the distinction so it cannot.
+  - **The `already_carried` grep in the register is sound**: `READ Initiative|Accessibility
+    Institute|Onley Initiative` → 0 hits in `data/local_resources.csv` and `data/programs.csv`,
+    which is the expected result for an absence.
+  - **Confidence:** the register carries `medium` with *"finder's confidence note: not stated"*. On
+    the evidence I loaded, the *existence and rebranding* facts are **high**; only the "no
+    family-facing service" conclusion rests on reading a nav, and I read the full page set, so it
+    is defensible. Upgrade the rebranding to high; leave the service conclusion at medium-high.
+- **Catchment, per municipality:** n/a — a university unit, not a geographic service.
+- **Dated facts:** the READ → Accessibility Institute rename is undated on the About page; do **not**
+  invent a year. Phrase as *"the READ Initiative was renamed the Accessibility Institute; the READ
+  name survives only as history on the Institute's About page, read 2026-08-22."*
+
+---
+
+### O394 No local nonprofit door in Ottawa for DTC (T2201) completion or RDSP opening
+- **VERDICT:** ABSENCE — accepted, at `medium-high`, **with the grain tightened**
+- **Six tests:** 1 n/a. 2 n/a — no URLs typed, correctly, for an absence. 3 the grain is the
+  catchment; see below. 4 n/a. 5 n/a. 6 method dated 2026-08-21, re-read 2026-08-22.
+- **What moved:**
+  - **THE METHOD IS THE STRONGEST IN THIS BATCH AND SHOULD BE HELD UP AS THE PATTERN.** It is an
+    **enumerated provider set** — a legal clinic, two financial-empowerment organisations, the
+    City's own umbrella page, the DSO/Passport delivery chain, the largest local
+    developmental-services agency, and a private accountancy firm included deliberately as a
+    **negative control** — with own-site reads on six of seven and the seventh (OCAPDD) closed on
+    retry via a browser. That is "own-site leg over the named-and-checked list", done properly, with
+    a control. It is a verified absence, not a fetch-only "not found".
+  - **THE GRAIN IS EXACTLY RIGHT AND MUST SHIP VERBATIM:** *"a local agency in Ottawa that
+    **actively helps complete** a DTC application or open an RDSP, as distinct from an organisation
+    that merely **mentions** these programs exist."* Almost every body in the sector does the
+    second. That distinction is the whole finding.
+  - **⚠ ONE ADDITION FROM MY OWN WORK THAT NARROWS IT FURTHER, AND IT CUTS AGAINST THE ABSENCE
+    SLIGHTLY.** CLSO (O108) publishes **"Health and Disability"** and **"Income Assistance"** as
+    *services*, not merely information, and its financial-eligibility page names **CPP** and **WSIB**
+    recipients as automatically qualifying. A legal clinic that does disability-benefit work is the
+    closest thing in Ottawa to a DTC door, and the enumeration included "a legal clinic" without
+    naming which. **Before this absence is treated as settled, confirm with CLSO directly whether
+    DTC/T2201 assistance falls inside their retainer.** I could not settle it from their site, which
+    lists matter types but not forms. Keep the absence, lower the confidence one notch, and log the
+    question.
+  - **THE ONE THING THAT DOES EXIST IS CORRECTLY NAMED AND CORRECTLY QUALIFIED:** the **GAIN
+    Programme**, found by `07_browser` on an unrelated thread — **national, not Ottawa-specific**.
+    An absence row that names the national alternative is doing its job; keep it.
+  - **The tooling warning in the register should be preserved and promoted**: the finder flagged
+    **two WebSearch-summary hallucinations** on this axis. That belongs in the method notes, not
+    buried in a row's rationale — a search summary asserting a local DTC clinic that does not exist
+    is precisely how a false SHIP enters this pile.
+- **Catchment, per municipality:** n/a — single-tier; the grain is *"a local agency in Ottawa"*,
+  which is the correct grain for a single-tier city. It does **not** claim anything about eastern
+  Ontario, and should not be read that way.
+- **Dated facts:** none. Own-site sweep dated 2026-08-21.
+
+---
+
+### O489 Le P'tit Bonheur (Loisirs inclusifs, City of Ottawa)
+- **VERDICT:** EDIT — fold into **O243** as `AMEND-O243`; **ship the programme, NOT the activity
+  codes**
+- **Six tests:** 1 PASS — a City of Ottawa recreation programme, evidenced by a City flyer hosted by
+  SCS (the DSOER administering agency). 2 PASS with a caveat: I refetched
+  `scsonline.ca/wp-content/uploads/2025/07/Ce-programme.pdf` — **200, 378,730 bytes,
+  application/pdf, 1 page** — byte-identical in size to the register's fetch, and extracted the text
+  myself. ⚠ **no ottawa.ca page for this programme was located by either pass.** 3 PASS. 4 PASS.
+  5 PASS. 6 **WEAK — this is the whole problem**, below.
+- **What moved:**
+  - **EVERY QUOTED FACT IN THE AMENDMENT IS CONFIRMED VERBATIM FROM THE PDF.** The eligibility
+    sentence: ***"Ce programme de loisirs sociaux récréatifs de jour s'adresse aux adultes ayant des
+    déficiences développementales et cognitives, qui seront invités à prendre part à une variété
+    d'activités telles que les sports, les jeux, la cuisine et le bricolage. Les nouveaux
+    participants devront passer par une évaluation préalable."*** Hours ***"Du lundi au vendredi de
+    9h à 15h"***. Venue ***"Centre communautaire Richelieu-Vanier, 300, avenue des Pères-Blancs,
+    Ottawa, Ontario"***. Registration ***"Rendez-vous à inscription.ottawa.ca ou rendez-vous dans une
+    installation de la Ville d'Ottawa"***. Contacts ***loisirsinclusifs@ottawa.ca*** and ***Celia
+    Lounas, Administratrice de programme, 613-769-2046, celia.lounas@ottawa.ca***. Nothing to
+    correct.
+  - **⚠ THE ACTIVITY CODES DESCRIBE THE 2024–25 SEASONS AND MUST NOT SHIP.** The PDF's own season
+    headers are ***"Automne — mardi le 3 septembre 2024"*** and ***"Hiver — lundi le 6 janvier
+    2025"***, and its internal document stamp is ***202406-12*** — produced in **June 2024**. It was
+    re-hosted to scsonline.ca in **July 2025**. So the newest dated artifact for this programme is
+    **two seasons old**, and the twelve activity codes (112487, 112512–112516 for Automne;
+    112517–112522 for Hiver) are **stale registration codes for terms that have ended**. A caregiver
+    given code 112516 in August 2026 will not find a class. **Ship the programme, the venue, the
+    hours, the eligibility gate, the prior-assessment requirement and the two contacts; drop the
+    codes and say "check inscription.ottawa.ca for the current season's codes."**
+  - **The prior-assessment requirement is the operational gate and should lead the row:** *"Les
+    nouveaux participants devront passer par une évaluation préalable"* — you cannot simply register
+    online as a new participant; there is an assessment first. That sits alongside O032's *"Contact
+    for intake before registering"* pattern for City inclusive-recreation programmes.
+  - **⚠ COST IS UNVERIFIED AND THE AMENDMENT SAYS SO CORRECTLY.** No fee is printed on the flyer.
+    City recreation fees and **Ottawa Hand in Hand** (O009, $185/person/year) would apply — link the
+    two rows rather than leaving cost blank.
+  - **THIS IS THE FRANCOPHONE PARALLEL SYSTEM IN ITS PUREST FORM.** A City of Ottawa adult
+    developmental-disability day-recreation programme, published only in French, at a francophone
+    community centre, administered by a City officer with a French job title, and reachable through
+    a French-named City mailbox (`loisirsinclusifs@ottawa.ca`). It is **not** on the English
+    Inclusive Recreation grid I read for O032. A family that searches ottawa.ca in English will not
+    find it. That is the finding, and it validates the Ottawa addendum's rule at row level.
+  - **⚠ Note on how it was found:** via a **PDF hosted on a third-party site (SCS)**, not on
+    ottawa.ca. The register also records that `211ontario.ca/service/95591449/` returned a
+    **757-byte "Verification" interstitial** — a blocked-200, and in any case 211 is not a discovery
+    instrument. So the corroboration here is **one document**, republished. Confirm against
+    inscription.ottawa.ca before shipping the codes — which is another reason not to ship them.
+- **Catchment, per municipality:** n/a — single-tier. Delivered at one site, **Centre communautaire
+  Richelieu-Vanier** in Vanier, east-central Ottawa. Not city-wide in practice.
+- **Dated facts:** ⚠ the load-bearing one. Phrasing that survives: ***"the programme's published
+  flyer describes the autumn 2024 and winter 2025 seasons; the activity codes in it have expired and
+  the current season's codes must be looked up on inscription.ottawa.ca."*** **Not** "the programme
+  runs Monday to Friday with codes 112487–112522."
+
+---
+
+### O147 City-funded (non-OHA) CSS program under the Community Funding Framework, beyond Snow Go / Hand in Hand
+- **VERDICT:** REJECT as an absence — **do not ship; it is a research question wearing an absence's
+  clothes**
+- **Six tests:** 1 n/a. 2 **FAIL** — `urls: n/a`, and no source was opened. 3 the grain is stated
+  but never tested at it. 4 n/a. 5 n/a. 6 **FAIL** — *"currency_evidence: none cited"*.
+- **If REJECT — the evidence, not the impression:**
+  - **THE FINDER DISOWNS IT IN ITS OWN RATIONALE.** Verbatim: *"explicitly **NOT a settled absence**
+    since CFF annual-report PDFs and EORC's own site **were not opened**"*, with
+    `[finder's confidence note: low-medium]` and `confidence: medium-low`. The brief is explicit:
+    *"A fetch-only 'not found' is NOT a verified absence"* — this is weaker than that. **Nothing was
+    fetched at all.** It is a pointer in a hunt-record highlights section, extracted mechanically
+    into the register as though it were a finding.
+  - **AND THE URL EVIDENCE WOULD HAVE BEEN DEAD ANYWAY.** The City has **relocated the Community
+    Funding subtree**. I tried three plausible paths —
+    `/en/business/funding-and-grants/community-funding`,
+    `/en/business/grants-and-funding/community-funding`,
+    `/en/family-and-social-services/housing-and-homelessness/community-funding`,
+    `/en/family-and-social-services/housing-and-homelessness/community-funding-framework` and
+    `/en/family-and-social-services/housing-and-homelessness/funding-opportunities` — and **all five
+    return a genuine rendered 404** (`Title: Page not found | City of Ottawa`, redirecting to
+    `/en/system/404`), not a challenge stub. The subtree has moved and I did not find where to. So any absence written against a remembered CFF URL is an artifact of relocation,
+    not of a service not existing. Per the wave brief's own warning: **check the new location before
+    writing an absence.**
+  - **THE ABSENCE IS ALSO CONTRADICTED IN SPIRIT BY MY OWN O016 WORK.** The claim is that no
+    City-funded, CFF-branded adult day programme, homemaking service or medical-transportation
+    service exists beyond Snow Go and Hand in Hand. But the City's snow page names **nine community
+    support agencies** under contract, and their own sites publish exactly those services —
+    **SEOCHC** runs housekeeping, home maintenance, respite, caregiver support, LunchAbility and
+    **medical transportation** (O247); **OWCS** runs an **Adult Day Program**, homemaking, home
+    maintenance, transportation and medical appointments (O285). Whether those are CFF-funded or
+    Ontario-Health-at-Home-funded is exactly the question the absence claims to have answered, and
+    it is answerable — from the agencies' own funding pages and the City's funding registry — but it
+    was not answered.
+  - **What to do instead of shipping it:** keep it as an open research item with the grain intact,
+    and route it to whoever maps the City's Community Funding Framework. The right first sources are
+    OWCS's own **"Funding"** page and SEOCHC's **"About Us"**, both of which exist and neither of
+    which was opened.
+- **Catchment, per municipality:** n/a — single-tier; the grain was "City of Ottawa Community
+  Funding Framework", which is the right grain. The failure is method, not grain.
+- **Dated facts:** none, and that is part of the problem.
