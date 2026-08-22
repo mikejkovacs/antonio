@@ -2273,8 +2273,14 @@ genuinely different and trying them in order costs almost nothing:
 1. **plain curl** → the branded 15,482-byte 403 (`epilepsysco.org`, `vswr.ca`) needs only step 2;
 2. **full browser header set** → clears that class, and does nothing for the next two;
 3. **`r.jina.ai`** → clears Imperva on ottawa.ca;
-4. **a real browser** → the only thing that clears Cloudflare (`wrfn.info`, `dafrs.com`), and even
-   then it timed out three times on one host.
+4. **a real browser** → clears Cloudflare hosts a browser can reach (`wrfn.info`, `dafrs.com`),
+   and even then it timed out three times on one host.
+
+⚠ **The steps are NOT a strict ladder — they are a rotation, and the order is host-specific.**
+Counter-example measured 2026-08-22: `glebecentre.ca` served a 2,983-byte **Cloudflare 403** that
+HTTP/1.1 did **not** clear — and **`r.jina.ai` did**. That single fetch overturned a shipped
+absence and found that the service is a *referral directory*, not a service. So "Cloudflare yields
+to neither" is false as stated; try every client before concluding anything about a page.
 
 **Add a step 2b: `curl --http1.1` with the full browser header set.** Measured 2026-08-22 —
 several live charities (`dogguides.com`, `durhamcommunityfoundation.ca`, `windreachfarm.org`)

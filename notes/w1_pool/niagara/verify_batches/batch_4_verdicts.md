@@ -975,3 +975,1708 @@ Wainfleet · Welland · West Lincoln.
   **10–15 business days**"* — a current-state fact, so date-stamp it rather than carrying it as
   permanent. Eligibility is subject to re-assessment at the Commission's discretion, with no
   published cycle.
+
+---
+
+### N109 Text with 9-1-1 (T9-1-1) — Niagara 9-1-1 / Emergency Services of Niagara
+- **VERDICT:** SHIP-WITH-CORRECTION — **the register row would tell a Deaf person to do something that does not work**
+- **Six tests:**
+  1. *Entity* — Niagara 9-1-1 / the Emergency Services of Niagara, published by the **Niagara
+     Regional Police Service**. Governmental. ⚠ **Carried-check against the shared-systems rule:**
+     `grep -i "T9-1-1" data/programs.csv` → one row, **`prog_hamilton_t911`**, jurisdiction
+     `local_on / Hamilton / single_tier`, provider "Hamilton Police Service". **9-1-1 is not one of
+     the five Hamilton-shared systems** — Niagara runs its own PSAP consortium and names its own
+     responders — so **authoring a Niagara row is correct, not duplicate authoring.** PASS.
+  2. *URLs* — `/who-we-are/accessibility/accessibility-for-people-with-hearing-loss/` — **200,
+     64,183 B**, read in full; parent `/who-we-are/accessibility/` present in the sitemap. PASS.
+  3. *Catchment* — *"the delivery of Text with 9-1-1 (T9-1-1) service **in the Niagara Region**"*,
+     usable *"whenever a Police, Fire Department, **Niagara EMS** or **Niagara Parks Police**
+     response is required."* **12/12 plus the Parks corridor.** PASS.
+  4. *Population match* — *"members of the **Deaf/HoH or non-verbal** community."* In-population,
+     all ages. PASS.
+  5. *Contact* — NRPS HQ, 5700 Valley Way, Niagara Falls ON L2E 1X8; non-emergency 905-688-4111.
+     **Plus the three Bell Relay numbers, below.** PASS.
+  6. *Current operation* — the sibling page `/what-we-do/communications-unit/next-generation-9-1-1/`
+     states the NRPS transition and confirms *"For the deaf and hard of hearing community, text with
+     9-1-1 services are available."* Site sitemap `lastmod` 2026-08-21. PASS.
+- **What moved:**
+  - **⚠⚠ THE MOST CONSEQUENTIAL CORRECTION IN THIS BATCH. You cannot text 9-1-1.** Verbatim:
+    *"In order to use the T9-1-1 service, registered users **must place a conventional voice call to
+    9-1-1**. The call from a registered cell phone is flagged to the emergency operator, prompting
+    them to initiate a text chat with the registered device. **Note that NO cell phone can initiate
+    a text messaging session with a 9-1-1 centre. Unsolicited text messages sent to the number
+    9-1-1 are not delivered.**"* The register row's route says only *"contact your own wireless
+    carrier and ask to be registered"* — a Deaf reader would conclude they can text 911 in an
+    emergency. **They cannot, and the message would silently not arrive.** This must be the first
+    sentence of the shipped row.
+  - **Added:** *"The open call alongside a T9-1-1 messaging session enables the emergency operator
+    to hear background sounds, and to immediately transition to a voice conversation."* And
+    *"T9-1-1 registered callers are asked to be prepared to **identify their ability to speak or
+    hear**."*
+  - **Added — a published reliability disclaimer we must not soften:** *"T9-1-1 messaging, unlike
+    conventional 9-1-1 calls, is **reliant upon commercial public networks** and the technological
+    constraints thereof; Niagara 9-1-1 has **no control over the delivery success/timelines** of
+    text messaging content."*
+  - **Added — registration is with the carrier, under a specific label:** *"Registered for T9-1-1
+    with the **DHHSI** subscriber's cell phone company in advance"* (DHHSI = Deaf, Hard of Hearing,
+    Speech Impaired). Ask the carrier for that, by name.
+  - **Added — the NON-emergency route, which is a different service entirely and is the one used
+    ninety-nine times out of a hundred: the Bell Relay Service.** *"1 800 855-0511 (Voice to TTY) ·
+    **711 (TTY to Voice)** · 1 800 855-1155 (TTY to TTY)… Bell Relay operators are available
+    **24 hours a day, 7 days a week**."*
+  - **Cross-area edit raised:** `prog_hamilton_t911` carries **no Bell Relay numbers** either. Bell
+    Relay is national; that row should get the same three numbers.
+- **Catchment, per municipality:** **12/12** — the only genuinely uniform row in this batch. Niagara
+  9-1-1 is a single consortium PSAP; there is no municipality where this differs. It also covers the
+  Niagara Parks corridor, which matters for a family visiting the Falls from Wainfleet or Grimsby.
+- **Dated facts:** *"NRPS stated it planned to transition to Next Generation 9-1-1 on **4 March
+  2026**; that date has passed and the service pages describe T9-1-1 as available."* Do not write
+  "will transition".
+
+---
+
+### N074 All Hands In / "Well Preserved" — Inclusion West Niagara
+- **VERDICT:** SHIP-WITH-CORRECTION — and **the agency's legal name is not the one we would search for**
+- **Six tests:**
+  1. *Entity* — ⚠ **a naming crosswalk the register does not have.** Developmental Services
+     Ontario's own provincial funded-services page lists, under **Niagara**, *"**Community Living
+     Grimsby, Lincoln, West Lincoln**"* — **not** "Inclusion West Niagara". *Inclusion West Niagara*
+     is the operating name; **CLGLWL is the name on the government list, on Contact Niagara's
+     partner list and in the healthline**. A family or a caseworker searching either name must land
+     on the same body. **Carry both.** (Same shape as N204's CSSN → "Happy in my Home".)
+     Corroboration: org domain + a governmental listing (dsontario.ca) + Contact Niagara's
+     first-party partner page. PASS.
+  2. *URLs* — parent `/services-supports/` **200, 48,713 B**; child `/services-supports/all-hands-in/`
+     **200, 50,601 B**. ⚠ **The finder's JS-only diagnosis did not reproduce**: with a full browser
+     header set and proper decompression both pages return complete rendered bodies, and the
+     `wp-json` detour was not needed. Record that for the trap catalogue — *the "JS-only shell" was
+     a compression artifact, not a rendering one.* PASS.
+  3. *Catchment* — **Grimsby · Lincoln · West Lincoln**, corroborated by name in the DSO listing
+     itself. **3/12, and all three are small municipalities.** PASS.
+  4. *Population match* — *"creates meaningful employment opportunities for **people with
+     developmental disabilities**."* PASS.
+  5. *Contact* — ⚠ **read the label.** 905-563-4115 **ext. 274** and wellpreserved@inclusionwestniagara.ca
+     are published for *"**product information or custom orders**"* — they are the **shop** line,
+     not an intake line. Admin office **191 South Service Road (corner of Kerman Avenue & South
+     Service Road), Grimsby ON L3M 4H6**, 905-563-4115, info@inclusionwestniagara.ca. PASS after
+     the label correction.
+  6. *Current operation* — © 2026 footer and a published **Strategic Plan 2026-2030**; the finder's
+     wp-json `modified` of 2026-04-03 is consistent. PASS.
+- **What moved:**
+  - **The entity name** (test 1) and **the label on the phone number** (test 5).
+  - ⚠ **The finder's route claim is an inference, not a quote, and I could not confirm it.** The
+    finder wrote *"work placements route through the agency's employment service (Skills to
+    Success)."* The All Hands In page publishes **no route to become a worker at all** — only the
+    orders line. Ship the row saying that plainly: *"the page describes the jobs but publishes no
+    way to apply for one; ask the agency's Skills to Success employment service."*
+  - **Confirmed verbatim:** *"Our condiments and jellies are available in 250 ml jars. **$9.00
+    each.**"*, the thirteen flavours, and *"**Well Preserved** products are available in select
+    Niagara retail locations and through custom orders for events, conferences, and corporate
+    gifts."*
+  - **⭐ Added — and this is worth far more to a west-Niagara family than the jam.** The parent page
+    enumerates the agency's whole service set, none of which is in this batch:
+    **Adults** — Supported Group Living (SGL) · Supported Independent Living (SIL) · **Homeshare**;
+    **Children** — 24-Hour Group Living Supports · **Children's Respite Services** · **Family
+    Support** · **Special Services at Home**;
+    **Community Participation Services** — Adult Day Services · social engagement · life skills
+    development · community involvement supports · **Adult Case Management**;
+    **Skills to Success Employment Services** — career coaching, job readiness, résumé and interview
+    preparation, workplace support.
+    **Inclusion West Niagara is the DD agency for Grimsby, Lincoln and West Lincoln, and shipping
+    only its jam enterprise materially under-serves those three municipalities.** Strongly recommend
+    a provider row for the agency itself, with these arms.
+  - **Note for the merge:** the agency lists **Special Services at Home** as one of its services.
+    SSAH is a provincial programme; this is a *delivery agency* fact, not a second SSAH door. Do not
+    author an SSAH row from it.
+- **Catchment, per municipality:** **Grimsby, Lincoln, West Lincoln (3/12).** Production and orders
+  run out of the Grimsby admin office / Beamsville centre. The other nine municipalities are served
+  by their own CL agencies (Fort Erie; Port Colborne–Wainfleet; St. Catharines; Welland Pelham) or,
+  for Niagara Falls and Thorold, by region-wide agencies.
+- **Dated facts:** none programme-side. The Strategic Plan runs **2026–2030**.
+
+---
+
+### N079 Without Borders Day Services — Community Living Port Colborne-Wainfleet
+- **VERDICT:** SHIP-THIN — real, contactable, and the page says almost nothing about it
+- **Six tests:**
+  1. *Entity* — **Community Living Port Colborne – Wainfleet**, named on Developmental Services
+     Ontario's Niagara funded-agency list and on Contact Niagara's partner list. Two governmental /
+     access-agency witnesses plus the org domain. PASS.
+  2. *URLs* — `/news-events/without-borders-activities/` **200, 13,348 B**, read in full. PASS.
+  3. *Catchment* — **Port Colborne and Wainfleet**, per the DSO's own agency name and the
+     healthline record. ⚠ The Without Borders page itself states no catchment. **2/12 — and
+     Wainfleet is one of the five municipalities this batch is asked to press on.** PASS.
+  4. *Population match* — the agency's own words on the same page: *"Community Living Port
+     Colborne-Wainfleet provides supports and services to people who have been identified as having
+     an **intellectual/developmental disability**."* PASS.
+  5. *Contact* — ⚠ **the register carried NO contact.** The page publishes two, with clear labels:
+     **registration — withoutborders@clpcw.com or 905-835-8941 ext 786**; **more information —
+     Bobbie Broughton, Manager, 905 835-8941 x 116**. Agency: **100 McRae Ave., Port Colborne ON
+     L3K 2A8 · (905) 835-8941 · fax (905) 835-5515 · info@clpcw.com**. PASS after completion.
+  6. *Current operation* — ⚠ **weak.** The page carries no year anywhere. Its only temporal marker
+     is an **undated** *"Starting Oct. 21st"*. PASS-thin, on the strength of the agency's
+     government listing rather than the page.
+- **What moved:**
+  - **Both contacts supplied**, with their labels (test 5).
+  - **⚠ A dated fact with no year — do not ship it as 2026.** Verbatim: *"All Without Borders Day
+    Services are **9am-3pm** (**Note: Starting Oct. 21st, Without Borders will be Mon-Sun
+    9am-3pm**)."* There is **no year** on the page. That notice could be from 2023, 2024 or 2025.
+    Ship the current hours as **9am–3pm** and record the seven-day expansion as *"the agency has
+    published a plan to move to Monday–Sunday 9am–3pm from 21 October, year not stated — confirm by
+    phone"*. This is precisely the both-windows rule and the page defeats it.
+  - **⚠ What the page does NOT say, and the row must therefore not say:** what Without Borders
+    actually does, who is eligible, what it costs, where it runs, or whether there is a waitlist.
+    "Day Services" is the whole description. **SHIP-THIN with those five gaps tracked.**
+  - **Note for the merge:** the agency's own nav carries a **"Passport"** page. Passport HN is
+    already carried (`loc_passport_hn`, serves Niagara). CLPCW is a Passport *service provider*, not
+    a second Passport door — **do not author one**, per the structural rule.
+- **Catchment, per municipality:** **Port Colborne and Wainfleet (2/12).** ⭐ **Wainfleet is served**,
+  which matters: Wainfleet has no public transport of any kind, and a day service its own agency
+  runs is one of the very few things a Wainfleet family can reach.
+- **Dated facts:** the undated "Oct. 21st" notice, handled above. Nothing else.
+
+---
+
+### N080 Community Living St. Catharines
+- **VERDICT:** SHIP-WITH-CORRECTION — the register row had no contact at all
+- **Six tests:**
+  1. *Entity* — **Community Living St. Catharines**, on the DSO Niagara funded-agency list and on
+     Contact Niagara's partner list. Org domain + two independent listings. PASS.
+  2. *URLs* — `/contact` **200, 10,128 B**; `/sitemap.xml` **200, 3,514 B, 36 URLs** — the finder's
+     count is exact. ⚠ **Their HubSpot false-200 finding is confirmed as a real trap** on
+     `sitemap_index.xml`; `/sitemap.xml` is the working path. PASS.
+  3. *Catchment* — "St Catharines and area" per the healthline record. ⚠ **"and area" is not a
+     catchment** and the agency's own site does not define it. Unsettled — see below. PASS-thin.
+  4. *Population match* — adults and children with developmental disabilities; the site's three
+     service arms are **Children's Services · Adult Accomodations [sic, their spelling] · Community
+     Participation**. PASS.
+  5. *Contact* — ⚠ **the register carried NONE.** Published: **Administrative Offices, 79 Welland
+     Avenue, St. Catharines ON L2R 2M8 · Phone (905) 688-5222 Ext 231 · Fax (905) 688-9926.**
+     Named officers: **Susan Fielding-York, Chief Executive Officer**; William Bye, Financial
+     Controller. PASS after completion.
+  6. *Current operation* — a live news item, *"**70 years** of Community Living St. Catharines — a
+     look at our history and impact"*, plus current recruitment postings and an active events
+     calendar (Valentine's Dance, Niagara River Lions scrimmage, Welland Jackfish fundraiser,
+     Community Living Month prize draws). PASS.
+- **What moved:**
+  - **Address, phone, extension, fax and the CEO's name supplied** — the register's `contact` field
+    was empty and the finder's own heading promised *"the address and phone nobody has recorded"*
+    without the register carrying them.
+  - **Added — the intake route is not this agency.** Contact Niagara's own partner page names
+    Community Living St. Catharines as one of the nine bodies it takes referrals for, and the
+    Niagara-wide rule applies: **under 18 → Contact Niagara 905-684-3407; 18+ → DSOHNR
+    1-877-376-4674.** A family calling 905-688-5222 for intake will be redirected. Say so.
+  - **Added — a first-party advocacy signal worth carrying as context:** the agency publishes a news
+    item at `/news/end-the-wait-for-supports-services`. **The agency itself says there is a wait.**
+    Any row implying prompt service is wrong.
+  - **Unsettled, and I am recording it rather than smoothing it:** the healthline gives the catchment
+    as *"St Catharines **and area**"* and the agency's own 36-page site never defines "and area".
+    The finder's own per-municipality map shows **Niagara Falls and Thorold have no
+    municipality-specific CL agency**, so "and area" may or may not reach them. **Do not write a
+    municipality list for this row without a phone confirmation** — logged to the phone ledger.
+- **Catchment, per municipality:** **St. Catharines confirmed (1/12).** Thorold, Niagara Falls and
+  Niagara-on-the-Lake are the plausible "and area" and are unconfirmed. The other eight
+  municipalities have their own named CL agency and are not in scope for this one.
+- **Dated facts:** none. "70 years" is an anniversary, not a dated commitment.
+
+---
+
+### N152 NTEC Regional Respite Program
+- **VERDICT:** SHIP-WITH-CORRECTION — **the published contact email has a typo in it**
+- **Six tests:**
+  1. *Entity* — **Niagara Training & Employment Agency (NTEC) / Niagara Support Services**, listed
+     by that exact double name on **Developmental Services Ontario's Niagara funded-agency page**,
+     and on Contact Niagara's partner list. Org domain + government listing. PASS.
+  2. *URLs* — parent `https://ntec-nss.com/` **200, 37,377 B**; child `/ntec/children/` **200,
+     50,981 B**; `wp-json/wp/v2/pages?per_page=100` **200, 72,903 B**. All three loaded and read.
+     PASS.
+  3. *Catchment* — **CONFIRMED VERBATIM, six of twelve**: *"Resides in **Fort Erie, Niagara Falls,
+     Pelham, Port Colborne, Thorold, or Welland**."* PASS.
+  4. *Population match* — *"Ages **5–17.5** with a **diagnosis from a medical professional**"*, and
+     *"Staff are trained to support **highly complex needs**."* PASS.
+  5. *Contact* — ⚠ **see below; the email as published does not work.** PASS only after correction.
+  6. *Current operation* — the finder's evidence holds: wp-json `modified` 2026-06-12, "Copyright ©
+     2026" site-wide, and all 28 pages stamped June 2026. PASS.
+- **What moved:**
+  - **⚠⚠ The programme email published on NTEC's own page is `dcope@**ntect**-nss.com` — with an
+    extra "t" — while the agency's domain is `ntec-nss.com`.** A family emailing what the page
+    prints will get a bounce or nothing. **Ship the phone, flag the email as published-but-suspect,
+    and send it to `notes/phone_ledger.md` to confirm.** The named contact is **Dessaree Cope,
+    Supervisor of Children's Services, 905-384-3125**.
+  - **⚠ Route correction — you do not apply to NTEC.** Verbatim: *"**All referrals are processed
+    through our partnership with Contact Niagara**"* — info@contactniagara.org, **905-684-3407**.
+    The register's `route` field has this; the `contact` field leads with NTEC's own number, which
+    is the wrong door for a family. Lead with Contact Niagara.
+  - **Both exclusions CONFIRMED verbatim**, and both are decisive: the **six-municipality residency
+    rule** (excluding **Grimsby · Lincoln · West Lincoln · Niagara-on-the-Lake · St. Catharines ·
+    Wainfleet**) and *"**No other respite supports are being utilized**"* — a family already using
+    Passport-funded respite, Bethesda respite or a Community Living respite service **does not
+    qualify**.
+  - **Costs CONFIRMED verbatim:** *"Friday – Sunday **$100.00** · Saturday day support – **$50.00**
+    · Summer camp – **$50.00/day**."*
+  - **Added — the schedule, which is what a family plans around:** *"**Friday to Sunday overnight
+    respite & Saturday day support is available throughout the year**"* and *"**Monday to Friday
+    summer camp day support is available in July & August**."*
+  - **Added — the facility, which is the reason to choose it:** located in Niagara Falls;
+    **wheelchair accessible**, **sensory room**, movie/relaxation room, **large indoor gymnasium
+    with swings, trampolines and obstacle courses**, outdoor playground with bikes, basketball nets
+    and swings, community outings.
+  - **Added — a published complaints route** (NTEC Children's Policy — Concerns and Complaints,
+    with a brochure and complaint form), which is a trust signal worth carrying.
+  - Head office confirmed: **120 Canby Street, P.O. Box 190, Port Robinson ON L0S 1K0, 905-384-1172**.
+- **Catchment, per municipality:** **6/12 — Fort Erie, Niagara Falls, Pelham, Port Colborne,
+  Thorold, Welland.** ⚠ **Pelham is in; Wainfleet, West Lincoln, Lincoln, Grimsby and
+  Niagara-on-the-Lake are out**, i.e. four of the five small municipalities this batch is told to
+  press on are **excluded by name**, and so is St. Catharines, the region's largest. **A row written
+  as "Niagara" would be wrong for more than half the region's population.** This is the single
+  clearest per-municipality fact in the batch and it must survive the merge intact.
+- **Dated facts:** none. The Fri–Sun / Sat / July–August pattern is a standing schedule, not a
+  season. Costs carry no effective date — quote them as "published as of 22 August 2026".
+
+---
+
+### N177 Meals on Wheels Port Colborne Inc.
+- **VERDICT:** SHIP-WITH-CORRECTION — **one finder claim REFUTED, and the affordability answer is a NO**
+- **Six tests:**
+  1. *Entity* — Meals on Wheels Port Colborne Inc. Own domain, plus **two independent
+     corroborations**: it is a member of / links **OCSA (Ontario Community Support Association)** and
+     **United Way Niagara**, and — separately — **Community Support Services of Niagara publishes its
+     number on its own Meals on Wheels partner list** (*"Port Colborne/Wainfleet: 905-835-1581"*).
+     Two backends. PASS.
+  2. *URLs* — `http://www.mealsonwheelspc.ca` → `https://www.mealsonwheelspc.ca/` **200, 21,498 B**;
+     `/meal-programs/` **200, 21,803 B**; `/faqs/` **200, 21,948 B**. ⚠ **`/costs` 404s with an
+     89,844-byte body** — another big-body 404 for the catalogue. PASS after the URL correction below.
+  3. *Catchment* — **CONFIRMED VERBATIM in the FAQ:** *"What is the service area for Meals on Wheels
+     Port Colborne? — **We deliver hot and frozen meals to your door in Port Colborne and
+     Wainfleet.**"* **2/12.** PASS.
+  4. *Population match* — the FAQ's eligibility list, verbatim: *"65 years or older (even if you just
+     don't feel like cooking) · anyone convalescing from a recent illness or surgery · **anyone
+     living with a chronic condition or disability** · **a caregiver in need of support**."* ⭐ The
+     caregiver-eligibility clause is real and is quoted here from a second page. PASS.
+  5. *Contact* — **953 Elm St, Port Colborne ON L3K 4R8 · +1 905 835 1581 · info@mealsonwheelspc.ca**.
+     ⚠ **A defect on their own home page: the email link's href is `mailto:mailto:info@mealsonwheelspc.ca`
+     — the scheme is doubled**, so the click-to-email is broken. Publish the address as text. PASS.
+  6. *Current operation* — © 2026 footer, live Instagram feed with an office-closure notice and
+     weekly posts, *"over 50 years."* PASS.
+- **What moved:**
+  - **⚠ REFUTED — the finder's nav claim.** The finder wrote: *"this operator has a dedicated
+    `Costs` page in its own nav (also `FAQs`, `Terms & Conditions`, `Make A Payment`, `Order`)…
+    I enumerated the Costs page from the nav but did not load it."* **There is no Costs page**
+    (`/costs` 404s), and there is **no Terms & Conditions, no Make A Payment and no Order page**
+    either. The complete nav is: about-us · meal-programs · volunteers · contact · donate · faqs ·
+    **frozen-orders** · history · news-events. Costs are an in-page section of `/meal-programs/` and
+    an FAQ answer. **The finder's flag was right to hedge; the enumeration itself was wrong.**
+  - **⭐ The prices, which nobody had:** *"Cost is currently **$11.00 per meal** (soup, entrée +
+    dessert)"* for hot; frozen *"**$8.50 for the entrée**. Soups can be ordered at **$3.50** and
+    desserts at **$3.00**."* And: *"**No, there is no tax on the meals.** The prices you see quoted
+    are what you pay"*, and *"Unfortunately in Ontario, our meals are **not tax deductible**."*
+  - **⚠⚠ The affordability answer, and it is a flat NO:** *"Is there any funding available for those
+    who are not able to afford meals? — **Unfortunately, we are unable to provide meal subsidies.**"*
+    For a family on ODSP in Port Colborne or Wainfleet, $11 a day is $330 a month. **This sentence
+    must be in the row**; without it we send a low-income family to a service they cannot afford.
+  - **Added — delivery mechanics, which is what makes it usable:** hot meals arrive **during the
+    noon hour — be ready between 11:30 a.m. and 1:00 p.m.**, delivery time varies with route
+    position; **frozen delivery Thursday, generally 10 a.m.–noon, order by Wednesday** for the
+    following Thursday.
+  - **⭐ Added — dietary accommodation, which is decisive for our population:** *"We are able to
+    accommodate many needs such as **diabetic, pureed, minced, low sodium**, etc."* **Pureed and
+    minced textures** are exactly what a family managing dysphagia needs and almost no meal service
+    publishes it. Also: the hot menu is a **set menu rotating every 4 weeks** with **an alternate
+    meal available each day**; frozen meals are individually chosen.
+  - **Added — no lock-in:** *"There is **no obligation** and you may cancel your meals at anytime
+    with proper notice."* Billing is monthly in arrears by cheque, cash, e-transfer or credit card;
+    **invoices can be mailed or emailed to a family member responsible for payment** — a real
+    caregiver affordance.
+  - **Added — the meals are not made here:** *"Both Hot and Frozen Meals are provided by **Niagara
+    Ina Grafton Gage Village**."* Relevant if a family needs to ask about preparation or allergens.
+- **Catchment, per municipality:** **Port Colborne and Wainfleet (2/12), stated by the operator in
+  its own FAQ.** ⭐ Wainfleet has no public transport at all, so a door-delivered meal is
+  structural there — and this row plus N204's routing table together cover Wainfleet twice, which
+  is more than any other small municipality gets in this batch.
+- **Dated facts:** *"Prices are published as 'currently' $11.00 / $8.50 / $3.50 / $3.00 and carry no
+  effective date — quote them as the published price on 22 August 2026 and expect them to move."*
+
+---
+
+### N189 Infant & Child Development Program (ICDP) — Niagara Children's Centre
+- **VERDICT:** SHIP-WITH-CORRECTION — **the best small-municipality answer in the batch**
+- **Six tests:**
+  1. *Entity* — Niagara Children's Centre, funded by **MCCSS**, and *"a member of the **Ontario
+     Association for Infant and Child Development (OAICD)**"*. Government funder + federation
+     membership + org domain. It is also named on **Contact Niagara's** partner list. PASS.
+  2. *URLs* — `/infant-child-development` **200, 28,679 B**; `/early-years` **200, 28,696 B**. Both
+     read in full. PASS.
+  3. *Catchment* — *"supports children who live in the **Niagara Region** from birth to school
+     entry."* **12/12.** PASS.
+  4. *Population match* — *"children who either **have a developmental disability** or are **at risk
+     for developmental delays**"*, with a five-item eligibility list. Squarely in-population. PASS.
+  5. *Contact* — ⚠ **the register had one number; the page publishes five.** Intake Coordinators
+     **905-688-1890 x110** ✓ as carried, **plus** Reception **905-688-3550**, **Toll-Free
+     1-800-896-5496**, General Fax 905-688-1055, **Referrals (Intake) Fax 905-688-9181**,
+     info@niagarachildrenscentre.com. ⚠ **Two different main numbers (905-688-1890 and
+     905-688-3550) appear on one page** — carry both with their labels; do not merge them. Location
+     **567 Glenridge Avenue, St. Catharines ON L2T 4C2**. **Hours Monday–Thursday 8 a.m.–8 p.m.,
+     Friday 8 a.m.–5 p.m.** PASS after completion.
+  6. *Current operation* — ⚠ mixed. The page is live and complete, but its banner still reads
+     **"Starting April 1, 2025!"** sixteen months later. PASS, with the banner treated as stale copy
+     rather than as a date.
+- **What moved:**
+  - **⭐⭐ The fact that makes this row matter for this area, and the register does not lead with it:
+    *"ICDP is primarily a HOME VISITING program."*** An infant development consultant comes to the
+    family's home. **That is the only service in this entire batch that reaches a Wainfleet, West
+    Lincoln or Pelham family without them travelling**, and it should be the row's first line.
+  - **Provenance correction on the cost claim.** The register attributes *"a voluntary, free program
+    funded by the Province of Ontario"* to the ICDP page. **It is not there** — the ICDP page says
+    only that the programme is *"funded by the Ontario Ministry of Children, Community and Social
+    Services (MCCSS) and is administered by the Niagara Children's Centre."* The
+    "**voluntary, free program**" wording is on the **sibling `/early-years` page**. Both URLs are
+    typed in the register, so the fact stands — but cite it to the right page.
+  - **Four contacts and the hours added** (test 5). The **evening hours to 8 p.m. Monday–Thursday**
+    are a genuine affordance for a working carer and were not recorded.
+  - **Added — what a consultant actually does**, verbatim: developmental screening and assessment
+    across *"movement, communication, thinking abilities, social-emotional development and self-help
+    skills"*; an **individual Family Service Plan** built on the family's own goals; ongoing
+    monitoring with *"everyday suggestions… during daily routines"*; educational resources;
+    *"**Assist you in accessing other services and supports**"* and *"Work together with other
+    services and professionals involved with your family"* — i.e. it is partly a navigation service,
+    which is directly on-product for us.
+  - **Self-referral CONFIRMED and it is unusually open:** *"Referrals can be made online by
+    **parents or legal guardians**, health care professionals, or other community partners"* — no
+    physician gate.
+  - **Added — the named external resources the programme points families to:** Pathways (developmental
+    checklists), Zero to Three, **The Hanen Centre**, and a tummy-time video.
+  - ⚠ **Flagged, not settled:** the finder asked who ran Niagara's ICDP before 1 April 2025. I did
+    not establish the predecessor either. Any pre-2025 source naming a different Niagara ICDP
+    operator should be treated as stale.
+- **Catchment, per municipality:** **12/12, and genuinely so** — home visiting removes the travel
+  barrier that limits almost every other row in this batch. The Centre's own site is at 567
+  Glenridge Ave, St. Catharines, but the programme comes to the child.
+- **Dated facts:** *"The Niagara Children's Centre has administered ICDP **since 1 April 2025**; the
+  page still carries a 'Starting April 1, 2025!' launch banner, which is stale copy, not a future
+  event."*
+
+---
+
+### N198 Community Mental Wellness Clinic (Specializing in Sexuality) — Community Living Welland Pelham
+- **VERDICT:** SHIP-WITH-CORRECTION — and it **must not** get a Niagara-local DSO door
+- **Six tests:**
+  1. *Entity* — **Community Living Welland Pelham**, on the DSO Niagara funded-agency list and
+     Contact Niagara's partner list. The clinic itself has a named clinician with a **McMaster
+     University** appointment (below) — a third, academic witness. PASS.
+  2. *URLs* — `/services/for-adults/` **200, 26,510 B**; `/contact/` **200, 29,956 B**. ⚠ Confirmed:
+     `http://www.cl-wellandpelham.ca/` **301s to `https://clwp.ca/`**; both live, `clwp.ca`
+     canonical. PASS.
+  3. *Catchment* — see below; **the register hedged in the right direction but for the wrong reason.**
+  4. *Population match* — CONFIRMED VERBATIM: *"The community clinic is a specialized service that
+     supports **individuals with intellectual/developmental disabilities who have experienced
+     challenges related to sexuality, sometimes resulting in intersections with the criminal justice
+     system.** Assessment and treatment is based on a **Biological, Psychological and
+     Socio-environmental Model of Care.**"* PASS.
+  5. *Contact* — the clinic publishes **no direct line**: *"Access to Clinic please contact –
+     Developmental Services Ontario (DSO) - **1-877-376-4674**."* Agency head office **535
+     Sutherland Avenue, Welland ON L3B 5A4 · 905-735-0081 · fax 905-735-9431 ·
+     communityliving@cl-wellandpelham.ca** ✓ as carried. PASS.
+  6. *Current operation* — *"© Copyright 2026 Community Living Welland Pelham"*, a current named
+     management team and a live employment-services page. PASS.
+- **What moved:**
+  - **⚠ STRUCTURAL — do NOT author a Niagara DSO door.** The clinic's only published access route
+    is DSO. I checked: **`loc_dsohnr` already carries `serves_municipalities =
+    Hamilton|Niagara|Haldimand|Norfolk|Brant`**, phone 1-877-376-4674, `last_verified_date`
+    2026-08-20. The clinic row's `route` should **point at that existing row**, not create a second
+    one. Same for `loc_passport_hn`, which also already carries Niagara.
+  - **Added — the clinician is named, with an institutional affiliation:** *"**Deborah Richards,
+    M.A., RP** — Consultant & Assistant Professor (Adjunct), **Department of Psychiatry &
+    Behavioural Neurosciences, McMaster University, Michael G. DeGroote School of Medicine**;
+    **Pelham Psychotherapy & Associates, Fonthill, ON**."* The register said only "the clinical
+    consultant's practice is in Fonthill, Pelham."
+  - **The two-stage gate CONFIRMED verbatim:** *"Requirements for clinical services: **Referral from
+    Developmental Services Ontario** · **Referral from family physician and/or psychiatrist (once
+    admission into the clinic has been confirmed)**"*, plus the blanket *"Please note there is a
+    referral process for **all** of the listed services."*
+  - **Catchment — corrected in both directions.** The **agency's** mandate is stated plainly:
+    *"Community Living provides supports and services to people with Intellectual Disabilities,
+    their families and the community of **Welland and Pelham**."* But **the clinic's own gate is
+    DSO Hamilton-Niagara**, which spans five areas, and the clinic page states **no geographic
+    limit of its own**. The register guessed "likely wider" — I can now say why: **it is wider
+    because the gatekeeper is wider, but the agency has not published a clinic catchment.**
+    Write it as: *agency = Welland and Pelham; clinic = ask DSOHNR, no published limit.*
+  - **⚠⚠ THE BIGGEST STRUCTURAL FIND OF MY BATCH, and it is on this page.** CLWP's own For Adults
+    page states: *"Employment Services, **in partnership FedCap Program for the Hamilton/Niagara
+    Region**."* That is **first-party confirmation of the fifth Hamilton-shared system** named in the
+    structural addendum. I checked `data/`: the **only** Fedcap row we carry is
+    **`loc_fedcap_halton`** (`serves_municipalities = Oakville|Burlington|Milton|Halton Hills`).
+    **There is no Hamilton-Niagara Fedcap row at all** — so the Employment Ontario Service System
+    Manager is missing for **both** Niagara **and Hamilton, a covered area.** Recommend authoring
+    `loc_fedcap_hamilton_niagara`. See the final summary.
+  - **Added — a de facto employment threshold worth flagging:** *"Employment Services has proven
+    expertise in matching potential employees to employer who [are] looking for **20 or more hours
+    per week**."* Someone who can work six hours a week may not be served, and the page does not say
+    so outright. **Ayvri Lawrence, Coordinator of Employment Services, 905-732-1023, fax
+    905-732-0528, alawrence@clwp.ca**, Seaway Mall, 800 Niagara Street Suite RR1, Welland L3C 5Z4
+    ✓ as carried, plus the fax and the name.
+  - **Added — residential supports and the named person to call:** Shared Living, **Support Home
+    Living** (*"An individual or family who welcomes a person into their home… a contractual
+    arrangement"*), and Supported Independent Living, with *"Supports var[y] from a few hours each
+    week to **24-hour supports**"*; **Tiffany Beverly, Supervisor of Adult Services, (905)
+    735-0081** for anyone offering a support home.
+  - **Added — management team, all at 905-735-0081:** Leslie Monger (Executive Director,
+    lmonger@clwp.ca, fax 905-735-2256) · Amy Norman (Director of Adult Services, anorman@clwp.ca) ·
+    **Kerry Thomas (Manager of Family Support and Children's Services, kthomas@clwp.ca)** ·
+    Nico Gadea (Finance). ⚠ Minor: the contact page's HTML breaks Amy Norman's address as
+    `anorman@clwp.c` + `a` — it renders correctly but copies wrongly.
+- **Catchment, per municipality:** **Agency: Welland and Pelham (2/12)** — ⭐ **Pelham is one of the
+  five small municipalities and this is its DD agency.** **Clinic: not published; gated by DSOHNR,
+  which spans Hamilton, Niagara, Brant, Haldimand and Norfolk.** State both; assert neither as the
+  clinic's catchment.
+- **Dated facts:** none. © 2026 is the only year on the site.
+
+---
+
+### N204 Meals on Wheels Niagara-wide routing table — Community Support Services of Niagara / Happy in my Home
+- **VERDICT:** SHIP-WITH-CORRECTION — **this row genuinely reaches all twelve, and it is the only one that does by name**
+- **Six tests:**
+  1. *Entity* — ⚠ **a corporate-name / trading-name crosswalk, confirmed.** *Community Support
+     Services of Niagara* is the corporate name; **`happyinmyhome.ca` is the live site and the
+     trading name**, and the email is still `cssn@cssn.ca`. The finder's measurement holds:
+     `cssniagara.ca` and `communitysupportservicesofniagara.ca` both fail to resolve. **A family
+     searching the corporate name finds nothing.** Second witness: the agency states *"We are a
+     Proud **United Way Niagara** Partner."* PASS with the alias recorded.
+  2. *URLs* — `wp-json/wp/v2/pages?per_page=100` **200, 92,409 B, 25 pages with `modified` stamps**;
+     `/services/meals-on-wheels/` content read in full from it. PASS.
+  3. *Catchment* — **the complete twelve-municipality table, first-party. See below.** PASS.
+  4. *Population match* — CONFIRMED VERBATIM: *"Are you an older adult (65+), **or an adult living
+     with a disability**, that requires nutritiously balanced meals?"* — a first-class, separately
+     stated disability route, not a seniors-only service. PASS.
+  5. *Contact* — main **905-682-3800**, toll-free **1-866-283-1931**, fax **905-682-2957**,
+     cssn@cssn.ca; **Head Office 3-320 Vansickle Rd, St. Catharines ON L2S 0B4**; Beamsville
+     **5046 Valleyview Rd.**; Welland **800 Niagara St. (Seaway Mall)**. ⚠ **The toll-free and the
+     fax are new** — the register had neither. PASS after completion.
+  6. *Current operation* — wp-json `modified` **2026-07-15** for the Meals on Wheels page and
+     **2026-07-14** for the home page. Five weeks old. PASS.
+- **What moved:**
+  - **⚠ Count correction: five operators, not six.** The register's provenance line says *"six
+    operators mapped to all twelve municipalities."* CSSN's page names **itself plus four
+    partners** — five bodies in total. The twelve municipalities are covered, but by five operators.
+  - **⭐ The complete routing table, verbatim, which is the row:**
+    · **CSSN itself — "Our Meals on Wheels program services the Welland/Pelham and Grimsby/Lincoln
+    and West Lincoln areas"**, on **905-682-3800 ext. 752 (Lincoln/West Lincoln/Grimsby)** and
+    **ext. 771 (Welland/Pelham)**;
+    · *"For Meals on Wheels in other areas within the Niagara Region, please contact our Meals on
+    Wheels partners: **Fort Erie & Greater Fort Erie area: 905-871-9366** · **Niagara Falls/Niagara
+    on the Lake: 905-356-7548** · **St. Catharines/Thorold: 905-682-0333** · **Port
+    Colborne/Wainfleet: 905-835-1581**."*
+    That is **Welland · Pelham · Grimsby · Lincoln · West Lincoln · Fort Erie · Niagara Falls ·
+    Niagara-on-the-Lake · St. Catharines · Thorold · Port Colborne · Wainfleet — all twelve, each
+    named, each with a number.**
+  - **⭐ Cross-corroboration:** the Port Colborne/Wainfleet number **905-835-1581** is
+    **Meals on Wheels Port Colborne Inc. (N177)**, independently confirmed on that organisation's
+    own site. Two first-party sources, two backends, one number.
+  - **Added — operational constraints the register partly has and that must survive:** *"**must be
+    home to receive your meal**"*; the programme can be paused *"for planned and unplanned
+    absences"*; delivery **Monday through Friday during the lunch hour (11 a.m. to 1 p.m.)**;
+    *"invoices are sent monthly and billed via **Direct Debit**; other payment plans may be
+    available, please inquire"*; *"a member of our team will contact you in **2-3 business days**."*
+  - **⚠ Cost is genuinely unpublished** — *"at a **nominal fee**"* and nothing more, on CSSN's side.
+    **N177 publishes real prices ($11.00 hot) for the Port Colborne/Wainfleet leg.** Do not
+    generalise N177's price to the other legs; do say the fee is unpublished for CSSN's own area.
+  - **Added — the sibling services on the same platform**, each with the same 65+-or-disability
+    gate, because a family calling about meals should be told what else is there: **Friendly
+    Visiting · Grocery Delivery · Home Maintenance & Repair · Homemaking · Lunch Out · Safety at
+    Home · Snow Buddies (N205) · Transportation (N129) · Wellness · Supportive Living**. One Client
+    Interest Form covers all of them.
+  - ⚠ **Note the finder's own healthline caution and honour it:** the Beamsville office appears only
+    under `region=NiagaraNorthWest`, not `region=Niagara`. That is a property of the index, and the
+    agency's own site carries both. Prefer the agency's site.
+- **Catchment, per municipality:** **12/12 by name — the only row in this batch that maps every one
+  of the twelve to a specific phone number.** CSSN delivers directly in **Welland, Pelham, Grimsby,
+  Lincoln, West Lincoln** (five, including three small ones); the other seven route to four
+  partners. ⭐ **This makes it the single most valuable row in the batch for the small
+  municipalities**, and it should be authored as a routing table, not as one provider.
+- **Dated facts:** none. Extensions and partner numbers carry no effective date; stamp them
+  "published 22 August 2026".
+
+---
+
+### N205 Snow Buddies — Community Support Services of Niagara / Happy in my Home
+- **VERDICT:** SHIP-WITH-CORRECTION — **the URL in the register 404s, and the seasonal notice is stale**
+- **Six tests:**
+  1. *Entity* — same body as N204; United Way Niagara partner; trading name `happyinmyhome.ca`. PASS.
+  2. *URLs* — ⚠ **the register's `https://happyinmyhome.ca/leaf-snow-buddies/` returns HTTP 404
+     with a 17,562-byte body.** The live page is
+     **`https://happyinmyhome.ca/services/leaf-snow-buddies/`** — recovered from the site's own
+     `wp-json` page index, `modified` **2026-01-22**. **Repoint before shipping.** PASS after
+     correction.
+  3. *Catchment* — *"within the **Niagara Region**"* — nominally 12/12, **but conditional**; see below.
+  4. *Population match* — CONFIRMED VERBATIM: *"Are you an older adult (65+) **or an adult living
+     with a disability** within the Niagara Region that requires support with snow removal?"* PASS.
+  5. *Contact* — **905-682-3800 ext. 706 · cssn@cssn.ca** ✓ as carried, plus the Client Interest
+     Form on the page. PASS.
+  6. *Current operation* — `modified` 2026-01-22, on a site whose sibling pages were touched in
+     July 2026. Live, but this page has not been touched since January. PASS-thin.
+- **What moved:**
+  - **The URL** (test 2) — as carried it is a dead link.
+  - **⚠⚠ The dated fact, and it fails the both-windows rule as the register writes it.** The page
+    says, verbatim: *"**Client registration for the 2025/26 winter season is now closed. Enrollment
+    will re-open in July 2026.** We welcome you to reach out at that time for more information."*
+    **Today is 22 August 2026 — July 2026 has already passed, and the page has not been updated
+    since 22 January 2026.** So the honest phrasing is neither "closed" nor "open": *"The agency's
+    page, last updated 22 January 2026, says registration for the 2025/26 season closed and would
+    reopen in July 2026. That month has passed and the page has not been refreshed — **call
+    905-682-3800 ext. 706 to find out whether 2026/27 enrolment is open.**"* The finder flagged this
+    correctly and the register must carry the flag, not the sentence.
+  - **⚠ Catchment correction — "region-wide" is a promise the service does not make.** The full
+    sentence is *"please fill out the Client Interest Form below to see if you qualify **and if a
+    Snow Buddie is available in your neighbourhood**."* The volunteers are *"mostly comprised of
+    **high school students** looking to earn their volunteer hours"*, recruited through *"high
+    schools within the Niagara Region."* **Coverage therefore follows secondary-school catchments,
+    not municipal boundaries — and Wainfleet, West Lincoln and Pelham have the fewest.** Any row
+    (including **N014's**, which names Snow Buddies as the Niagara Falls fallback) must carry
+    "subject to a volunteer being available in your neighbourhood."
+  - **Added — what it actually clears:** *"the removal of snow from our client's **porch, stairs,
+    walkway and driveway**, allowing our clients to safely exit and enter their home"*, framed as
+    *"a **fall prevention** measure associated with our **Safety at Home** program."* The
+    fall-prevention framing is the reason it is a disability service and not a courtesy.
+  - **Cost:** no fee is stated. Note the contrast the finder drew and which I confirm from the same
+    site: Homemaking, Grocery Delivery, Home Maintenance and Transportation are all explicitly
+    fee-based, while Snow Buddies and Safety at Home are not. **Absence of a stated fee is not a
+    stated absence of fee** — ask.
+- **Catchment, per municipality:** **nominally 12/12, actually wherever a student volunteer lives.**
+  Highest confidence in St. Catharines, Welland, Niagara Falls and Beamsville/Lincoln, where CSSN has
+  offices and large secondary schools. **Lowest in Wainfleet, West Lincoln and Pelham.** Do not
+  write this as a guarantee anywhere.
+- **Dated facts:** handled above — the January-2026 notice about a July-2026 reopening, read on
+  22 August 2026, resolves to *"unknown; phone to confirm"*, not to "closed".
+
+---
+
+### N129 Community Support Services of Niagara (CSSN) — volunteer driver transportation, as published by Grimsby
+- **VERDICT:** SHIP-WITH-CORRECTION — **and it is the same organisation as N204 and N205; do not author three providers**
+- **Six tests:**
+  1. *Entity* — CSSN / Happy in my Home again. ⚠ **N129, N204 and N205 are three rows on ONE body.**
+     Author one provider (`Community Support Services of Niagara`, trading as *Happy in my Home*)
+     with three services hanging off it, or the register will carry a measured duplicate-authoring
+     defect. PASS with that instruction.
+  2. *URLs* — the register's only URL is the **Town of Grimsby's** page,
+     `https://www.grimsby.ca/living-in/transportation/` **200, 99,684 B**. I added the **first-party**
+     leg the finder asked for: `happyinmyhome.ca/services/transportation/`, read via `wp-json`,
+     `modified` **2026-07-15**. PASS after completion.
+  3. *Catchment* — see below; **the two sources disagree and Grimsby is the disputed one.**
+  4. *Population match* — Grimsby's wording: *"transportation services to **seniors 60 years of age
+     or older, or adults with disabilities** who wish to remain in their homes."* CSSN's own
+     wording: *"**older adults (65+) or adults living with a disability** living within the Niagara
+     Region."* PASS on the disability branch either way.
+  5. *Contact* — ⚠ **the two sources publish completely different numbers.** Grimsby: *"Office Phone:
+     **905-563-9501 ext. 24** · Toll Free Phone: **1-877-563-8523**."* **Neither number appears
+     anywhere on CSSN's own site**, which routes transportation by area on **905-682-3800**. PASS
+     only with both sets carried and labelled.
+  6. *Current operation* — ⚠ **the Grimsby page is not a trustworthy currency source and I can now
+     prove it.** See below. CSSN's own transportation page is `modified` 2026-07-15. PASS on the
+     first-party leg only.
+- **What moved:**
+  - **⚠ AGE CORRECTION, both sides quoted.** Grimsby says **"seniors 60 years of age or older"**;
+    CSSN's own current page says **"older adult (65+)"**. Five years apart. **Ship CSSN's number and
+    note Grimsby's**, because the agency decides, not the town.
+  - **⚠⚠ CATCHMENT CONTRADICTION, and Grimsby is the town in question.** CSSN's own transportation
+    page routes by extension: *"**ext. 709** St.Catharines/Thorold/Niagara Falls/NOTL/Fort Erie ·
+    **ext. 753** Lincoln/West Lincoln · **ext. 773** Welland/Pelham/Port Colborne."* **Grimsby is not
+    in that list, and neither is Wainfleet** — yet the Town of Grimsby publishes CSSN transportation
+    as a Grimsby option, and CSSN's *Meals on Wheels* extension list **does** include Grimsby
+    ("ext. 752 Lincoln/West Lincoln/**Grimsby**"). **So CSSN's own site includes Grimsby for meals
+    and omits it for rides.** I cannot resolve which is right from the page. **Log to the phone
+    ledger; do not assert Grimsby coverage for transportation.**
+  - **⚠ The finder's distrust of the Grimsby page is vindicated — two provably stale facts on it.**
+    (a) It describes the Red Cross programme as *"provided through a partnership between the
+    Canadian Red Cross, Town of Grimsby and the **Hamilton Niagara Haldimand Brant LHIN**"* — **LHINs
+    were dissolved in 2021**; the successor is Ontario Health atHome. (b) It advertises a
+    *"**Red Cross Grimsby Accessible Transportation Program**"*, which I could not corroborate
+    anywhere first-party. **Do not carry the Red Cross item from this page.**
+  - **Added — the first-party service terms, which the Town does not publish:** *"Transportation to
+    medical or non-medical appointments are **not guaranteed; priority will be given to medical
+    appointments**"*; it runs *"based on availability of **volunteer drivers** during our regular
+    business hours"*; *"**Transportation fees vary based on distance**; please contact us for
+    details"*; *"**you are responsible for any parking fees or tolls**"*; billed monthly by Direct
+    Debit. The Town's *"flat rate fee… rates outside local area based on actual mileage"* and
+    *"five days' notice"* are **not** on CSSN's own page — carry them as Grimsby's claim, not as
+    CSSN's terms.
+  - **Added — non-medical rides are in scope:** *"rides to non-medical appointments such as
+    **shopping, banking**, etc."* — for an isolated adult that is the point of the service.
+  - **Added — a funder note that bears on capacity:** *"Thank you to **Niagara Community Foundation**
+    for their generous support through a **$7500 grant**."* A $7,500 grant is the scale of this
+    programme; it is not a large service.
+- **Catchment, per municipality:** **CSSN's own page names nine: St. Catharines, Thorold, Niagara
+  Falls, Niagara-on-the-Lake, Fort Erie, Lincoln, West Lincoln, Welland, Pelham, Port Colborne**
+  (ten, counting Port Colborne). **Grimsby and Wainfleet are absent from the transportation
+  extension list** and Grimsby is claimed by the Town. **Unresolved for those two.**
+- **Dated facts:** none dated. The stale LHIN reference on the Grimsby page is a currency signal
+  about that page, not a programme fact.
+
+---
+
+### N131 Community Care of West Niagara
+- **VERDICT:** SHIP-THIN — **as routing knowledge only; it has no disability hook**
+- **Six tests:**
+  1. *Entity* — Community Care of West Niagara. ⭐ **CRA Charitable Registration Number
+     119019891RR0001**, published on its own home page — a registry witness, plus the **Town of
+     Lincoln's** municipal page listing it. Two witnesses, one governmental. PASS.
+  2. *URLs* — Town of Lincoln `/services/social-supports-and-services` **200, 23,076 B,
+     `Last-Modified: Fri, 21 Aug 2026`**; agency `https://www.communitycarewn.ca/site/home` **200,
+     6,751 B**. ⚠ The guessed `/site/services` **404s** — use the home page's own nav. PASS.
+  3. *Catchment* — "West Niagara"; two locations, **Beamsville (4309 Central Avenue)** and
+     **Vineland (3831 Victoria Avenue)**, both in the **Town of Lincoln**. The agency's own event
+     names ("Miracle in Lincoln") are Lincoln-centred. **Lincoln confirmed; Grimsby and West Lincoln
+     implied by "West Niagara" but not stated.** PASS-thin.
+  4. *Population match* — ⚠ **FAILS as a disability programme.** The agency's own tagline is
+     *"Growing our Community Beyond Hunger"* and its entire published programme set is **Food
+     Program** and **Housing Assistance**. **No disability hook anywhere**, exactly as the finder
+     said. Under the project's disability-relevance rule this is **routing knowledge, not a benefit
+     row.**
+  5. *Contact* — **(905) 563-5822** · mailing **PO Box 171, Beamsville ON L0R 1B0** · Beamsville
+     4309 Central Ave · Vineland 3831 Victoria Ave. ⚠ The register had the phone and the two street
+     addresses but **not the mailing address or the charity number** — both added. PASS.
+  6. *Current operation* — strong: a published events list running to **19 September 2026,
+     5 December 2026, 11 December 2026 and 12 December 2026**, plus a 2026 sponsor page. PASS.
+- **What moved:**
+  - **Charity number and mailing address added**; `/site/services` refuted as a path.
+  - **Verdict shape changed to routing-only.** A caregiver in Lincoln can get food and help with
+    housing here, and that is worth knowing — but the row must not be presented as a disability
+    service, and it must not be counted toward disability coverage in Lincoln.
+  - **Added — what the Town of Lincoln actually routes to**, which is the more useful fact: the same
+    municipal page sends residents to **Niagara Region toll-free 1-800-263-7215** for social service
+    programmes, emergency shelters and homelessness prevention, and names the **Niagara Assertive
+    Street Outreach** team. Those are the Region's doors and they cover all twelve.
+  - **Unsettled:** whether "West Niagara" here means Lincoln only or Lincoln + Grimsby + West
+    Lincoln. **West Lincoln has its own separate agency (N133, WLCC)** and Grimsby is not named on
+    CCWN's home page. **Do not write a three-municipality catchment without checking.**
+- **Catchment, per municipality:** **Lincoln confirmed (1/12)**, with two sites both inside Lincoln.
+  Grimsby and West Lincoln unconfirmed; West Lincoln is separately served by WLCC.
+- **Dated facts:** none programme-side. Its events run to December 2026, which is currency evidence,
+  not a commitment.
+
+---
+
+### N133 West Lincoln Community Care (WLCC)
+- **VERDICT:** SHIP-WITH-CORRECTION — **the Township's description of this agency is wrong, and its link is broken**
+- **Six tests:**
+  1. *Entity* — West Lincoln Community Care, *"a registered Charity with the Canadian Government
+     (CRA) since 1986"*, **BN 852257278RR0001** (CanadaHelps charity page), listed on the Township of
+     West Lincoln's own social-services page and on **hnhbhealthline.ca** (`id=182128`, a 6-digit
+     healthline record — a different backend from 211's 8-digit ids). Three witnesses, at least two
+     backends, one registry. PASS.
+  2. *URLs* — ⚠ **the register's route field said "the Township links only to the WLCC website" and
+     called it unresolved. Two findings.** (a) **The Township's link is BROKEN**: the anchor labelled
+     *"West Lincoln Community Care website"* has **`href="/"`** — it returns the family to
+     westlincoln.ca's own home page. (b) **The real site is `westlincolncc.com`** — `/` **200,
+     40,441 B**, `/programs/` **200, 36,635 B**, `/emergency-assistance/` **200, 36,109 B**,
+     `/medical-dental-assistance/` **200, 35,887 B**, `/care-for-a-ride/` **200, 36,467 B**,
+     `/mental-health-counselling/` **200, 35,772 B**, all read in full. ⚠ **And a domain trap for the
+     catalogue: `wlcc.ca` resolves at HTTP 200 to `lubbersconstruction.com`**, an unrelated
+     construction company — the `viamonde.ca` shape, measured again. PASS after correction.
+  3. *Catchment* — *"residents of **West Lincoln**"* — **1/12, and it is one of the five small
+     municipalities.** PASS.
+  4. *Population match* — see below; **three of its programmes are disability-relevant and none of
+     them are in the register row.** PASS after completion.
+  5. *Contact* — ⚠ **the register had NONE and the Township publishes none.** WLCC's own:
+     **2660 Industrial Park Rd, Smithville ON L0R 2A0 · (905) 957-5882 · clientservices@westlincolncc.com.**
+     ⚠ **Note: 2660 Industrial Park Rd is NOT 318 Canborough St** — the latter is the Township office,
+     which some sources conflate with the agency. PASS after completion.
+  6. *Current operation* — a live site with a calendar, news, annual reports and a client portal;
+     a recently refreshed photo set credited on the home page. PASS.
+- **What moved:**
+  - **⚠⚠ REFUTED — the Township's "rent subsidy" claim.** The Township of West Lincoln writes:
+    *"At West Lincoln Community Care we provide emergency assistance and **housing assistance (rent
+    subsidy)** etc. to residents of West Lincoln."* **WLCC's own programme list contains no housing
+    assistance and no rent subsidy at all.** Its **Emergency Assistance** is explicitly *"**Utility
+    Subsidy Assistance** with Low-Income-Energy-Assistance-Program, Ontario Energy Support Program
+    and **Niagara Emergency Energy Fund**"* — utilities, not rent, and *"If clients find themselves
+    in arrears and facing disconnection of utilities or eviction, they may be eligible."* **A West
+    Lincoln family sent there for rent help will be turned away.** Rent-geared-to-income and housing
+    benefits are Niagara Region's (N061/N068), not WLCC's.
+  - **⭐⭐ Added — three genuinely disability-relevant programmes the register does not know exist.**
+    1. **Medical & Dental Assistance** — *"Helping with costs associated with **vision care, foot
+       care, dental care and medications**… Many individuals in our community struggle with the
+       costs associated with… Clients experiencing difficulties related to health are encouraged to
+       speak to us about how we or one of our community partners may help."* Discretionary, no
+       published amount — but for an uninsured or ODSP household in West Lincoln this is a real door,
+       and it sits alongside the Region's Discretionary Health Benefits (N122).
+    2. **Care For A Ride** — *"transportation to **medical appointments** for seniors and/or
+       low-income residents of West Lincoln, ensuring that transportation barriers do not limit
+       access to care. **Applications must be submitted at least one week in advance.**"* ⚠⚠ **And
+       the exclusion is published plainly and is decisive: *"Individuals who use a wheelchair are
+       welcome; however, at this time, our vehicle is **not equipped with a ramp**, so riders must
+       be able to **load and unload independently**."*** ⚠ Note also that eligibility is *"seniors
+       (65+) **and/or low-income**"* — **there is no disability route named**, so a working-age
+       person with a disability who is not low-income may not qualify. Contact **905-957-5882,
+       clientservices@westlincolncc.com**; Passenger Registration form on the page.
+    3. **Mental Health Counselling** — *"West Lincoln Community Care has partnered with a Mental
+       Health Counsellor, offering **free sessions to economically disadvantaged individuals**.
+       Conveniently located at West Lincoln Community Care, sessions take place in a private office
+       space."* Book through the Food Bank number.
+  - **Added — the rest of the programme set:** Food Assistance (food bank, registration required) ·
+    Holiday Hampers (Christmas, Easter, Thanksgiving; gifts and clothing at Christmas) · **Step Up**
+    (*"assistance to qualified families for **children's recreational activities**"* — the West
+    Lincoln equivalent of Welland's Wellness for All and NOTL's camp assistance) · Backpack Program ·
+    Birthday Program · Financial Counselling and free income-tax filing by trained volunteers ·
+    Winter Coat Drive · Thrift Store.
+  - **Added — a low access barrier, stated by the agency:** *"You may call to make an appointment,
+    but **one is not required**."*
+- **Catchment, per municipality:** **West Lincoln only (1/12).** ⭐ This is one of the very few
+  services in this batch that exists *inside* one of the five small municipalities rather than being
+  offered to it from St. Catharines. Its own building is in Smithville.
+- **Dated facts:** none published. The CRA registration dates to **1986** — longevity, not a deadline.
+
+---
+
+### N083 Autism Ontario Niagara Region Summer Camp
+- **VERDICT:** SHIP-WITH-CORRECTION — **the camp page is a full season stale and publishes none of the facts the register attributes to it**
+- **Six tests:**
+  1. *Entity* — Autism Ontario, **Charitable # 119248789RR0001**, printed in the footer of every
+     page I loaded. Registry witness + org domain. PASS.
+  2. *URLs* — `/south-region-niagara-brant-haldimand-norfolk/niagara-region-summer-camp` **200,
+     10,716 B raw (JS shell)**, rendered and read; `/news/celebrating-25-years-impact-...` **200,
+     11,429 B, real body**; `/news/niagara-summer-camp-faqs-parents` **200, 10,845 B, real body**;
+     `/sitemap.xml` **200, 22,841 B**; `aoniagara.campbrainregistration.com` **200, 740 B — a
+     JavaScript SPA shell**, nothing enumerable. ⚠ Confirmed: `/chapter/niagara-region` **404s with
+     ~55 KB of chrome**. PASS.
+  3. *Catchment* — *"designed exclusively for autistic individuals **in the Niagara Region**"*;
+     the programme space is in **Niagara Falls**. **Nominally 12/12; physically one site.** PASS.
+  4. *Population match* — *"autistic individuals **aged 4 and up**"*, with *"20 to 30 support
+     staff… **1:1 or 2:1 support**."* PASS.
+  5. *Contact* — **Autism Ontario Program Space, MacBain Community Centre, 7150 Montrose Road,
+     Niagara Falls ON**; **south@autismontario.com**; **Jen Guglielmi, jen.guglielmi@autismontario.com**
+     (from the FAQ page). ⚠ **No phone number is published anywhere.** PASS-thin.
+  6. *Current operation* — ⚠ **this is the finding; see below.** PASS on the organisation, FAIL on
+     the camp page.
+- **What moved:**
+  - **⚠⚠ PROVENANCE CORRECTION — the camp page publishes almost nothing.** I loaded it rendered and
+    it contains, in total: *"**Registration is now closed for the 2025 summer season.**"* and *"We
+    look forward to welcoming campers back in the summer of 2026."* **No ages, no fees, no address,
+    no contact, no eligibility, no support ratio, no municipalities.** Every operational fact in the
+    register row comes from the **25th-anniversary news release of 18 August 2025** and the FAQ page
+    — not from the camp page. The row must attribute them correctly, because the camp page is where
+    a family will land.
+  - **⚠⚠ The currency failure is worse than "a year stale".** On **22 August 2026** the page still
+    announces the **2025** season's closure and looks forward to **summer 2026** — which has now
+    happened. **The page has missed an entire season.** I could not confirm from any first-party
+    Autism Ontario page that the 2026 camp ran. The finder's counter-evidence stands (the South
+    Region page lists events dated August 2026 and the registration portal resolves), so the
+    *region* is live — **the camp is unconfirmed for 2026 and must be shipped that way**:
+    *"Autism Ontario has run a seven-week Niagara summer camp for 25 years; its own camp page was
+    last updated for the 2025 season and does not confirm 2026 or 2027. Email
+    south@autismontario.com before planning around it."*
+  - **⚠ The information package is also 2025:** the FAQ page's download is
+    **`camp_2025_information_package.pdf`**, described as *"Download the **Summer Camp 2025**
+    Information Package"*. Do not send a family to it as current.
+  - Confirmed verbatim from the anniversary release: *"For 25 years, our **7-week-long** summer camp
+    has been a vital support system for autistic individuals **aged 4 and up**, offering
+    recreational, social, and life skills programming… Each season, we hire **20 to 30 support
+    staff** to ensure we can provide the **1:1 or 2:1 support** many campers require."*
+  - Confirmed the finder's most useful new fact: **a physical Autism Ontario presence in Niagara
+    Falls** — the Program Space at the MacBain Community Centre — where `loc_autism_ontario` is
+    carried province-wide with no address.
+  - **Cost remains genuinely unpublished.** The only funding statement is *"**Funded entirely through
+    the generosity of our community**"*, which is a revenue statement, not a fee statement. **Do not
+    infer that camp is free.**
+- **Catchment, per municipality:** **one site, Niagara Falls (MacBain Community Centre).** The camp
+  is named for the Region, so all twelve may register — but a **Wainfleet** family drives ~45
+  minutes each way daily for seven weeks, and **Grimsby / West Lincoln** roughly the same. There is
+  no transport offer published. **Write it as "Niagara Falls, open region-wide, no transport
+  provided", not as "Niagara".**
+- **Dated facts:** *"The camp page, as of 22 August 2026, still refers to the 2025 season as the
+  most recent and to summer 2026 in the future tense; the linked information package is the 2025
+  edition. Neither the 2026 nor a 2027 season is confirmed on any first-party page."*
+
+---
+
+### N084 F.A.S.T. Club · STARS · Play Pals (Autism Ontario South Region)
+- **VERDICT:** SHIP-WITH-CORRECTION — **one sentence changes what these programmes are**
+- **Six tests:**
+  1. *Entity* — Autism Ontario, Charitable # 119248789RR0001. PASS.
+  2. *URLs* — `/south-region-niagara-brant-haldimand-norfolk/children-and-youth-programs` **200,
+     12,083 B raw**, rendered and read in full; `aoniagara.campbrainregistration.com` **200, 740 B
+     SPA shell** — sessions and fees not enumerable, as the finder said. PASS.
+  3. *Catchment* — ⚠ the page is headed **"South Region (Niagara, Brant, Haldimand, Norfolk)"** and
+     **publishes no location for any of the three programmes.** The registration portal is
+     `aoniagara`, which points at Niagara delivery, but nothing states where they run. **Unsettled.**
+     PASS-thin.
+  4. *Population match* — all three are *"open to individuals of **all abilities**, with
+     **one-to-one support available as needed**"* — a real 1:1 offer, and the counterpoint to
+     Welland's published "no" (N028). PASS.
+  5. *Contact* — **south@autismontario.com** only. No phone, no address. PASS-thin.
+  6. *Current operation* — a live registration portal that resolves, on a maintained regional site.
+     ⚠ No dates, no sessions, no year anywhere on the page. PASS-thin.
+- **What moved:**
+  - **⚠⚠ THE SENTENCE THAT CHANGES THE ROW, and the register does not have it:** *"These programs
+    **are not transfer of care** and **caregivers are required to remain on-site for the duration of
+    the program**."* **These are not respite.** A caregiver hoping for two hours of relief gets
+    none, and must stay in the building. Any row presenting them as a break for the carer would be
+    actively wrong. This must lead.
+  - **The three age bands, verbatim, which the register did not carry separately:**
+    · **Play Pals — children ages 5-7**: circle time, fine and gross motor activities, sensory play,
+      group activities; *"Turn-taking, sharing and social interaction will be encouraged."*
+    · **F.A.S.T. (Fun, Active, Social Team!) Club — children ages 8-12**: *"Each week participants
+      will work on a **different social goal** through play-based activities."*
+    · **STARS (Social Training & Recreation Skills) — teens and adults aged 13 and up**, no upper
+      bound: *"visual arts, fitness, quiet activities and group activities"* through the evening.
+      ⭐ **STARS is one of very few programmes in this batch open to an autistic adult.**
+  - **⚠ Name correction:** the register's expansion of F.A.S.T. is not given; the page spells it
+    **"F.A.S.T (Fun, Active, Social Team!) Club"**. STARS = **Social Training & Recreation Skills**.
+  - **⚠ Do not write "year-round".** The finder's heading calls these *"year-round Niagara social/rec
+    programmes"*. The page says only *"each week"* and gives no season, no dates and no calendar.
+    Nothing supports "year-round".
+  - **Cost is unpublished** and not recoverable — the CampBrain registration portal is a JavaScript
+    SPA that serves a 740-byte shell to any non-browser client. Recorded as a gap, not smoothed.
+- **Catchment, per municipality:** **unsettled — no location is published for any of the three.**
+  The regional scope is Niagara + Brant + Haldimand + Norfolk. Given the `aoniagara` portal and the
+  Niagara Falls Program Space (N083), Niagara Falls is the likely venue, but **I will not assert
+  it.** For the five small municipalities the practical answer is "email south@autismontario.com and
+  ask where it runs" — which is itself worth shipping.
+- **Dated facts:** none published — no session dates, no registration windows, no year. That absence
+  is the fact to record.
+
+---
+
+### N095 High Risk Suicidal and High Risk Violence (Pathstone Mental Health)
+- **VERDICT:** SHIP-WITH-CORRECTION — **the referral claim is softer than the register states, and the row has no contact**
+- **Six tests:**
+  1. *Entity* — Pathstone Mental Health, Niagara's **child and youth mental health Lead Agency**
+     (the designation appears in the site's own footer navigation). PASS.
+  2. *URLs* — `https://pathstonementalhealth.ca/service/high-risk/` **200, 47,230 B**, read in full.
+     ⚠ For the trap catalogue: `/contact-us/` **404s with a 44,208-byte body**, and
+     `/walk-in-clinic/` **redirects to `/walk-in-clinics/`** (plural). PASS.
+  3. *Catchment* — ⚠ **the programme page states none.** Recovered from Pathstone's own walk-in
+     page instead; see below. PASS-thin.
+  4. *Population match* — *"The High Risk program serves **children and youth** identified at an
+     elevated risk of **suicide and/or harm to others**… these youth receive **intensive,
+     individualized services** aimed at reducing imminent risks and addressing other mental health
+     treatment goals."* PASS.
+  5. *Contact* — ⚠ **the register carried NONE, and the programme page publishes none.** Recovered
+     first-party: **905.688.6850, ext. 9** (Pathstone's published prebooking and enquiry line).
+     PASS after completion.
+  6. *Current operation* — the finder's `modified` 2026-10-14 stamp; the page is live and sits in a
+     maintained service tree. PASS.
+- **What moved:**
+  - **⚠ The finder's headline is an overstatement.** Their heading reads *"REFERRAL IS NOT
+    SELF-REFERRAL."* The page actually says *"**Typically** referred by community partners including
+    hospitals, schools, police, or child welfare."* **"Typically" is not "only"**, and the page does
+    not bar self-referral. **And Pathstone runs an open walk-in service with no referral at all**
+    (below), which is the general front door. Correct the row to: *"usually reached through a
+    hospital, school, police or child-welfare referral; if you are a family in crisis, Pathstone's
+    walk-in clinics take you with no referral and can route you."*
+  - **⭐⭐ Added — the per-municipality walk-in map, first-party, and it is the access answer for this
+    whole agency.** *"There is **no cost, no referral, and no health card needed** to access Walk-In
+    Clinics services"*, first come first served, or prebook on **905.688.6850 ext. 9**:
+    · **St. Catharines — The Pen Centre (Starbucks entrance)**, Mon–Thu 10:00–20:00, Fri 10:00–18:00;
+      **The Branscombe Centre**, Mon–Thu 8:30–18:00, Fri 8:30–16:30
+    · **Welland — Seaway Mall (near the Cineplex Odeon entrance), MONDAY only**, 10:00–18:00
+    · **Pelham / Fonthill — Meridian Community Centre, WEDNESDAY only**, 10:00–18:00
+    · **Niagara Falls — MacBain Community Centre, THURSDAY only**, 10:00–18:00
+    · **Fort Erie — no in-person clinic**; *"connect with our offices at 905.688.6850 ext 9 to
+      arrange a **virtual** session OR connect through One Stop Talk"*
+    · **Grimsby — no in-person clinic**, virtual only, same instruction
+    · **Beamsville / Lincoln — no in-person clinic**, virtual only, same instruction
+    · **Not named at all: Thorold · Port Colborne · Wainfleet · West Lincoln · Niagara-on-the-Lake**
+  - **Added — the virtual and after-hours ladder:** virtual walk-in through **One Stop Talk**
+    (`onestoptalk.ca`) **Mon–Fri 12:00–20:00 and Sat 12:00–16:00**; outside those hours **Kids Help
+    Phone** and **9-8-8** (`988.ca`); emergency → 9-1-1 or the nearest emergency department.
+  - ⚠ **Ignore the fee sentence at the top of the High Risk page.** *"Please note that payments for
+    workshops are accepted in cash or by cheque only"* is site chrome about Pathstone's paid
+    workshops, **not about this programme.** A careless merge would attach a fee to a crisis service.
+- **Catchment, per municipality:** **in-person walk-in in 4 of 12** (St. Catharines ×2, Welland,
+  Pelham, Niagara Falls — five sites in four municipalities); **virtual-only in 3** (Fort Erie,
+  Grimsby, Beamsville/Lincoln); **five municipalities not mentioned at all** (Thorold, Port
+  Colborne, Wainfleet, West Lincoln, Niagara-on-the-Lake). Three of the four in-person towns get
+  **one day a week each**. That is the honest picture and it should be shipped as the picture.
+- **Dated facts:** none. The one-day-a-week clinic days are a standing schedule; stamp them
+  "published 22 August 2026" because single-day schedules move.
+
+---
+
+### N099 NEDOP — Niagara Eating Disorder Outpatient Program (Niagara Health)
+- **VERDICT:** SHIP-WITH-CORRECTION — **the register's central quote is from the wrong organisation**
+- **Six tests:**
+  1. *Entity* — **Niagara Health**, a public hospital corporation. Governmental. PASS.
+  2. *URLs* — ⚠ the register carried it only as *"present in the Niagara Health sitemap… page body
+     not separately fetched."* **Now fetched:**
+     `https://www.niagarahealth.on.ca/site/eating-disorder-program` **200, 8,405 B**, read in full.
+     PASS after completion.
+  3. *Catchment* — Niagara Health serves the whole region; the programme page names no municipality
+     limit. Based at the St. Catharines site (1200 Fourth Ave). **12/12 by rule, one location in
+     practice.** PASS.
+  4. *Population match* — *"provides outpatient services for clients **16 years and older** with
+     Eating Disorders."* ⚠ **The register had no age band; 16+ is the gate.** PASS.
+  5. *Contact* — **(905) 378-4647 ext. 32532 · fax (905) 834-7761 · nedop@niagarahealth.on.ca** ✓
+     as carried. PASS.
+  6. *Current operation* — a live page in Niagara Health's maintained service tree with a current
+     referral form. PASS.
+- **What moved:**
+  - **⚠⚠ REFUTED — the register's quoted description is not NEDOP's.** The register quotes:
+    *"The National Eating Disorder Information Centre (NEDIC) provides information, referrals and
+    support…"* **NEDIC is a Toronto-based provincial information service and is a different
+    organisation.** The actual first sentence of the NEDOP page is: *"The Niagara Eating Disorder
+    Outpatient Program (NEDOP) provides outpatient services for clients 16 years and older with
+    Eating Disorders."* The finder flagged that they had not fetched the body; this is the cost of
+    that. **Replace the description.**
+  - **⭐⭐ Added — the wait, which is the fact a family plans around:** *"At Niagara Health, we strive
+    to see clients as quickly as possible. **The average length of time from receipt of completed
+    referral to assessment is 10 to 12 weeks.** Please note, this timing can change."*
+  - **⭐ Added — the referral is a substantial workup, not a form.** *"We ask that referrals include
+    demographic information, a brief history of symptoms, **past and current height and weight,
+    postural vital signs, laboratory work and an ECG**."* A family must get their GP to order blood
+    work and an ECG before the referral is even complete — which is a large part of the ten-to-twelve
+    weeks. **And the referral must be completed by a primary care provider** ✓ as the finder said.
+  - **⭐ Added — the safety instruction, verbatim, and it must not be paraphrased:** *"We advise that
+    clients see their family physician or primary care provider to ensure **medical stability while
+    waiting** for assessment. **Individuals that are medically unstable should come to the Emergency
+    Department for evaluation.**"*
+  - **Added — what treatment is:** a medical and psychosocial evaluation plus inventories; a
+    **program Dietitian** offering nutritional assessment and a treatment/management plan;
+    evidence-based **group programming (psycho-education, CBT, interpersonal psychotherapy)**;
+    individual therapy; outpatient management; *"we work in partnership with our client's additional
+    care providers."*
+  - **Added — the escalation route, which crosses into a covered area:** *"Clients that require more
+    intensive treatment options will need to be referred to alternate **inpatient** programs"*, and
+    for children and teenagers, *"the **Eating Disorder Programs at McMaster Children's Hospital**"*
+    — i.e. Hamilton. Worth an interaction row.
+  - **Confirmed the finder's routing insight:** this is the counterpart to West Niagara Mental Health
+    Team's *"we do not provide… primary eating disorders treatment"*; together they are the complete
+    Niagara answer.
+- **Catchment, per municipality:** **12/12 by rule**, delivered from **one St. Catharines site
+  (1200 Fourth Ave)**. For Wainfleet, Fort Erie or West Lincoln that is a 40–60 minute drive to each
+  appointment in an outpatient programme that runs over months. Say the travel out loud.
+- **Dated facts:** *"The published average wait from a completed referral to assessment is **10 to
+  12 weeks**, and Niagara Health states the timing can change"* — a standing figure, so phrase it as
+  published rather than as a promise.
+
+---
+
+### N101 Oak Centre — Welland clubhouse and the Port Colborne satellite
+- **VERDICT:** SHIP-WITH-CORRECTION — an **extension** of a body earlier passes reported, not a new one
+- **Six tests:**
+  1. *Entity* — Oak Centre (Oak Centre Alternative Community Support), published on **Niagara
+     Health's** Mental Health and Addiction Community Partners page — a hospital corporation listing
+     it — plus the earlier healthline record for the Lake House. Two backends, one governmental.
+     PASS.
+  2. *URLs* — ⚠ the register carried **no URL**. Verified on
+     `https://www.niagarahealth.on.ca/site/mental-health-community-partners` **200, 11,181 B**, read
+     in full. PASS after completion.
+  3. *Catchment* — ⚠ **not stated by the source.** It is a clubhouse: you attend in person. See below.
+  4. *Population match* — *"a **psychosocial rehabilitation program following the clubhouse
+     approach** for people with **serious and ongoing mental health issues**. Offering comprehensive
+     support including **employment, education, housing, crisis**, etc… Services are available for
+     individuals **16 years of age and older**."* PASS.
+  5. *Contact* — **24 Dorothy St., Welland ON L3B 3V7 · 905-788-3010**; satellite **the Lake House,
+     168 Catharine Street, Port Colborne ON L3K 4K6 · 905-834-4300**. PASS.
+  6. *Current operation* — listed on a live hospital partner page alongside currently-operating
+     crisis services. PASS.
+- **What moved:**
+  - **The finder's framing is right and I confirm it: this is an EXTENSION.** Earlier passes
+    (`02_211index.md`, `01_municipal.md`) carried only **the Lake House in Port Colborne**. The
+    **main clubhouse is in Welland**, and the Welland address, the 16+ gate and the hours are the
+    access facts. **Do not author two bodies.**
+  - **⭐ Added — the hours, and the two unusual ones are the point:** *"Monday, Tuesday, Thursday,
+    Friday 8:30 a.m. to 4 p.m.; **Wednesday 8:30 a.m. to 8 p.m.**; **3rd Saturday of the month
+    11 a.m. to 3 p.m.**"* Evening and weekend access at a clubhouse is rare and is exactly what
+    someone whose isolation peaks at weekends needs.
+  - **Added — the 16+ gate**, which the register did not carry, and which matches the region's other
+    adult mental-health doors (COAST 16+, CMHA Safe Beds 16+, the Access Line 16+). **16 is the
+    consistent adult threshold across Niagara mental health** — a useful cross-row fact.
+  - **Added — context from the same page that a family needs alongside it**, all first-party:
+    the **Mental Health and Addictions Access Line, 1-866-550-5205 press 2** — *"First point of
+    access… **available for anyone 16 and older** looking for services for themselves or a loved
+    one… in partnership with **16 mental health and addictions local service providers**… The Access
+    line **follows up with agencies after each transfer** to ensure connection to service"*; and
+    **COAST Niagara, 1-866-550-5205**, 24/7, *"services to individuals, **16 and over, who live in
+    the Niagara Region**."* Either is the right first call before Oak Centre.
+- **Catchment, per municipality:** **the source states none.** In practice a clubhouse is where its
+  door is: **Welland (24 Dorothy St)** and **Port Colborne (168 Catharine St)** — **2/12**, both in
+  south Niagara, both walkable only to people who live there. **A Grimsby or West Lincoln member
+  would have to travel about an hour each way, daily, which is not how a clubhouse works.** Write it
+  as a Welland/Port Colborne service, not a Niagara one.
+- **Dated facts:** none. The third-Saturday pattern is standing.
+
+---
+
+### N108 Community Outreach Support Services (COSS) and Recreation / Leisure — BICR Niagara
+- **VERDICT:** SHIP-WITH-CORRECTION — **the register had no URL and no contact, and the programme has moved address**
+- **Six tests:**
+  1. *Entity* — **Brain Injury Community Re-entry (Niagara) Inc.**, an incorporated non-profit with
+     published annual reports, a board, a privacy policy and a client rights statement. Corroborated
+     by the earlier `02_211index.md` healthline leg. PASS.
+  2. *URLs* — ⚠ **the register carried none.** Resolved and verified:
+     `https://bicr.org/services/community-outreach.shtml` **200, 5,428 B**;
+     `https://bicr.org/services/recreation-leisure.shtml` **200, 7,339 B**; home `https://bicr.org/`
+     **200, 10,108 B**. ⚠ For the catalogue: `bicr.org` has **no sitemap.xml and no wp-json** — it
+     is a flat `.shtml` site and must be link-scanned; `/services/recreation.shtml` and
+     `/contact.shtml` both **404 with ~600-byte bodies** (a rare *small*-body 404 on this site,
+     unlike the big-body 404s elsewhere in this batch). PASS after completion.
+  3. *Catchment* — *"individuals, families and caregivers **throughout Niagara**"*; the agency's
+     eligibility page states *"**You must reside in Niagara Region**."* **12/12 by rule; two Thorold
+     addresses in practice.** PASS.
+  4. *Population match* — **acquired brain injury**, ages **18+** with *"consideration… [for]
+     individuals 16 to 18"*. Disability-specific. PASS.
+  5. *Contact* — ⚠⚠ **and this is the correction that matters most on this row: THE PROGRAMME HAS A
+     DIFFERENT ADDRESS AND A DIFFERENT PHONE FROM THE AGENCY.** The home page announces:
+     *"**NEW PROGRAM LOCATIONS!!** Our **PET, REC, and VOC** programs have new addresses. **PET and
+     REC: 3300 Merrittville Hwy, Unit 1B, Thorold ON, 905-682-2678.** VOC: 3340 Schmon Parkway,
+     Unit 2, Thorold ON, 905-687-6788."* **N108 is the REC programme** — so THE HUB is at
+     **3300 Merrittville Hwy Unit 1B on 905-682-2678**, not at the main office. Main office:
+     **3340 Schmon Parkway, Unit 2, Thorold ON · 905-687-6788 · toll free 1-800-996-8796.**
+     PASS after completion.
+  6. *Current operation* — ⭐ the strongest currency artifact in the batch, confirmed: the home page
+     links a **"Summer 2026 Brainwaves Newsletter"** and a **"Summer 2026 Learning and Leisure
+     Guide"**, described as the agency's **quarterly** publication. PASS.
+- **What moved:**
+  - **URLs and both contacts supplied**, with the PET/REC relocation (test 5).
+  - Both programme descriptions **confirmed verbatim**, including the full activity list (art,
+    cooking, pre-employment classes with volunteering, Model Railway Club, casino games, **music
+    therapy**, music trivia, café group, fitness, pub games, education classes on understanding the
+    brain, **pet therapy**, themed dances, movie-making and **laughter yoga**) and **WRAP (Work,
+    Rest and Play)** *"in partnership with the **Niagara Parks Commission**"*, weekly greenhouse and
+    garden volunteering.
+  - **Added — the benefits list the agency publishes for the leisure programme**, which is what makes
+    it a rehabilitation service rather than a social club: *"Improve memory, attention and problem
+    solving skills · Enhance emotional and psychological well being · Encourage social connection and
+    communication · Promote physical health and motor skills · **Help to regain practical skills for
+    everyday life** · **Provide some structure** to participant."*
+  - **Added — the day-trip programme**, which is real and is not obvious: sporting events (Blue Jays,
+    Tiger-Cats, Toronto Rock), the Royal Ontario Museum, the Ontario Science Centre, performing arts,
+    plus *"**vacation opportunities** throughout the year"*, and men's and women's social and support
+    groups.
+  - **Added — the eligibility exclusions, from the agency's own eligibility page**, because they cut
+    deep and no index carries them: *"Significant psychiatric challenges **should be managed** and
+    should not preclude the individual from being able to participate"*; *"**Specialized nursing
+    needs are addressed by other professional agencies**"*; *"BICR recognizes that **none of its
+    existing supports are long term in nature**"*; and *"There are times when… **a waiting list
+    exists**."*
+  - **Added — a funder note that explains an unusual benefit:** *"Funds received from Delta Gaming
+    are used to purchase goods and services for BICR participants including **dental, health care &
+    assistive devices**, as well as some therapeutic recreation activities."* **A brain-injury agency
+    that can help with dental and assistive-device costs is not something a family would guess.**
+  - ⚠ **Minor currency inconsistency to note, not to hide:** alongside the Summer 2026 publications
+    the events block still shows a **"2025 Bowling Tournament"** and a golf tournament marked
+    *"PLEASE CHECK BACK FOR UPDATES"*.
+- **Catchment, per municipality:** **12/12 by the agency's own eligibility rule** (*"You must reside
+  in Niagara Region"*), delivered from **two Thorold addresses**. ⚠ **But BICR itself says the region
+  is not uniform** — its **Rural Services** arm exists precisely because *"smaller outlying
+  communities [have] limited programming, services and transportation systems"*, and it runs
+  **Mondays and Tuesdays only, along the Lake Erie shore from Fort Erie to Wainfleet**, with the
+  **Brain Injury Association of Fort Erie**. So THE HUB in Thorold is the region-wide offer, and
+  **Fort Erie, Port Colborne and Wainfleet get a two-day-a-week local alternative.** The five
+  west-Niagara and lakeshore-west municipalities get neither.
+- **Dated facts:** none. "Summer 2026" is a publication edition, not a deadline.
+
+---
+
+### N118 McNally House Hospice
+- **VERDICT:** SHIP-WITH-CORRECTION — the register carried **no contact and no address**
+- **Six tests:**
+  1. *Entity* — McNally House Hospice. ⭐ **Charitable Registration No. 82883 4077 RR0001**, printed
+     in its own footer — a registry witness — plus the org domain. PASS.
+  2. *URLs* — ⚠ **the finder's domain finding is CONFIRMED and it is the important part.**
+     `https://mcnallyhousehospice.com/` → **301 → `https://www.mcnallyhousehospice.com/`, 200,
+     64,492 B**, read in full. `mcnallyhouse.ca`, `www.mcnallyhouse.ca`, `mcnallyhouse.com` and
+     `mcnallyhouse.org` have **no DNS record at all**. ⚠ Also confirmed for the catalogue:
+     `mcnallyhousehospice.com/sitemap.xml` returns **HTTP 200 with a ZERO-BYTE body** — the
+     zero-byte false-200. PASS.
+  3. *Catchment* — **CONFIRMED VERBATIM: *"Since 2008, McNally House Hospice has served the
+     communities of **Grimsby, Lincoln and West Lincoln**."*** **3/12 — and all three are small
+     municipalities with almost nothing else in this batch.** PASS.
+  4. *Population match* — *"people living with a **life-limiting illness**, as well as **those in
+     their life circle**"* — the second clause is the caregiver/family eligibility, and it is
+     explicit. Palliative rather than developmental, but squarely in-population for a family in the
+     end-of-life phase. PASS.
+  5. *Contact* — ⚠ **the register carried NONE.** Published: **148 Central Avenue, Grimsby ON L3M
+     4Z3 · 905-309-4013 · info@mcnallyhousehospice.com.** (⚠ their own footer misspells the town as
+     *"Grimbsy"* — use Grimsby.) PASS after completion.
+  6. *Current operation* — ⚠ **the finder's warning is right and I confirm the mechanism.** The home
+     page's own wp-json `modified` is **2022-07-11** while the page renders three **current**
+     campaigns — *"Charity Golf Classic"*, *"Life in Every Moment Campaign"*, *"Catch the Ace
+     Grimsby"* — and child pages carry `modified` dates through **2026-04-28**. **Use the child
+     pages' dates; a stale page-modified stamp on a live page is not evidence of a dead
+     organisation.** PASS.
+- **What moved:**
+  - **Address, phone, email and charity number supplied.**
+  - **⭐ Added — the residence, which is the concrete offer:** *"The hospice residence has **6 private
+    rooms** attended to by nursing and personal support staff **24 hours a day, 7 days a week**."*
+    Six beds for three municipalities is the capacity fact a family needs.
+  - **Confirmed and it must lead: it is free.** *"We provide specialized palliative care **from time
+    of diagnosis to bereavement, free of charge**."* ⚠ Note the scope — **"from time of diagnosis"**,
+    not "from admission". The community programmes start long before a bed is needed.
+  - **⭐ Added — the community programmes, which reach far more families than six beds:**
+    *"In addition to our hospice residence program, we offer community based **bereavement, art
+    therapy and psycho-spiritual services**. Our **Compassionate Community Program** aims to
+    facilitate conversation around death, dying, loss and grief."*
+  - **⚠ The children's programme flagged by the finder — treat as unconfirmed.** The page
+    `/how-we-help-you/childrens-story-and-craft-time/` exists in the enumeration with a `modified`
+    date of **2020-12-02**, nearly six years old. **Do not ship it as running.** Ask on 905-309-4013.
+  - **⚠ A coverage gap in another row's source, worth recording:** the **Niagara Ontario Health Team
+    Resource Navigator (N166) does not list McNally House anywhere** — including on its
+    palliative-care category page. A family in Grimsby using NOHT's directory would not find their
+    own local hospice. That is a fact about the directory, and it belongs in N166's row, not this one.
+- **Catchment, per municipality:** **Grimsby, Lincoln and West Lincoln (3/12).** ⭐ This is the
+  **only residential service in the batch located in west Niagara**, and it is one of very few
+  things that answers "what is there in Grimsby / Lincoln / West Lincoln" with a building rather
+  than a phone number. Everywhere else in the region is served by Hospice Niagara.
+- **Dated facts:** *"Serving Grimsby, Lincoln and West Lincoln **since 2008**."* No expiring facts.
+  The children's programme page dates to **December 2020** and should be phrased as *"a children's
+  story-and-craft programme is listed but its page has not been updated since 2020 — confirm it
+  still runs."*
+
+---
+
+### N122 Niagara Region Discretionary Health Benefits
+- **VERDICT:** SHIP-WITH-CORRECTION — **one of the two strongest new rows in the batch**
+- **Six tests:**
+  1. *Entity* — Niagara Region as **CMSM**, delivering OW/ODSP discretionary benefits. Governmental,
+     first-party. Not one of the five Hamilton-shared systems — Niagara is its own service manager —
+     so authoring a Niagara row is correct. PASS.
+  2. *URLs* — `/social-services/discretionary-benefits/health.aspx` **200, 14,221 B**, read in full.
+     PASS.
+  3. *Catchment* — *"**Niagara residents** receiving Ontario Works or Ontario Disability Support
+     Program benefits."* **12/12.** PASS.
+  4. *Population match* — **ODSP receipt is the eligibility.** Squarely in-population, no age limit
+     published. PASS.
+  5. *Contact* — **905-641-9960 ext. 6072 · fax 905-984-8760 · Ontario Works Discretionary Benefit
+     Team, 234 Bunting Rd., St. Catharines L2R 6Z4** — all three confirmed verbatim on this page.
+     ⚠ The finder's flagged fax discrepancy (**905-984-6759** on the Transit Benefit Pass page for
+     the same team) stands; **this page says 905-984-8760**, so match the fax to the benefit and do
+     not merge them. PASS.
+  6. *Current operation* — a live Region page with a working online portal. PASS.
+- **What moved:**
+  - **⚠⚠ THE RULE THAT COSTS FAMILIES MONEY, and the register does not have it:** *"**Applications
+    for financial assistance must be approved by Niagara Region BEFORE purchasing an item or
+    service.**"* Buy the grab bars first and you get nothing. This must be the row's first
+    instruction.
+  - **⚠⚠ ADP FIRST, and the wording is asymmetric — quote it, do not resolve it:** *"The **Assistive
+    Devices Program must be used first for all eligible items**. **If you're receiving Ontario
+    Works**, you may qualify to receive the remaining balance."* Eligibility names **OW and ODSP**,
+    but the balance sentence names **only OW**. **Do not silently extend it to ODSP; tell the family
+    to ask.** ADP: **1-800-268-6021**.
+  - **Added — what you must bring:** *"**One estimate** outlining the cost for each item or service
+    requested"* and *"**Medical verification (letter)** to support requests for medical
+    necessities."* Then *"a staff member will contact you to review your application."*
+  - **⭐ Added — the complete published item list, which is the row's real value.** Verbatim:
+    AeroChambers · **air conditioners for severe asthma, chronic obstructive pulmonary disease or
+    emphysema** · beds due to a move · blood pressure monitors · breast pumps · **cleaning costs to
+    prevent eviction due to hoarding** · contact lenses for adults · **CPAP supplies** · cribs ·
+    **electric hospital beds for persons confined to a bed to prevent bedsores** · **electrical
+    muscle stimulation devices** · fridges · **glasses for adults** · **hearing aids** · **home
+    safety items, such as grab bars, bath transfer benches, toilet and shower commodes** · **medical
+    marijuana vaporizer** · **orthotics** · **pressure relief mattresses** · **prosthetic
+    appliances** · replacement of household items and personal effects in emergency situations due
+    to fire or flood · stoves · **TENS machine** · utility disconnections.
+    Several of these — hearing aids, adult glasses, grab bars, pressure-relief mattresses,
+    air conditioning for COPD — are things families are routinely told are not covered anywhere.
+  - **Added — the portal's real advantages:** register with a valid email, then *"Track the status of
+    all your current and past applications · Upload documents · Get automatic email updates · See
+    details about **missing information or eligibility decisions** · **Apply for multiple items in
+    one application**."*
+  - ⚠ **A defect on the Region's own page — do not reproduce it.** The health page describes the
+    portal as *"a fast, easy and secure way to apply online for **funeral benefits**"* — copy pasted
+    from the funeral-benefits page. The portal does handle health benefits (there is a separate
+    "Apply for health benefits" link), but our row must not repeat the sentence.
+  - ⚠ **Could not confirm on this URL:** the finder quotes *"If you're receiving Ontario Works
+    benefits, contact your casemanager directly to request health benefits."* That sentence is **not
+    on this page** as served today. It may sit on a sibling page. Ship the portal/phone/fax/mail
+    routes, which are all on-page; treat the case-manager route as plausible but unverified.
+- **Catchment, per municipality:** **12/12** — a Region-administered benefit with a central team at
+  234 Bunting Rd, St. Catharines and an online portal. **No municipal counter, so a Wainfleet or
+  West Lincoln family is not disadvantaged on access** — which makes this one of the few rows here
+  that is genuinely uniform across the twelve.
+- **Dated facts:** none. The before-you-buy rule is standing and applies in every window.
+
+---
+
+### N162 Distress Centre Niagara
+- **VERDICT:** SHIP-WITH-CORRECTION — **the finder's headline claim about the org's own site is REFUTED**
+- **Six tests:**
+  1. *Entity* — Distress Centre Niagara. Own domain plus a listing on **Niagara Health's** Mental
+     Health and Addiction Community Partners page, plus **CASON's April-2026 Community Resources
+     PDF**. Three witnesses. PASS.
+  2. *URLs* — `https://www.niagarahealth.on.ca/site/mental-health-community-partners` **200,
+     11,181 B**; `https://www.distresscentreniagara.com/` **200, 14,542 B**. ⚠ **Note the fetch
+     trap:** my first request for the org site returned a **zero-byte 200**; it yielded only on a
+     retry with clean `--compressed` negotiation. That is almost certainly what happened to the
+     finder too — see below. PASS.
+  3. *Catchment* — four lines keyed to named municipalities, and **five municipalities are named by
+     nobody.** See below. PASS-with-gap.
+  4. *Population match* — *"24/7 free, confidential telephone crisis support and intervention for
+     **anyone in the Niagara Region**"* — no diagnosis gate, no age gate published. A universal
+     service, in scope as the crisis door for our families. PASS.
+  5. *Contact* — the four lines, plus text and chat. See below. PASS.
+  6. *Current operation* — 24/7/365 stated on the front page; the CASON directory carrying the same
+     numbers is dated **April 2026**; the Niagara Health page is live. PASS.
+- **What moved:**
+  - **⚠⚠ REFUTED — and this is my most consequential single correction to a finder claim.** The
+    finder wrote: *"own site… **it surfaces only the St. Catharines number 905.688.3711 in its
+    header**, which is itself the point: **the org's own front page does not publish the other three
+    lines**."* **It does.** `distresscentreniagara.com` publishes **all four numbers, with their
+    municipality labels, in the site header**:
+    · **St.Catharines — 905.688.3711**
+    · **Port Colborne + Wainfleet — 905.734.1212**
+    · **Fort Erie + Area — 905.382.0689**
+    · **Grimsby + West Lincoln — 905.563.6674**
+    The finder's read was almost certainly a truncated/zero-byte fetch. **Delete the "does not
+    publish" line from the row** — it is a false criticism of an organisation that is doing the
+    right thing.
+  - **⚠ The Welland puzzle has THREE first-party labellings, not two, and the org's own is the
+    narrowest.** Niagara Health: 905-688-3711 = *"St. Catharines, Niagara Falls **and Area**"* and
+    905-734-1212 = *"Port Colborne, Wainfleet and Area"*. CASON (April 2026): 905-688-3711 =
+    *"Niagara Falls, St. Catharines"* and 905-734-1212 = *"**Welland**, Port Colborne, Wainfleet"*.
+    **Distress Centre Niagara itself: 905.688.3711 = "St.Catharines" alone** — it does not even
+    claim Niagara Falls. **The three sources cannot be reconciled and I am not going to pretend
+    otherwise.** Ship all four numbers with the municipalities each source names, and tell a family
+    in an unnamed town to call the nearest.
+  - **⚠ FIVE municipalities are named by no source, not four.** The finder listed Thorold, Lincoln,
+    Pelham and Niagara-on-the-Lake. **Welland must join them**, because its assignment is disputed
+    between two first-party sources. **Thorold · Lincoln · Pelham · Niagara-on-the-Lake · Welland**
+    all fall into somebody's unnamed *"and Area"*.
+  - **⭐⭐ Added — TEXT and CHAT, which the register has none of and which is the access route for
+    exactly our population.** The front page carries *"**TEXT NOW 24/7**"* and *"**CHAT NOW
+    24/7**"* alongside *"CALL NOW 24/7"*. **For a Deaf, hard-of-hearing, non-verbal or autistic
+    person in crisis, a text line is the difference between reachable and not** — and it pairs
+    directly with N109 (T9-1-1), where texting 9-1-1 is *not* possible. ⚠ **One internal
+    inconsistency to record rather than resolve:** the same page's Help Seeker blurb says
+    *"**24/7 telephone lines and 12/7 online services**"* while the buttons say the text and chat
+    services are 24/7. **Ship "text and chat are offered; the site says 24/7 in one place and 12/7
+    in another — call to confirm hours."**
+  - **Added:** *"Highly skilled **volunteer** responders answer calls, providing emotional support,
+    suicide and crisis prevention and intervention"*; the centre also delivers **Suicide Awareness
+    Training**; it publishes an *"Approximate Cost Per Call: **$12**"* impact figure.
+- **Catchment, per municipality:** **explicitly named: St. Catharines · Port Colborne · Wainfleet ·
+  Fort Erie · Grimsby · West Lincoln** (6, plus Niagara Falls per Niagara Health and Welland per
+  CASON = 8). **Unnamed by every source: Thorold, Lincoln, Pelham, Niagara-on-the-Lake** — and
+  Welland is contested. ⭐ Note that **Grimsby and West Lincoln get their own dedicated line**
+  (905.563.6674), which is unusual and good — those two are otherwise the least-served in this batch.
+- **Dated facts:** none. 24/7/365 is a standing commitment. The CASON directory's **April 2026**
+  date is currency evidence for the numbers, not an expiry.
+
+---
+
+### N166 Niagara Ontario Health Team (NOHT-ÉSON) and its Resource Navigator
+- **VERDICT:** SHIP-THIN — **as a routing index, with an explicit staleness warning; the register's currency framing is wrong**
+- **Six tests:**
+  1. *Entity* — Niagara Ontario Health Team / Équipe Santé Ontario Niagara, a **provincially
+     designated Ontario Health Team**. Governmental designation; published strategic plan and annual
+     reports. PASS.
+  2. *URLs* — `/resourcenavigator/` **200, 55,296 B**; `/wp-json/wp/v2/pages?per_page=100` **200,
+     355,787 B, `x-wp-total: 83`**; the **French mirror** `/fr/explorateur-de-ressources/proches-aidants/`
+     **200, 47,653 B**. All read. PASS.
+  3. *Catchment* — Niagara Region, 12/12, as the region's OHT. PASS.
+  4. *Population match* — ⚠ **it is a directory, not a service.** It has no eligibility and serves no
+     one directly. In scope only as **routing knowledge**. PASS-as-index.
+  5. *Contact* — ⚠ **none for a family.** The Resource Navigator's only feedback route is *"visit the
+     **Contact Us** section of the NOHT-ÉSON website and include Resource Navigator in the subject
+     line."* There is no help line. PASS-thin.
+  6. *Current operation* — ⚠ **see the correction; this is where the register is wrong.** PASS on
+     existence.
+- **What moved:**
+  - **⚠ Count correction: 22 category pages, not 24.** The register says *"**24 of the 83** are
+    Resource Navigator category pages."* I count **23 URLs under `/resourcenavigator/`, of which one
+    is the index** — so **22 categories**.
+  - **⚠⚠ CURRENCY CORRECTION, and it inverts the register's framing.** The register presents the
+    `modified` dates as evidence of freshness. The actual distribution is the opposite:
+    **only five of the 22 categories were touched in 2026** — `caregivers` **2026-08-18**,
+    `older-adult-care` **2026-08-18**, `palliative-care-end-of-life-care` **2026-08-18**,
+    `chronic-diseases-care-management` **2026-08-18** and `doctornurse` **2026-02-11** (plus the
+    index itself, 2026-02-10). **The other seventeen were last modified in 2023 or 2024** —
+    `pain-management` **2023-02-24**, `hospital-services` **2023-03-01**, and fourteen more sitting
+    at September–October 2024, including `mental-health-addictions`, `home-community`,
+    `urgent-crisis`, `transportation`, `mobility`, `children-youth`, `basic-needs-and-social-supports`,
+    `2slgbtq`, `french-health-and-community-services`, `indigenous-health-and-community-services`,
+    `dental-health`, `healthy-living`, `newcomers`, `parenting-families-support` and
+    `rehabilitation_pain`. **The Resource Navigator is a small recently-maintained core with a large
+    two-to-three-year-old tail, and it must not be used as a currency witness for anything outside
+    those five categories.**
+  - **⚠ A demonstrated coverage gap, from my own batch:** NOHT's directory **does not list McNally
+    House Hospice (N118)** anywhere, including under palliative care — so a Grimsby family using it
+    would not find their own local hospice. **The directory is incomplete as well as partly stale.**
+  - **Confirmed and worth keeping:** the French mirror is real and live, which matters because
+    **Welland and Port Colborne are the two O. Reg. 272/25–designated French-language areas in
+    Niagara**; a bilingual regional directory is consistent with that.
+  - **Added — the front-door ladder the page itself publishes**, which is genuinely useful routing:
+    family doctor or nurse practitioner first; **Health811 — call 8-1-1**, 24/7; **pharmacist
+    prescribing for 13 conditions**; **Niagara Virtual Urgent Care** for non-life-threatening urgent
+    issues; **Talk Suicide Canada 1-833-456-4566**, 24/7; 9-1-1 or the nearest emergency department
+    for emergencies.
+  - **Added — the "I'm looking for…" categories a family actually clicks**, which is the shape to
+    carry: Urgent and/or Crisis Support · 2SLGBTQ+ Services · Family Doctor or Nurse Practitioner ·
+    **French Language Health and Community Services** · Home Health and Community Support ·
+    Hospital Services (and the rest of the 22).
+- **Catchment, per municipality:** **12/12** as a web directory — but that is a property of websites,
+  not of services. It gives a Wainfleet family exactly what it gives a St. Catharines family, which
+  is a list. **Do not count it toward coverage in any municipality.**
+- **Dated facts:** the per-category `modified` dates above are the fact. Phrase as *"NOHT's Resource
+  Navigator refreshed its caregiver, older-adult, palliative and chronic-disease categories on
+  18 August 2026; most other categories have not been updated since 2024, and two since 2023."*
+
+---
+
+### N172 Bethesda — Sex Therapy and Socio-Sexual Education and Consultation
+- **VERDICT:** EDIT `loc_bethesda` — **the catchment is already right; the row is thin and needs the detail**
+- **Six tests:**
+  1. *Entity* — ⚠ **carried-check first, per the structural rule.** `grep -i 'Bethesda' data/` →
+     **`loc_bethesda`, already carrying `serves_municipalities = Hamilton|Niagara|Brant|Haldimand|Norfolk`**,
+     `service_system_region = Niagara/Hamilton region`, `confidence = medium`,
+     `last_verified_date = 2026-06-02`, **`address` empty, `phone` empty**, and only the parent
+     domain as a URL. **So this is an EDIT, not a new row — the catchment needs no extension, the
+     content does.** Bethesda is also named twice on the DSO's own funded-services page (under
+     **Niagara** and again under **Hamilton-Niagara Region**). PASS.
+  2. *URLs* — `/en/adult/clinical-services` **200, 36,145 B** (the finder's 213,669 B was the
+     un-gzipped raw); `/en/adult/behaviour-support-services` and `/sitemap.xml` also confirmed live.
+     Read in full. PASS.
+  3. *Catchment* — CONFIRMED VERBATIM: *"**In Hamilton, Niagara, Brant, Haldimand and Norfolk
+     Regions**, Bethesda's Adult Clinical Services provides comprehensive person-centred assessments,
+     treatments, consults, and educational and training opportunities."* PASS.
+  4. *Population match* — *"adults with **developmental needs**"*; the psychology arm exists partly
+     *"to determine developmental or intellectual disability."* PASS.
+  5. *Contact* — ⚠ **`loc_bethesda` carries neither address nor phone.** Published:
+     **Bethesda, 3280 Schmon Parkway, Thorold ON L2V 4Y6** and **Niagara Family Centre, 3310 Schmon
+     Parkway, Thorold ON L2V 4Y6** — **two different buildings on the same street**, which resolves
+     the apparent conflict between the register's "3280" and the healthline's "3310". Phone
+     **905.684.6918**, info@bethesdaservices.com. PASS after completion.
+  6. *Current operation* — a maintained multilingual site with a 280-URL sitemap and current service
+     pages. PASS.
+- **What moved:**
+  - **Verdict shape: EDIT, not new.** The Niagara catchment is already carried and correct. What is
+    missing is everything else.
+  - **⚠ STRUCTURAL — access is through DSO, which is already carried.** *"You can access these
+    services through **Developmental Services Ontario (DSO)**."* `loc_dsohnr` covers Niagara.
+    **Do not author a Niagara DSO door for Bethesda.**
+  - **⭐⭐ Added — an urgent drop-in that exists in Niagara and nowhere else in the agency:**
+    *"**Urgent Mental Health and Wellness Support — Every Tuesday between 9:00am-5:00pm (currently
+    Niagara only)**."* A weekly urgent clinical slot for adults with developmental disabilities,
+    Niagara-exclusive. **Not in the register at all**, and it is the single most useful thing on the
+    page.
+  - **The finder's headline CONFIRMED:** **Sex Therapy** and **Socio-Sexual Education and
+    Consultation** are both named services under Mental Health and Wellness. ⚠ Note the pairing with
+    N198 — **Niagara has two socio-sexuality services for people with developmental disabilities
+    (Bethesda's and Community Living Welland Pelham's), both DSO-gated.** That is a genuine and
+    unusual local strength and the rows should cross-reference.
+  - **⚠ Added — an access exception that will trip a family:** *"**Occupational Therapy — * Not
+    accessed through DSO. We provide an **internal referral from another clinician**.**"* You cannot
+    get Bethesda OT unless you are already inside Bethesda.
+  - **⚠ Added — a mandatory first step for speech:** *"**All SLP services begin with the
+    Introduction to Services - SLP Orientation Workshop.**"*
+  - **Added — the full clinical menu**, none of which is carried: Mental Health
+    Counselling/Psychotherapy · **ACT** · **CBT** · **DBT** · Health Counselling · Wellness through
+    art and/or play · Sex Therapy · **Trauma Treatment and Counselling** · **EMDR** · Socio-Sexual
+    Education and Consultation · Individual Counselling/Consultation · Educational Workshops ·
+    **Bereavement Support (Let's Talk Group, workshops, individual support, grief counselling)**;
+    therapy groups **MAP (Mapping My Body and Emotions)**, **Wonder of Me**, Anxiety and Depression,
+    Wellness Through Art and **Caregiver Support Groups**; **Behaviour Support Services** including
+    complex behaviour support plans, **Intensive Behaviour Supports** *"for individuals with complex
+    needs requiring intensive programming within-group living settings"*, Behaviour Support Revision
+    Clinics and Skill Building Groups; **Psychology**, including assessment to determine
+    developmental or intellectual disability; **SLP with Caregiver Training**.
+  - **⭐ Added — Caregiver Support Groups and SLP Caregiver Training are named services.** Directly
+    on-product and absent from the carried row.
+  - **Added — the team and the partnerships:** Psychometrists, Occupational Therapists,
+    Speech & Language Pathologists, Social Workers and Behaviour Consultants; *"We are working
+    towards becoming a **Trauma-Informed Agency**"*; *"Partnerships: **Safe Bed program at CMHA
+    Niagara**; supports **Niagara Health**."*
+  - **Recommend raising `loc_bethesda` from `confidence = medium` to `high`** and setting
+    `last_verified_date = 2026-08-22`, with the two addresses and the phone filled in.
+- **Catchment, per municipality:** **12/12 in Niagara** (plus Hamilton, Brant, Haldimand, Norfolk),
+  delivered from **two Thorold buildings** and gated by DSOHNR. The Tuesday urgent clinic is
+  Niagara-only. No per-municipality variation is published inside Niagara.
+- **Dated facts:** none. The Tuesday urgent slot is a standing weekly schedule and the *"currently
+  Niagara only"* qualifier is the agency's own hedge — carry the word "currently".
+
+---
+
+### N186 Programme luttant contre la violence faite aux femmes et les agressions à caractère sexuel (CSCHN)
+- **VERDICT:** SHIP-WITH-CORRECTION — **it is not a Welland programme, it is a Hamilton–Niagara one, and we carry the Hamilton half already**
+- **Six tests:**
+  1. *Entity* — **Centre de santé communautaire Hamilton/Niagara (CSCHN)**, funded by the Government
+     of Ontario (*"Ce programme bénéficie du soutien financier du Gouvernement de l'Ontario"*).
+     ⚠ **Carried-check:** `grep -i cschn data/` → **`loc_cschn_hamilton`, "Centre de santé
+     communautaire Hamilton/Niagara — **Hamilton**", `serves_municipalities = Hamilton`**, and
+     `prog_cschn_ergotherapie` also `serves = Hamilton`. **We carry the body but only its Hamilton
+     half.** PASS.
+  2. *URLs* — `/programme-luttant-contre-la-violence-faite-aux-femmes-et-les-agressions-a-caractere-sexuel/`
+     **200, 178,543 B**, read in full. PASS.
+  3. *Catchment* — **two sites, both published on the page**: Hamilton and Welland. See below. PASS.
+  4. *Population match* — ⚠ **this is a correction the row needs and it points the cautious way.**
+     Verbatim: *"offert à **toute femme francophone âgée de 16 ans et plus**… est de promouvoir son
+     bien-être **sans égard à** sa race, son origine, sa culture, sa religion, son orientation
+     sexuelle, son âge, son statut socio-économique **ou ses limitations fonctionnelles**."*
+     **The disability reference is a NON-DISCRIMINATION clause, not a targeting clause.** This is a
+     universal service for francophone women 16+ that says it will not exclude disability. It ships
+     as **routing knowledge for a francophone woman with a disability**, not as a disability
+     programme, and the row must say which it is. PASS as routing.
+  5. *Contact* — **Welland: 810 rue East Main, Welland ON L3B 3Y4 · tél 905-734-1141 · sans frais
+     1-866-885-5947 · fax confidentiel 905-734-1017.** **Hamilton: 1320 rue Barton Est, Hamilton ON
+     L8H 2W1 · tél 905-528-0163 · sans frais 1-866-437-7606 · fax confidentiel 905-528-9001.**
+     ⭐ **The "fax confidentiel" at each site is a real access affordance** for someone who cannot
+     safely make a phone call, and it is not in the register. PASS after completion.
+  6. *Current operation* — the page is live and undated; ⚠ the site's own menu shows **"AGA 2024"**
+     as the most recent annual general meeting. PASS-thin on currency.
+- **What moved:**
+  - **⚠ Catchment correction, and it raises an EDIT against a carried row.** The programme is the
+    **Centre de santé communautaire Hamilton/Niagara's**, delivered at **both** its sites. The
+    register frames it as "CSCHN Welland". **`loc_cschn_hamilton` carries `serves_municipalities =
+    Hamilton` and is even named "— Hamilton".** The Welland site is a full second site with its own
+    phone, toll-free and fax. **Recommend either extending that row or authoring a sibling
+    `loc_cschn_welland`**, and — separately — checking whether **`prog_cschn_ergotherapie`
+    (francophone occupational therapy, currently `serves = Hamilton`)** is also offered at Welland.
+    The site's service menu lists **Services d'ergothérapie** and **Services de diététique et
+    nutrition** without saying which site. **Do not extend the OT row without checking.**
+  - **⚠ Do NOT ship the uniqueness claim.** The register's provenance line calls this *"the ONLY
+    French-language sexual-violence service in [Niagara]"*. **Nothing on the page supports "only"**,
+    and I did not establish it. Drop the word.
+  - **✅ Consistent with the FLSA rule, which is a positive check:** **O. Reg. 272/25 designates
+    Port Colborne and Welland only** in Niagara, and this francophone service's Niagara site is in
+    **Welland**. That is the designation working as expected. **Do not extend it to any other
+    Niagara municipality on designation grounds.**
+  - **Added — the access route:** *"**Tous nos services individuels sont sur rendez-vous**"* — all
+    individual services are by appointment; there is a *"Prendre un rendez-vous"* route and a
+    *"Devenir client.e"* intake path.
+  - **Added — group and prevention work, which the register does not have:** *"Activités et groupes
+    de soutien pour femmes"*, and workshops *"**Pour les élèves · Auprès des parents · Auprès du
+    personnel enseignant et des personnes-ressources**"*.
+  - **Added — the named resources it routes to**, including **Fem'aide** (the register has this),
+    *Action ontarienne*, *Femmes ontariennes et droit de la famille*, a **Carnet de ressources**,
+    a **Guide de services**, an anti-human-trafficking booklet, and separate anonymous-reporting
+    routes for **Hamilton** and for **Niagara**.
+- **Catchment, per municipality:** **Welland (1/12) for the Niagara site**, plus Hamilton. Francophone
+  women elsewhere in Niagara travel to Welland or use **Fem'aide 1-877-336-2433** (provincial, 24/7).
+  ⚠ For **Grimsby, Lincoln and West Lincoln** the Hamilton site at 1320 Barton St E is closer than
+  Welland — worth saying, and it is only visible because the page publishes both.
+- **Dated facts:** none on the programme. The site's latest AGM is **2024**, which is a currency
+  signal on the site, not on the service.
+
+---
+
+### N209 Lions Foundation of Canada Dog Guides
+- **VERDICT:** SHIP-WITH-CORRECTION — real, free, and **it does not fill the psychiatric-dog hole**
+- **Six tests:**
+  1. *Entity* — Lions Foundation of Canada Dog Guides. ⭐ **Registered charity number 13024 5129
+     RR0001**, published in its own footer — registry witness — plus the healthline listing that
+     files it as *"located outside of Niagara, but provide service to Niagara"* under both region
+     parameters. Two backends. PASS.
+  2. *URLs* — `/get-a-dog-guide/` **200, 44,431 B**; `/contact/` **200, 41,790 B**;
+     `/applicant-and-client-appeals/` **200, 44,596 B** — ⚠ the finder enumerated this one but did
+     not read it; **I did**, and it yielded a real fact (below). Home `/` **200, 41,651 B**. PASS.
+  3. *Catchment* — Canada-wide; every programme description says *"Canadians"*. Serves all twelve
+     Niagara municipalities from **Oakville**. PASS.
+  4. *Population match* — seven programmes, each with its own disability and age gate. PASS.
+  5. *Contact* — **152 Wilson Street, Oakville ON L6K 0G6 · (905) 842-2891 · TTY (905) 842-1585 ·
+     Fax (905) 842-3373** — confirmed identically on the contact page and in the site footer, which
+     settles the finder's address-consistency question. PASS.
+  6. *Current operation* — **© 2026** footer, a live gift shop, day-school programme and events
+     calendar, and a working appeals form. PASS.
+- **What moved:**
+  - **The "no cost" claim CONFIRMED, but sourced correctly.** It is **not** on `/get-a-dog-guide/`
+    or `/contact/`. It is on the **home page**: *"Your support will empower a Canadian living with
+    a disability with a Dog Guide **at no cost to them**."* ⚠ Note it is **donor-facing copy**, not a
+    programme fee statement — it is unambiguous, but cite the home page.
+  - **⚠⚠ THE CORRECTION THAT MATTERS: the register overstates what this fills.** Its
+    `already_carried` note says the carried COPE row *"does not place guide, hearing, seizure-alert,
+    diabetic-alert, autism **or psychiatric** dogs — i.e. the carried row covers **none of the six
+    programs above**."* **Lions Foundation does not place psychiatric or PTSD service dogs either.**
+    Its seven programmes are Canine Vision, Hearing, Service, Seizure Response, Autism Assistance,
+    Diabetes Alert and Facility Support. **The psychiatric/PTSD service-dog hole remains open after
+    this row ships** and the row must not imply otherwise.
+  - **The seven programmes with their exact gates, verbatim — and two carry diagnostic gates the
+    register does not state:**
+    · **Canine Vision** — *"Canadians (**14+ years**) who are **blind or visually impaired**"*
+    · **Hearing** — *"Canadians (**16+ years**) who are **deaf or hard of hearing** and are unable
+      to detect important sounds"*
+    · **Service** — *"Canadians (**14+ years**) who have a **physical or medical disability**"*;
+      retrieve objects, open and close doors and appliances, get help by barking or activating an
+      alert system
+    · **Seizure Response** — *"Canadians (**14 years or older**) diagnosed with **intractable
+      epilepsy**"* ⚠ **"intractable" is a hard diagnostic gate**, not "epilepsy"
+    · **Autism Assistance** — *"**children (ages 3-12)** on the autism spectrum"* ⚠ **upper bound
+      12** — a 13-year-old cannot apply to this stream
+    · **Diabetes Alert** — *"Canadians (**14+ years**) who have **type 1 diabetes"* ⚠ **type 1
+      only**; type 2 is excluded
+    · **Facility Support** — *"for **professional agencies**"*, not individuals. **Not a family route.**
+  - **⭐ Added — a real appeals right, with a deadline, from the page the finder did not read:**
+    *"Clients may appeal a decision related to **service withdrawal or a denial of an application**
+    within **60 days** of that decision being communicated to them. Clients will be asked to
+    complete the Appeal Application form here, or to contact us directly at **(905) 842-2891**."*
+    **A 60-day appeal window on a denial is exactly the kind of fact this project exists to
+    surface**, and it was one click away.
+  - **Added:** a French mirror at `/fr/`, a published Donor Bill of Rights, Ethical Code, Complaints
+    and Refund policies, and a **Dog Guides Scholarship**.
+- **Catchment, per municipality:** **12/12 — genuinely uniform**, because the service is national and
+  the training happens in Oakville. Every Niagara family has the same access. ⚠ The practical
+  constraint is not geography but the residential training requirement at Oakville, which the
+  programme pages describe per-stream; that is a travel-and-time cost the row should mention.
+- **Dated facts:** the **60-day appeal window** is the only one, and it is relative to the decision
+  date, so it reads true in any window.
+
+---
+
+### N226 The AAC Clinic is an ADP expanded-level designated clinic (Hotel Dieu Shaver)
+- **VERDICT:** SHIP-WITH-CORRECTION — **the register row had no URL and no contact, and one exclusion is missing**
+- **Six tests:**
+  1. *Entity* — **Hotel Dieu Shaver Health and Rehabilitation Centre**, a public specialty hospital,
+     and — the second witness — **the Ministry of Health's Assistive Devices Program**, which
+     designates it: *"We are designated as an **expanded level clinic by the Assistive Devices
+     Program (ADP)**."* Governmental designation. PASS.
+  2. *URLs* — ⚠ **the register carried NO URL.** Resolved and verified:
+     `https://www.hoteldieushaver.org/site/outpatient-aac-clinic` **200, 12,178 B**, read in full.
+     (The finder's 68,118 B was an un-gzipped raw read of the same page — all quoted content is
+     present and verbatim.) PASS after completion.
+  3. *Catchment* — the hospital describes itself as serving *"thousands of patients **across the
+     Niagara Region**"*; the clinic page states no municipality limit. **12/12 by rule, one site in
+     practice.** PASS.
+  4. *Population match* — CONFIRMED VERBATIM: *"Adults whose **verbal communication is unreliable,
+     insufficient, or not well understood** by others · Adults with **physical difficulties that
+     impede functional writing and/or computer use** · Adults whose speech or written communication
+     is **anticipated to decline with progression of illness**."* Admission: *"Valid Ontario Health
+     Card · **18 years or older** · Speech and/or handwriting does not currently meet daily
+     communication needs (or there is an anticipated decline in function)."* PASS.
+  5. *Contact* — ⚠ **the register carried none.** Published, and **the label matters**:
+     *"Contact our **AAC department** at **(905) 685-1381 x85210**"* — the extension is the clinic,
+     the bare number is the hospital switchboard. Hospital: **541 Glenridge Avenue, St. Catharines
+     ON L2T 4C2 · (905) 685-1381.** PASS after completion.
+  6. *Current operation* — a live page inside a maintained outpatient service tree, alongside seven
+     sibling clinics. ⚠ **No dated artifact on the page** — the only year is *"The AAC Clinic at
+     Hotel Dieu Shaver **opened in 2014**."* PASS-thin on currency.
+- **What moved:**
+  - **URL and the extension-bearing contact supplied.**
+  - **⚠ Added — an exclusion the register does not have and that will send families to the wrong
+    door:** *"Please note that **this clinic does not provide traditional speech therapy or
+    occupational therapy**."* Hotel Dieu Shaver has a **separate Speech-Language Pathology**
+    outpatient service; a family whose relative needs ordinary speech therapy after a stroke must go
+    there, not here.
+  - **Added — an urgency instruction that is genuinely load-bearing for a progressive illness:**
+    *"**Early referrals are recommended** to optimize communication options and ensure timely access
+    to services."* For ALS especially, voice banking must happen while speech remains.
+  - **Every quoted fact CONFIRMED verbatim**, including *"**There is no fee** for the services
+    provided by the AAC Clinic"*, the ADP expanded-level designation, the ODSP / extended-benefits /
+    **Ontario Federation of Cerebral Palsy** / **ALS Canada** funding routes, the physician-or-nurse-
+    practitioner referral requirement with the Outpatient Rehab Referral Form, the team (SLP, OT,
+    Communication Disorders Assistant, **Equipment Coordinator**), and the service list — including
+    **head control and eye control**, **mounting to a wheelchair**, **voice banking and message
+    banking** *"(available for qualifying clients only)"*, **family/caregiver training**, and
+    **in-person and/or remote appointments**.
+  - **Added:** the clinic publishes a downloadable **AAC Clinic brochure**, and the page states the
+    clinic *"highly respects client goals and preferences"* with an explicit now-and-future framing.
+  - **Confirmed the finder's cross-age point:** together with **Niagara Children's Centre's** AAC
+    service (0–18), Hotel Dieu Shaver's 18+ clinic completes the region's AAC pathway. Worth an
+    interaction row; and note **N189** puts Niagara Children's Centre at the same 567 Glenridge Ave
+    address block as this hospital's neighbour.
+- **Catchment, per municipality:** **12/12 by rule, one site at 541 Glenridge Avenue, St.
+  Catharines.** ⭐ Mitigated by *"**in-person and/or remote appointments available**"*, which is the
+  right answer for a Wainfleet or West Lincoln family — but the **assessment and equipment fitting**
+  realistically require attendance, and mounting a device to a wheelchair certainly does. Say both.
+- **Dated facts:** none. *"Opened in 2014"* is history. The ADP designation carries no published
+  expiry — phrase as *"designated as an ADP expanded-level clinic as of 22 August 2026"*.
+
+---
+
+## Batch 4 — summary for the orchestrator
+
+**Counts (44 rows):** SHIP-WITH-CORRECTION **38** · SHIP-THIN **4** (N079, N131, N136, N166) ·
+EDIT **1** (N172 → `loc_bethesda`) · REJECT **1** (N008) · SHIP **0**.
+
+**Moved: 44 / 44 = 100%.** Split: **CORRECTION/COMPLETION 43 (97.7%)**, **REJECTION 1 (2.3%)**.
+Zero rows were refuted as non-existent. Not one row was right as written.
+
+**Municipality reach.** Of the twelve, my 44 rows reach: Fort Erie 8 · Grimsby 9 · Lincoln 9 ·
+Niagara Falls 12 · Niagara-on-the-Lake 9 · Pelham 10 · Port Colborne 11 · St. Catharines 12 ·
+Thorold 9 · **Wainfleet 9** · Welland 12 · **West Lincoln 10** — counting only rows whose *source*
+names or admits the municipality. **All twelve are reached.** Rows that genuinely reach the five
+small municipalities *inside* them, rather than offering service from St. Catharines: **N133**
+(WLCC, in Smithville) · **N118** (McNally House, in Grimsby, serving Lincoln and West Lincoln) ·
+**N079** (Without Borders, Port Colborne–Wainfleet) · **N177** (Meals on Wheels, Port
+Colborne/Wainfleet) · **N189** (ICDP, home visiting, all twelve) · **N204** (five operators mapped
+to all twelve by name) · **N198**/**N074** (the DD agencies for Pelham and for Grimsby/Lincoln/West
+Lincoln). Rows that **exclude** small municipalities by name: **N152** (six of twelve; excludes
+Wainfleet, West Lincoln, Lincoln, Grimsby, NOTL and St. Catharines) and **N095** (in-person walk-in
+in four; five municipalities not mentioned at all).
+
+**Corroboration that collapsed to one backend: 4 rows.** N079 (the Without Borders page alone; the
+agency's existence rests on the DSO listing, the programme's does not) · N084 (autismontario.com
+only; the CampBrain SPA yields nothing) · N136 (notl.com only) · N101 (Niagara Health's partner page
+carries the whole record; the earlier healthline note covers only the Port Colborne satellite).
+Two further rows were *rescued* from single-backend by a second first-party source found during
+verification: **N177**'s phone is independently published by CSSN (N204), and **N058**/**N152**/
+**N074**/**N079**/**N080**/**N198** all gained a governmental witness from Developmental Services
+Ontario's funded-services page in a single fetch.
+
+**Three most consequential changes**
+1. **N109 (T9-1-1) — you cannot text 9-1-1.** *"Registered users **must place a conventional voice
+   call to 9-1-1**… **NO cell phone can initiate a text messaging session** with a 9-1-1 centre.
+   Unsolicited text messages sent to the number 9-1-1 are **not delivered**."* The register's route
+   would have told a Deaf person to text in an emergency. Added with it the Bell Relay numbers for
+   non-emergency police contact (**711**, 1-800-855-0511, 1-800-855-1155).
+2. **N061 / N139 (Niagara Renovates) — closed for 2026.** The Region's own pages open with *"This
+   program is closed for 2026. Applications will reopen in 2027,"* while the healthline record the
+   candidate was built from was refreshed **28 July 2026** showing it available. Registry strong for
+   existence, weak for currency, measured live. Recovered with it the **twelve per-municipality MLS
+   property-value ceilings**, the income and asset tests, and the fact that it is a **loan
+   registered on title**.
+3. **N133 (WLCC) — the Township describes the agency wrongly and its link is broken.** West Lincoln
+   publishes that WLCC gives *"housing assistance (**rent subsidy**)"*; WLCC's own site has **no
+   housing programme at all** — its Emergency Assistance is **utility** subsidy. The Township's
+   "WLCC website" link is `href="/"`, returning the family to the Township home page, and the
+   plausible domain `wlcc.ca` resolves at HTTP 200 to an unrelated **construction company**. The
+   real site (`westlincolncc.com`) yielded three disability-relevant programmes nobody had:
+   **Medical & Dental Assistance**, **free on-site Mental Health Counselling**, and **Care For A
+   Ride** — whose published exclusion is decisive: *"our vehicle is **not equipped with a ramp**, so
+   riders must be able to load and unload independently."*
+
+**Structural findings that are NOT rows in this batch and need a decision**
+- **⚠ The Fedcap Hamilton-Niagara gap is real and it also affects a covered area.** Community Living
+  Welland Pelham's own page names *"**FedCap Program for the Hamilton/Niagara Region**."* The only
+  Fedcap row in `data/` is **`loc_fedcap_halton`**. There is **no Employment Ontario Service System
+  Manager row for Hamilton or for Niagara.** Recommend authoring `loc_fedcap_hamilton_niagara`.
+- **`loc_cschn_hamilton` carries `serves_municipalities = Hamilton`** but CSCHN has a **full Welland
+  site** (810 rue East Main, 905-734-1141, sans frais 1-866-885-5947). Extend, or author a sibling.
+  Do **not** extend `prog_cschn_ergotherapie` without a per-site check.
+- **`prog_hamilton_t911` carries no Bell Relay numbers.** Bell Relay is national; that row should get
+  the same three.
+- **Confirmed as needing nothing:** `loc_dsohnr` and `loc_passport_hn` **already carry Niagara**
+  (`Hamilton|Niagara|Haldimand|Norfolk|Brant`), and `loc_bethesda` already carries the right
+  five-area catchment. **No Niagara-local door was authored for any of the five shared systems.**
+  **`loc_contact_hamilton` is Hamilton-only and Contact Niagara is a genuine peer**, confirmed on
+  DSO's own children's-access-centre list — so N058 is a new row, not a duplicate.
+- **Two whole services found on pages I loaded and not in any batch row:** **NOTL Snow Shovelling
+  Assistance** (volunteer matching, no income/age/disability test, 905-468-3266 ext. 0) and the
+  **Joint Accessibility Advisory Committee** shared by six or seven small municipalities — whose
+  membership the same page states two different ways.
+
+**What I could not settle**
+- **Community Living St. Catharines' "and area"** — 36-page own-site read never defines it; Thorold,
+  Niagara Falls and NOTL are plausible. Phone ledger.
+- **Whether CSSN provides transportation in Grimsby** — the Town of Grimsby says yes on a page that
+  also cites the dissolved **HNHB LHIN**; CSSN's own extension list omits Grimsby for rides while
+  including it for meals. Phone ledger.
+- **Whether Autism Ontario's Niagara summer camp ran in 2026** — the camp page still announces the
+  **2025** season's closure on 22 August 2026 and links a **2025** information package.
+- **Where F.A.S.T. Club, STARS and Play Pals physically run** — no location is published and the
+  CampBrain portal is a 740-byte SPA shell.
+- **Distress Centre Niagara's assignment of Welland** — three first-party sources, three different
+  municipality labellings, irreconcilable. Five municipalities are named by nobody.
+- **Whether N122's discretionary ADP top-up reaches ODSP recipients or only OW** — eligibility names
+  both; the balance sentence names only OW.
+- **N197's `905-685-2671`** — a St. Catharines courthouse number I could not label from a
+  first-party ministry source. Phone ledger before it ships as the V/WAP intake line.
+- **NTEC's published programme email `dcope@ntect-nss.com`** — an extra "t" against their own domain.
+  Phone ledger.
+
+**Tooling notes worth propagating**
+- **Two fetch passes beat one.** Nine hosts returned **zero-byte HTTP 200s** on a first pass that
+  set `Accept-Encoding: gzip, deflate, br` explicitly alongside `--compressed`; every one of them
+  returned a full body on a retry that let curl negotiate. **This almost certainly produced the
+  false "org's own page does not publish the other three numbers" finding on N162 and the false
+  "JS-only" diagnosis on N074.** Recommend the two-pass fetch be the standard method.
+- **Big-body 404s, five more measured:** `/costs` on mealsonwheelspc.ca **89,844 B**; three
+  ontario.ca guesses at **27,495–27,517 B**; `pathstonementalhealth.ca/contact-us/` **44,208 B**.
+  And a *small*-body 404 on bicr.org (**596–608 B**), which is the opposite failure mode on a flat
+  `.shtml` site.
+- **Domain-guess trap, measured again:** **`wlcc.ca` → `lubbersconstruction.com`, HTTP 200.**
+- **Zero-byte false-200 on a sitemap:** `mcnallyhousehospice.com/sitemap.xml`.
+- **Expired TLS on a Government of Ontario host:** `attorneygeneral.jus.gov.on.ca` fails
+  certificate verification. Do not link it.
+- **One government page corroborated six rows in one fetch:** `dsontario.ca/funded-services` names
+  Bethesda, CL St. Catharines, **Community Living Grimsby, Lincoln, West Lincoln** (= Inclusion West
+  Niagara), CL Fort Erie, CL Port Colborne–Wainfleet, CL Welland Pelham, and **Niagara Training and
+  Employment Agency / Niagara Support Services**, plus **Contact Niagara** as the children's access
+  centre. Cheapest corroboration in the pass.
