@@ -58,6 +58,17 @@ exactly this, and fixed it by opening the finder file rather than re-verifying.
   5–6 digits, 211 exactly 8. EN/FR skins of one record are one witness.
 - **Do NOT use 211 for discovery** (owner decision). It may corroborate a find made another way.
 
+## ⚠ Use a PRIVATE scratch directory — sixteen of you are running at once
+
+Write any scratch file (URL lists, fetched bodies, extracted PDFs) to a subdirectory named for
+your own batch, not to a shared path. A verifier in this wave had its URL list overwritten by
+another batch's mid-run and had to redo the sweep.
+
+Your verdict file is per-batch and safe. It is the scratch that collides.
+
+The same applies to browser tabs: this wave has twice had one agent navigate a tab another was
+using. If you need a browser, open your own tab and close it when you are done.
+
 ## Output
 
 `notes/w1_pool/<area>/verify_batches/batch_<N>_verdicts.md`, one block per row, in the verifier
