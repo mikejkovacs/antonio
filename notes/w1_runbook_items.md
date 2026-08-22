@@ -2130,3 +2130,31 @@ probe still failed, because the name sat past the ellipsis. A test that reads re
 testing the phrasing. `validate_data.X3_SPLIT` now exports the sets as data and the probe reads
 those. Same class as [[assertion-phrasing-vs-behaviour]], committed by the test rather than by
 the thing under test.
+
+## 124. A first-party document can be built on a REPEALED act — check the Act, not the host
+
+**Measured 2026-08-21.** `london.ca` hosts a *Guide to Rent-Geared-to-Income Assistance* that is
+detailed, quotable, plainly official (Ministry of Municipal Affairs & Housing) and served by the
+right municipality. It is built on the **Social Housing Reform Act, 2000** and cites the repealed
+**O. Reg. 298/01 421 times**. Its prescriptive list of qualifying grounds for an additional
+bedroom is no longer the provincial rule — the Housing Services Act, 2011 replaced that list with
+a duty on each service manager to set its own local standard.
+
+**Rule.** Currency has two independent axes and passing one says nothing about the other:
+
+| axis | what it asks | how it fails |
+|---|---|---|
+| **link** currency | does the URL resolve? | 404, bot-block false negative (already in memory) |
+| **legal** currency | is the content still in force? | a live page under a repealed Act |
+
+Before quoting a policy document as authority, identify the **Act and regulation it is built on**
+and confirm those are in force. A superseded guide is *more* dangerous than a dead link, because
+a dead link announces itself.
+
+**Corollary for this landscape specifically:** Ontario social-policy statutes were consolidated
+in the 2010s (SHRA 2000 → HSA 2011 is the example here), and the pattern of the replacement
+matters — the new Act often devolves a PRESCRIPTIVE PROVINCIAL LIST into a LOCAL STANDARD. When
+that happens, an old guide is not merely stale, it points the wrong way: it will state as
+province-wide fact something that is now the very thing that varies by municipality.
+
+Same class as method item 63 (public accounts = a strong instrument for what WAS true).
