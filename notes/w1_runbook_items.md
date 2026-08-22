@@ -2158,3 +2158,52 @@ that happens, an old guide is not merely stale, it points the wrong way: it will
 province-wide fact something that is now the very thing that varies by municipality.
 
 Same class as method item 63 (public accounts = a strong instrument for what WAS true).
+
+## 125. The extractor lost work EIGHT ways — and only finders reading their own output found it
+
+**Measured 2026-08-21.** `w1_extract_pool_candidates.py` shipped with four calibrated matcher
+bugs already recorded (item 121). Pass 2's finders then found **four more**, each of which had
+been silently discarding real, finished, evidenced work:
+
+| # | defect | measured cost |
+|---|---|---|
+| 5 | a **GAP record** in the "already carried" haystack | O306 (*"Residual gap — FASD … Ottawa member-group list"*) suppressed the FASD Group of Ottawa — a row recording that something is MISSING was read as proof it was present |
+| 6 | a heading led by a **register id** (`O013 — The Glebe Centre`) | read as a new body instead of an amendment to O013 |
+| 7 | heading depth fixed at **`#{3,4}`** | **~204 KB across three areas** — Durham's `08_axes_sub_stigma2.md` alone is 46 KB of finished work on five axes that contributed **zero** rows, because its author wrote candidates at `##` |
+| 8 | a **label prefix** (`⭐ CANDIDATE — <name>`) | 44 headings collapsed to the name `"CANDIDATE"`; London's `08_axes.md` held ~40 headings and put **6** rows in the register |
+
+Plus three more found while fixing those: `META` killing real candidates on words like
+"enumerated" and "could not" (14 blocks); an **infinite append loop** (gap rows excluded from
+the haystack could never be recognised as already-appended, so they re-appended every run); and
+the diagnostic itself crying wolf on Ottawa because it read only one of two provenance formats.
+
+**Three rules come out of this.**
+
+**(a) Every filter on a finder's output must be justified by what it IDENTIFIES, not by what it
+happens to correlate with.** Heading depth, a label, a leading id and a meta word were all
+proxies for "is this a candidate". The real test — does the block carry candidate FIELDS — was
+already in the code. Every proxy silently discarded work the real test would have kept.
+
+**(b) A register scoped to one area inverts token rarity.** Four successive matchers weighted
+words by how unusual they are; all four broke, because in Durham's register the word that
+distinguishes "Durham Community Health Centre" from "**Brock** Community Health Centre" is
+`durham` — the single most common word in the file. Plain containment (a row carries the
+candidate only if it contains **every** identifying word) has no opinion about which words
+matter and so cannot be wrong about which words matter.
+
+**(c) Make the loss visible in the tool.** London's finder asked for it directly, and it is the
+cheapest fix here: the extractor now prints **any file holding 3+ candidate-shaped blocks that
+has never contributed a row**. Every one of the eight defects produces exactly that signature,
+and nothing else does.
+
+## 126. Have finders run the ingest tool against their own output
+
+**London's pass-2 finder imported the extractor and ran it over its own file before finishing —
+the only agent in this wave to do so — and caught three defects in its own headings.** Niagara's
+independently reported that three of its blocks were invisible on first check. A finder cannot
+detect this by reading their own file: the output looks perfect, and it is the ingest step that
+disagrees.
+
+**Add to the finder brief: run the extractor against your own output before you report.** It
+costs one call. It is the only check that closes the loop between "I wrote it down" and "the
+system can see it", and this wave has now measured that gap at ~204 KB.

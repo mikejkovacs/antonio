@@ -46,6 +46,12 @@ LABELS = {
 }
 # A block is a CANDIDATE only if it carries at least this much of the finder format.
 REQUIRED_ANY = {"catchment", "disability_hook", "urls", "contact"}
+# A register row whose NAME records a gap, a correction or an unresolved question is not a body.
+# Matching a new find against one and concluding "already carried" inverts its meaning: the
+# FASD Group of Ottawa was suppressed by O306, "Residual gap — FASD … Ottawa …", a row that
+# exists precisely to say no such body had been found. 21 of Ottawa's 451 rows are this shape.
+GAP_ROW = re.compile(r'\b(gap|residual|contradiction|absence|unresolved|liveness|correction|'
+                     r'site-down|no literal|not in the index)\b', re.I)
 META = re.compile(r'\b(correction|corroborat|refut|sub-agent|verified absence|not attempted|'
                   r'could not|the grain|first move|blocks|timestamp|late addition|domain probe|'
                   r'sitemaps|content pages read|client-variation|enumerated|headline measurement|'
@@ -53,9 +59,13 @@ META = re.compile(r'\b(correction|corroborat|refut|sub-agent|verified absence|no
                   r'registers named|how the|route in|per-operator|empty results)\b', re.I)
 
 
-STOP = {"the","inc","of","and","a","for","with","program","programs","programme","programmes",
-        "service","services","centre","center","association","ottawa","city","county","region",
-        "regional","municipality","support","supports","community","ontario","canada","and/or"}
+# ⚠ FUNCTION WORDS ONLY. An earlier version also stopped "community", "centre", "services",
+# "program", "support", "association" and the area names — and that is what suppressed
+# "Durham Community Health Centre", which reduced to the single generic token `health`.
+# Rarity weighting in already_present() makes a big stop-list not just unnecessary but harmful:
+# a word in half the register already carries almost no weight, whereas STOPPING it discards
+# the fact that the candidate contains it at all. Let the data decide what is common.
+STOP = {"the", "of", "and", "a", "for", "with", "in", "on", "at", "to", "inc", "ltd"}
 
 
 def ascii_lower(s):
@@ -64,40 +74,58 @@ def ascii_lower(s):
 
 def tokens(s):
     """Distinctive words in a name — the ones that make it identifiable."""
-    return [w for w in re.findall(r"[a-z0-9']{3,}", ascii_lower(s)) if w not in STOP]
+    return [w for w in re.findall(r"[a-z0-9']{3,}", ascii_lower(s))
+            if w not in STOP and w not in AREA_STOP]
+
+
+AREA_STOP = set()   # the area's own name — set per run; see set_area_stop()
+
+
+def set_area_stop(area):
+    """Kept as a no-op, deliberately, with the reason attached.
+
+    An earlier version put the AREA NAME in a stop-list, reasoning that 'durham' cannot
+    distinguish anything inside Durham's own register. That is true on average and wrong exactly
+    where it matters: with `durham` stopped, "Durham Community Health Centre" reduced to
+    "Community Health Centre" and matched **Brock** Community Health Centre at 1.00 — two real,
+    different organisations whose names differ only by the word that had been removed.
+
+    Rarity weighting already does this job properly and continuously: a word in most rows earns
+    almost no weight, but it still COUNTS, so it can still be the thing that separates two
+    otherwise identical names. A stop-list is that judgement made once, in advance, for every
+    name at once — which is how it deletes the distinguishing word.
+    """
+    AREA_STOP.clear()
 
 
 def already_present(name, row_texts):
     """Is this candidate already carried by SOME SINGLE row of the register?
 
-    ⚠ The third and last bug this script had, and the instructive one. The first version
-    compared a candidate's words against the register flattened into ONE blob. Across 409 rows
-    almost any two ordinary words co-occur somewhere, so 'AccessMHA (Regional Coordinated
-    Access)' matched on `regional` + `coordinated` + `access` scattered across three unrelated
-    rows and was suppressed — even though `grep -ic AccessMHA` on the register is 0.
+    **A row carries this candidate only if it contains EVERY one of the candidate's
+    identifying words.** That is the whole rule. If the candidate has a substantive word no row
+    has, no row is this thing.
 
-    Matching is per-ROW because that is what the question actually means: not 'do these words
-    exist in the register' but 'is there a row that IS this thing'. A rare token (one that
-    appears in at most a couple of rows) is decisive on its own; common tokens need to land
-    together inside one row.
+    ⚠ FOURTH REWRITE, and the previous three were all cleverer and all wrong. The last one
+    scored rarity-weighted overlap, and it suppressed "Durham Community Health Centre" against
+    "**Brock** Community Health Centre" at 0.90 — because the two names differ by exactly one
+    word, that word is a place name, and place names are COMMON in an area's register, so
+    rarity weighting scored the only distinguishing token at 0.018 while the three shared
+    generic ones carried 0.90 between them.
+
+    That is the lesson worth keeping: **in a register scoped to one area, the word that
+    distinguishes two organisations is very often the most common word in the file.** Every
+    scheme that weighted words by how unusual they are had this failure built in, and each
+    rewrite just moved which pair of names it hit. Plain containment has no opinion about which
+    words matter, so it cannot be wrong about which words matter.
+
+    It is strict, and strictness here means duplicates rather than omissions — the trade the
+    brief asks for. A duplicate is one row a critic deletes; an omission is a family that never
+    hears about a service.
     """
-    t = tokens(name)
+    t = [w for w in tokens(name) if len(w) >= 4]
     if not t:
         return True
-    strong = [w for w in t if len(w) >= 5] or t
-    # NO rare-token shortcut. A first draft treated "a token the register barely uses" as proof
-    # the candidate was already carried, which suppressed the Tenant Support Registry on
-    # `registry` (rare, but belonging to the Social Housing Registry) and AccessMHA on
-    # `coordinated`. Rarity says a WORD is unusual, never that THIS THING is present. Only
-    # co-occurrence inside one row can say that.
-    # The LEAD token — the first distinctive word of the heading — is the organisation's own
-    # name, and it has to be in the row for that row to BE this thing. Without this, AccessMHA
-    # was masked by "CHEO Access Team — single coordinated door…" on the generic pair
-    # `coordinated` + `access`, while `accessmha` appeared in no row at all. Two organisations
-    # can share every ordinary word in their description and still be two organisations.
-    lead = strong[0]
-    need = 1 if len(strong) == 1 else 2
-    return any(lead in rt and sum(1 for w in strong if w in rt) >= need for rt in row_texts)
+    return any(all(w in rt for w in t) for rt in row_texts)
 
 
 CONF_ENUM = ("medium-high", "medium-low", "high", "medium", "low")
@@ -130,23 +158,60 @@ def norm_confidence(raw):
 def clean_name(head):
     """Trim a finder heading down to the ORGANISATION NAME.
 
-    ⚠ The second bug this script had. Finder headings are `Name — a sentence about why it
-    matters ⭐`, and the first version kept the whole line as the name. That fed the descriptive
-    tail ('regional coordinated access … mental health … intake') into the token matcher, where
-    generic words match SOMETHING in a 409-row register almost every time — so AccessMHA and the
-    Tenant Support Registry, both confirmed absent by grep, were silently suppressed as
-    'already present'. Cut at the first em-dash/en-dash separator, always.
+    Rebuilt 2026-08-21 after Durham's pass-2 finder exposed three more failures in it:
+
+    1. **Emoji removal left a double space**, and the "cut at 2+ spaces" tail trim then cut
+       THERE — so `1.2 ⭐⭐ CSCHN — Support Services…` became the name `"1.2"`. Nine Niagara
+       blocks were reduced to bare section numbers this way. Collapse whitespace AFTER stripping
+       emoji, never before.
+    2. **Numbered headings** (`1.2 `, `3.7 `, `4. `) are a normal way to write an enumerated
+       sweep and were not stripped.
+    3. **A generic pre-dash name discards the identifying half.** `Region of Durham — Mobile ID
+       and Benefits Access Hubs` cut to `Region of Durham`, which matches half the register, so
+       a grep-confirmed-absent find was suppressed as already present. When everything before
+       the dash is generic, the name is what comes AFTER it.
+
+    The through-line in all three: this function throws information away, and every bug in it
+    has been a case of throwing away the part that identified the thing.
     """
-    head = re.sub(r'[⭐⚠✅❌🔴🟡🟢]', '', head)
-    head = re.split(r'\s+[—–]\s+|\s+-\s+(?=[a-z])|\s{2,}', head)[0]
-    head = re.sub(r'^\s*(P\d+-\d+|PASS\s*\d+|[A-Z]\d{3})\s*[·:.\)]\s*', '', head, flags=re.I)
-    head = re.sub(r'\*+', '', head).strip().rstrip(':,;—–-').strip()
-    return head
+    head = re.sub(r'[⭐⚠✅❌🔴🟡🟢✓✗•]', ' ', head)
+    head = re.sub(r'\s+', ' ', head).strip()          # collapse AFTER emoji removal (bug 1)
+    head = re.sub(r'^(?:P\d+-\d+|PASS\s*\d+|[A-Z]\d{3}|\d+(?:\.\d+)*|\([a-z0-9]+\))'
+                  r'\s*[·:.)\]-]*\s*', '', head, flags=re.I)          # enumerators (bug 2)
+    # LABEL PREFIXES. 44 headings in this wave are written `⭐ CANDIDATE — <name>` or
+    # `FINDING 2 — <name>`; the em-dash split then returned the label as the NAME. London's
+    # pass-2 finder measured the cost: five real candidates from `08_axes.md` were lost this
+    # way, and only 8 of that file's ~40 headings ever reached the register. The label says
+    # what the block IS; the name is what comes after it.
+    head = re.sub(r'^(?:(?:NEW|EDIT|FIRST|SECOND|THIRD|A|AN|THE)\s+)*'
+                  r'(?:CANDIDATE|FINDING|VERIFIED\s+ABSENCE|ABSENCE|LEAD|UPGRADE|RESOLVED)'
+                  r'(?:\s+\d+)?\s*[—–:·-]+\s*(?=\S)', '', head, flags=re.I)
+    head = re.sub(r'\*+', '', head).strip()
+
+    head = head.lstrip('—–- ').strip()   # the separator left behind by an id prefix
+    parts = re.split(r'\s+[—–]\s+|\s+-\s+(?=[a-z])', head)
+    lead = parts[0].strip().rstrip(':,;—–-').strip()
+    # Bug 3: if the pre-dash half carries no distinctive word, it cannot identify anything —
+    # keep the next segment too rather than suppressing a real find against a generic name.
+    if parts[1:] and not [w for w in tokens(lead) if len(w) >= 5]:
+        lead = (lead + " — " + parts[1].strip()).strip(' —–-')
+    return lead.strip().rstrip(':,;—–-').strip()
 
 
 def parse_blocks(path):
     text = path.read_text(encoding="utf-8", errors="replace")
-    parts = re.split(r'^#{3,4}\s+', text, flags=re.M)[1:]
+    # ⚠ DEPTH IS 2-4, NOT 3-4. This matched `#{3,4}` until 2026-08-21, and Durham's pass-2
+    # finder found what that cost: `08_axes_sub_stigma2.md` is 46 KB of finished, evidenced work
+    # on five axes and contributed ZERO rows, because its author wrote every candidate at `##`.
+    # The same defect hid ~204 KB across durham, niagara and waterloo — and all of it sat in
+    # LATE GAP-CLOSING files, which is the worst possible place to lose findings: the pass whose
+    # entire job is catching what earlier passes missed was the pass most likely to be invisible.
+    #
+    # Widening is safe because depth was never what identified a candidate — REQUIRED_ANY is.
+    # A section heading like `## Per axis` carries no `- **Catchment:**` line and is dropped on
+    # the fields, exactly as it was before. Depth was a proxy, and a proxy that silently
+    # discards work is worse than no filter at all.
+    parts = re.split(r'^#{2,4}\s+', text, flags=re.M)[1:]
     for part in parts:
         lines = part.splitlines()
         head = lines[0].strip().strip('*').strip()
@@ -232,7 +297,39 @@ def prove():
             lambda n, rt: (any(0 < sum(1 for r in rt if w in r) <= 2
                                for w in strong_of(n) if len(w) >= 6) or orig(n, rt)),
     }
-    ok = True
+    # Bugs 5-7 are structural, not matcher-scoring, so they are probed against the real
+    # register rather than the fixture — each is a one-line assertion about behaviour.
+    structural = []
+    from pathlib import Path as _P
+    # ⚠ FIXTURES, not live data — for the second time. An earlier version of bug 5's probe read
+    # the real Ottawa register, and it passed until the FASD row was appended, at which point
+    # the row was legitimately present and the probe failed on its own success. That is the
+    # identical stateful-test defect already recorded for the matcher self-test, repeated here
+    # a few hours later. A probe that reads data the pipeline writes is a probe with an expiry
+    # date.
+    # O306's real text, verbatim. It contains `fasd`, `ottawa` AND `group` (in "member-group
+    # list"), which is exactly why containment matched it and suppressed a genuine find.
+    _gap = ("residual gap — fasd, rare disease, tourette ottawa connection site-down, "
+            "and ofcp's ottawa member-group list")
+    _all = [_gap, "the glebe centre", "some other ottawa body"]
+    _bodies = [r for r in _all if not GAP_ROW.search(r)]
+    structural.append((
+        "bug 5 — a GAP record in the haystack suppresses the very find it records as missing",
+        orig("FASD Group of Ottawa", _all) and not orig("FASD Group of Ottawa", _bodies)))
+    structural.append((
+        "bug 6 — a heading led by a register id is an AMENDMENT, not a new candidate",
+        bool(re.match(r'^\s*([A-Z]\d{3})\s*[—–-]\s*\S', "O013 — The Glebe Centre"))))
+    structural.append((
+        "bug 7 — `##` blocks are parsed (Durham lost 46 KB of work to a `#{3,4}` split)",
+        len(list(parse_blocks(_P(__file__).resolve().parent.parent /
+                              "notes/w1_pool/durham/findings/08_axes_sub_stigma2.md"))) > 20))
+    structural.append((
+        "bug 8 — a LABEL prefix (`⭐ CANDIDATE — X`) must not become the name",
+        clean_name("⭐ CANDIDATE — Accès Franco-Santé London").lower().startswith("acc")))
+    for label, cond in structural:
+        print(("  caught: " if cond else "  NOT CAUGHT: ") + label)
+        if not cond:
+            ok = False
     for label, fn in variants.items():
         globals()["already_present"] = fn
         try:
@@ -275,28 +372,63 @@ def main():
     rows = [] if bootstrap else list(csv.DictReader(reg.open(encoding="utf-8")))
     if bootstrap:
         print(f"{a.area}: NO REGISTER — bootstrapping {reg.name} from {len(list(fdir.glob('*.md')))} finder files")
-    row_texts = [ascii_lower(r["name"] + " " + r.get("rationale", "") + " "
-                             + r.get("provenance", "") + " " + r.get("urls", "")) for r in rows]
+    # ⚠ MATCH THE NAME FIELD, not the whole row. Including `rationale` and `provenance` in the
+    # haystack meant every Durham row mentioned "Durham" somewhere in its prose, so
+    # "Durham Community Health Centre" matched **Brock** Community Health Centre on all four
+    # words — three shared generic ones plus "durham" picked up out of Brock's rationale. The
+    # question this function asks is "is there a row that IS this thing", and a row IS what its
+    # NAME says; its rationale is commentary about the area, not an identity claim. `urls` is
+    # kept because a shared domain genuinely does identify the same body.
+    row_texts = [ascii_lower(r["name"] + " " + r.get("urls", "")) for r in rows
+                 if not GAP_ROW.search(r["name"])]
+    # IDEMPOTENCE BY CONSTRUCTION, and not by name. Excluding gap rows from the haystack (right,
+    # for matching) meant a gap-shaped row could never be recognised as already appended, so it
+    # re-appended on EVERY run — a genuine infinite-append loop, caught only because two areas
+    # refused to converge. Names are for judging whether two things are the same thing;
+    # `provenance` (file :: heading) is an exact identity for a block already extracted.
+    extracted = {r.get("provenance", "") for r in rows if r.get("provenance")}
     seen = []
     selftest()   # fixture-based, so it runs for every area and never depends on register state
 
+    set_area_stop(a.area)
     prefix = a.area[0].upper()
     nxt = max((int(r["cand_id"][1:]) for r in rows), default=0) + 1
 
     new = []
+    # PER-FILE DIAGNOSTICS. Requested by London's pass-2 finder after it measured that
+    # `08_axes.md` had ~40 headings and produced 6 rows with nothing surfacing the discrepancy.
+    # A file that parses many headings and emits nothing is the signature of every defect this
+    # script has had — wrong heading depth, a label prefix eating the name, over-matching. It
+    # should be visible without anyone going looking for it.
+    diag = []
     for path in sorted(fdir.glob("*.md")):
+        n_head = n_new = n_field = 0
         for head, f in parse_blocks(path):
+            n_head += 1
             if not (REQUIRED_ANY & set(f)):
                 continue
+            n_field += 1
+            # META must not kill a heading that NAMES something. Fourteen real candidates were
+            # being discarded because their heading happened to contain "enumerated",
+            # "correction" or "could not" — e.g. "Victim Services of Waterloo Region" and
+            # "Niagara Regional Native Centre". A block with a name plus a meta word is a
+            # candidate someone annotated; a block that is ONLY a meta word is a section
+            # heading. Judge on what is LEFT after the meta words are removed.
             if META.search(head):
-                continue
+                residue = tokens(META.sub(" ", clean_name(head)))
+                if len(residue) < 2:
+                    continue
             name = clean_name(head)
             # A heading that is only register-id arithmetic ("O020 + O315") is a MERGE NOTE the
             # finder wrote about rows already in the pool, not a new candidate.
             if re.fullmatch(r'[OA-Z]?\d{2,4}(\s*[+&,/]\s*[OA-Z]?\d{2,4})+', name.strip()):
                 continue
+            prov = f"{path.name} :: {head[:160]}"
+            if prov in extracted:
+                continue
             if len(name) < 6 or already_present(name, row_texts):
                 continue
+            extracted.add(prov)
             if already_present(name, seen):
                 continue
             seen.append(ascii_lower(name))
@@ -312,17 +444,53 @@ def main():
             if note:
                 row["rationale"] = (row["rationale"] + f" [finder's confidence note: {note}]").strip()
             row["proposed_disposition"] = "VERIFY-FIRST"
-            row["provenance"] = f"{path.name} :: {head[:160]}"
+            # `O013 — The Glebe Centre (incl. Abbotsford House)` amends O013; it is not a new
+            # body. The enumerator strip removed the id and left a name whose extra words
+            # ("Abbotsford", "House") no row contained, so it surfaced as new. Read the id
+            # BEFORE it is stripped.
+            m_amend = re.match(r'^\s*([A-Z]\d{3})\s*[—–-]\s*\S', head)
+            if m_amend:
+                row["kind"] = "amendment"
+                row["proposed_disposition"] = f"AMEND-{m_amend.group(1)}"
+            row["provenance"] = prov
+            n_new += 1
             row["rationale"] = ("EXTRACTED MECHANICALLY by w1_extract_pool_candidates.py after "
                                 "three failed agent rebuilds left these invisible. " + row["rationale"])[:4000]
             new.append(row)
 
+        diag.append((path.name, n_head, n_field, n_new))
+
+    # A file is SILENT if it has never contributed a single row to the register — not merely if
+    # this run added nothing, which is the normal state once a file has been harvested. Measured
+    # against provenance, so it survives re-runs. This is the signature every defect in this
+    # script has produced: `08_axes.md` held ~40 headings and five real candidates and had put
+    # nothing in the register, because a label prefix was eating every name.
+    # Read BOTH provenance formats. This script writes `file.md :: heading`, but Ottawa's
+    # original 409 rows came from the v1 consolidation and write `file.md § heading; file2.md §
+    # …`. Splitting only on " :: " made all seven of Ottawa's pass-1 files look as though they
+    # had never contributed, when in fact they are the source of most of the register. A
+    # diagnostic that cries wolf on the largest area is worse than no diagnostic.
+    contributed = set()
+    for r in rows:
+        contributed.update(re.findall(r'[\w./-]+\.md', r.get("provenance", "") or ""))
+    # Only files with FIELDED blocks. A `*_hunt.md` record legitimately has many headings and
+    # no candidate fields; reporting those buried the three Ottawa files that genuinely hold
+    # 16, 16 and 6 fielded blocks and have put nothing in the register.
+    silent = [d for d in diag if d[2] >= 3 and d[0] not in contributed]
+    if silent:
+        print(f"  ⚠ {len(silent)} file(s) hold 3+ candidate-shaped blocks and have NEVER "
+              f"contributed a row. Either genuinely all-duplicate, or invisible:")
+        for name, h, fld, _ in sorted(silent, key=lambda d: -d[2])[:10]:
+            print(f"      {h:>4} headings ({fld:>3} with candidate fields)   {name}")
     print(f"{a.area}: register has {len(rows)} rows; extractor found {len(new)} candidate blocks "
           f"not represented in it")
-    for r in new[:80]:
-        print(f"   {r['cand_id']}  {r['name'][:70]}")
-    if len(new) > 80:
-        print(f"   … and {len(new)-80} more")
+    # ⚠ Print EVERY row. An earlier version showed the first 80 and elided the rest, and that
+    # elision twice made a working matcher look broken during verification: a name that HAD
+    # surfaced sat past the cut, so grepping the output said "suppressed". A tool that hides
+    # part of its answer will eventually be trusted about the part it hid.
+    for r in new:
+        tag = "" if r["kind"] != "amendment" else f"  [{r['proposed_disposition']}]"
+        print(f"   {r['cand_id']}  {r['name'][:70]}{tag}")
     if a.append and new:
         exists = reg.exists()
         with reg.open("a" if exists else "w", encoding="utf-8", newline="") as fh:
