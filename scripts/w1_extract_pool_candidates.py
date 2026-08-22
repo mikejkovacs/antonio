@@ -174,7 +174,7 @@ def clean_name(head):
     The through-line in all three: this function throws information away, and every bug in it
     has been a case of throwing away the part that identified the thing.
     """
-    head = re.sub(r'[⭐⚠✅❌🔴🟡🟢✓✗•]', ' ', head)
+    head = re.sub(r'[⭐⚠✅❌🔴🟡🟢✓✗•⛔🚫❗‼️⭕🔺▶️➡️★☆]', ' ', head)
     head = re.sub(r'\s+', ' ', head).strip()          # collapse AFTER emoji removal (bug 1)
     head = re.sub(r'^(?:P\d+-\d+|PASS\s*\d+|[A-Z]\d{3}|\d+(?:\.\d+)*|\([a-z0-9]+\))'
                   r'\s*[·:.)\]-]*\s*', '', head, flags=re.I)          # enumerators (bug 2)
@@ -299,6 +299,7 @@ def prove():
     }
     # Bugs 5-7 are structural, not matcher-scoring, so they are probed against the real
     # register rather than the fixture — each is a one-line assertion about behaviour.
+    ok = True
     structural = []
     from pathlib import Path as _P
     # ⚠ FIXTURES, not live data — for the second time. An earlier version of bug 5's probe read
