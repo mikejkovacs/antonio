@@ -111,6 +111,13 @@ def norm_confidence(raw):
     cannot read prose. Returns (enum_value, note_to_preserve_or_None).
     """
     t = re.sub(r'[*_]', '', raw).strip().lower()
+    # ⚠ Order matters, and the reversed spellings matter more. Finders write "low-medium" as
+    # often as "medium-low"; a plain prefix scan sends "low-medium" to `low`, which is the value
+    # that means DOES NOT SHIP. That silently dropped 21 real Ottawa candidates on the first run.
+    # A normalisation that can only err should err toward keeping a row in the verification pile.
+    for a, bmap in (("low-medium", "medium-low"), ("high-medium", "medium-high")):
+        if t.startswith(a):
+            return bmap, raw
     for k in CONF_ENUM:
         if t.startswith(k):
             return k, (raw if len(raw) > len(k) + 2 else None)
