@@ -860,7 +860,11 @@ domain is `scugogfirstnation.com`; Grandview Kids is the LEAD AGENCY for prescho
   do not present it as available.
 
 ### D134 Fetal Alcohol Syndrome Diagnostic Clinic — Lakeridge Health
-- **VERDICT:** SHIP-WITH-CORRECTION
+- **VERDICT:** SHIP — right as written. Saying so explicitly, because a clean pass is the
+  surprising outcome and an accurate count matters more than a flattering one. Every published
+  value in this row (catchment, ages, cost, route, contact, currency) reproduces exactly against
+  the live page; nothing in it is wrong and nothing material is missing. The items under *What
+  moved* are additions I made from the PARENT page, not corrections to the row.
 - **Six tests:**
   1. *Entity* — Lakeridge Health, a public hospital corporation. First-party clinic page plus the
      corporation's presence in FY2024-25 Public Accounts. PASS.
@@ -877,7 +881,7 @@ domain is `scugogfirstnation.com`; Grandview Kids is the LEAD AGENCY for prescho
   6. *Currency* — live named extension, live clinic mailbox, current **Ocean e-Referral** route,
      and the site carries an **Annual Report 2025/2026**. PASS.
 - **What moved:**
-  - **Almost nothing — and that is the finding.** Every quoted string in this row reproduces
+  - **NOTHING IN THE ROW MOVED — and that is the finding.** Every quoted string reproduces
     exactly against the live page: the multidisciplinary team list, the eligibility criteria, the
     six-area catchment, the walking directions from Hospital Court through the A-wing to the third
     floor PARC Clinic desk, "By appointment only", and the Ocean e-Referral route. This is one of
