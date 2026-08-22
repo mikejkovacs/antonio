@@ -109,11 +109,21 @@ zero-coverage axes, and the single most important structural criticism.
 
 # ⚠ W1 ADDENDUM — read this before you start (2026-08-21)
 
-## The pool is frozen at `0cb1d12`
+## The pool is frozen — verify it with a CONTENT hash, not a commit
 
-`git rev-parse --short HEAD` must still return `0cb1d12` when you finish. If it does not, the
-pool moved under you: say so and stop. Registers at the freeze:
+```
+cat notes/w1_pool/*/[a-z]*_pool_v2.csv | shasum -a 256 | cut -c1-12
+```
+
+must return **`ec08e011cc86`** when you start AND when you finish. Use this rather than a commit id: the
+repo will gain commits while you work (other critics, notes, method items) and none of that
+means the pool moved. Only these five files matter.
+
+Registers at the freeze:
 **ottawa 504 · durham 281 · waterloo 193 · london 175 · niagara 214 = 1,367 rows.**
+
+If the hash differs, the pool moved under you: say so and stop. That is a finding about the
+loop, not about the area.
 
 ## What is DIFFERENT about your pass, stated plainly so you do not waste effort
 
