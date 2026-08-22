@@ -866,3 +866,361 @@ Middlesex · Southwest Middlesex · Strathroy-Caradoc · Thames Centre**.
 - **Dated facts:** record *"last completely updated on September 24, 2025"* — a maintenance stamp. The *"four times per month"* respite cap is a standing rule, not a date.
 
 ---
+
+### L046 Family Service Thames Valley — Adult Protective Service Worker (APSW)
+- **VERDICT:** SHIP-WITH-CORRECTION — the index's catchment **omits the City of London** and the agency's own page puts it back, and there is a **one-digit phone discrepancy** between the two.
+- **Six tests:**
+  1. *Entity* — Family Service Thames Valley, **Charitable No. 107376154RR0001** (its own site footer — CRA, governmental second witness), plus a **southwesthealthline** record `id=12053` (5 digits, healthline family). PASS, two backends.
+  2. *URLs* — `https://www.southwesthealthline.ca/displayService.aspx?id=12053` **200, 58,363 b**; `https://fstv.ca/developmental-services/individual-services` **200, 117,366 b** (it 301s to the trailing-slash form). Both loaded and read. PASS.
+  3. *Catchment* — ⚠ **the two sources differ and the agency's is wider.** Healthline: *"**Area Served: Elgin and Middlesex**."* The agency's own page: *"Our Adult Protective Service Workers (APSW) provides support to individuals who are over 18 years of age, who have a developmental disability and **who reside in London, Middlesex, or Elgin County**."* **London is named first-party and omitted by the index.** Ship the agency's. PASS with correction.
+  4. *In-population* — *"Adults 18 years and older with a developmental disability"* (index) / *"over 18 years of age, who have a developmental disability"* (agency). The row's `ages` field was **EMPTY**: it is **18+**. PASS.
+  5. *Contact* — ⚠ **A ONE-DIGIT CONFLICT, and I cannot settle it from the web.** The healthline record gives **519-433-0184 ext 8501**; the agency's own site footer gives **519-433-0183**. Both plausible, one digit apart, neither acknowledges the other. **Ship the agency's main line with the index's extension noted, and put the reconciliation in the phone ledger.** Confirmed on both: **500 South Street, Suite 2, London ON N6B 1C3** (South St and Maitland St), **reception@fstv.ca**, fax **519-433-4273**, wheelchair accessible. PASS with the conflict recorded.
+  6. *Current operation* — healthline record *"last completely updated on **March 18, 2026**"*. ⚠ The agency site footer reads **© Copyright 2023** — a stale copyright, not a stale service; prefer the March-2026 record. PASS.
+- **What moved:**
+  - **⚠ CORRECTION (catchment) — add the City of London**, per test 3.
+  - **⚠ CONFLICT (phone)** — per test 5.
+  - **⚠ COMPLETION (hours, and they are unusual):** *"**Mon, Tue, Thu 9am-8pm * Wed 9am-5pm * Fri 9am-4pm**."* Three evenings a week to 8pm — that is a working caregiver's row and the row does not say so.
+  - **COMPLETION (languages):** *"English * French"*, and *"**Interpreters are available upon request**."*
+  - **COMPLETION (the six service components, verbatim from the agency's own page and matching the index exactly):** *"**Resource Information and Referral** – Providing comprehensive information and referral to appropriate community services · **Case Management** – Assisting individuals to develop support plans of their choice · **Advocacy** – Advocating with or on behalf of people having difficulty accessing service · **Crisis** – Providing crisis management in situations where there has been a drastic change in support needs · **Community Development/Education** – Assisting individuals and families to link with natural community supports · **Criminal Justice Coordination** – Providing advocacy and support required to navigate the Criminal Justice System."*
+  - **⚠ COMPLETION — FSTV also runs Passport Program Services**, a separate arm on the same nav. That makes it the **second Passport administrator in this batch** alongside Alice Saddy (L089), and the two publish different terms — Alice Saddy charges **10%** for agency-managed Passport; FSTV's terms are not published on this page. **A family choosing a Passport administrator needs both, and this row should cross-reference L089.**
+  - **CONFIRMED:** *"Fees: **Free**"*; the route — *"Referrals for the APSW program are made through **Developmental Services Ontario (DSO)**"*, index adding the number: *"Call Developmental Services Ontario South West Region at **1-855-437-6797**"*.
+  - **Corroborating detail worth carrying:** FSTV's own land acknowledgement names *"the three First Nations communities neighbouring the City of London: **Chippewas of the Thames First Nation, Oneida Nation of the Thames and Munsee-Delaware Nation**"* — independent corroboration of L101's framing that these are distinct jurisdictions beside, not inside, the municipal structure.
+- **Catchment, per municipality:**
+  - **City of London — YES** (agency's own words; the office is at 500 South Street, London).
+  - **All eight Middlesex municipalities — YES**, as "Middlesex", in both sources. **Area-uniform**, with one caveat: the office is in London and the row publishes no county outreach location, so a Newbury family's contact is by phone or travel.
+  - Also: Elgin County.
+  - ⚠ The gate is **DSO eligibility**, not municipality — a family must be through DSO's adult developmental-services determination first.
+- **Dated facts:** healthline *"last completely updated on March 18, 2026"*; site *"© Copyright 2023"*. Both are maintenance stamps; neither is a service date.
+
+---
+
+### L109 CPRI — Dual Diagnosis Behaviour and Anxiety Clinic (DDBAC), child/youth
+- **VERDICT:** SHIP-WITH-CORRECTION
+- **Six tests:**
+  1. *Entity* — **Child and Parent Resource Institute (CPRI), an Ontario government facility** (its published email is `cpri.intake@ontario.ca` and its programme pages live on `ontario.ca`). Governmental, first order. PASS.
+  2. *URLs* — `https://www.southwesthealthline.ca/displayService.aspx?id=12654` **200, 58,933 b** (DDBAC) and `id=12649` **200, 58,790 b** (Interdisciplinary Autism Services) — both 5-digit healthline records, both loaded and read. The records name `www.ontario.ca/page/dual-diagnosis-behaviour-and-a…` and `…/interdisciplinary-autism-servi…` as the first-party pages. PASS.
+  3. *Catchment* — **"Ontario"** on both records. The row is right that the *site* is local (600 Sanatorium Rd, London N6H 3W7, at Sanatorium Rd and Oxford St W) and the *catchment* is provincial. PASS.
+  4. *In-population* — *"**Children 2-18 years** with a developmental disability and mental health concerns, behaviour problems, or emotional disorders"* — verbatim, and the row's `ages` field was **EMPTY**: **2–18**. PASS.
+  5. *Contact* — **519-858-2774 · toll-free 1-877-494-2774 · cpri.intake@ontario.ca** confirmed, and **completed: TTY 519-858-0257** and **fax (Clinical Records) 519-858-3913**, office **Mon–Fri 8:30am–5pm**, wheelchair accessible. The TTY line is not in the row and matters for a deaf caregiver. PASS.
+  6. *Current operation* — both records *"last completely updated on **August 7, 2026**"* — fifteen days ago, among the freshest in the batch. PASS.
+- **What moved:**
+  - **⚠ COMPLETION — the sibling clinic is a second row, not a footnote.** `id=12649` is **Interdisciplinary Autism Services (IAS)**: *"Assessment of children and youth with a **suspected or confirmed diagnosis of complex autism spectrum disorder** * clinicians work with child and family to review current concerns such as symptoms, interfering behaviour, and diagnosis"*, for *"**Children 18 years and younger** diagnosed with, or **suspected of having**, complex autism spectrum disorder."* ⚠ **Note the difference from DDBAC: IAS has no lower age bound and accepts SUSPECTED diagnosis.** Two clinics, two age bands, two gates — the row treats IAS as an aside.
+  - **⚠ COMPLETION (what actually happens) — DDBAC: *"clinicians meet with **parent/caregiver and child** to discuss needs and concerns, and **create service plan**."*** It is an assessment-and-plan service, not ongoing treatment; a family expecting therapy should know.
+  - **⚠ CONFIRMED and load-bearing — the referral gate on BOTH clinics: *"Fill out **outpatient referral form** * **must be signed by child's doctor**."*** A family cannot self-refer. The finder is right that this is the thing they will not guess.
+  - **⚠ COMPLETION, and it links to L069 — CPRI's live-in door has moved.** Vanier's Tandem page states: *"All referrals for live-in treatment (**Humana, Vanier, CPRI**) will now follow our coordinated access shared pathway… by **calling Tandem at 519-433-0334**."* **So CPRI outpatient clinics are physician-referred to cpri.intake@ontario.ca, while CPRI live-in now runs through a local children's-mental-health phone number.** Two routes into one provincial institution, and the row carries neither the second nor the distinction.
+  - **COMPLETION (French):** both records — *"English * French * French website * **French interpretation available upon request**."*
+  - **COMPLETION (history, from L139):** the London Down Syndrome Association *"began as a Parent Support Group **through the CPRI** in 1983"* — CPRI has long been the local hub for this population, which is useful context.
+  - **Cost:** neither record states a fee; it is a provincially operated facility. Ship as "no fee published", not as a positive "free".
+- **Catchment, per municipality:**
+  - **City of London — YES**, and the facility is here (600 Sanatorium Rd, London West).
+  - **All eight Middlesex municipalities — YES**, on identical terms. **Area-uniform** because the catchment is the province.
+  - ⚠ The local fact is **siting, not priority**: a Thunder Bay family has the same claim on CPRI as a London one. What London and Middlesex families get is proximity, which for an assessment-and-plan service with a physician gate is worth stating plainly and not overstating.
+  - ⚠ The real gate is **a doctor's signature**, not geography.
+- **Dated facts:** both records *"last completely updated on August 7, 2026"* — maintenance stamps, phrase accordingly. No future-dated facts.
+
+---
+
+### L211 Childcare Fee Subsidy Program — County of Middlesex
+- **VERDICT:** SHIP-WITH-CORRECTION — and it **closes the gap the London addendum names explicitly** ("County child-care subsidy is missing entirely").
+- **Six tests:**
+  1. *Entity* — County of Middlesex, Children's Services, acting as the City of London's agent under the Child Care and Early Years Act, 2014 (see L079 for the instrument). Governmental. PASS.
+  2. *URLs* — `https://www.middlesex.ca/departments/human-services/childrens-services/childcare-fee-subsidy-program` **200, 105,864 b, body read** — the canonical path. `https://cso.middlesex.ca/childrensservices/en-ca/services` **200, 18,699 b** — the separate CSO application portal, live and on a different host. ⚠ **CORRECTION to the finder: the path they called "a stale URL" — `https://middlesex.ca/departments/social-services/child-care/childcare-fee-subsidy-program` — is NOT dead. It returns 200 (23,340 b) and serves the identical programme text.** It is a **live alias**, not a broken link. **Repoint to the human-services path as canonical, but do not record the other as stale.** PASS after correction.
+  3. *Catchment* — *"You are a **resident of Middlesex County**."* PASS.
+  4. *In-population* — the finder's reading is confirmed and is the right reading. The four bullets are presented as a list and the fourth is an **alternative** route: *"You may be eligible for childcare fee subsidy if: - You have children aged 0-12 years - You are a resident of Middlesex County - You are working or attending school - **You have a referral from a professional who is recommending childcare**."* **That fourth bullet is the door for a disabled parent, or for a parent whose child has a therapeutic recommendation, who is neither working nor in school.** It is the only disability-adjacent hook published, and the list's formatting hides it. PASS at that grain.
+  5. *Contact* — **519-434-7321 ext. 2289**, confirmed on the live page. ⚠ **The email renders as the literal string `@email`** — the County's CMS masks every address, so the finder's `childcare@middlesex.ca` is a decode, not a published string. **Ship the phone; treat the email as unverified.** PASS on phone.
+  6. *Current operation* — live in the County's current sitemap (238,411 b, re-enumerated today) and on both paths. PASS.
+- **What moved:**
+  - **⚠ COMPLETION — a self-serve eligibility tool the row does not mention: *"If you are uncertain if you would be eligible, please use our **Childcare Subsidy Calculator** to see what your **estimated daily parent fee** could be once a full application has been reviewed and approved."*** That answers the row's vague "a daily fee determined at an in-person meeting" before the family ever applies.
+  - **⚠ COMPLETION, and it is a City/County structural fact worth its own line: the WAITLIST IS JOINT AND MANDATORY.** *"To be placed on the list for a licensed child care space, **you must create an account within OneHSN**. **If you contact a program directly to be placed on their waitlist, you will be redirected to OneHSN**."* And the County's own navigation names it *"**Middlesex and London Child Care Waitlist (OneHSN)**"* — **one shared waitlist across the city and the county, but two separate fee subsidies.** A family that understands the waitlist is shared may wrongly assume the subsidy is too. **State both halves together.**
+  - **CORRECTION (URL status)** — per test 2.
+  - **COMPLETION (route detail):** *"Families must submit a childcare Fee Subsidy application and **all required documents** to Middlesex Children's Services department where it will be reviewed. Once reviewed and if eligible, families will be **contacted by telephone for an appointment**."*
+  - **COMPLETION (finding a space):** *"To find a listing of all childcare centers in Middlesex County, families can access the **Middlesex County** or the **Middlesex Family Connections** websites."*
+  - **COMPLETION (sibling programmes on the same department nav, none in the row):** **Canada-Wide Early Years and Child Care Program**, **Child Care Service Plan**, **Fanshawe College Bursary – Early Childhood Education Program**, **Middlesex Children's Services Network**, **Middlesex EarlyON**.
+  - **CONFIRMED verbatim:** ages **0–12**; *"The program helps families by paying a portion of the childcare cost **directly to the childcare centre**"*.
+- **Catchment, per municipality:**
+  - **All eight Middlesex municipalities — YES**, as "resident of Middlesex County".
+  - **City of London — NO.** A London family applies to the **City of London's** own child-care fee subsidy (`london.ca/application/child-care-fee-subsidy`, present in London's own sitemap). ⚠ **Same statute, same service manager designation, two different applications** — and per L079 the County delivers as the City's agent for the county geography only.
+  - ⚠ **The shared OneHSN waitlist spans both, which is exactly why a family will assume one application covers both. It does not.** This is the two-body answer the addendum says the pool was carrying only one side of; both sides are now recorded.
+- **Dated facts:** none published on the page. The Canada-Wide programme referenced alongside it has its own provincial timetable; do not import dates into this row.
+
+---
+
+### L047 Regional Support Associates — Specialized Clinical Supports (adult)
+- **VERDICT:** SHIP-WITH-CORRECTION — and note it is the **same organisation as L166 and L193**; the three rows must cross-reference or a family will be told about one door three times and the other doors not at all.
+- **Six tests:**
+  1. *Entity* — RSA, hosted by Woodstock Hospital; **southwesthealthline `id=14356`** (5 digits, healthline family) plus its own site `regionalsupport.on.ca`. PASS.
+  2. *URLs* — `https://www.southwesthealthline.ca/displayService.aspx?id=14356` **200, 63,924 b, body read**; own site live (see L166 for the URL traps on that host). PASS.
+  3. *Catchment* — verbatim: *"**Oxford, Elgin, Perth, Huron, Middlesex, Essex, Kent, Lambton, Grey and Bruce Counties**"* — ten counties. PASS, and this is the specific catchment L166/L193 lack.
+  4. *In-population* — *"**Adults 18 years and older with a developmental disability or dual diagnosis (mental and developmental disability) and their families * supporting agencies**."* ⚠ Note *"and their families"* — the family is an eligible recipient, not just the person. PASS.
+  5. *Contact* — **519-421-4248 · Central Access Number 1-800-640-4108 · fax 519-421-4249 · rsaadmin@woodstockhospital.ca** and, **new and not in the row, a named executive: Jason Young, Director, 519-421-4248 ext 7216, jyoung@woodstockhospital.ca**. Head office **333 Athlone Ave, Unit 201, Woodstock ON N4V 0B8** (Athlone Ave and Finkle St), wheelchair accessible with an elevator, **Mon–Fri 8:30am–4:30pm**. PASS — and note this record is the **only** place RSA's address appears; its own website publishes none.
+  6. *Current operation* — record *"last completely updated on **August 10, 2026**"* — twelve days ago, **the freshest date in the batch**. PASS.
+- **What moved:**
+  - **⚠ CORRECTION (satellite offices) — the row says "satellite offices in London and Walkerton." The record says FOUR: *"Head Office located in Woodstock. Satellite offices located in **Windsor, Chatham, London and Walkerton**."*** The row drops Windsor and Chatham. (The record's own "Location" field says *"Central Oxford with satellite offices in London and Walkerton (Bruce)"* — **the record contradicts itself**; the service-description list is the fuller one. Carry both.)
+  - **⚠ COMPLETION — the full service list, which is wider than the row's summary and includes the two programmes that are separate rows in this batch:** *"clinical consultation services to adults with intellectual disabilities and who are presenting with **challenging behaviour** · **psychological assessment** services · specialized services such as **consultation on dual diagnosis** and developmental disabilities to all sectors of the service system · specialized **psychological/sexuality/behavioural** and other assessment services using a consultative model · **short-term case management services in urgent circumstances** · **justice case management services for people with a dual diagnosis** [= L166 DDJCM] · clinical placement to students in the field of Applied Behaviour Analysis, Social Work, Developmental Disabilities, Speech and Language Services."*
+  - **⚠ COMPLETION — the exclusions from RSA's own FAQ, neither in this row nor in L166/L193: *"**RSA cannot offer support in obtaining a residential placement**"* and *"**RSA cannot offer support to access Passport Services**."*** Both go back to DSO. A family sent to RSA for housing or Passport will be turned around.
+  - **⚠ COMPLETION — a waitlist, stated: *"RSA maintains a **prioritized waitlist** for clinical services including behaviour consultation and psychological assessment. Service is initiated based on need and clinical capacity… While on the waitlist, RSA will reach out periodically… those on the waitlist are encouraged to reach out to RSA to advise of any changes to circumstances."*** That applies squarely to **this** row's services (unlike DDJCM).
+  - **⚠ COMPLETION — re-engagement rules differ by service, from the FAQ:** for **Behaviour Support Services** you may contact RSA directly **within 6 months** of file closure; after 6 months you must go back to DSO. For **Complex Support Coordination** and **Health Care Facilitation**, contact RSA directly. That six-month window is a real, actionable deadline.
+  - **CONFIRMED:** *"**Free for people residing in catchment area**"* — and note the qualifier: free *in* the catchment, which is why the ten-county list matters. Route: *"Call **Developmental Services Ontario 1-855-437-6797**"*. Languages: English only on this record (the FAQ says French can be requested at engagement).
+  - **CONFIRMED:** the finder's modality note — based outside the area, serving into it — is right and in scope.
+- **Catchment, per municipality:**
+  - **City of London — YES**, and there is a **London satellite office** (address not published; the head office in Woodstock is the only published address).
+  - **All eight Middlesex municipalities — YES**, as "Middlesex". **Area-uniform.**
+  - Plus nine other counties. The gate is **DSO eligibility and the prioritized waitlist**, not municipality.
+  - ⚠ **Cross-reference L166 (DDJCM — the one door you can walk through without DSO) and L193 (ECR — DSO-initiated only).** Three rows, one organisation, three different routes. Getting the route wrong is the failure here, not getting the catchment wrong.
+- **Dated facts:** record *"last completely updated on August 10, 2026"*. The **six-month re-engagement window** for Behaviour Support Services is a rolling deadline from each file's closure date — phrase as a rule, not a date.
+
+---
+
+### L202 ALL & EVERY — in-home special education and life skills
+- **VERDICT:** SHIP-WITH-CORRECTION — **the row says "cost: not published"; the site publishes an hourly rate, two assessment prices, and a service that has not launched yet.**
+- **Six tests:**
+  1. *Entity* — All & Every, a **for-profit** provider; listed by LDCSB under London-Middlesex. ⚠ **Second-witness leg is THIN** — no business-registry entry, charity number or BN is published on the site, and the LDCSB listing is the only independent mention. SHIP-THIN on test 1.
+  2. *URLs* — `https://www.allandevery.ca/` **200, 40,685 b**; **NEW and where the money is: `https://www.allandevery.ca/services` 200, 292,520 b, loaded and read.** ⚠ **CONFIRMED: the nav's "Education Fund" item is a 404 — and it is a big one, 842,398 bytes** (the finder measured 25,791 b; either figure is a 404, and mine is the largest chrome-bearing 404 in this batch). **The fund does not exist as published. Log it, do not assume it.** PASS.
+  3. *Catchment* — *"listed by LDCSB under London-Middlesex; in-home delivery"*, and the site adds *"online or in-person"*. No catchment statement of its own. SHIP-THIN. PASS at that grain.
+  4. *In-population* — the row's `disability_hook` field is **EMPTY**; the mission is explicit: *"Accessible and personalized community supports, special education, and life skills support for **Autistic people and people with complex needs** from the comfort of their home."* Focus areas named include **Autism** and **Physical Disabilities**. PASS.
+  5. *Contact* — the row's field is **EMPTY**. The site routes through **"Book Now"**, an **Intake Form**, a **Service Agreement Form** and a **Contact** page; no phone or email is rendered in the page text. **SHIP-THIN on contact — this is a genuine test-5 weakness and the row must say "contact via the site's booking form", not imply a phone.**
+  6. *Current operation* — ⚠ *"All content copyright All & Every **2023**"* in the footer, **but** the services page carries a **September 2026** service launch and a staff member *"since early 2025"*. **The copyright is stale; the content is not.** PASS.
+- **What moved:**
+  - **⚠ COMPLETION (cost) — the row's cost field is EMPTY and rates are published:**
+    - **Community Supports — 60 min | $60**
+    - **Special Education Supports — 60 min | $60**
+    - **Kaufman Test of Educational Achievement, Third Edition (KTEA-3): Short Form (KTEA-3 Brief) $450 · Long Form $750**
+    - **A free consultation** — *"Book A FREE CONSULTATION"* — and, for the new counselling service, a **free 15-minute introductory meeting**.
+  - **⚠⚠ COMPLETION AND A FUTURE-DATED FACT — a new counselling arm that has NOT started.** *"Neurodiversity-Affirming Psychotherapy and Counselling Services are provided through **Registered Psychotherapist (Qualifying) Madison Kramreither**… **Services will begin virtually in September 2026.**"* Sessions are **50 minutes**, delivery **virtual**; *"Psychotherapy and counselling services **may be covered through many extended health benefit plans**. Individuals are encouraged to confirm coverage details directly with their insurance provider."* Madison supports *"anxiety and emotional regulation, self-understanding and identity development, family relationships, emotional processing, the impact of disability and neurodivergence, **autism, ADHD, learning differences, executive functioning**, and building independence."* **Today is 2026-08-22 — this has not launched.**
+  - **⚠ COMPLETION (what the KTEA-3 is, in the site's own careful words):** *"an individually administered battery that provides in-depth assessment and evaluation in reading, written language, oral language, and mathematics… designed to assess academic achievement for individuals **aged 4 years and 6 months through 25 years and 11 months**… **This does not predict learning outcomes in the future**, but rather helps to understand exactly what academic skills have been gained."* ⚠ Note that age band (4;6–25;11) is **wider than the row's "teenagers to adults"** on the young end.
+  - **COMPLETION (the four service lines):** Independent Living & Daily Living Skills (*"personal care, safety, health management, money management, and building routines"*), Social & Community Support, **Executive Function & Self-Regulation**, Special Education Tutoring — plus *"collaborating with schools and educational teams"*.
+  - **CONFIRMED verbatim:** *"We help our clients—from **teenagers to adults**—strengthen their academic and everyday skills, practice regulation, and achieve independence. **We also teach strategies to the family members and caretakers** who love and care for our clients."* The caregiver-training offer is real and is unusual enough to keep.
+  - **CONFIRMED:** fee-for-service, for-profit, Intake Form + Service Agreement Form, © 2023.
+- **Catchment, per municipality:**
+  - **City of London — YES by LDCSB listing and by in-person delivery.**
+  - **All eight Middlesex municipalities — LISTED under "London-Middlesex" by the board, NOT stated by the provider.** ⚠ In-home delivery across a rural county is a travel question the provider does not answer, and **the virtual/online option is the part that is genuinely area-uniform.** Write it that way: *"in-person in the London area; online anywhere."*
+  - The binding gates are **$60/hour and no published catchment** — a family in Newbury should ask whether in-person travel is offered before booking.
+- **Dated facts:**
+  - ⚠⚠ **"Services will begin virtually in September 2026"** — **has not happened.** Phrase as *"a virtual psychotherapy service is due to start in September 2026"*, never as available.
+  - *"Madison has been a valued member of the All & Every team since early 2025"* — a standing fact.
+  - *"All content copyright All & Every 2023"* — a stale copyright; do not use it as a currency signal in either direction.
+
+---
+
+### L041 Canadian Cancer Society — volunteer driving ("Wheels of Hope")
+- **VERDICT:** SHIP-WITH-CORRECTION — **heavily. The row's name, its two cost/notice facts and one of its two URLs are all refuted by the Society's own page, and the page adds an exclusion that decides the row for our population.** The finder was right to call it a lead and not a find.
+- **Six tests:**
+  1. *Entity* — Canadian Cancer Society, a national charity. PASS.
+  2. *URLs* — `https://cancer.ca/en/living-with-cancer/how-we-can-help/transportation` **200, 159,126 b — loaded and read in full for the first time in this sweep.** ⚠⚠ **`https://csl.cancer.ca/en/Detail/db51b318-81fe-e811-a98d-000d3a333c22` returns HTTP 200 with a body whose title and heading are "Service not found" (4,253 b).** **A 200 that is a dead record — exactly the "a body is not a status" trap. DO NOT SHIP THAT URL.** PASS on one URL, FAIL on the other.
+  3. *Catchment* — the page is organised **by province**, not by region; the Ontario section names **Air Daffodil (Northern Ontario only, 100 km+)**, the **Driving Program**, and the **Travel Treatment Fund**. **No Southwest/London service region is named anywhere on it.** The row's *"Southwest service region covering London and Middlesex"* is **not supported by the first-party page**. SHIP-THIN on catchment.
+  4. *In-population* — ⚠⚠ **THE DECISIVE FINDING, and the row does not carry it. Verbatim, in the Ontario section: *"To use our driving program, you must be able to **get in and out of a vehicle without assistance**. If you cannot travel independently, you must bring a **travel escort (at least 18 years of age)** with you in the vehicle **to each of your appointments**. Please note, **we are unable to transport wheelchairs**."*** For a Care Receiver with a physical disability this is a hard exclusion. **A row that omits it sends a wheelchair user to a service that cannot carry them.** The row's `disability_hook` field is empty and the honest answer is that the hook is **negative**: this is a cancer service with an explicit accessibility limit. **Flag the inclusion-rule question to the orchestrator.**
+  5. *Contact* — **1-888-939-3333** confirmed (the Cancer Information Helpline), plus a live chat. **NEW: `transportation@cancer.ca`** — but read the label: *"**Healthcare Professionals** can request a copy of our referral form by contacting transportation@cancer.ca."* **That address is for clinicians, not families.** PASS with the label recorded.
+  6. *Current operation* — the page is live and provincially structured. PASS.
+- **What moved:**
+  - **⚠ REFUTED (name) — in Ontario it is the "Driving Program". "Wheels of Hope" appears on this page ONLY under MANITOBA**, in the funding acknowledgement (*"the financial support for the Wheels of Hope program by the Government of Manitoba"*). **Ship "Driving Program", note "Wheels of Hope" as a legacy/other-province name.**
+  - **⚠ REFUTED (cost) — the row's *"annual registration fee of $100; if unable to pay you may be eligible for financial assistance through a compassionate program"* does NOT appear anywhere on the Society's own transportation page**, in the Ontario section or elsewhere. The finder flagged that this came from search-result summaries rather than a fetched page — **that caveat was correct and the claim does not survive.** **Do not ship a $100 fee.**
+  - **⚠ REFUTED (notice period) — the row's *"minimum of three business days notice"* is likewise not on the page.** Do not ship it.
+  - **⚠ REFUTED (URL) — the csl.cancer.ca record is gone**, per test 2.
+  - **⚠ COMPLETION — the exclusion clause**, per test 4. This is the single most consequential change on the row.
+  - **⚠ COMPLETION — a second, more useful programme the row omits entirely: the Travel Treatment Fund.** *"short-term financial assistance to offset some travel costs when traveling to cancer treatments. This includes expenses like **fuel and taxi or public transit fares**. It is available to people in Canada who are **currently or will soon be undergoing cancer treatment**."* Apply with the **Travel Treatment Fund Application Form** (see its Section 6 for where to send it) plus *"a copy of a **'VOID' cheque or direct deposit form**"* for direct deposit. **For a wheelchair user excluded from the driving programme, this fund is the answer** — it pays for the taxi the volunteer car cannot be.
+  - **CONFIRMED (route):** *"Clients need to be **referred to our volunteer driver program by a member of their healthcare team** at the hospital or cancer clinic where they are receiving treatment."* The referral requirement is real; the row had it right.
+  - **Not applicable here but worth not confusing:** **Air Daffodil** is **Northern Ontario, 100 km+ travel**, tied to the Northern Health Travel Grant — irrelevant to London/Middlesex.
+- **Catchment, per municipality:**
+  - **City of London — presumed YES**, as part of Ontario, **but the Society publishes no regional breakdown for Ontario at all** — the page says only *"Check your local programs or call an information specialist at 1-888-939-3333."*
+  - **All eight Middlesex municipalities — same answer, same uncertainty.** **Area-uniform in the sense that the source distinguishes nothing below the province.**
+  - ⚠ **The operative gates are not geographic: a healthcare-team referral, independent transfer in and out of a car (or an adult escort at every appointment), and no wheelchair.** Those decide who can use it far more than where they live. **Record the catchment at province grain and put the availability question to 1-888-939-3333.**
+- **Dated facts:** none published. **The $100 fee and three-day notice must not be shipped in any tense** — they are unsupported, not merely stale.
+
+---
+
+### L208 MPAC — Exemption for Seniors and Persons with a Disability
+- **VERDICT:** SHIP-WITH-CORRECTION — **and the finder's own recommendation is right and should be followed: build this as a PROVINCIAL row, not a London-area one.** The corrections below are substantial: the row says "no fixed dollar figure" and MPAC publishes two exact formulas and three worked examples.
+- **Six tests:**
+  1. *Entity* — **Municipal Property Assessment Corporation (MPAC)**, a provincial statutory corporation, operating under the **Assessment Act**. Governmental. PASS.
+  2. *URLs* — `https://www.mpac.ca/en/MakingChangesUpdates/ExemptionSeniorsandPersonsDisability` **200, 22,572 b, body read**. `https://www.adelaidemetcalfe.on.ca/services/taxes-and-assessments` **200, 16,533 b, body read**. PASS.
+  3. *Catchment* — **all of Ontario.** ⚠ **CORRECTION to the routing claim: the row says the MPAC page was "routed from" Adelaide Metcalfe's taxes page. I read that page end to end and it does NOT mention this exemption.** It covers MPAC generally, AboutMyProperty, Requests for Reconsideration, s.357/358 tax relief, farm and managed-forest classes, and school support. **The municipal page is a general MPAC pointer, not a route to this programme.** PASS on catchment, correction on provenance.
+  4. *In-population* — the row's reading of the second criterion is right and worth keeping: *"**If not for the improvements, the senior or person with a disability would have to live in a residence where on-site care would be provided.**"* That is a real bar — a convenience renovation will not qualify. And the row's asymmetry point is confirmed: **the seniors limb is 65+, the disability limb has no age floor.** PASS.
+  5. *Contact* — ⚠ **attribution correction. `1-866-296-6722` does NOT appear on the MPAC exemption page. It appears four times on the Adelaide Metcalfe municipal page** (*"If you have assessment questions or complaints, contact MPAC at 1-866-296-6722"*). The number is right; the source the row attributes it to is not. PASS with the attribution fixed.
+  6. *Current operation* — MPAC's live site; the exemption is statutory. PASS.
+- **What moved:**
+  - **⚠⚠ COMPLETION (amount) — the row says "No fixed dollar figure." MPAC publishes two different formulas:**
+    - **Existing home renovated or modified:** the exempt amount is **the increase in assessed value caused by the renovation**. Worked example: *"Previous pre-renovation value: **$185,000**; New post-renovation value: **$200,000**; **Tax-exempt portion: the difference… is $15,000**; Taxable portion: $185,000."*
+    - **Custom-built home:** *"the exemption is set at **10% of the assessment**"* — *"To recognize that custom features… may require a larger floor area and modifications such as **wider doorways, hallways**, etc."* And for acreage: *"the **10% exemption only applies to the residential building plus up to one acre of land**."* Worked example: total $200,000, house+garage+1 acre $160,000, **exempt $16,000**, taxable $184,000.
+  - **⚠ CORRECTION — the garden-suite limb is SENIORS ONLY. There is no disability route to it.** Verbatim: *"A senior (aged 65 or older) lives in the garden suite as their personal residence. **The senior must be a family member of the owner of the property.** The property owner has their personal residence on the property."* The row presents the whole exemption as disability-eligible; **one of its three limbs is not.**
+  - **⚠ COMPLETION — two eligibility criteria the row omits and which will disqualify people:** *"**The property's assessed value increased due to the renovations or modifications**"* (so a renovation that did not move the assessment yields nothing) and *"The property is classified as **residential**… with **no more than three residential units**."*
+  - **⚠ COMPLETION — an ongoing duty, and a condition that ends the exemption:** *"Approved exemptions remain in place… **for as long as the senior or person with a disability continues to live there**"* and *"Property owners are **responsible for notifying MPAC about any changes to the property or its use and responding to MPAC's confirmation request** when required."* If the person moves out, the exemption stops — that must be in the row.
+  - **COMPLETION (route, precise):** *"To apply for the tax exemption, **contact MPAC and provide detailed information about your housing and property type**… Property owners **must notify MPAC** when a home is renovated, modified, or built… **must provide details that show the improvements were necessary** to accommodate the needs… so they wouldn't need to live in a residence with on-site care."*
+  - **CONFIRMED verbatim:** the whole Scenario 1 criteria list including *"Renovations or modifications were made to the property **after May 15, 1984**"* and *"You are **not operating a business** that provides care services"*; and *"If approved, a portion of the property's value will be exempt from property tax."*
+  - **CONTEXT worth carrying from the municipal side:** *"Properties were to be re-assessed in 2020, but due to the COVID-19 pandemic this has been delayed. **Property assessments will continue to be based on the fully phased-in January 1, 2016 current values.**"* ⚠ **This is the same freeze that has made L078's deferral trigger dormant — but it does NOT disable this exemption**, because here the qualifying event is the owner's own renovation (which does generate a Property Assessment Change Notice), not a general reassessment. **Two property-tax rows, one freeze, opposite effects — say so, because a reader will otherwise generalise.**
+- **Catchment, per municipality:**
+  - **City of London — YES. All eight Middlesex municipalities — YES.** **Area-uniform, and uniform across Ontario** — it is an Assessment Act exemption administered by a provincial corporation.
+  - ⚠ **Therefore it is not a London-area row at all.** Build it provincially and let every area inherit it. Shipping it as a London row would both duplicate it and imply a local entitlement that is national in nature.
+  - The one genuinely local element is that **each municipality's own tax office applies the result**, and each publishes its own s.357/358 relief route alongside (Adelaide Metcalfe's deadline: *"no later than **February 28** of the year following the taxation year"*).
+- **Dated facts:** *"after **May 15, 1984**"* is a permanent statutory cut-off — phrase as a rule, not an event. The **assessment freeze at 1 January 2016 values** is a present-tense condition. No future-dated facts.
+
+---
+
+### L058 SmartStart Hub at TVCC
+- **VERDICT:** SHIP-WITH-CORRECTION
+- **Six tests:**
+  1. *Entity* — TVCC, holding Ontario's **SmartStart Hub** designation for this region; MCCSS programme. PASS.
+  2. *URLs* — `https://www.tvcc.on.ca/smartstart-hub-tvcc` **200, 30,999 b, body read** (this host returns a spurious 0-byte body under HTTP/2 — live under HTTP/1.1). The companion `/resource/smartstart-hub-questions-answers` is named on the page. PASS.
+  3. *Catchment* — verbatim: *"Children aged **0 – 19, (or up to age 21 if they are in school)**, living in **London/Middlesex, Elgin, Oxford, Huron, Perth, Grey, and Bruce counties** may be eligible."* PASS.
+  4. *In-population* — the focus areas read back word for word: a child/youth's ability to *"move around · perform daily activities such as feeding or getting dressed · understand other people or tell people what they want · get along with others · understand how behaviour impacts their ability to participate in activities."* Functional, not diagnostic — no diagnosis gate. PASS.
+  5. *Contact* — the row's field is **EMPTY**; the numbers are in its `route` field and confirmed: **519.685.8716** (in the London calling area) / **1.866.590.8822 ext 58716** (toll free). PASS.
+  6. *Current operation* — live page with a current site-wide banner and current-season programme listings. PASS.
+- **What moved:**
+  - **⚠ COMPLETION — a source-internal age inconsistency that must be carried, not reconciled.** The "function" section says the hub is a *"Clear entry point to services for families with concerns about their child's development (**birth to school exit**)"*; the "Access" section says *"**0 – 19, (or up to age 21 if they are in school)**"*. **Two different age bands on one page.** Ship the wider one with the caveat, since a family with a 17-year-old will otherwise self-screen out.
+  - **⚠ COMPLETION (what happens after you call) — the row stops at "how to refer":** *"Once our intake team receives a referral, we will contact you to let you know we received the referral. **We will book a telephone call with the family and the team member. This call will explore strengths and needs of your child/youth.** If appropriate, we will help connect you to assessments, services and resources at TVCC and in the community."* The next step is a scheduled phone call, not a waitlist letter.
+  - **⚠ COMPLETION — the tell-your-story-once promise, which is the whole point of the model: *"**With your consent, gather information about your child's strengths, goals and needs so you only have to tell your story once.**"***
+  - **⚠ COMPLETION — a faster path if you already know what you want: *"If you know what services are needed, you can **refer directly using our online referral form**"*, with separate links for **School Therapy Service** and **Preschool Speech and Language**.** A family that already has a diagnosis does not need the hub.
+  - **⚠ CROSS-ROW FINDING — Lambton is IN the BLVEIP catchment (L065, eight counties) and OUT of the SmartStart Hub catchment (seven counties).** Same agency, two programmes, two different footprints. **Do not generalise one TVCC catchment to another** — the finder flagged this and it is confirmed on both live pages.
+  - **COMPLETION (cost):** the row's field is **EMPTY** and no fee is stated on the page; it is an MCCSS-funded hub. Ship as "no fee published".
+  - **COMPLETION (a separate free door on the same site's banner):** *"**Book a free 'Talk With Me' consultation for parents/caregivers of children/youth with autism**."*
+  - **CONFIRMED verbatim:** the eligibility sentence, the focus areas, both phone numbers, and the online referral form with the *"SmartStart Hub Services"* checkbox.
+- **Catchment, per municipality:**
+  - **City of London — YES.** **All eight Middlesex municipalities — YES.** The source writes **"London/Middlesex" as one unit**, which is how this region's agencies name it. **Area-uniform** — same hub, same numbers, same eligibility from Newbury as from downtown London.
+  - Also: Elgin, Oxford, Huron, Perth, Grey, Bruce. **Not Lambton.**
+  - ⚠ The gate is **age and developmental concern**, not municipality.
+- **Dated facts:** none dated on the page. The *"up to age 21 if they are in school"* clause is a rule, not a date.
+
+---
+
+### L132 Epilepsy Support Centre / Epilepsy Southwestern Ontario (ESWO)
+- **VERDICT:** SHIP-WITH-CORRECTION — **the row's address, taken from a school-board handbook, is not the address the agency publishes, and the office is appointment-only.**
+- **Six tests:**
+  1. *Entity* — Epilepsy Southwestern Ontario, **Charitable Registration No. 11890-0802-RR0001** on its own live footer (CRA second witness), plus the TVDSB SEAC member table. PASS.
+  2. *URLs* — **both domains resolve to the SAME live site**: `https://epilepsysupport.ca` and `https://epilepsyswo.ca` each return **200 / 124,856 b** and each lands on `epilepsyswo.ca`. **So `epilepsysupport.ca` is a live alias, not a separate or dead domain** — the row left the status open and it is now settled. (Both returned a spurious 0 bytes under HTTP/2; live under HTTP/1.1.) PASS.
+  3. *Catchment* — the agency's own news taxonomy tags items *"**Chatham/Kent, London/Middlesex, Sarnia/Lambton, Windsor/Essex**"*, and it runs events in London, Windsor and Chatham-Kent. **London/Middlesex is one unit**, so the SEAC-seat inference is confirmed first-party. PASS.
+  4. *In-population* — the row's `disability_hook` field is **EMPTY**; the mission is explicit: *"Epilepsy Southwestern Ontario **enhances the lives of people who are affected by epilepsy** by providing a network of services that educate, support and build community awareness"*, with the vision *"a community **free of barriers for persons affected by epilepsy**."* PASS.
+  5. *Contact* — ⚠⚠ **CORRECTION, and it is the consequential one. The row gives "690 Hale Street, London, ON N5W 1H4" from the TVDSB SEAC handbook. The agency's own live Contact block gives: *"Mailing Address: **98 Centre St., St. Thomas, ON N5R 2Z7**"* and, stated twice, *"**Our office is only open by appointment only.**"*** The phone **519.433.4073** is confirmed and matches the row; email **info@epilepsyswo.ca** (rendered as a masked placeholder in the footer, readable in the header). Hours **Monday–Thursday 8:30 a.m.–4:30 p.m., Friday 8:30 a.m.–4:00 p.m.** **A caregiver sent to 690 Hale Street may find nothing.** Ship the St. Thomas mailing address and the appointment-only rule, keep the phone, and log the Hale Street address for a call. PASS on phone, CORRECTION on address.
+  6. *Current operation* — live 2026 events (below) and a live shop. ⚠ *"Copyright © **2024**"* in the footer — a stale copyright against live 2026 content; do not read it either way. PASS.
+- **What moved:**
+  - **⚠ CORRECTION (address)** — per test 5. **This is a case of a school-board document being the stale source, the same pattern as L096.**
+  - **⚠ COMPLETION (the programme set, none of which is in the row):** **Adult Services** — *Clinic To Community©*, **Peer-to-Peer Network**, **Project UPLIFT**, **Support Groups**, **Workplace Support**. **Children and Youth** — *Clinic To Community©*, **Classroom Presentations**, **M3-E Program: A Research Study**, **Student Support Program**, **YEP!**. **Programs for Educators** — **Teacher Tool Kit**. Classroom presentations are *"age-appropriate information about the brain, what a seizure is, and what to do if someone is having a seizure… online or in-person… **Ages 3+**."*
+  - **COMPLETION (scale claim, first-party):** *"There are approximately **300,000 Canadians living with Epilepsy**."*
+  - **COMPLETION (charity number and hours)** — per test 5; the row had neither.
+  - **CONFIRMED:** phone 519-433-4073; the SEAC seat; the "Epilepsy Support Centre" name survives as the alias domain.
+  - **Not confirmed:** the row names **Michelle Franklin** as Executive Director. That comes from the board handbook; I did not load the agency's Our Team page and **the name is not corroborated here.** Treat a named individual from a board document as short-half-life — the same caution as L151's "Nicole".
+- **Catchment, per municipality:**
+  - **City of London — YES** (tagged "London/Middlesex"; the London event is run annually).
+  - **All eight Middlesex municipalities — YES**, as part of "London/Middlesex". **Area-uniform.**
+  - Also: Windsor/Essex, Chatham-Kent, Sarnia/Lambton, and (by mailing address) St. Thomas/Elgin.
+  - ⚠ **But the office is in St. Thomas and appointment-only**, so "serving London/Middlesex" describes outreach and programmes, **not a walk-in door anywhere in the nine municipalities.** Say that plainly.
+- **Dated facts:** as of **2026-08-22** —
+  - **"Seize the Day – London", Sunday 27 September 2026, 10:00–14:00, 16033 Medway Rd, Arva ON N0M 1C0** — **has not happened**; phrase as upcoming. (⚠ Note the venue is in **Arva, Middlesex Centre** — the same rural road as SARI at 12659 Medway Rd.)
+  - **"Seize the Day – Windsor", Saturday 12 September 2026** — **has not happened.**
+  - **"Crowfest" 50/50 raffle, July 2 – September 19** — **currently running**; phrase as "runs until 19 September".
+  - News items dated **14 November 2025** and **4 September 2025** are archive; the footer *"Copyright © 2024"* is stale chrome.
+
+---
+
+### L190 Canadian Hearing Services — London Region
+- **VERDICT:** SHIP-WITH-CORRECTION — **the row models the shop and misses the free advocacy service, which is the one that matters to us.**
+- **Six tests:**
+  1. *Entity* — Canadian Hearing Services (CHS), a long-established provincial agency/charity; **southwesthealthline** records **`11984`** (Communication Devices Program), **`61245`** (General Support Services) and **`11982`** (the London Region organisation record) — all healthline family, plus the org's own `chs.ca` (200, 136,054 b). PASS.
+  2. *URLs* — ⚠ **the row's `urls` field is EMPTY.** Now typed and loaded on their own: `https://www.southwesthealthline.ca/displayService.aspx?id=11984` **200, 60,267 b**; `…?id=61245` **200, 58,989 b**; `…?id=11982` **200, 62,398 b**; `https://www.chs.ca/` **200**. The records name the first-party pages `chs.ca/shop-chs` and `chs.ca/service/general-support-services`. PASS after typing them.
+  3. *Catchment* — ⚠ **the row's catchment field is EMPTY** and the record states one explicitly: *"**Area Served: London, Middlesex, Bruce, Elgin, Grey, Huron, Lambton, Oxford, and Perth**."* **Both the city and the county are named.** PASS.
+  4. *In-population* — *"**People with hearing loss, or with an interest in hearing loss**"* (devices) and *"**People who are Deaf or hard of hearing**"* (general support). PASS.
+  5. *Contact* — confirmed and completed: **301 Oxford St W, Unit 4, London ON N6H 1S6** (Cherryhill Blvd and Oxford St W) · toll-free **1-866-518-0000** · **TTY 1-877-215-9530** · fax **1-855-259-8152** · **sales@chs.ca** (devices) and, **new, `generalsupportservices@chs.ca`** (advocacy) · **Mon–Fri 9am–5pm** · wheelchair accessible. ⚠ **Read the labels: `sales@chs.ca` is the store; it is NOT the address for help with forms.** PASS.
+  6. *Current operation* — record *"last completely updated on **September 9, 2025**"*. PASS.
+- **What moved:**
+  - **⚠⚠ COMPLETION — CHS London Region runs a SECOND programme that the row does not carry, and it is the Layer-1-relevant one. "General Support Services": *"Guidance, advocacy, support and counselling to Deaf and hard of hearing individuals who need assistance managing everyday life events such as **completing government forms, navigating systems**, and coping with hearing loss. Services include help with: **completing forms and applications · renewing driver's license and health card · navigating government services · attending meetings with yourself where additional support is needed**."*** That is form-filling and system navigation for a disabled person — precisely the job this project exists to help with — and the row models only the device store.
+  - **⚠ COMPLETION (cost) — the row's cost field is EMPTY and the two programmes are priced differently:** devices — *"**Cost of devices vary**"*; general support — *"**Support services are free** * set fees for devices and sign language interpreting services * **membership available**"*. **The advocacy is free; the interpreting is not.**
+  - **⚠ COMPLETION (route) — the row's field is EMPTY:** devices — *"**Call, fax, email * no referral required**"*; general support — *"**Call or email for appointment**"*. **No referral is needed for either** — unusual and worth saying.
+  - **⚠ COMPLETION (languages) — *"English * French * **American Sign Language (ASL)**"*, with *"French programs, publications, and website * French interpretation available upon request."*** ASL service is the whole point for part of this population and is absent from the row.
+  - **COMPLETION (what the device programme actually is):** *"**E-store** with a full range of technical devices which promote better communication… offers a full range of services **from initial consultation to installation and training**."* Note it is an e-store with an in-person service wrapper, not a walk-in shop.
+  - **CONFIRMED:** every contact detail in the row, and the September 9, 2025 update date.
+  - ⚠ **Corroboration caution:** `familyinfo.ca` and `informationlondon.ca` carry the same record under the same ids (`11984`, `11982`). **Same backend, different skins — one witness, not three.**
+- **Catchment, per municipality:**
+  - **City of London — YES, named.** **All eight Middlesex municipalities — YES**, named as "Middlesex". **Area-uniform**, and one of the few rows where the source names the city and the county separately and includes both.
+  - Also: Bruce, Elgin, Grey, Huron, Lambton, Oxford, Perth.
+  - ⚠ There is **one office, in London (301 Oxford St W)**, so a county family travels or is served remotely; the row should say the catchment is county-wide and the office is not.
+- **Dated facts:** record *"last completely updated on September 9, 2025"* — a maintenance stamp. No dated or future-effective service facts.
+
+---
+
+### L059 TVCC Adaptive Technology Service (ATS)
+- **VERDICT:** SHIP-WITH-CORRECTION — the row is right about the cost model and **empty on the four fields a family actually acts on**.
+- **Six tests:**
+  1. *Entity* — Thames Valley Children's Centre, the region's children's treatment centre. PASS.
+  2. *URLs* — ⚠ **the row's `urls` field is EMPTY** (the URL is buried in its contact field). `https://www.tvcc.on.ca/program/adaptive-technology-ats` **200, 31,585 b, loaded and read**. PASS after typing it.
+  3. *Catchment* — ⚠ **not stated on the page.** TVCC's general regional footprint applies but this programme publishes no catchment of its own. **SHIP-THIN at that grain** — and note the lesson from L058/L065: **TVCC's catchments differ by programme, so do not copy another one in.**
+  4. *In-population* — the row's `disability_hook` field is **EMPTY**; the page is concrete: *"Examples of equipment we build include **custom bath seats, slant boards for school work, wheelchair trays, and various positioning devices**. Examples of equipment that we modify include **school chairs, standers, bicycles, toboggans** etc."* Children and youth with positioning, mobility and access needs. PASS.
+  5. *Contact* — **519-685-8700 ext 53395 · ATS@tvcc.on.ca** confirmed (the site obfuscates the address as `ATS [at] tvcc.on.ca`). PASS.
+  6. *Current operation* — live page on a live, actively-maintained site (current banners and current-season listings elsewhere on it). PASS.
+- **What moved:**
+  - **⚠ COMPLETION (route) — the row's route field is EMPTY, and the answer is unusually good news: *"**Clients, families or therapists** interested in accessing our Adaptive Technology Services for any of the listed equipment **or for consultation and a quote** should call 519-685-8700 ext 53395 or email ATS@tvcc.on.ca."*** **A family can self-refer, and can ask for a quote before committing.** No physician referral, no DSO, no waitlist mentioned. In a batch full of gated doors this one is open, and the row does not say so.
+  - **⚠ COMPLETION (ages) — the row's field is EMPTY:** *"to support each **child and youth** to be their best"* — TVCC's population, so children and youth (see L058 for TVCC's stated 0–19/up-to-21 band).
+  - **COMPLETION (what it is):** *"We **design and custom make** equipment, to meet your specific needs. We also will **adapt commercially available equipment** as needed"*, working *"as a team with clients and families, and clinicians from across TVCC and the community."*
+  - **COMPLETION (related resources on the same page, all funding-relevant and none in the row):** *"**Funding for Mobility Equipment**"*, *"**Funding Guide**"*, *"Seating Appointment Guide"*, *"Tips for Wheelchair Users"*; and the sibling programmes **Seating and Mobility** and **Splinting and Casting**.
+  - **CONFIRMED verbatim, and completed with the sentence the row cut:** *"Equipment customization and fabrication are offered **at cost** for the technicians time and the supplies and materials. TVCC does not make a profit from the equipment, **and we strive to keep our costs as low as possible**."* And the funding list: *"Funding assistance for equipment may be available through a variety of sources, including **school boards, employer extended benefits, Easter Seals or Community and Social Services**."* ⚠ **Note "Easter Seals" here connects to L207** — the same charity is both a camp operator and an equipment funder, and a family should be told it is one registration.
+- **Catchment, per municipality:**
+  - **City of London — YES**, TVCC is here (the ATS workshop is at TVCC's London site).
+  - **All eight Middlesex municipalities — YES**, on TVCC's general regional footprint. **Area-uniform in practice**, but ⚠ **the page states no catchment**, so record it as "not stated; TVCC's regional footprint applies" rather than asserting one.
+  - ⚠ The binding gates are **cost (at-cost fabrication, unpriced) and finding a funder**, not municipality.
+- **Dated facts:** none published. *"At cost"* is a pricing rule with no figure — ship it as "priced at cost; ask for a quote", never with a number.
+
+---
+
+### L133 Learning Disabilities Association — London Region (LDA-LR)
+- **VERDICT:** SHIP-WITH-CORRECTION — **the row is empty on catchment, hook, ages, cost and route, and the site answers four of the five, including a fee-waiver offer.**
+- **Six tests:**
+  1. *Entity* — Learning Disabilities Association of London Region, **Charitable Registration Number 107605818 RR 0001** on its own live footer (CRA second witness), plus the TVDSB SEAC member table. PASS.
+  2. *URLs* — `https://www.ldalondon.ca` **200, 34,156 b, body read** (301s to the trailing-slash form). PASS.
+  3. *Catchment* — ⚠ **the site states NONE.** The name says "London Region"; the SEAC seat is TVDSB's (which spans London, Middlesex, Oxford and Elgin). **Record as unstated — the finder left the field empty and that is the honest answer.** SHIP-THIN.
+  4. *In-population* — the row's field is **EMPTY**; the site is explicit: *"**Learning disabilities (LDs) affect the way a person learns, remembers, understands and expresses information**… They interfere in obtaining and using important skills such as: Oral Language, Reading, Written Language, and Mathematics. **Learning Disabilities are a neurological and a lifelong condition that affect people with otherwise average or above average intelligence.**"* PASS.
+  5. *Contact* — ⚠ **CORRECTION AND COMPLETION.** The row gives *"(519) 438-6213"*; the site publishes *"**(519) 438-6213 ext. 5**"* — **the extension is part of the published number.** And the public-facing email is **`ldainfo@ldalondon.ca`**, which the row does not have (it carries only `ed@` and `supportgroup@`). Address **303 Richmond Street Unit 205, London ON N6B 2H8** confirmed. PASS after correction.
+  6. *Current operation* — live Squarespace site with active registration flows and a live programme catalogue; *"Each year, LDALR serves almost **1000 individuals, families, and professionals**."* ⚠ No date stamp on the page — currency rests on the live registration flow and the 2026 SEAC listing. PASS at medium.
+- **What moved:**
+  - **⚠ COMPLETION (cost) — the row's cost field is EMPTY, and the site both admits there ARE fees and publishes a waiver offer: *"**What happens if there is a cost barrier to my child accessing LDALR programs?** At LDA-LR, **we do not want our fees to act as a barrier to any family** registering for our programs. During the intake and registration for program phase, our staff would be pleased to discuss with you **the option of reducing or waiving fees**."*** No amounts are published. **Ship "programs are fee-based; ask about reduced or waived fees at intake" — that sentence is the whole value of this row for a low-income family.**
+  - **⚠ COMPLETION (route) — the row's field is EMPTY:** *"fill out a **New Client Registration Form** to help us get a better understanding of your child's needs. From there, a member of our team will reach out"*, and *"At the bottom of each program and camp page, there are corresponding links to our registration forms for **new clients and returning clients**. This is where you can find **a list of all required documents**."*
+  - **⚠ COMPLETION (the programme set, and the parent arm is the one the row misses entirely):** child and youth — **Academic Tutoring, Reading Programs, Writing Programs, Executive Functioning Programs, Pathways To Post-Secondary, Summer Camps**. **Parent Services — *"consultations, documentation analysis, **school advocacy**, **parent advocacy workshops**, and parent groups"*.** School advocacy and documentation analysis for a parent fighting an IEP is exactly the unmet need this project keeps finding.
+  - **COMPLETION (framing):** the *"**Trifecta of Beliefs**"* model — *"the three pillars that make up a student's support system: **the Parent/Family, the School, and the Community**."*
+  - **COMPLETION (charity number and scale)** — per tests 1 and 6.
+  - **CONFIRMED:** the address; the SEAC seat; `ed@ldalondon.ca` and `supportgroup@ldalondon.ca` remain valid role addresses from the board handbook, but **`ldainfo@` is the one the org publishes to the public**.
+- **Catchment, per municipality:**
+  - **City of London — YES** in substance: the office is at 303 Richmond Street and the organisation is named for London.
+  - **All eight Middlesex municipalities — NOT STATED, and I am not converting silence into an exclusion.** The TVDSB SEAC seat is board-wide, and TVDSB covers London, Middlesex, Oxford and Elgin — so a Strathroy or Dorchester family is plausibly inside "London Region", but **the organisation does not say so**. Write *"London Region; the site publishes no service-area boundary — ask when you register."*
+  - ⚠ Delivery is from one London office, so a county family travels unless programmes are offered remotely (not stated).
+  - ⚠ The binding gates are **fees (waivable on request) and a registration form**, not municipality.
+- **Dated facts:** none published on the site. Do not attach a year to any programme from this page.
+
+---
+
+## Batch 4 — roll-up
+
+**Counts (44 rows):** SHIP-WITH-CORRECTION **39** · SHIP **1** (L101, and it is genuinely clean —
+every quoted string read back word for word) · SHIP-THIN **2** (L022 recreation credit, no
+disability hook, routing knowledge; L016 INsite, own-site leg failed) · EDIT **2** (L083 and L096,
+neither a candidate as constructed) · REJECT **0** · ABSENCE **0** as a standalone verdict, though
+one absence was **re-tested and confirmed by paired probe** inside L159.
+
+**Movement: 43 of 44 rows moved = 97.7%.** Split: **41 rows (93.2%) moved by
+CORRECTION/COMPLETION**; **2 rows (4.5%) moved by REJECTION-class disposition** (L083 is an
+extractor artifact concealing two real finds; L096 is a verification task, not a candidate, and
+its register fields were copied from L139). **1 row (2.3%) was clean.** Completion beat rejection
+about **20 : 1**. **Zero rows were refuted as non-existent.**
+
+**City / County divergence: 23 of 44 rows (52%) give a different answer to a City of London family
+than to a Middlesex township family** — 19 of them a hard yes/no or a different-door difference
+(L007, L010, L011, L016, L022, L025, L035, L039, L070, L078, L079, L089, L099, L139, L151, L170,
+L183, L203, L211) and 4 an unstated-asymmetry where the source names London and is silent on the
+county (L126, L133, L198, L202). Consistent with the addendum's measured 56%.
+
+**Corroboration that collapsed to ONE backend: 5 rows.** L039 (`211ontario.ca` and
+`211southwest.ca` returned the *identical* 1,760-byte Cloudflare interstitial for record
+`97510508` — one backend, and it yielded no content at all) · L010 (`southwesthealthline` and
+`eriestclairhealthline` both serve record `16188`) · L190 (`southwesthealthline`, `familyinfo.ca`
+and `informationlondon.ca` all serve records `11984`/`11982`) · L041 (`cancer.ca` and
+`csl.cancer.ca` are one organisation, and the `csl` record is dead) · L096 (TVDSB's 2026/2027 plan
+and the 2021 handbook are the same legacy block reprinted twice, not two witnesses).
+
+**Dead or hostile URLs found, all re-measured today:** `csl.cancer.ca/en/Detail/db51b318-…`
+**200 with a "Service not found" body (4,253 b)** · `autismdogservices.ca/apply/` **404 at 115,906
+b** · `allandevery.ca/education-fund` **404 at 842,398 b** · `ldsa.ca/pages/bursaries` **404 at
+99,634 b** · `london.ca/…/dearness-home/support-and-services` **404 at 199,304 b, stamped 2020** ·
+`middlesex.ca/living-here/middlesex-county-connect` **404 at 90,279 b** ·
+`cfmws.ca/southwestern-ontario/support-to-families-with-special-needs` **404 at 231,496 b** ·
+`ontario.ca/page/provincial-and-demonstration-schools` **404 at 92,177 b** ·
+`autismontario.com/london` → `/chapters/london` **404 at 54,995 b** ·
+`westelgin.net/en/living-here/transit.aspx` **404 at 28,384 b, linked from Middlesex County's own
+Connections page** · `regionalsupport.on.ca/enhanced-community-response` **200 with an EMPTY
+body** · `swomfrc.ca` **200 at 1,187 b, "This site is under development"** · `rhac.ca` — **TLS
+failure on https, and over http it 200s and lands on an unrelated sports-club site.**
+**Not one of these would be caught by a status check or a byte-floor check.**

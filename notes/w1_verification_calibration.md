@@ -144,3 +144,67 @@ resolution.
 The fact was right and **the citation was wrong** — so anyone who checked our source would find a
 by-law that contradicts us. That is a failure mode the six-test bar exists to catch and that no
 amount of finder confidence would have surfaced.
+
+---
+
+# WAVE COMPLETE — all five areas, 895 rows verified
+
+| | rows | moved | completion | rejection | clean | comp:rej |
+|---|---:|---:|---:|---:|---:|---:|
+| waterloo (**not** subset) | 193 | 97% | 85.5% | 10.9% | 2.6% | 7.9 : 1 |
+| ottawa | 176 | 99% | — | — | — | 22.5 : 1 |
+| durham | 174 | 99% | — | — | — | 18.0 : 1 |
+| london | 176 | 99% | — | — | — | 42.5 : 1 |
+| niagara | 176 | 99% | — | — | — | 20.5 : 1 |
+| **ALL FIVE** | **895** | **98.5%** | **88.9%** | **5.4%** | **1.5%** | **16.6 : 1** |
+
+**Zero rows were refuted as non-existent, in any batch, in any area.** Across 895 rows and
+sixteen independent verifiers, not one thing a finder found turned out not to exist. What the
+finders got wrong was completeness, never existence — and that is the single clearest statement
+of what this pipeline is good at and what it is not.
+
+**The 17-of-17 calibration held at 52× its original sample.**
+
+Waterloo's lower ratio is the un-subset control: it still contained the `low`-confidence, `LEAD`
+and `OUT-OF-SCOPE` rows that the other four had filtered out before anyone paid to verify them.
+Same landscape, different denominator — see method item 132.
+
+## Four verifiers independently found the same tooling defect
+
+The brotli zero-byte 200 (method item 133) was measured by **four** batches across **three areas**
+— six hosts in London batch 1, nine in Niagara batch 4, three in Durham batch 3, and **eleven** in
+London batch 4, *including four rows' only URL*. It manufactured at least three false findings
+that were on their way to shipping, one of them a recorded "verified absence".
+
+That it was found four times independently, by agents who could not see each other's reports, is
+the strongest evidence in this wave that the six-test bar does what it is for.
+
+## What the corrections were — the answer to "was this worth it"
+
+Life-safety and money, repeatedly:
+
+- **two rows would have told a Deaf person to text 9-1-1**, where the source says plainly that no
+  cell phone can initiate a text session with a 9-1-1 centre
+- a transport row that **would have sent a wheelchair user to a service that refuses them**
+- a row that would have told caregivers to enrol a disabled family member in what is actually a
+  **taxi-plate licensing queue**
+- an archived row that would have sent developmentally disabled adults to a successor service
+  publishing *"cannot accommodate individuals who have a significant cognitive/intellectual
+  impairment as a primary diagnosis"*
+- a camp row saying *"100% donor-funded"* against a published **$2,500** full rate — and hiding an
+  adult service, since the real age band is **6–42**
+- **an 8% administrative fee** charged on managed Passport funds, published nowhere: $800 of
+  support not purchased on a $10,000 allocation
+- a housing benefit portable *"anywhere in Ottawa"* that the row called **anywhere in Ontario**
+- **two ODSP offices in a region where the register had one**
+- a **$620 grant whose deadline had passed three days earlier**, with the field left blank
+- burial assistance that **cannot be reimbursed once a funeral contract is signed**, said twice by
+  the source and never by the row
+
+## The honest residue
+
+**261 Ottawa · 117 Durham · 55 Niagara · 36 London rows are verified NOT AT ALL** — they are the
+spine-first deferred pile plus `low`/`LEAD`/`OUT-OF-SCOPE` rows. That is by design, not a gap:
+they were never going to fit the slice budget. But **~380 of them are evidenced candidates that a
+family will not be told about**, and that number belongs in the ship decision rather than in a
+footnote.
