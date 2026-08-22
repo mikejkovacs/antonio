@@ -1220,7 +1220,7 @@ number for an area not listed above.
 PROGRAMS (FEDERAL + PROVINCIAL — apply everywhere in Ontario)
 ==============================================================================
 
-# programs (73 rows)
+# programs (75 rows)
 
 --- prog_dtc (Disability Tax Credit)
   program_id: prog_dtc
@@ -3197,6 +3197,68 @@ PROGRAMS (FEDERAL + PROVINCIAL — apply everywhere in Ontario)
   apply_url: https://ronaldmcdonaldhousetoronto.ca/our-house/admission-requirements/
   contact_url: https://ronaldmcdonaldhousetoronto.ca/
   last_verified_date: 2026-08-19
+  confidence: high
+
+--- prog_ow_guide_dog_benefit (Guide Dog Benefit (Ontario Works))
+  program_id: prog_ow_guide_dog_benefit
+  name: Guide Dog Benefit (Ontario Works)
+  short_name: OW Guide Dog Benefit
+  plain_language_summary: If you are on Ontario Works and someone in your household has a disability and a dog certified as a guide, hearing or service dog, you are entitled to $84 a month for the dog's routine care. It is a mandatory benefit — once you show the certification, the office has to pay it. It counts per person, so two certified dogs in one household means two payments. Most people are never told it exists.
+  jurisdiction: provincial_on
+  administering_body: MCCSS policy; delivered by the local CMSM / DSSAB / First Nation OW Administrator
+  program_type: reimbursement_funding
+  acquisition_model: entitlement
+  age_min: 0
+  age_max: 65
+  gateway_program_id: prog_ow
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: income_and_assets
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnosis list. The gate is the DOG's certification, not the person's diagnosis: the dog must be certified as a guide, hearing or service dog by an accredited training facility. Under Ontario Works the person must also have a disability; under ODSP disability is already established by entitlement.
+  typical_annual_value_low: 1008
+  typical_annual_value_high: 2016
+  typical_annual_value_notes: $84/month = $1,008/year PER CERTIFIED DOG. Both directives say 'each member of the benefit unit', so a household with two certified dogs is entitled to two payments — which is why the high figure is 2x, not a range on one dog.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.ontario.ca/document/ontario-works-policy-directives/77-other-benefits
+  amount_url: https://www.ontario.ca/document/ontario-works-policy-directives/77-other-benefits
+  eligibility_url: https://www.ontario.ca/document/ontario-works-policy-directives/77-other-benefits
+  apply_url: https://www.ontario.ca/document/ontario-works-policy-directives/77-other-benefits
+  action_url: https://www.ontario.ca/document/ontario-works-policy-directives/77-other-benefits
+  appeal_window: Internal Review within 30 days → Social Benefits Tribunal.
+  program_mechanics: Tell the caseworker and provide verification of certification from an accredited training facility — a certificate from a designated facility, or the handler's registration card from Ontario's Ministry of the Attorney General. The amount is then added to the monthly payment. It is MANDATORY: once certification is verified the office must pay it. ⚠ NOBODY IS TOLD TO ASK. It is set provincially and delivered by the local office, and at least one service manager (York) does not publish it at all.
+  last_verified_date: 2026-08-21
+  confidence: high
+
+--- prog_odsp_guide_dog_benefit (Guide Dog Benefit (ODSP))
+  program_id: prog_odsp_guide_dog_benefit
+  name: Guide Dog Benefit (ODSP)
+  short_name: ODSP Guide Dog Benefit
+  plain_language_summary: If you are on ODSP and you have a dog certified as a guide, hearing or service dog, you are entitled to $84 a month toward the dog's routine care. You need verification of the certification from an accredited training facility. It counts per person in the benefit unit, so two certified dogs means two payments.
+  jurisdiction: provincial_on
+  administering_body: MCCSS — Ontario Disability Support Program
+  program_type: reimbursement_funding
+  acquisition_model: entitlement
+  age_min: 0
+  age_max: 65
+  gateway_program_id: prog_odsp
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: income_and_assets
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnosis list. The gate is the DOG's certification, not the person's diagnosis: the dog must be certified as a guide, hearing or service dog by an accredited training facility. Under Ontario Works the person must also have a disability; under ODSP disability is already established by entitlement.
+  typical_annual_value_low: 1008
+  typical_annual_value_high: 2016
+  typical_annual_value_notes: $84/month = $1,008/year PER CERTIFIED DOG. Both directives say 'each member of the benefit unit', so a household with two certified dogs is entitled to two payments — which is why the high figure is 2x, not a range on one dog.
+  application_lifecycle: ongoing_reimbursement
+  overview_url: https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/99-guide-dog-benefit
+  amount_url: https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/99-guide-dog-benefit
+  eligibility_url: https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/99-guide-dog-benefit
+  apply_url: https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/99-guide-dog-benefit
+  action_url: https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/99-guide-dog-benefit
+  appeal_window: Internal Review within 30 days → Social Benefits Tribunal.
+  program_mechanics: Tell the caseworker and provide verification of certification from an accredited training facility — a certificate from a designated facility, or the handler's registration card from Ontario's Ministry of the Attorney General. The amount is then added to the monthly payment. It is MANDATORY: once certification is verified the office must pay it. ⚠ NOBODY IS TOLD TO ASK. It is set provincially and delivered by the local office, and at least one service manager (York) does not publish it at all.
+  last_verified_date: 2026-08-21
   confidence: high
 
 

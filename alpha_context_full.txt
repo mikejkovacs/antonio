@@ -1428,7 +1428,7 @@ Layer Two does NOT change Layer One. Layer One tables and rows remain the canoni
 PROGRAMS
 ==============================================================================
 
-# programs (508 rows)
+# programs (510 rows)
 
 --- prog_dtc (Disability Tax Credit)
   program_id: prog_dtc
@@ -6704,7 +6704,7 @@ PROGRAMS
   contact_url: https://www.toronto.ca/community-people/employment-social-support/health-support/
   last_verified_date: 2026-08-19
   confidence: high
-  notes: Apply through the assigned OW caseworker; TESS 1-888-999-1142. Consumer page mod. 2026-05-13 carries the live $84 figure; directive updated 2022-09-28. Accredited-facility definition published: Blind Person's Rights Act list, ADI or IGDF members (guide dogs); ADI members (hearing/service dogs). THE LITIGATION LAYER, verified: Ontario v. Robinson-Cooke, 2024 ONSC 3556 (Div. Ct., 2024-07-18) upheld the HRTO finding that the accreditation requirement discriminates against people with mental-health disabilities; leave to appeal denied 2025-02-28 (COA-24-OM-0263). That case was against ODSP's parallel benefit, not the City's OW one — but the City publishes the identical gate as of May 2026. For an owner-trained service dog: apply anyway, keep the refusal in writing, ask a legal clinic — live ground, not settled ground. Refusals appealable: Appeals Review Unit 416-397-0292. Governing rule for the whole TESS menu: discretionary benefits 'can only be granted to persons in receipt of OW or Ontario Disability Support Program' — a low-income family NOT on OW/ODSP is routed to the Hardship Fund instead.
+  notes: ⚠ THE ENTITLEMENT IS PROVINCE-WIDE AND MANDATORY (O. Reg. 134/98 s.59 — see prog_ow_guide_dog_benefit). This row is Toronto's DELIVERY of it, not a Toronto-only program. Apply through the assigned OW caseworker; TESS 1-888-999-1142. Consumer page mod. 2026-05-13 carries the live $84 figure; directive updated 2022-09-28. Accredited-facility definition published: Blind Person's Rights Act list, ADI or IGDF members (guide dogs); ADI members (hearing/service dogs). THE LITIGATION LAYER, verified: Ontario v. Robinson-Cooke, 2024 ONSC 3556 (Div. Ct., 2024-07-18) upheld the HRTO finding that the accreditation requirement discriminates against people with mental-health disabilities; leave to appeal denied 2025-02-28 (COA-24-OM-0263). That case was against ODSP's parallel benefit, not the City's OW one — but the City publishes the identical gate as of May 2026. For an owner-trained service dog: apply anyway, keep the refusal in writing, ask a legal clinic — live ground, not settled ground. Refusals appealable: Appeals Review Unit 416-397-0292. Governing rule for the whole TESS menu: discretionary benefits 'can only be granted to persons in receipt of OW or Ontario Disability Support Program' — a low-income family NOT on OW/ODSP is routed to the Hardship Fund instead.
   appeal_window: Refusal appealable — Appeals Review Unit 416-397-0292.
 
 --- prog_toronto_medical_transportation (Medical Transportation Benefit (Toronto Ontario Works))
@@ -15156,6 +15156,72 @@ PROGRAMS
   confidence: medium
   notes: SIBLING-ANALOGUE FIND (R1, 2026-08-20), grain closed across ALL NINE York municipalities before authoring — five of six covered areas carried an accessible-parking row and York carried none. SIX NAMED VERIFIED ABSENCES, recorded because 'no row' and 'no programme' read the same to a model and only one of them is an answer: Markham (By-law 2005-188 §11 restrictive; §11(3) presumes a fee) · Newmarket (2019-63 §14; §4 exemptions are emergency/Town vehicles only) · Vaughan (own news page, no privilege of any kind) · Georgina (2023-0087 recites the Municipal Act power to exempt permit holders and never exercises it) · King (2005-36 Part 31 restrictive, and Schedule A Part 9 'Disabled Persons Parking – Designated Areas' is an EMPTY TABLE) · Whitchurch-Stouffville (2008-114-PR §20). ⚠⚠ THE ANTI-GOUGING TRAP, and it nearly produced two false EXISTS: search snippets for Markham, King and Whitchurch-Stouffville surface 'No fee shall be charged for the use of a designated accessible parking space' with the qualifier 'IN EXCESS OF THAT FEE CHARGED TO OTHER MEMBERS OF THE GENERAL PUBLIC' truncated off. Read whole, it presumes the permit holder pays. Never quote that clause from a snippet. ⚠ AURORA IS WHY THE BY-LAWS HAD TO BE READ: Aurora's website publishes no privilege at all, only the $425 misuse penalty. The five designated spaces exist ONLY in Schedule VI. A fetch-only or webpage-only pass would have recorded a false absence here. CONFIDENCE IS MEDIUM AND THE MEDIUM LEG IS AURORA'S CURRENCY: the Schedule VI PDF carries no consolidation date and Aurora publishes amendments separately, so a space could have moved. The six absences and Richmond Hill are high. Closes with one call to Aurora By-law Services, 905-727-1375. Also unresolved: whether Aurora's town-wide 2 a.m.–6 a.m. winter ban (§5.2, Nov 15 – Apr 15, no permit-class exemption) overrides Schedule VI's 'Anytime' — the conservative reading (ban applies) is what the served prose implies. CHANNELS: vaughan.ca is browser-lane-only (403 to every fetch lane); georgina.ca/living-here/parking/parking-regulations returns Access denied in a real browser too — an unpublished page, not a bot block, and the live page is /living-here/parking. TENSE RULE: East Gwillimbury's sentence names the pilot's start date and tells the reader to confirm, so it reads true whether the pilot ends, continues or is made permanent.
   alt_action_urls: https://www.eastgwillimbury.ca/en/government/parking-and-idling-control.aspx|https://www.aurora.ca/town-services/parking/|https://www.markham.ca/about-city-markham/city-hall/bylaw/parking|https://www.newmarket.ca/roads-transportation/parking|https://www.georgina.ca/living-here/parking|https://www.king.ca/parkingFAQ|https://www.townofws.ca/live/roads-parking-and-traffic/parking/
+
+--- prog_ow_guide_dog_benefit (Guide Dog Benefit (Ontario Works))
+  program_id: prog_ow_guide_dog_benefit
+  name: Guide Dog Benefit (Ontario Works)
+  short_name: OW Guide Dog Benefit
+  plain_language_summary: If you are on Ontario Works and someone in your household has a disability and a dog certified as a guide, hearing or service dog, you are entitled to $84 a month for the dog's routine care. It is a mandatory benefit — once you show the certification, the office has to pay it. It counts per person, so two certified dogs in one household means two payments. Most people are never told it exists.
+  jurisdiction: provincial_on
+  administering_body: MCCSS policy; delivered by the local CMSM / DSSAB / First Nation OW Administrator
+  program_type: reimbursement_funding
+  acquisition_model: entitlement
+  age_min: 0
+  age_max: 65
+  gateway_program_id: prog_ow
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: income_and_assets
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnosis list. The gate is the DOG's certification, not the person's diagnosis: the dog must be certified as a guide, hearing or service dog by an accredited training facility. Under Ontario Works the person must also have a disability; under ODSP disability is already established by entitlement.
+  typical_annual_value_low: 1008
+  typical_annual_value_high: 2016
+  typical_annual_value_notes: $84/month = $1,008/year PER CERTIFIED DOG. Both directives say 'each member of the benefit unit', so a household with two certified dogs is entitled to two payments — which is why the high figure is 2x, not a range on one dog.
+  application_lifecycle: ongoing_reimbursement
+  legislation_reference: Ontario Works Act, 1997; O. Reg. 134/98 s.59 (policy directive 7.7)
+  overview_url: https://www.ontario.ca/document/ontario-works-policy-directives/77-other-benefits
+  amount_url: https://www.ontario.ca/document/ontario-works-policy-directives/77-other-benefits
+  eligibility_url: https://www.ontario.ca/document/ontario-works-policy-directives/77-other-benefits
+  apply_url: https://www.ontario.ca/document/ontario-works-policy-directives/77-other-benefits
+  last_verified_date: 2026-08-21
+  confidence: high
+  notes: MANDATORY benefit, quoted verbatim from directive 7.7: 'Each member of the benefit unit who, due to a disability, has a specially trained dog certified for use as a guide, hearing or service dog by an accredited training facility is eligible for an amount of $84 per month to assist with the costs for the routine care of the dog.' Previously carried ONLY as prog_toronto_guide_dog_benefit and inside York's unpublished-benefits row — i.e. invisible in every other covered area. Found by the Niagara pass-2 finder, W1.
+  action_url: https://www.ontario.ca/document/ontario-works-policy-directives/77-other-benefits
+  appeal_window: Internal Review within 30 days → Social Benefits Tribunal.
+  program_mechanics: Tell the caseworker and provide verification of certification from an accredited training facility — a certificate from a designated facility, or the handler's registration card from Ontario's Ministry of the Attorney General. The amount is then added to the monthly payment. It is MANDATORY: once certification is verified the office must pay it. ⚠ NOBODY IS TOLD TO ASK. It is set provincially and delivered by the local office, and at least one service manager (York) does not publish it at all.
+
+--- prog_odsp_guide_dog_benefit (Guide Dog Benefit (ODSP))
+  program_id: prog_odsp_guide_dog_benefit
+  name: Guide Dog Benefit (ODSP)
+  short_name: ODSP Guide Dog Benefit
+  plain_language_summary: If you are on ODSP and you have a dog certified as a guide, hearing or service dog, you are entitled to $84 a month toward the dog's routine care. You need verification of the certification from an accredited training facility. It counts per person in the benefit unit, so two certified dogs means two payments.
+  jurisdiction: provincial_on
+  administering_body: MCCSS — Ontario Disability Support Program
+  program_type: reimbursement_funding
+  acquisition_model: entitlement
+  age_min: 0
+  age_max: 65
+  gateway_program_id: prog_odsp
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: income_and_assets
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnosis list. The gate is the DOG's certification, not the person's diagnosis: the dog must be certified as a guide, hearing or service dog by an accredited training facility. Under Ontario Works the person must also have a disability; under ODSP disability is already established by entitlement.
+  typical_annual_value_low: 1008
+  typical_annual_value_high: 2016
+  typical_annual_value_notes: $84/month = $1,008/year PER CERTIFIED DOG. Both directives say 'each member of the benefit unit', so a household with two certified dogs is entitled to two payments — which is why the high figure is 2x, not a range on one dog.
+  application_lifecycle: ongoing_reimbursement
+  legislation_reference: Ontario Disability Support Program Act, 1997; O. Reg. 222/98 s.44(1)5 (policy directive 9.9)
+  overview_url: https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/99-guide-dog-benefit
+  amount_url: https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/99-guide-dog-benefit
+  eligibility_url: https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/99-guide-dog-benefit
+  apply_url: https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/99-guide-dog-benefit
+  last_verified_date: 2026-08-21
+  confidence: high
+  notes: Legislative authority s.44(1)5 of O. Reg. 222/98; $84/month. Acceptable verification includes a certificate from a designated training facility or the handler's registration card from Ontario's Ministry of the Attorney General. Layer 1 carried NOTHING for ODSP before W1 — the single most likely holder of a certified guide dog had no row in any area.
+  action_url: https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/99-guide-dog-benefit
+  appeal_window: Internal Review within 30 days → Social Benefits Tribunal.
+  program_mechanics: Tell the caseworker and provide verification of certification from an accredited training facility — a certificate from a designated facility, or the handler's registration card from Ontario's Ministry of the Attorney General. The amount is then added to the monthly payment. It is MANDATORY: once certification is verified the office must pay it. ⚠ NOBODY IS TOLD TO ASK. It is set provincially and delivered by the local office, and at least one service manager (York) does not publish it at all.
 
 
 ==============================================================================
@@ -26712,7 +26778,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: Thames Valley DSB|London District Catholic DSB|CS Viamonde|CSC Providence
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- Ajax
@@ -26730,7 +26796,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: Durham DSB|Durham Catholic DSB|CS Viamonde|CSC MonAvenir
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- Barrie
@@ -26763,7 +26829,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: Durham DSB|Durham Catholic DSB|CS Viamonde|CSC MonAvenir
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- Cambridge
@@ -26781,7 +26847,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: WRDSB|WCDSB|CS Viamonde|CSC MonAvenir
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- Clarington
@@ -26799,7 +26865,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: Durham DSB|Durham Catholic DSB|CS Viamonde|CSC MonAvenir
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- Fort Erie
@@ -26817,7 +26883,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: DSBN|Niagara Catholic DSB|CS Viamonde|CSC MonAvenir
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- Grimsby
@@ -26835,7 +26901,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: DSBN|Niagara Catholic DSB|CS Viamonde|CSC MonAvenir
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- Kitchener
@@ -26853,7 +26919,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: WRDSB|WCDSB|CS Viamonde|CSC MonAvenir
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- Lincoln
@@ -26871,7 +26937,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: DSBN|Niagara Catholic DSB|CS Viamonde|CSC MonAvenir
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- London
@@ -26888,7 +26954,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: Thames Valley DSB|London District Catholic DSB|CS Viamonde|CSC Providence
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- Lucan Biddulph
@@ -26906,7 +26972,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: Thames Valley DSB|London District Catholic DSB|CS Viamonde|CSC Providence
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- Middlesex Centre
@@ -26924,7 +26990,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: Thames Valley DSB|London District Catholic DSB|CS Viamonde|CSC Providence
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- Newbury
@@ -26940,7 +27006,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: Thames Valley DSB|London District Catholic DSB|CS Viamonde|CSC Providence
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- Niagara Falls
@@ -26958,7 +27024,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: DSBN|Niagara Catholic DSB|CS Viamonde|CSC MonAvenir
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- Niagara-on-the-Lake
@@ -26976,7 +27042,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: DSBN|Niagara Catholic DSB|CS Viamonde|CSC MonAvenir
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- North Dumfries
@@ -26994,7 +27060,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: WRDSB|WCDSB|CS Viamonde|CSC MonAvenir
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- North Middlesex
@@ -27012,7 +27078,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: Thames Valley DSB|London District Catholic DSB|CS Viamonde|CSC Providence
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- Orillia
@@ -27045,7 +27111,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: Durham DSB|Durham Catholic DSB|CS Viamonde|CSC MonAvenir
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- Ottawa
@@ -27062,7 +27128,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: OCDSB|OCSB|CEPEO|CECCE
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- Pelham
@@ -27080,7 +27146,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: DSBN|Niagara Catholic DSB|CS Viamonde|CSC MonAvenir
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- Pickering
@@ -27098,7 +27164,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: Durham DSB|Durham Catholic DSB|CS Viamonde|CSC MonAvenir
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- Port Colborne
@@ -27116,7 +27182,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: DSBN|Niagara Catholic DSB|CS Viamonde|CSC MonAvenir
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- Scugog
@@ -27134,7 +27200,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: Durham DSB|Durham Catholic DSB|CS Viamonde|CSC MonAvenir
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- Southwest Middlesex
@@ -27152,7 +27218,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: Thames Valley DSB|London District Catholic DSB|CS Viamonde|CSC Providence
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- St. Catharines
@@ -27170,7 +27236,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: DSBN|Niagara Catholic DSB|CS Viamonde|CSC MonAvenir
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- Strathroy-Caradoc
@@ -27188,7 +27254,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: Thames Valley DSB|London District Catholic DSB|CS Viamonde|CSC Providence
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- Thames Centre
@@ -27206,7 +27272,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: Thames Valley DSB|London District Catholic DSB|CS Viamonde|CSC Providence
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- Thorold
@@ -27224,7 +27290,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: DSBN|Niagara Catholic DSB|CS Viamonde|CSC MonAvenir
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- Uxbridge
@@ -27242,7 +27308,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: Durham DSB|Durham Catholic DSB|CS Viamonde|CSC MonAvenir
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- Wainfleet
@@ -27259,7 +27325,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: DSBN|Niagara Catholic DSB|CS Viamonde|CSC MonAvenir
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- Waterloo
@@ -27277,7 +27343,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: WRDSB|WCDSB|CS Viamonde|CSC MonAvenir
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- Welland
@@ -27295,7 +27361,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: DSBN|Niagara Catholic DSB|CS Viamonde|CSC MonAvenir
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- Wellesley
@@ -27312,7 +27378,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: WRDSB|WCDSB|CS Viamonde|CSC MonAvenir
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- West Lincoln
@@ -27330,7 +27396,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: DSBN|Niagara Catholic DSB|CS Viamonde|CSC MonAvenir
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- Whitby
@@ -27348,7 +27414,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: Durham DSB|Durham Catholic DSB|CS Viamonde|CSC MonAvenir
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- Wilmot
@@ -27366,7 +27432,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: WRDSB|WCDSB|CS Viamonde|CSC MonAvenir
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 --- Woolwich
@@ -27384,7 +27450,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: WRDSB|WCDSB|CS Viamonde|CSC MonAvenir
   last_verified_date: 2026-08-21
   confidence: high
-  notes: Spine row (session S1): carried so the system recognises the place name. No local tier yet — service_area and the regional-body columns (cmsm, dso_region, oh_athome_region, ctc_name, school_boards) are filled when the area is onboarded, which is also when `covered` flips to true.
+  notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
 
