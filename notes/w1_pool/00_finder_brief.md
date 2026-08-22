@@ -265,3 +265,28 @@ ENDED but still had a live-looking page. Aim at those, not at the obvious front 
 Return a TERSE summary to the orchestrator: counts by confidence, the 3 most valuable finds,
 anything you could not settle, your tool-call count, sub-agents spawned, and whether you ran
 out of search. **Your final text is data for the orchestrator, not a message to a human.**
+
+
+---
+
+## ⚠ BEFORE YOU REPORT: run the ingest tool against your own file (added 2026-08-21)
+
+```
+python3 scripts/w1_extract_pool_candidates.py --area <your-area> --dry-run
+```
+
+Check that the things you wrote appear in its output. **This is not optional and it costs one
+call.**
+
+**Why.** This wave measured ~204 KB of finished, evidenced finder work that never reached the
+register — one 46 KB file covering five axes contributed zero rows. The causes were all
+mechanical: heading depth, a `⭐ CANDIDATE — ` label eating the name, a meta-word filter, a
+"gap" row read as proof of presence. Eight distinct defects.
+
+**A finder cannot detect this by reading their own file.** The file looks perfect. It IS perfect.
+The disagreement is at the ingest step, and only the ingest step can show it to you.
+
+In pass 2 exactly one finder ran this check before reporting and caught three defects in its own
+headings; two others discovered afterwards that their blocks had been invisible. The extractor
+also now prints any file that holds 3+ candidate-shaped blocks and has never contributed a row —
+if your file is on that list, something is wrong and it is worth ten minutes.
