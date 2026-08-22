@@ -71,3 +71,34 @@ Put to the owner as a spend fork against the 71M-effective-tokens-per-area measu
 The bar being held is the receipts, not the pass count. What must not happen is an area shipping
 with an asserted convergence it did not earn — which is precisely the defect this file exists to
 record.
+
+
+---
+
+## Pass 2 complete — 2026-08-21
+
+All five finders returned. Registers **986 → 1,367 rows**.
+
+```
+  ottawa    p1:+418 -> p2:+73 -> p3:+13   NOT CONVERGED (p3: 13 new, 4 high)
+  durham    p1:+264 -> p2:+17             NOT CONVERGED (p2: 17 new, 10 high)
+  waterloo  p1:+171 -> p2:+21             NOT CONVERGED (p2: 21 new,  6 high)
+  london    p1:+158 -> p2:+17             NOT CONVERGED (p2: 17 new,  8 high)
+  niagara   p1:+184 -> p2:+30             NOT CONVERGED (p2: 30 new, 16 high)
+```
+
+**No area is dry, and per the owner's decision that is not a blocker** — one more pass, then
+verify, with each area's convergence state named honestly. These curves ARE that honest label:
+every area ships as *swept-twice, not converged*, and no area borrows Hamilton's word.
+
+**But most of pass 2's growth was not new research.** The finders' dominant finding was that the
+ingest step had been discarding finished work — ~204 KB across three areas invisible on heading
+depth alone, 44 headings collapsed to the word "CANDIDATE", 14 blocks killed by a meta-word
+filter, and a gap record suppressing the very find it recorded as missing (method item 125).
+**The p2 numbers above are therefore a floor on what pass 1 actually found, not a measure of
+what pass 2 added.** Convergence cannot be judged until the ingest defects stop moving — they
+are now frozen under eight probes.
+
+**Next: the critic, then verification.** Cross-cutting findings that touch the six already-covered
+areas are in `w1_pass2_cross_cutting.md` — the guide-dog benefit defect is the one to act on
+before shipping.

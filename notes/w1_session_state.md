@@ -257,3 +257,28 @@ this is a real spend fork and was put to the owner rather than absorbed silently
 
 **Nothing downstream should start until that is answered** — the critic, verification, the grid,
 the scenarios and both gates all sit behind convergence.
+
+
+---
+
+# ANCHOR — pass 2 complete, 2026-08-21
+
+`python3 scripts/w1_convergence_report.py` · `python3 scripts/w1_extract_pool_candidates.py --prove`
+
+**Registers: ottawa 504 · durham 281 · waterloo 193 · london 175 · niagara 214 = 1,367 rows.**
+All `VERIFY-FIRST`, none dispositioned. Extraction is idempotent (keyed on provenance) and eight
+fixture-based probes guard the eight defects the tool has had.
+
+**Owner decision in force:** one more pass, then verify; honest per-area convergence labels.
+Pass 2 is that pass. **Next is the critic, then verification.**
+
+**Carry into the critic and verification:**
+- `notes/w1_pass2_cross_cutting.md` — the guide-dog benefit is a live Layer 1 defect affecting
+  ALL six covered areas; two refuted absences and the provider-set rule; the CDN block biased
+  against stigmatised-serving bodies; two new zero-cost enumeration instruments.
+- `notes/w1_slice_budget_projection.md` — Ottawa breaches BOTH the 120K slice and the 400K
+  served-prefix budgets; it fits under ~212 shipped rows.
+- `notes/w1_symmetry_worklist.md` — 21 (area × service-system) cells, all unserved; plus
+  Hamilton's missing CMSM row.
+- `notes/w1_finding_rgi_additional_bedroom.md` — a request-only entitlement in 0 of 508 programs.
+- Gate cost is **~$45–54 for two gates**, measured, against the brief's ~$10.
