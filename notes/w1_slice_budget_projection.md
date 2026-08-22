@@ -63,3 +63,39 @@ split Ottawa into sub-areas with their own slices; or ship Ottawa shallower than
 supports. **The third is the one to refuse** — it would mean discarding verified receipts to fit
 a budget, which inverts the entire bar this wave is held to. Owner's call, at the gate, on
 measured numbers rather than these projected ones.
+
+---
+
+## Update: Ottawa breaches the SERVED PREFIX budget too
+
+`python3 scripts/w1_gate_cost_estimate.py` computes the served prefix (core + slice) from the
+live build. Projecting the five W1 areas at 64% ship and 763 tok/row:
+
+| area | projected served prefix | budget |
+|---|---:|---|
+| **ottawa** | **423,912** | ⚠ over the **400,000** fail budget |
+| simcoe | 355,948 | under |
+| hamilton | 354,562 | under |
+| york | 340,712 | under |
+| peel | 328,518 | under |
+
+So Ottawa breaches **two** budgets at the high end, not one: the 120,000 slice budget and the
+400,000 served prefix. The prefix is the harder of the two — it is what a family in Ottawa is
+actually served on **every turn**, and core being in budget and the slice being in budget does
+not make their sum servable. Core is 237,740 and flat in geography by construction, so Ottawa
+has roughly 162,000 tokens of slice before the prefix fails — call it ~212 rows.
+
+**Ottawa fits under ~212 shipped rows and fails above it.** That is the number to watch as
+verification lands, and it is a good deal tighter than the slice budget alone suggested.
+
+## Gate cost — measured, and 4.5× the session brief's figure
+
+From the last paid two-arm run (2026-08-11, 49 tests): sharded $0.124/test, full-context control
+$0.186/test. For a 70-scenario suite at today's context sizes, **one two-arm gate ≈ $22.48**, so
+**two gates ≈ $45**. Once the W1 areas hold rows and the suite grows to ~80 scenarios,
+**one gate ≈ $27, two ≈ $54.**
+
+The W1 session brief estimated **~$10** for the wave gate. That was low by roughly 4.5×, and the
+gap is not inflation — it is that the brief predated both the suite growing to 70 scenarios and
+the decision to run two full-coverage gates. **The control arm's rate is a FLOOR**: it is not
+scaled here, because how thick each control is depends on how the two gates split the areas.
