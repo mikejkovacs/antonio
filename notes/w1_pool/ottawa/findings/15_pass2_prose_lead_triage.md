@@ -36,8 +36,16 @@ Only **A — REAL CANDIDATE** verdicts appear in this file. B / C / UNRESOLVED v
 > `ottawa_pool_v2.csv`. Their headings are left ACCURATE rather than reworded to defeat the
 > matcher; **register them by hand.**
 
+> **A fourth, separate suppression path — checked and cleared.** `parse_blocks()` also drops any
+> heading matching its `META` regex, and the word **"blocks"** is in that list. The Shared Care
+> heading originally read *"…0 blocks, 0 register rows, 0 repo rows"* and was **doubly** invisible:
+> META-dropped *and* token-suppressed. The heading has been reworded (its meaning unchanged) so
+> only the token suppression remains. **All 11 headings are now META-clean; three remain
+> token-suppressed and must be registered by hand.**
 
-### City of Ottawa Shared Care — the free 1:1 camp-integration worker; 7 finder files name it, 0 blocks, 0 register rows, 0 repo rows
+
+
+### City of Ottawa Shared Care — the free 1:1 camp-integration worker named in seven finder files and carried by no row anywhere
 - **What it is:** A named City of Ottawa programme that assigns a one-to-one integration support worker so a child with a disability can attend a City summer camp or PA-Day camp. It is a component *inside* the Inclusive Recreation unit the register already carries — but it is the component with its own ages, its own rationing rule and its own separate registration step, none of which any carried row holds.
 - **Who runs it:** City of Ottawa, Recreation, Cultural and Facility Services — Inclusive Recreation unit (municipal, direct delivery).
 - **Which municipality:** City of Ottawa (single-tier), delivered by district — East / Central / South / West.
