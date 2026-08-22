@@ -1266,3 +1266,928 @@ own); page bodies were then fetched and read as text. Browser-only hosts (`vswr.
   519-662-5174.
 
 ---
+### W121 Brain Injury Association Waterloo Wellington (BIAWW)
+- **VERDICT:** SHIP-WITH-CORRECTION — ⚑ **the carried postal code is wrong and the hours are wrong**
+- **Six tests:**
+  1. *Entity* — own domain + a healthline record (213743, 6-digit). Two backends. PASS.
+  2. *URLs* — ⚑ I reproduce the finder's finding: **`biaww.com` → 301 → `https://www.biaww.org/`**,
+     200 (194,092 B, read). PASS. ⚑ **But see the email correction — the redirect does NOT mean
+     the `.com` is dead.**
+  3. *Catchment* — healthline: *"Waterloo Region and Wellington County areas"*. The org's own name
+     says the same. Not resolved to municipalities by either source.
+  4. *In-population* — PASS: *"adults living with the effects of an acquired brain injury"*, plus
+     a distinct **Caregiver Programs** stream (its own nav section: *Caregivers · Caregiver Program
+     for Parents · Family Caregivers: Introduction to Brain Injury*) — which is directly this
+     project's user and is the best thing in the row.
+  5. *Contact* — **226 747-6246** confirmed first-party. ⚠ address and hours corrected below.
+  6. *Current operation* — ⚠ **mixed.** The footer reads *"**Copyright 2024**"*, but the site's own
+     Events archive is labelled *"2024/2025/2026"* and the healthline record says *"last completely
+     updated April 20, 2026"*. Maintained, unevenly. MEDIUM.
+- **What moved:**
+  - **⚑ POSTAL CODE — both sides quoted, and the index is wrong:**
+    - **Finder / register (from wwhealthline 213743):** *"41 River Rd E, Unit 1, Kitchener, ON
+      **N2B 3G3**"*.
+    - **BIAWW's own site, twice, in the header block and again in the footer:** *"**1-41 River Rd.
+      E., Kitchener, On N2B 2G3**"* and *"1-41 River Road East, Kitchener, ON **N2B 2G3**"*.
+    **N2B 2G3, not N2B 3G3.** A postal code is what a mapping app routes on and what a
+    Wheelchair-taxi booking uses. First-party wins.
+  - **⚑ HOURS — the index says walk in, the org says call first:**
+    - **Finder / register:** *"Mon 10am-4pm"*.
+    - **BIAWW's own site:** *"**Our staff are working flexible hours. If you are planning to drop
+      by, please call ahead to make sure we're here!**"*
+    Shipping "Mon 10am-4pm" sends someone with a brain injury on a trip to a locked door.
+  - **⚑ THE EMAIL AND THE WEBSITE ARE ON DIFFERENT DOMAINS, AND "STORE THE .ORG" WOULD BREAK THE
+    EMAIL.** The finder's instruction — *"the index publishes the `.com`; **store the `.org`**"* —
+    is right **for the website only**. I checked DNS: **`biaww.com` has an MX record
+    (`biaww-com.mail.protection.outlook.com`); `biaww.org` has NO MX record at all.** So
+    `info@biaww.com` is the live mailbox and `info@biaww.org` would bounce. **Website `.org`,
+    email `.com`** — and the row must say so, or a future "consistency" fix will break it.
+  - **The programme set is far richer than the healthline extract and the row should say what is
+    actually offered.** From BIAWW's own navigation: **Survivor Programs** (Art Programs — greeting
+    cards, Unmasking Brain Injury, acrylic paint pouring, fused glass, ceramics, brain art;
+    **Brain Connect / Device Program**, Tech Talks, Tech Guides, Tech Videos; **Fraud Awareness and
+    Financial Literacy**; Brain Makers), **Support Groups** (drop-in groups, **Peer Support
+    Program**, **Young Brain Circle** with stress management, pain management, social relationships
+    and communication, apps and technology, mindfulness), **Caregiver Programs** (three named),
+    and **Community Programs** (Lidz on Kidz helmets and education by grade band, **Seniors-Brain
+    Link**, an **IPV Program**). A **Device Program** and a **fraud/financial-literacy** stream for
+    ABI survivors are unusual and are exactly the kind of thing families never find.
+  - **Confirmed exactly:** the ABI population and eligibility, the peer-support and art-therapy
+    streams, Lidz on Kidz, *"Varies per program"* on cost, and 226-747-6246.
+- **Catchment, per municipality:** Waterloo Region **and** Wellington County per both sources —
+  **not resolved to municipalities by either.** The single office is in **Kitchener**. Do not
+  write "all seven"; write "region-wide by the organisation's own description, one Kitchener
+  office, township reach unverified".
+- **Dated facts:** none. The © 2024 footer against a 2026 events archive is a currency caveat to
+  carry, not a date to ship.
+
+---
+
+### W126 Vision Loss Rehabilitation Canada — Kitchener
+- **VERDICT:** SHIP-WITH-CORRECTION — ⚑ **the register invites a family to "walk into" an
+  appointment-only office**
+- **Six tests:**
+  1. *Entity* — ⚑ **the register cites ONE witness (wwhealthline 208459) and carries NO url field
+     at all.** I supplied the second: VLRC's own national location list. PASS **after** my work,
+     not as submitted.
+  2. *URLs* — ⚑ **the row has none, and the domain in its contact field is not a website.**
+     `vlrehab.ca` **has no A record and does not resolve to a site**; the live web domain is
+     **`visionlossrehab.ca`** (200). ⚠ **Do not "fix" the email to match:** `vlrehab.ca` **does**
+     have an MX record (`vlrehab-ca.mail.protection.outlook.com`), so `info@vlrehab.ca` is a live
+     mailbox on a domain with no website. Both facts must be in the row.
+     Verified page: `https://visionlossrehab.ca/en/locations` 200, Ontario section read in full.
+  3. *Catchment* — a Kitchener office within VLRC's national network. Not stated as a catchment by
+     either source; VLRC serves by referral across Ontario.
+  4. *In-population* — PASS: *"Rehabilitation and healthcare services for people with low
+     vision"*, independent-living and assistive-device training.
+  5. *Contact* — **1-844-887-8572** and **fax 519-742-4003** confirmed first-party. ⚑ **Note what
+     this means: every Ontario VLRC office publishes the same national toll-free number.** There
+     is **no local Kitchener phone.** The office is local; the intake is not.
+  6. *Current operation* — listed on VLRC's own current national locations page. PASS.
+- **What moved:**
+  - **⚑ THE MOST CONSEQUENTIAL CORRECTION IN THIS ROW. Both sides quoted:**
+    - **Finder / register:** *"a real staffed office with a street address, hours"*, hours
+      *"Mon–Fri 8:30am–4:30pm"*, and — in the `already_carried` note — *"**A Waterloo family now
+      has a local VLRC office to walk into**"* for a new CNIB Card application.
+    - **VLRC's own locations page, for Kitchener and for every one of its Ontario offices:**
+      *"Hours: **Services by Appointment**, Monday to Friday, 8:30 - 4:30."*
+    **You cannot walk in.** The register's sentence is an explicit invitation to do the one thing
+    the source rules out, and it is attached to a *carried* row (`prog_cnib_card`) — so the error
+    would propagate. Correct to: *"a VLRC office at 31 Kingsbury Dr, Kitchener; **services by
+    appointment only**, Monday to Friday 8:30–4:30 — call 1-844-887-8572 to arrange."*
+  - **Address, minor but worth matching the source:** the finder has *"Unit 113"*; VLRC publishes
+    *"**Suite 113**"* — **31 Kingsbury Dr, Suite 113, Kitchener ON N2A 0K5**. Both resolve; use the
+    operator's.
+  - **The accessibility details are single-witness and must stay attributed.** *"Braille labelling
+    of rooms and talking elevators"* and wheelchair accessibility appear **only** on the healthline
+    record, not on VLRC's own page. Keep them, credit them.
+  - **Confirmed exactly:** the Kitchener street address, the toll-free number, the fax, the
+    low-vision population and the service description; and that VLRC's own Ontario list contains
+    Kitchener alongside Halton/Peel (Mississauga) and Hamilton — i.e. the finder's "sibling of
+    `loc_vlro_halton_peel`" instruction is exactly right and I confirm the sibling relationship
+    from the operator's own page.
+- **Catchment, per municipality:** the Kitchener office is the nearest VLRC site for all seven
+  municipalities, but **VLRC publishes no catchment** — service is by referral and appointment,
+  and the same national line serves everyone. Write "nearest office", not "serves Waterloo Region".
+- **Dated facts:** none.
+
+---
+
+### W131 Lisaard & Innisfree Hospice
+- **VERDICT:** SHIP-WITH-CORRECTION — the finder's correction is **confirmed**, and the catchment
+  it was missing is the best fact on the page
+- **Six tests:**
+  1. *Entity* — own domain + **Registered Charity #87274 9536 RR0001** + a healthline record
+     (218650). PASS.
+  2. *URLs* — `lisaardandinnisfree.com/` 200 (102,619 B) · `/faqs-2/` 200 (11,111 chars text, read
+     in full). Both checked separately. PASS.
+  3. *Catchment* — ⚑ **published, unusual, and absent from the register** — see below.
+  4. *In-population* — PASS, with an honest caveat: the hook is **life-limiting illness**, not
+     disability. It is in-scope as end-of-life care that a disabled person or their caregiver will
+     need; it is not disability-keyed and the row should not imply it is.
+  5. *Contact* — `intake@lisaardandinnisfree.com` · **519-208-5055 x253** (labelled on the page as
+     the number for help *navigating the referral system*, not for self-referral — the label read
+     matters here and the finder got it right). PASS.
+  6. *Current operation* — live FAQ carrying a current PHIPA/PIPEDA privacy statement and a MAiD
+     section; healthline *"last completely updated May 27, 2026"*. PASS.
+- **What moved:**
+  - **THE FINDER'S CORRECTION IS CONFIRMED VERBATIM, BOTH SIDES.** The healthline record 218650
+    says *"Application: **Call · no referral required**."* The org's own FAQ says: *"**All
+    referrals for hospice palliative care will be completed through a patient's physician, nurse
+    practitioner, or through a specific community service provider such as Ontario Health
+    atHome.** Because referrals are triaged daily, one of our Clinical Resource Nurses will call
+    the patient and/or their family… When a bed becomes available, our Clinical Resource Nurse
+    will again reach out to the patient to offer a bed."* The finder was right; ship the
+    first-party route.
+  - **⚑ AND THE CATCHMENT — WHICH THE REGISTER LEAVES BLANK — IS CAREGIVER-ANCHORED, WHICH IS
+    EXTRAORDINARY FOR THIS PROJECT.** Verbatim, its own FAQ: *"**Do residents have to live in the
+    Region of Waterloo to access care at Lisaard & Innisfree Hospice? The short answer is, no. If
+    the primary caregiver or family members live in the Region of Waterloo, you're eligible for a
+    referral.**"* The eligibility follows **the caregiver's** address, not the patient's. A family
+    caring at a distance — the commonest hard case — is explicitly covered, and the row said
+    nothing about catchment at all.
+  - **Bed counts, uncarried and decisive when someone is waiting:** *"**Lisaard House has six
+    private rooms, and Innisfree House has ten**"* — sixteen beds for the region. That is the
+    context for *"When a bed becomes available…"* and for the offer-and-decline mechanic (*"patients
+    may decide that staying in their current location and remaining on the list for the next
+    available bed is the best choice"*).
+  - **Uncarried practicalities:** all rooms private with ensuite, mini-fridge, patio doors; the
+    staff mix (nurses, PSWs, social workers, **music therapist**, bereavement coordinator,
+    spiritual care, pet therapy) with **four palliative physicians on one-month rotations, visiting
+    twice weekly with 24-hour coverage seven days a week**, and **150+ volunteers**; *"a valid
+    Ontario Health Card, paperwork for any applicable Powers of Attorney, medications, toiletries
+    and some clothing"* to bring; overnight family stays welcome with notice; pets may visit with
+    a waiver; a privacy-code system (*"only individuals with that code may receive phone
+    updates"*) that a family needs to know about before they call for news.
+  - **Confirmed exactly:** the cost quote (*"no overall charge… there may be some expenses"* —
+    medical transport, medication not covered by ODB or third-party insurance, personal care
+    items), both addresses (**Lisaard House, 990 Speedsville Road, Cambridge**; **Innisfree House,
+    2375 Homer Watson Boulevard, Kitchener N2P 0E9**), *"both locations are accessible by Grand
+    River Transit"*, and free accessible parking at both.
+- **Catchment, per municipality:** **all seven ✓ — and beyond**, by the org's own rule: a referral
+  is available if the **patient _or_ the primary caregiver / family** lives in Waterloo Region.
+  Houses are in Cambridge and Kitchener; both are on GRT routes, which matters for
+  North Dumfries (MobilityPLUS serves Cambridge, W071) but not for Wellesley/Wilmot/Woolwich,
+  whose Kiwanis service is township-anchored (W006).
+- **Dated facts:** none.
+
+---
+### W141 Assisted Snow Clearing Program — City of Waterloo
+- **VERDICT:** SHIP-WITH-CORRECTION — ⚑ **an income test and a rationing rule are both missing**
+- **Six tests:**
+  1. *Entity* — City of Waterloo. PASS.
+  2. *URLs* — `waterloo.ca/home-and-property/snow-removal-and-leaf-collection/apply-for-snow-clearing-help/`
+     200 (64,971 B, read in full) · sibling `/sidewalk-snow-removal/` 200 (65,683 B). PASS.
+  3. *Catchment* — *"live in the City of Waterloo"*. City only. PASS.
+  4. *In-population* — PASS: *"be 65 or older, or have a disability that prevents snow removal,
+     **or live with someone who does**"*. The finder is right that the third clause is broader
+     than Kitchener's and lets a caregiver household qualify through the person they care for —
+     that is a genuinely good catch and it holds.
+  5. *Contact* — `snowclearingassistance@waterloo.ca` · **519-886-1177 ext. 27248**. ⚠ Label check:
+     the page prints this pair **twice**, once for *"If you are already receiving snow clearing
+     assistance and have questions about your service"* and once under *"Get help with your
+     application"*. So it serves both existing clients and applicants — the finder's use is
+     defensible, and the row should carry both labels rather than either alone. PASS.
+  6. *Current operation* — the page distinguishes the closed 2025–2026 season from a 1 September
+     reopening, i.e. it has been touched since the season ended. PASS.
+- **What moved:**
+  - **⚑ THE INCOME TEST IS ABSENT FROM THE ROW AND IT IS A HARD GATE.** The page: *"You must meet
+    **all** general **and income** requirements… **Income requirements: single household: annual
+    income of $32,894 or less; two or more people: annual income of $46,000 or less.**"* The
+    register's `disability_hook` field lists the four general requirements and stops. **A person
+    on ODSP with a working spouse can be over $46,000 and ineligible.** This is the single biggest
+    omission in the row.
+  - **⚑ AND ELIGIBILITY DOES NOT GET YOU IN.** *"**Space is limited**, so we review applications in
+    the order we receive them: **meeting the eligibility rules does not guarantee a spot**; if the
+    program is full, we will add your name to a **waiting list**."* The row promises a free
+    service; the City promises a queue.
+  - **⚑ WHAT IS *NOT* CLEARED IS WHAT A DISABLED RESIDENT MOST NEEDS CLEARED.** The finder has the
+    inclusions right (*"sidewalks on your property, the driveway apron… windrows"*) but omits the
+    exclusions, verbatim: *"**We do not clear: the rest of the driveway; paths leading to entry
+    points; porches or decks.**"* **The path from the door to the cleared sidewalk is excluded.**
+    For a wheelchair user or someone with a mobility impairment that is the decisive fact, and the
+    row as written implies the opposite.
+  - **⚑ THE FALLBACK FOR PEOPLE WHO FAIL THE INCOME TEST IS ON THE PAGE AND UNCARRIED:** *"The city
+    also has a **fee-based snow removal program managed by Home Support Services. Call
+    519-579-6930** to learn more or to join the waiting list."* A third number, a different body,
+    and the only answer for a disabled homeowner over the income line.
+  - **Confirmed exactly:** the four general requirements including the ownership/no-rental-income
+    rule, and the accessibility-accommodation route the finder rightly flagged as unusual —
+    *"Contact the city if you need: accessibility accommodations; translation; help filling out
+    the form; help applying without computer or internet access."* That last clause matters for
+    the paper-intake population the batch keeps running into.
+- **Catchment, per municipality:** **City of Waterloo ✓ only.** Kitchener runs its own (intake
+  handed to Community Support Connections in fall 2025 per the finder — not re-verified by me).
+  Cambridge, North Dumfries, Wellesley, Wilmot, Woolwich ✗ from this row. ⚑ **And see W081: Elmira's
+  programme has just been abolished, so the township side of this axis is now worse, not better.**
+- **Dated facts (today is 2026-08-22 — the reopening is TEN DAYS AWAY):**
+  *"Applications for the **2025–2026** program are now closed. Applications will **reopen for next
+  winter on September 1**."* Write it as *"the 2025–2026 intake is closed; applications for winter
+  2026–2027 open on 1 September 2026"* — a row that says only "closed" is wrong from 1 September,
+  and a row that says only "apply online" is wrong today. **Both windows, one sentence.**
+
+---
+
+### W146 EarlyON On-Site Services — the disability layer inside EarlyON
+- **VERDICT:** SHIP-WITH-CORRECTION — the best find in the batch, and the count is short
+- **Six tests:**
+  1. *Entity* — YMCA of Three Rivers (EarlyON lead agent for Waterloo Region, named as such on the
+     Region's own page, W061). PASS.
+  2. *URLs* — `earlyyearsinfo.ca/waterloo/on-site-services/` 200 (88,459 B / 9,948 chars text, read
+     in full). PASS.
+  3. *Catchment* — ⚑ **the site is NOT Waterloo-only, and the row does not say so** — see below.
+  4. *In-population* — PASS, and this is the row that carries the disability hook the parent
+     EarlyON row (W061) does not have. KidsAbility, Special Needs Resourcing, Monarch House
+     screening, the WRFN Family Resource Coach and Quick Response Counselling are all
+     developmental/mental-health services delivered on site.
+  5. *Contact* — per partner, each with its own booking route (JotForms) and, for Public Health,
+     `phnnt@regionofwaterloo.ca` / 519-575-4400 ext. 5897. PASS.
+  6. *Current operation* — `modified` **2026-08-18**, four days before this check, and every
+     booking link resolves. Strongest currency in the batch. PASS.
+- **What moved:**
+  - **⚑ THE COUNT IS WRONG — IT IS NINE NAMED ON-SITE SERVICES, NOT SEVEN.** The finder wrote *"a
+    single page carries **seven** named clinical/navigation partners"*. The page's own service
+    filter lists: **Breastfeeding Buddies · Children's Resource Consultant · Early Years and Child
+    Care Navigators · Family Resource Coach · Kinder Cookers · Monarch House Screening Clinics ·
+    Public Health Neighbourhood Nurses · Quick Response Counselling · smallTalk** — nine — and
+    **Special Needs Resourcing** appears in the page prose but **not** in the filter, so it cannot
+    be found by filtering. The missed one that matters is **Children's Resource Consultant**, a
+    distinct disability-relevant role the finder's list does not contain.
+  - **⚑ THE SITE COVERS PERTH/STRATFORD AS WELL AS WATERLOO, AND A FAMILY WILL LAND ON THE WRONG
+    SITES.** The location filter offers *"All Regions / Online / **Stratford** / Waterloo"* and the
+    location list includes **EarlyON at Stratford Education and Recreation Centre (SERC)**,
+    **EarlyON at Stratford YMCA**, **EarlyON at Anne Hathaway Public School** and **EarlyON at the
+    Commons at Huron-Perth Children's Aid Society**. `earlyyearsinfo.ca` is a **YMCA of Three
+    Rivers** property spanning two service-system areas. Any row citing it must say "filter to
+    Waterloo", or a Kitchener parent will be offered an appointment in Stratford.
+  - **⚑ AN UNCARRIED SERVICE ON THE SAME PAGE, AND IT IS THE ONE FAMILIES ASK ABOUT MOST.** The
+    Neighbourhood Nurses do **dental**, verbatim: *"**Dental health – Nurses can help you figure
+    out if you are eligible for dental coverage.** They can provide information on dental care
+    options."* W066 carries only the childhood-development function. Dental access for a
+    low-income disabled child is a standing gap in every area we cover.
+  - **Confirmed exactly, word for word:** the KidsAbility **SmartStart Hub for Waterloo Region**
+    designation and the *"birth to 18 (or until age 21 if attending a publicly funded school in our
+    area)"* extension; the 45-minute Intake Social Worker appointment and the *"this is not a
+    therapy assessment"* caveat; the SNR drop-in description; Monarch House's free 15–30 minute
+    screening with **LookSee checklist**; the WRFN Family Resource Coach scope (*"all families
+    impacted by special needs; with or without a diagnosis"*); and Quick Response Counselling's
+    age rules (*"Children/youth ages 12 or over may attend the appointment on their own… Youth must
+    be 16 years of age or older to enter EarlyON without an adult. The parent or legal guardian for
+    children ages 11 and under may attend with or without their child"*) — the finder had the 12+
+    and 16+ rules and not the 11-and-under one.
+  - **Quick Response is delivered by Woolwich Counselling Centre "through a partnership with
+    **Camino Wellbeing + Mental Health**"** — the second independent witness for the
+    Carizon→Camino rename that W101's page has not caught up with.
+  - **The finder's own hedge on Monarch House is right and should stay**: it is a **private (CBI
+    Health)** clinic, but *this* clinic is free and hosted inside the CMSM-funded EarlyON.
+- **Catchment, per municipality:** the on-site services rotate across EarlyON sites, and per W184
+  every municipality has at least one site — **Kitchener ✓ (4 sites) · Waterloo ✓ (2 + Virtual) ·
+  Cambridge ✓ · North Dumfries ✓ (Ayr) · Wellesley ✓ · Wilmot ✓ (Baden) · Woolwich ✓ (three:
+  Elmira, Breslau, St. Jacobs)**. **But which on-site service visits which site is scheduled, not
+  fixed** — the row must not promise KidsAbility intake in Wellesley without checking the calendar.
+- **Dated facts:** none fixed; the schedule is the dated part and lives behind the site's own
+  date filter. Point at the filter; do not freeze a schedule into a row.
+
+---
+
+### W151 GRT Township Transit Strategy — new/improved service for the four townships
+- **VERDICT:** SHIP-WITH-CORRECTION — ⚑ **"Council has approved" overstates a report that says
+  "For information", and the launch date is the row**
+- **Six tests:**
+  1. *Entity* — Region of Waterloo, Transportation Services / Transit Services. PASS.
+  2. *URLs* — report PDF `pub-regionofwaterloo.escribemeetings.com/FileStream.ashx?DocumentId=17691`
+     200 (116,599 B, **3 pages, extracted and read in full**) · parent agenda `Meeting.aspx?Id=8401ca6c…`
+     200 (192,739 B). Both separately verified. PASS.
+  3. *Catchment* — **North Dumfries and Wellesley** (new fixed routes + on-demand); **Wilmot and
+     Woolwich** (improved services). Confirmed verbatim. PASS.
+  4. *In-population* — a **universal** service with an explicit abilities framing, verbatim: *"new
+     and improved transit services connect Township residents of **all ages, abilities, and
+     incomes** to community services and local jobs across Waterloo Region."* Per the brief's rule
+     a universal service is not an absence and this is what the family needs. PASS as
+     disability-relevant, not disability-keyed — and the row should say which.
+  5. *Contact* — n/a (a service-level change, not an application). Report authors named: Kevan
+     Marshall, Doug Spooner, Mathieu Goetzke.
+  6. *Current operation* — report **TSD-TRS-26-005, dated 2 June 2026**, on that day's
+     Sustainability, Infrastructure and Development Committee agenda. PASS.
+- **What moved:**
+  - **⚑ "APPROVED" — both sides quoted:**
+    - **Finder / register rationale:** *"**Regional Council has approved** new Grand River Transit
+      service for the two townships that today have no GRT fixed route at all."*
+    - **The report itself, section 1:** *"**1. Recommendation — For information.**"* And section 4:
+      *"GRT **applied** to the Ontario Transit Investment Fund (OTIF) in December 2025 to introduce
+      new fixed routes and on-demand services for North Dumfries and Wellesley, and improved
+      services for Wilmot and Woolwich (**TSD-TRS-25-009**)."*
+    This June 2026 report **approves nothing** — it is a delay notice on a plan whose approval sits
+    in an earlier report (TSD-TRS-25-009) that this row does not cite. Write *"a service plan the
+    Region has applied to fund"*, not *"Council has approved"*.
+  - **⚑ AND THE LAUNCH IS NOT MERELY LATE — IT IS UNSCHEDULED.** Verbatim: *"Implementation of
+    GRT's township transit service plan **depends on funding from the Ontario Transit Investment
+    Fund (OTIF)**. **With no announcement made as of yet, service launch will be delayed until fall
+    2027.**"* And: *"GRT has consulted with the provincial team administering the OTIF program. The
+    team has reported there is **no immediate timeline for a decision** on our funding
+    application."* So "fall 2027" is itself contingent. The finder's *"pushed back a full year"* is
+    arithmetically right (fall 2026 → fall 2027) but reads as a firm new date, and it is not one.
+  - **Confirmed exactly:** the four-township split, the strategic-plan quote, and the OTIF terms —
+    *"OTIF provides an average of **50% operational funding** for rural transit services for up to
+    five years, with up to **80% funding in the first year**."*
+  - **Uncarried context from the same report:** the plan is tied to the Region's Strategic Plan
+    pillars *Homes for All*, *Climate-aligned Growth* and *Equitable Services and Opportunities* —
+    which is why it is framed around abilities and incomes at all.
+- **Catchment, per municipality:** **North Dumfries** and **Wellesley** — new fixed + on-demand
+  (today they have **no GRT fixed route**, independently confirmed for Wellesley on the Township's
+  own page, W006). **Wilmot** and **Woolwich** — improvements to existing service. Kitchener,
+  Waterloo, Cambridge — unaffected.
+- **Dated facts (today is 2026-08-22 — nothing has launched and nothing is guaranteed):**
+  - Applied to OTIF **December 2025**; intended launch **as early as fall 2026** — **that window
+    has effectively passed and must never be shipped as upcoming.**
+  - **"service launch will be delayed until fall 2027"**, with **no provincial decision timeline**.
+    Write: *"As of the Region's report of 2 June 2026, the new township service has not launched.
+    The Region is waiting on a provincial OTIF funding decision for which there is no announced
+    timeline, and the earliest launch stated is fall 2027."* That sentence reads true today and
+    still reads true in fall 2027 whether or not it happens.
+  - ⚑ **The practical consequence, which is what a family needs:** until then, **Wellesley and
+    North Dumfries have no GRT fixed route**, and specialized transit is the only public option —
+    **Kiwanis Transit for Wellesley/Wilmot/Woolwich (W006), MobilityPLUS for North Dumfries
+    (W071), with no Sunday service on the MobilityPLUS side.**
+
+---
+### W157 Counselling Collaborative of Waterloo Region (CCWR)
+- **VERDICT:** SHIP-WITH-CORRECTION (completion — the register's `contact` field is truncated
+  mid-sentence and the missing part is the whole catchment answer)
+- **Six tests:**
+  1. *Entity* — own domain, six named member charities each with its own address and phone, and a
+     third-party citation in **WRDSB's Special Education Plan 2025-2026**. PASS, strongly.
+  2. *URLs* — `counsellingwr.ca/` 200 (93,850 B, read in full) · `/autism-mental-health-services/`
+     200 (84,128 B, read in full). Both checked separately. PASS.
+  3. *Catchment* — see below; now fully resolved per municipality.
+  4. *In-population* — PASS, verbatim from the "We Can Help With" list: *"**Autism, ADHD,
+     Neurodiveristy**"* [sic, the site's own typo] and *"**Coping with health concerns and
+     disabilities**"*; plus a dedicated autism stream.
+  5. *Contact* — **519-884-0000**, plus six member-agency numbers. ⚠ label correction below. PASS.
+  6. *Current operation* — live intake form, current Quick Response hours, and a 2025-2026 WRDSB
+     plan naming it. PASS.
+- **What moved:**
+  - **⚑ THE REGISTER'S `contact` FIELD ENDS AT "Member agencies, verbatim from the same page:" AND
+    THEN STOPS.** The ingest truncated it. Here is what it cut, and it is the row's most useful
+    content — **six agencies, five municipalities, six phone numbers:**
+    - **Camino Wellbeing + Mental Health** — 400 Queen Street South, **Kitchener** — 519-743-6333
+    - **Interfaith Counselling Centre** — 23 B Church Street, **New Hamburg (Wilmot)** — 519-662-3092
+    - **Muslim Social Services Waterloo Region** — 480 Charles St. E, **Kitchener** — 226-240-8996
+    - **Porchlight Counselling & Addiction Services** — 1315 Bishop St N, Unit 203, **Cambridge** — 519-621-5090
+    - **Shalom Counselling Services** — 9 Avondale Avenue South, **Waterloo** — 519-886-9690
+    - **Woolwich Counselling Centre** — 65 Memorial Avenue, **Elmira (Woolwich)** — 519-669-8651
+  - **⚑ LABEL CORRECTION ON THE INTAKE NUMBER. Both sides quoted:**
+    - **Finder / register:** *"Call our **Centralized Intake line** at 519-884-0000."*
+    - **The page:** *"Contact information and electronic request forms are available by clicking
+      the green tab, below: Click here to request counselling. **If you are unsure where you would
+      like to receive service, or are unsure what the right service is for you, please call
+      519-884-0000 to speak with an Intake Worker.**"*
+    The page's **primary** route is the request form or contacting a member agency directly;
+    **519-884-0000 is the "if you're unsure" line.** It is still the right number for a family who
+    does not know where to start — which is most of them — but calling it "Centralized Intake"
+    describes a single funnel the page does not describe.
+  - **⚑ AN ENTIRE PROVINCIAL PROGRAMME IS IN THE NAVIGATION AND NOT IN THE ROW: "Ontario
+    Structured Psychotherapy Program"** sits in CCWR's top-level menu alongside Quick Response.
+    OSP is a publicly funded, no-cost provincial CBT programme. For a family that cannot pay, that
+    is a different and better answer than a sliding scale, and it is missing.
+  - **Confirmed exactly, word for word:** the six-agency partnership description and *"wherever you
+    live in the region"*; the fee rule (*"fees are calculated based on your income and ability to
+    pay… **No one is turned away based on an inability to pay for service**"*); the three payment
+    options including **"Ontario Autism Core Funding (if you have been approved through OAP)"** —
+    which is confirmed on the autism page and is, as the finder says, a *use* for OAP core funding
+    that Layer 1 carries nowhere else; *"**Adults of any age, children and youth are all
+    welcome**"*; and every one of the autism-stream training numbers (56 therapists, 17 in group
+    therapy, 21 support staff, one certified clinical supervisor).
+  - **Uncarried and practical:** *"**Intake interviews are held during regular business hours,
+    Monday to Friday. Counselling appointments are offered throughout the week, including evenings
+    and Saturdays**"*; and *"We offer services in **multiple languages**. We also have access to
+    **interpreters** as needed."*
+  - **Also on the autism page and worth carrying:** *"You may also be eligible for **other funding
+    options**. These will be discussed at the time of Intake."*
+- **Catchment, per municipality — now answerable, and it is not uniform:**
+  **Kitchener ✓ (two agencies) · Waterloo ✓ · Cambridge ✓ · Wilmot ✓ (New Hamburg) · Woolwich ✓
+  (Elmira)** have a member-agency office. **North Dumfries ✗ and Wellesley ✗ have none** — the
+  collaborative's *"wherever you live in the region"* is a promise of service, not of a local
+  office, and for those two townships (which also have no GRT fixed route, W006/W151) the nearest
+  offices are in Cambridge and Elmira/New Hamburg respectively. **Say that; do not write
+  "region-wide" and stop.**
+- **Dated facts:** none. The WRDSB Special Education Plan **2025-2026 (amended July 2025)**
+  citation is currency evidence with a year on it — cite it with the year.
+
+---
+
+### W162 Special Olympics New Hamburg (Wilmot)
+- **VERDICT:** SHIP-THIN — ⚑ **and the published contact must NOT be shipped as the route**
+- **Six tests:**
+  1. *Entity* — a dedicated Special Olympics Ontario subdomain with New Hamburg-specific content;
+     parent org corroborated by **Special Olympics Ontario Registered Charitable Number
+     11906 8435 RR0001**, printed in the site's own footer. PASS for the parent; **the local
+     community council is witnessed only by its own subdomain.** PARTIAL.
+  2. *URLs* — `newhamburg.specialolympicsontario.ca/` 200 (176,131 B) · `/contact-us` 200 (read in
+     full) · `/programs`, `/about-us` 200 per the finder; `/sports` 404. PASS.
+  3. *Catchment* — **New Hamburg, Township of Wilmot**, in the site's own words: *"Dedicated to
+     enriching the lives of individuals in **New Hamburg** with intellectual disabilities through
+     the power of sport."* PASS.
+  4. *In-population* — PASS: *"individuals with intellectual disabilities"*, with published age
+     bands **Active Start (2-4)** and **FUNdamentals (7-12)** plus a full seasonal sport list
+     (5-pin and 10-pin bowling, alpine skiing, bocce, basketball, figure skating, floor hockey,
+     golf, multi-sport, powerlifting, rhythmic gymnastics, snowshoeing, soccer, softball, swimming,
+     track & field). PASS.
+  5. *Contact* — ⚑ **FAIL, and this is the verdict.** I reproduce the finder's finding exactly:
+     the Contact Us page is an **unfilled template** — *"Community Coordinator/Chair — **Jane Smith
+     - community.coordinator@specialolympicsontario.ca**"* followed by **seven rows reading
+     literally "Name - Email"** (Volunteer Coordinator, Secretary, Communication & Support,
+     Treasurer, Events & Fundraising, Sports & Competition, Social Media Coordinator, Athlete
+     Representatives). **There is no real person and no local phone number.**
+  6. *Current operation* — ⚑ **WEAK, and unchanged from the finder's assessment.** No dated
+     artifact anywhere on the site. The subdomain, the New Hamburg-specific copy and the
+     New Hamburg land acknowledgement (*"Treaty 3, 1792"*) show the community **was constituted**;
+     nothing shows it **currently runs**. I looked for an independent witness: Special Olympics
+     Ontario's own `/communities/` page is a JavaScript picker with no static list, so it neither
+     confirms nor refutes. Not settled.
+- **What moved:**
+  - **⚑ THE ROW MUST NOT PUBLISH "Jane Smith / community.coordinator@specialolympicsontario.ca" AS
+    THE ROUTE.** "Jane Smith" is placeholder text. Sending a family to a placeholder is worse than
+    sending them nowhere, because it looks like a working answer. **The honest route is Special
+    Olympics Ontario's provincial athlete-registration intake**, with the New Hamburg community
+    named as the local club to ask for.
+  - **The finder's `medium` and its own note — *"existence high, currency weak… flagged for
+    verifier phone check"* — is exactly right and I am confirming it rather than upgrading it.**
+    This is a case where the register's self-assessment was better calibrated than a
+    `high`-confidence row would have been.
+  - **The finder's subdomain-probe result is worth keeping as a verified absence at township
+    grain**: `elmira.`, `wilmot.`, `northdumfries.`, `ayr.`, `wellesley.`, `woolwich.`,
+    `waterloo.`, `kitchener.` and `waterlooregion.` **do not resolve**, so the Special Olympics
+    footprint in this region is exactly three communities — **KW, Cambridge and New Hamburg**.
+    ⚠ Name the method (subdomain probe) and the grain (Special Olympics Ontario community
+    subdomains) in the absence note, per the brief.
+  - **Cost is not published** anywhere on the site — confirmed, not moved.
+- **Catchment, per municipality:** **Wilmot ✓ (New Hamburg)** by the site's own words. Whether it
+  draws from surrounding townships is not published. North Dumfries, Wellesley and Woolwich have
+  **no Special Olympics community of their own** — their nearest are New Hamburg, Cambridge or KW.
+- **Dated facts:** none — and the absence of any dated artifact is the finding.
+- **Phone ledger:** does Special Olympics New Hamburg currently run, which sports this season, and
+  who the real community coordinator is → **Special Olympics Ontario provincial office** (the local
+  page has no number to call).
+
+---
+
+### W167 John Howard Society of Waterloo-Wellington — Bail Verification and Supervision
+- **VERDICT:** SHIP-THIN as **routing knowledge**, not as a disability programme
+- **Six tests:**
+  1. *Entity* — a member society of John Howard Society of Ontario, published on the provincial
+     platform with its own local pages, two offices and a courthouse line. PASS.
+  2. *URLs* — `johnhoward.on.ca/waterloo/services/adult-programs/` 200 (153,003 B) ·
+     `/youth-programs/` 200 (159,027 B) · `/services/` 200 · `/contact/` 200 (read in full). ⚑ I
+     reproduce both domain findings: **`jhswaterloo.ca` does not resolve at all** (`curl: (6)
+     Could not resolve host`) and **`www.jhsww.ca` returns 200 with a 434-byte stub**. A
+     domain-probe-only finder records this agency as dead; it is very much alive on a **path**.
+     ⚑ **New:** the agency's own contact block publishes its canonical address as
+     **`www.waterloo.johnhoward.on.ca`** — a subdomain form neither the register nor I had.
+  3. *Catchment* — Waterloo Region and Wellington County; two Waterloo-Region offices. ⚑ The
+     **employment arm is narrower** — see below.
+  4. *In-population* — ⚑ **THIS IS THE VERDICT AND THE FINDER ASKED FOR IT EXPLICITLY.** The
+     disability language is a **targeting clause, not an eligibility gate**: *"focusing special
+     attention on the vulnerable population (indigenous, homeless, **mental health and
+     addiction**)"* and *"Bail program staff… assist[] clients in addressing various issues
+     including **mental health**, addictions, housing, employment and interpersonal supports."*
+     Nothing restricts the programme to disabled people and nothing guarantees accommodation.
+     Under the project's disability-relevance inclusion rule this **does not meet the
+     disability-hook bar for a full row**. It *does* meet the bar for **routing knowledge**: a
+     caregiver whose disabled adult child is arrested has, so far as this batch shows, **no other
+     door in Layer 1**, and this one is real, staffed and free at the point of use. Ship thin, with
+     the hook stated as targeting-not-gating, exactly as the finder framed it.
+  5. *Contact* — confirmed first-party, and richer than the row: **Main Office 310 Charles Street
+     East, Kitchener N2G 2P9 · t (519) 743-6071 · f (519) 743-9632 · e inquiries@jhsww.ca** ·
+     **Cambridge Office 40 Ainslie Street South, Cambridge N1R 3K1 · t (519) 622-0815 · f (519)
+     622-7043 · e ccc@jhsww.ca · www.cambridgecareerconnections.com** · **Courthouse Bail Line
+     (226) 971-1833** · **Guelph Office — fax 519-836-9944 only, no phone and no address
+     published**. PASS.
+  6. *Current operation* — live pages on the provincial platform, a working PAR online-registration
+     route, an AODA policy statement with a staffed extension. ⚠ **No page date is published**; the
+     finder is right that the strongest current artifact is the staffed courthouse bail line.
+     MEDIUM.
+- **What moved:**
+  - **⚑ THE ROW'S REFERRAL MAILBOXES ARE NOT ON THE CITED CONTACT PAGE. Both sides quoted:**
+    - **Finder / register:** *"separate Waterloo/Guelph referral mailboxes — **`WRJHS@jhsww.ca`**
+      for Waterloo Region, **`GJHS@jhsww.ca`** for Guelph/Wellington"*, and *"Waterloo Region
+      referrals **WRJHS@jhsww.ca**"* as the route.
+    - **`johnhoward.on.ca/waterloo/contact/`, the whole of its published email set:**
+      **`inquiries@jhsww.ca`** (main office) and **`ccc@jhsww.ca`** (Cambridge). Neither WRJHS@ nor
+      GJHS@ appears.
+    The two mailboxes may be published on a services page, but **the row's headline route is not
+    on the page the row cites**, and a bounced referral email in a bail matter is a serious
+    failure. Cite the page that carries them or ship `inquiries@jhsww.ca`.
+  - **⚑ AGE SPLIT — the org serves 12+, not 18+.** *"Youth Programs… individuals who were
+    **between the ages of 12 and 17** at the time of the offence."* The row's `ages: adults 18+`
+    is correct **for BVSP** but wrong for the organisation, and the row's name is the organisation.
+    Scope the age to the programme.
+  - **⚑ THE EMPLOYMENT ARM HAS A DIFFERENT, NARROWER CATCHMENT:** *"Employment Related Programs
+    for adults and youth in the **Cambridge & North Dumfries area** through Cambridge Career
+    Connections."* Catchment is per-arm, exactly as the London addendum warns.
+  - **Uncarried accessibility route:** *"You may request a copy of JHSWW Accessibility Policy by
+    contacting reception at 519-743-6071, **Ext. 210**"* and *"If another format is required to
+    provide your feedback, please contact reception at 519-743-6071, Ext. 210."* An
+    alternate-format route with a named extension.
+  - **Confirmed exactly:** the vulnerable-population targeting quote, the bail-programme
+    description, the delivery settings (*"in schools, police stations, churches, courthouses and
+    various community-based settings"*), and the fee rules the finder collected — **PAR** *"fee for
+    service… no one will be refused entry due to inability to pay"*; **Record Suspensions** and the
+    federal **Adult Diversion Program** *"sliding scale according to income"*; **Aftercare** *"This
+    is a free program."*
+- **Catchment, per municipality:** offices in **Kitchener** and **Cambridge**; services delivered
+  region-wide and in Wellington County. **Employment (Cambridge Career Connections): Cambridge and
+  North Dumfries only.** BVSP is court-initiated, so its catchment is the courthouse's.
+  North Dumfries ✓ (employment) · Wellesley, Wilmot, Woolwich — no office, no published outreach.
+- **Dated facts:** none published — which is itself the currency weakness.
+- **Phone ledger:** confirm the courthouse bail line is answered and that WRJHS@jhsww.ca is live →
+  (226) 971-1833 / 519-743-6071.
+
+---
+### W173 Medically-tailored meals — Community Care Concepts
+- **VERDICT:** EDIT — fold into the Community Care Concepts Meals on Wheels row; do not ship
+  separately. ⚑ **And the URL scheme in the row will fail a link check.**
+- **Six tests:**
+  1. *Entity* — Community Care Concepts of Woolwich, Wellesley and Wilmot. PASS.
+  2. *URLs* — ⚑ **`communitycareconcepts.ca` HAS NO WORKING HTTPS.** `https://` returns **000 — no
+     TLS handshake at all**, on both apex and `www`. `http://` returns **200**. The page verified:
+     `http://www.communitycareconcepts.ca/mow.htm`, read in full. **Any row must type the `http://`
+     URL, and any freshness pass that probes `https://` will record this agency as dead.** This is
+     the same shape as the Kiwanis `kiwanistransit.ca` finding in W006 — a live agency behind a
+     broken domain configuration.
+  3. *Catchment* — Woolwich, Wellesley, Wilmot (the organisation's own remit). Not restated on the
+     Meals on Wheels page itself.
+  4. *In-population* — PASS, and the finder's insight is confirmed verbatim: *"**Some special diets
+     can also be accommodated such as diabetic, minced, low fat, low cholesterol, etc.** ask for
+     details."* **"Minced" is a texture-modified (dysphagia) diet** — the finder is right that this
+     is the most disability-specific word on the axis, and it is what a person with swallowing
+     difficulty after a stroke, or with cerebral palsy, actually needs.
+  5. *Contact* — **519-664-1900** (from the finder / Phase A; the Meals on Wheels page itself
+     carries no number in the body). THIN.
+  6. *Current operation* — ⚠ old-style static HTML with no date. The finder's *"frozen at 2015"* is
+     consistent with what I see. WEAK.
+- **What moved:**
+  - **The disposition.** The finder's own note says it: *"**Already carried?** covered by the
+    Community Care Concepts Meals on Wheels block above."* This is a **facet of an existing row**
+    (the special-diets clause), not a separate service. Ship it as a field on the Meals on Wheels
+    row — a row called "Medically-Tailored Meals" would imply a distinct programme that does not
+    exist.
+  - **⚑ THE HTTPS FAILURE (see test 2) is new and is the most operationally important thing here.**
+  - **Uncarried operational facts on the same page, all of which a caregiver needs:**
+    - **Lead time:** *"This can take approximately **two days** to set up and start with our
+      program."* — the row is silent, and a discharge-planning caregiver needs it.
+    - **Meal pattern:** *"Our hot meals consist of soup, salad, and entrée and dessert. **Hot meals
+      are available Monday to Friday at lunch time. Frozen meals are available for evening and
+      weekend meals.**"*
+    - **⚑ A SAFETY-CHECK FUNCTION THAT IS NOT ABOUT FOOD AT ALL:** *"Meals on Wheels are delivered
+      by volunteers that also provide friendly contact and a **security check** to clients who are
+      homebound. **Meals will not just be left at your door for food safety reasons. If we have not
+      been notified that you will not require a meal and there is no answer we will try to get in
+      touch with you or an emergency contact to ensure that everything is all right.**"* For a
+      person living alone with a disability this is a daily wellness check with an escalation
+      path, and it is a stronger reason to sign up than the meal is.
+    - **Cost is stated only as *"a minimal fee"*** — no figure published. The finder's
+      "medium-low on the specific diet list" hedge should extend to the fee.
+  - ⚠ **Do not conflate Community Care Concepts (CCC) with Community Support Connections (CSC).**
+    They are different organisations with different territories, and this batch contains stale
+    third-party copy that muddles them (VSWR's own links page, W189, describes CSC as serving
+    *"Cambridge and surrounding areas"*).
+- **Catchment, per municipality:** **Woolwich ✓ · Wellesley ✓ · Wilmot ✓** (the organisation's
+  remit). **Kitchener ✗ · Waterloo ✗ · Cambridge ✗ · North Dumfries ✗** — those are Community
+  Support Connections' territory. The Meals on Wheels page itself does not restate the catchment,
+  so cite the organisation's remit, not this page.
+- **Dated facts:** none — and the total absence of a date is the currency problem.
+- **Phone ledger:** confirm the therapeutic-diet list (especially **minced/texture-modified**) and
+  the current fee → **519-664-1900**. The finder said this must be done before it ships and I
+  agree; the 2015-era page cannot carry a clinical diet claim on its own.
+
+---
+
+### W178 Epilepsy South Central Ontario (ESCO)
+- **VERDICT:** EDIT `loc_epilepsy_sco` (catchment + service set + intake rule) — a substantial
+  amendment to a carried row, not a new row
+- **Six tests:**
+  1. *Entity* — own domain + **Charitable Organization # 80288 6218 RR0001** printed in its own
+     footer. PASS.
+  2. *URLs* — `epilepsysco.org/programs-services/` 200 · `/about/areas-served/` 200 ·
+     `/about/contact-us/` 200. All three read in full. ⚑ **See the method correction below — I
+     reached all three with plain `curl`, not a browser.**
+  3. *Catchment* — verbatim: *"Halton | Peel | Hamilton | Brantford | Haldimand-Norfolk |
+     **Kitchener-Waterloo** | Guelph | **Cambridge** | and neighboring communities."* ⚑ Two of
+     Waterloo's three cities are named; **the four townships and North Dumfries fall only under
+     "neighboring communities"** — the finder's reading is exactly right.
+  4. *In-population* — PASS: epilepsy across the lifespan, *"From early childhood through older
+     adulthood."*
+  5. *Contact* — **519-745-2112 (Kitchener-Waterloo / Guelph)** · main **905-450-1900** · fax
+     905-820-9393 · `info@epilepsysco.org` *(general inquiries only)* · mailing address
+     **250-A Lakeshore Road East, Mississauga ON L5G 1G9** · office hours Mon–Fri 9:00 a.m.–4:00
+     p.m., **by appointment only**. ⚑ **But read the label — see the intake rule.** PASS.
+  6. *Current operation* — ⚠ mixed, unchanged from the finder: current programme structure and
+     recent-sounding routing rules, **footer still reads "© 2022"**. MEDIUM.
+- **What moved:**
+  - **⚑ METHOD CORRECTION, AND IT MATTERS BEYOND THIS ROW. Both sides quoted:**
+    - **Finder / register:** *"**THE HOST NOW 403s EVERY NON-BROWSER CLIENT** — `curl` with a
+      Chrome UA on `/wp-json/wp/v2/pages` returned the same 15,482-byte branded 403 page…
+      re-verification of this row will need a browser."*
+    - **What I measured:** `curl` **with a Chrome UA alone** does still 403. `curl` with a
+      **complete browser header set** — `User-Agent` + `Accept` + `Accept-Language` + all four
+      `Sec-Fetch-*` + `sec-ch-ua` / `-mobile` / `-platform` + `Upgrade-Insecure-Requests` —
+      returned **200** on all three pages. **The block is header-shaped, not browser-shaped.**
+      And the contrast is the useful part: **`wrfn.info` (Cloudflare) still 403s with the identical
+      header set** (W086), and my Chrome leg timed out on it. So the calibration brief's single
+      rule — *"A CDN 403s several Ontario nonprofits with a byte-identical ~15,482-byte body…
+      **A browser clears it**"* — is **two different blocks with two different answers**: the
+      15,482-byte branded 403 (`epilepsysco.org`, `vswr.ca`) yields to complete headers, and
+      Cloudflare (`wrfn.info`) does not yield to headers and did not yield to my browser either.
+      **That distinction should go into the standing toolkit** — it is the difference between a
+      cheap re-verification and an expensive one, across every area.
+  - **Every substantive quote in the register is confirmed verbatim** — the areas-served list, the
+    *"around 40,000 individuals"* figure, the seven programme descriptions, the funding warning
+    (*"our organization **operates without sustainable government funding**… there may be a
+    **waiting period of up to one month** for certain services"*), and the intake rule in full:
+    *"**Emails or calls about the following will NOT be responded to:** Client support services
+    (e.g., counselling, seizure response plans, or **intake requests**) · Epilepsy education
+    session bookings · **Sunny Days Camp registration or inquiries** · Family & Youth Conference
+    registration or inquiries"* and *"**Phone calls asking for client intake or program info will
+    be redirected to the proper online form.**"*
+  - **⚑ SO THE PHONE NUMBER WE CARRY IS THE WRONG ROUTE FOR EVERY SERVICE A FAMILY WANTS**, exactly
+    as the Waterloo calibration brief warns. The row must publish the **online forms** as the
+    route — client support → `/programs-services`, education → `/programs-services/epilepsy-education`,
+    camp → `/programs-services/sunny-days-camp`, conference → `/programs-services/family-youth-conference`
+    — and carry 519-745-2112 only as a general-inquiry number, explicitly labelled as such.
+  - **The navigable programme list is slightly larger than the row's prose**: **Counselling and
+    Support Groups · EPI Buddy · Epilepsy Education · Family & Youth Conference · HOBSCOTCH ·
+    Seniors Helping Seniors · Sunny Days Camp**. **EPI Buddy** and **Seniors Helping Seniors** are
+    named programmes the register's description does not mention.
+  - **The finder's starred insight holds and should be in the row:** *"Sunny Days Camp offers a
+    safe, inclusive summer experience where **kids with epilepsy — and their siblings** — can have
+    fun."* **A camp that takes siblings is a respite fact**, and families do not find it.
+  - **No fees are published anywhere** — confirmed, not moved.
+- **Catchment, per municipality:** **Kitchener ✓ · Waterloo ✓ · Cambridge ✓** — named. **North
+  Dumfries · Wellesley · Wilmot · Woolwich — covered only by "and neighboring communities"**, which
+  is not a catchment; do not assert them. ⚑ **And the carried row is currently worse than that:**
+  `loc_epilepsy_sco` has `serves_municipalities = "Hamilton"`, which is wrong for every family in
+  this region. **Extending that catchment is the single highest-value edit in this row.**
+  There is **no Waterloo office** — the only address is the Mississauga mailing address, by
+  appointment.
+- **Dated facts:** none in the services. The **© 2022 footer** is the currency caveat. The finder's
+  `wp-json modified 2026-05-26` on the contact page is second-hand to me and I did not re-measure
+  it.
+
+---
+
+### W184 TWO ACTIVE EarlyON SITES MISSING FROM EVERY LIST, ONE OF THEM IN A TOWNSHIP
+- **VERDICT:** SHIP-WITH-CORRECTION — ⚑ **independently reproduced from the API; the finding
+  stands and gains a per-township site list**
+- **Six tests:**
+  1. *Entity* — the KEyON registration system, named by the delivery agent as authoritative:
+     `earlyyearsinfo.ca/waterloo/earlyon-programs/` says *"the **most up-to-date information can
+     always be found at www.KEyON.ca**."* PASS.
+  2. *URLs* — `www.keyon.ca/` 200 (40,086 B) · `www.keyon.ca/api/site/sitesinfo` **200, 206,361 B,
+     unauthenticated JSON, fetched and parsed by me** · `/api/site/getsitesformap` 200 (242,134 B).
+     ⚑ I reproduce the TLS finding: **`https://keyon.ca/` without `www` fails with
+     `tlsv1 unrecognized name`** — the apex has no certificate. **Use `www`.** PASS.
+  3. *Catchment* — per site; now enumerated below.
+  4. *In-population* — inherits EarlyON's 0–6 universal scope; the disability layer is W146.
+  5. *Contact* — per site, from the API.
+  6. *Current operation* — every Waterloo record carries `"isActive": true`. PASS.
+- **What moved:**
+  - **⚑ I RE-RAN THE API AND THE FINDING REPRODUCES EXACTLY.** `regionId: 68` returns **14
+    records, all `isActive: true`** — eleven directory sites, **`Virtual Delivery` (siteId 302)**,
+    and the two missing physical sites: **siteId 259 — EarlyON at Kingsdale Community Centre,
+    72 Wilson Avenue, Kitchener, (519) 208-5333** and **siteId 559 — EarlyON at St. Jacob's Branch
+    Library, 29 Queensway Dr., St. Jacobs, (519) 741-8585 x3001**. The finder's counts, ids,
+    addresses and phones are correct in every particular. **323 sites across 30 `regionId`s**
+    confirmed.
+  - **⚑ THE PHONE TELL IS STRONGER THAN THE FINDER STATED, AND STILL NOT PROOF.** Twelve of the
+    fourteen Waterloo records carry `(519) 741-8585` **with `phoneExtension: "3001"`**. Exactly two
+    carry `(519) 208-5333` — **siteId 272 (Anishnabeg Outreach EarlyON Child and Family Centre,
+    236 Woodhaven Road, Kitchener) and siteId 259 (Kingsdale)** — and **both of those carry
+    `phoneExtension: null`**, i.e. they differ from the YMCA pattern on **two** fields, not one.
+    Against that, the Region's own page says *"Anishnabeg Outreach operates the Indigenous-led
+    Child and Family Centre"*, **singular** (W061). I am recording this exactly as the finder did:
+    **strong evidence that Kingsdale is a second Anishnabeg-Outreach-operated site, asserted as
+    evidence and not as fact.**
+  - **⚑ THE FULL SITE LIST, WHICH THE REGISTER ROW DOES NOT CARRY AND WHICH IS THE ACTIONABLE
+    OUTPUT** (siteId · name · address · city):
+    227 EarlyON | Riverside · 250 William St · **Elmira (Woolwich)** ·
+    228 EarlyON | Roger Street · 161 Roger St · **Waterloo** ·
+    229 EarlyON | Cedar Creek · 55 Hilltop Dr · **Ayr (North Dumfries)** ·
+    250 EarlyON | Water Street · 73 Water Street North · **Cambridge** ·
+    254 EarlyON at Wellesley Recreation Complex · 1401 Queens Bush Road · **Wellesley** ·
+    259 EarlyON at Kingsdale Community Centre · 72 Wilson Avenue · **Kitchener** ·
+    262 EarlyON at Victoria Hills Community Centre · 10 Chopin Drive · **Kitchener** ·
+    272 Anishnabeg Outreach EarlyON Child and Family Centre · 236 Woodhaven Road · **Kitchener** ·
+    302 Virtual Delivery · 161 Roger St · **Waterloo** ·
+    367 EarlyON at the Stork Family YMCA · 500 Fischer-Hallman Rd North · **Waterloo** ·
+    369 EarlyON | St. Boniface · 225 Starlight Ave · **Breslau (Woolwich)** ·
+    450 EarlyON | Oak Creek · 80 Tartan Ave · **Kitchener** ·
+    559 EarlyON at St. Jacob's Branch Library · 29 Queensway Dr · **St. Jacobs (Woolwich)** ·
+    618 EarlyON at Baden Public School · 155 Livingston Boulevard · **Baden (Wilmot)**.
+  - **⚑ CONFIRMED IN THE FAMILY'S FAVOUR: Woolwich has THREE sites — Elmira, Breslau and
+    St. Jacobs — not two.** The carried block's township line is wrong and the correction makes
+    coverage better, not worse. **All four townships have a site**, and the pool's claim to that
+    effect survives.
+  - **The finder's honesty about the API's limits is correct and should be preserved**: the
+    programme endpoints are account-gated (`/api/program/calendar-programs` 500,
+    `/api/program/programsearch` 412, `/api/program/kiosk-programs` 404,
+    `/api/site/sitedropdown` 404), **so the per-site programme SCHEDULE is not settled from
+    KEyON**, and the finder correctly did not create an account.
+  - **Standing-toolkit note, confirmed:** `www.keyon.ca/api/site/sitesinfo` is an **open,
+    unauthenticated, multi-region Ontario EarlyON site register covering ~30 service-system
+    areas**. It is worth registering as a reusable source for every future area, not just Waterloo.
+- **Catchment, per municipality:** **Kitchener 4 sites · Waterloo 2 + Virtual · Cambridge 1 ·
+  North Dumfries 1 (Ayr) · Wellesley 1 · Wilmot 1 (Baden) · Woolwich 3 (Elmira, Breslau,
+  St. Jacobs).** Every municipality is covered.
+- **Dated facts:** none. Site lists change — cite the API, not a frozen table, and re-pull on
+  refresh.
+
+---
+### W189 Victim Services of Waterloo Region (VSWR)
+- **VERDICT:** SHIP-WITH-CORRECTION as routing knowledge — ⚑ **"24/7" must come out of the row**
+- **Six tests:**
+  1. *Entity* — own domain, and a police-service email address (`victimservices@wrps.on.ca`) tying
+     it to Waterloo Regional Police. PASS.
+  2. *URLs* — `www.vswr.ca/services/client-eligibility/` 200 (read in full) · `www.vswr.ca/special-needs/`
+     200 (read in full). ⚑ **Method correction, same as W178:** the finder recorded *"the whole
+     host 403s every non-browser client… It yields to a real browser and nothing else."* **I
+     reached both pages with plain `curl` using a complete browser header set** (no browser
+     needed). ⚠ Separately, **`https://vswr.ca/` without `www` fails TLS** (`SSL_ERROR_SYSCALL`)
+     while `https://www.vswr.ca/…` succeeds — **use `www`**, the same apex-certificate problem as
+     `keyon.ca`. PASS.
+  3. *Catchment* — Waterloo Region. Not restated per municipality on either page.
+  4. *In-population* — victims of *"any crime or tragic circumstance"* — assaults, arson, break and
+     enter, criminal harassment, domestic violence, family crisis, fraud, fire, grief and
+     bereavement, hate crime, human trafficking, homicide, missing persons, motor vehicle
+     collisions, robbery, sexual assault, sudden death, suicide. **Not disability-keyed**; in scope
+     as routing knowledge for a disabled victim and for the exclusion below.
+  5. *Contact* — **(519) 585-2363**, and read the label: it is published as *"**Office – Monday to
+     Friday**"*. `victimservices@wrps.on.ca` — ⚑ **and read that label too**: on `/special-needs/`
+     it is published as the address to **suggest a link for the directory**
+     (*"Should you know of a link that should be added, please email it to…"*), **not** as an
+     intake address. The finder listed it as a contact.
+  6. *Current operation* — the site is live behind an active bot-protection CDN; the eligibility
+     page is coherent. ⚠ **No published date**, and parts of the site are provably years stale —
+     see below. MEDIUM.
+- **What moved:**
+  - **⚑ THE "24/7" CLAIM IS CONTRADICTED BY THE ORGANISATION'S OWN FOOTER. Both sides quoted:**
+    - **Finder / register:** *"a **24/7** volunteer-delivered crisis-response service for victims
+      of crime and tragic circumstance, region-wide."*
+    - **VSWR's own site, in the contact block and repeated in the footer of every page:**
+      *"**Please note: This is NOT an emergency response service. For emergencies please CALL
+      911.** Office – **Monday to Friday** (519) 585-2363."*
+    The published number is a **weekday office line**, and the organisation goes out of its way to
+    say it is not an emergency service. ⚠ This is the mirror image of the failure the verifier
+    brief cites (a crisis line wrongly corrected to "not an emergency service" when it *was*
+    answered 24/7) — so I am being explicit: **I am not inferring; the organisation states both
+    things itself, in its own footer, on both pages I read.** Crisis-response deployment is
+    police-initiated at scene; that is consistent with a weekday office line for everything else.
+    **Ship "Monday to Friday office line, not an emergency service — call 911 in an emergency."**
+  - **THE EXCLUSION THE FINDER WAS AFTER IS CONFIRMED VERBATIM, AND THERE ARE FIVE OF THEM, NOT
+    ONE:** *"Please note that there are situations that are beyond the services we are mandated to
+    perform, are too dangerous to the volunteers or will not help victims to benefit. Examples of
+    these are: Violent situations, domestic or otherwise, where the combatants have not been
+    separated through arrest, detention or removal…; Victims who are utilising other services that
+    provide crisis assistance; **Individuals experiencing an active mental health crisis will be
+    directed to the appropriate service for direct care**; Victim Services will **not provide
+    immediate on scene assistance if there is concern of substance abuse** — Victim Services will
+    provide a follow-up at a future date; **Child victims of physical or sexual assault who are not
+    under their parent's care and control fall under the mandate of Family and Children's
+    Services**… children under sixteen years of age who are in their guardians care and control may
+    be assisted."* The mental-health-crisis exclusion is the one the finder quoted; the substance-
+    use and under-16 rules are equally operative and were not carried.
+  - **⚑ AND A SERVICE THE ROW OMITS ENTIRELY: money.** The site's own service list includes the
+    **Victim Quick Response Program** alongside crisis response, safety planning and a **Mobile
+    Tracking System**; the footer describes VSWR as providing *"immediate crisis intervention,
+    safety planning and **financial assistance** to victims of crime."* VQRP is a real provincial
+    financial-assistance route and it is missing.
+  - **The stale-content warning is confirmed with specifics.** `/special-needs/` still lists
+    *"**Community Care Access Centre**"* — a body abolished in 2017 — pointing at
+    `healthcareathome.ca`, and *"**Canadian Hearing Society**"*, renamed Canadian Hearing Services
+    in 2019. **Treat the eligibility rules as current and the resource list as not**, exactly as
+    the finder said.
+  - **The "Hide Your Visit" escape route is confirmed** on every page — worth carrying, because it
+    tells a caregiver the site is safe to open in a controlling household.
+- **Catchment, per municipality:** Waterloo Region; not published per municipality. VSWR is tied to
+  Waterloo Regional Police, whose jurisdiction is all seven, so region-wide is a fair reading —
+  but say it is inferred from the police tie, not stated.
+- **Dated facts:** none published. The absence of any date, on a site whose resource list contains
+  a body dissolved nine years ago, is the finding.
+- **Disposition note:** the finder proposed *"NOT A ROW: a quoted exclusion"*. I part-disagree.
+  The **exclusion** is routing knowledge and should be carried as such. But VSWR also runs VQRP
+  and safety planning, which a disabled victim can use — so carry it as a **routing/alias row with
+  the exclusions and the corrected hours**, rather than dropping it to a note.
+
+---
+
+### W196 ⚠ A DIFFERENT CAMBRIDGE TAX DEFERRAL EXISTS, IT IS NOT THIS ONE, AND IT HAS ENDED
+- **VERDICT:** SHIP-WITH-CORRECTION as a disambiguation note — ⚑ **and the live programme it warns
+  you not to confuse it with is now fully quoted**
+- **Six tests:**
+  1. *Entity* — City of Cambridge Council. PASS.
+  2. *URLs* — the register row carries **no URL**; the finder file cites
+     `pub-cambridge.escribemeetings.com/FileStream.ashx?DocumentId=13152` (**377 pages, 645,335
+     chars, read with pypdf by the finder**). I did **not** re-open that 377-page package — the
+     confusion-hazard claim is verifiable from the *other* side, which I did check: the City's live
+     tax page. PARTIAL, honestly stated.
+  3. *Catchment* — City of Cambridge. PASS.
+  4. *In-population* — ⚑ **the finder is right: the 2025 tariff deferral has NO disability hook.**
+     It was *"property tax relief measures… to eligible residents **and businesses**"*. Out of
+     scope as a row — confirmed.
+  5. *Contact* — n/a for the expired programme; the live one has a counter (below).
+  6. *Current operation* — the expired programme's own terms date it; see below.
+- **What moved:**
+  - **THE FINDER'S DISPOSITION IS CORRECT AND I CONFIRM IT.** Report **25-019-CRS**, *"Impacts of
+    US Tariffs on City Procurements and Potential Property Tax and Fee Deferrals"*, Council
+    15 April 2025, enacted in the 2025 final tax by-law 29 April 2025: *"a tax deferral program to
+    eligible residents and businesses for a **maximum six-month term not to exceed November 30,
+    2025**."* A temporary economic-hardship measure, residents **and** businesses, no disability
+    hook, expired.
+  - **⚑ AND HERE IS THE OTHER HALF, WHICH MAKES THE NOTE USABLE INSTEAD OF MERELY CAUTIONARY.** I
+    loaded `https://www.cambridge.ca/resident-services/taxes/` (200, read in full). The City runs a
+    **standing, live, disability-keyed deferral**, verbatim: *"**Tax deferral for seniors and
+    disabled persons** — Seniors who receive the Old Age Security benefit and supplement, and
+    **disabled persons who receive Ontario disability support payments** can also apply for a tax
+    deferral. **Annual tax increases determine the amount of the deferral. You must pay a portion
+    of the tax increase, with a minimum deferral of $50.** Seniors and disabled persons **must
+    apply annually** for this tax deferral. **We only accept applications once the City issues the
+    final tax bills.** Pick up an application from the Tax Office located at: **50 Dickson Street,
+    Cambridge, ON N1R 5W8**."*
+    So the disambiguation is now evidenced **from both sides**: the ODSP-keyed deferral is live,
+    annual, and defers only part of the *increase*; the tariff deferral was temporary, universal
+    and is over. **A note that only says "not this one" is half a finding; this is the whole one.**
+  - **⚑ THREE FACTS ABOUT THE LIVE PROGRAMME THAT WILL SURPRISE A FAMILY** and belong wherever it is
+    carried: it defers only a **portion of the annual increase** (not the tax bill); there is a
+    **$50 minimum**; and you **cannot apply until the final tax bills are issued** and must
+    **reapply every year**. Also: the application is **picked up in person** at 50 Dickson Street —
+    another paper/in-person intake, consistent with the pattern across this batch.
+- **Catchment, per municipality:** City of Cambridge only — **both** programmes. Kitchener,
+  Waterloo and the four townships run their own tax-relief regimes; nothing here transfers.
+- **Dated facts (today is 2026-08-22):**
+  - The tariff deferral ran *"a maximum six-month term **not to exceed November 30, 2025**"* —
+    **already over.** Write *"a temporary tariff-hardship deferral ran in 2025 and ended on
+    30 November 2025"*, never *"Cambridge offers a tax deferral programme"* unqualified.
+  - The seniors/disabled deferral is **annual and recurring**: *"must apply annually"*, and
+    applications open *"once the City issues the final tax bills"*. Write it as a recurring annual
+    window tied to the final tax bill, with no fixed date — that reads true in every window.
+- ⚠ **Not settled by me:** I did not re-open the 377-page eSCRIBE package, so the report number,
+  the two Council dates and the quoted resolution are carried on the finder's reading. Everything
+  I add about the live programme I read myself.
+
+---
+
+## Batch summary
+
+**39 rows verified. Counts by verdict:**
+
+| Verdict | Count | Rows |
+|---|---|---|
+| **SHIP** (clean, right as written) | **1** | W106 |
+| **SHIP-WITH-CORRECTION** | **26** | W001 · W006 · W016 · W031 · W036 · W041 · W046 · W051 · W056 · W061 · W071 · W081 · W091 · W101 · W111 · W116 · W121 · W126 · W131 · W141 · W146 · W151 · W157 · W184 · W189 · W196 |
+| **SHIP-THIN** | **4** | W066 · W086 · W162 · W167 |
+| **EDIT** (fold into an existing row / carried row; do not ship separately) | **5** | W021 · W076 · W096 · W173 · W178 |
+| **REJECT** | **3** | W011 · W026 · W136 |
+| **ABSENCE** | 0 | — |
+| **PHONE** (as sole disposition) | 0 | — but **eight rows carry a phone-ledger item** alongside their verdict: W006 · W016 · W086 · W111 · W116 · W162 · W167 · W173 |
+
+1 + 26 + 4 + 5 + 3 = **39**.
+
+**Movement: 38 of 39 rows moved = 97.4%**
+- **CORRECTION / COMPLETION — 35 of 39 = 89.7%** (26 SHIP-WITH-CORRECTION + 4 SHIP-THIN +
+  5 EDIT). Every one of these still ships; what changed is what they say.
+- **REJECTION — 3 of 39 = 7.7%**: W011 (a parking by-law; no disability hook and not a service),
+  W026 (an AODA compliance document; no service, no eligibility, no intake), W136 (a
+  field-identical duplicate of W006 emitted twice by the extractor).
+- **UNMOVED — 1 of 39 = 2.6%**: W106 (Sex Talks) alone.
+
+**Corroboration that turned out to be one witness published twice: 2 rows.**
+- **W006 / W136** — the finder's own framing gives it away: *"Wellesley publishes it on **two** of
+  its own pages… identically."* Two pages of one municipal CMS are one publisher. (Resolved: I
+  found two genuinely independent witnesses — GRT and the operator's own site at `k-transit.com`.)
+- **W026** — a plan PDF and its own progress report, both City of Cambridge, presented as
+  mutually corroborating; they are one publisher's document and its own status report on it.
+
+Related but distinct — **7 rows rested on a single witness with no second source at all**:
+W066, W086, W096, W126, W162, W173, W196. W126 is the sharpest case: it carried a healthline
+record and **no URL field whatsoever**.
+
+**Cross-cutting findings that belong outside this batch:**
+1. **The CDN-403 rule in the Waterloo calibration brief is two rules.** The 15,482-byte branded
+   403 (`epilepsysco.org`, `vswr.ca`) **yields to a complete browser header set over plain
+   `curl`** — no browser needed. Cloudflare (`wrfn.info`) yields to neither headers **nor** my
+   browser leg, which timed out three times. See W178 and W086.
+2. **Four Waterloo bodies are alive behind broken domain configurations**, and each would be
+   recorded dead by a naive probe: `kiwanistransit.ca` (no HTTPS; real site is **k-transit.com**),
+   `communitycareconcepts.ca` (**no HTTPS at all** — must be typed `http://`), `keyon.ca` and
+   `vswr.ca` (apex certificates fail; **use `www`**), `jhswaterloo.ca` (does not resolve; the
+   agency lives on a **path**, `johnhoward.on.ca/waterloo/`). Add domain-shape checks to the
+   freshness pass rather than treating a failed probe as a death.
+3. **`earlyyearsinfo.ca` spans two service-system areas** (Waterloo **and** Perth/Stratford). Any
+   row citing it must say "filter to Waterloo".
+4. **`www.keyon.ca/api/site/sitesinfo` is an open, unauthenticated EarlyON site register for ~30
+   Ontario service-system areas** (323 sites). It is a standing toolkit source for every future
+   area, not a Waterloo one-off.
+5. **Waterloo's home-care split (the structural addendum) did not arise in this batch.** No row in
+   batch 1 asserts a home-care region for Wellesley or Wilmot; the nearest thing is W056, which
+   routes through Ontario Health @Home 519-310-2222 without naming a region — which is correct
+   behaviour under the addendum's rule 2.
