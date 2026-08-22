@@ -8,14 +8,15 @@ Re-run with `python3 scripts/w1_verdict_rollup.py --area waterloo`.
 
 | | |
 |---|---:|
-| rows verified | **188** of 194 verifiable |
+| rows verified | **193** of 194 verifiable (all five batches) |
 | **moved** | **97%** |
-| — **completion** (row survives, changed) | **85.1%** |
-| — **rejection** (does not ship as proposed) | **11.2%** |
-| **clean as written** | **2.7%** |
-| completion : rejection | **7.6 : 1** |
+| — **completion** (row survives, changed) | **85.5%** |
+| — **rejection** (does not ship as proposed) | **10.9%** |
+| **clean as written** | **2.6%** |
+| completion : rejection | **7.9 : 1** |
 
-**The "17 of 17" finding holds at eleven times the sample size.** W0's measured "32–64% of a
+**The "17 of 17" finding holds at eleven times the sample size**, and all five batches
+agree within 5 points of each other (95–100% moved). W0's measured "32–64% of a
 curated SHIP pile moves" must NOT be read as rejection: movement here is overwhelmingly
 *completion* — a missing second office, an unstated eligibility clause, a closed deadline, a
 wrong-labelled number.
@@ -99,3 +100,47 @@ already lowered.
   5–6 digits, 211 exactly 8. Eight rows' "two witnesses" collapsed to one backend published twice,
   including EN/FR skins of the same record.
 - A regulator's public JSON API settled a registration question the browser automation hung on.
+
+
+---
+
+## Final: all five batches, and the per-batch spread
+
+```
+  batch      n   SWC  THIN  SHIP  EDIT  REJECT  ABS  PHONE   moved
+  batch_1   39    26     4     1     5       3    0      0     97%
+  batch_2   39    29     2     2     2       3    1      0     95%
+  batch_3   39    31     3     0     0       5    0      0    100%
+  batch_4   38    24     7     1     1       5    0      0     97%
+  batch_5   38    26     4     1     1       5    0      1     97%
+  TOTAL    193   136    20     5     9      21    1      1     97%
+```
+
+**The spread is 95–100%.** Five verifiers, five disjoint samples, no shared context, and the
+result is flat. Each batch's counts were also reproduced verdict-for-verdict by
+`w1_verdict_rollup.py` against the verifier's own self-report.
+
+## Two more method findings, from batch 1
+
+**The CDN-403 rule is actually TWO rules**, and the distinction saves a browser launch:
+- the **15,482-byte branded 403** (`epilepsysco.org`, `vswr.ca`) **yields to a complete browser
+  header set over plain `curl`** — no browser needed;
+- **Cloudflare** (`wrfn.info`) yields to neither, and timed out three Chrome attempts.
+
+**Four Waterloo bodies are alive behind broken domain configuration** that a naive probe records
+as dead — and each failure mode is different:
+- `kiwanistransit.ca` — the real site is **k-transit.com**, found from GRT's own `href`
+- `communitycareconcepts.ca` — **no HTTPS at all**
+- `keyon.ca` / `vswr.ca` — apex certificates fail; use `www`
+- `jhswaterloo.ca` — the agency lives on a path, not the apex
+
+## The correction that best explains why this matters
+
+**W081.** The row states a snow-clearing programme was discontinued *"by By-law 39-2026."* The
+verifier read the by-law: its entire enacting text adds two back-lotted sidewalk exemptions and
+**discontinues nothing**. The discontinuation is recommendation 1 of a staff report, adopted by
+resolution.
+
+The fact was right and **the citation was wrong** — so anyone who checked our source would find a
+by-law that contradicts us. That is a failure mode the six-test bar exists to catch and that no
+amount of finder confidence would have surfaced.
