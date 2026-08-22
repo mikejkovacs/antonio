@@ -75,8 +75,17 @@ absorbed; any row pointing at nrh.ca needs repointing.
 
 **21% of rows claim region-wide catchment with zero northern-township evidence.** Ground truth
 runs the other way: CCD's Meals on Wheels reaches **Brock with hot meals on Wednesdays only** — a
-fact published in a PDF and on no web page — and Precious Minds is the entire north-Durham
-adult-day footprint, unfunded and fee-based.
+fact published in a PDF and on no web page.
+
+> ⚠ **CORRECTION, 2026-08-22.** This section previously said *"Precious Minds is the entire
+> north-Durham adult-day footprint, unfunded and fee-based."* **That is wrong**, and it was my
+> error: it came from the area critic and I put it into a brief that verifiers act on without
+> checking it first-party. The Region itself publishes, verbatim: *"The Lakeview Manor Adult Day
+> Programs, located in **Beaverton and Port Perry**, offer integrated programs for adults living
+> with a wide range of physical and cognitive abilities"* at *"Daily Fee: **$23** (Fee includes a
+> hot lunch and snacks during the day.)"* — two northern, Region-run, funded, and cheap.
+> Caught by a Durham verifier reading the addendum against the source. **The rule below still
+> stands; only this example was false.**
 
 **Rules:**
 1. A Durham row asserting region-wide service needs evidence **from the northern three** (Brock,
