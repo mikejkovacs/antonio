@@ -125,3 +125,36 @@ of the pile that MOVED and how much of that movement was CORRECTION versus REJEC
 different findings and only the split is actionable), the three most consequential changes, how
 many candidates' claimed corroboration turned out to be one backend, and anything you could not
 settle.
+
+---
+
+## ⚠ What the register's own fields are and are NOT (added 2026-08-21)
+
+The candidate registers (`notes/w1_pool/<area>/<area>_pool_v2.csv`, 986 rows across five areas)
+were built **mechanically** by `scripts/w1_extract_pool_candidates.py`. Read their fields for
+what they are:
+
+- **`proposed_disposition` is `VERIFY-FIRST` on every machine-extracted row.** That is not a
+  recommendation. It is the script declining to have an opinion. **Nothing in these registers has
+  been dispositioned by judgement.**
+- **`confidence` is the FINDER'S SELF-REPORT**, normalised to the enum by a script. `high` means
+  a finder wrote "high", nothing more. It is not corroboration, it is not a second witness, and
+  it must not shorten your six tests. Where the finder qualified it in prose, that prose is
+  preserved verbatim in `rationale` as `[finder's confidence note: …]` — **read it**, because the
+  qualification is usually the interesting part ("high on existence, medium on operational
+  detail" is two different verdicts wearing one word).
+- **`provenance` is `source file :: heading`.** Every row can be read back to the sentence that
+  produced it. If a claim looks thin, open the finder file before you reject — the block often
+  says more than the register row does.
+- **`kind=amendment`** rows are not candidates. They amend an existing row (`AMEND-<id>`) and
+  must be folded into their target, not shipped.
+
+**One caution about how these rows got here.** The extractor was calibrated against names
+`grep`-confirmed present and absent, and it now recovers 5/5 of the confirmed misses with 0/5
+false positives — but its first version reported 177 missing candidates of which the first six
+checked were all already carried. It is an instrument, and instruments have error bars. If a row
+looks like a duplicate of another row, it may be; say so and name the other id.
+
+**Ottawa additionally has a lead pile that is NOT in the register:**
+`notes/w1_pool/ottawa/ottawa_prose_only_leads.csv` — names that appear only inside finder prose.
+Those are leads, not findings. They are being triaged separately; do not verify from that file.
