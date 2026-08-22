@@ -2275,3 +2275,51 @@ genuinely different and trying them in order costs almost nothing:
 3. **`r.jina.ai`** → clears Imperva on ottawa.ca;
 4. **a real browser** → the only thing that clears Cloudflare (`wrfn.info`, `dafrs.com`), and even
    then it timed out three times on one host.
+
+## 130. Three enumeration methods, three different blind spots — and a one-call probe that fixes one
+
+**Measured 2026-08-22, all three hit inside a single Ottawa batch:**
+
+| method | what it misses |
+|---|---|
+| walking the site nav | pages that exist only in `wp-json` |
+| fetching raw HTML | JS-collapsed accordions a rendered fetch reveals — *"this nearly cost me a real programme"* |
+| dumping `wp-json/wp/v2/pages` | **nineteen other post types** — the predicted FASD event was in `tribe_events` |
+
+**`wp-json/wp/v2/types` is a one-call universal probe** and should be the standing first step
+before any own-site absence on a WordPress host: it lists every post type the site actually
+registers, so the `pages`-only dump stops being a silent ceiling.
+
+This sharpens the standing absence bar. "I enumerated the site" is not one claim — it is a claim
+about ONE enumeration surface, and each surface has a different hole.
+
+## 131. FLSA designation is per-PROGRAMME, and a body-level field would be wrong most of the time
+
+The Ottawa addendum's per-row rule was tested and paid off concretely. **One regulation, three
+different scopes, in one batch:**
+
+- **CHEO** — designated for *all* MoH and MCCSS programmes (item 63.1), so its OAP Foundational
+  Family Services delivery carries a French-language right
+- **WOCRC** — designated for *only two named programmes*, and **not** the transportation arm the
+  row actually describes (item 213)
+- **Pinecrest-Queensway** — *only* its Early Years centre (item 172)
+
+**A body-level yes/no field would have been wrong on two of the three.** The area-level answer is
+separately clean: O. Reg. 272/25 Table item 2 reads **"City of Ottawa — All"**.
+
+## 132. Spine-first subsetting lowers the rejection rate, and the reason matters
+
+Waterloo was verified WITHOUT subsetting: completion:rejection **7.9 : 1**. The four subset areas,
+partway through: ottawa **24.6 : 1** · durham **20.0 : 1** · niagara **17.3 : 1** · london
+**41.3 : 1**.
+
+The selection removed exactly the rows most likely to reject — `low` confidence, `LEAD` and
+`OUT-OF-SCOPE` dispositions — before anyone paid to verify them. Waterloo's own rejections were
+mostly out-of-scope rows and duplicates rather than refutations, which is the same population.
+
+**So the subset does not merely fit the budget; it also stops the wave paying six-test rates to
+discover that a row was never a candidate.** The cheaper filter (a disposition and a confidence
+value already in the register) runs first.
+
+⚠ Do not read the higher ratio as better data. It is the same landscape with a different
+denominator.
