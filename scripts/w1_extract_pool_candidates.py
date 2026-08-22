@@ -263,13 +263,26 @@ def parse_blocks(path):
         lines = part.splitlines()
         head = lines[0].strip().strip('*').strip()
         fields = {}
+        # ⚠ FIELD VALUES ARE MULTI-LINE, and reading only the label's own line was silently
+        # gutting the evidence. Finders write `- **Catchment:**` and then the quoted prose on the
+        # lines below, exactly as the brief asks. Measured cost: rows built by this parser were
+        # 34-57% EMPTY on catchment / hook / cost / route, against 3-7% for Ottawa's
+        # hand-consolidated rows. The critics reported it as "36-53% of the pool unusable on the
+        # area's headline field" — the rows existed and the evidence had been thrown away, which
+        # is the same defect class as everything else here, one level down.
+        cur = None
         for ln in lines[1:]:
             m = re.match(r'^\s*[-*]\s*\*\*(.+?)\*\*:?\s*(.*)$', ln)
-            if not m:
-                continue
-            col = map_label(m.group(1))
-            if col:
-                fields.setdefault(col, []).append(m.group(2).strip())
+            if m:
+                cur = map_label(m.group(1))
+                if cur:
+                    fields.setdefault(cur, []).append(m.group(2).strip())
+            elif cur and ln.strip() and not re.match(r'^\s*[-*]\s', ln):
+                fields[cur][-1] = (fields[cur][-1] + " " + ln.strip()).strip()
+            elif cur and ln.strip():
+                fields[cur][-1] = (fields[cur][-1] + " " + ln.strip().lstrip('-* ')).strip()
+        for k in fields:
+            fields[k] = [re.sub(r'\s+', ' ', v) for v in fields[k]]
         yield head, fields
 
 
@@ -395,6 +408,9 @@ def main():
     ap.add_argument("--area", required=False, default="ottawa")
     ap.add_argument("--append", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--refresh", action="store_true",
+                    help="re-parse the corpus and back-fill empty fields on EXISTING rows "
+                         "(matched by provenance). Never overwrites a non-empty value.")
     ap.add_argument("--prove", action="store_true",
                     help="re-introduce each historical bug and require the self-test to reject it")
     a = ap.parse_args()
@@ -439,6 +455,29 @@ def main():
     set_area_stop(a.area)
     prefix = a.area[0].upper()
     nxt = max((int(r["cand_id"][1:]) for r in rows), default=0) + 1
+
+    if a.refresh:
+        # Back-fill only. A row's existing value is never overwritten — a human or a later pass
+        # may have corrected it, and a re-parse must not silently undo that.
+        parsed = {}
+        for path in sorted(fdir.glob("*.md")):
+            for head, f in parse_blocks(path):
+                parsed[f"{path.name} :: {head[:160]}"] = f
+        filled = 0
+        for r in rows:
+            f = parsed.get(r.get("provenance", ""))
+            if not f:
+                continue
+            for col, vals in f.items():
+                if col in r and not (r[col] or "").strip():
+                    v = " · ".join(vals).strip()
+                    if v:
+                        r[col] = v[:4000]; filled += 1
+        with reg.open("w", encoding="utf-8", newline="") as fh:
+            w = csv.DictWriter(fh, fieldnames=COLS, lineterminator="\n")
+            w.writeheader(); w.writerows(rows)
+        print(f"{a.area}: back-filled {filled} empty field(s) across {len(rows)} rows")
+        return 0
 
     new = []
     # PER-FILE DIAGNOSTICS. Requested by London's pass-2 finder after it measured that
