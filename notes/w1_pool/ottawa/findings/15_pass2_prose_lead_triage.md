@@ -9,6 +9,34 @@ Only **A — REAL CANDIDATE** verdicts appear in this file. B / C / UNRESOLVED v
 
 ---
 
+> ## ⚠⚠ PARSER SUPPRESSION — READ BEFORE TRUSTING THE EXTRACTOR'S COUNT
+>
+> `python3 scripts/w1_extract_pool_candidates.py --area ottawa --dry-run` reports **8** new
+> candidates from this file. **There are 11 blocks.** Three are FALSE-SUPPRESSED by
+> `already_present()` — each matched an unrelated register row on a single ordinary word:
+>
+> | block | suppressed by | the actual matching text in that row |
+> |---|---|---|
+> | **City of Ottawa Shared Care** | O026 (Ontario Health atHome postal-code router) | the word **"shared"** in *"tooling correction to the **shared** W1 brief"* |
+> | **FASD Group of Ottawa** | O008 (Para Transpo) | the word **"group"** in *"Lifemark Health **Group**"* |
+> | **Healthy Babies, Healthy Children (HBHC)** | O105 (Gloucester Association for Children with Special Needs) | **"healthy"** from *"CHEO **Healthy** Kids Award recipient"* + **"children"** from the row's own name |
+>
+> **The mechanism, and it is a FOURTH bug of the family the script's own docstring catalogues.**
+> `already_present()` computes `strong = [w for w in tokens if len(w) >= 5]`, then
+> `need = 1 if len(strong) == 1 else 2` with `lead = strong[0]`. **When a name yields exactly ONE
+> strong token the test collapses to a bare substring search over the whole row** — `lead in rt`
+> and `need == 1` are the same condition — which is precisely the "rare-token shortcut" the
+> docstring says was removed because it *"suppressed the Tenant Support Registry on `registry`."*
+> "Shared Care" and "FASD Group of Ottawa" reduce to the single strong tokens `shared` and
+> `group`. The HBHC case is the weaker two-token variant: `healthy` + `children` co-occurring in
+> one unrelated row.
+>
+> **All three are genuinely uncarried** — `grep -ic "Shared Care"`, `grep -ic "FASD Group of
+> Ottawa"` and `grep -ic "Healthy Babies"` return **0 / 0 / 0** against
+> `ottawa_pool_v2.csv`. Their headings are left ACCURATE rather than reworded to defeat the
+> matcher; **register them by hand.**
+
+
 ### City of Ottawa Shared Care — the free 1:1 camp-integration worker; 7 finder files name it, 0 blocks, 0 register rows, 0 repo rows
 - **What it is:** A named City of Ottawa programme that assigns a one-to-one integration support worker so a child with a disability can attend a City summer camp or PA-Day camp. It is a component *inside* the Inclusive Recreation unit the register already carries — but it is the component with its own ages, its own rationing rule and its own separate registration step, none of which any carried row holds.
 - **Who runs it:** City of Ottawa, Recreation, Cultural and Facility Services — Inclusive Recreation unit (municipal, direct delivery).
@@ -25,7 +53,7 @@ Only **A — REAL CANDIDATE** verdicts appear in this file. B / C / UNRESOLVED v
 - **Modality + provenance:** prose-only lead triage; name was bolded in 01_municipal.md, 09_axes_b.md, 13_pass2_index_snowball.md, 14_pass3_named_gaps.md, 02_211index_hunt.md, _subagent_az_sweep.md, ottawa_pool_v2_summary.md — never given a block. Re-found first-party via `search.ottawa.ca/svc/v1/Search?keywords=shared+care` (totalResults 548), then r.jina.ai on the three pages.
 - **Already carried?** No. `grep -i "Shared Care"` → **0** in `notes/w1_pool/ottawa/ottawa_pool_v2.csv`, **0** in `data/local_resources.csv`, **0** in `data/programs.csv`. The umbrella unit ("Inclusive Recreation") is carried; this programme is not.
 
-### Patro d'Ottawa — Le P'tit Bonheur — francophone ADULT intellectual-disability day programme, and its services are SUSPENDED on the org's own homepage while an index record dated July 2026 says otherwise
+### Patro d'Ottawa (Le P'tit Bonheur) — francophone ADULT intellectual-disability day programme, and its services are SUSPENDED on the org's own homepage while an index record dated July 2026 says otherwise
 - **What it is:** "Le P'tit Bonheur" — a francophone **adult day programme for people with an intellectual disability**, run by the Patro d'Ottawa community centre in Lowertown. ⚠ **The finding is as much the STATUS as the programme:** the Patro's own homepage still carries a board notice suspending the organisation's services.
 - **Who runs it:** Patro d'Ottawa (francophone community-centre charity, Lowertown, founded 1957).
 - **Which municipality:** City of Ottawa (Lowertown / Basse-Ville), 33 Patro St.
@@ -88,3 +116,99 @@ Only **A — REAL CANDIDATE** verdicts appear in this file. B / C / UNRESOLVED v
 - **Confidence:** low — the group is independently named on two provincial FASD indexes and its contact resolves to a real, named Ottawa FASD advocate, but there is no dated first-party evidence it currently meets. **Low does not ship**; logged so the lead is not lost and so O297 is not closed as an absence.
 - **Modality + provenance:** prose-only lead triage; surfaced alongside the Wabano group in _subagent_p2_oac_earlyon.md's FASD ONE read; corroborated by one WebSearch ("FASD Group of Ottawa … Ontario").
 - **Already carried?** No. `grep -ic "FASD Group of Ottawa"` → **0** in `ottawa_pool_v2.csv`; the three FASD rows in the register are O240 (FASD/ONE, province-wide), O297 (the *gap* row) and O306 (a residual-gap row) — none is a local group.
+
+### Hazelwood House — an adult developmental-disability day program, first-party confirmed, in no register row and in no repo row
+- **What it is:** A non-profit weekday day program in a group setting for adults with developmental disabilities, with three attendance patterns (full-time, part-time, occasional) and two staffing ratios.
+- **Who runs it:** Hazelwood House (independent Ottawa non-profit; program coordinators named in family testimonials as Deanna and Jordan).
+- **Which municipality:** City of Ottawa.
+- **Catchment:** Ottawa. (The site publishes no catchment statement; the index record that surfaced the name files it under Ottawa with the local number 613-799-1148.)
+- **Disability hook:** First-party, verbatim: *"Our mission is to enrich the lives of **adults with developmental disabilities** by eliminating obstacles, foster meaningful connections and by creating a safe and supportive atmosphere where all abilities are celebrated."* And on the program page: *"The Day Program operates Monday through Friday from 9am – 4pm, providing support for **individuals with developmental disabilities age 18+** with a **3:1 or 1:1** participant to staff ratio. Please note there are **limited spots for 1:1 support**."*
+- **Ages:** **18+**, first-party.
+- **Cost:** Fee-based, amount not published — verbatim: *"Also **enrolment fees will be discussed**"* at the meet-and-greet stage. ⚠ No Passport-billing statement on the site; a verifier should ask whether Passport funding can be applied, since that decides affordability for most families.
+- **How to apply:** Five published steps, verbatim: *"1. Complete and submit the **online application form**. 2. You will then be contacted to further discuss the application. 3. If the day program is an appropriate fit … a date and time for a **meet and greet interview** with the program coordinators … 4. Within a week of the Meet and Greet, applicants will be contacted to be informed of their **eligibility** … 5. Once offered a spot … applicants will receive a **service contract** and a start date."* ⚠ **An exclusion, read as the brief requires:** the 3:1 ratio is *"for participants that can travel safely in small supervised groups throughout the community, who are **generally independent in the washroom**, and who **do not have running away behaviours**"* — anyone outside that needs one of the limited 1:1 spots.
+- **URLs:** `https://hazelwoodhouse.ca/` LOADED-OK (2,753 b via r.jina.ai) · `https://hazelwoodhouse.ca/the-day-program/` LOADED-OK (6,161 b) · `https://hazelwoodhouse.ca/contact/` LOADED-OK (2,032 b) · `https://hazelwoodhouse.ca/wp-json/wp/v2/pages` LOADED-OK (6 pages: home, about, the-day-program, get-involved, covid-19, contact) — the site is small and fully enumerated. ⚠ `hazelwoodhouse.com` resolves to a parked IP, not this body.
+- **Contact:** info@hazelwoodhouse.ca (site) + 613-799-1148 (index). ⚠ **The site publishes NO phone and NO street address on any of its six pages** — a real gap for a family, and the reason the phone is index-sourced.
+- **Currency evidence:** ⚠ **Thin and it must be said.** The site's own `wp-json` `modified` dates are **2021-07-17 for five of six pages and 2022-09-08 for the home page** — nothing has been edited in ~4 years, and a COVID-19 page is still in the primary navigation. The service description is present-tense and the application flow is live, but there is **no dated artifact from 2023 or later**. A verifier must place a phone call before this ships.
+- **Confidence:** medium — the disability hook, the ages, the ratios and the exclusions are all first-party and unambiguous; currency is the weak leg, and the six-test bar requires it.
+- **Modality + provenance:** prose-only lead triage; name was bolded in 13_pass2_index_snowball.md in a list explicitly labelled *"surfaced and not yet read at record level."* Domain found by DNS probe (`hazelwoodhouse.ca` resolves; `.com` does not), then read first-party.
+- **Already carried?** No. `grep -i "Hazelwood"` → **0** in `ottawa_pool_v2.csv`, **0** in `data/local_resources.csv`, **0** in `data/programs.csv`; `grep "799-1148"` → 0 in both.
+
+### CHEO Metabolics Clinic — the region's inherited-metabolic-disease clinic, and it takes ADULTS as well as children; addresses register gap O306's rare-disease residual
+- **What it is:** CHEO's specialist clinic for inherited metabolic diseases (IMDs) — diagnosis, treatment and ongoing care, including the destination for a positive newborn screen.
+- **Who runs it:** Children's Hospital of Eastern Ontario (CHEO), the regional children's hospital and children's treatment centre (provincial-delivered-locally).
+- **Which municipality:** City of Ottawa (CHEO, 401 Smyth Rd).
+- **Catchment:** Eastern Ontario regional (CHEO's standard catchment); the clinic is the referral destination for the region's newborn-screening positives.
+- **Disability hook:** Verbatim: *"Inherited metabolic diseases (IMDs) are **genetic conditions** that result in a problem with the body's metabolism and biochemistry. There are hundreds of different IMDs, and their symptoms, treatments, and prognoses vary widely."* ⭐ **The eligibility list is the find, and it is not children-only** — verbatim: *"Our clinic provides diagnosis, treatment and ongoing care for the following types of patients: **children and adults** with known or suspected IMDs (including disorders of amino acid, fatty acid, organic acid, or carbohydrate metabolism, and lysosomal storage, peroxisomal, and mitochondrial disorders) · **children with a positive newborn screen** · **children and adults** with a positive family history of an IMD."* IMDs are a leading cause of intellectual and developmental disability, and the team includes a psychologist and social worker: *"a newborn screening nurse, and two specialized metabolic dietitians. We also have a **part time social worker** and a **part time clinical psychologist**."*
+- **Ages:** **Children AND adults** — stated twice in the eligibility list. This matters: a CHEO clinic that keeps adult patients is unusual and is exactly the kind of fact a family aging out of paediatrics needs.
+- **Cost:** OHIP-funded hospital clinic; no fee published.
+- **How to apply:** Physician/care-provider referral through CHEO's central "Make a referral" route — verbatim caveat: *"[an incomplete] referral will be returned to the care provider who submitted it. They can then follow up with you to confirm whether you still need or wish to proceed with the referral."*
+- **URLs:** `https://www.cheo.on.ca/en/clinics-services-programs/metabolics-clinic.aspx` LOADED-OK (47,072 b via r.jina.ai) · `https://www.cheo.on.ca/en/clinics-services-programs/make-a-referral.aspx` (linked child, not separately loaded) · `https://www.cheo.on.ca/en/clinics-services-programs/newborn-screening.aspx` (linked child, not separately loaded).
+- **Contact:** 613-737-7600 ext. 2821 (clinic), fax 613-738-4216; ext. 3912 also published; CHEO main 613-737-7600; accessibility/interpretation line 613-737-7600 x2222 *"— ideally at least 48 hours in advance"*. All from the clinic page.
+- **Currency evidence:** Live first-party CHEO clinic page with a current staffing description, current referral mechanics and a working extension list, read 2026-08-21. ⚠ The page publishes no "last updated" stamp.
+- **Confidence:** medium-high — first-party, unambiguous eligibility prose including the adult clause; medium-high rather than high because there is no dated artifact on the page.
+- **Modality + provenance:** prose-only lead triage; name was bolded in _subagent_p2_oac_earlyon.md's rare-disease section (*"Ottawa's actual surface is CHEO's Metabolics + NDDC clinics; CORD is not a service body"*).
+- **Already carried?** No. `grep -i "Metabolics"` → **0** in `ottawa_pool_v2.csv`, 0 in `data/local_resources.csv`, 0 in `data/programs.csv`. CHEO is carried at other grains (O069 CHEO Children's Treatment Centre — Behavioural Services, O383 Foundational Family Services, O384 Autism Services) — this clinic is none of them. ⭐ It speaks directly to register row **O306**, which logs "rare disease" as an open residual gap and explicitly not a verified absence.
+
+### Catherine Street Community Service Hub — a City walk-in where ODSP can be reached IN PERSON, which is a routing fact no register row carries
+- **What it is:** A City of Ottawa one-stop, accessible walk-in hub at 370 Catherine Street where residents reach City and community social supports in one place — including in-person access to the Ontario Disability Support Program.
+- **Who runs it:** City of Ottawa, Community and Social Services, with community partner agency staff co-located (municipal).
+- **Which municipality:** City of Ottawa (Centretown, 370 Catherine Street).
+- **Catchment:** City-wide walk-in; verbatim: *"an accessible space where residents can access City and community social supports in one location. The hub offers services by a team of Community and Social Services and community partner agency staff. The hub is open from **Monday to Friday, 8 am to 4 pm**."*
+- **Disability hook:** Verbatim from the City's own service list: *"Access to a variety of support services, such as: **the Ontario Disability Support Program** · Counselling and Family Service Ottawa · the Ottawa Public Health Immunization/Vaccine Clinic · Matthew House Reception Services."* It is a **local access point for a provincial disability programme** — the finder brief's "only their local delivery agent for this area is a candidate" case. The hub is also described first-party as *"an **accessible** space."*
+- **Ages:** Not gated; ODSP itself is 18+.
+- **Cost:** Free.
+- **How to apply:** Walk in, or book — verbatim: *"Walk-in and scheduled appointments for services."* Also published as available on site: *"Safe and warm resting space and seating · Washrooms · Charging stations · Public computers · Wi-Fi · Telephones"* — the practical facts that decide whether someone without a phone or a fixed address can actually complete an application.
+- **URLs:** `https://ottawa.ca/en/family-and-social-services/financial-and-social-assistance/catherine-street-community-service-hub` LOADED-OK (11,479 b via r.jina.ai).
+- **Contact:** cscshub@ottawa.ca · 613-580-2400 ext. 26468 · 370 Catherine Street, Ottawa — all from the page above.
+- **Currency evidence:** Live City page carrying a current, unrelated policy banner (*"Important changes to Ontario Works overpayment balances"*), current hours and a dedicated staffed extension; read 2026-08-21.
+- **Confidence:** medium-high — first-party municipal source, unambiguous ODSP access statement, staffed contact; not "high" only because the page does not say what ODSP business can actually be transacted on site versus referred.
+- **Modality + provenance:** prose-only lead triage; name was bolded in _subagent_p2_catalogue_french.md's City-pages list with the note *"Disability hook to be read"* — I read it.
+- **Already carried?** No. `grep -i "Catherine Street"` → **0** in `ottawa_pool_v2.csv`, 0 in `data/local_resources.csv`, 0 in `data/programs.csv`.
+
+### Ottawa Valley Ambassadors Hockey Club — disability-gated inclusive hockey since 1994, still a registered charity, but its website went dark in January 2024
+- **What it is:** A hockey club that runs organised hockey for people with developmental disabilities — *"every team member plays in every practice and every game."*
+- **Who runs it:** Ottawa Valley Ambassadors Hockey Club, a CRA-registered charity (Business No. **898179973RR0001**), operating since 1994.
+- **Which municipality:** Ottawa and surrounding area.
+- **Catchment:** *"individuals in the Ottawa and surrounding area who have developmental disabilities."*
+- **Disability hook:** Eligibility, verbatim from the index record captured in `13_pass2_index_snowball.md`: *"**Individuals living with developmental disabilities** * **individuals do not need to know how to skate to join**."* ⭐ That second clause is the operationally useful half — it removes the barrier most families assume disqualifies them.
+- **Ages:** Not published.
+- **Cost:** Not published; the club fundraises in the off-season to *"support the hockey program."*
+- **How to apply:** ⚠ **No working route published.** The only number of record is **613-835-9197**; the club's own domain no longer resolves.
+- **URLs:** ⚠ `https://ovahockey.ca/` — **DEAD: NXDOMAIN.** Confirmed three ways: `dig` returns nothing, `curl` exits 000, and `r.jina.ai` returns *"Domain 'ovahockey.ca' could not be resolved."* **Wayback CDX dates the loss:** clean 200s through 2022–2023 (last 200 `20231208013603`), a **301 on `20240109155946`**, and **no capture at all since January 2024**. `https://www.canadahelps.org/en/charities/ottawa-valley-ambassadors-hockey-club/` LOADED-OK (6,606 b) — the charity profile is live and carries the registered name and business number.
+- **Contact:** 613-835-9197 (index-sourced; not first-party verified — there is no first-party surface left to verify it against).
+- **Currency evidence:** ⚠ **Split, and both halves matter.** FOR: the CanadaHelps charity profile is live today, i.e. CRA registration is current — and per the finder brief, a registry settles liveness where a domain probe cannot. AGAINST: the club's own web presence has been gone for **~19 months**. A charity can run without a website; a family cannot find one without a route.
+- **Confidence:** medium-low — real, disability-gated and charitably registered, but with no live first-party surface and no verified intake route. **The next step is the phone, not another fetch.**
+- **Modality + provenance:** prose-only lead triage; name was bolded in 13_pass2_index_snowball.md (listed there among the 12 bodies from the 211north diff). Domain found by WebSearch, then falsified by DNS + Wayback CDX.
+- **Already carried?** No. `grep -i "Ambassadors"` → **0** in `ottawa_pool_v2.csv`, 0 in `data/local_resources.csv`, 0 in `data/programs.csv`.
+
+### Hopewell Eating Disorder Support Centre — free-standing eating-disorder peer and art-therapy support for 17+, Ottawa-based, serving all of Eastern Ontario
+- **What it is:** A charity providing support groups and art-therapy programs for people affected by eating disorders and disordered eating — explicitly complementary to, not a substitute for, clinical treatment.
+- **Who runs it:** Hopewell Eating Disorder Support Centre (independent Ottawa charity).
+- **Which municipality:** City of Ottawa (base), serving well beyond it.
+- **Catchment:** Verbatim: *"Located in Ottawa, Ontario, we are dedicated to supporting those in the **Eastern Ontario region and those across Ontario**"*, with a published list including Belleville, Brockville, Cornwall, Embrun, Hawkesbury, Kemptville, Kingston, Manotick, Perth, Peterborough, Frontenac/Lennox & Addington, Hastings & Prince Edward, Lanark/Leeds & Grenville and the National Capital Region.
+- **Disability hook:** Eating disorders are the gate: *"Hopewell Eating Disorder Support Centre provides support groups and art therapy programs … to those **affected by eating disorders and disordered eating**."* ⚠ **Scope note, stated rather than hidden:** this is a **diagnosis-gated** body, the shape `14_pass3_named_gaps.md` ruled OUT for cancer peer-support groups. It differs in that eating disorders are a **serious mental illness**, and the project already carries mental-illness bodies in Ottawa (Upstream Ottawa, CMHA-Ottawa routing, MICA, O439 Ontario Structured Psychotherapy). A scope ruling is owed rather than assumed.
+- **Ages:** First-party and unambiguous: ***"Our programs are open to anyone 17+."*** Squarely inside the 0–65 bound.
+- **Cost:** Not published on the homepage.
+- **How to apply:** Direct to Hopewell; the site also publishes a **treatment-provider list** for the National Capital Region (`/treatment-providers`) — verbatim: *"**We do not provide treatment.** We provide support supplementary to outside treatment; to see a list of treatment providers in the National Capital Region, click here."* That list is itself routing knowledge.
+- **URLs:** `https://www.hopewell.ca/` LOADED-OK (3,346 b via r.jina.ai) · `https://www.hopewell.ca/treatment-providers` (linked, not separately loaded) · `https://www.hopewell.ca/meta-2026` (linked event page, not separately loaded).
+- **Contact:** 613-241-3428 (index-sourced, carried in `13_pass2_index_snowball.md`); the homepage did not surface a phone in the fetched body.
+- **Currency evidence:** The homepage's lead banner is **"Ticket Sales Open Now!"** for a **2026** event (`/meta-2026`, "Metamorphosis") — a dated, first-party, present-tense artifact.
+- **Confidence:** medium — live, first-party, age band published, catchment published; held at medium because the scope question (diagnosis-gated mental illness) is unresolved and no cost or intake detail is published.
+- **Modality + provenance:** prose-only lead triage; name was bolded in 13_pass2_index_snowball.md among records *"surfaced and not yet read at record level."*
+- **Already carried?** No. `grep -i "Hopewell"` → **0** in `ottawa_pool_v2.csv`, 0 in `data/local_resources.csv`, 0 in `data/programs.csv`.
+
+### Healthy Babies, Healthy Children (HBHC) — Ottawa Public Health's local delivery of the provincial program; Ottawa's local delivery of a provincial developmental-surveillance and home-visiting program; the repo already carries the Simcoe twin and has no Ottawa row
+- **What it is:** Free, voluntary home visiting by a Public Health Nurse and a Family Home Visitor from pregnancy until the child turns 4, keyed to concerns about a child's growth and development.
+- **Who runs it:** Ottawa Public Health (municipal health unit) — provincial-delivered-locally; the page links straight to `ontario.ca/page/healthy-babies-healthy-children-program`.
+- **Which municipality:** City of Ottawa. First-party out-of-area routing is published: *"If you live **outside the Ottawa area** and are interested in the HBHC program. Please contact your Local Public Health Unit"* (with the province's PHU locator link).
+- **Catchment:** Ottawa Public Health's service area (City of Ottawa).
+- **Disability hook:** The eligibility list, verbatim, contains the developmental-concern door: *"Pregnant individuals and parents/caregivers may be eligible for the home visiting program **if they meet one or more** of the following criteria: … They are **concerned or have questions about parenting, their child's growth and development**, and building a healthy relationship with their child. · They are **experiencing or have a history of a physical illness and/or mental health symptoms** (e.g. feeling depressed or anxious) that is making their pregnancy or parenting challenging. · They are facing challenging life situations such as being underhoused … · They are feeling alone with few or no support … · They are a newcomer to Canada, here less than three (3) years."* ⚠ **Read the footnote as the brief requires:** ***"Subject to a needs assessment"*** — meeting a criterion does not admit you. Services explicitly include support with *"your child's health, behaviour and their **growth and development**."* For most Ottawa families this is the **first professional who notices a developmental delay**, which is why it belongs in Layer 1.
+- **Ages:** Pregnancy through **age 4**.
+- **Cost:** **Free** — first-party: *"a **free and voluntary** home visiting program."*
+- **How to apply:** ⭐ **Self-referral, no professional gatekeeper** — verbatim: *"If you are a parent, complete the **self-referral form**"* (`secureforms.ottawapublichealth.ca/HGD/Home-visiting-self-referral`); *"If you are a community partner, complete the **community agency form**"* (`.../HGD/HGD-Agency-referral`).
+- **URLs:** `https://www.ottawapublichealth.ca/en/public-health-services/healthy-babies--healthy-children--hbhc-.aspx` LOADED-OK (44,169 b via r.jina.ai) · `https://secureforms.ottawapublichealth.ca/HGD/Home-visiting-self-referral` (form, not loaded) · `https://secureforms.ottawapublichealth.ca/HGD/HGD-Agency-referral` (form, not loaded) · `https://www.parentinginottawa.ca/en/babies-and-toddlers/health-and-development.aspx` (the "Health and Development" hub, linked from the services list). Related and **also uncarried**: `https://www.ottawapublichealth.ca/en/professionals-and-partners/18-month-pathway.aspx` (Ottawa's **18-Month Pathway**, the enhanced 18-month well-baby developmental check) and `.../iecmh.aspx` (Infant and Early Childhood Mental Health).
+- **Contact:** Ottawa Public Health Information Line 613-580-6744 / TTY 613-580-9656 (OPH standard); the self-referral form is the published intake route.
+- **Currency evidence:** Live first-party OPH page with **working secure referral forms** on OPH's own forms host and current eligibility prose; read 2026-08-21.
+- **Confidence:** high — first-party municipal source, free, published eligibility, published self-referral route, published out-of-area handling.
+- **Modality + provenance:** prose-only lead triage; the bolded lead was *"Parenting in Ottawa / Baby Weigh-In"* in _subagent_p2_oac_earlyon.md (quoting the drop-in's *"Make sure your child is **on track with their growth and development**"*). Tracing that phrase through `search.ottawa.ca/svc/v1/Search?keywords=baby weigh-in` (17 results) led to HBHC and the 18-Month Pathway, which are the actual programmes behind the drop-in.
+- **Already carried?** **Not for Ottawa** — `grep -i "Healthy Babies"` → **0** in `ottawa_pool_v2.csv`; but **2 hits in `data/local_resources.csv` and 4 in `data/programs.csv`**, including the live row **`prog_smdhu_hbhc` "Healthy Babies Healthy Children — Simcoe Muskoka District Health Unit"**. ⭐ **That is the precedent, not a duplicate:** the project already models HBHC per health unit, so Ottawa's is a missing per-area row of an established pattern.
