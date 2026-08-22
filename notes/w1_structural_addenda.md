@@ -55,7 +55,14 @@ child-care subsidy itself. Those are different facts and the second is the one a
    *"if you're 18 or older and live in London."* Verify the arm the row describes.
 3. **Never tell a Middlesex family they are "part of London."** The designation is a fact about
    who holds it, not about which counter they walk into.
-4. The **Newbury → Erie St. Clair** home-care split appears **nowhere** in the pool; London's
+4. ⚠ **`data/geography_crosswalk.csv` carries NO row for Munsee-Delaware Nation or Oneida Nation
+   of the Thames** — verified 2026-08-22: the only First-Nation-shaped row in all 414 is "Thames
+   Centre", which is a township, not a First Nation. **Both run their own Ontario Works offices**,
+   and Oneida runs a parallel home-care system. This is the axis checklist's own named trap:
+   *"a First Nation may administer its own social assistance, so 'social assistance here is
+   delivered by the region' is simply wrong for its residents."* London cannot ship an honest
+   OW answer for those residents until the spine carries them.
+5. The **Newbury → Erie St. Clair** home-care split appears **nowhere** in the pool; London's
    crosswalk carries both `South West` and `Erie St. Clair`. Same rule as Waterloo applies.
 
 ---

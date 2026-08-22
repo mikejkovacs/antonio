@@ -2340,3 +2340,43 @@ value already in the register) runs first.
 
 ⚠ Do not read the higher ratio as better data. It is the same landscape with a different
 denominator.
+
+## 133. ⚠ The brotli zero-byte 200 — measured by THREE verifiers, and it CAUSED false findings
+
+**A curl that advertises `br` explicitly alongside `--compressed` gets a zero-byte HTTP 200 from
+live hosts.** When curl negotiates encoding itself, the same hosts return full bodies.
+
+| verifier | hosts affected |
+|---|---|
+| London batch 1 | **six** — `tvcc.on.ca`, `nlslm.com`, `oneida.on.ca`, `munsee.ca`, `braininjurylondon.on.ca`, `londonblizzard.com` |
+| Niagara batch 4 | **nine** |
+| Durham batch 3 | `dogguides.com`, `durhamcommunityfoundation.ca`, `windreachfarm.org` |
+
+**This is not a nuisance; it manufactured false findings that were about to ship.** It refuted a
+recorded *verified absence* (`oneida.on.ca/sitemap.xml` exists at 200/1,152 b — the finder's
+"empty body" was the artefact), produced a false "the org's own front page does not publish the
+other three lines" (it publishes all four), and produced a false "JS-only" diagnosis.
+
+**Rule: never set `Accept-Encoding` by hand. Let curl negotiate, and re-fetch any zero-byte 200
+before writing anything down.** An `--compressed`-with-explicit-`br` sweep would have recorded at
+least eighteen live agencies as dead across three areas.
+
+## 134. A VERSION-PINNED legal URL freezes the law at a superseded consolidation
+
+**Measured 2026-08-22.** Two Ottawa rows cite `ontario.ca/fr/lois/reglement/930398/**v39**` — a
+pinned historical version of O. Reg. 398/93. Against the **current in-force** text:
+
+- item 162 (Ottawa Children's Treatment Centre) now reads **"Revoked: O. Reg. 551/22"**
+- **CHEO is separately designated in its own name at item 63.1**, covering both MoH and MCCSS
+
+So a question the register had flagged as unsettleable was settled — by a third answer neither
+side had considered — and a claim that "the complete set is exactly six" is refuted by roughly
+**twelve** Ottawa-area designated bodies.
+
+This is a third axis on top of [[legal-currency-vs-link-currency]]: a URL can be **live**, the
+document can be **first-party**, and the *version segment* still pins it to repealed law. **Strip
+the version segment and re-read.**
+
+**And a companion trap on the same host:** e-Laws served **byte-identical 54,247-byte SPA shells
+for two different regulations**. Every e-Laws "LOADED-OK (curl)" in the register is a
+misleading-200 — the shell is the same regardless of which law you asked for.

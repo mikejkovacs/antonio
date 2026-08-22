@@ -15,6 +15,46 @@ Ontario.
 
 ---
 
+## Batch 3 summary (for the merge tool)
+
+**44 rows, 44 moved (100%). Zero clean SHIP.**
+
+| Verdict | Count |
+|---|---|
+| SHIP-WITH-CORRECTION | 34 |
+| SHIP-THIN | 7 |
+| EDIT (already carried) | 1 (N208) |
+| DUPLICATE — merge, do not ship | 1 (N173 → N194) |
+| REJECT | 1 (N157) |
+| SHIP (clean, right as written) | **0** |
+
+**Movement split: COMPLETION/CORRECTION 42 of 44 (95.5%) · REJECTION-type 2 of 44 (4.5%).**
+Nothing in this batch was refuted as non-existent. The one REJECT is a real body with no
+family-facing service; the one DUPLICATE is a real programme registered twice.
+
+**Municipal reach: all 12 Niagara municipalities are reached by at least one row.**
+St. Catharines · Niagara Falls · Welland · Thorold · Fort Erie · Port Colborne · Grimsby ·
+Lincoln · West Lincoln · Pelham · Wainfleet · Niagara-on-the-Lake. The thinnest are **Wainfleet**
+(reached only by N151/N078 — which share one witness — and by N106's rural-shore limb) and
+**West Lincoln** (N150, N041, N119).
+
+**Corroboration that collapsed to one backend:** N124, N196, N060 (211 skins with 8-digit ids, or
+a single healthline backend published as four records). Plus **N151 and N078 are two rows off one
+page**, and **N194/N173 are two rows off one URL**.
+
+**Rows whose facts must be carried with a date-safe phrasing:** N026 (closed for 2026, reopens
+2027) · N024 (last-Friday-in-April, 2026 passed) · N041 (independent-PSW deadline 1 June, passed) ·
+N073 (Fairview not yet open) · N088 (session starts 15 Sept, future) · N130 (ARB deadline
+28 Feb 2027, not yet passed) · N171 (NG9-1-1 transition 4 Mar 2026, passed) · N060 (ramp closure
+6 Aug 2026 — do NOT carry).
+
+**Phone-ledger items generated:** N124 (Project Lifesaver Niagara cost) · N119 (CSSN grocery fee) ·
+N151/N078 (do the CLPCW groups still run) · N085 (is Bonnie Jankowski still the liaison) ·
+N082 (Welland and Niagara Falls office addresses) · N098-WNMHT (the West Niagara boundary, which
+is published only as an image).
+
+---
+
 ### N013 Activity Subsidy Fund (formerly the ALiVE Fund)
 - **VERDICT:** SHIP-WITH-CORRECTION
 - **Six tests:**
