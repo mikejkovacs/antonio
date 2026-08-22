@@ -790,3 +790,479 @@ own); page bodies were then fetched and read as text. Browser-only hosts (`vswr.
   "North Dumfries has no fixed route" context changes. Cross-reference, do not pre-empt.
 
 ---
+### W076 ⚠ HISTORICAL ANCHOR — the Affordable Transit Program discount has moved twice
+- **VERDICT:** EDIT — fold into the ATP row as a freshness rule; do not ship as a row
+- **Six tests:**
+  1. *Entity* — Region of Waterloo / Grand River Transit. PASS.
+  2. *URLs* — the register row carries **no URL at all**; the finder file carries
+     `grt.ca/alerts-and-detours/posts/region-of-waterloo-expands-affordable-transit-program-eligibility/`
+     (dated *"Jun 08, 2022"* on the page). The **2026** side of the claim rests on report
+     **TSD-TRS-26-007 (2026-06-02)**, which is not cited in this row either. The row as extracted
+     is unverifiable from its own fields; the finder file is not.
+  3. *Catchment* — Waterloo Region (GRT fare policy). PASS.
+  4. *In-population* — ⚑ N/A. This is not a service; it is **a warning about a number**.
+  5. *Contact* — n/a.
+  6. *Current operation* — the 2022 news post is live and correctly dated as history.
+- **What moved:** nothing factual — the finder is right and the finding is a good one. What
+  changes is the **disposition**: *"any ATP figure sourced before 2025 is stale"* is a **freshness
+  rule for an existing row**, not a candidate. It belongs on the ATP row and in
+  `notes/layer1_url_freshness_pass*` as a trigger, not in `local_resources.csv`.
+- **Dated facts — and this is the whole point of the row:** the subsidy is stated as having moved
+  **from 48% to 55%**. Write the ATP row as *"currently a 55% discount (Region report
+  TSD-TRS-26-007, 2 June 2026); it was 48% until 2025, so any figure quoting 48% is out of date"*
+  — the phrasing has to survive both windows, and "48%" must never appear as the current rate.
+- ⚠ **I did not independently re-open TSD-TRS-26-007** (it is another batch's row); the 48%→55%
+  claim is carried on the finder's reading. Flagged, not verified by me.
+
+---
+
+### W081 Elmira Sidewalk Snow Clearing Program — Township of Woolwich (DISCONTINUED)
+- **VERDICT:** SHIP-WITH-CORRECTION — ⚑ **the attribution to the by-law is wrong**
+- **Six tests:**
+  1. *Entity* — Township of Woolwich. PASS.
+  2. *URLs* — agenda item `pub-woolwich.escribemeetings.com/Meeting.aspx?Id=e2603087…&Item=53` 200
+     (222,570 B) · staff report `FileStream.ashx?DocumentId=12278` 200, **3 pages, extracted and
+     read in full** · enacted by-law `FileStream.ashx?DocumentId=12283` 200, **1 page, extracted
+     and read in full**. PASS.
+  3. *Catchment* — **Woolwich, and within it the settlement of Elmira only.** Confirmed by the
+     report: the programme was *"funded by all property owners within the settlement of Elmira"*.
+     PASS.
+  4. *In-population* — ⚑ **NO DISABILITY HOOK.** This is a universal municipal service. Per the
+     brief's rule that "a universal service is not an absence", the row's value is the **burden**
+     it creates: from winter 2026–27 an Elmira property owner — including a disabled or elderly
+     one — must clear the abutting sidewalk themselves. See the gap I flag below.
+  5. *Contact* — Township of Woolwich, 24 Church Street West, PO Box 158, Elmira ON N3B 2Z6,
+     519-669-1647 (from Phase A, not from these documents). PASS-with-caveat.
+  6. *Current operation* — an enacted, numbered, signed by-law dated 23 June 2026. The strongest
+     kind of artifact there is. PASS.
+- **What moved:**
+  - **⚑ THE BY-LAW DOES NOT DO WHAT THE ROW SAYS IT DOES. Both sides quoted:**
+    - **Finder / register:** *"The Township of Woolwich discontinued the Elmira Sidewalk Snow
+      Clearing Program **by By-law 39-2026**, enacted 23 June 2026 on report IS18-2026."*
+    - **By-law No. 39-2026, its entire enacting text:** *"1. THAT Section 2.4 be amended by adding
+      the following subsection: e. back-lotted properties in Elmira abutting the sidewalk along:
+      i. Whippoorwill Drive between Arthur Street South and Barnswallow Drive; and, ii.
+      Barnswallow Drive between Whippoorwill Drive and Aspen Crescent; 2. This by-law shall come
+      into full force and effect on the date it is passed."*
+    **The by-law adds two exemptions to By-law 55-2009. It does not discontinue anything.** The
+    discontinuation is **recommendation 1 of staff report IS18-2026**, adopted by Council
+    resolution on 23 June 2026 — a different instrument. Anyone who follows our citation to check
+    will find a by-law that says nothing about discontinuation and will conclude the row is wrong.
+    Correct citation: *"discontinued by Council resolution on report IS18-2026, 23 June 2026;
+    By-law 39-2026, enacted the same day, amends By-law 55-2009 to exempt two back-lotted
+    stretches."*
+  - **⚑ THE TWO SOURCES DISAGREE ON WHERE THE SECOND EXEMPT STRETCH ENDS.** Report body:
+    *"Barnswallow Drive, between Whippoorwill Drive and **Church Street West**"* (and, in an
+    obvious typo, *"Whippoorwill Drive, between Arthur Street South and Whippoorwill Drive"*).
+    By-law: *"Barnswallow Drive between Whippoorwill Drive and **Aspen Crescent**"*. **The enacted
+    by-law governs.** The finder said "two named back-lotted stretches" without naming them, so
+    the row is not wrong — but the row should carry the by-law's wording, not the report's.
+  - **⚑ THE REPORT NUMBER IS PRINTED TWO WAYS INSIDE THE SAME PDF** — the running header on every
+    page reads *"Report: **IS11-2026**"* while the body reads *"Report Number: **IS18-2026**"*.
+    The finder used IS18-2026 (the body, and the number Council's recommendation cites). Correct,
+    but note the header discrepancy so a re-check does not think we mis-cited.
+  - **Confirmed exactly, and these are the family-facing facts:** the $133.68 average per
+    household, levied on *"the 2026 final tax bills mailed at the beginning of July"*; that *"this
+    line item will no longer appear on Elmira taxpayers' final tax bills in future years"*; and
+    that the Township continues to clear public-facing township sidewalks.
+  - **New, and worth carrying:** the 2026 sidewalk-snow budget was **$310,000** plus a **$150,550
+    accumulated 2025 deficit**; **$85,000** goes into the **2027 general levy** for Elmira's
+    township-responsibility sidewalks, *"consistent with how snow-clearing costs are funded in
+    **Bloomingdale, Breslau, Conestogo, Heidelberg, Maryhill and St. Jacobs**"* — which names the
+    six settlements the finder generalised as "every other Woolwich settlement".
+  - **The contractor is for the TOWNSHIP's sidewalks, not for residents.** Recommendation 5 awards
+    *"the contract for sidewalk snow clearing in Elmira, **that are the responsibility of the
+    Township of Woolwich**, to **Mitchell Property Maintenance Incorporated**"* — the incumbent
+    for Conestogo, Heidelberg and St. Jacobs, awarded Elmira *"for this season"*, with Elmira
+    entering the Spring 2027 tender. **A family cannot hire them through the Township.**
+- **Catchment, per municipality:** Woolwich ✓, Elmira settlement only. Bloomingdale, Breslau,
+  Conestogo, Heidelberg, Maryhill, St. Jacobs — never had the programme; owners already clear
+  their own. All other municipalities ✗.
+- **Dated facts (today is 2026-08-22 — the discontinuation has ALREADY happened):**
+  - Adopted **23 June 2026**; by-law in force **on the date it was passed**. Write *"discontinued
+    with effect from 23 June 2026"* — **not** "will be discontinued for winter 2026–27". The
+    finder's warning on this point is right and I confirm it.
+  - The **$133.68 levy last appears on the 2026 final tax bill** (mailed early July 2026 — already
+    mailed). Write *"appeared for the last time on the 2026 final tax bill"*.
+- **⚑ GAP THIS ROW OPENS AND NOBODY HAS CLOSED:** Kitchener and the City of Waterloo both run
+  assisted snow-clearing programmes for seniors and people with disabilities (W141). **I found no
+  Woolwich equivalent in this batch's sources.** With the Elmira programme gone, a disabled Elmira
+  homeowner now has a legal duty and, so far as this batch shows, no municipal help. That absence
+  needs verifying at township grain before anything ships — it is more useful to a family than the
+  by-law history.
+
+---
+
+### W086 Waterloo Region Family Network — Coffee Club
+- **VERDICT:** SHIP-THIN — ⚑ **and the calibration brief's "a browser clears it" did NOT hold here**
+- **Six tests:**
+  1. *Entity* — WRFN is corroborated by **two independent 2026 publishers**: the City of
+     Kitchener's Life Made Accessible committee roster (W036, a 2026 event page) and
+     `earlyyearsinfo.ca` (`modified` **2026-08-18**), which lists the **WRFN Family Resource
+     Coach** as a bookable EarlyON on-site service. PASS on the organisation.
+  2. *URLs* — ⚑ **I COULD NOT LOAD `wrfn.info` AT ALL.** `curl` with a complete browser header set
+     (UA + `Accept-Language` + all four `Sec-Fetch-*` + `sec-ch-ua*`) → **403, 3,329-byte
+     Cloudflare body**. The **Chrome browser leg hung on the challenge** and `get_page_text`
+     returned *"Page still loading (waited 45000ms)"* on three consecutive attempts. The Waterloo
+     calibration brief says of this class *"**A browser clears it**"* — for `wrfn.info` on this
+     run it did not. FAIL on live load.
+  3. *Catchment* — WRFN describes itself as region-wide; Coffee Club's location is not published
+     in the text I could reach. THIN.
+  4. *In-population* — PASS, verbatim: *"This drop-in social group is open to people with
+     disabilities who are **age 16 and older**."* One of very few adult-facing social offers in
+     this whole batch.
+  5. *Contact* — **500 Hallmark Drive, Waterloo ON N2K 3P5 · 519.886.9150 · info@wrfn.info** ✓
+     (the Hallmark Drive address is the KidsAbility campus). PASS.
+  6. *Current operation* — ⚑ **NOT ESTABLISHED FOR THE PROGRAMME.** See below.
+- **What moved:**
+  - **⚑ THE CONTENT IS VERIFIED AGAINST A 2025 ARCHIVE, NOT A LIVE PAGE — say so in the row.**
+    Unable to load the site, I verified via the Wayback Machine snapshot of
+    `wrfn.info/Programs.htm` dated **2025-04-28**. Every finder quote matches it exactly. **The
+    Wayback CDX index returns no 2026 snapshot at all.** So: the Coffee Club *description* is
+    confirmed as of April 2025 and its *current operation* is **not** confirmed. That is a
+    materially weaker claim than the register's `confidence: high`.
+  - **⚑ A SECOND, MORE ACCESSIBLE MODALITY IS MISSING FROM THE ROW.** *"Coffee Club also meets
+    **virtually every Thursday from 3 to 4 pm**. During these Zoom calls, participants talk,
+    laugh, and sometimes watch Youtube videos together."* The row carries only the two in-person
+    Mondays 7–9 pm. **For a family in Wellesley or North Dumfries with no transit and no Sunday
+    specialized service, the Zoom option is the one that is actually reachable** — and it was
+    dropped.
+  - **A currency smell the row should carry:** the same page still says *"COVID safety and public
+    health restrictions are considered and obeyed when considering any in-person activity."*
+  - **An entire uncarried WRFN programme sits on the same page: "Ask A Self-Advocate"** — one-to-one
+    time with a self-advocate, *"open to individuals with disabilities, their families, or
+    professional supports"*, contact **Cristina Stanger, cristina.stanger@wrfn.info,
+    226-753-9090**. That is a distinct phone number and a distinct service.
+  - Facilitator named on the page: **Carmen Suther[land]**. Cost is genuinely not published — the
+    finder's "medium on cost" is right.
+- **Catchment, per municipality:** region-wide by the org's own description; **the in-person
+  venue is not published**, so per-municipality reachability cannot be answered. Do not write
+  "all seven".
+- **Dated facts:** none in the programme itself. The **verification date is the dated fact** —
+  write "confirmed against an April 2025 archive; not re-confirmed live".
+- **Phone ledger:** does Coffee Club still run, in person and/or on Zoom, and where → 519.886.9150.
+  ⚑ **This is the highest-value call in the batch** — it is an adult social programme, the thing
+  families ask for most and find least.
+- **⚑ METHOD FINDING FOR THE TOOLKIT:** `wrfn.info` (Cloudflare) and `epilepsysco.org` / `vswr.ca`
+  (the 15,482-byte branded 403) are **different blocks with different answers**. See W178.
+
+---
+### W091 Starling Community Services (formerly Lutherwood)
+- **VERDICT:** SHIP-WITH-CORRECTION (completion, not refutation)
+- **Six tests:**
+  1. *Entity* — Ontario Public Accounts register (as "Lutherwood") + own domain + a provincially
+     designated statutory role. Three independent legs. PASS, strongly.
+  2. *URLs* — `lutherwood.ca` → **301 → `starlingcs.ca`**, reproduced by me (curl reported the
+     effective URL as `https://starlingcs.ca/`, 200). `starlingcs.ca/mentalhealth/lead-agency`
+     200 · `…/program-directory/community-services/front-door` 200 (read in full) ·
+     `…/contact-us/mental-health-locations` 200 · `starlingcs.ca/sitemap.xml` 200 with **`lastmod`
+     2026-08-21T10:19:46-04:00** — one day before this check. All separately verified. PASS.
+  3. *Catchment* — Waterloo Region (the lead-agency designation is region-scoped); offices across
+     the region, with Front Door – Cambridge named separately.
+  4. *In-population* — PASS: *"children and youth from birth up to their **18th birthday**"*
+     experiencing *"mental health, emotional or behavioral challenges."*
+  5. *Contact* — Front Door **519-749-2932**, `familycompass@starlingcs.ca`. Labels read and
+     correct. PASS.
+  6. *Current operation* — sitemap `lastmod` yesterday; live programme directory. PASS, strongly.
+- **What moved:**
+  - **Nothing the finder wrote is wrong.** The `lutherwood.ca` 301, the title string, the free
+    services, the up-to-18 scope, the phone self-referral and the sitemap `lastmod` all reproduce
+    exactly. This is close to a clean row on the facts it asserts.
+  - **⚑ THE HOURS ARE MISSING AND THEY ARE THE FIRST THING A CAREGIVER NEEDS.** Verbatim: *"To
+    connect further with Front Door email familycompass@starlingcs.ca or call 519-749-2932
+    **Monday to Friday 8:30 am – 4:30 pm**."* The row presents Front Door as the route with no
+    hours, which reads as always-available. It is a weekday daytime line.
+  - **Uncarried and directly useful:** *"**Whatever language you speak, if translation is
+    required, please let us know and that can be arranged**"*; and the page's own framing of the
+    caller's job — *"If you're unsure what the next steps are, **your job is to call us and our
+    job is to help**"* — which is the single best sentence for a frightened parent in this batch.
+  - **Uncarried and structurally important: Starling has THREE arms, and the row describes one.**
+    Its own navigation publishes **Mental Health**, **Employment Services** and **Housing
+    Services** — and the Housing arm is the delivery partner named on the Region's eviction-
+    prevention page (W051, *"Starling Housing Services… 519-749-2450"*). A row that carries only
+    Front Door will not connect the two, and **W051 and W091 are the same organisation reached by
+    two different doors.**
+  - **Uncarried programme set behind Front Door** (its own directory): Partners Program · Connect
+    Parent Group · Brief Community Mental Health · **Intensive Support & Resource Coordination
+    Program (ISRCP)** · Integrated Support Team · **Children's Mental Health Systems Advisor** ·
+    Health Connect · Skills for Safer Living · **Youth Mental Health Court Support** · Court
+    Diversion · **Day Treatment JR / SR** · **Woodlands Live-in Treatment** · **Birchlands Live-in
+    Treatment** · Child and Parent Place (CAPP) · Safe Haven Youth Services · **Last Month's Rent
+    (Rent Fund)**. Front Door is the triage door to all of it; none of it is in the pool.
+  - **The Public Accounts figure is second-hand to me** — I did not re-open the register. The
+    2024-25 $9,282,081 from the Ministry of Health is carried on the finder's reading. Flagged.
+- **Catchment, per municipality:** the lead-agency designation covers Waterloo Region — all seven.
+  Named service locations are in **Kitchener/Waterloo and Cambridge**; the townships are served by
+  phone and by outreach (*"In their homes, out in the community, or at one of our offices across
+  the region"*), not by a local counter.
+- **Dated facts:** the name change Lutherwood → Starling is complete and the old domain still
+  redirects. Write *"Starling Community Services (formerly Lutherwood) — lutherwood.ca still
+  redirects"*, so neither name fails a search.
+
+---
+
+### W096 Huntington Society of Canada
+- **VERDICT:** EDIT `prog_*` (the carried Huntington row) — do **not** author a Waterloo local row
+- **Six tests:**
+  1. *Entity* — own domain + **Charitable Registration Number 11896 5516 RR0001** printed in its
+     own footer + accreditation by Imagine Canada + an OTF grant record. PASS, strongly.
+  2. *URLs* — `huntingtonsociety.ca` 200 (197,450 B, read). PASS.
+  3. *Catchment* — ⚑ **THIS IS THE WHOLE VERDICT.** HSC is a **national** organisation. Its head
+     office is *in* Waterloo; its services are not *for* Waterloo. Confirmed first-party:
+     **375 Hagey Blvd, Suite 114, Waterloo, ON N2L 6R5**.
+  4. *In-population* — PASS: Huntington disease, a lifelong progressive neurological condition;
+     the site publishes a **Family Services Team** and a support/services section.
+  5. *Contact* — **1-800-998-7398** (a national toll-free line, not a Waterloo number) ·
+     `info@huntingtonsociety.ca`. PASS.
+  6. *Current operation* — footer **© 2026**; live Family Services Team list. PASS.
+- **What moved:**
+  - **The finder's own disposition is the right one and I am confirming rather than overturning
+    it**: *"Recorded here for the funder-leg currency evidence only… Worth a catchment check by
+    the orchestrator rather than a new row from me."* That restraint was correct.
+  - **⚑ THE TRAP THIS ROW EXISTS TO AVOID.** A head office inside our geography is **not** a local
+    resource. If this ships as a Waterloo row, `serves_municipalities` will say Waterloo Region for
+    a body that serves all of Canada, and a Waterloo family will be told about a "local" service
+    that is a national phone line at a Waterloo postal code. That is a catchment error, and it is
+    the exact failure the W1 structural addenda flag for Niagara ("do not author a local door for
+    a body already carried").
+  - **What is genuinely new and worth adding to the CARRIED row:** the first-party street address
+    **375 Hagey Blvd, Suite 114, Waterloo ON N2L 6R5**, the charitable number, and the national
+    line 1-800-998-7398. `grep -ic Huntington` returns **1 hit in `programs.csv`, 0 in
+    `local_resources.csv`** — so there is a target row to amend and no new row is needed.
+  - The OTF FY2023-2024 Resilient Communities Fund $55,000 record is **second-hand to me**; I did
+    not re-open the OTF register. It is currency evidence for the funder leg, not for a service.
+- **Catchment, per municipality:** national. A Waterloo family is served on the same terms as one
+  in Thunder Bay — with the single genuine local advantage that the head office is physically in
+  Waterloo, which is worth one sentence and not a row.
+- **Dated facts:** none.
+
+---
+
+### W101 WCDSB Section 23 Treatment Program Partnerships
+- **VERDICT:** SHIP-WITH-CORRECTION — ⚑ **the "access rule" is refuted for three of the four**
+- **Six tests:**
+  1. *Entity* — Waterloo Catholic District School Board, a statutory school board. PASS.
+  2. *URLs* — `wcdsb.ca/programs-and-services/special-education/section-23-treatment-program-partnerships/`
+     200 (1,255,929 B; read in full). PASS.
+  3. *Catchment* — see below; it is **per-programme**, not board-wide.
+  4. *In-population* — PASS: *"Children experiencing **severe difficulties**"*; *"emergency
+     psychiatric assessment, stabilization and treatment… for children and youth, **under the age
+     of nineteen**"*; *"youth aged **16 – 21**"*.
+  5. *Contact* — WCDSB 35 Weber St. W., Unit A, Kitchener N2G 4G2 · 519-578-3660 · info@wcdsb.ca ·
+     Principal Erin Lemak. ⚠ **None of this is on the cited page**; it comes from elsewhere on the
+     site. Cite it properly or drop it.
+  6. *Current operation* — SEAC minutes to May 2026 with a June 2026 agenda (finder's evidence,
+     not re-checked by me); ⚠ **this page is itself stale on at least one fact** — see below.
+- **What moved:**
+  - **⚑ THE ACCESS RULE THE FINDER RATED "HIGH" IS CONTRADICTED THREE TIMES ON THE SAME PAGE.
+    Both sides quoted:**
+    - **Finder / register:** *"HIGH for the partnership structure **and the access rule**"* — the
+      rule being the board's general statement *"Placement of a student in a treatment centre is
+      at parental request or referral and is a decision made by the parent, student and the
+      treatment centre."*
+    - **The same page, per programme:** CAIP — *"Children and youth are admitted to the program
+      **by the unit psychiatrist**… The unit psychiatrist or psychiatrist-on-call and the Crisis
+      Clinic will determine the need for admission."* YAP — *"**Grand River Hospital staff are
+      responsible for student admission**, determining the length of stay and managing the
+      waitlists."* Hope Harbour — *"The **length of stay is determined by the courts**."*
+    **A parent cannot "request placement" into any of those three.** The general sentence is a
+    board-level statement about residential care generally; it is true of the Carizon/Encompass
+    school and false of the other three. Shipping it as *the* access rule tells a parent in crisis
+    that they can choose, and they cannot.
+  - **⚑ THE FOURTH PROGRAMME IS NOT A FAMILY SERVICE AT ALL AND THE ROW DOES NOT DISTINGUISH IT.**
+    *"**Hope Harbour** House is a **16 bed open custody facility for Phase II Young Offenders**
+    operated by **Ray of Hope Inc.** The residents are **males between the ages of 16 – 21**."*
+    (rayofhope.net, Kitchener.) That is a **custody placement**, not a support a caregiver can
+    seek. It must be labelled as such or left out.
+  - **The board tells parents the search is theirs**, verbatim, and this is worth carrying because
+    it is blunt and true: *"**Responsibility for seeking appropriate residential care facilities
+    rests directly with the parents of each pupil.** School boards are, however, expected to
+    assist parents in locating the appropriate care of treatment service."* With the useful
+    counterweight: *"Student Services Collaborative team members can facilitate such a referral."*
+  - **The finder's flagged operator-name staleness is CONFIRMED and now has a second witness.**
+    The page still reads *"**Carizon**, Encompass Program"*. Carizon has merged into **Camino
+    Wellbeing + Mental Health**, which I independently found named as a live body twice in this
+    same batch: as a **Counselling Collaborative member agency** (W157, *"Camino Wellbeing + Mental
+    Health, 400 Queen Street South, Kitchener, 519-743-6333"*) and as the partner behind Quick
+    Response Counselling on `earlyyearsinfo.ca` (W146, `modified` 2026-08-18). **A family
+    searching "Carizon" in 2026 will not find the operator.** Carry both names.
+  - **Confirmed exactly:** four partnerships; *"operates the educational component of four Section
+    23 treatment programs"*; the Carizon/Encompass catchment quote; the CAIP and YAP descriptions
+    and team compositions; that WCDSB provides the teacher in each.
+- **Catchment, per municipality — per programme, not board-wide:**
+  - **Carizon/Encompass, St. Agatha (Wilmot)** — *"serves 40 primary and junior age students from
+    **Waterloo Region, Wellington County, Brant County, and Wentworth County**"*, i.e. a body
+    inside our geography whose catchment reaches well beyond it.
+  - **CAIP and YAP — Grand River Hospital, Kitchener.** Hospital catchment, not board catchment;
+    admission is clinical.
+  - **Hope Harbour — Kitchener**, court-determined; catchment is the justice system's, not ours.
+  - The educational component is WCDSB's, so the **Catholic-board** framing matters: WRDSB runs a
+    separate set of eight.
+- **Dated facts:** none with an expiry. The Carizon→Camino rename is the live currency risk.
+
+---
+### W106 Sex Talks — Extend-A-Family Waterloo Region, with SHORE Centre
+- **VERDICT:** **SHIP** — right as written. Saying so explicitly, because a clean row is the
+  surprising outcome and this run is a measurement.
+- **Six tests:**
+  1. *Entity* — own domain + **Charitable Registration Number 132784943RR0001** in EAFWR's own
+     footer + named partner organisation. PASS.
+  2. *URLs* — `eafwr.on.ca/training/sex-talks/` 200 (100,246 B, read in full) · parent
+     `/training/` 200 (75,144 B). Both checked separately. PASS.
+  3. *Catchment* — in the source's words, **not geographically restricted**: *"This workshop is
+     also open to all community members 16 years of age or older."* Delivered in person at
+     91 Moore Ave., Kitchener.
+  4. *In-population* — PASS, verbatim: *"It is designed for people **16+ who have a developmental
+     and/or physical disability**, and is delivered in partnership with SHORE Centre."* Squarely
+     in-population, adult-facing, and on a topic almost nothing else in Layer 1 covers.
+  5. *Contact* — **(519) 741-0190**, 91 Moore Ave., Kitchener N2H 3S4, `info@eafwr.on.ca`,
+     office hours M–F 9:00 am–4:30 pm. Labels correct: the phone is published as the *in-person /
+     alternative* registration route, exactly as the row states. PASS.
+  6. *Current operation* — a **dated future cohort** (see below), footer **©2026**, and the parent
+     `/training/` page live. PASS.
+- **What moved:** **Nothing.** Every quoted string in the register — the disability scope, the 16+
+  age, the under-18 caregiver-consent form, *"Cost: Free"*, the six-week one-hour structure, the
+  Board Room location and address, both registration routes, the "read the Training Information
+  sheet first" instruction, and the dated cohort — reproduces **word for word** on the live page.
+  I looked for a correction and there is not one. Additions only, all optional:
+  - **Named trainers**, which the register describes but does not name: **Cheryl Fuller (she/her)
+    – Extend-A-Family Waterloo Region** and **Mary Ajayi (she/her) – SHORE Centre**.
+  - An access instruction: *"If you are entering the building outside of regular office hours…
+    please ring the doorbell to the left of the door closest to the parking lot."* (The cohort
+    runs 3:30–4:30 pm, i.e. inside office hours, so this is a nicety, not a gate.)
+  - **⚑ Far bigger than this row: EAFWR's own navigation shows it is a Passport / SSAH / Ontario
+    Health atHome transfer-payment agency** — FamilyHome, Supported Independent Living, **Ontario
+    Health atHome**, **Passport**, **Special Services at Home**, SEEDS, Teen Hangout Group, WALES
+    Group, Weekend Social Club, Community Participation Day Supports. **None of that is in this
+    batch.** A six-week workshop is the least of what this organisation does, and the pool has
+    the workshop and not the Passport agency. Flagged to the orchestrator as a coverage gap, not
+    as a defect in this row.
+- **Catchment, per municipality:** open to all seven and beyond — no residency rule. In-person in
+  Kitchener; **no virtual option is published**, so for North Dumfries and Wellesley (no GRT fixed
+  route, W006/W151) reaching a 3:30 pm weekday session is a real barrier.
+- **Dated facts (today is 2026-08-22 — the cohort is in the FUTURE and registration is open):**
+  *"Which series dates would you like to register for? — **Tuesdays from Oct 6th – Nov 10th, 2026:
+  3:30PM-4:30PM (IN PERSON)**"*. Write it as *"the current cohort runs Tuesdays 6 October –
+  10 November 2026, 3:30–4:30 pm; the series is offered repeatedly, so check the page for the next
+  intake"* — so that the row does not die on 11 November.
+
+---
+
+### W111 Adults in Motion — Kitchener–Waterloo and Cambridge (two new sibling sites)
+- **VERDICT:** SHIP-WITH-CORRECTION — ⚑ **the Passport claim is not on the operator's site**
+- **Six tests:**
+  1. *Entity* — own domain + two carried sibling rows already in Layer 1
+     (`loc_adults_in_motion_oakville`, `loc_adults_in_motion_hamilton`) + a healthline record.
+     PASS. ⚠ Note the finder's own good catch, which I reproduce: **`adultsinmotion.ca` does not
+     resolve**; the live domain is **`.org`**.
+  2. *URLs* — `adultsinmotion.org/kitchener-waterloo/` → **301 → `/locations/kitchener-waterloo`**
+     200 · `/cambridge/` → **301 → `/locations/cambridge`** 200. Both reproduced by me, both read
+     in full. ⚠ **`/programs/day-programs` — the path the register's rationale implies — 404s;
+     the live path is `/day-programs`.** Store destinations, not guesses (the carried Hamilton
+     row already warns about this and the site has moved *again* since).
+  3. *Catchment* — own site, verbatim: *"**One weekday home on Franklin Street for both cities**"*
+     for KW; a separate Cambridge site. Confirmed.
+  4. *In-population* — PASS: adult day programme for adults with developmental disabilities;
+     the site's blog is explicitly disability-advocacy.
+  5. *Contact* — KW: **317 Franklin Street North, Kitchener N2A 1V6 · 519-577-3723 (front desk) ·
+     519-572-2420 (direct line)**, named staff contact **Caralee R, Regional Manager of Programs &
+     Services, Waterloo Region**. Cambridge: **653 King St E, Cambridge N3H 3N7 · 519-277-3723**.
+     All confirmed first-party. PASS.
+  6. *Current operation* — named current staff on both location pages, and the sitemap carries an
+     event page for the **2027 Glimmer Ball**. Strong. PASS.
+- **What moved:**
+  - **⚑ "PASSPORT-FUNDABLE (OWN SITE)" IS NOT SUPPORTED BY THE OWN SITE. Both sides quoted:**
+    - **Finder / register:** *"fee-for-service, **Passport-fundable (own site, above)**."*
+    - **The own site:** I searched `/locations/kitchener-waterloo`, `/locations/cambridge`,
+      `/day-programs`, `/about` and `/join` — **the word "Passport" does not appear on any of
+      them, and no fee, rate or funding route is published anywhere.**
+    The Passport-fundability may well be true (it is how these programmes are normally paid for),
+    but **it cannot be attributed to the operator's own site**, and the register says it can. Ship
+    it as unattributed/needs-confirmation, or drop the attribution.
+  - **⚑ AND THE SITE PUBLISHES A CONCRETE OFFER THE ROW DOES NOT CARRY:** *"**Come try a free
+    day.** Come spend a full day with us: meet the group, try the activities, and see how it feels
+    before you decide anything. **The first day is free.**"* For a family deciding whether a day
+    programme will suit their adult child, a free trial day is the single most actionable fact on
+    the site, and it is missing.
+  - **Operating hours, uncarried:** *"**Weekdays 8:15 – 3:45** · **Respite By arrangement** · Stat
+    holidays Closed."* The row says "respite by arrangement" but has no hours.
+  - **The finder's two-route warning is right and should stay verbatim.** The operator says *"Drop
+    in any weekday"* / "Join today"; the healthline record says apply via **Ontario Health atHome
+    Waterloo-Wellington**. Those are the private-pay door and the subsidised door, and the row is
+    correct to carry both and not average them.
+  - **Confirmed exactly:** both addresses, all four phone numbers, "One weekday home on Franklin
+    Street for both cities", the named regional manager, wheelchair accessibility, and that the
+    live location set is **four sites — Kitchener–Waterloo, Cambridge, Hamilton, Oakville** — two
+    of which we already carry.
+- **Catchment, per municipality:** **Kitchener ✓ and Waterloo ✓** (one Franklin Street site serves
+  both, by the operator's own words) · **Cambridge ✓** (own site). **North Dumfries · Wellesley ·
+  Wilmot · Woolwich — no site and no published outreach.** A township family must travel to
+  Kitchener or Cambridge daily, which is why the specialized-transit rows (W006/W071) and this one
+  have to be read together.
+- **Dated facts:** none. The 2027 Glimmer Ball page is currency evidence, not a service fact.
+- **Build note:** two sibling rows in the same shape as `loc_adults_in_motion_hamilton`, per the
+  finder — that instruction is sound and I confirm the two sites are distinct (different
+  addresses, different phones, different location pages).
+- **Phone ledger:** fee/rate and whether Passport funding is accepted → 519-577-3723.
+
+---
+
+### W116 Tri-County Mennonite Homes — Aldaview Services, New Hamburg
+- **VERDICT:** SHIP-WITH-CORRECTION — ⚑ **the route is almost certainly wrong**
+- **Six tests:**
+  1. *Entity* — own domain + a healthline record (id 214752, 6-digit → healthline family, i.e.
+     **not** a 211 skin). Two backends. PASS.
+  2. *URLs* — ⚑ I reproduce the finder's finding: **`tcmhomes.com/aldaview-services/` → 404**
+     (35,133-byte body). The live path is **`tcmhomes.com/developmental-services/` → 200**, read
+     in full. `tcmhomes.com/sitemap.xml` → 301 → `wp-sitemap.xml` 200. PASS after repointing.
+  3. *Catchment* — ⚑ **the two sources say different things** — see below.
+  4. *In-population* — PASS, first-party: *"Aldaview Services in New Hamburg provides supports
+     focused around physical and emotional wellness, personal growth, and Community participation
+     … **for adults with developmental disabilities**."*
+  5. *Contact* — ⚑ **two numbers, and the row carries only one.** The developmental-services page
+     publishes *"For more information about Developmental Services accommodations, please call
+     **519-662-5174**"* — which **confirms the healthline number first-party** — while the site
+     header carries **519-662-2718 (Corporate Office)** and `info@tcmhomes.com`. Use 519-662-5174
+     for this service. PASS.
+  6. *Current operation* — live first-party page; healthline *"last completely updated September
+     25, 2025"*. Adequate. PASS.
+- **What moved:**
+  - **⚑ "CALL OR EMAIL" IS NOT AN INTAKE ROUTE FOR THIS SERVICE, AND THE ROW SHIPS IT AS ONE.
+    Both sides quoted:**
+    - **Finder / register (from wwhealthline 214752):** `route:` *"**Call or email.**"*
+    - **The operator's own page:** publishes **no intake route at all** — only *"For more
+      information about Developmental Services accommodations, please call 519-662-5174."*
+      "More information", not "apply".
+    Adult developmental-services residential, supported-independent-living and community-
+    participation supports in Ontario are **MCCSS-funded and allocated through Developmental
+    Services Ontario** — for this area, **DSO Central West**. A family told "call or email" will
+    call, and be told to register with DSO first. **The row must not present the agency number as
+    the way in.** I am flagging this as a required correction rather than writing the DSO name
+    into the row myself, because neither cited source states the route — which is itself the
+    finding: **the operator does not publish how to get in.**
+  - **⚑ THE SERVICE SET IS RESIDENTIAL-LED, AND THE ROW LEADS WITH RESPITE THAT THE OPERATOR DOES
+    NOT MENTION.** The register's index-derived framing is *"Indexed under **10276 Respite Care
+    Facilities for Adults with Disabilities**"* and the rationale says *"day/community supports
+    and **adult respite**"*. The operator's own page describes **three** things and respite is not
+    among them: **residential opportunities** (*"Aldaview operates residential homes in
+    neighborhoods in the New Hamburg and surrounding areas"*, *"a 'family like' environment"*),
+    **supported independent living** (*"Supports are provided weekly… laundry, groceries, and meal
+    preparation"*), and **community participation supports**. The finder's own hedge — *"MEDIUM on
+    whether the respite is purchasable vs allocated — the record does not carry a Fees field,
+    which is itself a finding"* — was pointing at exactly this. **Lead with residential and SIL;
+    treat respite as unconfirmed.**
+  - **⚑ CATCHMENT: the operator is broader than the index.** wwhealthline says Area Served
+    *"**Wilmot and area**"*; the operator says *"residential homes in neighborhoods in **the New
+    Hamburg and surrounding areas**"*. Neither is a municipality list. Do not write "Wilmot only".
+  - **Confirmed exactly:** New Hamburg location, the developmental-disability population, the
+    activity list (workshops, service clubs, fitness/hiking/sports, employment search,
+    volunteering, arts and crafts, social activities), and 519-662-5174.
+- **Catchment, per municipality:** **Wilmot ✓** (New Hamburg, first-party). "Surrounding areas" is
+  the operator's own hedge and is **not** resolvable to municipalities from either source — say so
+  rather than guessing. ⚑ This is still the batch's only developmental-services provider based
+  **inside a township**, which is the reason the row matters.
+- **Dated facts:** none.
+- **Phone ledger:** the intake route (agency vs DSO), and whether purchasable respite exists →
+  519-662-5174.
+
+---

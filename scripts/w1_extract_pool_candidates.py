@@ -265,7 +265,12 @@ def parse_blocks(path):
     # A section heading like `## Per axis` carries no `- **Catchment:**` line and is dropped on
     # the fields, exactly as it was before. Depth was a proxy, and a proxy that silently
     # discards work is worse than no filter at all.
-    parts = re.split(r'^#{2,4}\s+', text, flags=re.M)[1:]
+    # DEPTH 1-4. `#{2,4}` left a level-1 heading creating no boundary, so a block absorbed
+    # everything under the NEXT top-level section: W103, a Woolwich health-centre row, ended up
+    # carrying the Community Housing Access Centre's application email and a Sunbeam housing
+    # worker's phone number. ANY heading is a boundary — depth was never the question, and every
+    # time this script has treated it as one it has been wrong.
+    parts = re.split(r'^#{1,4}\s+', text, flags=re.M)[1:]
     for part in parts:
         lines = part.splitlines()
         head = lines[0].strip().strip('*').strip()
@@ -418,6 +423,10 @@ def main():
     ap.add_argument("--refresh", action="store_true",
                     help="re-parse the corpus and back-fill empty fields on EXISTING rows "
                          "(matched by provenance). Never overwrites a non-empty value.")
+    ap.add_argument("--reconcile", action="store_true",
+                    help="RE-DERIVE the parsed fields on existing rows from today's parser. "
+                         "Overwrites, unlike --refresh. Safe only while no human or verifier has "
+                         "edited the register.")
     ap.add_argument("--prove", action="store_true",
                     help="re-introduce each historical bug and require the self-test to reject it")
     a = ap.parse_args()
@@ -462,6 +471,41 @@ def main():
     set_area_stop(a.area)
     prefix = a.area[0].upper()
     nxt = max((int(r["cand_id"][1:]) for r in rows), default=0) + 1
+
+    if a.reconcile:
+        # ⚠ OVERWRITES, and that is the point. Rows extracted under earlier parser versions kept
+        # whatever those versions produced, and --refresh deliberately never overwrites — so a
+        # row could carry field content from a DIFFERENT block entirely. W103 was the worked
+        # example: a Woolwich health-centre row whose `route` and `contact` held the Community
+        # Housing Access Centre's application email and a Sunbeam housing worker's direct line,
+        # because a level-1 heading created no block boundary in an older parser. Today's parser
+        # yields no fields for that block at all.
+        #
+        # Only the PARSED columns are touched — never name, confidence, rationale or disposition,
+        # which carry human and normalisation decisions. And this is only safe while nothing has
+        # been hand-edited: run it before verification verdicts are merged back, never after.
+        PARSED = ["catchment", "disability_hook", "ages", "cost", "route", "urls", "contact",
+                  "currency_evidence", "modality"]
+        cur = {}
+        for path in sorted(fdir.glob("*.md")):
+            for head, f in parse_blocks(path):
+                cur[f"{path.name} :: {head[:160]}"] = f
+        touched = fields_changed = 0
+        for r in rows:
+            f = cur.get(r.get("provenance", ""))
+            if f is None:
+                continue                      # v1-consolidation rows: no block to re-derive from
+            changed = False
+            for c in PARSED:
+                want = " · ".join(f.get(c, []))[:4000].strip()
+                if want != (r.get(c) or "").strip():
+                    r[c] = want; fields_changed += 1; changed = True
+            touched += changed
+        with reg.open("w", encoding="utf-8", newline="") as fh:
+            w = csv.DictWriter(fh, fieldnames=COLS, lineterminator="\n")
+            w.writeheader(); w.writerows(rows)
+        print(f"{a.area}: reconciled {fields_changed} field(s) across {touched} row(s)")
+        return 0
 
     if a.refresh:
         # Back-fill only. A row's existing value is never overwritten — a human or a later pass
