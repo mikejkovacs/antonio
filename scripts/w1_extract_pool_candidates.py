@@ -181,8 +181,15 @@ def clean_name(head):
     """
     head = re.sub(r'[⭐⚠✅❌🔴🟡🟢✓✗•⛔🚫❗‼️⭕🔺▶️➡️★☆]', ' ', head)
     head = re.sub(r'\s+', ' ', head).strip()          # collapse AFTER emoji removal (bug 1)
-    head = re.sub(r'^(?:P\d+-\d+|PASS\s*\d+|[A-Z]\d{3}|\d+(?:\.\d+)*|\([a-z0-9]+\))'
-                  r'\s*[·:.)\]-]*\s*', '', head, flags=re.I)          # enumerators (bug 2)
+    # Enumerators. Includes LETTER forms — `G. `, `B6. `, `A1.1 ` — which finders use to
+    # structure a long sweep and which the numeric-only pattern left glued to the name
+    # ("G. Waterloo Region Community Legal Services"). Harmless to matching, since a one-letter
+    # token is below the floor, but it produces a register full of names nobody would type.
+    # Applied TWICE: `A1.1 ` is a letter enumerator wrapping a numeric one, and a single pass
+    # strips `A1.` and leaves the name starting "1 Niagara Regional Native Centre".
+    for _ in range(2):
+        head = re.sub(r'^(?:P\d+-\d+|PASS\s*\d+|[A-Z]\d{3}\b|[A-Z]\d*(?:\.\d+)*\.|'
+                      r'\d+(?:\.\d+)*\.?|\([a-z0-9]+\))\s*[·:.)\]-]*\s*', '', head).strip()
     # LABEL PREFIXES. 44 headings in this wave are written `⭐ CANDIDATE — <name>` or
     # `FINDING 2 — <name>`; the em-dash split then returned the label as the NAME. London's
     # pass-2 finder measured the cost: five real candidates from `08_axes.md` were lost this
