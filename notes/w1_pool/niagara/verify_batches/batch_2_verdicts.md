@@ -2082,3 +2082,278 @@ Hamilton-shared system; finder files opened where the register row was lossy.
   as *"currently piloting, by invitation only"* so it survives the pilot ending.
 
 ---
+
+### N182 Brock Niagara Penguins
+- **VERDICT:** SHIP-WITH-CORRECTION
+- **Six tests:**
+  1. *Entity* — ⚠ **and the register's description of what it IS is wrong.** See below. It is real:
+     a Brock University multisite, plus a partnership named by the Niagara Children's Centre.
+     PASS on existence.
+  2. *URLs* — ⚠ **`brocku.ca` is behind Cloudflare and yields to no shell client.** Plain curl:
+     **403, 3,448 B**. A complete browser header set including `Sec-Fetch-*` and `sec-ch-ua`:
+     **403, 3,656 B, "Just a moment…", `cloudflare` in the body** — the wave brief's prediction
+     confirmed exactly ("the branded 403 yields to a complete browser header set; **Cloudflare
+     yields to neither**"). **I drove a real browser** (Chrome MCP) and loaded `/programs/` and
+     `/about/` in full. ⚠ **The policy manual PDF also 403s to curl (3,519 B of HTML at a `.pdf`
+     URL)** — it is reachable only in a browser, and it remains **unopened**. PASS via browser.
+  3. *Catchment* — St. Catharines (Brock University, 1812 Sir Isaac Brock Way); **no service area is
+     published**. THIN.
+  4. *In-population* — see the correction; the stated gate and the published note point different
+     ways.
+  5. *Contact* — **905-359-6283** (free trial booking). PASS.
+  6. *Currency* — ⚠ **still MEDIUM.** I read both pages in a browser on 2026-08-22 and found **no
+     2026-dated artifact** — no season dates, no schedule, no news item. The most recent dated thing
+     is the **2021** transition into Brock Recreation. PASS, thin.
+- **What moved:**
+  - ⭐⭐ **THE REGISTER MISDESCRIBES THE ORGANISATION, and the About page states the correction:**
+    register — *"a Brock-housed, **not-for-profit, volunteer-run organisation**"*. Brock's own
+    history — *"**In 2021, the Brock Niagara Penguins transitioned to become a program within Brock
+    Recreation (Brock Sport and Recreation)**, providing opportunities for Brock students and
+    community members to be athletes on teams, to train, and to volunteer."* **It is a university
+    programme, not an independent charity.** That changes who you contact, who is accountable, and
+    whether it can be donated to as a charity.
+  - ⭐⭐ **The "physical disability only" gate is softened by a note on the same page, and the
+    register's ⚠⚠ warning needs it attached.** Eligibility: *"The Penguins offer both recreational
+    and competitive parasport programs for athletes with a physical disability."* But immediately
+    after the exclusions: *"**Note: Able-bodied players interested in playing are welcome, please
+    discuss available space with the head coach. Siblings of swimmers can swim in the Brock Niagara
+    Aquatics Olympic Way program or do swimming lessons at the same time.**"* And from About:
+    *"…allows a place where **brothers and sisters, able-bodied or disabled, develop together**."*
+    So: **the criteria say physical disability; the club says talk to the head coach.** Ship both —
+    the register's version alone would turn away a family the club would take.
+  - ⭐ **Two streams, with different age framings:** *"**Recreational Programs**: Tailored towards
+    **children, youth and adults**…"* vs *"**Competitive Programs**: Tailored towards **youth and
+    adult athletes**…"* The register row has no ages at all. Children have a recreational route.
+  - ⭐ **Seven sports, six on the programs page and one only in the history:** Boccia (rec & comp) ·
+    Handcycling (rec) · ParaSwim (rec & comp) · Sitting Volleyball (comp) · Wheelchair Basketball
+    (rec & comp) · Wheelchair Racing (comp) · **and "More recently, the **Niagara Thunderblades Para
+    Hockey** team has joined the Penguins, as the 'ice sport' for athletes."**
+  - ⭐⭐ **Equipment is provided — a real cost fact the register does not have.** *"It was important
+    that the athletes had access to the necessary equipment, to be successful **without having to
+    purchase it themselves**"* — sport chairs, indoor sledges and a pool lift, bought with seed
+    grants. For a family facing a $3,000 sport wheelchair, that is the answer.
+  - ⭐ **The Niagara Children's Centre partnership is confirmed and dated:** *"The third sport was
+    added in **2013**, when it was recognized that athletes who were unable to propel themselves in
+    chair still deserved to be able to compete, and therefore **Paralympic boccia was developed, in
+    partnership with the Niagara Children's Centre**."* Links this row to N147/N192/N193.
+  - ⭐⭐ **THE REGISTER'S ParaSport Ontario INFERENCE IS NOT SUPPORTED — and I looked at the page the
+    finder said to look at.** The finder wrote: *"⭐⭐ THIS ALMOST CERTAINLY ANSWERS AN OPEN LEAD…
+    ~$759K OTF investment targeted at Niagara for parasport… I have NOT proven the money flowed
+    here."* The About page's own funding history names **"seed grants from the Ronald McDonald
+    Foundation, United Way and Canadian Paralympic Committee"** and **no ParaSport Ontario and no
+    OTF anywhere.** **The inference is refuted by the club's own history page. Drop it**; the OTF
+    lead in `06_snowball_subA_funders.md` remains open and unanswered.
+  - **The support-ratio exclusion reads back verbatim, unaltered** — 4:1, personal attendant
+    required for greater supervision, *"Toileting, changing, medication, transportation and other
+    related personal care items are the responsibility of the athlete and not the coach or
+    volunteer."* Same shape as BIAN's Oasis Clubhouse (N091) and YMCA Helping Hands (N132). Nothing
+    refuted.
+  - ⚠ **FEES REMAIN UNPUBLISHED** after reading `/programs/` and `/about/` in a browser. The policy
+    manual (dated **2021**) is the likely home and is Cloudflare-gated to every non-browser client.
+    → **phone ledger: what does a season cost? 905-359-6283.**
+- **Catchment, per municipality:** based at **Brock University, St. Catharines**. **No service area
+  is published on any page I read.** The register's *"Niagara-wide catchment as the region's only
+  such club"* is an inference, not a source claim — carry it as *"the only parasport club in
+  Niagara; it does not publish a service area, and all programmes run at Brock in St. Catharines"*,
+  which is also the honest answer for a Wainfleet or West Lincoln family: **it is a drive.**
+- **Dated facts:** the 2021 transition and the 2013 boccia partnership are historical and safe. **No
+  season dates exist to carry.** The 2021 policy manual should be labelled by its date so its age is
+  visible.
+
+---
+
+### N064 Emergency Dental and Dentures (Niagara Region)
+- **VERDICT:** SHIP-WITH-CORRECTION — **the eligibility test the register row omits is the row**
+- **Six tests:**
+  1. *Entity* — Niagara Region, Discretionary Health Benefits programme. Governmental. PASS.
+  2. *URLs* — `/social-services/discretionary-benefits/dental-and-dentures.aspx` **200, 11,686 B**.
+     The register's observation about the mismatched `<title>` ("Emergency Assistance") stands.
+     ⚠ **Neither fee schedule is linked from the page** — confirmed by reading it in full. PASS.
+  3. *Catchment* — *"a **Niagara resident**"*. All twelve, Region-delivered. PASS.
+  4. *In-population* — ⚠⚠ **see the correction. This is where the row is wrong-by-omission.**
+  5. *Contact* — **905-641-9960 ext. 6056**, and the register is right that this differs from the
+     silo's usual ext. 6072 — ⭐ **and I can now corroborate 6072 independently: the Region's own
+     April 2023 Niagara Kids Benefit letter (see N037) gives "the Ontario Works Discretionary Team
+     by calling 905-641-9960 ext. 6072."** Two extensions, two purposes, both real. PASS.
+  6. *Currency* — live page. PASS.
+- **What moved:**
+  - ⭐⭐⭐ **TWO BENEFITS ON ONE PAGE WITH TWO DIFFERENT ELIGIBILITY TESTS, AND THE NARROWER ONE IS
+    THE HEADLINE BENEFIT. The register row carries neither test.** Verbatim:
+    - **Emergency dental:** *"You may be eligible for emergency dental services if you're a Niagara
+      resident who is: **Receiving Ontario Works**, or **A dependent adult on the Ontario Disability
+      Support Program**."*
+    - **Dentures:** *"**Niagara residents receiving Ontario Works or Ontario Disability Support
+      Program** may be eligible for denture services."*
+    **For emergency dental, the ODSP route is only "a *dependent adult on* ODSP" — an adult
+    dependant in an ODSP household, not the ODSP recipient. For dentures, ODSP recipients
+    themselves qualify.** An ODSP recipient told "the Region gives you $400 of emergency dental" is
+    being told something the page does not say. This is precisely the read-the-eligibility-prose
+    failure the six-test bar exists to catch, and it is the most consequential correction on this
+    row.
+  - ⭐⭐ **THE CHILDREN'S ROUTE IS ON THE SAME PAGE AND THE REGISTER ROW IGNORES IT.** Verbatim:
+    *"**Children and youth age 17 and under are eligible for assistance with dental services through
+    Healthy Smiles Ontario.** Healthy Smiles Ontario is a government-funded dental program that will
+    **automatically enrol** children in receipt of Ontario Works, Ontario Disability Support Program
+    funds **or Temporary Care** and offers **free preventative, routine and emergency** dental
+    services. **Low income families may apply online or by mail.** For more information, visit the
+    Province of Ontario's dental care or call **1-844-296-6306**."* For a project serving families
+    with disabled children, **this is the more important half of the page** — automatic enrolment,
+    a wider benefit than the adult one, and a low-income route that does not require OW/ODSP.
+  - ⭐ **The $400 cap is annual and schedule-bound:** *"a maximum of **$400** emergency dental
+    services **per year** as outlined in the Niagara Region emergency adult dental fee schedule"* —
+    and **the fee schedule is not published**, so what $400 actually buys is unknowable from the
+    page. → phone ledger.
+  - ⭐ **The provider drives the paperwork, and a caregiver should be told so:** *"you must make an
+    appointment with the dentist or denturist of your choice"* · *"Niagara has provided dental and
+    denturist providers an easy way to check client eligibility… through **Accerta's Eligibility
+    Verification Portal**"* · *"the dentist or denturist must be **willing to agree to the terms and
+    conditions**"* · *"**All denture services must first have a pre-determination form submitted and
+    approved by Accerta.**"* ⚠ Note the second clause: **a dentist can decline to participate.**
+- **Catchment, per municipality:** **all twelve** — Region-delivered discretionary benefit, no
+  municipal variation.
+- **Dated facts:** *"a maximum of $400… per year"* is a recurring annual cap, not a date. Safe.
+
+---
+
+### N110 The disability-hooked programmes (Niagara Regional Native Centre)
+- **VERDICT:** SHIP-WITH-CORRECTION — **and the register has the WRONG ORGANISATION on the row**
+- **Six tests:**
+  1. *Entity* — ⚠⚠ **the register's rationale names "Fort Erie Native Friendship Centre — charity,
+     an OFIFC member centre". The URL it carries, and the live page I loaded, are the NIAGARA
+     REGIONAL NATIVE CENTRE.** `nrnc.ca/program-guide/` **200, 24,241 B**, `<title>` = *"Program
+     Guide | **Niagara Regional Native Centre**"*. **FENFC and NRNC are two different OFIFC member
+     centres in two different municipalities.** The register conflates them, and the provenance
+     (`08_axes_subA_identity.md`) covered both. **This must be split before it ships.** PASS on NRNC
+     as the real entity.
+  2. *URLs* — `/program-guide/` **200**. The finder's second observation stands as reported:
+     `nrnc.ca/programs/life-long-care-llcp/` **200 but a WordPress fatal error** — record as broken,
+     not absent. PASS.
+  3. *Catchment* — ⭐ **and the register does not say where NRNC IS.** Its own footer: **382 Airport
+     Road, Niagara-on-the-Lake, ON L0S 1J0 · Phone 905-688-6484 · Fax 905-688-4033**, with a second
+     site — the literacy programme is *"Located in our **St. Catharines office**."* **The main
+     centre is in Niagara-on-the-Lake**, which the register's route field (correct number, no place)
+     conceals. PASS.
+  4. *In-population* — ⭐ **the disability hook is real and I found it verbatim in Akwe:go:** *"The
+     program supports individualized goals to enhance the child's area of need; supporting social
+     skills, educational intervention, **individuals with disabilities**, violence prevention,
+     children in care or at risk of being in the care of children's aid society, 2SLGBTQ+ supports,
+     and positive nutrition and physical practices."* Serves Indigenous children. PASS.
+  5. *Contact* — **905-688-6484**, 382 Airport Road, NOTL. PASS.
+  6. *Currency* — live guide; the Unity Team partnership described in the present tense. PASS.
+- **What moved:**
+  - ⭐⭐⭐ **The org attribution (above). Splitting FENFC from NRNC is the single most important thing
+    to do to this row.**
+  - ⭐⭐ **THE ODROHYAGEWEH CONFLICT IS STILL LIVE AND I CANNOT RESOLVE IT — both sides, quoted.**
+    NRNC's own programme guide, read 2026-08-22: *"**Odrohyageweh 'Clear Skies' EarlyON – Ages 0-6**
+    … The EarlyON Program is a way to support families in celebrating and honouring their children
+    up to 6 years of age with holistic support… **Drop-in welcome.**"* Against
+    `03_cmsm_sub2_children_ltc.md`'s record of the Region's EarlyON table marking it **"temporarily
+    closed."** The agency says open; the Region says closed. **Ship both sides and a phone
+    instruction — do not pick.** → phone ledger, high priority: a family with a 3-year-old could
+    drive to NOTL to a closed door.
+  - ⭐ **Akwe:go's Student Nutrition Program component confirmed verbatim:** *"An added component is
+    the **Student Nutrition Program (SNP)** which seeks to improve the ability of children and youth
+    to concentrate and succeed… by providing healthy meals and snacks."*
+  - ⭐ **Two separate child mental-health programmes with different age bands, confirmed — do not
+    merge them:** **Ganigohi:yo "The Good Mind"** — *"voluntary holistic healing, therapeutic
+    counselling, early intervention, crisis intervention… family support, **plans of care**,
+    referrals, advocacy, and **one-to-one mental health support**"* — and **Indigenous Child & Youth
+    Mental Health (ICYMH), Ages 7-15** — *"culture-based programs and services to children and youth
+    struggling with **mental health and addictions** challenges… anger management, grief support,
+    bullying, parenting and peer support, advocacy, Indigenous dispute resolution."*
+    ⚠ **The live guide gives an age band for ICYMH (7-15) but NOT for Ganigohi:yo** — the register's
+    "Ages 7–17" for Ganigohi:yo is **not on the page I read.** Do not carry it without a source.
+  - ⭐⭐ **Mijua'ji'j Indigenous Healthy Babies, Healthy Children – Ages 0-6, confirmed verbatim** —
+    *"combines traditional and mainstream programs and services such as: **home visits, crisis
+    intervention, parenting strategies, and community referrals**, to best support the healthy child
+    development of Indigenous families."* The register flags that *"Healthy Babies" has ZERO hits
+    across all 20 prior Niagara finder files*; it is the Indigenous stream of a provincial 0–6
+    home-visiting programme and is a genuine Layer 1 gap.
+  - ⭐ **The Unity Team confirmed verbatim, and it names a fourth Indigenous body:** *"The Unity Team
+    is a unique partnership between **FACS Niagara, Niagara Chapter Native Women, Fort Erie
+    Friendship Centre and Niagara Regional Native Centre**"* — with four published objectives
+    including *"Redirect child welfare referrals to local Indigenous-based community service
+    providers"* and *"Increase Indigenous-specific residential care options (foster homes and
+    kinship care)."* **Niagara Chapter Native Women appears in no finder file** — flagged.
+  - ⭐ **Three further programmes on the live guide that the register does not list:** **Abinoojii
+    (CAP-C)** — community-based culturally relevant programmes for Indigenous children · **Healthy
+    Living Kids** — sport/physical recreation participation · **Wasa-Nabin** — self-development for
+    Indigenous at-risk youth · **Health Outreach** — *"advocacy and support to ensure that the health
+    needs of our community are met… one-on-one basis or in a group setting."*
+  - ⚠ **The literacy programme's inclusivity note is worth keeping:** *"Indigenous and
+    **non-Indigenous are welcome**"* — the only programme on the guide that says so; everything else
+    is for Indigenous people.
+  - **Costs are published nowhere on the guide.** Ship thin on cost across all NRNC programmes.
+- **Catchment, per municipality:** the centre is at **382 Airport Road, Niagara-on-the-Lake**, with
+  a **St. Catharines** office. Services flow **by Indigenous identity, not by municipality** —
+  *"we strive to serve all Indigenous Peoples of Turtle Island including First Nations, Inuit, and
+  Metis"* — so no municipality is excluded, but **every family travels to NOTL or St. Catharines.**
+  For a Fort Erie family, FENFC is the closer centre; that is the other half of the split.
+- **Dated facts:** the Odrohyageweh open-vs-closed conflict is the live one and must be phrased as
+  *"as of 22 August 2026 NRNC's own programme guide lists it as running with drop-in welcome, while
+  the Region's EarlyON table records it as temporarily closed — call 905-688-6484 before you go."*
+
+---
+
+### N140 Niagara Renovates Program for Homeowners (repairs and accessibility)
+- **VERDICT:** SHIP-WITH-CORRECTION
+- **Six tests:**
+  1. *Entity* — Niagara Region, Housing Services. Governmental. ⚠ **Note against the addendum:
+     `nrh.ca` (Niagara Regional Housing) now redirects to niagararegion.ca — NRH has been absorbed —
+     and this programme is served from `niagararegion.ca`, which is the correct post-absorption
+     host. No repoint needed on this row.** PASS.
+  2. *URLs* — `/government/incentive-programs/affordable-housing/renovations.aspx` **200, 18,495 B**.
+     PASS.
+  3. *Catchment* — ⭐ **all twelve municipalities named, with a per-municipality dollar threshold —
+     the only such table in the Niagara pool.** PASS.
+  4. *In-population* — the accessibility limb: *"Permanent modifications to **increase accessibility
+     for the occupant**"*, plus *"**Remove physical barriers and safety risks**"* and *"Improve daily
+     living within the home."* PASS.
+  5. *Contact* — **905-980-6000 ext. 3954**, plus an *"Email Niagara Renovates Program"* link. PASS.
+  6. *Currency* — the closure notice is itself the currency artifact. PASS.
+- **What moved:**
+  - ⭐⭐ **THE FORGIVABLE LOAN BECOMES REPAYABLE IF YOU MOVE, and the register row does not say so.**
+    Verbatim: *"Funding is provided as a fully forgivable loan, which is written off at an equal
+    rate over a 10 year period. **The loan is not repaid if the homeowners remain as owners and live
+    in the home during the 10 year forgivable period.**" **Read the contrapositive: sell, move, or
+    stop living there inside ten years and the unforgiven balance comes back.** Same shape as the
+    tax-deferral repayment trigger at N034 — and the two programmes are stackable, so a family could
+    be carrying both.
+  - ⭐⭐ **One application per household, ever, and two disqualifying prior grants — none of this is
+    in the register row:** *"**Households are allowed one application under the Niagara Renovates
+    Program.**"* and *"Homeowners **cannot** apply for this program if they have previously received
+    funding from: **Canadian Housing Mortgage Corporation (until 10 year forgivable period ends)** ·
+    **Niagara Renovates Program (until the 10 year forgivable period ends)**."*
+  - ⭐ **The work itself is constrained:** *"All repair work must: **Include energy-saving products,
+    where possible** · **Be permanent improvements** · Remove physical barriers and safety risks ·
+    Improve daily living within the home."* **"Permanent" rules out portable equipment** — a family
+    hoping to fund a portable ramp (see N072) is in the wrong programme.
+  - **The asset and lien tests confirmed verbatim:** *"**Not have assets over $40,000**"* and *"Have
+    **no liens or charges (except a first mortgage)** registered against the property."*
+  - **Income limits confirmed** ($56,000 / $65,500 / $71,000 / $83,500 by bedrooms) and the
+    per-municipality MLS table confirmed on the live page (spot-checked: Fort Erie $569,358, Welland
+    $568,461). ⭐ **And the register's own observation is now load-bearing: this table names all
+    twelve INCLUDING THOROLD at $689,935, while the Region's tax-deferral form names only eleven and
+    drops Thorold (N217).** Two Regional documents, two different municipality lists — that is the
+    evidence that Thorold's absence at N217 is a publication defect, not an exclusion.
+  - **The $5,000 accessibility carve-out confirmed verbatim** — *"The maximum loan amount includes a
+    portion for accessibility repairs, if required, of **up to $5,000 that does not need to be
+    repaid**."* ⚠ **And the overall maximum loan amount is still NOT published** after reading the
+    whole page. → phone ledger: ext. 3954.
+  - ⚠ **NCIL's advocacy service (N201) names this programme by name** — *"Housing services… **referrals
+    to Niagara Renovates Program**"* — and the **Wainfleet Age-Friendly page (N044) lists it too.**
+    Three rows in this batch point at it; it is a hub row.
+- **Catchment, per municipality:** **all twelve, each with its own MLS ceiling** — Fort Erie
+  $569,358 · Grimsby $856,692 · Lincoln $766,788 · Niagara-on-the-Lake $1,239,504 · Niagara Falls
+  $679,086 · Pelham $922,185 · Port Colborne $597,898 · St. Catharines $639,258 · Thorold $689,935 ·
+  Wainfleet $597,898 · Welland $568,461 · West Lincoln $826,500. **This is the best per-municipality
+  data in the whole batch and it must ship as a table, not as a regional average.** Note Wainfleet
+  and Port Colborne share a figure.
+- **Dated facts:** ⚠⚠ **the programme is CLOSED right now and the register row states it in a form
+  that will go stale.** Live page, verbatim: *"**This program is closed for 2026. Applications will
+  reopen in 2027.**"* Write it as *"as of 22 August 2026 the Region states the programme is closed
+  for 2026 and that applications will reopen in 2027 — check `niagararegion.ca` before applying"*,
+  which reads true both now and after it reopens. **Do not write "the programme is closed"
+  unqualified**, and do not drop the reopening.
+
+---
