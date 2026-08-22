@@ -2276,6 +2276,17 @@ genuinely different and trying them in order costs almost nothing:
 4. **a real browser** → the only thing that clears Cloudflare (`wrfn.info`, `dafrs.com`), and even
    then it timed out three times on one host.
 
+**Add a step 2b: `curl --http1.1` with the full browser header set.** Measured 2026-08-22 —
+several live charities (`dogguides.com`, `durhamcommunityfoundation.ca`, `windreachfarm.org`)
+return **EMPTY BODIES over HTTP/2 + brotli** and yield only on HTTP/1.1, and one origin recorded
+as Cloudflare-blocked read fine this way. **An `https`-only check records those agencies as
+dead.** If a body is suspiciously empty, retry on HTTP/1.1 before writing anything down.
+
+⚠ **`r.jina.ai` is intermittent, and the failure is per-host and per-window.** A Durham verifier
+got 403 from it on three origins in the same hour that it was returning ottawa.ca's real page
+here. Never read a 403 from it as evidence about the page. And HTTP/1.1 does **not** clear
+ottawa.ca — tested; still the 1,051-byte challenge.
+
 ## 130. Three enumeration methods, three different blind spots — and a one-call probe that fixes one
 
 **Measured 2026-08-22, all three hit inside a single Ottawa batch:**
