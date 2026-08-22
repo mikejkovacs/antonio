@@ -2184,3 +2184,586 @@ Fetch-pass artefacts worth recording up front:
 - **Dated facts:** healthline record updated **2026-02-17**; site © 2009-2026. No dated or
   future-dated fact. ⚠ **Do not confuse with the carried `Cheshire` hit**, which is Hamilton's
   Capability Support Services — different organisation.
+
+### L112 Burial Assistance (County of Middlesex Discretionary Benefits)
+- **VERDICT:** SHIP-WITH-CORRECTION — **the row is missing the one rule that decides whether a
+  family gets anything.**
+- **Six tests:**
+  1. *Entity* — County of Middlesex Human Services, Discretionary Benefits. Upper-tier
+     governmental. PASS.
+  2. *URLs* — `middlesex.ca/departments/human-services/discretionary-benefits/burial-assistance`
+     200/24,550 b, read in full. PASS.
+  3. *Catchment* — see below. PASS.
+  4. *In-population* — verbatim: "**County of Middlesex residents receiving Ontario Works or
+     Ontario Disability Support Program benefits may be eligible** for this financial assistance.
+     **Low-income, non-social assistance recipients may be eligible for services.**" ODSP hook plus
+     an explicit non-social-assistance door. PASS.
+  5. *Contact* — **519-434-7321** and **benefits@middlesex.ca** (ROT13-decoded from
+     `data-mail-to="orarsvgf/ng/zvqqyrfrk/qbg/pn"`; the page renders it as `@email`). ⭐ **A service
+     standard the row does not have: "All calls are returned within one business day."** PASS.
+  6. *Currency* — live County page; no date stamp. MEDIUM. PASS, thin.
+- **What moved:**
+  - ⭐⭐⭐ **AUTHORISE BEFORE YOU SIGN, OR YOU GET NOTHING. The page says it twice and the row says it
+    never.** Verbatim: "**Applications for assistance must be approved by the County of Middlesex
+    before funeral arrangements may be completed**", and "**Important: Social Services must
+    authorize services before a contract is signed with a funeral home or cemetery. We are unable
+    to reimburse the cost of a funeral, cremation, and/or burial after a contract is signed, as we
+    are not in a position to interfere with a legally binding contract.**" A bereaved family that
+    signs with a funeral home first is permanently out. **This is the single most consequential
+    omission in the whole batch** — it sits at a moment when people act fast.
+  - ⭐ **Only the family can apply**: "The Next of Kin, designate or executor/executrix must contact
+    Discretionary Benefits at 519-434-7321 or [benefits@middlesex.ca] to complete the application
+    process (**applications from funeral homes or third parties are not accepted**)." And "before
+    making the funeral arrangements you must **advise the Funeral Director that you will be seeking
+    assistance for payment** from the County."
+  - ⭐ **Four alternate funding sources the page names and the row omits** — this is exactly the
+    proactive routing a caregiver never gets: "Alternate funding may exist for: **Deaths related to
+    a Motor Vehicle accident · the Last Post Fund for ex-service members · Victims of Crime ·
+    Work related deaths.**"
+  - ⭐ **The money is recovered from the estate**: "The County of Middlesex will complete recoveries
+    for the cost of funeral, burial and cremation services **from the estate of the deceased**,
+    including any income or assets eligible for recovery, such as cash in bank accounts and **CPP
+    Death Benefits**." This is assistance, not a grant.
+  - ⭐ **The County keeps the original death certificates**: "**Original Death Certificates are held
+    by the County of Middlesex while recoveries are pursued.** Discretionary Benefits can provide
+    **certified copies** for approved purposes such as closing a utility account (Bell, Rogers,
+    Hydro), Service Ontario, Service Canada, debtors (Visa, OSAP), OHIP etc. at the request of the
+    Next of Kin. **Originals are returned when the funeral file is closed.**" A family expecting to
+    hold the original — for insurance, banks, land registry — needs to know.
+  - **Four exclusion criteria, verbatim**: the deceased is a County resident · "has **no valid life
+    insurance policy or prepaid funeral services**" · estate funds (bank accounts, RRSPs, **CPP
+    Death Benefit**, other assets) are "less than the maximum assets allowable for Discretionary
+    Benefits" · "**There are no other funding sources available.**" And "A **full eligibility
+    review of the deceased person's estate must be completed** by the County before completing
+    funeral arrangements."
+  - **The finder's amount finding stands and is correct**: no dollar figure is published — "the
+    County will agree to pay the funeral costs **up to a prescribed maximum**" and "a basic,
+    respectful service according to the **County of Middlesex's Fee Schedule. Only items and
+    services provided for in the Fee Schedule will be approved.** Additional items can be purchased
+    by the Next of Kin." **The Fee Schedule is not linked or published** — I looked; it is a
+    phone-ledger item.
+  - **The reassurance line is real and should ship**: "**Please continue with the application even
+    if you do not have access to all of the above information.**"
+- **Catchment, per municipality:** **County of Middlesex only — all eight, and NOT the City of
+  London.** The test is the deceased: "The deceased is **a resident of the County of Middlesex**",
+  with "Verification of a Middlesex County address" required (lease/mortgage, utility bill, piece
+  of government mail). Answering it twice: *City of London family* — **NO**; the City runs its own
+  discretionary benefits and its own funeral assistance, at a different counter. *Middlesex
+  township family* — **YES, all eight.** ⚠ Another row that is true in the county and false in the
+  City — do not let a "London" area label swallow it. And per L102, a **Munsee-Delaware member on
+  reserve** goes to the Nation's own OW office, not here.
+- **Dated facts:** none dated. The age rule is not a date: "If the deceased is a minor (**17 years
+  of age or younger**), the application for funeral assistance will be based on the parent or legal
+  guardian's eligibility." No upper age limit.
+
+### L214 DeafBlind Ontario Services
+- **VERDICT:** SHIP-WITH-CORRECTION — **the finder's two open items (contact, dated artifact) are
+  now closed, and the route splits in two.**
+- **Six tests:**
+  1. *Entity* — DeafBlind Ontario Services, a provincial charity with a volunteer board "consisting
+     of up to 10 members from various professional backgrounds across the province", plus a
+     separate DeafBlind Ontario Foundation. PASS.
+  2. *URLs* — `deafblindontario.com/wp-sitemap.xml` 200/424 b; `/apply-for-service/` 200/103,389 b;
+     **`/deafblind-service-locations/` 200/82,599 b** (the finder's guessed `/where-we-are/` is
+     indeed a 404 — do not type it); `/contact-us/` 200/69,639 b. All read today. PASS.
+  3. *Catchment* — see below; **now confirmed from the locations finder, not just prose.** PASS.
+  4. *In-population* — ⭐ **the finder's read is right and it is the most valuable thing on the
+     row**, verbatim: "This service is a good fit for individuals who: **Are deafblind, as well as
+     those living with a developmental disability who are Deaf, hard of hearing, or use
+     non-traditional forms of communication.**" A family whose adult child has a developmental
+     disability and uses non-speech communication is eligible **without** deafblindness — which the
+     organisation's name actively conceals. PASS.
+  5. *Contact* — ⭐⭐ **CLOSED. The finder wrote "not captured — fails test 5 as read." It is in the
+     footer of every page**: "**T: (905) 853-2862 · T: 1-855-340-DBOS (3267) · E:
+     info@deafblindontario.com**." The row no longer fails test 5. PASS.
+  6. *Currency* — ⭐ **"Copyright © 2026 DeafBlind Ontario Services"** on the live pages, plus a
+     current impact feature. Weak but dated. PASS.
+- **What moved:**
+  - **Contact closed** (test 5) and **a dated artifact found** (test 6) — the two things the finder
+    said were missing.
+  - ⭐⭐ **TWO DIFFERENT APPLICATION DOORS, and our population uses the second one.** `/apply-for-
+    service/`, verbatim: "People who are **deafblind** or their families who wish to apply for new
+    or enhanced ministry-funded services must apply through the **Access Intervenor Services
+    (AIS)**. AIS is a digital, single point of access for the **Intervenor Services program** in
+    Ontario…" **and** "People with a **developmental disability who are Deaf, hard of hearing or
+    use non-traditional forms of communication** can apply for service through **Developmental
+    Services Ontario (DSO)**. There are 9 DSO locations across Ontario…" So for a London family in
+    our population the door is **DSO South West Region (CSCN)**, which the crosswalk already
+    carries for all nine municipalities — **not** an application to DeafBlind Ontario directly.
+  - ⭐ **The London presence is RESIDENTIAL ONLY, and there are three homes.** The locations finder
+    splits its list into "Supported Living Homes" and "Community Services". **London (3)** appears
+    under **Supported Living Homes**; London appears **nowhere** under Community Services (which
+    lists Belleville, Burlington, Casselman, Hawkesbury, Iroquois Falls, Kitchener, Lakeshore,
+    Newmarket, Ottawa, Pic River, Timmins). So: three staffed homes in London, and no
+    community/outreach service here.
+  - **The service menu is wider than the row shows**: for individuals and families — "Supported
+    Living Homes · **Tremplin** · Supported Independent Living"; for organisations — "**Bridge:
+    Community Training**".
+  - The enquiry form on `/apply-for-service/` asks the applicant to self-identify "Sensory Loss:
+    **Deafblind** / **Deaf, hard of hearing, use non-traditional forms of communication**" — the
+    two-population design is built into the intake.
+- **Catchment, per municipality:** verbatim from the service page: "This service is available in:
+  North: Sudbury, Greater Sudbury · East: Ottawa, Vars, Embrun · Central East: Peterborough,
+  Oshawa · Central: Barrie, Innisfil, Georgina · **West: London, Kitchener, Waterloo, Ayr**",
+  corroborated by the locations finder's "Supported Living Homes — **London (3)**". Answering it
+  twice: *City of London family* — **YES**, three homes. *Middlesex township family* — **NO
+  residence in the county**; the nearest homes are in London, and **for a supported-living
+  placement that is a move, not a commute** — so unlike an outreach service, "the county family
+  travels" understates it. **No Middlesex County location is named anywhere.** Say so plainly.
+- **Dated facts:** © 2026. No dated or future-dated fact.
+
+### L048 PHSS Medical and Complex Care in Community
+- **VERDICT:** SHIP-WITH-CORRECTION — **this is TWO programmes with different hours, different
+  fees and different catchments, and the row runs them together.**
+- **Six tests:**
+  1. *Entity* — PHSS Medical and Complex Care in Community. ⭐ **Corroboration is not
+     single-backend**: the `southwesthealthline.ca` records (ids 164678, 12137 — 5–6 digits =
+     healthline family) **and** the organisation's own `phsscommunity.com/support-services`
+     (200/1,758,423 b, live and read). PASS.
+  2. *URLs* — ⚠ **the register row types no URL.** Add the first-party
+     `www.phsscommunity.com/support-services` (named in the healthline record's own Website field)
+     alongside the index records. PASS after supplying it.
+  3. *Catchment* — ⚠ **the two records give DIFFERENT catchments** — see below. PASS.
+  4. *In-population* — Overnight Respite: "Adults considered **medically fragile and
+     technologically dependent, including those who are vent-dependent**, who live at home with
+     their families and **cannot access any other overnight respite service**." Day programme:
+     "Adults with physical disabilities and complex medical needs **who are no longer eligible for
+     educational supports** and live at home with their families." ⭐ **The finder's flag on that
+     last clause is exactly right and should ship as the row's headline for a caregiver: this is
+     the after-school-ends landing place.** PASS.
+  5. *Contact* — **620 Colborne St, Unit 101, London ON N6B 3R9** (Colborne St & Central Ave) ·
+     **519-660-6635** · fax **519-660-1654** · info@phsscommunity.com · **Bailey Dawson, Family and
+     Community Supports Associate, baileyd@phsscommunity.com** · **Wheelchair Accessible**. PASS.
+  6. *Currency* — records updated **March 18, 2026** (org record April 16, 2026); the
+     organisation's own site is live. PASS.
+- **What moved:**
+  - ⚠ **Split the row in two, because every operational field differs.**
+    | | **Overnight Respite** (164678) | **Day Respite and Adult Day Program** (12137) |
+    |---|---|---|
+    | Fee | **$15 per night** | **Free** |
+    | Hours | **Daily, 24 hours** | **Mon–Fri 8am–4pm** |
+    | Stay | "**short-term stays of 4-7 days** available on a scheduled basis" | day |
+    | Area served | Bruce, Grey, Huron, Oxford, Perth, Elgin, Lambton, **Middlesex** | **London and Middlesex** |
+    | Eligibility | medically fragile / technologically dependent / vent-dependent, and **cannot access any other overnight respite service** | physical disabilities + complex medical needs, **no longer eligible for educational supports** |
+    A family told "PHSS, $15 a night" when they need weekday day supports has the wrong programme
+    and the wrong price.
+  - ⭐ **LANGUAGES, and only on the overnight record**: "English * French * **American Sign Language
+    (ASL)**", with the note "**French reception; French programming available upon request**." The
+    day-programme record lists English and French but **not ASL**. For a Deaf family that
+    difference is the whole answer, and neither is in the row.
+  - **What the overnight service actually does**: "Overnight respite services provided in a
+    community-based setting with **24/7 specialized support** * short-term stays of 4-7 days
+    available on a scheduled basis * assistance provided with daily living, personal care,
+    **medical health**, and wellness and safety."
+  - **What the day programme does**: "**Centre-based** day supports for adults with physical
+    disabilities and complex medical needs * individually-designed support and assistance provided
+    in all areas, including activities of daily living, leisure and social activities, as well as
+    community participation."
+  - **Route is care-coordinator-gated for both**: "**Contact Ontario Health atHome**". There is no
+    self-referral path published.
+  - ⚠ **The exclusion clause is a gate, not colour**: the overnight service is for people who
+    "**cannot access any other overnight respite service**" — so a family will be asked what else
+    they have tried (VON L164, Salvation Army L049, Four Counties L172).
+- **Catchment, per municipality:** ⚠ **not uniform between the two arms, and neither says "all
+  nine" outright.**
+  - *Overnight Respite* — "Bruce County, Grey County, Huron County, Oxford County, Perth County,
+    Elgin, Lambton, and **Middlesex**." **London is not named separately.** *City of London family*
+    — almost certainly yes (London sits inside the Middlesex census division and the centre is at
+    620 Colborne St **in London**), but say it is inferred. *Middlesex township family* — **YES,
+    all eight**, explicitly.
+  - *Day Respite / Adult Day Program* — "**London and Middlesex**." Both, explicitly, all nine.
+  - ⚠ **Access caveat**: both are delivered at 620 Colborne St in central London, and for a
+    medically fragile adult the transport question is larger than for anyone else in this batch.
+    Neither record mentions transport.
+- **Dated facts:** records updated **2026-03-18** (org record 2026-04-16). Fees ($15/night; free
+  day programme) carried as published. No future-dated fact.
+
+### L210 Homelessness Prevention Program (HPP) — County of Middlesex
+- **VERDICT:** SHIP-WITH-CORRECTION (small — the page is short and the row copied it faithfully)
+- **Six tests:**
+  1. *Entity* — verbatim: "This program is **sponsored by the Government of Ontario and
+     administered by the County of Middlesex**." Provincial money, County counter — the finder's
+     "this one really is the County" is correct. PASS.
+  2. *URLs* — `middlesex.ca/departments/human-services/housing-and-homelessness/homelessness-
+     prevention-program-hpp` 200/111,179 b, read in full. PASS.
+  3. *Catchment* — see below. PASS.
+  4. *In-population* — verbatim: "**HPP may be available to OW and ODSP recipients as well as
+     low-income residents of Middlesex County.**" ODSP hook plus a non-social-assistance door, same
+     shape as L112. PASS.
+  5. *Contact* — **519-930-1012** and **outreach@middlesex.ca** — I re-decoded the ROT13
+     `data-mail-to="bhgernpu/ng/zvqqyrfrk/qbg/pn"` myself and it matches the finder exactly. PASS.
+  6. *Currency* — live County page, no date. MEDIUM. PASS, thin.
+- **What moved:**
+  - ⭐ **The trigger words are on the page and the row's summary buries them.** The page opens:
+    "**Problems with hydro bills? Do you have an eviction notice?** You may be eligible for some
+    help through the Homelessness Prevention Program (HPP)." Those two sentences are how a family
+    will recognise their own situation; lead with them.
+  - ⭐⭐ **519-930-1012 IS THE COMMUNITY NAVIGATOR'S NUMBER (L008).** The same line answers HPP.
+    That is not a coincidence to smooth over — it means **the Community Navigator is in practice
+    the front door to HPP**, and the two rows should cross-reference. It also means the
+    Navigator's "no referral, no eligibility requirements, no cost" framing is the way into a
+    programme that *does* have eligibility requirements.
+  - **The two-door route is confirmed verbatim and is the row's most useful line**: "To see if you
+    qualify for help through HPP, contact **Middlesex County Human Services, at 519-930-1012 or
+    email [outreach@middlesex.ca]**" **and** "**If you are already on OW or ODSP, please contact
+    your caseworker.**" Two different doors depending on whether you already have a caseworker.
+  - **The finder's "amount NOT PUBLISHED" finding is confirmed** — I read the whole page: no
+    amounts, no caps, no arrears limits, no application window. That is the honest state and it
+    should ship as "the County does not publish amounts; ask", not left blank.
+  - **`already_carried` needs care**: "Homelessness Prevention" returns **4 rows in
+    `data/programs.csv`, none Middlesex.** HPP is a provincial programme delivered by every Service
+    Manager, so the Middlesex row is a **new delivery instance**, not a duplicate — but check
+    whether the carried rows are generic-provincial before authoring.
+- **Catchment, per municipality:** **County of Middlesex — all eight — and NOT the City of
+  London.** The eligibility line says "low-income residents of **Middlesex County**". Answering it
+  twice: *City of London family* — **NO**; London is its own Service Manager and runs its own HPP
+  allocation through the City. *Middlesex township family* — **YES, all eight.** ⚠ **This is one of
+  the four split social services the addenda names, and the pool carries only the County side.**
+  The City of London's HPP is the missing half of the two-body answer and is not in this batch.
+  Do not let a "London" area label answer for the County, and do not tell a Middlesex family they
+  are "part of London".
+- **Dated facts:** none.
+
+### L049 Salvation Army London Village — Respite Program
+- **VERDICT:** SHIP-WITH-CORRECTION — **the first-party site more than doubles this row and changes
+  the adult route.**
+- **Six tests:**
+  1. *Entity* — The Salvation Army London Village. ⭐ **First-party domain found and it is not the
+     one anyone would guess**: **`salvationarmyvillage.ca`** (`londonvillage.salvationarmy.ca`,
+     `salvationarmylondon.ca` and `londonvillage.ca` do not resolve; `salvationarmy.ca/ontario/
+     london-village/` is a **131,106-byte 404**). Footer: "**Charitable Number: 10795 1618
+     RR0001**", "© **2026** The Salvation Army". Two independent witnesses, two backends. PASS.
+  2. *URLs* — ⚠ **the register row types NO URL.** Add `salvationarmyvillage.ca/services/respite-
+     programs` (200/204,168 b, read in full) and `/contact-us` (200/201,183 b). ⚠ **Corroboration
+     caution for the index side**: the healthline record id **14414** resolves identically on
+     `southwesthealthline.ca`, `atlaslondon.ca` and `informationlondon.ca` — **three hostnames, one
+     backend, one witness.** PASS after supplying the first-party URLs.
+  3. *Catchment* — see below; first-party and area-uniform. PASS.
+  4. *In-population* — ⚠ **first-party wording is narrower than the index's**: the site says
+     "programs and supports for individuals with **intellectual** disabilities and their families"
+     and "short term respite support to adults and children with **intellectual** disabilities";
+     the healthline record says "developmental disability". Carry the first-party wording. PASS.
+  5. *Contact* — **1340 Dundas Street East, London ON N5W 3B6** (corner of Dundas and Highbury) ·
+     **519-455-4810** · **Lv.Generalinquiries@salvationarmy.ca**. **Three named supervisors, each
+     with their own extension and their own programmes**: **Ray Boersma (ext. 324)**, **Kara Walls
+     (ext. 325 — ASD programming)**, **Laura Hunka (ext. 360 — Passport management, PA Days,
+     Snoezelen)**. PASS.
+  6. *Currency* — © 2026 on the live site; healthline record updated **June 8, 2026**. PASS.
+- **What moved:** the most of any row in this batch after L034.
+  - ⭐⭐⭐ **THE ADULT ROUTE IS DSO, NOT AN INFORMATION PACKAGE.** The row says "Information package
+    and medical form required." The site says, twice: "**Adults must access this program through
+    Developmental Services Ontario - South West Region (DSO-SWR).**" and, under How to apply:
+    "**Adults 18 years and over — Contact Developmental Services Ontario (DSO) - South West Region
+    at 519-963-1891 or toll-free at 1-855-437-6797** to confirm eligibility and complete the
+    application process for adult developmental services." **Children and Youth (5–17), or anyone
+    exploring fee-for-service, contact a Program Supervisor at London Village directly.** An adult
+    family sent to fill in an information package is at the wrong door. ⭐ **The DSO SWR numbers
+    (519-963-1891 / 1-855-437-6797) are useful far beyond this row** and belong in the phone
+    ledger.
+  - ⭐⭐ **IT IS NOT FREE, and the row says nothing about cost.** In-centre respite: "**Program fees
+    apply.**" Day Programs: "**fee-for-service and based on support needs.**" Activity Night /
+    Saturday Hangouts: "**Registration fees apply.**" ASD Saturday Program: "Registration fees
+    apply." Summer Teen Camp: "Camp fees apply." **PA Days: "Program Fee $87.50 per participant."**
+    Snoezelen: "user fees apply." **Sibshops: "There is no cost."**
+  - ⭐⭐ **FOUR programmes the row does not have:**
+    - **Passport Management** — "For those who are currently self-administering their funding we can
+      take over that responsibility for you… Identifying goals for your funding · Creating an
+      annual budget · Providing support workers · Providing funding balance updates · Submitting
+      eligible receipts for reimbursement · Purchasing approved items or paying for eligible
+      services on your behalf. **There is an administration fee charged for this service.**"
+      (Contact Laura Hunka.) **This makes London Village a SECOND Passport fund-manager alongside
+      VON (L062/L163) — and, like VON, it charges. The fee is not published here; VON's is 8%.**
+    - **Sibling Workshops (Sibshops)** — "recreational and therapeutic activities for children and
+      youth, **ages 6-13, who have a sibling with special needs**… hosted at The Salvation Army
+      London Village and facilitated in partnership with **Community Living London, Paediatric
+      Family Resource Centre – LHSC, Kids Country Club**. **There is no cost, but pre-registration
+      is required.**" A free sibling-support programme is rare and nothing else in this batch has
+      one.
+    - **PA Days** — "**8:30 AM – 3:30 PM**, Program Fee **$87.50 per participant**. Support is
+      provided at a **1:4 staff-to-participant ratio**. If your family member requires additional
+      support, please contact us to discuss available options and associated fees." Named childcare
+      on a school PA day is exactly the gap working caregivers hit.
+    - **Snoezelen** — "Our multi-sensory environment… **Our room is open to the community for
+      personal use. Training is required prior to the first visit and user fees apply.**" A
+      community-bookable Snoezelen room.
+  - ⭐ **ASD programming is more specific than "Autism Respite"**: "for children/youth between the
+    ages of **5-17 years** who have a diagnosis of Autism Spectrum Disorder. **Saturday Program** is
+    offered on designated Saturdays throughout the year… **Summer Teen Camp is offered for 6 weeks
+    in the summer.**" (Kara Walls, ext. 325.)
+  - **Age split confirmed**: "Respite services are available for: **Children (5–17 years)** ·
+    **Adults (18+ years)**". Activity Night and Saturday Hangouts are **18+**.
+  - **Everything is on one site**: "**All programming is offered on-site at our East London
+    location** (corner of Dundas and Highbury)." Transport is the family's problem, as with L084
+    and L127.
+  - **The site also routes families to ACSD and SSAH** ("Funding Supports for Families… Families
+    can apply online for the following programs below: Assistance for Children with Severe
+    Disabilities (ACSD) · Special Services at Home (SSAH)") — good corroboration of L076's SSAH
+    framing.
+  - **Keep the row's accessibility quote** from the index: "**Cottages are accessible ·
+    administration building is not accessible.**" Not repeated first-party, but it is a real and
+    specific limitation.
+  - **There is a wait list for adult respite** — reported on the index side; not stated on the
+    first-party page. Carry it as index-sourced and confirm by phone.
+- **Catchment, per municipality:** ⭐ **first-party and area-uniform**: "short term respite support
+  to adults and children with intellectual disabilities and their families **who reside in London
+  and Middlesex County**." Answering it twice: *City of London family* — **YES**. *Middlesex
+  township family* — **YES, all eight**, on the organisation's own words. ⚠ But all programming is
+  in east London, so for Newbury or North Middlesex an overnight stay is feasible and a Wednesday
+  Activity Night is not.
+- **Dated facts:** index record updated **2026-06-08**; site © 2026. Activity Night runs
+  "**Wednesday evenings September–June**" and Saturday Hangouts "**2 Saturdays per month**" — phrase
+  the first as "runs Wednesday evenings from September to June, so it is not sitting in July or
+  August", which is true in both windows and matters **today, 22 August 2026**. Summer Teen Camp is
+  "6 weeks in the summer" — same caution.
+
+### L023 Accessibility & Inclusion — Municipality of Middlesex Centre
+- **VERDICT:** SHIP-WITH-CORRECTION — **the register row lost the entire finding; the finder file
+  has it.**
+- **Six tests:**
+  1. *Entity* — Municipality of Middlesex Centre. Lower-tier municipal government. PASS.
+  2. *URLs* — `middlesexcentre.ca/services/residents/accessibility-and-inclusion` 200/17,883 b,
+     read in full today. PASS.
+  3. *Catchment* — see below. PASS.
+  4. *In-population* — the entitlements are disability-keyed by construction. PASS.
+  5. *Contact* — **Office of the Clerk / Legislative Services, (519) 666-0190 ext. 5225**
+     ("General Inquiries: Council Meetings, Commissioner of Oaths, Lottery, Marriage" — read the
+     label: this is the Clerk's general line, not a dedicated accessibility desk). ⭐ **Added from
+     the page footer**: **Municipal Office, 10227 Ilderton Road, Ilderton ON N0M 2A0 · Phone
+     519-666-0190 · Toll Free 1-800-220-8968 · Fax 519-666-0271.** PASS.
+  6. *Currency* — the page links Diversity, Equity and Inclusion Policy annual reports for **2023,
+     2024 and 2025**, and Middlesex County's Joint Multi-Year Accessibility Plan (L018). PASS.
+- **What moved:**
+  - ⚠ **The register row is a stub — 859 characters with no catchment, no cost, no route and no
+    disability hook.** `notes/w1_pool/london/findings/01_municipal_sub_eight.md` § "Accessibility &
+    Inclusion — support-person admission-fee waiver (first-party)" carries the finding, and I
+    re-verified every quote against the live page. Same lossy-ingest defect as L034 and L084.
+  - ⭐⭐ **THE HEADLINE ENTITLEMENT, verbatim and confirmed on the live page: "Middlesex Centre will
+    allow people with disabilities to be accompanied by a support person in **all
+    municipally-owned and operated public facilities**" and "**Admission fees will be waived for
+    support persons who accompany a person with a disability.**"** That is real money at a pool, an
+    arena or a community centre, and it is a first-party municipal commitment.
+  - ⚠⚠ **A TWO-WAY CLAUSE THE FINDER OMITTED, and a family should know it exists**: "**The
+    municipality reserves the right to request a person with a disability to be accompanied by a
+    support person when on the premises**, but only if, after consulting with the person with a
+    disability, [it is necessary] to protect the health or safety of the person with a disability
+    or the health or safety of others on the premises; **and there is no other reasonable way** to
+    protect [them]." The waiver and the requirement sit in the same policy.
+  - **Service animals**: "an individual accompanied by a service animal is permitted to enter the
+    premises with the animal and to keep the animal with the individual, **unless the animal is
+    otherwise excluded by law** from the premises."
+  - **Assistive devices, with a genuine backstop**: personal assistive devices are permitted, and
+    "**if a person with a disability is unable to access a service through the use of their own
+    personal assistive device, the municipality will work with the individual to determine an
+    alternate means for accessing services.**"
+  - **Accessible formats, with the cost rule**: alternate formats "upon request, in a timely manner
+    and **at a cost that is no more than the cost charged** [to other people]", and "**When it is
+    not practicable to provide an alternate format, Middlesex Centre will provide an explanation
+    and a summary of the document in an accessible format.**"
+  - **Emergency information** "in an accessible format or with appropriate communication supports,
+    as soon as practicable, **upon request**."
+  - **Notice of disruption** must state "the reason for the disruption, its anticipated duration
+    and a description of alternative facilities or services, if any."
+  - The finder's two parked items are worth keeping visible: Middlesex Centre's **Age-Friendly
+    Community Action Plan** (skews 65+, out of the V1 window) and its **Community Services Master
+    Plan 2023-2027**.
+- **Catchment, per municipality:** **Municipality of Middlesex Centre ONLY** — the commitment binds
+  "all **municipally-owned and operated** public facilities", i.e. Middlesex Centre's (Ilderton,
+  Komoka, Kilworth, Arva, Delaware, Coldstream and the rest). Answering it twice: *City of London
+  family* — **NO** (the City has its own AODA regime; see L005). *Middlesex township family* —
+  **YES for Middlesex Centre only; the other seven each have their own policy.** ⚠ **This is the
+  per-municipality grain the addenda demands**: the *County-level* joint plan (L018) binds all
+  eight, but the *admission-fee waiver* is Middlesex Centre's own wording and must not be asserted
+  for Strathroy-Caradoc or Newbury without reading theirs. The County-wide equivalent that IS
+  safe to state everywhere is the County Connect free support-person fare (L018, L036).
+- **Dated facts:** DEI annual reports 2023, 2024, 2025; County joint plan 2022–2027. No
+  future-dated fact.
+
+### L062 VON Middlesex-Elgin — Passport Program (the 8% administrative fee)
+- **VERDICT:** SHIP-WITH-CORRECTION — ⚠ **the row's `name` field is a broken sentence fragment, and
+  the fact that matters never made it into any field.**
+- **Six tests:**
+  1. *Entity* — Victorian Order of Nurses – Middlesex-Elgin. PASS (see L076 for the two charitable
+     registration numbers).
+  2. *URLs* — `southwesthealthline.ca/displayService.aspx?id=134727` 200/65,211 b, read in full;
+     the record's own Website field points at `von.ca/en/von-care/family-supports-passport-program`
+     (= L163's page, 200/12,910 b). PASS.
+  3. *Catchment* — see below. PASS.
+  4. *In-population* — "**Adults with intellectual disabilities**", and the service is
+     "**Community participation supports and respite supports** for adults with intellectual
+     disabilities * plans for support based on each person's needs and goals * help arrange
+     services eligible for the funding including: personalized support plans, finding support
+     workers, arranging caregivers respite." PASS.
+  5. *Contact* — **1151 Florence St, Suite 100, London ON N5W 2M7** (Eleanor St & Florence St) ·
+     **Administration 519-659-2273** · toll-free **1-866-865-6711** · fax 519-659-6191 ·
+     **Wheelchair Accessible** · **Administration Mon–Fri 8:30am–4:30pm** · Cherry Groulx (Senior
+     Manager, Community Support Services) · Eric Nigh (Manager, Home and Community Care).
+     ⚠ **Read the labels — two sources disagree about one number.** This record lists
+     **1-866-865-6711** as the branch toll-free; **VON's own branch page labels 1-866-865-6711 as
+     "Home care" and gives 1 (866) 559-5532 as the general toll-free.** Do not publish
+     1-866-865-6711 as a Passport line. PASS with the flag.
+  6. *Currency* — record "last completely updated **October 24, 2025**". PASS.
+- **What moved:**
+  - ⚠⚠ **THE NAME FIELD IS BROKEN.** `L062`'s `name` is "*surprise in this modality, and it changes
+    what 'the Passport agency' means here*" — a fragment of the finder's prose heading, not a name.
+    The row must be renamed **"VON Middlesex-Elgin — Passport Program (fund administration)"**.
+  - ⭐⭐⭐ **THE 8% ADMINISTRATIVE FEE — the whole point of the finding — is in NO field of the
+    register row.** The record's Fees field reads, verbatim: "**8% administrative fee.**" **That
+    comes straight out of a family's Passport allocation**, and the finder notes it "appears
+    nowhere on CSCN's or passportfunding.ca's pages". On a $10,000 Passport allocation that is
+    $800 of support not purchased. **This is the most consequential number in the batch and the
+    extractor dropped it.**
+  - ⭐⭐ **A DEDICATED INTAKE NUMBER, and it corroborates something I flagged against in L076.** The
+    record's Application field: "**Call 519-657-4570 ext 22336 or ext 22353 for program intake.**"
+    In L076 I said the archived **519-657-4570** should not ship because it came from a 2023
+    Wayback capture. **It appears here on a record last updated 24 October 2025**, as the *program
+    intake* line, distinct from the branch switchboard 519-659-2273. **Correcting my own note:
+    519-657-4570 ext 22336 / ext 22353 is a live-as-of-2025 intake line for VON Middlesex-Elgin's
+    Family Supports** — carry it with its extensions and its date, and confirm on the phone.
+  - ⭐ **The structural point is right and must survive into the row**: **CSCN is the Passport
+    funder/administering agency for the South West; VON is a fund-MANAGER a family may choose.**
+    The record's own "Related Service: Ontario. Ministry of Community and Social Services –
+    Passport Program" supports the brokerage reading. **Do not print "VON is the Passport agency."**
+    And note that **Salvation Army London Village (L049) offers the same service** with an
+    unpublished fee — so a family has at least two paid fund-managers in London and should be told
+    to compare.
+  - **This row and L163 are two views of the same service** (VON's national page vs the local
+    index record) and should be **merged into one row**, not shipped as two. L163 supplies the
+    programme prose and the DSO-first route; L062 supplies the fee, the intake number, the hours,
+    the address and the named managers.
+  - ⚠ **The record still names "Ontario. Ministry of Community and Social Services"** — the
+    pre-2018 name, same defect as L163 and L072.
+- **Catchment, per municipality:** the record's Area Served is "**London, Middlesex and Elgin**".
+  Answering it twice: *City of London family* — **YES**. *Middlesex township family* — **YES, all
+  eight**, on this record. ⚠ **This is BROADER than VON's own branch page**, which names only
+  "Elgin · London · Strathroy · Thames Centre" (L076, L162, L163). **Two first-party-ish sources
+  disagree about how much of Middlesex VON covers.** The honest answer: the *Passport fund-
+  management* service is published as county-wide; VON's general service-community list is
+  narrower. Tell a family in the other six townships that this service is listed for Middlesex and
+  to confirm on the intake line — do not assert either version.
+- **Dated facts:** record updated **2025-10-24**. The 8% fee should be carried as "as published
+  October 2025" and confirmed, because a percentage fee is exactly the kind of thing that changes.
+
+### L212 Middlesex Children's Services Network (MCSN)
+- **VERDICT:** SHIP-THIN — **routing knowledge, not a benefit. The finder says so and I agree.**
+- **Six tests:**
+  1. *Entity* — County of Middlesex Human Services; a planning table, not a service provider.
+     PASS.
+  2. *URLs* — `middlesex.ca/departments/social-services/middlesex-childrens-services-network`
+     200/112,870 b and `middlesex.ca/mcsn-contacts` 200/92,990 b, both read today. PASS.
+  3. *Catchment* — see below. PASS.
+  4. *In-population* — ⚠ **NONE, and that is the correct finding.** Verbatim: "The Middlesex
+     Children's Services Network was established to create a **coordinated forum for children's
+     services across Middlesex County**. Its purpose is to bring **service providers** together to
+     work collaboratively and in an integrated way to better support children and families." Its
+     audience is agencies, not families. **Carry as routing knowledge; do not author it as a
+     programme a family can access.** PASS as routing.
+  5. *Contact* — **Joe Winser, Director of Human Services, 519-434-7321 ext. 2260,
+     jwinser@middlesex.ca** and **Nadine Devin, Early Years Project Manager, 519-245-8237 ext.
+     4023, ndevin@middlesex.ca** — both ROT13-decoded by me independently
+     (`wjvafre/ng/zvqqyrfrk/qbg/pn`, `aqriva/ng/zvqqyrfrk/qbg/pn`) and both match the finder.
+     ⚠ **The finder's title discrepancy is real and I reproduced it**: the MCSN page says "Joe
+     Winser **Director** of Human Services" while `/mcsn-contacts` says "Joe Winser **Acting
+     Director** of Human Services". Carry the role loosely. PASS.
+  6. *Currency* — Terms of Reference footer "**Updated March 2026**". PASS.
+- **What moved:**
+  - ⭐ **Membership is open, and that is the only family-facing fact on the row**, verbatim:
+    "Membership: The Network will consist of **any organization, agency or individual** with a
+    mandate and/or interest in the provision of service and/or the well-being of children and their
+    families residing in Middlesex County." A parent advocate could in principle join a
+    service-system planning table — worth saying, since nothing else here is usable by a family.
+  - **Mission and objectives, verbatim**: "Mission: **Strategic Planning, Networking, Collaboration,
+    and Knowledge Mobilization within an Inter-professional Community of Practice.** Vision:
+    Middlesex County; where children and families reach their full potential **within their own
+    unique, rural community**. Objectives: Strategically review, update and implement the current
+    service system plan · Networking to understand local services… · Collaboration of local
+    organizations within Middlesex County and region · Develop and or support professional learning
+    opportunities · Identify and support addressing any emerging issues within Middlesex County."
+  - ⭐⭐ **A STRUCTURAL FINDING FROM THIS PAGE'S NAVIGATION THAT IS BIGGER THAN THE ROW.** The
+    County's Human Services → **Children's Services** menu lists, live today: "Child Care Service
+    Plan · **Middlesex and London Child Care Waitlist (OneHSN)** · Child Care Centres · **Childcare
+    Fee Subsidy Program** · Canada-Wide Early Years and Child Care Program · Fanshawe College
+    Bursary – Early Childhood Education Program." **This is direct evidence for the addenda's claim
+    that the County of Middlesex delivers child-care fee subsidy itself** — there is a
+    `Childcare Fee Subsidy Program` page on `middlesex.ca` — **and the addenda says the County
+    child-care subsidy is missing from the pool entirely.** It is not in this batch either.
+    **Flagging it for the orchestrator: the County-side child-care subsidy row is authorable from
+    `middlesex.ca/departments/human-services/children-s-services`, and the OneHSN waitlist is
+    explicitly SHARED between Middlesex and London**, which is itself a two-body fact.
+- **Catchment, per municipality:** **Middlesex County — all eight — and not the City of London.**
+  The network's own scope is "children's services **across Middlesex County**" and membership is
+  open to anyone serving "children and their families **residing in Middlesex County**". Answering
+  it twice: *City of London family* — **NO**; London has its own children's services planning
+  structures. *Middlesex township family* — **YES, all eight**, though as a planning table rather
+  than a service.
+- **Dated facts:** Terms of Reference "**Updated March 2026**". No future-dated fact.
+
+### L074 OAP Core Clinical Services
+- **VERDICT:** EDIT — **fold into the carried AccessOAP / OAP rows. This is program depth, not a
+  London find, and the finder says so.**
+- **Six tests:**
+  1. *Entity* — Government of Ontario / MCCSS, with **AccessOAP** as the independent intake
+     organisation. Governmental. PASS.
+  2. *URLs* — `ontario.ca/page/ontario-autism-program-core-clinical-services` 200/30,624 b and
+     `…-foundational-family-services` 200/32,394 b, both read today by direct curl. PASS.
+  3. *Catchment* — provincial; see below. PASS.
+  4. *In-population* — children and youth registered in the Ontario Autism Program. PASS.
+  5. *Contact* — **AccessOAP: info@AccessOAP.ca, toll-free 1-833-425-2445**; and, for the older
+     funding route, the **ministry's Central Resource Team, oap@ontario.ca, 1-888-444-4530**. ⚠
+     **Read the labels — these are two different offices for two different cohorts** (below). PASS.
+  6. *Currency* — core clinical services page "**Updated: March 10, 2026**" (Published: February
+     11, 2022); foundational family services "**Updated: April 02, 2026**". Better than the row
+     records. PASS.
+- **What moved:**
+  - ⭐ **The finder's headline is a genuine finding and should be recorded as a verified structural
+    absence, not as a gap in the sweep**: **there is no local core-clinical provider register, by
+    design.** Core clinical services is a *funding-allocation* stream — AccessOAP issues money and
+    the family purchases from qualified regulated professionals. Verbatim: "Children and youth will
+    be invited to enter core clinical services **in the order that they registered for the Ontario
+    Autism Program**"; AccessOAP "**is responsible for inviting** children and youth… **issues
+    funding** to families and individuals to purchase core clinical services… **checks expenses**
+    that families and individuals submit." **A future finder reporting "no local core-clinical
+    provider list found" is describing the programme's design.** Name the grain: the absence is at
+    the level of *an assigned local provider*, and it is verified from the province's own page, not
+    from a failed search.
+  - ⭐ **Five operational facts that belong on the carried OAP rows and are the reason to EDIT
+    rather than reject:**
+    - "**You must report your expenses before you can receive your next payment.** This requirement
+      applies whether you receive a single payment or multiple payment installments in one year."
+    - "**You must keep all original records of your expenses… for seven years** from the date shown
+      on the invoice or receipt. If we audit you, we might request these documents."
+    - **Two different reporting routes for two cohorts**: an allocation from AccessOAP is reported
+      **in the AccessOAP account**; an allocation from the ministry "**through the launch of core
+      clinical services in 2021-22**" goes to the **ministry's Central Resource Team**
+      (oap@ontario.ca, 1-888-444-4530). A family in the older cohort filing in the wrong place is a
+      real failure mode.
+    - **The recommendation gate**: for "technology, program materials and/or therapy equipment" you
+      "**must submit the invoice for these expenses with a letter of recommendation** from your
+      service provider", and that provider "must be a **regulated professional**… a member in good
+      standing" of a named college (College of Occupational Therapists of Ontario; College of
+      Audiologists and Speech-Language Pathologists of Ontario; **College of Psychologists and
+      Behaviour Analysts of Ontario**).
+    - **What the funding can buy**: "applied behaviour analysis · speech-language pathology ·
+      occupational therapy · **mental health services, including counselling and/or psychotherapy**
+      · technology, program materials and/or therapy equipment at the recommendation of a regulated
+      professional."
+  - ⭐ **The most useful sentence for a waiting family, verbatim**: "**If you haven't received an
+    invitation from AccessOAP to enter core clinical services, you may be eligible for other
+    streams** of OAP supports, including: foundational family services · caregiver-mediated early
+    years programs · entry to school program · **urgent response services**." A family stuck on the
+    registration queue is not out of options, and this is the line that tells them.
+  - **The account gate**: "**You must have an AccessOAP account to receive an invitation** to enter
+    core clinical services." Registering is the precondition for the queue.
+  - **The one local fact worth keeping**: **TVCC delivers core clinical services here** — but as one
+    purchasable provider among many, not an assigned one. Do not author a "London core clinical
+    provider" row.
+  - **Already carried is correct**: AccessOAP has 4+4 rows. This is enrichment.
+- **Catchment, per municipality:** **provincial — uniformly true for a City of London family and
+  for a family in all eight Middlesex municipalities.** There is no geographic gate; the gate is
+  OAP registration and the invitation queue. ⚠ **Do not attach a London-specific catchment to an
+  OAP row**, and do not imply a local provider list exists.
+- **Dated facts:** core clinical services page **Updated 2026-03-10**; foundational family services
+  **Updated 2026-04-02**. The "**seven years**" retention rule is a duration from the invoice date,
+  safe in both windows. The "**2021-22** launch of core clinical services" is a historical marker
+  that defines a cohort, not a deadline — phrase it as "families whose allocation came from the
+  ministry when core clinical services launched in 2021-22 report to the Central Resource Team",
+  never as "if you applied in 2021-22".

@@ -33,7 +33,15 @@ carry `Waterloo Wellington|South West`, every other municipality carries one reg
 
 **56% of catchment-stated rows are not area-uniform.** For **all four split social services** —
 Ontario Works, child-care subsidy, discretionary benefits, housing — **the pool carries only ONE
-side of a two-body answer**; County child-care subsidy is missing entirely.
+side of a two-body answer**.
+
+> **UPDATE 2026-08-22 — measured higher, and one gap now closed.** Two verifiers measured the
+> split independently at **61%** and **59%** of their batches, so 56% understated it.
+> And the County of Middlesex child-care fee subsidy, recorded here as missing from the pool,
+> **has been found** with verbatim eligibility, a live application form and a working calculator.
+> It differs from London's in a way that matters: **the County does not name OW or ODSP as a
+> qualifying category, where London does.** One shared OneList waitlist, two separate subsidies.
+> Do not re-hunt it.
 
 London holds the service-system **designation**; the County of Middlesex **delivers** OW and
 child-care subsidy itself. Those are different facts and the second is the one a family acts on.
