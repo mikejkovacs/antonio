@@ -102,3 +102,25 @@ are now frozen under eight probes.
 **Next: the critic, then verification.** Cross-cutting findings that touch the six already-covered
 areas are in `w1_pass2_cross_cutting.md` — the guide-dog benefit defect is the one to act on
 before shipping.
+
+
+---
+
+## Owner decision, 2026-08-22: CALIBRATE VERIFICATION ON ONE AREA FIRST
+
+Verification is the expensive phase and 1,443 candidates is a large pile. Decided: **verify
+Waterloo (the smallest area, 198 rows) end-to-end first, measure the real move rate and cost per
+row, then scope the other four from measured numbers.**
+
+The reason this is the right shape here: *"verification is editing, not triage — 17 SHIP
+proposals returned 17 corroborated-WITH-CORRECTION and zero clean"* is currently a claim resting
+on **one 17-row sample**. It is the single assumption that determines what the remaining
+verification costs, and it has never been measured at scale. Calibrating measures it.
+
+**Before any verification runs**, three things that change how rows must be WRITTEN — doing them
+after would throw the verification away:
+
+1. the structural findings (London's City/Middlesex two-body answers, Waterloo's home-care split,
+   Niagara's five shared systems with Hamilton, Durham's northern-township thinness);
+2. the guide-dog fix (`w1_finding_guide_dog_benefit.md`) — safe to apply now the critics are done;
+3. the two axes the shared checklist lost (attendant services, camps-geography).
