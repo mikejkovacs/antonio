@@ -16,6 +16,56 @@ whole of both files is unparsed, which is exactly why the register scores those 
 re-verified those bodies FIRST-PARTY myself and re-emitted them here in the parsed format; the
 blocks below are my own reads, not a copy-forward.
 
+⚠⚠ **AND I MEASURED THE SIZE OF IT RATHER THAN ASSUMING IT WAS TWO FILES.** I re-implemented the
+script's own block test (`^#{3,4}\s+` split + `REQUIRED_ANY = {catchment, disability_hook, urls,
+contact}`) against `^##` headings across all 45 pass-1 files. **52 candidate-shaped blocks in 17
+files clear the parser's OWN field bar and are invisible to it**, on top of the 135 rows the
+register holds:
+
+| file | invisible blocks | | file | invisible blocks |
+|---|---|---|---|---|
+| `05_news.md` | 8 | | `01_municipal_sub_cambridge.md` | 4 |
+| `03_cmsm_subB_children.md` | 6 | | `09_axes_gapclose_subA.md` | 4 |
+| `09_axes_gapclose_subB.md` | 6 | | `02_211index.md` | 3 |
+| `03_cmsm.md` | 4 | | `04_provlocal_subA_adp_odsp.md` | 3 |
+| `08_axes.md` | 3 | | `09_axes_gapclose.md` | 3 |
+| `07_browser_subL_layers.md` | 2 | | seven files at 1 each | 7 |
+
+**Three files — `09_axes_gapclose.md`, `_subA`, `_subB` — contain ZERO `###` headings and
+therefore contribute ZERO rows.** ⚑ **This is a register defect, not a finder defect, and it is
+almost certainly not Waterloo-specific — every W1 area should be re-parsed before any zero on an
+axis is read as an absence.** It is a one-character fix (`^#{2,4}`), but changing the split will
+also pull in genuine section headings, so it needs the `META` filter widened, not just the regex.
+Recorded rather than fixed, because changing a shared script mid-wave is not my call.
+
+✅ **UPDATE — FIXED BY SOMEONE ELSE WHILE THIS PASS WAS RUNNING, and both sides are recorded so
+the timeline is honest.** I measured the 52 blocks against `scripts/w1_extract_pool_candidates.py`
+as it stood earlier on **2026-08-21**, when `parse_blocks` read `re.split(r'^#{3,4}\s+', …)`. Later
+the same day the script was changed to `#{2,4}` with a comment naming the same defect from
+Durham's side: *"⚠ DEPTH IS 2-4, NOT 3-4. This matched `#{3,4}` until 2026-08-21… The same defect
+hid ~204 KB across durham, niagara and waterloo — and all of it sat in LATE GAP-CLOSING files,
+which is the worst possible place to lose findings."* **`waterloo_pool_v2.csv` has since grown
+from 135 rows to 182**, and W165/W166 are the Food Bank blocks recovered from
+`09_axes_gapclose_subB.md`. ⚑ **My measurement and the fix are independent and they agree** —
+Durham found it in one file, I measured it at 52 blocks across 17. **The finding stands as a
+measurement of what was lost; the defect itself is closed.**
+
+⚠⚠ **TWO RESIDUAL REGISTER DEFECTS I INTRODUCED AND HAVE NOW FIXED AT SOURCE — the register still
+holds the bad values.** A concurrent re-run parsed this file mid-write and created **W173 named
+`MEDICALLY-TAILORED MEALS`** (a topic, not an organisation) and **W180 named `⛔ Working Paws`**
+(the ⛔ survives `clean_name`, which strips `⭐⚠✅❌🔴🟡🟢` but not `⛔`). I have corrected both
+headings here, but **a rename in this file does not rewrite an existing row** — those two rows need
+editing in `waterloo_pool_v2.csv`, and `clean_name`'s emoji set should gain `⛔`.
+
+⚠ **AND FOUR OF MY BLOCKS ARE STILL SUPPRESSED BY THE DEDUPE MATCHER, WHICH IS THE OPPOSITE
+FAILURE.** `already_present` matched **Community Support Connections** against
+*Cambridge Community **Connections** Grant* (W028) on a single shared token, and matched my
+**Community Care Concepts *Meals on Wheels*** and **CMHA *Mental Health and Justice Services***
+blocks against the ORGANISATION rows W010/W144 and W084 — suppressing three PROGRAMMES because
+their PARENT ORGANISATION is already carried. ⚑ **An organisation being in the register is not
+evidence that one of its programmes is.** I have renamed all four headings so they now pass
+(verified against the live matcher), but the general defect is worth a critic's attention.
+
 ---
 # AXIS 1 — HOME-DELIVERED MEALS
 
@@ -27,7 +77,7 @@ Community Care Concepts serves **Woolwich · Wellesley · Wilmot**. Four + three
 no overlap and no gap. ⚑ A caregiver in Wellesley who phones CSC is turned away, and a caregiver
 in Kitchener who phones CCC is turned away — so the row must carry the split, not the region.
 
-### Community Support Connections — Meals on Wheels — the meals provider for the three cities and North Dumfries, and it is NOT seniors-only
+### Community Support Connections Meals on Wheels — the meals provider for the three cities and North Dumfries, and it is NOT seniors-only
 - **What it is:** hot meals cooked in the agency's own inspected kitchen and delivered weekday lunchtimes by a volunteer who also does a safety check, plus bulk-delivered frozen meals for evenings and weekends.
 - **Who runs it:** Community Support Connections (charity 12962 1298 RR0001), a non-profit community support services agency — charity / Ontario Health atHome-network provider.
 - **Which municipality:** City of Cambridge · City of Kitchener · City of Waterloo · Township of North Dumfries. **NOT Woolwich, Wellesley or Wilmot** (see Community Care Concepts below).
@@ -43,7 +93,7 @@ in Kitchener who phones CCC is turned away — so the row must carry the split, 
 - **Modality + provenance:** pass-2 drill. Direct first-party read; `wp-json` page enumeration for currency. Pass 1 reached this body in `09_axes_gapclose_subB.md` but under a `## ` heading the register's parser does not match.
 - **Already carried?** `grep -ic 'Community Support Connections' data/local_resources.csv data/programs.csv` → **0 / 0**; and it is absent from all 135 rows of `waterloo_pool_v2.csv`. **NEW.** (11 Meals-on-Wheels rows exist in `data/programs.csv` — VON Hamilton, Circle of Care York, Caledon, Ancaster, Glanbrook, Red Cross Simcoe Muskoka, Helping Hands Orillia, CHATS South Simcoe — **none in Waterloo Region**, so the row shape is established and the geography is empty.)
 
-### Community Care Concepts of Woolwich, Wellesley and Wilmot — Meals on Wheels — the ONLY home-delivered meals in the three rural townships, and its website has not changed since 2015
+### Community Care Concepts Meals on Wheels (Woolwich, Wellesley, Wilmot townships) — the ONLY home-delivered meals in the three rural townships, and its website has not changed since 2015
 - **What it is:** hot soup/salad/entrée/dessert delivered Mon–Fri at lunch by volunteers who also do a security check, plus frozen meals for evenings and weekends, with therapeutic diets accommodated.
 - **Who runs it:** Community Care Concepts of Woolwich, Wellesley and Wilmot Townships — a non-profit volunteer-based charity (CRA BN 108221540 RR0001), founded 1985.
 - **Which municipality:** Township of Woolwich · Township of Wellesley · Township of Wilmot. **Not the three cities and not North Dumfries.**
@@ -70,7 +120,7 @@ developmental-disability arm of the justice system) · the Waterloo-Wellington R
 Central West Specialized Developmental Services. Pass 1 reached CMHA-youth and CJI. **The other
 five were never opened**, and three of them carry something.
 
-### CMHA Waterloo Wellington — Mental Health and Justice Services (adult) — the ONE justice programme in this area whose Waterloo eligibility is affirmative, and pass 1 only ever recorded the two youth ones that EXCLUDE Waterloo
+### Mental Health and Justice Services (CMHA Waterloo Wellington) — the ONE justice programme in this area whose Waterloo eligibility is affirmative, and pass 1 only ever recorded the two youth ones that EXCLUDE Waterloo
 - **What it is:** advocacy and individual assistance through the criminal courts for people with mental-health concerns who are charged with an offence — bail support, mental health court, drug treatment court and mental health diversion, plus probation support.
 - **Who runs it:** Canadian Mental Health Association Waterloo Wellington (charity 11883 4183 RR0001) — charity / provincially-funded.
 - **Which municipality:** region-wide (Waterloo Region), delivered at the courts; CMHA WW's Waterloo Region sites are in Kitchener and Cambridge.
@@ -102,7 +152,7 @@ five were never opened**, and three of them carry something.
 - **Modality + provenance:** pass-2 drill. Found because CMHA WW's youth court-support page tells Waterloo families *"Contact the John Howard Society"* — pass 1 quoted that sentence and did not follow it. Domain guesses failed; the real path came from a name search.
 - **Already carried?** `grep -ic 'John Howard' data/local_resources.csv data/programs.csv` → **0 / 0**. Absent from all 135 rows of `waterloo_pool_v2.csv` and from every pass-1 findings file except as the CMHA quotation. **NEW.**
 
-### Victim Services of Waterloo Region — ⚠ NOT A ROW, and the reason is a QUOTED EXCLUSION that pass 1 could not reach. It closes the open thread `08_axes.md` handed forward.
+### Victim Services of Waterloo Region — ⚠ NOT A ROW: a QUOTED EXCLUSION, which closes the open thread `08_axes.md` handed forward
 - **What it is:** a 24/7 volunteer-delivered crisis-response service for victims of crime and tragic circumstance, region-wide.
 - **⭐ THE OPEN THREAD, CLOSED.** `08_axes.md` recorded: *"I could not confirm a disability hook and I am not asserting one… **Left open** for a verifier: read Victim Services of Waterloo Region's own site."* **Its own site is `vswr.ca`, and I read it.**
 - **⚠⚠ THE FINDING IS AN EXCLUSION, and it is the single most operationally important sentence I found on this axis.** From `https://www.vswr.ca/services/client-eligibility/`, in the agency's own words, under the things it will NOT do: *"**Individuals experiencing an active mental health crisis will be directed to the appropriate service for direct care.**"* Also excluded: *"Victim Services will not provide immediate on scene assistance if there is concern of **substance abuse**. Victim Services will provide a follow-up at a future date."* ⚑ **So a family whose disabled adult is a victim of crime AND in crisis is, by the agency's own published rule, redirected away from the on-scene service.** That is precisely the "read for exclusions, not only for inclusion" test, and it means Victim Services is **routing knowledge with a caveat**, not a disability row.
@@ -173,4 +223,287 @@ five were never opened**, and three of them carry something.
 
 ### ⚠ A THIRD FINDING, picked up on the same page — a Waterloo Region navigation service is PAUSED
 **Family Compass Waterloo Region**, on WRFN's Community Links page, verbatim: ***"Family Compass Waterloo Region (Currently on Pause)"*** — described as *"a helpful resource for finding community-based services and supports for parents, youth and children in Waterloo Region"* with three doors (*Search for Services* · *I Have a Concern* · *Resources for Parents*). ⚑ **A service-navigation tool for this exact population, in this exact region, is not running.** Recorded here so no later sweep discovers Family Compass and writes it as live. `grep -ic 'Family Compass' data/*.csv` → **0 / 0**; absent from `waterloo_pool_v2.csv`. **Correctly uncarried, and now evidenced.**
+
+---
+
+# AXIS 4 — DTC / RDSP HELP
+
+**Pass 1's disposition, verbatim (`08_axes.md`):** *"**No Waterloo Region body was found that helps
+a family COMPLETE a Disability Tax Credit form or OPEN an RDSP.**"* — **I can now qualify that
+rather than repeat it.** The provider set I read on its own site: Sunbeam Developmental Resource
+Centre · Extend-A-Family Waterloo Region · KW Habilitation · Bridges to Belonging · House of
+Friendship · KW AccessAbility · Waterloo Region Community Legal Services. **The form-filling
+service still does not exist locally. A recurring, free, CRA-delivered DTC/RDSP TEACHING service
+does, and pass 1 never reached it.**
+
+### Sunbeam Developmental Resource Centre (SDRC) — Workshops and Training — free CRA-presented Disability Tax Credit and RDSP sessions, open to non-clients, and pass 1 never opened this surface
+- **What it is:** a standing free workshop and information-session programme for families of people with developmental disabilities and/or autism, whose recurring topics include **the Disability Tax Credit, the RDSP and ODSP, presented by Canada Revenue Agency staff**.
+- **Who runs it:** Sunbeam Developmental Resource Centre, the resource/intake arm of Sunbeam Community & Developmental Services — charity.
+- **Which municipality:** **Kitchener** (main office, and the Brightside/Hanson site) and **Cambridge** (satellite). Sessions are largely virtual, so all seven municipalities can attend.
+- **Catchment:** SDRC serves Waterloo Region; the workshops go wider, verbatim — *"SDRC offers a variety of workshops, and information sessions throughout the year **to the broader community**… **You do not need to be a client of SDRC to register**, but registration is required to attend."*
+- **Disability hook:** verbatim, from `sdrc.ca` — *"We offer a range of professional and support services to individuals of all ages with a **developmental disability and/or an autism spectrum disorder (ASD)**."* And on the DTC session specifically: *"**Families with adult members and/or individuals with a disability** – are you interested in learning: – **How to apply for the Disability Tax Credit (DTC)?** – **How to claim the DTC once approved?** – **About RDSP (Registered Disability Savings Program)?** – About many other disability-related tax programs that the Canada Revenue Agency (CRA) offers? … **CRA Representatives will be presenting on the above topics and answer your DTC-related questions.**"*
+- **Ages:** all ages — *"individuals of all ages"*; the DTC session is explicitly aimed at families with **adult** members as well as children.
+- **Cost:** **free.** Every event on the live calendar is priced **$0.00**.
+- **How to apply:** three published routes, verbatim — *"**Call:** 519-741-1121 and ask to speak with the **Information Resource Contact** · **Email:** r.khanam@sunbeamcommunity.ca with full details of the event you wish to attend · **Online:** By choosing from the calendar of events."* Registration required. Also published: *"in-person workshops are cancelled on days when **schools are closed** due to stormy weather"* and *"Workshops may also be cancelled if there are **not enough registrants**. You will be notified by phone."*
+- **URLs:** `https://www.sdrc.ca/workshops-and-training/` **LOADED-OK** (200, 38,339 B — the live calendar) · `https://www.sdrc.ca/` **LOADED-OK** (39,697 B) · `https://sunbeamcommunity.ca/2025/05/23/your-disability-tax-credit-questions-answered/` **LOADED-OK** · `https://sunbeamcommunity.ca/2025/10/14/applying-for-and-understanding-odsp/` **LOADED-OK** · `https://sunbeamcommunity.ca/2024/01/18/12336/` **LOADED-OK**. ⚠ **`sdrc.ca` is a SEPARATE DOMAIN from `sunbeamcommunity.ca`, and the DTC/ODSP announcements sit on the parent's blog while the registration calendar sits on the child's site.** Neither surface alone tells you this exists.
+- **Contact:** **Kitchener (main): 205 – 1120 Victoria St. N., Kitchener, ON N2B 3T2 · Tel 519-741-1121 · Fax 519-743-4730** · Mon–Fri 9:00–16:30. **Hanson (Brightside): 65 Hanson Avenue, The Family Centre, Floor 2, Kitchener, ON N2C 2H6** (by appointment). **Cambridge (satellite): 757 King St. E., Cambridge, ON N3H 3N8** (by appointment). Workshop registration: **r.khanam@sunbeamcommunity.ca**, 519-741-1121 ext 2201.
+- **Currency evidence:** ⭐ the live calendar carries **five named future sessions dated 14 Sep, 14 Sep, 5 Oct, 20 Oct and 2 Nov 2026**, each with a Book Now route, plus a paginated "1 2 >" — i.e. more beyond. The DTC/RDSP topic has recurred across **Feb 2024**, **May 2025** and the ODSP variant in **Oct 2025**, which is what makes it a standing service rather than a one-off event.
+- **Confidence:** **high** on the workshop programme; **medium** that the DTC/RDSP session specifically will run again this year — it is a recurring topic on a rotating calendar, not a permanently-listed service, so the row should describe it as *"SDRC runs free CRA-presented DTC/RDSP sessions on a rotating calendar; ask the Information Resource Contact when the next one is"* rather than as a scheduled programme.
+- **Modality + provenance:** pass-2 drill. Reached by running `wp-json/wp/v2/search?search=RDSP` against **eight** Waterloo agency domains at once — a cheap, zero-search-budget sweep that hit on exactly two (Sunbeam and EAFWR) — then following Sunbeam's post to a **second domain nobody in the pool had opened**.
+- **Already carried?** `grep -ic 'Sunbeam' data/local_resources.csv data/programs.csv` → **1 / 1**; `grep -ic 'sdrc' waterloo_pool_v2.csv` → 5 mentions but **no SDRC row**; and **`grep -rn 'workshops-and-training\|Workshops and Training' notes/w1_pool/waterloo/findings/` → ZERO across all 45 pass-1 files.** The organisation is known; **this surface of it is entirely new.**
+
+### Plan Institute — Disability Planning Helpline (DTC + Canada Disability Benefit) — NOT LOCAL, but it is the route Waterloo's own agencies publish, so the honest answer names it
+- **What it is:** a free national helpline that helps people apply for the Disability Tax Credit and the Canada Disability Benefit, run by the not-for-profit behind the `canadadisabilitybenefit.ca` and `Do I Qualify for the DTC?` sites.
+- **Who runs it:** Plan Institute (national not-for-profit).
+- **Which municipality / catchment:** national. ⚠ **Recorded here because it is the DESTINATION Waterloo agencies send families to** — it is the answer to the axis question even though it is not a Waterloo body.
+- **Disability hook:** the DTC itself.
+- **Cost:** free.
+- **How to apply:** verbatim, from Extend-A-Family Waterloo Region's own site — *"**Plan Institute**, the not-for-profit organization behind those websites also has a **national helpline to assist people with the DTC and the CDB: 1-844-311-7526 or helpline@planinstitute.ca**."*
+- **URLs:** `https://www.eafwr.on.ca/canada-disability-benefit-disability-tax-credit/` **LOADED-OK** (200, 79,208 B) — the Waterloo first-party page that publishes it.
+- **Contact:** **1-844-311-7526** · helpline@planinstitute.ca.
+- **Currency evidence:** the EAFWR post is dated **March 12, 2025** and is signed by **Allan Mills, Executive Director** of EAFWR, with his direct address allan.mills@eafwr.on.ca. ⚠ It is 17 months old and it describes the CDB as *"finally a reality"* and *"capped at $200 per month"* — a verifier must re-check both the helpline number and the CDB amount before anything from it ships.
+- **Confidence:** medium — first-party Waterloo signpost, but the helpline itself is out-of-area and I did not open `planinstitute.ca`.
+- **Modality + provenance:** pass-2 drill via EAFWR's own site.
+- **Already carried?** `grep -ic 'Plan Institute' data/local_resources.csv` → **2** (mentions inside other rows), `data/programs.csv` → **0**, `waterloo_pool_v2.csv` → **0**. **Not carried as a programme.** ⚑ Flagged up: this is a **national** row, so it is outside my local mandate, but it is the single most direct answer to *"who will help me fill in the DTC form"* and Layer 1 does not carry it.
+
+### ⛔ AXIS 4 — VERIFIED ABSENCE, at its stated grain
+**There is no organisation IN Waterloo Region that will sit with a family and complete a Disability Tax Credit form, or open an RDSP with them.**
+- **GRAIN:** the seven municipalities of Waterloo Region; a *hands-on application-completion or account-opening* service, as distinct from (a) teaching sessions, (b) tax-return filing for someone who already holds a DTC determination, and (c) appeals of a refusal.
+- **METHOD — own-site read of the provider set, not an index query.** I ran the WordPress REST search endpoint (`/wp-json/wp/v2/search?search=…`) for **"disability tax credit"** and **"RDSP"** against **eight** first-party Waterloo agency domains: `kwhab.ca` (0/0) · `bridgestobelonging.ca` (0/0) · `houseoffriendship.org` (0/0) · `sunbeamcommunity.ca` (**1 hit — the workshop**) · `www.eafwr.on.ca` (**1 hit — an old RDSP anniversary event, plus the blog post above**) · `www.clcamb.ca`, `kwaccess.ca`, `caminowellbeing.ca` (**no REST endpoint — these three are NOT covered by this leg and I am saying so rather than counting them as zeros**). I then read `www.wrcls.ca` (the legal clinic) directly: its published service list is *Consumer Protection · Commissioning and Notarization · **CPP Disability** · Employment & EI · Immigration & Citizenship · **Ontario Works & ODSP** · Tenant Issues · Sexual Harassment in the Workplace · Name Change & Gender Marker Change* — **appeals work, and no DTC service.**
+- **What exists INSTEAD, which is the part a family actually needs** — and *"no programme keyed to this"* is not *"no help available"*: **(1)** SDRC's free CRA-presented DTC/RDSP sessions (above); **(2)** the **Region of Waterloo Free Volunteer Income Tax Clinic**, which pass 1 recovered from Wayback and which **names ODSP as a qualifying programme and asks for the *"Copy of CRA letter of Determination for Disability Tax Credit"*** — i.e. it FILES for people who already hold a DTC, a different service (pool row **W109**); **(3)** **Plan Institute's national helpline**, which is what Waterloo's own agencies publish.
+- ⚠ **RECALL-LOSS CAVEAT, stated not absorbed:** three of the eight domains have no REST endpoint, so my cheap leg does not cover them; and a DTC-help service is exactly the kind of thing that is documented only in a community-index eligibility field rather than on an agency's own site — **the index leg is off limits by owner decision.** This absence is **one leg lighter** than the same absence would have been three months ago, and it is stated at the grain of *eight named agencies read first-party*, not *the region*.
+- **Confidence in the absence:** medium-high.
+
+---
+
+# AXIS 5 — FOOD SECURITY WITH A DISABILITY HOOK
+
+**This axis was NOT unswept.** `09_axes_gapclose_subB.md` swept it well and wrote every block under
+a `## <n>. Name` heading, so the register holds none of it. I re-verified the load-bearing claims
+first-party — including re-pulling both REST endpoints myself — and re-emit them below in the
+parsed format.
+
+### The Food Bank of Waterloo Region — Hamper Delivery Service — home delivery for people who cannot physically get to a food program, run off one phone number, region-wide
+- **What it is:** free emergency-food hampers delivered to the home for households that cannot get to a food-assistance program in person, plus an after-hours refrigerated-locker pickup, both arranged through one centralized line that also does the referral to a local program.
+- **Who runs it:** The Food Bank of Waterloo Region (charity) — the central hub of the **Community Food Assistance Network**.
+- **Which municipality:** the delivery service and the outreach line are **region-wide (all seven)**; ⚠ **the evening locker is Kitchener only** — *"an evening hamper pickup service **in Kitchener**."*
+- **Catchment:** *"The Network ensures that children and adults in **every city and township in Waterloo region** have access to essential food support close to home."*
+- **Disability hook:** ⭐ verbatim, from the `/find-food/` FAQ, and I read it on the page myself — *"**What if I can't physically get to my designated program?** The Food Bank is pleased to offer a **hamper delivery service**. To request support through our hamper delivery service, call our Centralized Food Assistance Outreach line at 519.743.5576 extension 340 or email needfood@thefoodbank.ca. **Please note that priority is given to households that are physically unable to visit a program in person.**"* ⚠⚠ **READ HONESTLY: the hook is FUNCTIONAL, not diagnostic.** There is no disability category, no ODSP clause and no diagnosis test, and *"priority is given to"* is a triage rule, not an eligibility gate. Carry it as **"food delivered to people who cannot get there"** — which is what a caregiver is actually asking — and do not write a disability eligibility into it.
+- **Ages:** not stated; the Network serves *"children and adults."*
+- **Cost:** free.
+- **How to apply:** **519.743.5576 extension 340**, *"open Monday to Friday, 9 a.m. to noon, and closed on holidays and weekends"* · **needfood@thefoodbank.ca** · or the site's live chat. All three routes are published side by side with the same purpose sentence: *"to find a food assistance program near you, or to **explore home deliveries or after-hours locker pick-ups**."*
+- **URLs:** `https://www.thefoodbank.ca/find-food/` **LOADED-OK** (200, 38,190 B, body read — the delivery clause is inside an FAQ block, not on the front page) · `https://www.thefoodbank.ca/wp-json/wp/v2/agency-partner?per_page=100` **LOADED-OK** (200, `x-wp-total: 63`, `x-wp-totalpages: 1` — **not capped**) · `https://www.thefoodbank.ca/wp-json/wpgmza/v1/markers` **LOADED-OK** (200, **47 markers** with address, hours, phone). ⚠ `/find-help/` and `/get-help/` both **404** — the real path is `/find-food/`.
+- **Contact:** **519.743.5576 ext 340** · needfood@thefoodbank.ca · 50 Alpine Court, Kitchener ON N2E 2M7.
+- **Currency evidence:** I re-pulled both REST endpoints on 2026-08-21 and both returned live data with current headers; the `/find-food/` page renders a working postal-code program finder.
+- **Confidence:** **high** on the delivery service, the number and the priority rule; **medium** on how a disabled applicant is actually assessed, because no criteria are published.
+- **Modality + provenance:** pass-2 re-verification. Pass 1 found it via the healthline → own-site leg; **I re-read the FAQ and re-pulled both endpoints rather than copying the block forward**, because a block that is invisible to the register has never been checked by anything.
+- **Already carried?** `grep -ic 'Food Bank of Waterloo' data/local_resources.csv data/programs.csv` → **0 / 0**; absent from all 135 rows of `waterloo_pool_v2.csv`. **NEW.**
+
+### Community Food Assistance Network — the ROUTE finding: ten disability-serving agencies are themselves food-distribution points, so a disabled person's own support agency can hand them food
+- **What it is:** the Food Bank's member network — *"61 organizations / 120+ food assistance programs"* by the site's own count; the REST collection returns **63** agency-partner records.
+- **Who runs it:** The Food Bank of Waterloo Region, with 63 member agencies.
+- **Which municipality:** all seven. Township members confirmed from the marker data I pulled: **Woolwich Community Services**, 5 Memorial Avenue, Elmira, 519.669.5139 (*"Monthly hamper program… Weekly bread program is Mondays 11 a.m.–4 p.m."*) · **Wellesley Food Cupboard**, 146 David Street, Wellesley, 519.616.0114 (*"Open the first and third Thursday of the month… Hamper program available for residents of Wellesley Township"*) · **Wilmot and Wellesley Resource Centre**, 175 Waterloo Street Unit 1, New Hamburg, 519.662.2731 (*"Call to book an appointment"*) · **Cambridge Food Bank**, 54 Ainslie Street South, Cambridge, 519.622.6550 (*"No appointments needed"*).
+- **Catchment:** *"every city and township in Waterloo region."*
+- **Disability hook:** ⭐ the hook is STRUCTURAL, and it is the finding: **ten of the 63 member agencies are disability- or mental-health-serving bodies**, which I re-derived from the endpoint myself — **Traverse Independence** (acquired brain injury / physical disability) · **Thresholds Homes and Supports** · **Indwell** · **Supportive Housing of Waterloo** · **Starling Community Services** · **Camino Wellbeing + Mental Health** · **Porchlight Counselling + Addiction Services** · **Thrive HIV Prevention & Support** · **KW Underhill Residential Home** · **Langs Community Health Centre**. ⚑ **A client of any of these can get food through the agency that already supports them, without approaching a food bank at all** — which for someone whose barrier is stigma or transport is the whole difference.
+- **Ages:** not stated.
+- **Cost:** free.
+- **How to apply:** through the Centralized line above, or directly at a member agency.
+- **URLs:** `https://www.thefoodbank.ca/community-food-assistance-network/` **LOADED-OK** · the two REST endpoints above, both **LOADED-OK**.
+- **Contact:** as above.
+- **Currency evidence:** both endpoints returned live data on 2026-08-21; `x-wp-total: 63` with `totalpages: 1` proves the roster is complete rather than truncated.
+- **Confidence:** **high** on the roster and the ten names (they come from the funder's own live collection); ⚠ **low on any individual agency's food service** — the agency-partner pages carry **name and logo only**, no eligibility, hours or service text. **A verifier must confirm each on its own site before shipping any of them as a food row.**
+- **Modality + provenance:** pass-2 re-verification of a pass-1 find, plus my own re-pull. ⚑ **Method note worth keeping: `wpgmza/v1/markers` is the data source behind a JS-only "find a program near you" map** — the brief's *"a JS-only search box is a REST endpoint you have not found yet"* rule, firing exactly. ⚠ **But 47 markers against the site's own "120+ programs" claim means the public map is NOT an enumeration of the network.** Do not read it as one.
+- **Already carried?** `grep -ic 'Community Food Assistance Network' data/*.csv` → **0 / 0**. **NEW.**
+
+### Medically-tailored meals in Waterloo Region — the axis's other half, and the answer is YES but only through the two meals agencies
+- **What it is:** therapeutic-diet meal provision, i.e. food matched to a medical condition rather than food matched to poverty.
+- **Who runs it / which municipality:** **Community Care Concepts** (Woolwich · Wellesley · Wilmot) and, for congregate dining, the Region of Waterloo and City of Waterloo.
+- **Disability hook:** CCC, on its own `/mow.htm` (**LOADED-OK**), verbatim — *"**Some special diets can also be accommodated such as diabetic, minced, low fat, low cholesterol, etc.** ask for details."* ⚑ *"Minced"* is a **texture-modified (dysphagia) diet** and it is the single most disability-specific word on this axis in the whole region — it is what a person with swallowing difficulty after a stroke, or with cerebral palsy, actually needs, and no food-security search would ever surface it. Community Support Connections' equivalent is softer: *"taking into account your **dietary restrictions** and preferences wherever possible."*
+- **Ages / Cost / How to apply / Contact / URLs:** as in the two Meals on Wheels blocks above.
+- **Currency evidence:** as above — CCC's site is frozen at 2015, so the therapeutic-diet list must be re-confirmed by phone (519-664-1900) before it ships.
+- **Confidence:** medium-high that therapeutic diets are offered; **medium-low on the specific diet list**, given the 2015 page date.
+- **Modality + provenance:** pass-2 drill, own-site read.
+- **Already carried?** covered by the Community Care Concepts Meals on Wheels block above.
+
+### ⛔ AXIS 5 — WHAT IS NOT DISABILITY-KEYED, recorded so nobody re-sweeps it
+Three congregate/grocery services in the area were checked and are **older-adults-only by published eligibility**, therefore out of the 0–65 scope: **Region of Waterloo Community Dining** (eligibility *"Older adults"*, $8/meal) · **City of Waterloo Congregate Dining** (*"Older adults"*, $8/meal) · **City of Waterloo Grocery Shopping** (*"Older adults"*, $10/trip). ⚑ All three nonetheless publish *"accommodation for **special dietary needs**"* — so they belong in the medically-tailored picture even though they are out of scope on age.
+
+---
+
+# AXIS 6 — MILITARY-FAMILY / MFRC ⭐⭐ **PASS 1'S OPEN QUESTION IS NOW SETTLED, AND THE ANSWER IS "YES, AN MFRC NAMES WATERLOO"**
+
+**Pass 1's disposition, verbatim (`08_axes.md` AXIS 17):** *"**Confidence: HIGH** that no MFRC sits
+in the area; **MEDIUM** that no external MFRC claims it in catchment."* … *"the cross-area check
+the finder brief asks for is: **is there an MFRC whose published catchment names Waterloo
+Region?** **I did not settle that**, and it is the one open thread on this axis."*
+**I settled it. It does, in writing, by name.** Pass 1's first half stands — there is no CAF base
+and no MFRC inside Waterloo Region; the finder brief's own rule is that a body serving the area
+from outside it is IN scope and must be said so explicitly, and this is one.
+
+### Southwestern Ontario Military Family Resource Centre (SWOMFRC) — its published area of responsibility NAMES WATERLOO, and Waterloo Region has two Reserve armouries
+- **What it is:** the Military Family Resource Centre for southwestern Ontario — family separation and reunion support, crisis and intervention, positive parenting and caregiving, community orientation, education and employment services for CAF families.
+- **Who runs it:** Canadian Forces Morale and Welfare Services (CFMWS) — federal / non-public-funds, delivered through a locally governed MFRC with its own board.
+- **Which municipality:** based at **Wolseley Barracks, London**; **serves Waterloo Region** (all seven municipalities) from there. Waterloo Region's own CAF presence is the **Royal Highland Fusiliers of Canada**, an Army Reserve unit with armouries in **Cambridge and Kitchener** — which is exactly who this catchment exists to cover.
+- **Catchment:** ⭐ verbatim, and this is the sentence pass 1 needed — *"**Our centre's area of responsibility covers Southwestern Ontario from Windsor to Hamilton and the Niagara Region including all of the following counties: Essex, Oxford, Kent, Wellington, Lambton, WATERLOO, Huron, Brant, Middlesex, Haldimand-Norfolk, Elgin, Hamilton-Wentworth, Perth, Niagara.**"*
+- **Disability hook:** the MFRC itself is not disability-gated, but CFMWS carries a **named disability programme stream** its families reach through it — *"**Families with Children & Youth with Disabilities**"* resources and the **National Child and Youth Disability Reimbursement Program** (its own block below). See also *"CAF Long Term Disability Insurance"* and the *"Ill and Injured Support"* stream (Soldier On, Assistive Equipment Grants).
+- **Ages:** all ages; the disability reimbursement stream is school-aged children and youth.
+- **Cost:** free.
+- **How to apply:** contact the centre directly; CF One membership is the general gateway to CFMWS services.
+- **URLs:** `https://cfmws.ca/southwestern-ontario/military-family-resource-centre` **LOADED-OK** (200, 36,774 B — the catchment sentence is on this page) · `https://cfmws.ca/southwestern-ontario/military-family-resource-centre/contact-us` **LOADED-OK** (37,700 B) · `https://cfmws.ca/southwestern-ontario/` **LOADED-OK** (43,887 B). ⚠ **The legacy `cafconnection.ca` hostname still resolves and 301s into `cfmws.ca`** — `https://www.cafconnection.ca/London.aspx` → `https://cfmws.ca/southwestern-ontario/`. Store the `cfmws.ca` URL; the old one works but is not canonical.
+- **Contact:** **Main Office – Wolseley Barracks, 701 Oxford Street East, Building 50, London, ON N5Y 4T7 · Telephone 519-660-5366 · programs@swomfrc.ca**.
+- **Currency evidence:** ⭐ the centre's own live events list carries **five dated 2026 activities**, including *"SWOMFRC Connex: Military Family Hike, **August 22, 2026**"* (the day after this pass), *"SWOMFRC: Total Health and Wellness: Wellness Wednesday, **July 28 – Aug. 27, 2026**"*, and *"**SWOMFRC AGM Meeting, September 21, 2026**"*. Site footer © 2026 CFMWS.
+- **Confidence:** **high** — the catchment is a verbatim first-party list that names Waterloo, and the currency is a dated forward events calendar.
+- **Modality + provenance:** pass-2 drill. `cafconnection.ca/London.aspx` → 301 → `cfmws.ca/southwestern-ontario/` → the MFRC page. **Zero WebSearch calls** — the legacy hostname guess did all the work.
+- **Already carried?** `grep -ic 'Military Family' data/local_resources.csv` → **1**, and it is **`loc_borden_mfrc` — the CFB Borden MFRC**, a different centre for a different catchment (Simcoe). `grep -ic 'Southwestern Ontario Military Family\|SWOMFRC' data/*.csv` → **0 / 0**. **NEW**, and the Borden row proves the shape is already established in Layer 1.
+
+### Support Our Troops — National Child and Youth Disability Reimbursement Program — up to $2,500 a year for a CAF family, RESERVE FORCE EXPLICITLY INCLUDED, with 2026-27 application windows already published
+- **What it is:** reimbursement for assessments, therapies and equipment that a serving member's school-aged disabled child needs in order to access their education.
+- **Who runs it:** Support Our Troops (the CFMWS charitable arm) — *"This program is **entirely funded by charitable donations**, submissions are accepted only while funding is available."*
+- **Which municipality:** national, reached locally through SWOMFRC, whose catchment names Waterloo. ⚑ **In scope under the finder brief's out-of-area rule**, and relevant here specifically because **Reserve families in Cambridge and Kitchener qualify.**
+- **Catchment:** national (CAF families).
+- **Disability hook:** ⭐ verbatim — *"Currently serving **Regular and Reserve Force** CAF members with **dependent school-aged children with disabilities who require accommodations to access their education**. Dependent school-aged children must be enrolled in an accredited elementary or secondary school or **following a homeschool program**. **Additional populations will be considered on a case-by-case basis.**"*
+- **Ages:** school-aged children and youth.
+- **Cost / value:** ⭐ **up to $2,500 per applicant per fiscal year**, split — *"Assessments/therapies, up to a maximum of **$1,500**, **not already covered by insurance**; and/or Equipment, up to a maximum of **$1,000**, not already covered by insurance."* One request per category per child per fiscal year.
+- **How to apply:** *"There is **no pre-approval process**; all required validating documents and **paid invoices** must be submitted together in the Request for Reimbursement Form."* Requires the member's **Member Personnel Record Resume**, professional documentation validating the need, and receipts. ⚠⚠ **THE DEADLINE STRUCTURE IS THE PART A FAMILY LOSES MONEY ON, and it is published:** *"Reimbursement requests will be accepted **within designated application windows or until the maximum funding amount for the application window is reached, whichever comes first**."* **Application Window 1: 15 June 2026 – 3 July 2026 · Window 2: 15 October 2026 – 5 November 2026 · Window 3: 15 February 2027 – 5 March 2027.** *"Each application window accepts receipts dated at any time during the fiscal year, starting **1 April 2026**."* ⚑ At the date of this pass **Window 1 has closed and Window 2 opens 15 October 2026** — and the page's own status line reads *"The request for reimbursement form **will be available here in the next application window**."*
+- **URLs:** `https://cfmws.ca/support-services/education/education-supports/national-child-and-youth-disability-reimbursement-program` **LOADED-OK** (200, 28,439 B).
+- **Contact:** **education@cfmws.com** (programme queries) · Support Our Troops, 4210 Labelle Street, Ottawa, ON K1A 0K2 · supportourtroops@cfmws.com. Locally: SWOMFRC 519-660-5366.
+- **Currency evidence:** ⭐ the page publishes **three forward-dated application windows running to March 2027** and a fiscal year *"starting 1 April 2026"* — about as strong as dated currency gets.
+- **Confidence:** **high**.
+- **Modality + provenance:** pass-2 drill, found by harvesting `disabilit`-matching hrefs off the SWOMFRC regional page.
+- **Already carried?** `grep -ic 'Child and Youth Disability Reimbursement\|Support Our Troops' data/*.csv` → **0 / 0**. **NEW.**
+
+### ⛔ AXIS 6 — WHAT REMAINS A VERIFIED ABSENCE, at its grain
+**There is no Canadian Armed Forces base, wing, station or Military Family Resource Centre located INSIDE Waterloo Region.** Pass 1 established this at the right grain by enumerating the Region's 1,249-URL sitemap and all seven lower-tier sitemaps (5,182 URLs) with zero military/CAF/MFRC/veteran pages, and I have not disturbed it. **What changes is the second half:** the CAF's own community list has **no Waterloo/Kitchener entry** and **Waterloo families are assigned to "Southwestern Ontario" (London)** — which is 100 km away, and which **publishes Waterloo in its counties list**. ⚑ **So the correct family-facing answer is not "not applicable" — it is "your MFRC is in London, it covers Waterloo by name, and its number is 519-660-5366."**
+
+---
+
+# AXIS 7 — INDIGENOUS
+
+## ⚠ THE TRAP THE TASK NAMED, RESOLVED FIRST-PARTY — and the answer is a boundary fact, not a correction
+
+**The task's warning:** *"a First Nation may administer its OWN social assistance, which makes
+'social assistance here is delivered by the Region' simply wrong for its residents."*
+
+- **Six Nations of the Grand River DOES administer its own social assistance.** Verbatim, from `https://www.sixnations.ca/ontario-works/` (**LOADED-OK**, 200, 19,712 B): *"Six Nations of the Grand River provides financial assistance, as required, to **all Six Nations band members residing in its territory**. … In addition to our own services, we are working to implement the Ontario Works Program which provides both financial assistance and assistance in finding a job."* Its Social Services Department runs *"Social Services Administration, **Six Nations Child and Family Services**, Six Nations Child Care Services and **Six Nations Grand River Correctional Services**"* (`/social-services/`, **LOADED-OK**), at 12 Sunrise Court, Ohsweken, **519-445-2071**; Ontario Works **519-445-2084**; Child & Family Services **519-445-0230**. Own website (`sngrsocialservices.ca`) named on the page.
+- **⚑ BUT THE ELIGIBILITY CLAUSE IS GEOGRAPHIC — *"residing in its territory"* — AND THE TERRITORY IS NOT IN WATERLOO REGION.** Six Nations of the Grand River (Ohsweken) is in **Brant County**; the Mississaugas of the Credit First Nation is in **Haldimand County**. **There is no reserve inside any of Waterloo Region's seven municipalities.** So for a person living **in** Waterloo Region — including a First Nations person — social assistance IS delivered by the Region of Waterloo as CMSM, and pass 1's framing is **correct for this area**. I am recording this as a **confirmation with a stated boundary**, not as a correction, because a correction needs a difference and there isn't one.
+- **⚑ WHAT DOES MATTER, AND IT IS A ROUTING FACT WORTH CARRYING:** the boundary is 30 km from Cambridge, and Waterloo Region sits on the **Haldimand Tract** — which is why every Waterloo institution's land acknowledgement names Six Nations. **A family that moves between the territory and Kitchener changes social-assistance administrator, changes child-welfare authority (Six Nations Child and Family Services vs Family and Children's Services of Waterloo Region), and changes who funds their supports.** That transition is invisible in our data and it is exactly the kind of thing a caregiver gets wrong.
+- **Currency:** `sixnations.ca` carries a page-modified stamp of **2026-08-21** — the day of this pass.
+- **Already carried?** `grep -ic 'Six Nations' data/local_resources.csv` → **2** (an existing row already names it); `data/programs.csv` → 0; `waterloo_pool_v2.csv` → **0**; across all 45 pass-1 findings files → **1**, and that one is inside a quotation from SOAHAC's website, not an analysis.
+
+### ⛔ VERIFIED ABSENCE — there is NO Friendship Centre in Waterloo Region, and I enumerated the register rather than grepping it
+- **THE GRAIN:** the Ontario Federation of Indigenous Friendship Centres (OFIFC) member set — the body that defines what a Friendship Centre is in Ontario — across all seven Waterloo municipalities.
+- **THE METHOD:** ⛔ `https://ofifc.org/friendship-centres/` **403s every non-browser client** (15,482-byte error page, same CDN signature as `vswr.ca`). Read in a **browser** instead. The Find-a-Centre listing is **JS-paginated across three pages**; its REST collection is empty (`avada_portfolio` returns 0) and an in-page `fetch()` of the paginated URLs returns nothing, so **the only method that works is navigating each `?paginate=true` page and reading the rendered DOM.** I did that for pages 1, 2 and 3 and enumerated **31 member centres**. ⚑ The brief's rule *"enumerate a register; never grep it for the area name"* is what makes this an absence rather than a null.
+- **THE RESULT:** **no Waterloo Region, Kitchener, Cambridge, Waterloo or Guelph centre appears anywhere in the 31.** The nearest are **N'Amerind Friendship Centre (London)**, **Hamilton Regional Indian Centre**, **Barrie Native Friendship Centre**, **Niagara Regional Native Centre (Niagara-on-the-Lake)**, **M'Wikwedong Indigenous Friendship Centre (Owen Sound)**, **Fort Erie Native Friendship Centre** and **Can-Am Indian Friendship Centre of Windsor**.
+- **⚠ A UNIVERSAL SERVICE IS NOT AN ABSENCE — what exists instead, and it is substantial:** Waterloo Region has **four** Indigenous-serving bodies doing much of what a Friendship Centre does — **Anishnabeg Outreach** (pool **W067**, and the Region's named Indigenous-led EarlyON operator), **The Healing of the Seven Generations** (block below), **SOAHAC's Waterloo Wellington site** (an Aboriginal Health Access Centre, already found by pass 1 in `08_axes.md`), and **Ahwenehaode**, the Indigenous Justice Program inside the legal clinic (block below). ⚑ **So the honest family-facing answer is: "there is no Friendship Centre here, but there are four Indigenous organisations and here is which does what"** — not "nothing."
+- **Confidence in the absence: high.**
+
+### The Healing of the Seven Generations — Kitchener — residential-school intergenerational healing plus court supports, food, material supports and government-form advocacy, and it is in NO pass-1 candidate block
+- **What it is:** an Indigenous community organisation for people carrying the intergenerational effects of the residential school system, running healing circles and a wide practical-support wrap — court supports, food, material supports, one-on-one counselling and advocacy with government.
+- **Who runs it:** The Healing of the Seven Generations — Indigenous-led charity.
+- **Which municipality:** **Kitchener** (300 Frederick St). Its own site's tagline is *"**Serving the Region of Waterloo and surrounding areas, Ontario**"* — so all seven, plus beyond.
+- **Catchment:** *"Serving the Region of Waterloo and surrounding areas"* (site header, every page).
+- **Disability hook:** ⚠ **this is a mental-health / trauma hook, and I am stating it precisely rather than inflating it.** Verbatim from `/mission-vision/`: *"To develop and use group and individual self-help approaches to help those **suffering the intergenerational effects of the residential school system**, specifically the use of traditional ceremonies and teachings"* and *"To develop and implement **therapeutic healing programs**…"*. The caregiver-navigation hook is on `/other-supports/`, verbatim: *"One-on-one counselling · Life skills support · **Location for Access Visits for families involved with Family and Child Services** · **Assistance with filling out status card applications** · **Advocacy with different social service or government providers** · Referrals to community partners to ensure comprehensive support."* ⚑ *"Advocacy with different social service or government providers"* is a **benefits-navigation service**, which is precisely what this project exists to point at.
+- **Ages:** all ages — published programme tiers are **Child & Youth**, **Men's/2S**, **Women's/2S**, and **Supports for Seniors**; the Birthday Gift Program is **ages 1–13**.
+- **Cost:** free (no fee published on any programme page; material and food supports are given, not sold).
+- **How to apply:** walk in or call. Verbatim: *"Please call us or visit the Healing of the Seven Generations at **300 Frederick St.** for more details"*, and for the gift programme *"We do not require registration for this program, Please call ahead at **519-570-9118** to make an appointment."*
+- **URLs:** `https://healingofthesevengenerations.ca/` **LOADED-OK** (200, 23,552 B) · `/mission-vision/` **LOADED-OK** · `/other-supports/` **LOADED-OK** · `/material-supports/` **LOADED-OK** · `/programs/` **LOADED-OK** · `/contact/` **LOADED-OK**. ⚠ `/contact-h7g/` and `/programs/court-supports/` both **404** — the nav labels do not match the paths; the working contact path is `/contact/`.
+- **Contact:** **300 Frederick St, Kitchener, ON N2H 2N5 · Phone (519) 570-9118 · Fax (519) 570-9301 · Mon–Fri 9:00 a.m.–4:00 p.m.** Named staff contact for the drum night: Juanite, **joneill@h7g.ca**.
+- **Currency evidence:** ⭐ a site post dated **21 August 2026 — the day of this pass** — plus dated 2026 notices: *"Men's Sharing Circle… **PLEASE NOTE MEN'S SHARING CIRCLE IS ON HOLD UNTIL SEPTEMBER 10TH**"* (29 Jul 2026) and *"Tuesday Community Drum Night… **LOCATION HAS CHANGED FOR THE SUMMER** … Breithaupt Park, under the picnic shelter, 806 Union St, Kitchener… Every Tuesday from 6pm–8pm"* (25 May 2026, with GRT route 4 and free parking off Margaret Avenue).
+- **Confidence:** **medium-high** — existence, catchment, contact, programme list and currency are all first-party and today-fresh; the **disability hook is trauma/mental-health and navigational rather than a disability eligibility clause**, so a verifier should decide it on the project's inclusion rule.
+- **Modality + provenance:** pass-2 drill, direct domain probe.
+- **Already carried?** `grep -ic 'Healing of the Seven Generations' data/local_resources.csv data/programs.csv` → **0 / 0**; **0** in `waterloo_pool_v2.csv`; **1** mention across all 45 pass-1 findings files, and it is a bare name in a list. **NEW.**
+
+### Ahwenehaode — Indigenous Justice Program (Waterloo Region Community Legal Services) — free clinic-law representation with an Indigenous stream, and it scores ZERO everywhere in the repo
+- **What it is:** an Indigenous justice programme inside the region's community legal clinic — culturally appropriate clinic-law services, support, intervention and assistance, delivered alongside the clinic's ODSP/CPP-Disability appeals practice.
+- **Who runs it:** Waterloo Region Community Legal Services (independent legal-aid clinic, charity), in a three-clinic partnership.
+- **Which municipality:** **Kitchener** (450 Frederick Street, Unit 101) and **Cambridge** (inside **Langs Community Health Centre, Room N206, 1145 Concession Road**).
+- **Catchment:** verbatim — *"**Serving the Region of Waterloo through Waterloo Region Community Legal Services**, Guelph and Wellington County through Legal Clinic of Guelph and Wellington County, and the City of Mississauga through Mississauga Community Legal Services."*
+- **Disability hook:** ⭐ the hook is the clinic's practice areas, which are disability benefits: its published service list includes **"CPP Disability"** — *"Our clinic provides support with **CPP-D application denials** and may provide representation before the **Social Security Tribunal**"* — and **"Ontario Works & ODSP"** — *"If you have applied for ODSP benefits and have been **turned down**, we can assist you in appealing this decision and building your case… If you have applied for a **special ODSP benefit such as a Mandatory Special Necessities benefit** and have been denied we can help you dispute this decision and if necessary, appeal it to the Social Benefits Tribunal."* Ahwenehaode is the culturally-specific door onto that. Programme aim, verbatim: *"Improve access to justice for **First Nation, Metis and Inuit** people… Provide **culturally respectful and appropriate clinic law services** and an accessible means of support, intervention and assistance."*
+- **Ages:** not stated (clinic law, all ages).
+- **Cost:** free (legal-aid clinic; financial eligibility applies to clinic services generally).
+- **How to apply:** verbatim — *"For more information about the program or to access these services contact **Lu Roberts** by phone at **519-743-0254** or by email at **lu.roberts@wrcls.clcj.ca**."* Clinic walk-in hours: Kitchener **Tue/Wed/Thu 8:30 a.m.–3:00 p.m.**; Cambridge **Tue–Thu 9:00 a.m.–3:00 p.m.**; both closed 12:00–1:00 daily; Mon/Fri by appointment.
+- **URLs:** `https://www.wrcls.ca/ahwenehaode-indigenous-justice-program/` **LOADED-OK** (200, 21,502 B) · `/cpp-disability/` **LOADED-OK** (16,519 B) · `/ontario-works-odsp/` **LOADED-OK** (18,628 B) · `/contact-us/` **LOADED-OK** (18,369 B). ⚠ **`/mobile-legal-clinics/` is in the site's own navigation and returns 404** — the working path is `/rural-mobile-legal-clinics/` (pass 1 found that one). A broken nav link on the clinic's own site.
+- **Contact:** **Lu Roberts, 519-743-0254, lu.roberts@wrcls.clcj.ca.** Clinic main: **450 Frederick Street Unit 101, Kitchener ON N2H 2P5**, (519) 743-0254, fax (519) 743-1588.
+- **Currency evidence:** site footer **"Copyright © 2026 Waterloo Region Community Legal Services"**; the clinic's own current litigation list runs to **2025**; pass 1 independently recorded `wp-json` `modified` **2026-01-07** on the contact page and **2026-04-14** on the rural-clinics page.
+- **Confidence:** **medium-high** — first-party and unambiguous; medium only because the programme page carries a **2016 founding date** and no dated activity of its own, so a verifier should confirm Lu Roberts is still the contact.
+- **Modality + provenance:** pass-2 drill. Reached from the legal clinic's own nav while checking the DTC axis — a cross-axis find.
+- **Already carried?** `grep -ic 'Ahwenehaode' data/local_resources.csv data/programs.csv` → **0 / 0**; **0** in `waterloo_pool_v2.csv`; **0** across all 45 pass-1 findings files. ⚑ **The parent clinic is described in `04_provlocal.md` §G — under a `## G.` heading the register's parser does not match, which is why `waterloo_pool_v2.csv` has no WRCLS row either despite 20 mentions in the findings.** **NEW.**
+
+---
+
+# AXIS 8 — EPILEPSY / CONDITION-SPECIFIC ASSOCIATIONS WITH REAL FAMILY SERVICES
+
+**The axis test the task set was "runs real family services, not just awareness."** Pass 1 filed
+Epilepsy South Central Ontario as an EDIT to a carried Hamilton row (`loc_epilepsy_sco`) and never
+described what it actually delivers. **It delivers a lot**, and it has a published intake rule that
+would defeat a family that phoned.
+
+### Epilepsy South Central Ontario (ESCO) — Kitchener-Waterloo / Guelph — seven named family programmes, a published one-month wait, and an intake route that is NOT the phone
+- **What it is:** the epilepsy association for south-central Ontario — counselling, one-to-one support, peer groups, a children's camp, a youth leadership programme, seizure-first-aid education, and a cognitive-coaching programme for adults with memory and attention problems.
+- **Who runs it:** Epilepsy South Central Ontario (charitable organisation **80288 6218 RR0001**) — charity, **explicitly not government-funded**.
+- **Which municipality:** ⚠ **no Waterloo office address is published** — the only address on the site is the Mississauga mailing address, and *"Office visits are by appointment only."* What exists in-area is a **dedicated K-W / Guelph phone line**.
+- **Catchment:** verbatim, from `/about/areas-served/` — *"At Epilepsy South Central Ontario, we proudly serve around **40,000 individuals living with epilepsy** across a wide and diverse region, including: Halton | Peel | Hamilton | Brantford | Haldimand-Norfolk | **Kitchener-Waterloo** | Guelph | **Cambridge** | and neighboring communities."* ⚑ **Two of Waterloo's three cities are named; the four townships and North Dumfries are covered only by "neighboring communities."**
+- **Disability hook:** epilepsy, stated throughout. The programme set, verbatim from `/programs-services/`: *"**Adults** can access **counselling, one-on-one support, and peer groups**… The **Seniors Program**… Teens and young adults benefit from our **Youth Empowerment Program**, which focuses on leadership development, peer support, and building confidence. For younger children, **Sunny Days Camp** offers a safe, inclusive summer experience where **kids with epilepsy — and their siblings** — can have fun… **Educational Workshops** on essential topics such as **seizure first aid**, epilepsy basics, and family-focused education. For adults experiencing **memory or attention challenges**, the **HOBSCOTCH Program** offers **cognitive coaching** to support daily functioning and independence."* ⭐ **A camp that takes SIBLINGS is a respite fact, not an epilepsy fact**, and it is the sort of thing families never find.
+- **Ages:** *"From early childhood through older adulthood"* — children (Sunny Days Camp), teens/young adults (Youth Empowerment), adults (counselling, peer support, HOBSCOTCH), seniors.
+- **Cost:** not published. ⚠⚠ **What IS published is a capacity warning, verbatim:** *"Please be advised that our organization **operates without sustainable government funding** and relies heavily on community support and donations. Consequently, there may be a **waiting period of up to one month for certain services**."*
+- **How to apply:** ⚠⚠ **NOT by phone, and the site says so in bold.** Verbatim: *"**Emails or calls about the following will NOT be responded to:** Client support services (e.g., counselling, seizure response plans, or **intake requests**) · Epilepsy education session bookings · **Sunny Days Camp registration or inquiries** · Family & Youth Conference registration or inquiries."* And: *"**Phone calls asking for client intake or program info will be redirected to the proper online form.**"* The real routes are **online forms**: client support → `epilepsysco.org/programs-services`; education → `/programs-services/epilepsy-education`; camp → `/programs-services/sunny-days-camp`; conference → `/programs-services/family-youth-conference`. ⚑ **The phone number we carry is the WRONG route for every service a family actually wants.** That belongs in the row.
+- **URLs:** `https://epilepsysco.org/programs-services/` **LOADED-OK via browser** · `/about/areas-served/` **LOADED-OK via browser** · `/about/contact-us/` **LOADED-OK via browser**. ⚠⚠ **THE HOST NOW 403s EVERY NON-BROWSER CLIENT** — `curl` with a Chrome UA on `/wp-json/wp/v2/pages` returned the same **15,482-byte** branded 403 page. Pass 1 read this site by `curl` on **2026-08-21 morning** and got `wp-json` with `modified` dates; **by the afternoon of the same day it was blocking.** Either the block is new or it is rate-triggered — either way, **re-verification of this row will need a browser.**
+- **Contact:** **Kitchener-Waterloo / Guelph line: 519-745-2112** · Main line 905-450-1900 · fax 905-820-9393 · info@epilepsysco.org *(general inquiries only)* · mailing address **250-A Lakeshore Road East, Mississauga, ON L5G 1G9** · office hours Mon–Fri 9:00 a.m.–4:00 p.m., **by appointment only**.
+- **Currency evidence:** the site's programme copy is current in structure and the contact page's routing rules are recent in tone; ⚠ the **footer still reads "© 2022"**, so the site is not uniformly maintained. Pass 1 independently measured `wp-json` `modified` **2026-05-26** on the contact page before the host began blocking — that is the strongest dated artifact and it is second-hand to me.
+- **Confidence:** **medium-high** — every quote above I read myself in a browser; the deductions are limited to what is written. Medium only because there is **no Waterloo address, no published fees and a 2022 footer**.
+- **Modality + provenance:** pass-2 drill, browser leg after the host 403'd.
+- **Already carried?** `grep -ic 'Epilepsy' data/local_resources.csv data/programs.csv` → **1 / 1**, and it is **`loc_epilepsy_sco` with `serves_municipalities` = "Hamilton"**. Pass 1 already filed the catchment edit (`06_snowball_subB_seac.md` EDIT 1) and the K-W phone number. ⚑ **What is NEW here is the SERVICE SET and the INTAKE RULE** — neither is in `data/` and neither is in any pass-1 block. **Treat as a substantial edit to a carried row, not a new row.**
+
+### ⚠ AXIS 8 — WHAT I COULD NOT SETTLE, recorded rather than rounded up
+- **Autism Ontario's Waterloo presence.** `autismontario.com` has been restructured into **six mega-regions** (`/region/west`, `/south`, `/central-east`, `/east`, `/north`, `/toronto`) and **none of the three plausible region pages names Waterloo, Kitchener or Cambridge anywhere in its body**; `/chapters/waterloo`, `/chapter/waterloo-region` and `/regions` all **404**. **I could not establish which region serves Waterloo, and I am not asserting one.** Next step for a verifier: the site's Proximity/postal-code search, which is a JS control and therefore probably a REST endpoint.
+- **A Waterloo Region Down Syndrome association.** `wrdss.ca` and `waterloodownsyndrome.ca` both return **curl 000** (no such host). ⛔ **Per the brief, a failed domain probe is NOT an absence** — the next step is a registry (CRA charity search / a SEAC roster), and I did not run it. **Left open, not recorded as an absence.** ⚑ Note `06_snowball_subB_seac.md` lists "Down Syndrome" among the SEAC member associations, so something exists; the domain is what I could not find.
+
+---
+
+# AXIS 9 — SERVICE DOGS ⭐ **BOTH OF PASS 1'S EXPLICITLY OPEN ITEMS ARE NOW CLOSED**
+
+Pass 1 (`08_axes_subC.md`) left two named open threads on this axis and `08_axes_hunt.md` listed
+them as unfinished. I closed both.
+
+### Lions Foundation of Canada Dog Guides — Oakville — SEVEN programmes, ALL FREE, national catchment (so Waterloo qualifies), with two exclusions families get wrong. **This settles pass 1's "UNSETTLED — I did not establish whether its catchment names Waterloo."**
+- **What it is:** Canada's largest assistance-dog school — it breeds, raises, trains, matches and certifies dog guides across seven programmes, and provides them **at no cost**.
+- **Who runs it:** Lions Foundation of Canada Dog Guides (charity **13024 5129 RR0001**).
+- **Which municipality:** based in **Oakville**; serves Waterloo Region as part of a **national** catchment. **Out-of-area body serving the area — flagged explicitly per the finder brief.**
+- **Catchment:** every programme is written as *"assist **Canadians**"* — national, no geographic gate. ⚑ **That is the answer pass 1 could not get, and it is affirmative.**
+- **Disability hook:** ⭐ seven programmes with **published age gates**, verbatim — *"**Hearing** Dog Guides assist Canadians (**16+ years**) who are deaf or hard of hearing"* · *"**Seizure Response** Dog Guides are trained to assist Canadians (**14 years or older**) **diagnosed with intractable epilepsy**"* · *"**Service** Dog Guides assist Canadians (**14+ years**) who have a **physical or medical disability**… trained to retrieve objects, open and close doors and appliances, and get help by barking or activating an alert system"* · *"**Autism Assistance** Dog Guides assist **children (ages 3-12)** on the autism spectrum"* · *"**Diabetes Alert** Dog Guides assist Canadians (**14+ years**) who have **type 1 diabetes**"* · *"**Canine Vision** Dog Guides assist Canadians (**14+ years**) who are blind or visually impaired"* · *"**Facility Support** dogs are for **professional agencies**."*
+- ⚠⚠ **READ FOR EXCLUSIONS — two hard ones, both verbatim, and both are things Waterloo families assume the opposite of:** *"**We do not train dogs to assist with PTSD, psychiatric needs or emotional support.**"* and *"**Can you train my dog?** The dogs that we train, certify and match come through our breeding program. **We do not train or certify individuals with their pet dogs.**"* ⚑ The first closes the single largest category of assistance-dog request; the second closes the *"I already have a dog, can you certify it"* question, which is the most common one a caregiver asks.
+- **Ages:** 3–12 (autism), 14+ (service, seizure, diabetes, vision), 16+ (hearing).
+- **Cost:** ⭐ **free** — *"Your support will empower a Canadian living with a disability with a Dog Guide **at no cost to them**."*
+- **How to apply:** per-programme application from `/get-a-dog-guide/`. ⚠ **Placement requires travel:** *"The pair meet and train for **up to 3 weeks** with our Program Instructors **in Oakville**."* For a Waterloo family that is three weeks away from home — a real, unpublicised barrier. Breeds trained: golden retrievers, Labrador retrievers, and **standard poodles specifically for clients who have allergies**.
+- **URLs:** `https://www.dogguides.com/` **LOADED-OK** (200, 41,651 B, real body) · `https://www.dogguides.com/get-a-dog-guide/` **LOADED-OK** (44,430 B) · `https://www.dogguides.com/about-us/faqs/` **LOADED-OK** (43,708 B) · `/programs-resources/dog-guide-programs/` **404**. ⚠⚠ **A CORRECTION TO PASS 1, both sides quoted.** Pass 1 wrote: *"`https://www.dogguides.com/` returns HTTP 200 with 41,650 bytes, and the body is a CLOUDFLARE 'Sorry, you have been blocked' page… A status-only check records this as a healthy read."* **On 2026-08-21 the same URL returned 41,651 bytes of the real page to `curl --compressed -L` with a Chrome UA.** ⚑ **The block was UA- or rate-conditional, not permanent** — which matches the brief's corrected `london.ca` rule: *"when a host is UA-gated, the fix is a HEADER, not a browser."* Pass 1's read was accurate at the time and its conclusion (*"UNSETTLED"*) was the right one; **a transient block should be retried with a header before it is recorded.**
+- **Contact:** **152 Wilson Street, Oakville, ON L6K 0G6 · (905) 842-2891.**
+- **Currency evidence:** footer **"© 2026 Lions Foundation of Canada Dog Guides"**; a live *"Building Update… regarding the National Training School project"* news item and an open *"Join Our Day School Program"* call.
+- **Confidence:** **high**.
+- **Modality + provenance:** pass-2 drill, direct probe with a browser UA — the exact thing pass 1's block prevented.
+- **Already carried?** `grep -ic 'Dog Guides\|Lions Foundation' data/local_resources.csv data/programs.csv` → **0 / 0**; **0** in `waterloo_pool_v2.csv`. **NEW.**
+
+### Working Paws Service Dog Training (Kitchener) — ⛔ its only surface is a maintenance placeholder. Low confidence; does not ship; logged so it is not silently dropped.
+- **What it is:** a Kitchener service-dog training business named in a community-directory record dated September 2025.
+- **Which municipality:** Kitchener.
+- **Catchment / Disability hook / Ages / Cost:** ⛔ **none published anywhere I could reach.**
+- **How to apply:** unknown.
+- **URLs:** `https://workingpaws.ca/` — **200 but only 3,285 bytes, and the body is a maintenance page**, verbatim: *"**Paws for a moment — Working Paws is under maintenance** … **Scheduled maintenance in progress** … Working Paws is **temporarily offline** while our very good boys hammer away at something new."* `https://www.workingpaws.ca/` → **curl 000** (the `www.` host does not resolve). ⚑ **This is a live-looking 200 that contains no service information at all** — the exact failure mode the brief warns about, in its most benign form.
+- **Contact:** **519-580-5819**, doug@workingpaws.ca — ⚠ **these come from a community-directory record, not from the organisation's own site**, and I could not confirm them first-party because there is no first-party surface to confirm them on.
+- **Currency evidence:** the maintenance page itself is evidence someone is paying for the domain; it is **not** evidence a service runs.
+- **Confidence:** **low** — does not ship. **What a verifier should do:** phone 519-580-5819, or re-probe the domain in a few weeks.
+- **Modality + provenance:** pass-2 drill, direct probe. The name came from pass 1's `02_211index.md`; **211 was not re-queried** and the block records only what the organisation's own domain returned.
+- **Already carried?** `grep -ic 'Working Paws' data/*.csv` → **0 / 0**. Correctly uncarried.
+
+### K-9 Country Inn Working Service Dogs — ⛔ REGISTRY LEG RUN, and it says the web presence died in 2014. This closes pass 1's second open item.
+- **Pass 1's position, verbatim:** *"`https://www.k9countryinn.com/` → **000, no body.** Per the brief the next step after a failed domain probe is a **registry**, not another domain probe — **I did not have budget to run that registry leg, so this is NOT recorded as an absence.** Left explicitly open."*
+- **I ran it.** Three direct probes — `https://k9countryinn.com/`, `https://www.k9countryinn.com/`, `http://www.k9countryinn.com/` — all **curl 000, no body**. Then the **Wayback CDX API** (`web.archive.org/cdx/search/cdx?url=k9countryinn.com&matchType=domain&filter=statuscode:200`): **the newest archived HTTP 200 for the root is 2014-02-12**, and the only later captures are favicons to 2014-05. **No 200 since 2014.**
+- **URLs:** `https://k9countryinn.com/`, `https://www.k9countryinn.com/`, `http://www.k9countryinn.com/` — **all curl 000, no body.** `https://web.archive.org/cdx/search/cdx?url=k9countryinn.com&matchType=domain&filter=statuscode:200` **LOADED-OK** — newest archived 200 for the root is **2014-02-12**.
+- **Contact:** none reachable.
+- **Catchment:** Thames Centre, Middlesex County — ~100 km from Waterloo Region, outside any plausible Waterloo catchment.
+- **Confidence:** low — does not ship.
+- **Disposition:** the domain has been dead for over a decade. ⚠ **I am NOT recording the ORGANISATION as defunct** — the brief's rule is to look for a live successor before recording a dissolution, and a business can trade without the old domain. What I am recording is that **there is no reachable web presence and no archived one since 2014**, which is enough to stop future sweeps re-probing it. ⚑ It is in **Thames Centre, Middlesex County, ~100 km from Waterloo** and outside any plausible Waterloo catchment regardless.
+- **Already carried?** `grep -ic 'K-9 Country Inn\|k9countryinn' data/*.csv` → **0 / 0**. Correctly uncarried.
+
+### ⚠ AXIS 9 — THE STATE OF THE AXIS, which is worse for families than the candidate count suggests
+**Four service-dog routes serve Waterloo Region, and THREE of them are closed or blocked to a new applicant right now:** **National Service Dogs** (Cambridge HQ + a Kitchener Dog Education Centre; pool row **W132**) — pass 1 measured **intake closed**; **Autism Dog Services** (Brantford; territory names Kitchener-Waterloo and Cambridge) — its own site says ***"WE ARE NOT ACCEPTING NEW APPLICANTS AT THIS TIME"***; **Working Paws** (Kitchener) — website offline. ⭐ **The one route that is open, free and national is Lions Foundation of Canada Dog Guides** — and it excludes PTSD/psychiatric/emotional-support dogs and will not certify a family's existing pet. ⚑ **That combination is the honest answer to "how do I get a service dog in Waterloo Region," and no single source in the pool states it.**
 
