@@ -103,3 +103,79 @@ if you did, and your tool-call count.
 
 **Your final message is data for the orchestrator.** Return: the verdict line, the count, the
 zero-coverage axes, and the single most important structural criticism.
+
+
+---
+
+# ⚠ W1 ADDENDUM — read this before you start (2026-08-21)
+
+## The pool is frozen at `0cb1d12`
+
+`git rev-parse --short HEAD` must still return `0cb1d12` when you finish. If it does not, the
+pool moved under you: say so and stop. Registers at the freeze:
+**ottawa 504 · durham 281 · waterloo 193 · london 175 · niagara 214 = 1,367 rows.**
+
+## What is DIFFERENT about your pass, stated plainly so you do not waste effort
+
+**Your area is known NOT to be converged, and the owner has already accepted that.** The finder
+brief's ship gate is two consecutive dry passes. No W1 area has had a dry pass:
+
+```
+  ottawa    p1:+418 -> p2:+73 -> p3:+13      durham   p1:+264 -> p2:+17
+  waterloo  p1:+171 -> p2:+21                london   p1:+158 -> p2:+17
+  niagara   p1:+184 -> p2:+30
+```
+
+The owner's decision (2026-08-21) was **one more pass, then verify, with each area's convergence
+state named honestly** — so each area will ship labelled *swept-twice, not converged*, and no
+area borrows a converged area's word.
+
+**Therefore: do NOT spend your pass proving the ≤2 bar is unmet. We know. Reporting it is worth
+nothing.** Report the count honestly — it is a measurement we want — but spend your effort on
+the two things that pay:
+
+1. **STRUCTURAL findings.** The brief already says these have been worth more than rows. That is
+   doubly true now: a structural error is wrong for every row in the area, so it does not get
+   cheaper by shipping fewer rows. This is your highest-value output.
+2. **The zero-coverage axis enumeration.** Still a hard requirement. A dry-pass count cannot see
+   a question nobody asked, and with no dry pass anywhere it is the only completeness instrument
+   left standing.
+
+## Audit the loop — and this loop has a MEASURED, SPECIFIC failure to audit
+
+The brief tells you to audit the loop's own artefacts. In this wave that is not hypothetical.
+**The ingest step was silently discarding finished finder work in eight distinct ways** (method
+item 125): heading depth, label prefixes, a meta-word filter, a gap record read as proof of
+presence, and more. ~204 KB across three areas was invisible; one file of 46 KB covering five
+axes had contributed **zero** rows.
+
+The extractor is fixed and frozen under eight probes, and the registers were rebuilt. **But you
+should assume more work is still invisible, and it is worth your time to look**, because this is
+the failure mode that a dry-pass count and a ≤2 critic bar are both blind to — the work was
+DONE, and neither instrument can see the difference between "not found" and "found and dropped".
+
+Concretely, worth ten minutes: pick two or three of your area's largest finder files and check
+whether the things they describe are actually IN `<area>_pool_v2.csv`. Do not trust the register
+to be a faithful record of the sweep; that assumption is what this wave has been paying for.
+
+## Inherit these before you decide anything is absent
+
+`notes/w1_pass2_cross_cutting.md` in full. In particular:
+
+- **An absence is only as good as the PROVIDER SET it was read against.** Two pass-1 absences
+  were refuted this way — a registry not published by the tier that runs it, and DTC help sitting
+  at an *anti-poverty* agency because a T2201 is a tax instrument. Before you accept ANY absence
+  in the pool, ask what kind of body would deliver it and whether that kind was looked at.
+- **A CDN 403s several Ontario nonprofits with a byte-identical body, and it hits the
+  stigmatised- and minority-serving ones hardest.** A browser clears it. Any absence in those
+  categories reached by fetch alone is not an absence.
+- **Currency cuts both ways**: a live-looking page for a stopped service, AND a dead-looking site
+  (2007 footer, newest news 2014) for an organisation running events last week. Parked domains
+  return 200 under 1 KB.
+- **Catchment cannot be inferred from an address** — one agency's office sits in a township it
+  does not serve, and one charity's residence and home-visiting arms have different catchments.
+
+## Do not use 211 for discovery
+
+Owner decision. It may corroborate a find you made another way; it may not be the route that
+found it.
