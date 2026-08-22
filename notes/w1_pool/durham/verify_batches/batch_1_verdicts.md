@@ -2447,3 +2447,74 @@ first-party at `durham.ca/living-here/accessibility/sunflower-program/` (**200, 
   Uxbridge), and under the DURHAM addendum's rule 2 a Lakeridge-scoped or Durham-scoped sweep is
   structurally thin there anyway. Any Uxbridge absence from this list is doubly weak.
 - **Dated facts:** none.
+
+---
+
+## Batch 1 — counts and cross-cutting findings
+
+**Verdicts (44 rows):** SHIP-WITH-CORRECTION **32** · SHIP-THIN **6** (D020, D138, D162, D167, D280,
+D112) · REJECT **4** (D110, D181, D215, D296) · EDIT **1** (D166) · ABSENCE **1** (D294) ·
+**clean SHIP 0.**
+
+**Moved: 44/44 = 100%.** Split **CORRECTION/COMPLETION 40 (90.9%) vs REJECTION 4 (9.1%)** — a ratio
+of **10 : 1**, close to Waterloo's measured 7.9 : 1. **Zero rows were refuted as non-existent.** All
+four rejections are **scope** calls under the disability-relevance inclusion rule, not evidence
+failures, and in three of the four I am **ratifying the finder's own scope call** rather than
+overturning it (D181, D215, D296 were all flagged by the finder as likely-out-of-scope or routing
+knowledge, and they were right).
+
+**Nothing came back clean, and I looked for one.** The closest were D181, D296 and D215, where every
+fact the register carried was correct — but each still moved, because the useful output was the
+scope decision plus a completion (Courtice's CIP is closed; the Thriving Communities round closed
+26 March 2026; Durham's water payment arrangements are universal and must not be recorded as an
+absence).
+
+### Register defects — an extractor class, 5 of 44 rows (11%)
+`name` is not the candidate's name on **D121** ("The standing rule this re-measures"), **D225** ("And
+it corrects my own eSCRIBE absence"), **D166** ("EDIT candidate"), **D294** ("NOT verified absences
+(named gaps") and **D138** ("Stroke", truncated at an en-dash). Two shapes: (a) a `⚠`-prefixed *rule*
+heading immediately preceding the candidate was captured instead of the candidate, and (b) a name
+truncated at a dash. **If other areas' registers carry a `⚠`-prefixed heading as a `name`, they have
+the same defect.** All five rows were recovered by opening the finder file, per the wave brief.
+
+### Corroboration by backend
+- **Collapsed to one backend under checking: D269** — `durhammentalhealth.ca`, typed in the register
+  as *"a second live domain"*, serves a **"Launching Soon" placeholder** at 200. (`dmhs.ca` redirects
+  correctly and is the one to keep.)
+- **Still one backend after checking: D167** (org domain only; needs an Ontario Business Registry
+  entry) and **D162** (the fund's terms rest on one second-party page; the administrator's own site
+  never names the fund).
+- **Raised from one backend to two by this pass: D086** (added the s.68 *Education Act* statutory
+  page), **D091**, **D097**, **D202** (added each organisation's own live site to a healthline-only
+  row).
+- **Method note:** every healthline record in this batch carries 5–6-digit ids and is published *"as a
+  health and community service by **Ontario Health atHome**"* — a **Crown-agency listing**, not a 211
+  skin. No row in this batch had its corroboration inflated by the 211 family.
+
+### The DURHAM addendum, applied — where region-wide survived and where it did not
+**Survives on real evidence (7):** D263 (CCD — a fifth office in **Uxbridge**, a north hub captioned
+"Cannington, Port Perry & Uxbridge") · D121 (same offices) · D097 (province-wide with virtual and
+telephone delivery) · D172 (an explicit first-party "all of the residents of Durham Region") ·
+D213 and D102 and D209 (Region-administered, applied for online or by phone — no in-person leg that
+could differ by municipality) · D178 **as amended** (the Region's own Sunflower counter is in
+**Uxbridge**, requested via 3-1-1).
+**Does NOT survive — asserted with no northern evidence (8):** D157 · D238 (DMHS publishes **no
+address at all**; only the phone doors are demonstrably northern) · D160 · D202 · D091 · D125 ·
+D100 · D225.
+**Refuted outright (2):** **D112** — the "13 parallel wait lists" are **Ajax 1 · Oshawa 9 · Whitby 3
+and none in Brock, Clarington, Pickering, Scugog or Uxbridge**, so an Oshawa family gets ten extra
+lists and a Brock family gets zero. **D166** — MNO's CSS is delivered in sixteen named communities
+and **no Durham municipality is one of them**.
+
+### Dated facts live in this batch as at 2026-08-22
+- **D032 Scugog $375 grant — deadline 31 August 2026, NINE DAYS AWAY and NOT passed.**
+- **D295 LRCSS — both registration windows for the September cohort have ALREADY CLOSED** (19 Aug
+  DSO, 12 Aug fee) although the programme runs 9 Sep – 28 Oct; next is Healthy Sexuality, Jan 2027.
+- **D012 Pickering inclusion support — the 30 May 2026 deadline has passed.**
+- **D180 Clarington snow — the page still advertises the 2025-26 season and $105.99; 2026-27 not yet
+  posted.**
+- **D209 PHB Guidelines are dated October 2023 and their AMRs re-index every July.**
+- **D296 Thriving Communities — 2026 round closed 26 March 2026.**
+- **D219 Bill 98 — enabling authority only; no regulation made.**
+- **D225 GAP Clinic — open since 6 May 2026, and not running in July or August.**
+- **D020 Clarington — the 21–31 October window has not opened yet.**

@@ -2103,3 +2103,531 @@ domain is `scugogfirstnation.com`; Grandview Kids is the LEAD AGENCY for prescho
 - **Dated facts:** ⚠ *"The application stream will open **September 1, 2026**."* That is **ten days
   from today** and **has not happened yet**. Phrase as **"the next application stream opens 1
   September 2026"** — and note it is a date organisations act on, not families.
+
+### D252 Catholic Family Services of Durham / Services à la famille catholiques de Durham
+- **VERDICT:** SHIP-WITH-CORRECTION — and the correction is severe
+- **Six tests:**
+  1. *Entity* — **strongly witnessed.** CRA charity **106880057RR0001**, published on the agency's
+     own site *and* independently listed on CharityData and CanadaHelps. The FLSA designation under
+     **O. Reg. 398/93** is independently corroborated (CanLII and vLex both carry the regulation and
+     the wording matches the finder's quote — *"in respect of the programs carried out on behalf of
+     the Ministry of Children, Community and Social Services"*). PASS.
+  2. *URLs* — five checked individually: `cfsdurham.com/` **200, 9,242 bytes** · `/sitemap.xml`
+     **200, 495 bytes** (⚠ **empty over HTTP/2+brotli; only yields on HTTP/1.1**) ·
+     `/help/cfsd-services` **200, 8,410** · `/help/renewal-services` **200, 11,323** ·
+     `/contact/renewal-contact-us` **200, 9,238**.
+     ⚠ **`ontario.ca/laws/regulation/930398` is NOT readable by fetch** — it returns a **54,247-byte
+     JavaScript shell with zero regulation text**, and CanLII's copy is behind **Cloudflare (403)**.
+     So **I could not personally re-read item 25.1.** The designation is corroborated; the *item
+     number* is not. Flag it for a browser check. PASS with that caveat.
+  3. *Catchment* — **Oshawa** (main, 707 Simcoe St. S., L1H 4K5) and **Ajax** (250 Bayly Street
+     West, Unit 22, L1S 3V4), serving Durham Region. Confirmed verbatim: *"We have two convenient
+     locations to serve you – Ajax and Oshawa. Our Oshawa office is our main location."* PASS.
+  4. *Population* — **the row's own framing is correct and must be preserved: this is a
+     French-language-ACCESS row, not a disability-service row.** There is no disability-specific
+     eligibility clause anywhere on the site. PASS on that basis and no other.
+  5. *Contact* — confirmed: toll free **1-877-282-8932**, `info@cfsdurham.com`; Renewal
+     Psychotherapy **Oshawa 905-725-3513** (fax 905-725-8377), **Ajax 905-428-1984**. ⚠ **A fourth
+     number the row does not have appears on `/help/renewal-services`: 905-433-1551** — unlabelled;
+     send to `notes/phone_ledger.md`, do not publish. PASS.
+  6. *Currency* — live booking route, a 2025 news item, current consolidated regulation. PASS.
+- **What moved:**
+  - **⚠⚠ THE FRENCH-LANGUAGE CONTENT ON THE AGENCY'S OWN WEBSITE IS UNFINISHED PLACEHOLDER TEXT.**
+    Every page I read carries this, verbatim, in the French slot: *"**C'est en francais dolor sit
+    amet, élite sociétal du lorem. Vérité douce, avenir lorem sans souci.**"* — lorem-ipsum filler
+    dressed as French. It appears on the homepage, `/help/cfsd-services`, `/help/renewal-services`
+    and `/contact/renewal-contact-us`. **For a row whose entire value proposition is French-language
+    access, this is the finding.** It does **not** refute the statutory designation — designation
+    governs service delivery, not a website — and the site does carry one genuine French sentence
+    (*"En cas d'urgence, composez le 911. Pour obtenir un soutien immédiat, communiquez avec une
+    ligne d'aide 24 heures."*) plus *"Numéro d'organisme de bienfaisance : 106880057RR0001"*. But a
+    francophone Durham caregiver who lands on `cfsdurham.com` **finds gibberish where the French
+    should be**. Ship the row as: *"designated to serve you in French — but their website's French
+    pages are unfinished, so ask for service in French by phone."*
+  - **The three divisions are confirmed and the row under-uses them:** **Renewal Psychotherapy
+    Durham** (individuals, couples, families), **Rose of Durham** (young parents), **Safety Network
+    Durham** (*"helps survivors of gender-based violence access community supports with **just one
+    call**"*). *"Each division has their own intake process, which can be found on their Getting
+    Started page."*
+  - **Operational facts the row lacks, and two of them are safety-relevant:**
+    - *"If leaving a voicemail… let us know **if we can safely leave a message for you**. Be aware
+      that when we return your call, our phone number will **not appear – our name and number are
+      'private' or 'blocked'**."* A family expecting a callback will not recognise the number.
+    - *"Your call will be returned **within 2 business days**."*
+    - *"Email… should **never** be used as a way to handle a crisis. Personal information should not
+      be shared over email."*
+    - Booking is *"most easily scheduled through **OnCall Health**."*
+  - **Two published routings-OUT the row does not carry**, and they save a wasted call: *"we do not
+    offer marriage preparation or classes, but they are offered by **Catholic Family Services of
+    Toronto**"* and *"We also do not offer **anger management** classes, but they are offered by
+    either the **John Howard Society** or the **Salvation Army**."*
+  - Confirmed verbatim and unchanged: *"Our services are available in both English and French"*,
+    *"Our offices are fully accessible"* and scent-free, self-referral (*"Individuals interested in
+    any psychotherapy program may refer themselves"*), and the sliding fee — **"$0-80"** with
+    *"**No one is turned away because of the fee**."*
+- **Catchment, per municipality:** offices in **Oshawa and Ajax**; serves Durham Region. ⚠ **No
+  northern presence, and no statement about serving the north.** For a Brock or Uxbridge francophone
+  family this is a phone-and-travel service. Do not write it as region-wide delivery.
+- **Dated facts:** the designation sits in the **current consolidated** O. Reg. 398/93 (amendments
+  cited: O. Reg. 533/24 and O. Reg. 181/25). Phrase the designation as standing, not dated.
+
+### D168 ABA Kids (by KidsClinic)
+- **VERDICT:** SHIP-WITH-CORRECTION
+- **Six tests:**
+  1. *Entity* — **two live, mutually-linking first-party sites, and the parent is the better
+     witness.** `abakids.ca` **200, 77,898 bytes** links to `kidsclinic.ca`, and **`kidsclinic.ca`
+     (200, 14,946 bytes) reciprocally states *"ABA Kids works in partnership with Kids Clinic"***.
+     Both publish the identical address. I did **not** find a CRA number or a business-registry
+     entry for either — these are private clinics, so registry corroboration is not available and
+     should not be claimed. PASS on two first-party surfaces; note the registry gap.
+  2. *URLs* — `abakids.ca/` **200, 77,898 bytes**; `kidsclinic.ca/` **200, 14,946 bytes** (I added
+     the parent, which the row did not check). PASS.
+  3. *Catchment* — confirmed verbatim: *"Across **Ajax, Pickering, Whitby, Oshawa, Clarington**,
+     Oakville, Milton & Burlington."* ⚠ **The row's northern finding is CORRECT and is exactly the
+     Durham addendum's shape: Brock, Scugog and Uxbridge are NOT named.** Five of eight. Carry the
+     omission explicitly — a Uxbridge family reading "serves Durham" would be misled. PASS.
+  4. *Population* — OAP-approved ABA provider; the OAP gate (an autism diagnosis and an AccessOAP
+     funding allocation) is the eligibility. In scope. PASS.
+  5. *Contact* — **⚠ THE ROW'S CONTACT IS INADEQUATE AND I CAN FIX IT.** `abakids.ca` publishes
+     **no phone and no email at all** — I checked the raw HTML for `tel:` and `mailto:` links and
+     found **zero of each**; the only contact affordance is a "Book a Consultation" form. Address
+     **300 Rossland Rd E, Suite 301, Ajax, ON L1Z 0M1**. **The parent practice publishes the
+     numbers: KidsClinic 905-683-3303 and 905.683.4440, `reception@kidsclinic.ca`, same address.**
+     Ship the KidsClinic numbers as the way to reach ABA Kids, and say that is what you are doing.
+     PASS after correction.
+  6. *Currency* — **split, and the row only saw the good half.** `abakids.ca` footer: **"© 2026 ABA
+     Kids"** — current. **`kidsclinic.ca` footer: "Copyright © 2016 KidsClinic"** — a **ten-year-old
+     copyright line** on the parent's site. The parent site is live and its content is current in
+     substance (it links the new ABA venture), but its own date stamp is stale. Record both, and do
+     not present KidsClinic's site as freshly maintained. PASS with the caveat.
+- **What moved:**
+  - **The contact route — the row was unactionable and now is not** (test 5).
+  - **The parent practice is verified and the row's instinct about it was right.** `kidsclinic.ca`,
+    first-party: *"Kids Clinic improves the quality of life of **children and youths with
+    behavioural, developmental and psychiatric disorders**"*; *"We offer comprehensive services to
+    support children who may have developmental, behavioural or psychiatric disorders"*;
+    *"**Extended hours** available for services, please inquire"*; and it runs *"group programs,
+    specialty events, trainings and workshops"* on a published calendar, plus **clinical trials**
+    (*"Check out current trials available"*). **A named local developmental-paediatrics practice is
+    a scarce Durham asset** — developmental-paediatric assessment is the bottleneck in front of
+    OAP, the DTC and school IEPs alike, and Durham's only other published route is Grandview Kids.
+    Founder **Dr. Sohail Khattak**; *"For over 25 years, families across the Durham Region have
+    trusted KidsClinic."*
+  - **A third affiliated body surfaced that nobody has recorded: *Integrate Health Services*** —
+    *"Our affiliated company Integrate Health Services offers a variety of comprehensive and
+    accessible services unique to our clients needs."* Unverified; recorded as a lead.
+  - **`cost` and `ages` remain unpublished on both sites.** For an OAP provider the funding comes
+    through the family's AccessOAP allocation, so "cost" is really "what your OAP funding buys" —
+    say that rather than leaving it blank.
+  - **The row should be split.** ABA Kids (the OAP ABA service) and KidsClinic (the developmental-
+    paediatrics practice) are different services with different value to a family, and the
+    paediatrics half is the scarcer one.
+- **Catchment, per municipality:** **Ajax, Pickering, Whitby, Oshawa, Clarington** — named. **Brock,
+  Scugog, Uxbridge — not named, and must not be inferred.** Plus a Halton leg (Oakville, Milton,
+  Burlington) that is outside our scope.
+- **Dated facts:** none. The two copyright years (2026 and 2016) are currency signals, not
+  programme dates.
+
+### D140 DC Kids Speech and Language Clinic — Durham College
+- **VERDICT:** SHIP-WITH-CORRECTION
+- **Six tests:**
+  1. *Entity* — Durham College, a public college — a provider tier that appears in no service
+     directory, which is why this is genuinely new. PASS.
+  2. *URLs* — **⚠ the finder's "blocked-200" finding is CONFIRMED and is a good catch.** The public
+     page `durhamcollege.ca/academic-faculties/faculty-of-health-sciences/dc-kids-speech-and-language-clinic`
+     returns **200, 21,816 bytes of navigation with no clinic prose**. The content is only readable
+     through the WP REST route
+     `durhamcollege.ca/wp-json/wp/v2/pages?slug=dc-kids-speech-and-language-clinic` (**200, 16,515
+     bytes**), which I re-fetched and parsed myself. **Ship the human-readable page URL, but know
+     that a link-checker reading its body will see nothing.** PASS.
+  3. *Catchment* — **the row is right that none is published**, and right to refuse to infer one.
+     The clinic is physically at the **Oshawa campus**. Record "no geographic restriction published".
+  4. *Population* — *"children with **speech and/or language delays**"*, covering *"speech, fluency,
+     phonological awareness, reading, expressive/receptive or **social communication**-related
+     challenges."* In scope. ⚠ **The gate the row identifies is real and I confirm it verbatim:**
+     *"Participation is for children with speech and/or language delays **who consent to and can
+     actively participate in therapy with CDA students under the direction of an SLP**."* **A child
+     who cannot actively participate in a supervised-student session is excluded** — and that is a
+     large slice of the severe end of this project's population. PASS with the limit stated.
+  5. *Contact* — **`speechandlanguageclinic@durhamcollege.ca`**, confirmed twice in the page body;
+     **Durham College CDA lab, room A113, Gordon Willey building, Oshawa campus**. ⚠ **No phone is
+     published** — email only. PASS.
+  6. *Currency* — REST record `modified: **2024-11-07T18:19:41**`, which I re-read myself. **That is
+     21 months before this pass**, and the row is right to call it out. A live maintained page, not
+     a 2026 artifact. PASS, thinly — **confirm the current semester's intake by email before this
+     ships.**
+- **What moved:**
+  - **⚠ The row's `cost` field is EMPTY while the headline cost sits in the `ages` field** — a field
+    -assignment defect from ingest. The fact itself is confirmed verbatim: *"Services are provided
+    with a **one-time registration fee of $40**."* **Move it to `cost`.** For an SLP-supervised
+    block of weekly sessions against a private-practice rate in the low hundreds per session, $40
+    is the most striking price in the batch.
+  - **`ages` is genuinely unpublished** — "children", no range. The row is right that this must be
+    closed by email before ship. Do not guess.
+  - **The service model needs stating precisely, because a family will otherwise expect an SLP
+    every week:** a **registered Speech-Language Pathologist assesses the child in week one** and
+    writes the therapy plan; thereafter **CDA students deliver weekly 30-minute treatment sessions
+    under that SLP's direct supervision**. Confirmed verbatim.
+  - **It runs only in the fall and winter semesters** — *"offers speech and language clinics during
+    the **fall and winter semesters**"*. A family enquiring in, say, June is enquiring out of
+    season, and the row does not say so.
+  - **A waitlist exists and is published:** *"A waitlist will be created and maintained should there
+    be a higher demand for speech language therapy than available, and clients will be contacted as
+    space becomes open."*
+  - **The payment warning is unusual and worth carrying verbatim, because paying early is the
+    obvious mistake:** *"Payment should **only** be made once time of attendance and commencement of
+    the program has been confirmed… **please do not proceed with payment until then**."*
+  - **Free onsite parking for programme participants** — a real cost for a family driving in from
+    Clarington or Scugog weekly.
+- **Catchment, per municipality:** none published; delivered **in person at the Oshawa campus
+  only**, so travel is the real constraint and it falls hardest on Brock, Scugog and Uxbridge.
+- **Dated facts:** the page was last modified **7 November 2024**. Phrase as *"the college last
+  updated this page in November 2024 and runs the clinic in the fall and winter semesters — email
+  to confirm this term's intake"*, never as a currently-open intake.
+
+### D103 Canada-Ontario Housing Benefit (COHB) — Durham's local administration
+- **VERDICT:** SHIP-WITH-CORRECTION — and this is the second most consequential correction in the
+  batch
+- **Six tests:**
+  1. *Entity* — the Region of Durham as Service Manager, administering a federal-provincial
+     benefit. PASS.
+  2. *URLs* — `durham.ca/living-here/housing-and-homelessness/` **200, 31,138 bytes**; **FAQ PDF
+     `durham.ca/media/1utfgrkb/cohb-faq_approved-jul_2026.pdf` 200, 139,174 bytes**, pypdf-extracted
+     and read. Both checked. PASS.
+  3. *Catchment* — the row's field is **EMPTY**. It is **Durham Region-wide** for the local
+     administration (the benefit itself is portable anywhere in Ontario — *"You can use the benefit
+     to help you pay your rent **anywhere in Ontario**"*). Fill it.
+  4. *Population* — the disability priority is confirmed verbatim: *"Priority… will be given to
+     applicants who are homeless or at risk of homelessness, **people with disabilities**,
+     survivors of domestic violence or human trafficking, Indigenous people and seniors."* PASS.
+  5. *Contact* — the row's field is **EMPTY**. The FAQ publishes an accessible-format line:
+     **1-888-721-0622 ext. 2461**. Regional main: 311 in-region / 905-668-7711 / 1-800-372-1102.
+     Fill it.
+  6. *Currency* — FAQ **approved July 2026**, from its own filename and content. Strong. PASS.
+- **What moved:**
+  - **⚠⚠ YOU CANNOT APPLY FOR THIS. THE WEB PAGE READS AS THOUGH YOU CAN; THE JULY 2026 FAQ SAYS
+    OTHERWISE.** The public page lists eligibility criteria in the second person and links a FAQ.
+    The FAQ, verbatim: *"Applicants on the DASH wait list **may be invited to apply** for the COHB;
+    however, **due to limited program funding, applications are not open to the general public**.
+    Priority will be given to households currently residing in Durham Region and connected to the
+    DASH wait list. Additionally, eligible households are **identified through referrals within the
+    Region's housing and homelessness system**."* **This is invitation-and-referral only.** A row
+    that lists the criteria without this sentence sends a family to fill in a form that does not
+    exist for them — precisely the Waterloo calibration failure ("a benefit whose own page says the
+    application process is by invitation only, carried as though you could apply"). **The
+    actionable instruction is: get on, and stay on, the DASH wait list, and tell your housing worker
+    you want to be referred.**
+  - **⚠ A second correction that cuts the OTHER way and rescues families the row would exclude.**
+    The web page says you must *"not be receiving… another portable housing benefit, a housing
+    allowance, rent supplement or other housing benefit"* — which reads as excluding anyone on
+    ODSP or OW shelter support. The FAQ says explicitly: *"Homeowners and people who are already
+    receiving rent-geared-to-income (RGI), or another form of housing assistance or subsidy, are
+    not eligible… **This does not include Ontario Works or ODSP shelter amounts**."* **Being on ODSP
+    does NOT disqualify you.** For this project's population that is the single most important
+    clause on the page.
+  - **How much it pays, which the row does not carry at all:** *"If you are **not** receiving social
+    assistance — COHB pays you **the difference between 30 per cent of your income and the average
+    market rent in the area where you live**. **It does not matter how much you pay for rent.**"*
+    And *"If you are receiving Ontario Works or ODSP — the **total** of your COHB **and** your
+    shelter allowance **cannot be more than you pay for rent, utilities, and tenant insurance**",
+    and the COHB *"will not be more than the difference between 30 per cent of your income and the
+    average market rent."* **Reviewed every year**, and also **when you move** and **if your OW or
+    ODSP ends**.
+  - **A hard precondition the row does not carry:** *"To be eligible to apply, applicants must have
+    **filed their most recent income tax return**. You will need to provide proof of your income tax
+    **Notice of Assessment** from the CRA for **all family members aged 18 years and older who are
+    not full-time students**."* This connects directly to D265 — an unfiled return blocks the
+    benefit.
+  - **Portability is the benefit's distinguishing feature and belongs in the row:** *"If you move to
+    another area in Ontario, your COHB will continue, but the amount may change."* Unlike RGI, it
+    follows the person.
+  - `ages`, `cost` and `route` fields are all **EMPTY** and are now fillable from the above.
+- **Catchment, per municipality:** administered region-wide by the Region across all eight
+  municipalities; **the benefit itself is portable across Ontario.** The DASH wait list is the
+  single regional gate, so there is no per-municipality variation — one of the few rows where
+  "region-wide" needs no northern corroboration because the administering body is the Region and
+  the gate is a single regional list.
+- **Dated facts:** the FAQ is *"approved **Jul 2026**"* — one month old; cite it as the July 2026
+  FAQ. The benefit amount is *"**reviewed every year**"* — phrase as an annual review, never as a
+  fixed amount.
+
+### D108 Ontario Works Additional Benefits (Durham)
+- **VERDICT:** SHIP-WITH-CORRECTION
+- **Six tests:**
+  1. *Entity* — Region of Durham, Social Services, as Ontario Works delivery agent. PASS.
+  2. *URLs* — `durham.ca/living-here/ontario-works-social-assistance/additional-benefits/` **200,
+     25,014 bytes**, full prose extracted (14,486 characters of text). Parent
+     `/ontario-works-social-assistance/` **200, 34,932 bytes** — checked separately, and it is where
+     the phone numbers live. PASS.
+  3. *Catchment* — the row's field is **EMPTY**. **Durham Region-wide**, because Ontario Works is
+     regionally delivered; the recreation-card benefit is explicitly *"through the municipality
+     where you live"*, so it lands differently in each town. Fill it.
+  4. *Population* — the row's `disability_hook` field is **EMPTY**, and the hook is real. **The gate
+     is being an OW client** (*"To receive additional benefits, you must already be an Ontario Works
+     client"*), and several of the benefits are directly disability-relevant. Fill it.
+  5. *Contact* — the row's field is **EMPTY**. From the parent page: **Telephone 905-666-6239**
+     (see D028 — this is the Region's own published Social Services number and the tiebreak against
+     the municipal variants), **Bell Relay 905-660-6223**, **Interpreter Language Line
+     1-800-523-1786**, and an **IVR line 1-800-808-2268, Monday to Friday 8 a.m. to 9 p.m.** Fill
+     all four, with labels.
+  6. *Currency* — the row's field is **EMPTY**; the page is live inside the current site structure.
+     Weak-but-adequate; no dated artifact is published on it.
+- **What moved:**
+  - **Every field except `urls` was empty. The row carried a heading and a link.** Everything below
+    is read off the page today.
+  - **The finder's headline claim is CONFIRMED: eight categories, and effectively zero published
+    amounts.** The eight, verbatim from the page: **Dental · Prescription medication · Vision ·
+    Diabetic supplies, surgical supplies or dressings · Education · Recreation subsidy programs ·
+    Travel and transportation for medical purposes · Extended health benefits.** Seven of the eight
+    end with the same sentence — *"Contact your Ontario Works Caseworker to learn more"* — and
+    publish no dollar figure, no cap and no frequency. **A family cannot plan against this page.**
+    That is a real, quotable finding about the Service Manager's transparency and should be said
+    plainly rather than glossed.
+  - **⚠ THE ONE EXCEPTION IS THE MOST USEFUL SENTENCE ON THE PAGE AND THE ROW DOES NOT HAVE IT:**
+    *"Eye examinations: OHIP covers eye examinations for people who are **under 20** years of age,
+    or who are **65 years of age or older**. **If you are between the ages of 20 to 64, Ontario
+    Works will cover the costs for routine eye examinations once every 24 months.**"* That is a
+    quantified benefit filling the exact OHIP gap that hits working-age adults with disabilities —
+    **the 20-to-64 band is this project's core population**, and this is the only place in the batch
+    where anyone publishes a fix for it.
+  - **Two more categories deserve their own treatment:**
+    - **Extended health benefits** — *"If you **no longer qualify** for Ontario Works, but you
+      require financial support with medical expenses, extended health benefits may be available."*
+      **A benefit that survives leaving OW** is the kind of thing nobody tells families about.
+    - **Travel and transportation for medical purposes** — *"rehabilitation, routine medical
+      appointments, counselling"*. For a North Durham family travelling to Oshawa for every
+      appointment, this is the difference between attending and not.
+  - **Dental has an age split the row should carry:** dependent children **17 and under** are
+    *"automatically enrolled"* in **Healthy Smiles Ontario**; adults **18+** on OW *"may qualify"* —
+    automatic for children, discretionary for adults.
+  - **The recreation benefit ties this row to D028 and D033:** *"Recreation cards are available to
+    cover funding for recreational activities **through the municipality where you live**. Activities
+    include **camps** and programming for you and your children"*, with an onward link to the
+    Region's **Low Cost and Subsidized Recreation Programs** page
+    (`durham.ca/health-and-wellness/healthy-living/low-cost-and-subsidized-recreation-programs/`,
+    **200, 29,028 bytes** — a URL no row in this batch carries).
+  - **Diabetic/surgical supplies has a published exclusion:** you qualify only *"if you have a
+    prescription for these items **and do not have any other coverage** (e.g. from the Canadian
+    Diabetes Association)."*
+- **Catchment, per municipality:** Durham Region-wide as an OW programme. ⚠ **The recreation card is
+  delivered "through the municipality where you live", so what it actually buys differs town by
+  town** — see D028 and D236. And Scugog's own recreation page (D033) confirms the card reaches the
+  north, which is the northern evidence this row would otherwise lack.
+- **Dated facts:** the eye-exam entitlement is *"once every **24 months**"* — a rolling interval, not
+  a date. The IVR hours (Mon–Fri 8 a.m.–9 p.m.) are current operating hours.
+
+### D208 Housing Durham (Durham Regional Local Housing Corporation)
+- **VERDICT:** SHIP-WITH-CORRECTION
+- **Six tests:**
+  1. *Entity* — **Durham Regional Local Housing Corporation (DRLHC)**, *"a **Local Housing
+     Corporation**, defined by the **Housing Services Act**"*, whose *"**Regional Councillors are
+     appointed as the Board of Directors**."* Statutory body, governmental. PASS.
+  2. *URLs* — `durham.ca/living-here/housing-and-homelessness/housing-supports/community-housing/housing-durham/`
+     **200, 40,130 bytes**, full prose read; parent `/housing-and-homelessness/` **200, 31,138**.
+     Both checked. PASS.
+  3. *Catchment* — the row's field is **EMPTY**. **Durham Region-wide** — *"the **largest community
+     housing provider** in Durham region."* Fill it.
+  4. *Population* — the row's `disability_hook` field is **EMPTY**, and honestly, **the disability
+     hook here is indirect**: DRLHC is a landlord, not a disability service. What makes it
+     in-population is (a) the parent page's note that *"Community and affordable housing providers
+     may offer seniors' housing or **accessible (modified) units**"*, and (b) the RGI/DASH pathway
+     that D103 depends on. **Say that rather than inventing a disability clause.**
+  5. *Contact* — the row's field is **EMPTY**. Region: 311 in-region / **905-668-7711** /
+     1-800-372-1102, 605 Rossland Road East, Whitby L1N 6A3. Fill it.
+  6. *Currency* — live page carrying a **2022 Council resolution** and a current Stage 1
+     redevelopment list. Adequate. Fill the empty field.
+- **What moved:**
+  - **All six substantive fields were empty. The row was a heading, a link and a half-sentence.**
+  - **The page's real content is a TENANT-RIGHTS block during redevelopment, and it is the most
+    consequential housing content in the batch for a family already housed.** Confirmed verbatim:
+    *"In **2022**, Durham Regional Council passed a resolution identifying DRLHC properties to be
+    considered for revitalization. The Region and DRLHC have identified two properties, **Malaga
+    Road and Christine Crescent**, as part of **Stage 1** of the redevelopment."* Tenants of those
+    properties face relocation, and the page publishes what they are owed:
+    - *"You'll receive **official notice (Form N13)** if your tenancy is ending due to repairs or
+      redevelopment"*, and *"you may also receive a **one-year advance notice**."*
+    - **Temporary vs permanent relocation** are distinguished: temporary means *"You'll return to
+      your original unit after the work is done"*; permanent means *"you may not return."*
+    - *"If your relocation is temporary… you have the **right of first refusal** to return to your
+      original unit once work is complete. **You must notify DRLHC in writing before moving out if
+      you wish to return.**"* **That written-notice condition is the trap** — the right exists but
+      is forfeited by silence.
+    - *"DRLHC will offer you a relocation unit that meets your household's size… **You will not be
+      relocated to a unit that makes you 'overhoused'** unless no other options are available."*
+    - *"If you are an **RGI tenant, your rent will continue to be based on your income**"* — but
+      *"If you move to a **different housing provider, their rent rules may apply**."*
+    - Paperwork: a new lease plus an **Agreement to End Tenancy (N11)** for the current unit; a
+      **Temporary Shelter Agreement** if the move is temporary.
+    - *"DRLHC must follow the **Residential Tenancies Act**… **You cannot be relocated unfairly or
+      without proper legal notice**."*
+    **For a disabled tenant in a modified unit, relocation is not a neutral event** — the modified
+    unit is the accommodation. None of that is in the row.
+  - **The parent page carries two adjacent items no row in this batch has**, both currently open:
+    the **Durham Affordable Housing Rent (DAHR) Program** (*"Currently accepting registrations"*;
+    the Region *"bridge[s] the affordability gap between market rent set by the landlord and a more
+    affordable rent"*; named buildings at **80 Bond Street East and 100 Bond Street East, Oshawa**,
+    with utility/parking inclusions specified per building; *"**Priority is based on the order of
+    registration submission**"* — i.e. first-come, not needs-tested), and the **Housing Stability
+    Program** for *"last month's rent, rental or utility arrears."*
+  - **A blunt expectation-setting line the Region publishes and we should repeat:** *"There can be
+    **long waits** for community housing and for housing assistance. You will likely need to find
+    your own rental housing in the private market **while you are on the affordable housing waiting
+    list**."*
+  - **A structural fact for retrieval:** *"Some community housing providers in Durham Region are
+    **not funded by the Region** of Durham. **They keep their own wait lists**"* — so DASH is not
+    the only list, and a family on DASH alone is not on every list.
+- **Catchment, per municipality:** region-wide as the Region's own housing corporation. ⚠ The two
+  named Stage 1 redevelopment properties and both DAHR buildings are in **Oshawa**; no northern
+  property is named on this page. Do not extrapolate the redevelopment content region-wide.
+- **Dated facts:** the Council resolution is **2022** and Stage 1 is ongoing — phrase as *"Council
+  designated these properties for revitalization in 2022 and Stage 1 is under way"*, which reads
+  true in both directions. DAHR is *"currently accepting registrations"* — a live state that will
+  change; phrase as "was open as of August 2026; check before relying on it."
+
+### D114 Domiciliary Hostels — Region of Durham
+- **VERDICT:** REJECT as a current programme — **and ship the successor instead**
+- **Six tests:**
+  1. *Entity* — the programme was real. The Region's own page, captured **30 July 2012**, is
+     first-party evidence that it existed. **But existence in 2012 is not existence now.**
+  2. *URLs* — the Wayback replay **200, 12,041 bytes** — loads. **The live equivalent does not
+     exist**: no `domicil*` or `hostel*` URL in the current durham.ca sitemap (finder), and I
+     independently regex-searched the full text of the Region's live housing hub and of DMHS's live
+     service page for `hostel|domicil` — **zero hits on both**. FAIL on the live web.
+  3. *Catchment* — *"two locations in Durham Region"*, towns never named. Unverifiable now.
+  4. *Population* — the 2012 gate: *"adults with **psychiatric or related disabilities**, who
+     require supervision of their daily living activities. Residents must be able to live
+     co-operatively with others."* **See What moved — the successor's population is narrower and
+     the difference excludes people this project serves.**
+  5. *Contact* — **⚠ FAIL. The row's phone, DMHS 905-666-0831, is NOT published anywhere on DMHS's
+     current page** — I searched the full text and it returns zero hits. The current DMHS intake is
+     **Central Connect 905-440-7534 / 1-833-392-7363**. **Publishing 905-666-0831 would be shipping
+     a fourteen-year-old number.**
+  6. *Currency* — **FAIL, decisively.** The only first-party source is a **2012** capture; the most
+     recent independent mention is a **2014** blog post; the operator no longer exists as an
+     independent agency. The finder's own note — *"THIS IS THE WEAK POINT AND I AM NOT PAPERING
+     OVER IT"* — is correct, and the honest conclusion is the one the finder stopped short of.
+- **What moved:**
+  - **The brief says: before recording a dissolution, look for a live SUCCESSOR. I found it, and it
+    is fully documented.** DMHS — now inside Lakeridge Health — publishes a complete **Residential
+    Programs** ladder today at
+    `lh.ca/our-services/mental-health-and-addictions/durham-mental-health-services/`:
+    - **High Support — McKay House, Whitby**, *"offers the highest level of support… This home for
+      **15 residents** is **double staffed 24 hours per day**"*, for clients needing help with daily
+      living skills, problem solving, coping skills and accessing services.
+    - **Medium Support — Scott, Skene, Sims and Ballantyne**: *"Clients actively participate in
+      household management and have an increased level of responsibility."*
+    - **Low Support — Smith and Barlow**: *"clients have the ability to live independently with
+      minimal support… on site staff during specific hours. **After hours emergency support is
+      provided through staffing in our other programs**."*
+    - **Rent Supplement Program**: *"a rent supplement, **plus housing support**, is available."*
+    - Plus **Addictions Supportive Housing**, a **Women's Residential Addictions Treatment
+      Program**, and a **Seniors Program** delivering RPN/PSW/recreational-therapy support inside
+      named Durham Region Non-Profit Housing, Ajax Municipal Housing, Realstar and DRLHC sites.
+    - The model is explicitly a ladder: *"Clients have the opportunity to **progress through** our
+      housing programs as greater independence is sought and achieved, starting with the highest
+      level of supportive housing."*
+  - **⚠⚠ THE SUCCESSOR'S POPULATION IS NARROWER THAN THE 2012 PROGRAMME'S, AND THE EXCLUSION IS
+    EXPLICIT.** Published eligibility, verbatim: *"Individuals between the ages of **16 and up**
+    with a **serious, long-standing mental illness** · Those who are **willing and able to live
+    cooperatively with others** · Those who want and need the services we offer · **The program
+    cannot accommodate individuals who have a significant cognitive/intellectual impairment as a
+    primary diagnosis** or who are **in need of ongoing medical services**."* The 2012 hostel text
+    said *"psychiatric **or related** disabilities"*; the live programme **excludes people whose
+    primary diagnosis is a cognitive or intellectual impairment**. **A family with a developmentally
+    disabled adult reading the archived row would be sent somewhere that will refuse them** — they
+    belong at DSO and the Community Living bodies (D204) instead. **This is the single most
+    important thing this verdict produces.**
+  - **The "co-operatively with others" clause survived intact from 2012 to today** — the one line
+    that carries across.
+  - **The subsidy question is not answered by the successor's page.** The 2012 text said *"The
+    Region of Durham provides financial assistance for hostel residents who are unable to afford
+    room and board costs"*, with no per-diem and no comfort allowance stated; the live DMHS page
+    publishes no fee or subsidy structure at all. **Unsettled.**
+- **Catchment, per municipality:** McKay House is in **Whitby**; the other homes are named but not
+  located. **No northern residence is published.** Do not write the successor as region-wide
+  housing; it is region-wide *intake* into south-Durham houses.
+- **Dated facts:** the archived Region page is captured **30 July 2012**. If any part of this row is
+  kept for provenance, phrase it as *"the Region ran a Domiciliary Hostel programme, last published
+  in 2012; it is no longer published and DMHS — now part of Lakeridge Health — runs a supportive
+  housing ladder in its place."* **Never** present the 2012 page or the 905-666-0831 number as
+  current.
+- **If REJECT:** the evidence, not the impression — (a) zero `domicil|hostel` hits in the current
+  durham.ca sitemap; (b) zero hits in the full extracted text of the Region's live housing hub;
+  (c) zero hits in the full extracted text of DMHS's live service page; (d) the row's phone number
+  absent from that same page; (e) the operator dissolved into Lakeridge Health; (f) a documented
+  live successor with a **published exclusion that contradicts the archived row's population**.
+  Six checks, four of them mine, none of them a fetch-only 404.
+
+### D265 CVITP community volunteer tax clinics in Durham
+- **VERDICT:** SHIP-THIN — as routing knowledge, with the absence claim NOT verified by me
+- **Six tests:**
+  1. *Entity* — not an organisation. This is a **coverage-gap observation** about the CRA's
+     Community Volunteer Income Tax Program as it lands in Durham. The row says so itself. The
+     underlying source is the Region's own page,
+     `durham.ca/living-here/living-with-low-income/file-your-taxes/` — **which the register does not
+     type at all** (`urls` field empty). I recovered it from the finder file and fetched it: **200,
+     31,868 bytes**. PASS after repair.
+  2. *URLs* — see above; one URL, recovered and checked. The individual clinic operators (CADJPro,
+     Diverse Financial Group, AL-IKRAM Foundation, North House, Muhammad's Community Tax Clinic)
+     have **no typed URLs anywhere in the row** and I did not verify them.
+  3. *Catchment* — Durham Region-wide as a Regional page; the clinics themselves are per-town.
+  4. *Population* — **confirmed verbatim, and the disability hook is real:** a tax situation is
+     simple if income comes from *"Employment · Pension · **Benefits such as Canada Pension Plan,
+     Disability, Canada Child Benefit, Employment Insurance or Ontario Works** · RRSP · Support
+     payments · Scholarships, fellowships, bursaries or grants · Interest (under $1,000)."* **A
+     person whose income is CPP-D or ODSP qualifies as "simple" and can use a free clinic.** PASS.
+  5. *Contact* — the row's field is **EMPTY**. See the ID-clinic map below for real, named,
+     per-municipality contacts. Fill it.
+  6. *Currency* — live Regional page. The row's field is **EMPTY**; fill it.
+- **What moved:**
+  - **⚠ I COULD NOT VERIFY THE ABSENCE, AND THE ROW'S WHOLE POINT IS THE ABSENCE.** The claim is
+    that **Whitby and Oshawa have no community CVITP clinic**. The Region's page does **not** list
+    clinics by municipality — it links out to the **CRA's "Find a local income tax clinic"** tool.
+    So the finder's clinic-by-clinic list (Ajax: CADJPro, Diverse Financial Group; Clarington:
+    AL-IKRAM Foundation, Newcastle; north Durham: North House, Uxbridge, serving Brock/Scugog/
+    Uxbridge; Pickering: Muhammad's Community Tax Clinic) came from **the CRA tool, which I did not
+    re-run**. **Per the absence bar — grain, method, named — this absence is NOT verified by me and
+    must not ship as verified.** Grain would be: *a CVITP clinic with a Whitby or Oshawa address, in
+    the CRA clinic finder, for the current filing season*. Method would be: re-run the CRA finder by
+    postal code. **That is the one open action on this row.**
+  - **⚠ AND THE ABSENCE IS SEASONAL BY NATURE**, which the row does not say. The finder's own dates
+    show most clinics run in windows (*Feb–Jun*, *Mar–Dec*, *Mar–Nov*, *Apr–Nov*). **A clinic list
+    read in August is not the same list a family sees in March.** An "absence" found out of season
+    is a weak absence.
+  - **What I DID verify, first-party, is richer than the row and northern:** the same Regional page
+    publishes a **per-municipality ID-clinic map**, which matters because you cannot file without a
+    SIN and you cannot get a SIN without a birth certificate:
+    - **Whitby, Oshawa and Clarington** — ID clinics for birth-certificate applications, **8:30 to
+      11 a.m. on the last Monday of each month**, at **John Howard Society** offices in Durham
+      Region; bring a completed application and proof of income.
+    - **Ajax and Pickering** — **Community Development Council Durham (CDCD)** holds ID clinics
+      **every Thursday** for low-income residents; book on **905-686-2661 ext. 147** or
+      **outreachservices@cdcd.org**.
+    - **Uxbridge, Scugog and Brock** — **North House** offers **year-round ID replacement for birth
+      certificates and Ontario Photo Cards**; contact a service navigator on **289-640-1929** or
+      **705-432-8654 ext. 103**.
+    **That last entry is exactly what the Durham addendum asks for: a named, year-round, northern
+    service with its own phone numbers, covering all three northern townships.** It is not in the
+    row and it should be its own entry.
+  - **The income thresholds are confirmed verbatim** — 1 person **$40,000** · 2 **$55,000** · 3
+    **$60,000** · 4 **$65,000** · 5 **$70,000** · more than 5 **$70,000 plus $5,000 per additional
+    person** — with the Region's own caveat that *"**Organizations can modify** the total family
+    income based on the local economic environment, the population they serve, and their resources.
+    Community organizations may also establish additional criteria."* **The thresholds are guidance,
+    not entitlement**, and the row does not say so.
+  - **The "not simple" list is the exclusion and is missing from the row:** self-employed or with
+    employment expenses · business or rental income · capital gains or losses · bankruptcy · a
+    return for a deceased person.
+  - **The reason this matters, in the Region's own words:** *"In Ontario, there are **41 income and
+    benefits programs that can only be accessed by filing income tax**"* — including CCB, GIS,
+    HST/GST credits and Trillium. **And this row is the precondition for D103**, whose July 2026 FAQ
+    requires a filed return and a Notice of Assessment for every household member 18+ who is not a
+    full-time student.
+- **Catchment, per municipality:** the ID-clinic map covers **all eight** — JHS for Whitby/Oshawa/
+  Clarington, CDCD for Ajax/Pickering, North House for Uxbridge/Scugog/Brock. The **CVITP clinic**
+  map is the part I could not verify.
+- **Dated facts:** ⚠ **clinic seasons are dated and this is an August read.** Any clinic window
+  (Feb–Jun, Mar–Nov, Mar–Dec, Apr–Nov) must be phrased as a recurring season — *"runs roughly March
+  to November each year"* — never as a current open state. The ID clinics are the exception: JHS is
+  **the last Monday of every month**, CDCD **every Thursday**, North House **year-round** — all
+  recurring and safe to state.
