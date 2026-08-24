@@ -176,8 +176,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   typical_annual_value_notes: Fare is the same as a regular YRT trip. Since July 1, 2026 the adult fare is $4.24 by PRESTO and $4.65 by cash, credit or debit (a 3% increase approved in the Region's 2026 budget; the previous fares were $4.12 and $4.50). ⭐ QUOTE THE BAND, NOT JUST THE ADULT FARE: YRT's own chart defines Adult as ages 20-64, Youth as 13-19 ($3.29 PRESTO), Children as 6-12 ($2.60 PRESTO), and children five and under ride free — so a large share of the people we serve are not 'adults' for fare purposes, and quoting $4.24 overstates the cost of a trip by $0.95 for a teenager and $1.64 for a child. Cash, credit and debit are $4.65 flat for every age. There is no separate registration fee for Mobility On-Request. Also live: PRESTO fare capping, and 'Ride to GO' — free YRT travel with a valid GO fare.
   application_lifecycle: one_time
   overview_url: https://www.yrt.ca/en/schedules-and-maps/mobility-on-request.aspx
-  eligibility_url: https://www.yrt.ca/en/schedules-and-maps/registration-and-eligibility.aspx
-  apply_url: https://www.yrt.ca/en/schedules-and-maps/registration-and-eligibility.aspx
+  eligibility_url, apply_url: https://www.yrt.ca/en/schedules-and-maps/registration-and-eligibility.aspx
   contact_url: https://www.yrt.ca/en/about-us/contact-us.aspx
   last_verified_date: 2026-08-20
   confidence: high
@@ -201,9 +200,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: No diagnosis gate. Income-tested at/below the Low Income Measure (~$40,025 single, 2023 figure). Eligibility: York resident, age 18–64, income within limits, and NOT already receiving a transit-specific benefit through Ontario Works or ODSP (the Transit Discount Program). NB this excludes ONLY those already getting OW/ODSP transit help — being on OW/ODSP per se does NOT exclude you; it is an anti-double-dip rule, the inverse of the Peel/Halton OW/ODSP auto-qualify bypass. Refugee claimants / CUAET arrivals also eligible.
   typical_annual_value_notes: 50% off the adult single-ride PRESTO fare; free unlimited travel after 40 trips per calendar month (resets monthly). Value varies with travel volume. No standalone amount page. ⚠ The programme is authorized only to December 31, 2026; continuation into 2027 is not confirmed.
   application_lifecycle: annual
-  overview_url: https://www.yrt.ca/en/fares-and-passes/tap-transit-assistance-program.aspx
-  eligibility_url: https://www.yrt.ca/en/fares-and-passes/tap-transit-assistance-program.aspx
-  apply_url: https://www.yrt.ca/en/fares-and-passes/tap-transit-assistance-program.aspx
+  overview_url, eligibility_url, apply_url: https://www.yrt.ca/en/fares-and-passes/tap-transit-assistance-program.aspx
   contact_url: https://www.york.ca/york-region/contact-us
   last_verified_date: 2026-08-20
   confidence: high
@@ -227,8 +224,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   typical_annual_value_notes: Rent geared to income (typically ~30% of gross household income) instead of market rent; value varies by income and unit. Wait times often several years (historically ~8–12 years depending on household type).
   application_lifecycle: one_time
   overview_url: https://www.york.ca/support/housing
-  eligibility_url: https://www.york.ca/support/housing/applying-subsidized-housing
-  apply_url: https://www.york.ca/support/housing/applying-subsidized-housing
+  eligibility_url, apply_url: https://www.york.ca/support/housing/applying-subsidized-housing
   contact_url: https://www.york.ca/york-region/contact-us
   last_verified_date: 2026-06-15
   confidence: medium
@@ -252,8 +248,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: No diagnosis gate, but a clear disability hook: receiving Ontario Works, ODSP, or Assistance for Children with Severe Disabilities (ACSD) AUTO-QUALIFIES the family (no income review). Otherwise qualify via Child Care Fee Subsidy with annual income ≤ $43,000, or by receiving a rent subsidy. Covers children ages 4–18 (Summer Day Camp 4–12; Youth Overnight Camp 12-17, where families 'meet at least one of the following criteria': receive a Rent Subsidy, OR live in Housing York Inc. / York Region non-profit / co-op housing, OR receive Ontario Works, ODSP or ACSD. ⚠ IT IS OR, NOT AND — an ODSP or ACSD family that does not live in Housing York DOES qualify, and this row previously told them they did not).
   typical_annual_value_notes: No flat dollar amount published — it offsets municipal recreation/camp registration fees. Once approved you self-register at a municipal recreation department (space not guaranteed).
   application_lifecycle: annual
-  overview_url: https://www.york.ca/support/financial-assistance/recreation-subsidies
-  eligibility_url: https://www.york.ca/support/financial-assistance/recreation-subsidies
+  overview_url, eligibility_url: https://www.york.ca/support/financial-assistance/recreation-subsidies
   apply_url: https://www.york.ca/form/app-for-recreation-subsidy-2026
   contact_url: https://www.york.ca/york-region/contact-us
   last_verified_date: 2026-08-20
@@ -277,10 +272,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: No diagnosis gate. Income-tested by Low Income Cut-Off (LICO); submit a Notice of Assessment. Donor-funded, so the subsidy amount is variable and not published. No documented OW/ODSP auto-qualify (use the regional PLAY subsidy for the OW/ODSP/ACSD auto route).
   typical_annual_value_notes: Subsidizes recreation/swim program fees; amount variable (donor-funded), not published.
   application_lifecycle: annual
-  overview_url: https://www.vaughan.ca/residential/recreation-programs-and-fitness/fee-assistance-programs
-  eligibility_url: https://www.vaughan.ca/residential/recreation-programs-and-fitness/fee-assistance-programs
-  apply_url: https://www.vaughan.ca/residential/recreation-programs-and-fitness/fee-assistance-programs
-  contact_url: https://www.vaughan.ca/residential/recreation-programs-and-fitness/fee-assistance-programs
+  overview_url, eligibility_url, apply_url, contact_url: https://www.vaughan.ca/residential/recreation-programs-and-fitness/fee-assistance-programs
   last_verified_date: 2026-06-15
   confidence: medium
 
@@ -304,10 +296,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   typical_annual_value_high: 200
   typical_annual_value_notes: Up to $200 per family member per year toward city recreation program fees, via the ActiveRH account.
   application_lifecycle: annual
-  overview_url: https://www.richmondhill.ca/en/learn-more/Fee-Assistance.aspx
-  eligibility_url: https://www.richmondhill.ca/en/learn-more/Fee-Assistance.aspx
-  apply_url: https://www.richmondhill.ca/en/learn-more/Fee-Assistance.aspx
-  contact_url: https://www.richmondhill.ca/en/learn-more/Fee-Assistance.aspx
+  overview_url, eligibility_url, apply_url, contact_url: https://www.richmondhill.ca/en/learn-more/Fee-Assistance.aspx
   action_url: https://forms.richmondhill.ca/Community-Services/Fee-Assistance-Program
   last_verified_date: 2026-06-15
   confidence: high
@@ -332,10 +321,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   typical_annual_value_high: 250
   typical_annual_value_notes: Up to 50% off town recreation programs, maximum ~$250 per person per year.
   application_lifecycle: annual
-  overview_url: https://www.newmarket.ca/recreation-parks/fee-assistance-programs
-  eligibility_url: https://www.newmarket.ca/recreation-parks/fee-assistance-programs
-  apply_url: https://www.newmarket.ca/recreation-parks/fee-assistance-programs
-  contact_url: https://www.newmarket.ca/recreation-parks/fee-assistance-programs
+  overview_url, eligibility_url, apply_url, contact_url: https://www.newmarket.ca/recreation-parks/fee-assistance-programs
   action_url: https://www.newmarket.ca/media/file/care-applicationform2023
   last_verified_date: 2026-06-15
   confidence: high
@@ -360,10 +346,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   typical_annual_value_high: 250
   typical_annual_value_notes: ~$250 per person per year toward town recreation programs. Can be capped/waitlisted when full.
   application_lifecycle: annual
-  overview_url: https://www.aurora.ca/recreation-arts-and-culture/recreation-programs-and-drop-in-activities/fair-access/
-  eligibility_url: https://www.aurora.ca/recreation-arts-and-culture/recreation-programs-and-drop-in-activities/fair-access/
-  apply_url: https://www.aurora.ca/recreation-arts-and-culture/recreation-programs-and-drop-in-activities/fair-access/
-  contact_url: https://www.aurora.ca/recreation-arts-and-culture/recreation-programs-and-drop-in-activities/fair-access/
+  overview_url, eligibility_url, apply_url, contact_url: https://www.aurora.ca/recreation-arts-and-culture/recreation-programs-and-drop-in-activities/fair-access/
   action_url: https://webforms.aurora.ca/Community-Services/FAIR-Access-Application-Form
   last_verified_date: 2026-06-15
   confidence: high
@@ -388,10 +371,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   typical_annual_value_high: 600
   typical_annual_value_notes: Up to $300 per person per 12 months; families may apply up to $300 per activity and a child's annual maximum can reach $600 (subject to Chapter discretion and local demand).
   application_lifecycle: annual
-  overview_url: https://www.enrichking.ca/cap
-  eligibility_url: https://www.enrichking.ca/cap
-  apply_url: https://www.enrichking.ca/cap
-  contact_url: https://www.enrichking.ca/cap
+  overview_url, eligibility_url, apply_url, contact_url: https://www.enrichking.ca/cap
   action_url: https://forms.king.ca/Forms/FORM-COM-153-Community-Assistance-Program-CAP
   last_verified_date: 2026-07-15
   confidence: medium
@@ -415,10 +395,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   typical_annual_value_notes: Discretionary emergency help — preventing eviction (rent arrears) or utility disconnection, last month's rent deposit, moving/storage, utility deposits and reconnection, household items. Amounts at program discretion, assessed by a Housing Stability Worker. Available once every two years.
   application_lifecycle: periodic
   renewal_interval_years: 2
-  overview_url: https://www.york.ca/support/housing/rent-and-utility-assistance
-  amount_url: https://www.york.ca/support/housing/rent-and-utility-assistance
-  eligibility_url: https://www.york.ca/support/housing/rent-and-utility-assistance
-  apply_url: https://www.york.ca/support/housing/rent-and-utility-assistance
+  overview_url, amount_url, eligibility_url, apply_url: https://www.york.ca/support/housing/rent-and-utility-assistance
   contact_url: https://www.york.ca/york-region/contact-us
   last_verified_date: 2026-08-20
   confidence: high
@@ -442,9 +419,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: Eligibility hook is being temporarily or permanently ill or disabled, plus meeting financial need — not tied to a specific diagnosis. Any illness or disability creating the homemaking need qualifies, subject to financial assessment.
   typical_annual_value_notes: The in-home homemaking service itself, not cash. Cost to the client is set by an income test; no fee schedule or service-hour cap published.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.york.ca/support/financial-assistance/homemakers-services
-  eligibility_url: https://www.york.ca/support/financial-assistance/homemakers-services
-  apply_url: https://www.york.ca/support/financial-assistance/homemakers-services
+  overview_url, eligibility_url, apply_url: https://www.york.ca/support/financial-assistance/homemakers-services
   appeal_window: N/A
   retroactive_window: N/A (service, not reimbursement).
   funding_period_rules: Ongoing service; reassessed as circumstances change.
@@ -528,10 +503,8 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   typical_annual_value_notes: Value = waived fare for one accompanying support person each trip; the card is free. Annual value depends on trip frequency; no fixed figure.
   application_lifecycle: periodic
   renewal_interval_years: 10
-  overview_url: https://www.yrt.ca/en/schedules-and-maps/support-person-assistance-card.aspx
-  eligibility_url: https://www.yrt.ca/en/schedules-and-maps/support-person-assistance-card.aspx
+  overview_url, eligibility_url, action_url: https://www.yrt.ca/en/schedules-and-maps/support-person-assistance-card.aspx
   apply_url: https://www.yrt.ca/en/schedules-and-maps/resources/MOR_Support-Person-Assistance-Card_Application_JUL2024_web.pdf
-  action_url: https://www.yrt.ca/en/schedules-and-maps/support-person-assistance-card.aspx
   appeal_window: N/A
   retroactive_window: N/A (fare waiver, not reimbursement).
   funding_period_rules: No funding cycle; card valid up to 10 years, renew on expiry.
@@ -557,9 +530,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: Subsidy is income/household-size based, not disability-specific. Disability relevance is the access hook — EG also runs Specialized Swim Lessons for neurodiverse children and children with disabilities (ages 3–13), which FAIR EG can offset. No diagnosis requirement.
   typical_annual_value_notes: Discount based on household size and income on a sliding scale. No specific percentage, dollar amount, or annual credit is published.
   application_lifecycle: annual
-  overview_url: https://www.eastgwillimbury.ca/en/living-in-eg/fee-assistance-program.aspx
-  eligibility_url: https://www.eastgwillimbury.ca/en/living-in-eg/fee-assistance-program.aspx
-  apply_url: https://www.eastgwillimbury.ca/en/living-in-eg/fee-assistance-program.aspx
+  overview_url, eligibility_url, apply_url: https://www.eastgwillimbury.ca/en/living-in-eg/fee-assistance-program.aspx
   appeal_window: N/A
   retroactive_window: N/A
   funding_period_rules: Town-budgeted subsidy; no published funding cycle.
@@ -587,10 +558,8 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: Three covered populations, verbatim from the December 2025 Handbook: 'Ontario Works adult participants (18 and over) - Ontario Disability Support Program (ODSP) dependent adults (18 and over) - Eligible non-Social Assistance recipients (Non-SARS)'. THE OPEN DOOR, verbatim from the Region's practitioner page, read live 2026-08-20 (quoted as published, with no hyphen in 'Low income'): 'Low income residents not receiving social assistance who are ineligible or waiting to be deemed eligible for CDCP may apply for coverage through the York Region Ontario Works Adult Dental Program.' No diagnosis gate. […]
   typical_annual_value_notes: Treatment billed against York's own fee schedules; no annual dollar cap is published. Dentures are authorized once every five years, 'if required', with prior approval needed to replace earlier. Lab caps: $250 per new denture, $150 for repairs, relines or rebase, $30 polishing. NOT COVERED, verbatim from the Handbook's exclusion list: 'Anaesthesia services (General Anaesthetics, Deep Sedation or IV Sedation)'.
   application_lifecycle: periodic
-  overview_url: https://www.york.ca/support/ontario-works/financial-assistance-and-other-benefits
-  amount_url: https://www.york.ca/media/83246/download?attachment=
-  eligibility_url: https://www.york.ca/media/83246/download?attachment=
-  apply_url: https://www.york.ca/support/ontario-works/financial-assistance-and-other-benefits
+  overview_url, apply_url: https://www.york.ca/support/ontario-works/financial-assistance-and-other-benefits
+  amount_url, eligibility_url: https://www.york.ca/media/83246/download?attachment=
   contact_url: https://www.york.ca/york-region/contact-us
   appeal_window: 30 days to request an internal review of an eligibility decision; discretionary-benefit decisions cannot be appealed to the Social Benefits Tribunal.
   last_verified_date: 2026-08-20
@@ -616,11 +585,8 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   typical_annual_value_high: 4270
   typical_annual_value_notes: Rates published in the Region's May 2025 handbook, dated to that document: funeral up to $4,270; child 5-10 $2,120; 3-4 $1,505; 1-2 $1,095; 1-11 months $720; stillborn $170. Transportation $1.20/km beyond 40 km; oversize casket up to $100; Bereavement Authority of Ontario Consumer Protection Fee $30 (raised 2023-07-01). The figures are 15 months old — confirm before relying on an exact number.
   application_lifecycle: one_time
-  overview_url: https://www.york.ca/media/96421/download
-  amount_url: https://www.york.ca/media/96421/download
-  eligibility_url: https://www.york.ca/media/96421/download
-  apply_url: https://www.york.ca/york-region/contact-us
-  contact_url: https://www.york.ca/york-region/contact-us
+  overview_url, amount_url, eligibility_url: https://www.york.ca/media/96421/download
+  apply_url, contact_url: https://www.york.ca/york-region/contact-us
   retroactive_window: Up to 15 days after the service in exceptional circumstances; otherwise approval must precede the contract.
   last_verified_date: 2026-08-20
   confidence: high
@@ -645,8 +611,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   typical_annual_value_notes: Guide dog benefit $84/month per qualifying benefit-unit member ($1,008/year). Medical transportation is reimbursement above a $15/month floor, at 40 cents/km for a personal vehicle. The ADP 25% consumer contribution and mobility-device batteries and repairs are paid at cost. York publishes no figure for any of them.
   application_lifecycle: ongoing_reimbursement
   overview_url: https://www.york.ca/support/ontario-works/financial-assistance-and-other-benefits
-  apply_url: https://www.york.ca/york-region/contact-us
-  contact_url: https://www.york.ca/york-region/contact-us
+  apply_url, contact_url: https://www.york.ca/york-region/contact-us
   appeal_window: Mandatory benefits: 30-day internal review, then the Social Benefits Tribunal. Discretionary benefits and Emergency Assistance: no appeal.
   last_verified_date: 2026-08-20
   confidence: high
@@ -672,10 +637,8 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   application_lifecycle: periodic
   renewal_interval_years: 3
   overview_url: https://www.york.ca/support/ontario-works/financial-assistance-and-other-benefits
-  amount_url: https://www.york.ca/media/108786/download
-  eligibility_url: https://www.york.ca/media/108786/download
-  apply_url: https://www.york.ca/york-region/contact-us
-  contact_url: https://www.york.ca/york-region/contact-us
+  amount_url, eligibility_url: https://www.york.ca/media/108786/download
+  apply_url, contact_url: https://www.york.ca/york-region/contact-us
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -699,8 +662,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   typical_annual_value_notes: Rental or purchase of a breast pump. No maximum and no purchase-versus-rental rule is published anywhere — deliberately left empty rather than guessed. A breastmilk collection kit is free at a York Region Public Health breastfeeding clinic.
   application_lifecycle: one_time
   overview_url: https://www.york.ca/support/ontario-works/financial-assistance-and-other-benefits
-  eligibility_url: https://www.york.ca/media/113011/download?attachment=
-  apply_url: https://www.york.ca/media/113011/download?attachment=
+  eligibility_url, apply_url: https://www.york.ca/media/113011/download?attachment=
   contact_url: https://www.york.ca/york-region/contact-us
   appeal_window: Discretionary — an eligibility decision cannot be appealed to the Social Benefits Tribunal.
   last_verified_date: 2026-08-20
@@ -725,10 +687,8 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: Leaving Ontario Works because of employment earnings; asset limits continue to apply. Not disability-gated. It is disability-RELEVANT because of what it carries past the earnings cliff: prescription drug coverage, and, through the discretionary side, medical supplies and devices, ADP co-payments and mobility-device costs. Two extra streams in the same directive: 'If a recipient of EEHB is terminated from employment they may continue to receive this benefit for up to six months', and 'Extended health benefits may be provided to recipients awaiting ODSP determination... can only receive prescription drug coverage.'
   typical_annual_value_notes: Six months of the mandatory extended health benefit list, which opens with 'prescription drug coverage'. A second six months may follow where the Administrator is satisfied that not providing it 'may be harmful to the health of a member of the benefit unit / may jeopardize the employment... / the benefits are not provided under an employer health plan'. ⚠ 'During the second six-month period, recipients are no longer eligible for drug coverage' — help is then 'limited to assisting with the quarterly deductible costs of the Trillium Drug Program'. So the horizon is twelve months and the drug help changes shape at month seven.
   application_lifecycle: periodic
-  overview_url: https://www.york.ca/support/ontario-works/moving-towards-employment
-  eligibility_url: https://www.york.ca/support/ontario-works/moving-towards-employment
-  apply_url: https://www.york.ca/york-region/contact-us
-  contact_url: https://www.york.ca/york-region/contact-us
+  overview_url, eligibility_url: https://www.york.ca/support/ontario-works/moving-towards-employment
+  apply_url, contact_url: https://www.york.ca/york-region/contact-us
   appeal_window: Mandatory items appealable (30-day internal review, then the Social Benefits Tribunal); discretionary items are not.
   funding_period_rules: Six months from leaving OW for employment, extendable by a further six at the Administrator's discretion; drug coverage stops after month six.
   last_verified_date: 2026-08-20
@@ -754,10 +714,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: Catchment is residency plus affordability, not residency alone: 'children from families in York Region who find the cost of dental services difficult to pay'. Gate, verbatim from the clinics page: 'They are 17 years of age or younger' and 'The cost of dental services is difficult to pay'. THE DISABILITY HOOK IS NOT THE CLINIC GATE — it is automatic enrolment in Healthy Smiles Ontario for children whose family receives ACSD or ODSP. Also published: 'Parental consent and a medical history are needed. Youth who come to a dental clinic without a parent have to complete a medical history and may be able to consent for themselves.'
   typical_annual_value_notes: Screening at a Region clinic; treatment at no cost through Healthy Smiles Ontario for children 17 and under who meet the financial criteria.
   application_lifecycle: periodic
-  overview_url: https://www.york.ca/health/dental/dental-care-clinics-children
-  eligibility_url: https://www.york.ca/health/dental/dental-care-clinics-children
-  apply_url: https://www.york.ca/health/dental/dental-care-clinics-children
-  contact_url: https://www.york.ca/health/dental/dental-care-clinics-children
+  overview_url, eligibility_url, apply_url, contact_url: https://www.york.ca/health/dental/dental-care-clinics-children
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -780,10 +737,8 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: The public page says only 'Require financial help*' with the footnote 'This will be assessed by York Region staff'. What that footnote MEANS is in the Region's 51-page standards document, and exists nowhere public — verbatim: applicants must 'Be at least 18 years of age - Require supervision in activities of daily living - Not be eligible for long-term care - Not have assets valued at greater than TEN THOUSAND DOLLARS ($10,000.00) or exceed allowable asset limits under the Ontario Works Act or the Ontario Disability Support Program Act... […]
   typical_annual_value_notes: A subsidised room-and-board placement in one of the listed homes; the resident contributes from income and keeps a personal allowance. Neither the per diem the Region pays nor the personal allowance is published — both are on the phone ledger, and the income test cannot be worked out without them.
   application_lifecycle: one_time
-  overview_url: https://www.york.ca/support/housing/housing-supports
+  overview_url, apply_url, contact_url: https://www.york.ca/support/housing/housing-supports
   eligibility_url: https://www.york.ca/media/107186/download?attachment=
-  apply_url: https://www.york.ca/support/housing/housing-supports
-  contact_url: https://www.york.ca/support/housing/housing-supports
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -805,11 +760,8 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: Verbatim: 'Short stay beds are available for seniors and adults with disabilities to use while their regular caregivers are on vacation or need a rest.' Disability is named in the gate itself. ⚠ NOT SELF-REFERRAL — access is through Ontario Health atHome.
   typical_annual_value_notes: $45.31 per day for a short-stay (respite) bed. For comparison on the same rate table: long-stay basic accommodation is $70.00/day ($2,129.17/month) since July 1, 2026. Source: a Ministry of Long-Term Care accommodation bulletin, SPRING 2026, republished by the Region (/CreationDate 2026-05-26, /ModDate 2026-06-09).
   application_lifecycle: periodic
-  overview_url: https://www.york.ca/health/seniors-services/long-term-care-homes
+  overview_url, eligibility_url, apply_url, contact_url: https://www.york.ca/health/seniors-services/long-term-care-homes
   amount_url: https://www.york.ca/media/130556/download?attachment=
-  eligibility_url: https://www.york.ca/health/seniors-services/long-term-care-homes
-  apply_url: https://www.york.ca/health/seniors-services/long-term-care-homes
-  contact_url: https://www.york.ca/health/seniors-services/long-term-care-homes
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -831,10 +783,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: Verbatim: 'This service is available to York Region residents while they recover from an accident or illness. Residents are entitled to a maximum of 90 days of convalescent care.' No disability gate at all — it is a discharge-crisis answer, and for a newly disabled adult it is often the only bridge between hospital and home.
   typical_annual_value_notes: Free, verbatim: 'This service is provided at no cost. Costs such as a telephone are extra.' Maximum 90 days. The contrast with the short-stay respite bed on the same page is the useful fact: respite costs $45.31/day and is not capped at 90 days; convalescent care is free and is.
   application_lifecycle: one_time
-  overview_url: https://www.york.ca/health/seniors-services/long-term-care-homes
-  eligibility_url: https://www.york.ca/health/seniors-services/long-term-care-homes
-  apply_url: https://www.york.ca/health/seniors-services/long-term-care-homes
-  contact_url: https://www.york.ca/health/seniors-services/long-term-care-homes
+  overview_url, eligibility_url, apply_url, contact_url: https://www.york.ca/health/seniors-services/long-term-care-homes
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -856,10 +805,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: Three streams, verbatim: ABI Program — 'For adults 18 years and older, living with the effects of an acquired brain injury'; Aphasia Program — 'For adults 18 years and older living with aphasia or related communication disorders'; The Club — 'adults over the age of 18 who live with enhanced cognitive impairments and physical disabilities'. ⚠ THE EXCLUSIONS ARE THE REAL ELIGIBILITY, verbatim: 'Individuals are not eligible if they require the following: Two-person transfers - Extensive assistance with personal care (e.g., changing incontinence products, personal cleansing during toileting, consistent one-on-one support requirements, assistance with eating etc.) - Management of severe disinhibited behaviours or disruptive agitation - Management of any behaviours that are threatening to other […]
   typical_annual_value_notes: Verbatim: 'Each program has a daily fee for service. Subsidies are available for qualified participants upon intake.' No figure and no subsidy criteria are published anywhere — the fee is on the phone ledger and is deliberately not guessed here.
   application_lifecycle: periodic
-  overview_url: https://www.york.ca/health/seniors-services/adult-day-programs
-  eligibility_url: https://www.york.ca/health/seniors-services/adult-day-programs
-  apply_url: https://www.york.ca/health/seniors-services/adult-day-programs
-  contact_url: https://www.york.ca/health/seniors-services/adult-day-programs
+  overview_url, eligibility_url, apply_url, contact_url: https://www.york.ca/health/seniors-services/adult-day-programs
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -881,10 +827,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: Verbatim: 'Adults 16 years and older living with a permanent physical disability.' The ASAC gate applies on top and is the one that adjudicates: 16+, permanent physical disability, able to direct their own services, valid OHIP card. ⛔ NOT FOR RESPITE AND NOT FOR SUPERVISION — the 2026 ASAC guide excludes, verbatim, 'Professional Services such as nursing care, physiotherapy, occupational therapy, physician services; respite care; short term temporary services; supervision; care or taking responsibility for the person with a disability.' An adult whose disability is only developmental is not served by this stream.
   typical_annual_value_notes: Free. ⭐ THE CAP THAT DECIDES THE ANSWER, verbatim from the ASAC Application Guide 'Revised: 2026 06': 'The monthly maximum number of Attendant Outreach Service hours available is 90 (Approximately 3 hours daily).' Pre-scheduled visits only, 6am to midnight; the service 'cannot provide service on an on-call basis'. The cap is new in the 2026 edition of the guide.
   application_lifecycle: one_time
-  overview_url: https://cilt.ca/programs-and-services/asac/asac-application-and-guide/
-  eligibility_url: https://cilt.ca/programs-and-services/asac/asac-application-and-guide/
-  apply_url: https://cilt.ca/programs-and-services/asac/asac-application-and-guide/
-  contact_url: https://cilt.ca/programs-and-services/asac/asac-application-and-guide/
+  overview_url, eligibility_url, apply_url, contact_url: https://cilt.ca/programs-and-services/asac/asac-application-and-guide/
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -905,10 +848,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: ⚠ THIS IS A PURPOSE STATEMENT, NOT AN ELIGIBILITY GATE, and the difference matters. YRDSB's own words: 'a one-year transition-to-work program designed to provide young adults with intellectual and developmental disabilities the skills and experience necessary to achieve employment.' Searching both YRDSB pages for 'eligib' returns zero hits. NO ADMISSION CRITERIA, NO AGE BAND AND NO APPLICATION ROUTE ARE PUBLISHED by YRDSB, March of Dimes Canada, the YMCA or projectsearch.us. Ask the school's Special Education department or the Work Experience Transition Coordinator. ⛔ Halton's row (prog_halton_project_search) carries an 18-21 band sourced from HCDSB's own FAQ — do NOT copy it into York; mirror the sibling's SHAPE, never its VALUES.
   typical_annual_value_notes: A school-year placement: three internship rotations at the host site, on-site YRDSB job coaching and March of Dimes career coaching. No fee is published.
   application_lifecycle: one_time
-  overview_url: https://www2.yrdsb.ca/project-search
-  eligibility_url: https://www2.yrdsb.ca/project-search
-  apply_url: https://www2.yrdsb.ca/project-search
-  contact_url: https://www2.yrdsb.ca/project-search
+  overview_url, eligibility_url, apply_url, contact_url: https://www2.yrdsb.ca/project-search
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -931,10 +871,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   typical_annual_value_notes: ⛔ NO FEE OR COST IS STATED ANYWHERE ON THE PAGE — checked specifically. Halton's equivalent is free; do NOT infer that York's is. One-line phone confirm.
   application_lifecycle: periodic
   renewal_interval_years: 2
-  overview_url: https://www.yrp.ca/reports-and-services/registration-services/vulnerable-person-registry
-  eligibility_url: https://www.yrp.ca/reports-and-services/registration-services/vulnerable-person-registry
-  apply_url: https://www.yrp.ca/reports-and-services/registration-services/vulnerable-person-registry
-  contact_url: https://www.yrp.ca/reports-and-services/registration-services/vulnerable-person-registry
+  overview_url, eligibility_url, apply_url, contact_url: https://www.yrp.ca/reports-and-services/registration-services/vulnerable-person-registry
   funding_period_rules: Registration expires on the registrant's birthdate — annually under 16, every two years at 16+. Renewal is the family's responsibility.
   last_verified_date: 2026-08-20
   confidence: high
@@ -957,10 +894,8 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: Verbatim gate: 'Be living with a cognitive, physical, intellectual or developmental disability, or other condition which may place them at an increased risk of wandering.' Catchment, verbatim: 'Reside in York Region' — NARROWER than the same police service's Vulnerable Person Registry, which admits work, school and regular visits. Do not flatten the two into one 'YRP' answer. Three further gates, verbatim: 'Be monitored by a caregiver' - 'Not be involved in unescorted activities that would increase the risk of wandering' - 'Not operate a motor vehicle.'
   typical_annual_value_notes: ⛔ NO FEE IS PUBLISHED. York Regional Police's page states none; a directory record says 'set fees' with no amount. The recurring cost of batteries is what a family actually has to sustain, and it is unpublished. Do not import another operator's figures.
   application_lifecycle: one_time
-  overview_url: https://www.yrp.ca/reports-and-services/registration-services/project-lifesaver
-  eligibility_url: https://www.yrp.ca/reports-and-services/registration-services/project-lifesaver
+  overview_url, eligibility_url, contact_url: https://www.yrp.ca/reports-and-services/registration-services/project-lifesaver
   apply_url: https://event.yrp.ca/PLS/authorizationform
-  contact_url: https://www.yrp.ca/reports-and-services/registration-services/project-lifesaver
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1006,10 +941,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: Three routes in, and the third is the one families do not expect: a diagnosed condition, an established risk, OR a suspected or observed developmental delay with no diagnosis at all. The no-diagnosis delay route is the door for a family stuck on an assessment waitlist. Delivered by Region-employed consultants.
   typical_annual_value_notes: Verbatim, and it applies to the whole Early Intervention Services suite: 'All early intervention services are provided at no cost Minimal cost for materials may apply.'
   application_lifecycle: periodic
-  overview_url: https://www.york.ca/support/childrens-services/children-special-needs
-  eligibility_url: https://www.york.ca/support/childrens-services/children-special-needs
-  apply_url: https://www.york.ca/support/childrens-services/children-special-needs
-  contact_url: https://www.york.ca/support/childrens-services/children-special-needs
+  overview_url, eligibility_url, apply_url, contact_url: https://www.york.ca/support/childrens-services/children-special-needs
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1032,10 +964,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: Children with extra support needs attending a licensed child care or EarlyON programme in York Region. No diagnosis requirement is published. ⚠ THE REFERRAL IS MADE BY THE PROGRAMME, not by the family — that is the operational fact, and the KIDS Line fallback is what stops it becoming a dead end.
   typical_annual_value_notes: No cost to the family; the consultant is funded by the Region.
   application_lifecycle: periodic
-  overview_url: https://www.york.ca/support/childrens-services/children-special-needs
-  eligibility_url: https://www.york.ca/support/childrens-services/children-special-needs
-  apply_url: https://www.york.ca/support/childrens-services/children-special-needs
-  contact_url: https://www.york.ca/support/childrens-services/children-special-needs
+  overview_url, eligibility_url, apply_url, contact_url: https://www.york.ca/support/childrens-services/children-special-needs
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1058,10 +987,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: Infants identified at medical or developmental risk, referred by the hospital. Participation ends, verbatim, 'when the child turns 36 months old (age three)'. Verbatim boundary: 'The clinic is not intended for primary medical care.' Hospital referral only — a family cannot self-refer.
   typical_annual_value_notes: No cost — part of the Region's no-cost early intervention suite.
   application_lifecycle: periodic
-  overview_url: https://www.york.ca/support/childrens-services/children-special-needs
-  eligibility_url: https://www.york.ca/support/childrens-services/children-special-needs
-  apply_url: https://www.york.ca/support/childrens-services/children-special-needs
-  contact_url: https://www.york.ca/support/childrens-services/children-special-needs
+  overview_url, eligibility_url, apply_url, contact_url: https://www.york.ca/support/childrens-services/children-special-needs
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1084,10 +1010,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: ⭐ A SIBLING-OF GATE, and it needs only a SUSPICION — verbatim: children 'at higher risk of having developmental delays or Autism due to having a sibling with a suspicion of or diagnosis of Autism.' Neither child needs a confirmed diagnosis. Route, verbatim: 'Parents may call the KIDS Line... and will be directed to an intake worker who will confirm eligibility' — parent self-referral, confirmed.
   typical_annual_value_notes: No cost — part of the Region's no-cost early intervention suite.
   application_lifecycle: periodic
-  overview_url: https://www.york.ca/support/childrens-services/children-special-needs
-  eligibility_url: https://www.york.ca/support/childrens-services/children-special-needs
-  apply_url: https://www.york.ca/support/childrens-services/children-special-needs
-  contact_url: https://www.york.ca/support/childrens-services/children-special-needs
+  overview_url, eligibility_url, apply_url, contact_url: https://www.york.ca/support/childrens-services/children-special-needs
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1111,10 +1034,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: Verbatim 2026-08-20: 'Families of kids and youth with disabilities and developmental needs often face additional costs that can add to the challenges of daily life. The CTN Family Fund helps address some of these pressures by providing modest, financial support for essential needs not fully funded through other sources. Support may be used for items such as transportation to appointments, therapeutic or safety equipment and some medications. While limited, this support can make a meaningful difference for families facing immediate financial barriers.'
   typical_annual_value_notes: Amount is undefined beyond 'modest' and 'limited'. Do not invent a figure.
   application_lifecycle: one_time
-  overview_url: https://www.ctnsy.ca/About-Us/CTN-Family-Fund.aspx
-  eligibility_url: https://www.ctnsy.ca/About-Us/CTN-Family-Fund.aspx
-  apply_url: https://www.ctnsy.ca/About-Us/CTN-Family-Fund.aspx
-  contact_url: https://www.ctnsy.ca/About-Us/CTN-Family-Fund.aspx
+  overview_url, eligibility_url, apply_url, contact_url: https://www.ctnsy.ca/About-Us/CTN-Family-Fund.aspx
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1136,9 +1056,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: No gate of any kind — no diagnosis, no age, no income, no application. Verbatim from the City's own page, loaded in a browser 2026-08-20: 'As part of our winter maintenance efforts, the City offers a windrow-clearing service to all homes in Vaughan.' ⚠ A sweep recorded Vaughan as a VERIFIED ABSENCE because no programme is keyed to disability. That is literally true and it is the wrong caregiver answer. 'No programme keyed to disability' and 'no help available' are different findings and only one of them is an answer.
   typical_annual_value_notes: Free. No fee and no application.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.vaughan.ca/residential/roads-and-traffic/roads/winter-maintenance/windrow-clearing
-  eligibility_url: https://www.vaughan.ca/residential/roads-and-traffic/roads/winter-maintenance/windrow-clearing
-  contact_url: https://www.vaughan.ca/residential/roads-and-traffic/roads/winter-maintenance/windrow-clearing
+  overview_url, eligibility_url, contact_url: https://www.vaughan.ca/residential/roads-and-traffic/roads/winter-maintenance/windrow-clearing
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1161,9 +1079,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   typical_annual_value_notes: Free. Nothing to apply for; opting out is the only action.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.richmondhill.ca/en/living-here/windrow-clearing-program.aspx
-  eligibility_url: https://www.richmondhill.ca/en/living-here/windrow-clearing-program.aspx
-  contact_url: https://www.richmondhill.ca/en/living-here/windrow-clearing-program.aspx
+  overview_url, eligibility_url, contact_url: https://www.richmondhill.ca/en/living-here/windrow-clearing-program.aspx
   funding_period_rules: Opt-out only, by November 15 each year, and it must be renewed annually.
   last_verified_date: 2026-08-20
   confidence: high
@@ -1188,11 +1104,8 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   typical_annual_value_notes: Free to the approved applicant, but rationed: 'a maximum of 100 approved applications on a first come, first serve basis'. Service level is about 75% of each residential driveway, with residual snow left on the apron and boulevard.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.heynewmarket.ca/Windrows
-  eligibility_url: https://www.heynewmarket.ca/Windrows
-  apply_url: https://www.heynewmarket.ca/Windrows
+  overview_url, eligibility_url, apply_url, action_url: https://www.heynewmarket.ca/Windrows
   contact_url: https://www.newmarket.ca/roads-transportation/roads-sidewalks/snow-removal
-  action_url: https://www.heynewmarket.ca/Windrows
   funding_period_rules: Annual application window; last published September 1-30 for the following winter. Capped at 100 approved applicants, first come first served.
   last_verified_date: 2026-08-20
   confidence: high
@@ -1216,10 +1129,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   typical_annual_value_notes: ⚠ NOT FREE: '$200 non-refundable fee per household' — the only York windrow service with a charge. Eight of the nine towns charge nothing.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.aurora.ca/town-services/roads-and-traffic/winter-maintenance/windrow-removal-pilot-program/
-  eligibility_url: https://www.aurora.ca/town-services/roads-and-traffic/winter-maintenance/windrow-removal-pilot-program/
-  apply_url: https://www.aurora.ca/town-services/roads-and-traffic/winter-maintenance/windrow-removal-pilot-program/
-  contact_url: https://www.aurora.ca/town-services/roads-and-traffic/winter-maintenance/windrow-removal-pilot-program/
+  overview_url, eligibility_url, apply_url, contact_url: https://www.aurora.ca/town-services/roads-and-traffic/winter-maintenance/windrow-removal-pilot-program/
   funding_period_rules: Annual application window, published as October 2 to November 1.
   last_verified_date: 2026-08-20
   confidence: high
@@ -1243,10 +1153,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   typical_annual_value_notes: Free.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.georgina.ca/living-here/roads-and-sidewalks/winter-maintenance-and-snow-removal
-  eligibility_url: https://www.georgina.ca/living-here/roads-and-sidewalks/winter-maintenance-and-snow-removal
-  apply_url: https://www.georgina.ca/living-here/roads-and-sidewalks/winter-maintenance-and-snow-removal
-  contact_url: https://www.georgina.ca/living-here/roads-and-sidewalks/winter-maintenance-and-snow-removal
+  overview_url, eligibility_url, apply_url, contact_url: https://www.georgina.ca/living-here/roads-and-sidewalks/winter-maintenance-and-snow-removal
   funding_period_rules: Re-application required every year. No deadline is published on the Town's page.
   last_verified_date: 2026-08-20
   confidence: high
@@ -1270,10 +1177,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   typical_annual_value_notes: No fee is published on the Township's page.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.king.ca/SnowRemoval
-  eligibility_url: https://www.king.ca/SnowRemoval
-  apply_url: https://www.king.ca/SnowRemoval
-  contact_url: https://www.king.ca/SnowRemoval
+  overview_url, eligibility_url, apply_url, contact_url: https://www.king.ca/SnowRemoval
   funding_period_rules: Annual window, historically opening about August 25 and closing about October 24.
   last_verified_date: 2026-08-20
   confidence: high
@@ -1297,10 +1201,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   typical_annual_value_notes: No fee is published on the City's page.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.markham.ca/neighbourhood-services/roads-sidewalks/winter-road-services
-  eligibility_url: https://www.markham.ca/neighbourhood-services/roads-sidewalks/winter-road-services
-  apply_url: https://www.markham.ca/neighbourhood-services/roads-sidewalks/winter-road-services
-  contact_url: https://www.markham.ca/neighbourhood-services/roads-sidewalks/winter-road-services
+  overview_url, eligibility_url, apply_url, contact_url: https://www.markham.ca/neighbourhood-services/roads-sidewalks/winter-road-services
   funding_period_rules: Annual; the City publishes no application window on the winter road services page.
   last_verified_date: 2026-08-20
   confidence: high
@@ -1324,10 +1225,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   typical_annual_value_notes: Free — 'at no cost' in the Town's own sentence.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.townofws.ca/live/roads-parking-and-traffic/winter-roads/windrow-clearing/
-  eligibility_url: https://www.townofws.ca/live/roads-parking-and-traffic/winter-roads/windrow-clearing/
-  apply_url: https://www.townofws.ca/live/roads-parking-and-traffic/winter-roads/windrow-clearing/
-  contact_url: https://www.townofws.ca/live/roads-parking-and-traffic/winter-roads/windrow-clearing/
+  overview_url, eligibility_url, apply_url, contact_url: https://www.townofws.ca/live/roads-parking-and-traffic/winter-roads/windrow-clearing/
   funding_period_rules: Annual; no dated window is published, the Town says to check back in the fall.
   last_verified_date: 2026-08-20
   confidence: high
@@ -1353,11 +1251,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   typical_annual_value_notes: '$150 financial grant', and '75 grants are available' — the Town's own page, 2026-08-20. ⚠ A third-party directory record says 150 grants; that figure is stale, take 75. Registries are good evidence of existence and catchment and weak evidence of currency. ⚠ It is a REIMBURSEMENT: the household pays a contractor first and claims afterwards, so a family with no cash to lay out cannot use it.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.eastgwillimbury.ca/en/municipal-services/snow-removal-financial-assistance-program.aspx
-  amount_url: https://www.eastgwillimbury.ca/en/municipal-services/snow-removal-financial-assistance-program.aspx
-  eligibility_url: https://www.eastgwillimbury.ca/en/municipal-services/snow-removal-financial-assistance-program.aspx
-  apply_url: https://www.eastgwillimbury.ca/en/municipal-services/snow-removal-financial-assistance-program.aspx
-  contact_url: https://www.eastgwillimbury.ca/en/municipal-services/snow-removal-financial-assistance-program.aspx
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://www.eastgwillimbury.ca/en/municipal-services/snow-removal-financial-assistance-program.aspx
   funding_period_rules: Annual; capped at 75 grants of $150, paid after the resident pays a contractor.
   last_verified_date: 2026-08-20
   confidence: high
@@ -1383,12 +1277,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   typical_annual_value_notes: Income limits published on the page, 2026-08-20: 2 persons $43,000 - 3 $53,000 - 4 $61,000 - 5 $68,000 - 6 $74,500 - 7 $80,500. The daily parent fee comes off the provincial income test and the Region publishes a calculator. Full-day care is subsidised for infants, toddlers and preschoolers; families with school-age children (ages 3.8 to 12) get before/after school care on instructional days plus full days on PA days and school breaks where the child is enrolled year-round.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.york.ca/support/financial-assistance/child-care-fee-subsidy
-  amount_url: https://www.york.ca/support/financial-assistance/child-care-fee-subsidy
-  eligibility_url: https://www.york.ca/support/financial-assistance/child-care-fee-subsidy
-  apply_url: https://www.york.ca/support/financial-assistance/child-care-fee-subsidy
-  contact_url: https://www.york.ca/support/financial-assistance/child-care-fee-subsidy
-  action_url: https://www.york.ca/support/financial-assistance/child-care-fee-subsidy
+  overview_url, amount_url, eligibility_url, apply_url, contact_url, action_url: https://www.york.ca/support/financial-assistance/child-care-fee-subsidy
   appeal_window: 15 business days from receiving the decision, using Form CCS 24 (review appeal request).
   funding_period_rules: Annual eligibility review; income tax return must be filed on time every year. Documents due within 60 days of application or it is declined.
   last_verified_date: 2026-08-20
@@ -1412,10 +1301,8 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: Eligibility, verbatim from the Region's own intake form (form 23-2056): 'Households must: Reside in a Housing York Inc. building; Consent to service and participate in service plans.' NO age limit and NO income test — the tenancy is the gate. Disability hook, verbatim: supports offered 'when managing situations, such as: Mental health concerns; Complex family dynamics; Tenant conflict; System navigation; Eviction prevention; Hoarding, clutter, housekeeping', and from the brochure 'Advocating for client needs, including for physical and mental health supports'. […]
   typical_annual_value_notes: Free.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.york.ca/health/seniors-services/support-services-seniors-and-housing-residents
+  overview_url, apply_url, contact_url: https://www.york.ca/health/seniors-services/support-services-seniors-and-housing-residents
   eligibility_url: https://www.york.ca/media/121771/download?attachment
-  apply_url: https://www.york.ca/health/seniors-services/support-services-seniors-and-housing-residents
-  contact_url: https://www.york.ca/health/seniors-services/support-services-seniors-and-housing-residents
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1437,10 +1324,8 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: ⚠ NO DISABILITY GATE AND NO DISABILITY PROSE — this row is carried because the SERVICE is benefits navigation for households that overwhelmingly include disabled members, not because the programme names disability. Eligibility, verbatim from the Region's intake form (23-2056): 'Households must: Live in York Region; Not receive Ontario Works; Have financial or program navigation concerns; Consent to service.' ⚠ THE CATCHMENT CONTRADICTS ITSELF ACROSS THE REGION'S OWN TWO SOURCES AND IT IS NOT RESOLVED: the web page says the service is for 'individuals and families who live in community housing across York Region'; the intake form says only 'Live in York Region', with no housing condition. That difference decides whether a private-market York family with a disabled member can use it. […]
   typical_annual_value_notes: Free.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.york.ca/health/seniors-services/support-services-seniors-and-housing-residents
+  overview_url, apply_url, contact_url: https://www.york.ca/health/seniors-services/support-services-seniors-and-housing-residents
   eligibility_url: https://www.york.ca/media/121776/download?attachment
-  apply_url: https://www.york.ca/health/seniors-services/support-services-seniors-and-housing-residents
-  contact_url: https://www.york.ca/health/seniors-services/support-services-seniors-and-housing-residents
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -1462,10 +1347,8 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: ⚠ THE AGE GATE IS THE FIRST FACT, not a footnote, verbatim: 'These services are available to seniors 60 years of age or older who live in York Region.' Against V1's population that leaves a 60-65 sliver in frame and the 0-59 majority out — a row that buries the gate over-promises to almost everyone who reads it. Full eligibility, verbatim from the intake form: 'Households must: Live in York Region; Not live in long-term care; Be 60 years of age or over; Consent to service.' No diagnosis gate.
   typical_annual_value_notes: Free.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.york.ca/health/seniors-services/support-services-seniors-and-housing-residents
+  overview_url, apply_url, contact_url: https://www.york.ca/health/seniors-services/support-services-seniors-and-housing-residents
   eligibility_url: https://www.york.ca/media/104416/download?attachment
-  apply_url: https://www.york.ca/health/seniors-services/support-services-seniors-and-housing-residents
-  contact_url: https://www.york.ca/health/seniors-services/support-services-seniors-and-housing-residents
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1488,10 +1371,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: Verbatim from the board's page, © 2026: 'The Work Experience Program provides: an opportunity for students in Special Education Programs to develop communication, independence and work skills in the community - hands-on experience for students (15 to 21 years of age) in non-credit earning Secondary School Community Class - job coaching, by school support staff'. No diagnosis list; the gate is placement in a Special Education program and a non-credit Community Class, which is itself decided by the board's identification process.
   typical_annual_value_notes: No fee — it is part of the student's school program.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www2.yrdsb.ca/student-support/special-education/work-experience-program
-  eligibility_url: https://www2.yrdsb.ca/student-support/special-education/work-experience-program
-  apply_url: https://www2.yrdsb.ca/student-support/special-education/work-experience-program
-  contact_url: https://www2.yrdsb.ca/student-support/special-education/work-experience-program
+  overview_url, eligibility_url, apply_url, contact_url: https://www2.yrdsb.ca/student-support/special-education/work-experience-program
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1513,9 +1393,8 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: ⚠⚠ THE BOARD CONTRADICTS ITSELF AND BOTH SIDES ARE CARRIED HERE. Its web page says a candidate has 'an identification of a Mild Intellectual Disability or Developmental Disability or Autism'. Its own PEAK brochure PDF says 'Identified with an Intellectual Disability or Autism'. 'Developmental Disability' is on the page and not in the brochure, so a student identified with a Developmental Disability but not an Intellectual Disability qualifies on one board source and not the other. DO NOT PICK A SIDE — name the conflict and send the family to the school to settle it. […]
   typical_annual_value_notes: No fee — it is part of the student's school program.
   application_lifecycle: annual
-  overview_url: https://www2.yrdsb.ca/student-support/special-education/work-experience-program
+  overview_url, contact_url: https://www2.yrdsb.ca/student-support/special-education/work-experience-program
   eligibility_url: https://www2.yrdsb.ca/sites/default/files/2025-01/PEAK%20Brochure.pdf
-  contact_url: https://www2.yrdsb.ca/student-support/special-education/work-experience-program
   funding_period_rules: Referral profile due to the Student Services Coordinator by November 15 for the following school year.
   last_verified_date: 2026-08-20
   confidence: high
@@ -1539,9 +1418,8 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: Verbatim: CTEPs 'are designed to provide critical support to meet the needs of children and youth who cannot attend school due to their primary need for care, treatment and/or rehabilitation'; the placement trigger is 'a student with complex social, emotional and/or medical needs requires the programs and services of accredited government approved Care and Treatment Education Programs'. Ages 'early primary through to grade 12'. No diagnosis list is published — the gate is functional and it is the agency that applies it.
   typical_annual_value_notes: No fee. Verbatim and worth knowing before you worry about it: 'Transportation Transportation to CTEPs is provided by the Board.' Some programs offer summer programming.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www2.yrdsb.ca/student-support/special-education/special-education-plan/4-0-Coordination-of-Services
+  overview_url, contact_url: https://www2.yrdsb.ca/student-support/special-education/special-education-plan/4-0-Coordination-of-Services
   eligibility_url: https://www2.yrdsb.ca/student-support/special-education/special-education-plan/2-8-Special-Education-Placements
-  contact_url: https://www2.yrdsb.ca/student-support/special-education/special-education-plan/4-0-Coordination-of-Services
   funding_period_rules: Partner MOUs are renegotiated annually.
   last_verified_date: 2026-08-20
   confidence: medium
@@ -1565,9 +1443,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: Age window, verbatim and precise: 'from the year in which a child turns two until Year 1 Kindergarten entry in the year in which a child turns four'. Delivered 'in the home and/or daycare setting' by Teachers of the Deaf and Hard of Hearing. The gate is a hearing loss; the board does not publish an audiological threshold for this preschool service (its identification thresholds apply to school-age placement, not to home visiting).
   typical_annual_value_notes: No fee.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www2.yrdsb.ca/student-support/special-education
-  eligibility_url: https://www2.yrdsb.ca/student-support/special-education
-  contact_url: https://www2.yrdsb.ca/student-support/special-education
+  overview_url, eligibility_url, contact_url: https://www2.yrdsb.ca/student-support/special-education
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -1590,10 +1466,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: Verbatim from the board: 'The York Catholic District School Board, in partnership with key community resources such as Early Intervention Services, has established an Early Facilitation Process. This is a short-term, specialized transition process specifically designed for high-needs preschool children who are enrolling in an elementary school for the first time.' No diagnosis list. Where educational-assistant support is at issue the board applies its own criteria — 'as per board Policy 229, Accommodations for Students with Moderate to Severe Needs' — and an SE5 and IEP are generated.
   typical_annual_value_notes: No fee.
   application_lifecycle: one_time
-  overview_url: https://www.ycdsb.ca/programs-services/special-education/
-  eligibility_url: https://www.ycdsb.ca/programs-services/special-education/
-  apply_url: https://www.ycdsb.ca/programs-services/special-education/
-  contact_url: https://www.ycdsb.ca/programs-services/special-education/
+  overview_url, eligibility_url, apply_url, contact_url: https://www.ycdsb.ca/programs-services/special-education/
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -1616,9 +1489,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: Verbatim: 'Any student of the YCDSB with a confirmed diagnosis of ASD is eligible to participate in the program. A referral should be made once resources at the school have been accessed / exhausted and/or a need for school-home collaboration or generalization is required.' A confirmed diagnosis is required; a suspicion is not enough.
   typical_annual_value_notes: No fee. ⚠ THE CAPACITY IS THE REASON THIS ROW EXISTS, verbatim: the program 'will support approximately 5-7 students at any given time'. Board-wide. Eligibility is broad and access is rationed, and a family should be told both in the same breath.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.ycdsb.ca/programs-services/special-education/
-  eligibility_url: https://www.ycdsb.ca/programs-services/special-education/
-  contact_url: https://www.ycdsb.ca/programs-services/special-education/
+  overview_url, eligibility_url, contact_url: https://www.ycdsb.ca/programs-services/special-education/
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -1641,9 +1512,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: Verbatim, and every hedge in it is the board's own: 'The Superintendent of Education: Exceptional Learners may reduce the length of the school day and/or provide home instruction as an interim service for students with intensive needs (i.e., medical, mental health, Special Education) when it is in the student's best interest. The student would receive home instruction for up to 10 hours a week in their home/community setting supported by a qualified teacher. Ongoing check ins/meetings with the student and parent(s)/guardian(s) are required to monitor status and determine next steps.' Note 'may', 'interim' and 'up to' — write it as discretionary and temporary, never as an entitlement.
   typical_annual_value_notes: No fee. Up to 10 hours a week of teaching, not a full school week.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.ycdsb.ca/programs-services/special-education/
-  eligibility_url: https://www.ycdsb.ca/programs-services/special-education/
-  contact_url: https://www.ycdsb.ca/programs-services/special-education/
+  overview_url, eligibility_url, contact_url: https://www.ycdsb.ca/programs-services/special-education/
   funding_period_rules: Interim by design; reviewed on an ongoing basis with the student and family.
   last_verified_date: 2026-08-20
   confidence: medium
@@ -1667,9 +1536,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: DEAF AND HARD OF HEARING, verbatim: 'Diagnosis of permanent hearing loss in one or both ears ranging from mild to profound, confirmed by a qualified clinical audiologist with a recent supporting audiological assessment; The CELF-5 Language Battery has been administered ... with the Core Language, Receptive Language Index, and/or Expressive Language Index at 70 or below within a 90% confidence level.' BLIND AND LOW VISION, verbatim: 'An eye report completed by an ophthalmologist or an optometrist which indicates: a visual acuity of 20/70 or less in the better eye after correction; a visual field of 20 degrees or less; any progressive eye disease; Cortical Visual Impairment (CVI) ... requires alternative format(s), rather than conventional print, to access the curriculum ... […]
   typical_annual_value_notes: No dollar value — this is the gate to in-board Hearing Program and Services and Vision Programs and Services, to Specialist Blind/Low Vision Teachers and Deaf/Hard of Hearing Consultants, and to Specialized Equipment Allocation claims for amplification and FM systems, electronic magnifiers and communication aids.
   application_lifecycle: one_time
-  overview_url: https://www.ycdsb.ca/programs-services/special-education/
-  eligibility_url: https://www.ycdsb.ca/programs-services/special-education/
-  contact_url: https://www.ycdsb.ca/programs-services/special-education/
+  overview_url, eligibility_url, contact_url: https://www.ycdsb.ca/programs-services/special-education/
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -1692,9 +1559,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: Verbatim from the board's own PEP flyer: 'Ideal student candidates for the PEP are: at least 16 years old; typically participating in non-credit programs; identified with a Mild Intellectual Disability (MID), Developmental Disability (DD) or Autism Spectrum Disorder (ASD); interested in full or part time work, and/or volunteer work, as noted in their Transition Goals in the IEP; and willing to learn job readiness skills and participate in transit training.' Note 'ideal candidates', not a closed list. Purpose, verbatim: 'PEP is an experiential learning program intended for students with special needs who require accommodations to overcome barriers in accessing work experience opportunities.'
   typical_annual_value_notes: No fee, and the board names two things it pays for or provides, verbatim: 'Facilitating transportation arrangements to and from the workplace by providing transit and/or pedestrian training to ensure student is able to travel safely' and 'Providing funding for transit as a means to travel to and from the workplace.'
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.ycdsb.ca/programs-services/special-education/secondary-transition/
-  eligibility_url: https://www.ycdsb.ca/programs-services/special-education/secondary-transition/
-  contact_url: https://www.ycdsb.ca/programs-services/special-education/secondary-transition/
+  overview_url, eligibility_url, contact_url: https://www.ycdsb.ca/programs-services/special-education/secondary-transition/
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -1716,8 +1581,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   typical_annual_value_notes: No fee published.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.ycdsb.ca/programs-services/special-education/secondary-transition/
-  contact_url: https://www.ycdsb.ca/programs-services/special-education/secondary-transition/
+  overview_url, contact_url: https://www.ycdsb.ca/programs-services/special-education/secondary-transition/
   funding_period_rules: Held annually in the spring; the 2026 edition was May 7 and the announcement went up March 23.
   last_verified_date: 2026-08-20
   confidence: high
@@ -1740,9 +1604,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: No gate and no application. Verbatim: 'We also have several assistive devices available at our facilities to help remove barriers for people with disabilities.'
   typical_annual_value_notes: Free.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.townofws.ca/town-hall/accessibility/assistive-devices/
-  eligibility_url: https://www.townofws.ca/town-hall/accessibility/assistive-devices/
-  contact_url: https://www.townofws.ca/town-hall/accessibility/assistive-devices/
+  overview_url, eligibility_url, contact_url: https://www.townofws.ca/town-hall/accessibility/assistive-devices/
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -1768,10 +1630,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   typical_annual_value_notes: Fees as published for the last season: 'Two-day session ... $125 per child - Four-day session - June 29 to July 3 (excluding July 1) | $250 per child'. Confirm the current year's fees when the window opens.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.georgina.ca/inclusion
-  eligibility_url: https://www.georgina.ca/inclusion
-  apply_url: https://www.georgina.ca/inclusion
-  contact_url: https://www.georgina.ca/inclusion
+  overview_url, eligibility_url, apply_url, contact_url: https://www.georgina.ca/inclusion
   funding_period_rules: Annual, with an application window of about five days opening in late May.
   last_verified_date: 2026-08-20
   confidence: high
@@ -1794,10 +1653,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: Free companion, verbatim: 'Inclusion support: If an individual requires support to participate in recreation activities, a caregiver or volunteer is admitted to the program at no charge.' The test is needing support, not a diagnosis. Adaptics, verbatim: 'Adaptics is a sensory drop-in program for school-aged children (4 - 14yrs) - no music and minimal noise levels.'
   typical_annual_value_notes: The companion place is free. ⚠ BUT ADAPTED SWIM IS NOT: 'An Adapted Membership is required. Please contact the pool 905-722-1429 for an application.' A separate paid membership gate for adapted swimming appears nowhere else in York and no caregiver would guess it.
   application_lifecycle: annual
-  overview_url: https://www.georgina.ca/inclusion
-  eligibility_url: https://www.georgina.ca/inclusion
-  apply_url: https://www.georgina.ca/inclusion
-  contact_url: https://www.georgina.ca/inclusion
+  overview_url, eligibility_url, apply_url, contact_url: https://www.georgina.ca/inclusion
   funding_period_rules: Support requests due by May 1 for the season.
   last_verified_date: 2026-08-20
   confidence: high
@@ -1821,10 +1677,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   typical_annual_value_notes: The membership is free and King does not charge the family for one-to-one support. The Hippocampe all-terrain wheelchair is free to registered participants.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.king.ca/Inclusion
-  eligibility_url: https://www.king.ca/Inclusion
-  apply_url: https://www.king.ca/Inclusion
-  contact_url: https://www.king.ca/Inclusion
+  overview_url, eligibility_url, apply_url, contact_url: https://www.king.ca/Inclusion
   funding_period_rules: Participant Intake Form renewed annually; membership required before requesting one-to-one support.
   last_verified_date: 2026-08-20
   confidence: high
@@ -1848,10 +1701,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   typical_annual_value_notes: The Mediator's admission is free; the participant pays their own way.
   application_lifecycle: periodic
   renewal_interval_years: 2
-  overview_url: https://www.aurora.ca/town-services/recreation/inclusion-services/
-  eligibility_url: https://www.aurora.ca/town-services/recreation/inclusion-services/
-  apply_url: https://www.aurora.ca/town-services/recreation/inclusion-services/
-  contact_url: https://www.aurora.ca/town-services/recreation/inclusion-services/
+  overview_url, eligibility_url, apply_url, contact_url: https://www.aurora.ca/town-services/recreation/inclusion-services/
   funding_period_rules: Participant Intake Form completed at minimum every two years; two weeks' notice before each program.
   last_verified_date: 2026-08-20
   confidence: high
@@ -1875,10 +1725,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   typical_annual_value_notes: 'The program provides garbage tags for 20 additional bags/bins per year at no cost.' Free.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.vaughan.ca/residential/garbage-and-recycling/medical-waste-exemption-program
-  eligibility_url: https://www.vaughan.ca/residential/garbage-and-recycling/medical-waste-exemption-program
-  apply_url: https://www.vaughan.ca/residential/garbage-and-recycling/medical-waste-exemption-program
-  contact_url: https://www.vaughan.ca/residential/garbage-and-recycling/medical-waste-exemption-program
+  overview_url, eligibility_url, apply_url, contact_url: https://www.vaughan.ca/residential/garbage-and-recycling/medical-waste-exemption-program
   funding_period_rules: Applications accepted year-round; renewed annually.
   last_verified_date: 2026-08-20
   confidence: high
@@ -1902,10 +1749,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   typical_annual_value_notes: Free.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.aurora.ca/town-services/accessibility/
-  eligibility_url: https://www.aurora.ca/town-services/accessibility/
-  apply_url: https://www.aurora.ca/town-services/accessibility/
-  contact_url: https://www.aurora.ca/town-services/accessibility/
+  overview_url, eligibility_url, apply_url, contact_url: https://www.aurora.ca/town-services/accessibility/
   funding_period_rules: Annual review with physician certification.
   last_verified_date: 2026-08-20
   confidence: high
@@ -1928,9 +1772,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: The gate is the provincial Accessible Parking Permit, not a Town assessment. Verbatim: 'Accessible Parking Exemption - Residents or visitors with a valid Accessible Parking Permit may park in some no-parking areas.' ⭐ Explicitly NOT resident-gated.
   typical_annual_value_notes: No fee — the exemption follows the provincial permit.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.eastgwillimbury.ca/en/government/parking-and-idling-control.aspx
-  eligibility_url: https://www.eastgwillimbury.ca/en/government/parking-and-idling-control.aspx
-  contact_url: https://www.eastgwillimbury.ca/en/government/parking-and-idling-control.aspx
+  overview_url, eligibility_url, contact_url: https://www.eastgwillimbury.ca/en/government/parking-and-idling-control.aspx
   funding_period_rules: Inside a one-year parking pilot begun 2026-05-01; re-check around May 2027.
   last_verified_date: 2026-08-20
   confidence: high
@@ -1955,9 +1797,8 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   typical_annual_value_notes: Not published; a deferral postpones the bill, it does not cancel it.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.eastgwillimbury.ca/en/municipal-services/taxes.aspx
+  overview_url, contact_url: https://www.eastgwillimbury.ca/en/municipal-services/taxes.aspx
   apply_url: https://forms.eastgwillimbury.ca/Taxes_Water_Sewer/Seniors-Low-Income-Deferral-Water-Application
-  contact_url: https://www.eastgwillimbury.ca/en/municipal-services/taxes.aspx
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -1979,10 +1820,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: Home delivery gate, verbatim: 'homebound and have no alternative means of obtaining library materials'. CELA gate, verbatim, and it is unusually low: '...self-identify as requiring this service, then you are eligible for CELA registration' — no medical documentation.
   typical_annual_value_notes: Free. ⚠ RATIONED, NOT GUARANTEED: the library states the Visiting Library Service depends on 'availability of volunteers'. It is not a benefit you can insist on.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.aurorapl.ca/accessibility/
-  eligibility_url: https://www.aurorapl.ca/accessibility/
-  apply_url: https://www.aurorapl.ca/accessibility/
-  contact_url: https://www.aurorapl.ca/accessibility/
+  overview_url, eligibility_url, apply_url, contact_url: https://www.aurorapl.ca/accessibility/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2004,10 +1842,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: CELA's self-identification clause, confirmed on King's page: a person who self-identifies as requiring the service is eligible to register. No medical documentation.
   typical_annual_value_notes: Free.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.kinglibrary.ca/accessibility
-  eligibility_url: https://www.kinglibrary.ca/accessibility
-  apply_url: https://www.kinglibrary.ca/accessibility
-  contact_url: https://www.kinglibrary.ca/accessibility
+  overview_url, eligibility_url, apply_url, contact_url: https://www.kinglibrary.ca/accessibility
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2029,10 +1864,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: ⭐ THE GATE IS DELIBERATELY BROAD AND MUST NOT BE NARROWED IN THE ANSWER, verbatim: 'Do you struggle to get to the library due to any sort of limitation?' and 'a convenient solution for busy families, shift workers, or anyone who may have difficulty making a trip to the Library.' No disability, no homebound status, no documentation.
   typical_annual_value_notes: Free.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.egpl.ca/services/home-library-service
-  eligibility_url: https://www.egpl.ca/services/home-library-service
-  apply_url: https://www.egpl.ca/services/home-library-service
-  contact_url: https://www.egpl.ca/services/home-library-service
+  overview_url, eligibility_url, apply_url, contact_url: https://www.egpl.ca/services/home-library-service
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2054,10 +1886,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: Verbatim: 'unable to visit the library in person for an extended period due to disability, illness, or surgery'. Age-open — not a seniors' service, which is how most families read a home-delivery offer.
   typical_annual_value_notes: Free, and the library publishes that there are 'no fines charged'.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.georginalibrary.ca/services/visiting-library-service/
-  eligibility_url: https://www.georginalibrary.ca/services/visiting-library-service/
-  apply_url: https://www.georginalibrary.ca/services/visiting-library-service/
-  contact_url: https://www.georginalibrary.ca/services/visiting-library-service/
+  overview_url, eligibility_url, apply_url, contact_url: https://www.georginalibrary.ca/services/visiting-library-service/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2079,9 +1908,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: Verbatim: services for people who are 'visually impaired, or struggle with reading or language', and 'accessible formats and communication supports for all Library-created documents upon request'. The second clause has no eligibility test at all — it is on request.
   typical_annual_value_notes: Free.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.wsplibrary.ca/accessibility/
-  eligibility_url: https://www.wsplibrary.ca/accessibility/
-  contact_url: https://www.wsplibrary.ca/accessibility/
+  overview_url, eligibility_url, contact_url: https://www.wsplibrary.ca/accessibility/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2103,9 +1930,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: Verbatim, both limbs: 'If you have a support person, that person may attend a program with you at no extra charge.' and 'Visiting Library Service - If you are unable to come to the library in person, we can provide delivery of books to your home.' Neither limb states a diagnosis test.
   typical_annual_value_notes: Free; the support person's admission costs nothing.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.newmarketpl.ca/services/accessibility
-  eligibility_url: https://www.newmarketpl.ca/services/accessibility
-  contact_url: https://www.newmarketpl.ca/services/accessibility
+  overview_url, eligibility_url, contact_url: https://www.newmarketpl.ca/services/accessibility
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -2127,10 +1952,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   diagnosis_gate_notes: ⚠⚠ THE GATE IS CONJUNCTIVE AND THE 55 FLOOR MUST NEVER BE FLATTENED, verbatim: 'BE 55 OR OLDER with nutritional concerns; HAVE A PHYSICAL, EMOTIONAL, COGNITIVE, OR DEVELOPMENTAL DISABILITY; have difficulty shopping/cooking'. All three, not any. Against V1's population that leaves a 55-to-65 window and nothing below it. A row that drops the floor sends a 40-year-old to a door that will refuse them. ⭐ It passes the disability test because disability is REQUIRED here, not merely tolerated — unlike most meal services, where it appears only in a funder's registry record.
   typical_annual_value_notes: ⚠ NOT PUBLISHED — the organisation's own instruction is 'Call Circle of Care for list of pricing'. Cost is a phone question and this row does not guess at it.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.circleofcare.com/meals-on-wheels/
-  eligibility_url: https://www.circleofcare.com/meals-on-wheels/
-  apply_url: https://www.circleofcare.com/meals-on-wheels/
-  contact_url: https://www.circleofcare.com/meals-on-wheels/
+  overview_url, eligibility_url, apply_url, contact_url: https://www.circleofcare.com/meals-on-wheels/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2356,8 +2178,7 @@ LOCAL RESOURCES
   serves_municipalities: Barrie|Orillia|Hamilton|Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn|Oakville|Burlington|Milton|Halton Hills|Mississauga|Brampton|Caledon
   address: 2972 Islington Ave, Unit 2-5, Toronto, ON
   phone: 416-633-0614
-  overview_url: https://karis.org/
-  contact_url: https://karis.org/
+  overview_url, contact_url: https://karis.org/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2372,8 +2193,7 @@ LOCAL RESOURCES
   serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Mississauga|Brampton|Caledon|Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
   address: 222 Lesmill Road, Toronto, ON M3B 2T5
   phone: 1-833-775-3779
-  overview_url: https://www.kerrysplace.org/
-  contact_url: https://www.kerrysplace.org/
+  overview_url, contact_url: https://www.kerrysplace.org/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2388,8 +2208,7 @@ LOCAL RESOURCES
   serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill
   address: 927 Clark Avenue West, Thornhill, ON L4J 8G6
   phone: 905-889-6484
-  overview_url: https://www.reena.org/
-  contact_url: https://www.reena.org/
+  overview_url, contact_url: https://www.reena.org/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2405,9 +2224,7 @@ LOCAL RESOURCES
   administers_programs: prog_dso
   address: 240 Edward Street, Unit 3, Aurora, ON L4G 3S9
   phone: 1-855-277-2121
-  overview_url: https://yssn.ca/access-services/dso-cer/
-  intake_url: https://yssn.ca/access-services/dso-cer/
-  contact_url: https://yssn.ca/access-services/dso-cer/
+  overview_url, intake_url, contact_url: https://yssn.ca/access-services/dso-cer/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2424,9 +2241,7 @@ LOCAL RESOURCES
   parent_org: Your Support Services Network (YSSN)
   address: 240 Edward Street, Unit 3, Aurora, ON L4G 3S9
   phone: 1-855-277-2121
-  overview_url: https://yssn.ca/coordination-services/developmental-services/passport-program/
-  intake_url: https://yssn.ca/coordination-services/developmental-services/passport-program/
-  contact_url: https://yssn.ca/coordination-services/developmental-services/passport-program/
+  overview_url, intake_url, contact_url: https://yssn.ca/coordination-services/developmental-services/passport-program/
   last_verified_date: 2026-06-15
   confidence: high
 
@@ -2442,8 +2257,7 @@ LOCAL RESOURCES
   parent_org: Your Support Services Network (YSSN)
   address: 240 Edward Street, Unit 3, Aurora, ON L4G 3S9
   phone: 1-855-310-2673
-  overview_url: https://yssn.ca/
-  contact_url: https://yssn.ca/
+  overview_url, contact_url: https://yssn.ca/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2459,9 +2273,7 @@ LOCAL RESOURCES
   administers_programs: prog_ctn_equipment_loan|prog_ctn_family_fund|prog_ctn_family_fund_york
   address: Sites across York: Georgina (Keswick), Markham, Newmarket, Richmond Hill, Vaughan (Maple)
   phone: 1-866-377-0286
-  overview_url: https://www.ctnsy.ca/
-  intake_url: https://www.ctnsy.ca/
-  contact_url: https://www.ctnsy.ca/
+  overview_url, intake_url, contact_url: https://www.ctnsy.ca/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2476,8 +2288,7 @@ LOCAL RESOURCES
   serves_municipalities: Markham|Richmond Hill|Vaughan
   address: 101 Edward Avenue, Richmond Hill, ON L4C 5E5
   phone: 905-884-9110
-  overview_url: https://www.communitylivingyorksouth.ca/
-  contact_url: https://www.communitylivingyorksouth.ca/
+  overview_url, contact_url: https://www.communitylivingyorksouth.ca/
   last_verified_date: 2026-06-15
   confidence: high
 
@@ -2492,8 +2303,7 @@ LOCAL RESOURCES
   serves_municipalities: Newmarket|Aurora|East Gwillimbury|King|Whitchurch-Stouffville
   address: 575 Penrose Street, Newmarket, ON L3Y 1A5
   phone: 905-898-3000
-  overview_url: https://www.clcy.ca/
-  contact_url: https://www.clcy.ca/
+  overview_url, contact_url: https://www.clcy.ca/
   last_verified_date: 2026-06-15
   confidence: high
 
@@ -2508,9 +2318,7 @@ LOCAL RESOURCES
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
   address: 21 Dunlop Street, Suite 200, Richmond Hill, ON L4C 2M6
   phone: 1-888-365-5226
-  overview_url: https://clcyr.on.ca/
-  intake_url: https://clcyr.on.ca/
-  contact_url: https://clcyr.on.ca/
+  overview_url, intake_url, contact_url: https://clcyr.on.ca/
   last_verified_date: 2026-06-15
   confidence: high
 
@@ -2525,8 +2333,7 @@ LOCAL RESOURCES
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
   administers_programs: prog_ow|prog_york_housing_stability|prog_special_needs_resourcing
   phone: 1-877-464-9675
-  overview_url: https://www.york.ca/support/ontario-works
-  intake_url: https://www.york.ca/support/ontario-works
+  overview_url, intake_url: https://www.york.ca/support/ontario-works
   contact_url: https://www.york.ca/york-region/contact-us
   last_verified_date: 2026-06-16
   confidence: high
@@ -2541,9 +2348,8 @@ LOCAL RESOURCES
   geography_type: region
   serves_municipalities: Barrie|Orillia|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
   phone: 1-866-377-0286
-  overview_url: https://ysanetwork.ca/
+  overview_url, contact_url: https://ysanetwork.ca/
   intake_url: https://ysanetwork.ca/contact-us/
-  contact_url: https://ysanetwork.ca/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2559,9 +2365,8 @@ LOCAL RESOURCES
   administers_programs: prog_direct_funding
   address: 365 Bloor Street East, Suite 902, Toronto, ON M4W 3L4
   phone: 416-599-2458
-  overview_url: https://www.dfontario.ca/
+  overview_url, contact_url: https://www.dfontario.ca/
   intake_url: https://cilt.ca/programs-and-services/asac/asac-application-and-guide/
-  contact_url: https://www.dfontario.ca/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2594,8 +2399,7 @@ LOCAL RESOURCES
   address: 40 Samor Rd, Toronto, ON M6A 1J6
   phone: 416-633-5775
   overview_url: https://aptustc.com/
-  intake_url: https://aptustc.com/contact-us
-  contact_url: https://aptustc.com/contact-us
+  intake_url, contact_url: https://aptustc.com/contact-us
   last_verified_date: 2026-08-19
   confidence: high
 
@@ -2629,9 +2433,7 @@ LOCAL RESOURCES
   parent_org: York Region — Community and Health Services
   address: 17150 Yonge Street, Newmarket, ON L3Y 8V3
   phone: 1-888-703-5437
-  overview_url: https://www.york.ca/support/childrens-services/children-special-needs
-  intake_url: https://www.york.ca/support/childrens-services/children-special-needs
-  contact_url: https://www.york.ca/support/childrens-services/children-special-needs
+  overview_url, intake_url, contact_url: https://www.york.ca/support/childrens-services/children-special-needs
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2647,9 +2449,8 @@ LOCAL RESOURCES
   parent_org: Ontario Health atHome
   address: 11 Allstate Parkway, Suite 500, Markham, ON L3R 9T8 (corporate office)
   phone: 1-833-515-1234
-  overview_url: https://ontariohealthathome.ca/region/central/
+  overview_url, contact_url: https://ontariohealthathome.ca/region/central/
   intake_url: https://ontariohealthathome.ca/
-  contact_url: https://ontariohealthathome.ca/region/central/
   last_verified_date: 2026-08-21
   confidence: medium
 
@@ -2665,9 +2466,7 @@ LOCAL RESOURCES
   parent_org: Your Support Services Network (YSSN)
   address: 240 Edward Street, Unit 3, Aurora, ON L4G 3S9
   phone: 289-340-0348
-  overview_url: https://yssn.ca/access-services/streamlined-access/
-  intake_url: https://yssn.ca/access-services/streamlined-access/
-  contact_url: https://yssn.ca/access-services/streamlined-access/
+  overview_url, intake_url, contact_url: https://yssn.ca/access-services/streamlined-access/
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -2684,8 +2483,7 @@ LOCAL RESOURCES
   parent_org: March of Dimes Canada
   address: 13311 Yonge Street, Richmond Hill, ON L4E 3L6 (Suite 203 attendant services; Suite 202 employment services)
   phone: 905-773-7758
-  overview_url: https://cilt.ca/programs-and-services/asac/asac-application-and-guide/
-  intake_url: https://cilt.ca/programs-and-services/asac/asac-application-and-guide/
+  overview_url, intake_url: https://cilt.ca/programs-and-services/asac/asac-application-and-guide/
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -2700,9 +2498,8 @@ LOCAL RESOURCES
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
   address: 379 Church Street, Suite 402, Markham, ON L6B 0T1
   phone: 905-294-1008
-  overview_url: https://participationhouse.net/
+  overview_url, contact_url: https://participationhouse.net/
   intake_url: https://cilt.ca/programs-and-services/asac/asac-application-and-guide/
-  contact_url: https://participationhouse.net/
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -2732,9 +2529,7 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
-  overview_url: https://routescc.org/transportation
-  intake_url: https://routescc.org/transportation
-  contact_url: https://routescc.org/transportation
+  overview_url, intake_url, contact_url: https://routescc.org/transportation
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -2748,8 +2543,7 @@ LOCAL RESOURCES
   geography_type: region
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
   phone: 905-713-6596
-  overview_url: https://www.chats.on.ca/transportation
-  contact_url: https://www.chats.on.ca/transportation
+  overview_url, contact_url: https://www.chats.on.ca/transportation
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -2765,8 +2559,7 @@ LOCAL RESOURCES
   parent_org: Conseil scolaire Viamonde
   address: No York office — Academie de la Moraine, 13200 rue Yonge, Richmond Hill, ON L4E 2T2; Ecole secondaire Norval-Morrisseau, 51 rue Wright, Richmond Hill, ON L4C 4A2
   phone: 1-888-583-5383
-  overview_url: https://csviamonde.ca/services/enfance-en-difficulte
-  contact_url: https://csviamonde.ca/services/enfance-en-difficulte
+  overview_url, contact_url: https://csviamonde.ca/services/enfance-en-difficulte
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2782,8 +2575,7 @@ LOCAL RESOURCES
   parent_org: Conseil scolaire catholique MonAvenir
   address: No York office — head office Toronto (siege social); the York schools are the local contact
   phone: 1-877-646-9091
-  overview_url: https://cscmonavenir.ca/service-education-specialisee/
-  contact_url: https://cscmonavenir.ca/service-education-specialisee/
+  overview_url, contact_url: https://cscmonavenir.ca/service-education-specialisee/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2799,9 +2591,7 @@ LOCAL RESOURCES
   parent_org: York Region District School Board
   address: 60 Wellington Street West, Aurora, ON L4G 3H2
   phone: 905-727-0022
-  overview_url: https://www2.yrdsb.ca/student-support/special-education/transitions-hub
-  intake_url: https://www2.yrdsb.ca/student-support/special-education/transitions-hub
-  contact_url: https://www2.yrdsb.ca/student-support/special-education/transitions-hub
+  overview_url, intake_url, contact_url: https://www2.yrdsb.ca/student-support/special-education/transitions-hub
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -2817,8 +2607,7 @@ LOCAL RESOURCES
   parent_org: York Catholic District School Board
   address: 320 Bloomington Road West, Aurora, ON L4G 0M1
   phone: 905-713-1211
-  overview_url: https://www.ycdsb.ca/programs-services/special-education/
-  contact_url: https://www.ycdsb.ca/programs-services/special-education/
+  overview_url, contact_url: https://www.ycdsb.ca/programs-services/special-education/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2850,8 +2639,7 @@ LOCAL RESOURCES
   serves_municipalities: King|Aurora|Richmond Hill
   address: 15105 Yonge Street, Unit 105, Aurora, ON L4G 1M3
   phone: 905-727-6815
-  overview_url: https://hopehousehospice.com/how-we-help
-  intake_url: https://hopehousehospice.com/how-we-help
+  overview_url, intake_url: https://hopehousehospice.com/how-we-help
   contact_url: https://hopehousehospice.com/contact-us
   last_verified_date: 2026-08-20
   confidence: high
@@ -2867,9 +2655,8 @@ LOCAL RESOURCES
   serves_municipalities: Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville
   address: Newmarket, ON
   phone: 905-967-1500
-  overview_url: https://myhospice.ca/
+  overview_url, contact_url: https://myhospice.ca/
   intake_url: https://myhospice.ca/community-hospice/
-  contact_url: https://myhospice.ca/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2884,9 +2671,7 @@ LOCAL RESOURCES
   serves_municipalities: Richmond Hill|Markham|Vaughan|Aurora|King
   address: Richmond Hill, ON
   phone: 905-737-9308
-  overview_url: https://hillhousehospice.com/
-  intake_url: https://hillhousehospice.com/
-  contact_url: https://hillhousehospice.com/
+  overview_url, intake_url, contact_url: https://hillhousehospice.com/
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -2901,9 +2686,7 @@ LOCAL RESOURCES
   serves_municipalities: Georgina|East Gwillimbury
   address: Unit C, PO Box 721, Sutton West, ON L0E 1R0
   phone: 905-722-9333
-  overview_url: https://hospicegeorgina.com/
-  intake_url: https://hospicegeorgina.com/
-  contact_url: https://hospicegeorgina.com/
+  overview_url, intake_url, contact_url: https://hospicegeorgina.com/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2918,9 +2701,8 @@ LOCAL RESOURCES
   serves_municipalities: Vaughan|King
   address: 9383 Islington Avenue, Vaughan, ON L4H 3G7
   phone: 905-850-6266
-  overview_url: https://hospicevaughan.com/
+  overview_url, contact_url: https://hospicevaughan.com/
   intake_url: https://hospicevaughan.com/community-services/
-  contact_url: https://hospicevaughan.com/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2935,9 +2717,7 @@ LOCAL RESOURCES
   serves_municipalities: Markham|Whitchurch-Stouffville|Richmond Hill
   address: 5762 Highway 7, Markham, ON L3P 1A8
   phone: 905-472-4128
-  overview_url: https://evgcares.org/
-  intake_url: https://evgcares.org/
-  contact_url: https://evgcares.org/
+  overview_url, intake_url, contact_url: https://evgcares.org/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2953,9 +2733,7 @@ LOCAL RESOURCES
   parent_org: Bereaved Families of Ontario
   address: York Region, ON
   phone: 1-855-310-2673
-  overview_url: https://bfoyr.com/
-  intake_url: https://bfoyr.com/
-  contact_url: https://bfoyr.com/
+  overview_url, intake_url, contact_url: https://bfoyr.com/
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -2971,9 +2749,7 @@ LOCAL RESOURCES
   parent_org: Special Olympics Ontario
   address: York Region, ON
   phone: 905-898-1676
-  overview_url: https://www1.specialolympicsontario.com/districts/greater-toronto-area/
-  intake_url: https://www1.specialolympicsontario.com/districts/greater-toronto-area/
-  contact_url: https://www1.specialolympicsontario.com/districts/greater-toronto-area/
+  overview_url, intake_url, contact_url: https://www1.specialolympicsontario.com/districts/greater-toronto-area/
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -2987,9 +2763,7 @@ LOCAL RESOURCES
   geography_type: municipal
   serves_municipalities: Markham|Richmond Hill|Vaughan
   address: R. J. Clatworthy Arena, Markham, ON
-  overview_url: https://islanderssledgehockey.ca/
-  intake_url: https://islanderssledgehockey.ca/
-  contact_url: https://islanderssledgehockey.ca/
+  overview_url, intake_url, contact_url: https://islanderssledgehockey.ca/
   last_verified_date: 2026-08-20
   confidence: medium
 

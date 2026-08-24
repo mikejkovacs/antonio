@@ -98,11 +98,10 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: No diagnosis gate. Eligibility is functional — decided case by case on whether a disability prevents you from using conventional transit (MiWay, Brampton Transit, Caledon transit) some or all of the time. A registered health professional completes part of the application; an in-person or virtual assessment may be requested. Three eligibility categories: unconditional, conditional, temporary. ⚠ THE SENTENCE THE ROW WAS MISSING, and it is the most important one on the page for a caregiver's expectations, verbatim: 'Having a disability doesn't automatically qualify you for TransHelp. We decide who's eligible for TransHelp on a case-by-case basis. This means we'll look at your disability plus other factors to see if you qualify. We do not base eligibility on: Your age. […]
   typical_annual_value_notes: Flat fare $3.75 one way / $7.50 return; monthly pass $124; $37.50 prepayment opens an account. Discounted taxi vouchers available to registered riders.
   application_lifecycle: one_time
-  overview_url: https://peelregion.ca/transhelp
+  overview_url, contact_url: https://peelregion.ca/transhelp
   amount_url: https://peelregion.ca/transhelp/fares-payments
   eligibility_url: https://peelregion.ca/transhelp/eligibility-categories-application-guidelines/transhelp-eligibility-application-guidelines
   apply_url: https://peelregion.ca/services/transhelp-eligibility
-  contact_url: https://peelregion.ca/transhelp
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -126,11 +125,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   typical_annual_value_notes: 50% discount on conventional transit fares for 12 months, renewable. Dollar value depends on ridership; applied to PRESTO. ⚠ SINGLE FARES ARE NOW INCLUDED — extended from monthly-passes-only to single fares effective 2026-04-01, which is the change that makes it usable for someone who travels a few times a week rather than daily.
   application_lifecycle: periodic
   renewal_interval_years: 1
-  overview_url: https://peelregion.ca/services/bus-fare-discounts
-  amount_url: https://peelregion.ca/services/bus-fare-discounts
-  eligibility_url: https://peelregion.ca/services/bus-fare-discounts
-  apply_url: https://peelregion.ca/services/bus-fare-discounts
-  contact_url: https://peelregion.ca/services/bus-fare-discounts
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://peelregion.ca/services/bus-fare-discounts
   action_url: https://peelregion.my.site.com/resident/s/affordable-transit
   funding_period_rules: Decisions take up to 20 business days — the first thing anyone asks and the row was silent on it. Approval runs 12 months and is renewable.
   last_verified_date: 2026-08-20
@@ -156,9 +151,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   typical_annual_value_notes: Rent geared to income (typically ~30% of household income) instead of market rent; value varies by income and unit. Wait times often several years. ⚠ FIVE SUBSIDY TYPES, NOT ONE — and one of them is a PORTABLE subsidy that moves with the person rather than being attached to a unit. That is a materially different product: it changes what waiting means, what a move costs, and whether an accessible unit has to be found before help can start. Ask Peel Housing (905-453-1300) which subsidy types you are being considered for, not just 'am I on the list'. 2026 income limits are now published on the Region's page.
   application_lifecycle: one_time
   overview_url: https://peelregion.ca/housing-social-support/housing-subsidy
-  eligibility_url: https://peelregion.ca/housing-social-support/housing-subsidy/applying-housing-subsidy
-  apply_url: https://peelregion.ca/housing-social-support/housing-subsidy/applying-housing-subsidy
-  contact_url: https://peelregion.ca/housing-social-support/housing-subsidy/applying-housing-subsidy
+  eligibility_url, apply_url, contact_url: https://peelregion.ca/housing-social-support/housing-subsidy/applying-housing-subsidy
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -184,8 +177,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   typical_annual_value_notes: $275 credit per eligible family member per year toward City of Mississauga recreation/culture registrations. Reapply annually. Income thresholds carry an explicit 'Effective May 1, 2026' label on the City's page — so the annual re-verification trigger is May 1, not a calendar guess.
   application_lifecycle: periodic
   renewal_interval_years: 1
-  overview_url: https://www.mississauga.ca/recreation-and-sports/sports-and-activities/assistance-programs/active-assist/
-  eligibility_url: https://www.mississauga.ca/recreation-and-sports/sports-and-activities/assistance-programs/active-assist/
+  overview_url, eligibility_url: https://www.mississauga.ca/recreation-and-sports/sports-and-activities/assistance-programs/active-assist/
   apply_url: https://forms.mississauga.ca/activeassist
   contact_url: https://www.mississauga.ca/recreation-and-sports/contact-recreation-and-sports/
   last_verified_date: 2026-08-20
@@ -213,10 +205,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   typical_annual_value_notes: $275 credit per eligible family member (e.g. a family of four = $1,100) toward registered programs, drop-ins, camps, and select memberships. Enrolment lasts two years before reapplication.
   application_lifecycle: periodic
   renewal_interval_years: 2
-  overview_url: https://www.brampton.ca/EN/residents/Recreation/Active-Assist
-  eligibility_url: https://www.brampton.ca/EN/residents/Recreation/Active-Assist
-  apply_url: https://www.brampton.ca/EN/residents/Recreation/Active-Assist
-  contact_url: https://www.brampton.ca/EN/residents/Recreation/Active-Assist
+  overview_url, eligibility_url, apply_url, contact_url: https://www.brampton.ca/EN/residents/Recreation/Active-Assist
   action_url: https://www.brampton.ca/EN/residents/Recreation/Connections/Documents/ActiveAssist%20-Program-Application-Form.pdf
   last_verified_date: 2026-08-20
   confidence: medium
@@ -239,8 +228,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: No disability requirement. Income-/need-based emergency housing help; disability-relevant as caregivers in housing crisis commonly route here (ODSP recipients eligible).
   typical_annual_value_notes: No dollar amounts published. One-time and need-determined: not guaranteed — eligibility is based on need.
   application_lifecycle: one_time
-  overview_url: https://peelregion.ca/housing-social-support/financial-social-support/keep-housing-avoid-eviction
-  eligibility_url: https://peelregion.ca/housing-social-support/financial-social-support/keep-housing-avoid-eviction
+  overview_url, eligibility_url: https://peelregion.ca/housing-social-support/financial-social-support/keep-housing-avoid-eviction
   apply_url: https://peelregion.ca/housing-social-support/help-housing
   appeal_window: N/A (discretionary).
   retroactive_window: N/A (pays existing arrears by nature).
@@ -297,9 +285,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   typical_annual_value_notes: THREE AMOUNTS, ONE PROGRAMME — you apply once, at your own municipality, and one rebate offsets the municipal, Regional and school-board portions of your bill. Caledon $1,050 · Brampton $590.00 for the 2026 tax year (indexed annually to the Toronto CPI since 2023) · Mississauga $400.00 base PLUS annual indexing to the Blended Tax Impact since 2018 (By-law 0056-2010; application form Rev. 2026-04). ⚠ Mississauga's amount is PUBLISHED AS A FORMULA, NOT A FIGURE, which is why searching for a number finds nothing — a Mississauga homeowner on ODSP is looking at roughly $400 indexed since 2018, not at an unknown. Only the current indexed dollar figure needs a phone call: 311 / 905-615-4311 / tax@mississauga.ca. Council sets the amounts annually, which is why they move — not a reason to publish none.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://peelregion.ca/housing-social-support/financial-social-support/apply-rebate-your-property-taxes
-  eligibility_url: https://peelregion.ca/housing-social-support/financial-social-support/apply-rebate-your-property-taxes
-  apply_url: https://peelregion.ca/housing-social-support/financial-social-support/apply-rebate-your-property-taxes
+  overview_url, eligibility_url, apply_url: https://peelregion.ca/housing-social-support/financial-social-support/apply-rebate-your-property-taxes
   appeal_window: N/A (resubmit to the municipal tax dept).
   retroactive_window: Current tax year only — apply before Dec 31; no retroactive multi-year rebate.
   funding_period_rules: Annual; amount Council-set each year; one application per tax year, deadline Dec 31.
@@ -327,9 +313,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Gate is ODSP receipt (Peel residents currently on ODSP), not a specific diagnosis. Covered items skew physical/mobility (grab bars, lifts, commodes) but eligibility is via ODSP status.
   typical_annual_value_notes: No dollar limits disclosed. Discretionary, last-resort: considered only after other sources (ADP, March of Dimes, VON, CNIB) are exhausted.
   application_lifecycle: one_time
-  overview_url: https://peelregion.ca/services/disability-additional-benefits
-  eligibility_url: https://peelregion.ca/services/disability-additional-benefits
-  apply_url: https://peelregion.ca/services/disability-additional-benefits
+  overview_url, eligibility_url, apply_url: https://peelregion.ca/services/disability-additional-benefits
   appeal_window: N/A (discretionary; internal review via caseworker).
   retroactive_window: Pre-approval is required and the Region says so explicitly: if you buy the item first you will NOT be reimbursed. Last resort after other coverage is exhausted.
   funding_period_rules: Per-request, discretionary, as-needed; no fixed annual cap published.
@@ -356,8 +340,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   typical_annual_value_notes: Direct service, not a cash benefit. PSW/support-worker admission to drop-ins is free; inclusion support staff for registered programs at no extra charge on request (2-week notice).
   application_lifecycle: ongoing_reimbursement
   overview_url: https://www.caledon.ca/en/living-here/recreation-programs.aspx
-  eligibility_url: https://www.caledon.ca/en/living-here/inclusive-recreation-services.aspx
-  apply_url: https://www.caledon.ca/en/living-here/inclusive-recreation-services.aspx
+  eligibility_url, apply_url: https://www.caledon.ca/en/living-here/inclusive-recreation-services.aspx
   appeal_window: N/A
   retroactive_window: N/A
   funding_period_rules: ⚠ THREE DIFFERENT DEADLINES, AND MISSING ONE MEANS EXCLUSION, NOT DELAY: the Participant Profile and support request must be in 2 WEEKS before a course, 1 WEEK before a seasonal camp, and BY THE START OF JUNE for summer camps — late or incomplete means entry is denied. The June cut-off is the one a family misses in April without knowing it exists. Ongoing support is also RATIONED: 'inclusion support may be requested for one course per season (i.e., spring, summer, fall, winter), based on staff availability.' All subject to staff availability.
@@ -385,10 +368,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Region of Peel, verbatim: 'Offers permanent housing, room and board, personal support, and assistance with activities of daily living for vulnerable adults with limited financial resources' and 'Specifically designed for those who do not qualify for long-term care… individuals with serious mental illness… those in need of 24-hour supportive care'. The two streams' own target sentences (healthline record 60280): HWS 'is for adults who need supportive housing with daily living assistance in a home-like setting'; CHO 'is for adults living with mental health challenges who want stable, safe, and affordable housing with person-centred, goal-focused supports in their own community'. Index age band 18-70. […]
   typical_annual_value_notes: PHONE — the resident charge is NOT PUBLISHED anywhere. All five surfaces searched 2026-08-20 (Region page, healthline, shipshey.ca, peel.cioc.ca, centralwesthealthline): 'per diem' returns zero. The only fee statement is 'Fees: Rent-geared-to-income', and cioc adds a rule with no number — 'The tenants in the program pay their rent based on their income. The homeowner provides meals, snacks, and boarding… Fee assistance available.' Ask Oliver House 519-927-5285 (Mon-Fri 8:30-4:30): what does an HWS resident pay per month, is it a per-diem or a share of income, is there a maximum, what happens on ODSP (is it taken from the board-and-lodge rate, does the resident keep a comfort allowance), and what is the current HWS wait?
   application_lifecycle: one_time
-  overview_url: https://www.peelregion.ca/housing-social-support/homeless-support/transitional-housing
-  eligibility_url: https://www.peelregion.ca/housing-social-support/homeless-support/transitional-housing
-  apply_url: https://www.peelregion.ca/housing-social-support/homeless-support/transitional-housing
-  contact_url: https://www.peelregion.ca/housing-social-support/homeless-support/transitional-housing
+  overview_url, eligibility_url, apply_url, contact_url: https://www.peelregion.ca/housing-social-support/homeless-support/transitional-housing
   funding_period_rules: Permanent housing, not time-limited. Waitlist when full.
   program_mechanics: Same building, two application systems. HWS (Region stream): application by email or fax to the home -> initial screening against programme criteria -> intake assessment -> tour -> waitlist if full. CHO (SHIP stream): SHIP's website, orange 'Apply' button, housing application form, select 'Oliver House' under Housing Preferences. A family that emails the home for a CHO bed never reaches the waitlist; a family that goes through SHIP for an HWS bed is in the wrong queue.
   last_verified_date: 2026-08-20
@@ -412,11 +392,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim: 'Respite care is appropriate for adults who are frail, living with dementia, a disability, chronic illness, or other conditions. They are required to be 18 years or older and have a valid Ontario health card.' A seniors-NAMED programme with a functional gate — the disability hook is on the page, and there is no upper age bound.
   typical_annual_value_notes: $82.04 per day (Region's published rate, live 2026-08-20; 'Fees are reviewed and updated annually').
   application_lifecycle: periodic
-  overview_url: https://www.peelregion.ca/services/respite-care
-  amount_url: https://www.peelregion.ca/services/respite-care
-  eligibility_url: https://www.peelregion.ca/services/respite-care
-  apply_url: https://www.peelregion.ca/services/respite-care
-  contact_url: https://www.peelregion.ca/services/respite-care
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://www.peelregion.ca/services/respite-care
   funding_period_rules: Peel Manor 7 nights min / 2 weeks max, first stay 2 nights; Vera M. Davis 13 nights min and Adult Day Services clients only.
   last_verified_date: 2026-08-20
   confidence: high
@@ -439,11 +415,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim: 'Adults who are having trouble with at-home facilities are eligible. This could include seniors, people with disabilities or individuals recovering from an illness, accident, or surgical procedure.' And the caregiver-facing sentence that justifies the row: 'The program also supports caregivers who can't help their loved ones to bathe at home because of their own physical or health limitations, their loved ones physical limitations, or inadequate bathroom facilities in their home.'
   typical_annual_value_notes: $10.56 per one-hour appointment; 'Fees are reviewed annually.'
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.peelregion.ca/services/bathing-assistance-program
-  amount_url: https://www.peelregion.ca/services/bathing-assistance-program
-  eligibility_url: https://www.peelregion.ca/services/bathing-assistance-program
-  apply_url: https://www.peelregion.ca/services/bathing-assistance-program
-  contact_url: https://www.peelregion.ca/services/bathing-assistance-program
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://www.peelregion.ca/services/bathing-assistance-program
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -467,9 +439,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   typical_annual_value_notes: No dollar figures published by the Region. THE VOLUME FACT, from Peel Council reporting: COHB reached 31 households in 2024 against a centralized waiting list of 32,329. Two Council PDFs from the 2025-11-13 meeting disagree on other subsidy counts (88/174 vs 92/170) but COHB = 31 and CASP = 260 are identical in both. A benefit that exists and effectively never arrives is a different answer from a benefit that exists.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.peelregion.ca/housing-social-support/financial-social-support/canada-ontario-housing-benefit
-  eligibility_url: https://www.peelregion.ca/housing-social-support/financial-social-support/canada-ontario-housing-benefit
-  contact_url: https://www.peelregion.ca/housing-social-support/financial-social-support/canada-ontario-housing-benefit
+  overview_url, eligibility_url, contact_url: https://www.peelregion.ca/housing-social-support/financial-social-support/canada-ontario-housing-benefit
   funding_period_rules: Annual renewal application required to continue.
   last_verified_date: 2026-08-20
   confidence: high
@@ -495,10 +465,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   typical_annual_value_high: 900
   typical_annual_value_notes: Verbatim: 'You purchase a $40 book of taxi vouchers for only $25' and 'You may buy a maximum of 5 books per month' — a 37.5% discount, up to $200 of travel for $125 a month, so $900/yr of subsidy at the cap. Denominations $1/$2/$5, combinable with cash; NO CHANGE IS GIVEN if you pay in vouchers only.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.peelregion.ca/transhelp/fares-payments/taxi-vouchers
-  amount_url: https://www.peelregion.ca/transhelp/fares-payments/taxi-vouchers
-  eligibility_url: https://www.peelregion.ca/transhelp/fares-payments/taxi-vouchers
-  apply_url: https://www.peelregion.ca/transhelp/fares-payments/taxi-vouchers
+  overview_url, amount_url, eligibility_url, apply_url: https://www.peelregion.ca/transhelp/fares-payments/taxi-vouchers
   contact_url: https://www.peelregion.ca/transhelp/fares-payments
   funding_period_rules: Maximum 5 books per calendar month.
   last_verified_date: 2026-08-20
@@ -523,10 +490,8 @@ LOCAL PROGRAMS — REGION OF PEEL
   typical_annual_value_notes: Free.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.mississauga.ca/services-and-programs/fire-and-emergency/register-as-a-vulnerable-person/
-  eligibility_url: https://www.mississauga.ca/services-and-programs/fire-and-emergency/register-as-a-vulnerable-person/
+  overview_url, eligibility_url, contact_url: https://www.mississauga.ca/services-and-programs/fire-and-emergency/register-as-a-vulnerable-person/
   apply_url: https://www.mississauga.ca/services-and-programs/fire-and-emergency/register-as-a-vulnerable-person/vulnerable-person-registry-form/
-  contact_url: https://www.mississauga.ca/services-and-programs/fire-and-emergency/register-as-a-vulnerable-person/
   funding_period_rules: Registration lapses 12 months after submission; no reminder is sent; no mid-year edits.
   last_verified_date: 2026-08-20
   confidence: high
@@ -550,10 +515,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   typical_annual_value_notes: Free.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.brampton.ca/EN/residents/Fire-Emergency-Services/Pages/special-care-form.aspx
-  eligibility_url: https://www.brampton.ca/EN/residents/Fire-Emergency-Services/Pages/special-care-form.aspx
-  apply_url: https://www.brampton.ca/EN/residents/Fire-Emergency-Services/Pages/special-care-form.aspx
-  contact_url: https://www.brampton.ca/EN/residents/Fire-Emergency-Services/Pages/special-care-form.aspx
+  overview_url, eligibility_url, apply_url, contact_url: https://www.brampton.ca/EN/residents/Fire-Emergency-Services/Pages/special-care-form.aspx
   funding_period_rules: Form retained 12 months; updates accepted mid-year via the Updated Form toggle.
   last_verified_date: 2026-08-20
   confidence: high
@@ -576,10 +538,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim: 'A person can be registered by a parent, guardian, caregiver or someone with Power of Attorney (or similar authority). Individuals eligible for the VPR include, but are not limited to those who: Live in, attend school/daycare/work or often visit Brampton or Mississauga · Are Autistic, on the Autism Spectrum, living with Dementia/Alzheimer's Disease or other related disorders · Wander or get lost and cannot communicate or return to safety on their own'. 'Include, but are not limited to' — the list is illustrative, not exhaustive.
   typical_annual_value_notes: Free.
   application_lifecycle: one_time
-  overview_url: https://www.peelpolice.ca/reporting-records/vulnerable-persons-registry/
-  eligibility_url: https://www.peelpolice.ca/reporting-records/vulnerable-persons-registry/
-  apply_url: https://www.peelpolice.ca/reporting-records/vulnerable-persons-registry/
-  contact_url: https://www.peelpolice.ca/reporting-records/vulnerable-persons-registry/
+  overview_url, eligibility_url, apply_url, contact_url: https://www.peelpolice.ca/reporting-records/vulnerable-persons-registry/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -601,11 +560,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Operator's own site, verbatim: 'Project Lifesaver Caledon and Dufferin County helps families to locate individuals who may wander as a result of a cognitive impairment. This service is suitable for individuals living with Alzheimer's disease, Autism, Down Syndrome, acquired brain injury or other kinds of cognitive disability.' And the route in, verbatim: 'This program applies to people with a history of wandering or who have been deemed by a health care provider as someone that may wander due to cognitive disability or impairment.' ⚠ CORRECTION: the healthline record says 'physician'; the operator says HEALTH CARE PROVIDER — an NP, OT or nurse counts, which is the difference between a six-week wait for a doctor's appointment and a same-week letter. […]
   typical_annual_value_notes: ⚠ COSTS THE FAMILY MONEY. $400 initial charge to PURCHASE the transmitter (the healthline says 'to lease' — the operator's own page says purchase, and that changes whether it is recoverable, whether a funder could cover it as a capital cost, and what happens if you withdraw), plus roughly $10 a month for batteries. 'A subsidy may be available for low income participants' — unquantified on the operator's own page. PHONE 905-857-7651 and ask what the subsidy actually is before assuming the $400 is a barrier.
   application_lifecycle: one_time
-  overview_url: https://cmow.org/project-lifesaver/
-  amount_url: https://cmow.org/project-lifesaver/
-  eligibility_url: https://cmow.org/project-lifesaver/
-  apply_url: https://cmow.org/project-lifesaver/
-  contact_url: https://cmow.org/project-lifesaver/
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://cmow.org/project-lifesaver/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -627,10 +582,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Eligibility-free by design. Scope sentence, verbatim: 'Special Needs Information Peel is a free information service in Peel Region with information on services related to Autism, Dual Diagnosis, Mental Health, Respite, Child Protection, Behavior Management, Infant Development and Special Needs for children, youth and adults. Types of information available include types of service, eligibility criteria, locations of agencies, areas served, hours of service and program costs. Interpretive services are available.'
   typical_annual_value_notes: Free. 'Fees: None.'
   application_lifecycle: one_time
-  overview_url: https://www.snipeel.ca/
-  eligibility_url: https://www.snipeel.ca/
-  apply_url: https://www.snipeel.ca/
-  contact_url: https://www.snipeel.ca/
+  overview_url, eligibility_url, apply_url, contact_url: https://www.snipeel.ca/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -653,8 +605,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim: 'Kids Pathways Peel provides resource coordination for children and youth from 0-18 with special needs, living in Brampton, Caledon, and Mississauga.' Eligibility field, verbatim: 'Ages: 18 year(s) and under. 18-21 Supports provided to children still attending full time education.' No diagnosis is required — 'special needs' is the gate.
   typical_annual_value_notes: Free. 'Fees: None.'
   application_lifecycle: one_time
-  overview_url: https://infopeel.ca/kpp/
-  eligibility_url: https://infopeel.ca/kpp/
+  overview_url, eligibility_url: https://infopeel.ca/kpp/
   apply_url: https://infopeel.ca/kppref/
   contact_url: https://infopeel.ca/kppcontact/
   last_verified_date: 2026-08-20
@@ -678,10 +629,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim: 'Respite care is a family support service that promotes active living and provides temporary relief from the physical and emotional demands involved in caring for a family member who has a disability' and 'To develop and maintain a coherent access process for families of children and adults requiring respite options.' No age gate, no diagnosis gate, no eligibility test to use the database.
   typical_annual_value_notes: The database is free — verbatim, 'There is no charge for the use of the database.' What you pay the worker is between you and them. The funding sources CDRCP itself names on the page are the ones to pair it with: ACSD, SSAH (up to age 18), Passport, ODSP, the Incontinence Supplies Grant, RDSP, OHIP and the CCB.
   application_lifecycle: one_time
-  overview_url: https://infopeel.ca/respite/
-  eligibility_url: https://infopeel.ca/respite/
-  apply_url: https://infopeel.ca/respite/
-  contact_url: https://infopeel.ca/respite/
+  overview_url, eligibility_url, apply_url, contact_url: https://infopeel.ca/respite/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -704,10 +652,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: No disability test. Verbatim, under the Region's own heading 'Supporting child development': 'If you have questions about your child's development, you can connect privately with an EarlyON Resource Consultant to discuss your child's needs and be referred to needed resources. Connect with an EarlyON Resource Consultant at 905-795-3527, extension 3550.' Ages: children 6 years and younger. ⚠ The sweep attributed the sentence 'Developmental support through EarlyON Resource Consultants' to this page; that sentence is not on it (full text pulled 2026-08-20). The phone number and extension ARE exact.
   typical_annual_value_notes: Free — 'Free, high-quality registered programs.'
   application_lifecycle: one_time
-  overview_url: https://www.peelregion.ca/children-parenting/earlyon-child-family-centres
-  eligibility_url: https://www.peelregion.ca/children-parenting/earlyon-child-family-centres
-  apply_url: https://www.peelregion.ca/children-parenting/earlyon-child-family-centres
-  contact_url: https://www.peelregion.ca/children-parenting/earlyon-child-family-centres
+  overview_url, eligibility_url, apply_url, contact_url: https://www.peelregion.ca/children-parenting/earlyon-child-family-centres
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -729,8 +674,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim: 'Our clients are individuals with developmental disabilities (including Autism Spectrum Disorder and individuals with a Dual Diagnosis) experiencing behavioural difficulties. They must be over the age of two and live in the Region of Peel.' ⚠ THE NUMERIC GATE, verbatim: 'Children under the age of 18 years of age must have either a developmental disability (IQ of 70 or lower based on psychological assessment) or an autism spectrum disorder with or without a developmental disability.' ⚠ ADULTS, verbatim: '18 years & older and must be eligible by the Developmental Services Ontario (DSO). […]
   typical_annual_value_notes: Free — 'Fees: None' (peel.cioc.ca CDR0049, last full update 2026-06-10).
   application_lifecycle: one_time
-  overview_url: https://www.peelbehaviouralservices.ca/services
-  eligibility_url: https://www.peelbehaviouralservices.ca/services
+  overview_url, eligibility_url: https://www.peelbehaviouralservices.ca/services
   apply_url: https://www.peelbehaviouralservices.ca/referrals
   contact_url: https://www.peelbehaviouralservices.ca/contact-us
   funding_period_rules: Typically 3-6 months of service. New referrals paused as of 2026-08-20.
@@ -756,8 +700,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim: 'All adult clients must reside in the Peel region and been deemed eligible for services through Developmental Services Ontario (DSO).' · 'Our clients are adults 18 years of age and up who would benefit from learning preventative sexual health education.' · 'Referral for this program must be completed by DSO directly.' A family cannot self-refer: DSO Central West eligibility first, then a DSO referral. ⚠ THE SEVEN-CATEGORY EXCLUSION LIST, verbatim, and it is a routing fact of the first order because it is invisible in every index: the programme 'does not provide services to individuals that are engaging in or have been diagnosed as having the following concerns: • People who are currently supervised by probation or parole for a sexual offence • Have pending charges or are awaiting […]
   typical_annual_value_notes: PHONE — cost is NOT PUBLISHED anywhere on the provider's site. Do NOT infer it is free even though the agency's cioc record says 'Fees: None' at organisation level. Ask 905-712-4124 ext 2201: is there any cost to the family or against Passport/OAP funding; with referrals paused, can DSO still submit to hold a wait-list place; and is it delivered one-to-one or in a group.
   application_lifecycle: one_time
-  overview_url: https://www.peelbehaviouralservices.ca/services
-  eligibility_url: https://www.peelbehaviouralservices.ca/services
+  overview_url, eligibility_url: https://www.peelbehaviouralservices.ca/services
   apply_url: https://www.peelbehaviouralservices.ca/referrals
   contact_url: https://www.peelbehaviouralservices.ca/contact-us
   funding_period_rules: New referrals paused as of 2026-08-20; refresh trigger on the provider's own reopening notice.
@@ -783,8 +726,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim: 'TAKE CHARGE GROUPS (Ages 10 to 17) … The Take Charge program is a partnership with Karis Disability Services (Karis) as well. Clients must have a diagnosis of ASD and be between the ages of 10 and 17. Services are delivered in a group format at the Karis location. The objective of the group is to provide respite for family members and skill development for individuals with ASD.' ⚠ The register carried the ASD gate but NO AGE BAND; 10-17 is on the page. Focus topics: 'Getting Along with Others, Making Friends, Relationships & Boundaries.'
   typical_annual_value_notes: PHONE — cost is not published, and neither is the referral route for this programme specifically (unlike the sexual-health programme, which names DSO). Ask 905-712-4124 ext 2201 what it costs and who submits the referral.
   application_lifecycle: periodic
-  overview_url: https://www.peelbehaviouralservices.ca/services
-  eligibility_url: https://www.peelbehaviouralservices.ca/services
+  overview_url, eligibility_url: https://www.peelbehaviouralservices.ca/services
   apply_url: https://www.peelbehaviouralservices.ca/referrals
   contact_url: https://www.peelbehaviouralservices.ca/contact-us
   funding_period_rules: Runs as scheduled cohorts; the 2026 schedule is published.
@@ -810,8 +752,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim: 'Peel Behavioural Services and Karis Disability Services work in partnership in providing therapeutic respite services to a limited number of identified children. All clients have a diagnosed developmental disability and are between the ages of 2 and 17 years.' The 'limited number of identified children' clause is the capacity caveat and it is on the page — this is an allocated service, not an open one.
   typical_annual_value_notes: Not published; the agency's cioc record gives 'Fees: None' at organisation level. Confirm on the referral call.
   application_lifecycle: one_time
-  overview_url: https://www.peelbehaviouralservices.ca/services
-  eligibility_url: https://www.peelbehaviouralservices.ca/services
+  overview_url, eligibility_url: https://www.peelbehaviouralservices.ca/services
   apply_url: https://www.peelbehaviouralservices.ca/referrals
   contact_url: https://www.peelbehaviouralservices.ca/contact-us
   last_verified_date: 2026-08-20
@@ -836,8 +777,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim, 2026-08-20: 'Clients must be between the ages of 18-27. Clients must be participating in day or work programs within Community Living Mississauga and Brampton-Caledon Community Living.' ⚠ CORRECTION, both sides: the critic and the register recorded this as 'within Community Living Mississauga' alone and called it the row's load-bearing sentence — 'a closed door for non-CLM families'. The door is half again as wide: BCCL day-programme participants in Brampton or Caledon also qualify. Two verifiers reached the correction independently on the same day.
   typical_annual_value_notes: Not published; organisation-level cioc record gives 'Fees: None'.
   application_lifecycle: one_time
-  overview_url: https://www.peelbehaviouralservices.ca/services
-  eligibility_url: https://www.peelbehaviouralservices.ca/services
+  overview_url, eligibility_url: https://www.peelbehaviouralservices.ca/services
   apply_url: https://www.peelbehaviouralservices.ca/referrals
   contact_url: https://www.peelbehaviouralservices.ca/contact-us
   last_verified_date: 2026-08-20
@@ -861,8 +801,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim: 'The focus of this workshop is to provide guidance to individuals with a developmental disability on social issues. Topics may include: Feelings, Relationships, Hygiene, Private vs. Public, Getting to Know Others, Enjoying Free Time and Tips for on the Job.' Age band is not published for the group; the workshops page says only 'The age and composition of the client group is determined by enrollment.' The agency-level gate applies: developmental disability (including ASD and dual diagnosis), over 2, resident of the Region of Peel.
   typical_annual_value_notes: PHONE — neither cost nor session dates are published. 905-712-4124 ext 2201.
   application_lifecycle: periodic
-  overview_url: https://www.peelbehaviouralservices.ca/9-workshops/15-clientgroup-sessions
-  eligibility_url: https://www.peelbehaviouralservices.ca/9-workshops/15-clientgroup-sessions
+  overview_url, eligibility_url: https://www.peelbehaviouralservices.ca/9-workshops/15-clientgroup-sessions
   apply_url: https://www.peelbehaviouralservices.ca/referrals
   contact_url: https://www.peelbehaviouralservices.ca/contact-us
   funding_period_rules: Runs only when enrolment and staffing allow.
@@ -887,8 +826,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim: 'This workshop is designed for individuals with a developmental disability who could benefit from learning and practicing how to stay calm and how to respond constructively in stressful situations. The age and composition of the client group is determined by enrollment.'
   typical_annual_value_notes: PHONE — neither cost nor session dates are published. 905-712-4124 ext 2201.
   application_lifecycle: periodic
-  overview_url: https://www.peelbehaviouralservices.ca/9-workshops/15-clientgroup-sessions
-  eligibility_url: https://www.peelbehaviouralservices.ca/9-workshops/15-clientgroup-sessions
+  overview_url, eligibility_url: https://www.peelbehaviouralservices.ca/9-workshops/15-clientgroup-sessions
   apply_url: https://www.peelbehaviouralservices.ca/referrals
   contact_url: https://www.peelbehaviouralservices.ca/contact-us
   funding_period_rules: Runs only when enrolment and staffing allow.
@@ -913,8 +851,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: No diagnosis gate. Verbatim: 'The SmartStart Hub at ErinoakKids is for those not sure what their child's needs may be, or what services are available, but it is not the only way to access children's services. Families do not have to go through the Hub to access ErinoakKids/community programs.' ⚠ The usual 'birth to 19, or 21 if in school' sentence is NOT on this page (searched 2026-08-20) — that is the standard provincial band but do not attribute it to this source.
   typical_annual_value_notes: Verbatim, with the qualifier the sweep dropped: 'There is no fee to connect with the SmartStart Hub at ErinoakKids. The initial, exploratory conversation will help determine appropriate and relevant services for your individual situation, which may include fee for service supports.'
   application_lifecycle: one_time
-  overview_url: https://www.erinoakkids.ca/all-services/accessing-services/smartstart-hub
-  eligibility_url: https://www.erinoakkids.ca/all-services/accessing-services/smartstart-hub
+  overview_url, eligibility_url: https://www.erinoakkids.ca/all-services/accessing-services/smartstart-hub
   apply_url: https://www.erinoakkids.ca/smartstarthubrequest
   contact_url: https://www.erinoakkids.ca/about-us/contact-us
   last_verified_date: 2026-08-20
@@ -943,10 +880,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   typical_annual_value_notes: Three bands: up to $1,000 (prescribed medication, recreation, respite) · up to $2,000 (emergency) · up to $3,000 (equipment). One grant per 12 months.
   application_lifecycle: periodic
   renewal_interval_years: 1
-  overview_url: https://www.erinoakkids.ca/all-services/family-supports/family-support-fund
-  amount_url: https://www.erinoakkids.ca/all-services/family-supports/family-support-fund
-  eligibility_url: https://www.erinoakkids.ca/all-services/family-supports/family-support-fund
-  apply_url: https://www.erinoakkids.ca/all-services/family-supports/family-support-fund
+  overview_url, amount_url, eligibility_url, apply_url: https://www.erinoakkids.ca/all-services/family-supports/family-support-fund
   contact_url: https://www.erinoakkids.ca/about-us/contact-us
   funding_period_rules: One grant per 12-month period; other funding must be exhausted first.
   last_verified_date: 2026-08-20
@@ -972,8 +906,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   typical_annual_value_notes: The fund-management service is free, verbatim: 'No charge for this support when families are utilizing ErinoakKids as a supporting agency.' The SSAH allocation itself is set by MCCSS, not by ErinoakKids.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.erinoakkids.ca/all-services/family-supports/special-services-at-home
-  eligibility_url: https://www.erinoakkids.ca/all-services/family-supports/special-services-at-home
+  overview_url, eligibility_url: https://www.erinoakkids.ca/all-services/family-supports/special-services-at-home
   apply_url: https://www.tpon.gov.on.ca/indiv/#/ssah/apply
   contact_url: https://www.erinoakkids.ca/about-us/contact-us
   last_verified_date: 2026-08-20
@@ -999,10 +932,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   typical_annual_value_notes: $800 fee. ErinoakKids' Family Support Fund (prog_erinoak_family_support_fund_peel) is named on the page as a way to cover it.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.erinoakkids.ca/all-services/programs/independent-living-program
-  amount_url: https://www.erinoakkids.ca/all-services/programs/independent-living-program
-  eligibility_url: https://www.erinoakkids.ca/all-services/programs/independent-living-program
-  apply_url: https://www.erinoakkids.ca/all-services/programs/independent-living-program
+  overview_url, amount_url, eligibility_url, apply_url: https://www.erinoakkids.ca/all-services/programs/independent-living-program
   contact_url: https://www.erinoakkids.ca/about-us/contact-us
   funding_period_rules: One annual cohort: applications in winter, interviews in March, programme in early July.
   last_verified_date: 2026-08-20
@@ -1027,10 +957,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Parent page, verbatim: 'respite offers a short-term break for caregivers of children, youth or young adults with complex medical or complex behavioural needs.' OVERNIGHT: 'children, youth and young adults up to age 25 currently living at home, who have complex medical and/or behavioural needs.' DAY RESPITE: 'children living at home in Peel or Halton with challenging behaviour needs, autism or developmental disabilities that make it difficult to access community based programs' — and its exclusion is the routing fact: children who do NOT require nursing support for medical complexities. That is the exact complement of the Darling Home for Kids, which requires nursing needs.
   typical_annual_value_notes: PUBLISHED (the sweep recorded 'not published'): overnight under 18 — $340.00 per weekend stay; overnight ages 18-25 — $720.00 per weekend stay; Day Respite Saturday, 6 sessions 9am-3pm — $300; Day Respite Mon/Wed evening, 6 sessions 4-7pm — $250; Day Respite Tue/Thu evening — $250. The 18-25 rate is more than DOUBLE the under-18 rate, which changes what a family should plan for across the 18 transition.
   application_lifecycle: periodic
-  overview_url: https://www.erinoakkids.ca/all-services/family-supports/respite
-  amount_url: https://www.erinoakkids.ca/all-services/family-supports/respite
-  eligibility_url: https://www.erinoakkids.ca/all-services/family-supports/respite
-  apply_url: https://www.erinoakkids.ca/all-services/family-supports/respite
+  overview_url, amount_url, eligibility_url, apply_url: https://www.erinoakkids.ca/all-services/family-supports/respite
   contact_url: https://www.erinoakkids.ca/about-us/contact-us
   funding_period_rules: Four seasonal intakes a year, each opening roughly 12-14 weeks ahead. Payment and pre-assessment must be complete before a stay is confirmed.
   last_verified_date: 2026-08-20
@@ -1055,9 +982,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim: 'Age: 1-17 years of age · Deemed MFTD by OHH · Child must be able to be safely transported in a vehicle (wheelchair accessible vehicle available if required). The family is to provide equipment for safe transport · Family must be living within our service area of Brampton or Caledon.'
   typical_annual_value_notes: Not published. Route is through the Ontario Health at Home care coordinator, who holds the funding.
   application_lifecycle: one_time
-  overview_url: https://bramptoncaledoncl.ca/respite-supports/
-  eligibility_url: https://bramptoncaledoncl.ca/respite-supports/
-  apply_url: https://bramptoncaledoncl.ca/respite-supports/
+  overview_url, eligibility_url, apply_url: https://bramptoncaledoncl.ca/respite-supports/
   contact_url: https://bramptoncaledoncl.ca/find-support/
   last_verified_date: 2026-08-20
   confidence: high
@@ -1081,10 +1006,8 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim: 'a monthly, Sunday social gathering for youth between the ages of 14 & 17 and identified with autism spectrum disorder. Teenagers requiring additional support are welcome but require a support worker.'
   typical_annual_value_notes: Not published — ask BCCL.
   application_lifecycle: periodic
-  overview_url: https://bramptoncaledoncl.ca/respite-supports/
-  eligibility_url: https://bramptoncaledoncl.ca/respite-supports/
-  apply_url: https://bramptoncaledoncl.ca/find-support/
-  contact_url: https://bramptoncaledoncl.ca/find-support/
+  overview_url, eligibility_url: https://bramptoncaledoncl.ca/respite-supports/
+  apply_url, contact_url: https://bramptoncaledoncl.ca/find-support/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1107,10 +1030,8 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim: 'an out-of-home respite initiative for families of children identified with autism spectrum disorder between the ages of 9-17'. Tue and Thu 4:30-7:30 PM; a seasonal camp is also offered.
   typical_annual_value_notes: Not published — ask BCCL.
   application_lifecycle: periodic
-  overview_url: https://bramptoncaledoncl.ca/respite-supports/
-  eligibility_url: https://bramptoncaledoncl.ca/respite-supports/
-  apply_url: https://bramptoncaledoncl.ca/find-support/
-  contact_url: https://bramptoncaledoncl.ca/find-support/
+  overview_url, eligibility_url: https://bramptoncaledoncl.ca/respite-supports/
+  apply_url, contact_url: https://bramptoncaledoncl.ca/find-support/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1133,8 +1054,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim: 'community inclusion through meaningful social, cultural, and recreational participation for young adults' and 'Referrals are received through Developmental Services Ontario (DSO).'
   typical_annual_value_notes: MCCSS/DSO-funded; no family fee published.
   application_lifecycle: one_time
-  overview_url: https://bramptoncaledoncl.ca/community-participation-supports/
-  eligibility_url: https://bramptoncaledoncl.ca/community-participation-supports/
+  overview_url, eligibility_url: https://bramptoncaledoncl.ca/community-participation-supports/
   apply_url: https://www.dsocwr.ca/
   contact_url: https://bramptoncaledoncl.ca/find-support/
   last_verified_date: 2026-08-20
@@ -1158,10 +1078,8 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Adults with a developmental disability. Fisherman is on-site, virtual and community-based. Venture, verbatim: 'a registration-based program that empowers people to make the most of their days by choosing community-based activities' — the participant designs their own schedule. Explore CPS: person-centred community supports 'following the Journey To Belonging vision'.
   typical_annual_value_notes: Not published. Passport funding is the usual way families pay for community participation supports — confirm with BCCL and with CWSDS (the Central West Passport agency).
   application_lifecycle: one_time
-  overview_url: https://bramptoncaledoncl.ca/community-participation-supports/
-  eligibility_url: https://bramptoncaledoncl.ca/community-participation-supports/
-  apply_url: https://bramptoncaledoncl.ca/find-support/
-  contact_url: https://bramptoncaledoncl.ca/find-support/
+  overview_url, eligibility_url: https://bramptoncaledoncl.ca/community-participation-supports/
+  apply_url, contact_url: https://bramptoncaledoncl.ca/find-support/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1184,8 +1102,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim: 'provides services to adults across Brampton and Caledon, in various support models such as: Group Living, Supported Independent Living (SIL), Host Family.' Adult developmental-services eligibility through DSO Central West is the gate.
   typical_annual_value_notes: MCCSS-funded; residents contribute toward room and board out of ODSP. Rates not published by BCCL.
   application_lifecycle: one_time
-  overview_url: https://bramptoncaledoncl.ca/community-living-supports-a/
-  eligibility_url: https://bramptoncaledoncl.ca/community-living-supports-a/
+  overview_url, eligibility_url: https://bramptoncaledoncl.ca/community-living-supports-a/
   apply_url: https://www.dsocwr.ca/
   contact_url: https://bramptoncaledoncl.ca/find-support/
   last_verified_date: 2026-08-20
@@ -1210,10 +1127,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim: 'a group program for Autistic adults ages 18 – 35 who want to learn and practice the social skills connected with developing and maintaining both friendships and dating relationships.' ⚠ CORRECTION: the register recorded '18+' with no ceiling. The published band is 18-35 — a 42-year-old sent here on our say-so is outside it.
   typical_annual_value_notes: Cost $2,000 (confirmed on the live page 2026-08-20). 16 weeks, 1.5 hours a week, in person and virtual. Whether Passport or OAP may be applied is not published — ask intake.
   application_lifecycle: one_time
-  overview_url: https://kerrysplace.org/product/peers-for-young-adults/
-  amount_url: https://kerrysplace.org/product/peers-for-young-adults/
-  eligibility_url: https://kerrysplace.org/product/peers-for-young-adults/
-  apply_url: https://kerrysplace.org/product/peers-for-young-adults/
+  overview_url, amount_url, eligibility_url, apply_url: https://kerrysplace.org/product/peers-for-young-adults/
   contact_url: https://kerrysplace.org/
   last_verified_date: 2026-08-20
   confidence: high
@@ -1237,10 +1151,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim: 'PEERS® is a group social intervention program for Autistic teens ages 13 – 17 who want to learn and practice the social skills connected with developing and maintaining friendships.' Additional information: 'ASD diagnosis'.
   typical_annual_value_notes: Cost $1,325. 14 weeks, 1.5 hours a week, in person and virtual.
   application_lifecycle: one_time
-  overview_url: https://kerrysplace.org/product/peers-for-adolescents/
-  amount_url: https://kerrysplace.org/product/peers-for-adolescents/
-  eligibility_url: https://kerrysplace.org/product/peers-for-adolescents/
-  apply_url: https://kerrysplace.org/product/peers-for-adolescents/
+  overview_url, amount_url, eligibility_url, apply_url: https://kerrysplace.org/product/peers-for-adolescents/
   contact_url: https://kerrysplace.org/
   last_verified_date: 2026-08-20
   confidence: high
@@ -1264,10 +1175,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim: 'This group program is for Autistic children ages 5-9 who want to learn the facts about staying safe online and offline.' Additional information: 'ASD diagnosis'. ⚠ 'People safety' is the abuse-prevention-adjacent content; do not describe this as sexuality education.
   typical_annual_value_notes: Cost $260. 2 hours a week for 10 weeks, in person.
   application_lifecycle: one_time
-  overview_url: https://kerrysplace.org/product/my-safe-life/
-  amount_url: https://kerrysplace.org/product/my-safe-life/
-  eligibility_url: https://kerrysplace.org/product/my-safe-life/
-  apply_url: https://kerrysplace.org/product/my-safe-life/
+  overview_url, amount_url, eligibility_url, apply_url: https://kerrysplace.org/product/my-safe-life/
   contact_url: https://kerrysplace.org/
   last_verified_date: 2026-08-20
   confidence: high
@@ -1291,10 +1199,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim: 'This group program is for Autistic youth and teens ages 10-14 who want to grow their independence and safety.' Additional information: 'ASD diagnosis'.
   typical_annual_value_notes: Cost $260. 2 hours a week for 10 weeks, in person. 'All participants will get the Home Alone Safety manual and earn a certificate of completion.'
   application_lifecycle: one_time
-  overview_url: https://kerrysplace.org/product/home-safety/
-  amount_url: https://kerrysplace.org/product/home-safety/
-  eligibility_url: https://kerrysplace.org/product/home-safety/
-  apply_url: https://kerrysplace.org/product/home-safety/
+  overview_url, amount_url, eligibility_url, apply_url: https://kerrysplace.org/product/home-safety/
   contact_url: https://kerrysplace.org/
   last_verified_date: 2026-08-20
   confidence: high
@@ -1318,10 +1223,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim: 'designed to enhance self-knowledge and develop self-advocacy skills in Autistic youth and teens ages 8-12'; 'ASD Diagnosis required'. ⚠ The provider's `age` taxonomy currently reads 8-14 while the visible page says 8-12 — carry 8-12.
   typical_annual_value_notes: Cost $220. 2 hours a week for 10 weeks, in person.
   application_lifecycle: one_time
-  overview_url: https://kerrysplace.org/product/supporting-the-self-a-self-advocacy-group/
-  amount_url: https://kerrysplace.org/product/supporting-the-self-a-self-advocacy-group/
-  eligibility_url: https://kerrysplace.org/product/supporting-the-self-a-self-advocacy-group/
-  apply_url: https://kerrysplace.org/product/supporting-the-self-a-self-advocacy-group/
+  overview_url, amount_url, eligibility_url, apply_url: https://kerrysplace.org/product/supporting-the-self-a-self-advocacy-group/
   contact_url: https://kerrysplace.org/
   last_verified_date: 2026-08-20
   confidence: high
@@ -1345,10 +1247,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim: 'This 10-week recreation and respite group supports autistic youth and teens ages 12–17 through engaging activities within the community focused on independence and social connection.' Who is this for: 'Autistic Children/Youth 12-17'.
   typical_annual_value_notes: Cost $220. 2 hours a week for 10 weeks.
   application_lifecycle: one_time
-  overview_url: https://kerrysplace.org/product/life-skills/
-  amount_url: https://kerrysplace.org/product/life-skills/
-  eligibility_url: https://kerrysplace.org/product/life-skills/
-  apply_url: https://kerrysplace.org/product/life-skills/
+  overview_url, amount_url, eligibility_url, apply_url: https://kerrysplace.org/product/life-skills/
   contact_url: https://kerrysplace.org/
   last_verified_date: 2026-08-20
   confidence: high
@@ -1372,8 +1271,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim: 'community-based, client-centred program offers supportive housing for Autistic persons with dual diagnoses based in Brampton. Eligible recipients must be aged 16+ with a mental health and Autism diagnosis. This service is offered in partnership between Kerry's Place, Brampton-Caledon Community Living, and Services and Housing in the Province (SHIP)… referrals for this program must go through Developmental Services Ontario (DSO).' BOTH diagnoses are required, and the age floor of 16 is below the usual adult-services line — a rare and useful exception.
   typical_annual_value_notes: FREE — one of the eight free programmes in Kerry's Place's Peel catalogue, and like all of them it is the DSO/MCCSS-funded kind. Up to 10 hours a week of support.
   application_lifecycle: one_time
-  overview_url: https://kerrysplace.org/product/supporting-adults-in-independent-living-sail/
-  eligibility_url: https://kerrysplace.org/product/supporting-adults-in-independent-living-sail/
+  overview_url, eligibility_url: https://kerrysplace.org/product/supporting-adults-in-independent-living-sail/
   apply_url: https://www.dsocwr.ca/
   contact_url: https://kerrysplace.org/
   last_verified_date: 2026-08-20
@@ -1399,9 +1297,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   typical_annual_value_notes: Amount not published — it IS the money, allocated per family. One application per year, and the no-guarantee sentence above is the provider's own. Ask intake when the current window opens.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://kerrysplace.org/product/childrens-respite-flexible-funding/
-  eligibility_url: https://kerrysplace.org/product/childrens-respite-flexible-funding/
-  apply_url: https://kerrysplace.org/product/childrens-respite-flexible-funding/
+  overview_url, eligibility_url, apply_url: https://kerrysplace.org/product/childrens-respite-flexible-funding/
   contact_url: https://kerrysplace.org/
   funding_period_rules: One application per year; future-year availability not guaranteed.
   last_verified_date: 2026-08-20
@@ -1426,10 +1322,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim: 'out-of-home respite services and supports out of three respite houses located in Mono-Dufferin Region and the Brampton-Peel Region… supports Autistic children and youth ages 17 and younger.'
   typical_annual_value_notes: User fee $75 for stays up to 8 hours, $150 for stays over 8 hours.
   application_lifecycle: periodic
-  overview_url: https://kerrysplace.org/product/childrens-respite-house-program/
-  amount_url: https://kerrysplace.org/product/childrens-respite-house-program/
-  eligibility_url: https://kerrysplace.org/product/childrens-respite-house-program/
-  apply_url: https://kerrysplace.org/product/childrens-respite-house-program/
+  overview_url, amount_url, eligibility_url, apply_url: https://kerrysplace.org/product/childrens-respite-house-program/
   contact_url: https://kerrysplace.org/
   last_verified_date: 2026-08-20
   confidence: high
@@ -1455,11 +1348,8 @@ LOCAL PROGRAMS — REGION OF PEEL
   typical_annual_value_notes: Policy 04-14-02, verbatim: '100% of the annual stormwater charge on the eligible portion of properties identified in this policy, with the exception of Condominium Units. For Condominium Units, the Stormwater Charge Subsidy will be equal to the total stormwater charge for the entire property divided by the number of individual Condominiums' — and 'For Condominium Units, no subsidy will be provided where the amount is less than $5.00 annually.'
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.mississauga.ca/services-and-programs/home-and-yard/stormwater/stormwater-charge/
-  amount_url: https://www.mississauga.ca/services-and-programs/home-and-yard/stormwater/stormwater-charge/
-  eligibility_url: https://www.mississauga.ca/services-and-programs/property-taxes/apply-for-a-tax-rebate/tax-rebate-for-residents-with-low-income/
-  apply_url: https://www.mississauga.ca/services-and-programs/property-taxes/apply-for-a-tax-rebate/tax-rebate-for-residents-with-low-income/
-  contact_url: https://www.mississauga.ca/services-and-programs/home-and-yard/stormwater/stormwater-charge/
+  overview_url, amount_url, contact_url: https://www.mississauga.ca/services-and-programs/home-and-yard/stormwater/stormwater-charge/
+  eligibility_url, apply_url: https://www.mississauga.ca/services-and-programs/property-taxes/apply-for-a-tax-rebate/tax-rebate-for-residents-with-low-income/
   retroactive_window: Backdated to January 1 of the approved year.
   funding_period_rules: Runs with the tax rebate; cancels when the rebate does.
   last_verified_date: 2026-08-20
@@ -1487,10 +1377,8 @@ LOCAL PROGRAMS — REGION OF PEEL
   typical_annual_value_notes: Verbatim: 'Qualified residents will receive a maximum grant of $500 per calendar year (January to December).'
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.caledon.ca/en/government/accessibility.aspx
-  eligibility_url: https://www.caledon.ca/en/government/accessibility.aspx
-  apply_url: https://www.caledon.ca/en/town-services/assistance-for-seniors-and-persons-with-disabilities.aspx
-  contact_url: https://www.caledon.ca/en/town-services/assistance-for-seniors-and-persons-with-disabilities.aspx
+  overview_url, eligibility_url: https://www.caledon.ca/en/government/accessibility.aspx
+  apply_url, contact_url: https://www.caledon.ca/en/town-services/assistance-for-seniors-and-persons-with-disabilities.aspx
   funding_period_rules: Maximum $500 per calendar year (January-December); full documentation required annually; cannot be combined with the Windrow Removal Assistance Program.
   last_verified_date: 2026-08-20
   confidence: high
@@ -1515,10 +1403,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   typical_annual_value_notes: Amount is NOT published. Scope, verbatim: 'yard work, tree and garden maintenance and snow removal' — year-round, not winter-only. Ask 311 / tax@mississauga.ca how it is calculated.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.mississauga.ca/services-and-programs/community-support-programs/outdoor-maintenance-subsidy-for-residents-with-low-income/
-  eligibility_url: https://www.mississauga.ca/services-and-programs/community-support-programs/outdoor-maintenance-subsidy-for-residents-with-low-income/
-  apply_url: https://www.mississauga.ca/services-and-programs/community-support-programs/outdoor-maintenance-subsidy-for-residents-with-low-income/
-  contact_url: https://www.mississauga.ca/services-and-programs/community-support-programs/outdoor-maintenance-subsidy-for-residents-with-low-income/
+  overview_url, eligibility_url, apply_url, contact_url: https://www.mississauga.ca/services-and-programs/community-support-programs/outdoor-maintenance-subsidy-for-residents-with-low-income/
   retroactive_window: Claim by March 31 of the following year; no earlier years accepted.
   last_verified_date: 2026-08-20
   confidence: high
@@ -1544,11 +1429,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   typical_annual_value_notes: Verbatim: 'Qualifying applicants can receive a grant of up to $300 for non-corner lot properties or up to $400 for corner lot properties with sidewalks on two sides of the property and where both sidewalks are not cleared by City forces.'
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.brampton.ca/EN/residents/Roads-and-Traffic/Winter-Maintenance/Pages/Snow-Removal-Financial-Assistance.aspx
-  amount_url: https://www.brampton.ca/EN/residents/Roads-and-Traffic/Winter-Maintenance/Pages/Snow-Removal-Financial-Assistance.aspx
-  eligibility_url: https://www.brampton.ca/EN/residents/Roads-and-Traffic/Winter-Maintenance/Pages/Snow-Removal-Financial-Assistance.aspx
-  apply_url: https://www.brampton.ca/EN/residents/Roads-and-Traffic/Winter-Maintenance/Pages/Snow-Removal-Financial-Assistance.aspx
-  contact_url: https://www.brampton.ca/EN/residents/Roads-and-Traffic/Winter-Maintenance/Pages/Snow-Removal-Financial-Assistance.aspx
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://www.brampton.ca/EN/residents/Roads-and-Traffic/Winter-Maintenance/Pages/Snow-Removal-Financial-Assistance.aspx
   funding_period_rules: Annual winter season; new applications by April 30, renewals/reimbursements by July 31, next intake expected October 2026.
   last_verified_date: 2026-08-20
   confidence: high
@@ -1571,10 +1452,8 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim: 'If you're a CNIB card holder or a person with a disability travelling with a support person, you only need to pay a single fare. Tell the operator when you board the bus if you're travelling with a support person.' And the definition: 'A support person helps to provide assistance to a person with a disability, such as helping you board or exit the bus, or securing your mobility aid.' No documentation is specified.
   typical_annual_value_notes: One fare instead of two. Fare table, verbatim: 'Support person — you only need to pay a single fare.' People with vision loss ride free with a valid CNIB card.
   application_lifecycle: one_time
-  overview_url: https://www.mississauga.ca/miway-transit/travelling-with-us/accessible-services/
+  overview_url, eligibility_url, contact_url: https://www.mississauga.ca/miway-transit/travelling-with-us/accessible-services/
   amount_url: https://www.mississauga.ca/miway-transit/fares/fare-prices/
-  eligibility_url: https://www.mississauga.ca/miway-transit/travelling-with-us/accessible-services/
-  contact_url: https://www.mississauga.ca/miway-transit/travelling-with-us/accessible-services/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1596,10 +1475,8 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Customer page, verbatim: 'A support person accompanying a passenger with a disability travels for free' and, in the boarding procedure, 'Passengers are required to board independently or have their Support Person assist them.' User Fee By-law schedule, verbatim: 'Support Person (with a fare paying passenger) Free Free As per Accessibility for Ontarians with Disabilities Act (AODA)'. Unsettled and worth saying: 'Riders may be asked to present identification at the Operators discretion.'
   typical_annual_value_notes: Free for the support person. Adult cash $4.75 and PRESTO e-purse $3.55 from the 2026-02-09 increase (the $3.55 figure is in the by-law only — the customer fares page does not publish it).
   application_lifecycle: one_time
-  overview_url: https://www.brampton.ca/EN/residents/transit/Accessible-Service/Pages/accessible-service.aspx
+  overview_url, eligibility_url, contact_url: https://www.brampton.ca/EN/residents/transit/Accessible-Service/Pages/accessible-service.aspx
   amount_url: https://www.brampton.ca/EN/residents/transit/Fares/Pages/TransitFares.aspx
-  eligibility_url: https://www.brampton.ca/EN/residents/transit/Accessible-Service/Pages/accessible-service.aspx
-  contact_url: https://www.brampton.ca/EN/residents/transit/Accessible-Service/Pages/accessible-service.aspx
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1623,10 +1500,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   typical_annual_value_notes: No fee is stated on the page. Do not assert it is free or that it is paid.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.mississauga.ca/services-and-programs/transportation-and-streets/parking/apply-for-a-city-issued-accessible-parking-permit/
-  eligibility_url: https://www.mississauga.ca/services-and-programs/transportation-and-streets/parking/apply-for-a-city-issued-accessible-parking-permit/
-  apply_url: https://www.mississauga.ca/services-and-programs/transportation-and-streets/parking/apply-for-a-city-issued-accessible-parking-permit/
-  contact_url: https://www.mississauga.ca/services-and-programs/transportation-and-streets/parking/apply-for-a-city-issued-accessible-parking-permit/
+  overview_url, eligibility_url, apply_url, contact_url: https://www.mississauga.ca/services-and-programs/transportation-and-streets/parking/apply-for-a-city-issued-accessible-parking-permit/
   funding_period_rules: One-year permit; extension by calling 311.
   last_verified_date: 2026-08-20
   confidence: high
@@ -1649,10 +1523,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: All four criteria, verbatim: 'A homebound individual with mobility restrictions' · 'A person with a physical disability or short/long-term illness' · 'Does not live with a household member able to visit a food bank on their behalf' · 'Can provide medical documentation supporting above eligibility criteria'. The fourth is load-bearing and is missing from most write-ups of this programme.
   typical_annual_value_notes: Free; no fee is stated anywhere on the page. No waitlist or capacity notice published.
   application_lifecycle: periodic
-  overview_url: https://www.foodbanksmississauga.ca/get-support/food-bank-2-home/
-  eligibility_url: https://www.foodbanksmississauga.ca/get-support/food-bank-2-home/
-  apply_url: https://www.foodbanksmississauga.ca/get-support/food-bank-2-home/
-  contact_url: https://www.foodbanksmississauga.ca/get-support/food-bank-2-home/
+  overview_url, eligibility_url, apply_url, contact_url: https://www.foodbanksmississauga.ca/get-support/food-bank-2-home/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1674,10 +1545,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: All seven hooks, verbatim: adult multi-sport 'for adults with a learning, intellectual or physical disability' (and 'participants must be older than 18 years old', which is narrower than 18+) · adapted ice skating 'designed for individuals with disabilities' · Adapted Swim for Life 'an adapted swimming program for swimmers with disabilities' · Adapted Fine Arts 'for participants from ages 13 to 18 with a learning, intellectual or physical disability' (⚠ the live catalogue says 13-17: 'Age at least 13 yrs but less than 18 yrs' — a 17-year-old turning 18 mid-session is out; take the catalogue, it is the system you register in) · Children in Motion 'an adapted program for participants with a learning, intellectual or physical disability' · Snoezelen Pool 'perfect for individuals with disabili […]
   typical_annual_value_notes: Session fees are NOT published — the City's catalogue shows a 'View fee details' link rather than a value. Payment term published as 'Fall 50% now+50% Oct 5'. ActiveAssist credit can be applied. Ask Recreation Support, 905-615-3200 ext. 8147.
   application_lifecycle: periodic
-  overview_url: https://www.mississauga.ca/recreation-and-sports/home/adapted-programs/
-  eligibility_url: https://www.mississauga.ca/recreation-and-sports/home/adapted-programs/
-  apply_url: https://www.mississauga.ca/recreation-and-sports/home/adapted-programs/
-  contact_url: https://www.mississauga.ca/recreation-and-sports/home/adapted-programs/
+  overview_url, eligibility_url, apply_url, contact_url: https://www.mississauga.ca/recreation-and-sports/home/adapted-programs/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1700,11 +1568,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim: 'Your child may need to attend camp with one-to-one support if they: Receive one-to-one support at school, such as help from an Educational Assistant; Have a physical, visual, hearing, development or intellectual disability; Have attention or behaviour challenges; Need support to participate safely in a group setting; Need extra support at home for personal care, such as eating or using the bathroom.' Catchment, verbatim: 'This program is only available for participants registered in City of Mississauga camps.'
   typical_annual_value_notes: Verbatim: 'Although the Recreation Support Program is subsidized, the cost of registration is approximately $350 per week. This amount does not include the cost of camp.' The free alternative, verbatim: 'If your child requires support, you can have their support person attend with them at no extra cost… any individual over the age of 14, who is familiar with your child's needs and requirements.'
   application_lifecycle: periodic
-  overview_url: https://www.mississauga.ca/recreation-and-sports/home/adapted-programs/
-  amount_url: https://www.mississauga.ca/recreation-and-sports/home/adapted-programs/
-  eligibility_url: https://www.mississauga.ca/recreation-and-sports/home/adapted-programs/
-  apply_url: https://www.mississauga.ca/recreation-and-sports/home/adapted-programs/
-  contact_url: https://www.mississauga.ca/recreation-and-sports/home/adapted-programs/
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://www.mississauga.ca/recreation-and-sports/home/adapted-programs/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1726,10 +1590,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim: 'Our integrated program encourages participants who have a disability to take part in registered programs with additional support at a 2:1 ratio.' No diagnosis list and no documentation requirement is published — self-declared disability plus the Inclusion and Integration Participant Profile. Camps, verbatim: 'To request additional support for your child while they take part in a City of Brampton registered camp program, you must register your child into a camp of their choice and then register for Integration Support Request. Each week of camp has an Integration Support Request registration option. One to one support is available in integration and inclusion camp settings for additional fee.' Non-residents pay a non-resident fee.
   typical_annual_value_notes: ⚠ NO PRICES SHIP HERE. An earlier record carried '$145 to $425 per week' for camps sourced to a Camp Programming FAQ page; that page is now a 404 and Camp-Information.aspx contains no dollar figures at all (grepped 2026-08-20, zero '$' matches). The range has no live source — do not carry it. What IS published: 2:1 integration support carries no stated extra fee, and 'One to one support is available… for additional fee' — an unpublished fee. Ask 905-846-2370 / inclusionprograms@brampton.ca for the current camp fee range and the 1:1 supplement.
   application_lifecycle: periodic
-  overview_url: https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Inclusion-Integration.aspx
-  eligibility_url: https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Inclusion-Integration.aspx
-  apply_url: https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Inclusion-Integration.aspx
-  contact_url: https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Inclusion-Integration.aspx
+  overview_url, eligibility_url, apply_url, contact_url: https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Inclusion-Integration.aspx
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1752,11 +1613,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   typical_annual_value_notes: Verbatim: 'a Accessibility Support Discount (20% discount off the current rates) for an annual City of Brampton Fitness or Swim/Skate Membership.'
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.brampton.ca/EN/residents/Recreation/Active-Assist/Pages/Accessibility-Support-Discount.aspx
-  amount_url: https://www.brampton.ca/EN/residents/Recreation/Active-Assist/Pages/Accessibility-Support-Discount.aspx
-  eligibility_url: https://www.brampton.ca/EN/residents/Recreation/Active-Assist/Pages/Accessibility-Support-Discount.aspx
-  apply_url: https://www.brampton.ca/EN/residents/Recreation/Active-Assist/Pages/Accessibility-Support-Discount.aspx
-  contact_url: https://www.brampton.ca/EN/residents/Recreation/Active-Assist/Pages/Accessibility-Support-Discount.aspx
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://www.brampton.ca/EN/residents/Recreation/Active-Assist/Pages/Accessibility-Support-Discount.aspx
   funding_period_rules: Annual membership; renew each year.
   last_verified_date: 2026-08-20
   confidence: high
@@ -1779,10 +1636,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Criteria, verbatim: 'Age 21 or older with a primary diagnosis of an acquired physical disability including but not limited to Parkinson's Disease, Multiple Sclerosis, and stroke.' ⚠ EXCLUSION, verbatim: 'This program is not suitable for individuals with a diagnosis of Alzheimer's Disease or other dementias.' ⚠ CATCHMENT IS CROSS-BOUNDARY, verbatim: 'A resident of Mississauga or Halton region' — a Halton family can attend this City of Mississauga programme, and nothing else in Layer 1 says so.
   typical_annual_value_notes: PHONE for the rate. Verbatim: 'fees calculated on a per activity basis. Activity fees are calculated each session, which varies in length.' No dollar figure is published anywhere. Ask Dawn Pech, 905-615-4820 ext. 2294 what a typical session costs and whether ActiveAssist (prog_mississauga_activeassist) reduces it.
   application_lifecycle: periodic
-  overview_url: https://www.mississauga.ca/recreation-and-sports/sports-and-activities/therapeutic/next-step-to-active-living/
-  eligibility_url: https://www.mississauga.ca/recreation-and-sports/sports-and-activities/therapeutic/next-step-to-active-living/
-  apply_url: https://www.mississauga.ca/recreation-and-sports/sports-and-activities/therapeutic/next-step-to-active-living/
-  contact_url: https://www.mississauga.ca/recreation-and-sports/sports-and-activities/therapeutic/next-step-to-active-living/
+  overview_url, eligibility_url, apply_url, contact_url: https://www.mississauga.ca/recreation-and-sports/sports-and-activities/therapeutic/next-step-to-active-living/
   action_url: https://www.centralregistry.ca/
   funding_period_rules: Verbatim: 'The program runs year-round organized into four annual sessions… Sessions vary in length from 8 to 12 weeks.' Mid-session entry is allowed, verbatim: 'Admission to the program can occur at any time throughout a session with fees prorated based on the number of days remaining in the session.'
   program_mechanics: Referral is the gate, verbatim: 'Completion of the Referral for participation which can be completed by a physician or allied health professional.' Then registration with per-activity fees; scheduled payments available; no drop-in. Apply through centralregistry.ca.
@@ -1807,10 +1661,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim: 'a program that gives stroke survivors the chance to work on improving their mobility and independence.' The four criteria, verbatim: '18 years of age or older · Medically stable · Stroke survivor · Independent or requires minimal assistance in personal care and decision-making.' Gated on stroke specifically — not a general physical-disability programme.
   typical_annual_value_notes: PHONE — no cost is published. Ask on the intake call (905-615-4670 ext. 8282), and ask whether ActiveAssist (prog_mississauga_activeassist) applies.
   application_lifecycle: periodic
-  overview_url: https://www.mississauga.ca/recreation-and-sports/sports-and-activities/therapeutic/sauga-stroke-breakers/
-  eligibility_url: https://www.mississauga.ca/recreation-and-sports/sports-and-activities/therapeutic/sauga-stroke-breakers/
-  apply_url: https://www.mississauga.ca/recreation-and-sports/sports-and-activities/therapeutic/sauga-stroke-breakers/
-  contact_url: https://www.mississauga.ca/recreation-and-sports/sports-and-activities/therapeutic/sauga-stroke-breakers/
+  overview_url, eligibility_url, apply_url, contact_url: https://www.mississauga.ca/recreation-and-sports/sports-and-activities/therapeutic/sauga-stroke-breakers/
   program_mechanics: Live intake, verbatim: 'A meet and greet with an intake interview, facility tour, and opportunity to ask questions will be scheduled with program staff.' Consent and a physician / medical-professional referral form are required. Participants bring their own lunch and arrange their own transport.
   last_verified_date: 2026-08-20
   confidence: high
@@ -1832,10 +1683,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim: 'Our land and water therapeutic programs are designed for anyone who requires gentle fitness, is living with chronic disease, or recovering from an injury or surgery. They are helpful after completing required rehabilitation or after being advised to be physically active by a doctor.' Named conditions, verbatim: 'arthritis, diabetes, heart conditions, and more', plus a Warm Water Fibromyalgia stream. THE HOOK IS A CHRONIC CONDITION, NOT A DISABILITY LABEL — and no referral or assessment is published.
   typical_annual_value_notes: Registered and drop-in fees are in the City's recreation catalogue. Before you pay, verbatim: 'Coverage varies depending on your insurance, you should check with your provider.' ActiveAssist (prog_mississauga_activeassist) reduces City recreation fees.
   application_lifecycle: periodic
-  overview_url: https://www.mississauga.ca/recreation-and-sports/sports-and-activities/therapeutic/
-  eligibility_url: https://www.mississauga.ca/recreation-and-sports/sports-and-activities/therapeutic/
-  apply_url: https://www.mississauga.ca/recreation-and-sports/sports-and-activities/therapeutic/
-  contact_url: https://www.mississauga.ca/recreation-and-sports/sports-and-activities/therapeutic/
+  overview_url, eligibility_url, apply_url, contact_url: https://www.mississauga.ca/recreation-and-sports/sports-and-activities/therapeutic/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1856,10 +1704,8 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim: 'Sensory needs are met with calming light features, sounds, and objects.' Programmed use, verbatim: 'Multi-Sensory Drop-In (6 months to 4 years, age 14+) — This therapeutic space will provide individuals living with a disability a personalized sensory input experience.' No diagnosis test and no assessment is published. ⚠ THE AGE STRING IS TWO BANDS, NOT A RANGE — 6 months to 4 years, and 14 and over. No drop-in is published for a child between 5 and 13.
   typical_annual_value_notes: PHONE / EMAIL — neither the drop-in fee nor the rental rate is published anywhere. Ask inclusionprograms@brampton.ca, and ask whether the Accessibility Support Discount (prog_brampton_accessibility_support_discount) applies.
   application_lifecycle: periodic
-  overview_url: https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Inclusion-Integration.aspx
+  overview_url, apply_url, contact_url: https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Inclusion-Integration.aspx
   eligibility_url: https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Inclusive-Registered-and-Drop-in-Programs.aspx
-  apply_url: https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Inclusion-Integration.aspx
-  contact_url: https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Inclusion-Integration.aspx
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1880,11 +1726,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim: 'The room is often used by individuals with disabilities, diverse sensory needs, or anyone who benefits from a low-stimulus, controlled setting.' No diagnosis test, no age gate, and NO RESIDENCY RESTRICTION IS PUBLISHED. ⚠ THE ACCESS CONDITION IS A HARD ONE, verbatim: 'The room is not supervised by staff during use. Participants must always be accompanied by a parent, guardian, or support person and may not be left alone in the space.' A one-to-one ratio is recommended, up to four people may attend, and 'Before the first visit, support persons are required to complete a short orientation.' This is not respite — the caregiver stays.
   typical_annual_value_notes: Verbatim: 'The Snoezelen Room is available for $5.75 (HST included) per 30-minute time blocks.' Confirmed on the Town's own page 2026-08-20 and re-checked the same day for this build. Caledon's recreation fees are set annually by Council, so treat the figure as current-year and confirm on booking.
   application_lifecycle: periodic
-  overview_url: https://www.caledon.ca/en/living-here/inclusive-recreation-services.aspx
-  amount_url: https://www.caledon.ca/en/living-here/inclusive-recreation-services.aspx
-  eligibility_url: https://www.caledon.ca/en/living-here/inclusive-recreation-services.aspx
-  apply_url: https://www.caledon.ca/en/living-here/inclusive-recreation-services.aspx
-  contact_url: https://www.caledon.ca/en/living-here/inclusive-recreation-services.aspx
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://www.caledon.ca/en/living-here/inclusive-recreation-services.aspx
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1905,10 +1747,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: No gate at all — no diagnosis, no application, no assessment. Verbatim: 'The Hidden Disabilities Sunflower lets us know that you may need some additional support. It is a discreet sign to indicate to people around you that you may need additional support, help or a little more time.' ⚠ THE CARER IS NAMED IN THE PROGRAMME'S OWN WORDING, which is rare: 'You or your carer can use your Sunflower to tell us about the additional help you may need.'
   typical_annual_value_notes: Free. No fee, no application, no proof of diagnosis.
   application_lifecycle: one_time
-  overview_url: https://www.mississauga.ca/miway-transit/travelling-with-us/accessible-services/
-  eligibility_url: https://www.mississauga.ca/miway-transit/travelling-with-us/accessible-services/
-  apply_url: https://www.mississauga.ca/miway-transit/travelling-with-us/accessible-services/
-  contact_url: https://www.mississauga.ca/miway-transit/travelling-with-us/accessible-services/
+  overview_url, eligibility_url, apply_url, contact_url: https://www.mississauga.ca/miway-transit/travelling-with-us/accessible-services/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1929,9 +1768,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: No gate — a free public app. Verbatim: 'a free mobile app designed for those with autism or other cognitive special needs. It provides structured, step-by-step guidance with a game design to help teach a variety of life skills through free downloadable card decks.' The Region's own page, verbatim: 'supports new transit riders and passengers with autism and other cognitive special needs.'
   typical_annual_value_notes: Free app, free decks. No registration, no proof of diagnosis.
   application_lifecycle: one_time
-  overview_url: https://www.brampton.ca/EN/residents/transit/Accessible-Service/Pages/MagnusCards.aspx
-  eligibility_url: https://www.brampton.ca/EN/residents/transit/Accessible-Service/Pages/MagnusCards.aspx
-  apply_url: https://www.brampton.ca/EN/residents/transit/Accessible-Service/Pages/MagnusCards.aspx
+  overview_url, eligibility_url, apply_url: https://www.brampton.ca/EN/residents/transit/Accessible-Service/Pages/MagnusCards.aspx
   contact_url: https://www.peelregion.ca/transhelp/eligibility-categories-application-guidelines/accessible-public-transit-peel
   last_verified_date: 2026-08-20
   confidence: high
@@ -1956,9 +1793,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: THREE STREAMS, THREE GATES, all verbatim. Face-to-Face Communication, full assessment: 'Client currently uses a minimum of 20 different symbols…to communicate intentionally in more than one environment'; adapted access: 'at least 2 different symbols… and has difficulty pushing buttons'; the Communicating with Pictures workshop covers '2-19 different symbols'. Writing Aids: 'Client is unable to use a pen/pencil and paper to write due to a long-term physical disability' — 7-18 for ADP funding, PHYSICAL rather than primary learning disability, with a separate under-6 pathway. Adapted Access: documented physical disability, complex switch needs at home.
   typical_annual_value_notes: The service itself is part of ErinoakKids' funded programme. The DEVICE is funded through the provincial Assistive Devices Program (prog_adp), which pays 75% of an approved device's cost — ADRS is the authorizing route, not the money.
   application_lifecycle: periodic
-  overview_url: https://www.erinoakkids.ca/all-services/services/assistive-device-resource-services
-  eligibility_url: https://www.erinoakkids.ca/all-services/services/assistive-device-resource-services
-  apply_url: https://www.erinoakkids.ca/all-services/services/assistive-device-resource-services
+  overview_url, eligibility_url, apply_url: https://www.erinoakkids.ca/all-services/services/assistive-device-resource-services
   contact_url: https://www.erinoakkids.ca/about-us/contact-us
   program_mechanics: Referral into ErinoakKids, then a stream-specific assessment, then ADP authorization for the device. The Communicating with Pictures workshop exists for the child who does not yet meet the 20-symbol threshold — a 'no' on the full assessment is not the end.
   last_verified_date: 2026-08-20
@@ -1983,9 +1818,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Three referral reasons, verbatim: 'Clients approaching age 19 and preparing to enter the adult service sector or post-secondary education' · 'Clients transitioning to high school with concerns regarding the appropriate setting and program' · 'Clients with complex medical needs, to ensure those needs will be met within the adult service system.' ⚠ THE REAL GATE IS EXISTING ATTACHMENT, NOT A DIAGNOSIS: the youth must already receive at least one other ErinoakKids service and the referral comes from an ErinoakKids clinician.
   typical_annual_value_notes: Not published, and not decision-blocking — it is a clinician-referred service inside an existing ErinoakKids relationship.
   application_lifecycle: one_time
-  overview_url: https://www.erinoakkids.ca/all-services/family-supports/transitions-services
-  eligibility_url: https://www.erinoakkids.ca/all-services/family-supports/transitions-services
-  apply_url: https://www.erinoakkids.ca/all-services/family-supports/transitions-services
+  overview_url, eligibility_url, apply_url: https://www.erinoakkids.ca/all-services/family-supports/transitions-services
   contact_url: https://www.erinoakkids.ca/about-us/contact-us
   program_mechanics: Route: an ErinoakKids clinician already working with the youth submits the referral. There is no public application form and no intake line for families.
   last_verified_date: 2026-08-20
@@ -2010,9 +1843,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim: 'Children with speech and/or language problems, aged six months until June 30 of the year they are eligible to enter junior kindergarten (JK).' Re-referral, verbatim: 'the child can be referred to the program again, up until April 1 of the year that they are about to enter JK.' Catchment, verbatim: 'Must live in Peel, Halton or Dufferin.' No diagnosis is required — the gate is an observed speech or language problem. ⚠ DO NOT CALL ERINOAKKIDS THE 'LEAD AGENCY' FOR THIS PROGRAMME. The phrase returns zero hits on the page; it is a plausible claim with no source.
   typical_annual_value_notes: Free — a provincially funded preschool speech and language service. No fee is published.
   application_lifecycle: one_time
-  overview_url: https://www.erinoakkids.ca/all-services/services/preschool-speech-and-language
-  eligibility_url: https://www.erinoakkids.ca/all-services/services/preschool-speech-and-language
-  apply_url: https://www.erinoakkids.ca/all-services/services/preschool-speech-and-language
+  overview_url, eligibility_url, apply_url: https://www.erinoakkids.ca/all-services/services/preschool-speech-and-language
   contact_url: https://www.erinoakkids.ca/about-us/contact-us
   program_mechanics: Request a referral form on the page; it is a password-protected PDF and the password appears on the Thank You page after the request — capture it before you navigate away.
   last_verified_date: 2026-08-20
@@ -2038,8 +1869,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Gate, verbatim: 'your child must be registered with the OAP to access these services.' Stream bands, verbatim: Caregiver-Mediated Early Years '12 months to four years'; Entry to School 'three to six years of age', registered and entering school for the first time; Urgent Response Services to 18, 'time-limited services and supports intended to respond rapidly to a specific need'. ⚠ THREE OAP STREAMS, NOT FOUR — 'Core Clinical' returns zero hits on this page.
   typical_annual_value_notes: The money is the province's — see prog_oap_core for budgets and funding rules. Foundational Family Services are free with no limit on how often a family registers.
   application_lifecycle: periodic
-  overview_url: https://www.erinoakkids.ca/all-services/services/autism-services/service-offerings
-  eligibility_url: https://www.erinoakkids.ca/all-services/services/autism-services/service-offerings
+  overview_url, eligibility_url: https://www.erinoakkids.ca/all-services/services/autism-services/service-offerings
   apply_url: https://www.erinoakkids.ca/all-services/services/autism-services
   contact_url: https://www.erinoakkids.ca/about-us/contact-us
   program_mechanics: Register with the Ontario Autism Program first (prog_oap_core — the province's AccessOAP route), then choose ErinoakKids as a delivery agency. Foundational Family Services need no catchment match and can be taken from more than one provider at once.
@@ -2067,10 +1897,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   typical_annual_value_high: 220
   typical_annual_value_notes: Cost $220 for the full programme — 2 hours a week for 10 weeks, in person; published on the programme's own page. Passport (prog_passport_baseline) and SSAH (prog_ssah) can both be spent on programmes of this kind; ask the intake team what receipt they issue.
   application_lifecycle: one_time
-  overview_url: https://www.kerrysplace.org/product/online-safety-and-video-gaming/
-  amount_url: https://www.kerrysplace.org/product/online-safety-and-video-gaming/
-  eligibility_url: https://www.kerrysplace.org/product/online-safety-and-video-gaming/
-  apply_url: https://www.kerrysplace.org/product/online-safety-and-video-gaming/
+  overview_url, amount_url, eligibility_url, apply_url: https://www.kerrysplace.org/product/online-safety-and-video-gaming/
   contact_url: https://www.kerrysplace.org/
   funding_period_rules: 10 weeks, 2 hours per week, in person. One-off enrolment per cohort.
   last_verified_date: 2026-08-20
@@ -2095,11 +1922,8 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim: 'a free service that helps children who need extra support to participate fully in licensed child care. Some children with cognitive, physical, social, emotional, communication, or behavioural needs may need extra support…' And: 'A diagnosis is not needed.' ⚠ THE SECOND GATE, verbatim and hard: 'PIRS is available to children 12 years and younger who attend licensed child care in Peel.' NOT ENROLLED MEANS NOT ELIGIBLE. The Region redirects those families itself, verbatim: 'If you're not planning to enroll your child in licensed child care and have concerns about your child's development — Contact Infant and Child Development Services Peel.'
   typical_annual_value_notes: Free. The Region's own first word for it is 'a free service'.
   application_lifecycle: one_time
-  overview_url: https://www.peelregion.ca/services/children-who-need-extra-support-child-care
-  eligibility_url: https://www.peelregion.ca/services/children-who-need-extra-support-child-care
-  apply_url: https://regionofpeel.my.site.com/pirsconsent
-  contact_url: https://www.peelregion.ca/services/children-who-need-extra-support-child-care
-  action_url: https://regionofpeel.my.site.com/pirsconsent
+  overview_url, eligibility_url, contact_url: https://www.peelregion.ca/services/children-who-need-extra-support-child-care
+  apply_url, action_url: https://regionofpeel.my.site.com/pirsconsent
   program_mechanics: Two doors. If your child attends a licensed infant, toddler or preschool programme — or has a confirmed start date within the next 2 weeks — you submit the referral yourself at regionofpeel.my.site.com/pirsconsent, and, verbatim, 'A resource consultant will contact you within 20 days of your referral submission.' If your child is in a before- or after-school programme the route is the programme supervisor instead, and the support is short-term.
   last_verified_date: 2026-08-20
   confidence: high
@@ -2122,9 +1946,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   typical_annual_value_notes: Free with a Mississauga library card.
   application_lifecycle: one_time
   overview_url: https://www.mississauga.ca/library/using-the-library/accessibility/
-  eligibility_url: https://www.mississauga.ca/library/using-the-library/accessibility/homebound-service/
-  apply_url: https://www.mississauga.ca/library/using-the-library/accessibility/homebound-service/
-  contact_url: https://www.mississauga.ca/library/using-the-library/accessibility/homebound-service/
+  eligibility_url, apply_url, contact_url: https://www.mississauga.ca/library/using-the-library/accessibility/homebound-service/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2145,10 +1967,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim, and quote it rather than broadening it: 'This free service is available to residents who cannot visit the library because of age, a physical or visual disability, or temporary immobilization due to illness or injury.' ⚠ AS PUBLISHED THIS DOES NOT NAME intellectual, developmental, psychiatric or hearing disability — that is the Library's wording, not an assessment, so tell a family what it says and tell them to ask. CELA is wider: 'a learning, physical, or visual disability that prevents a person from reading conventional print.'
   typical_annual_value_notes: Free with a Brampton Library card.
   application_lifecycle: one_time
-  overview_url: https://www.bramptonlibrary.ca/services/accessibility/services-for-people-with-disabilities
-  eligibility_url: https://www.bramptonlibrary.ca/services/accessibility/services-for-people-with-disabilities
-  apply_url: https://www.bramptonlibrary.ca/services/accessibility/services-for-people-with-disabilities
-  contact_url: https://www.bramptonlibrary.ca/services/accessibility/services-for-people-with-disabilities
+  overview_url, eligibility_url, apply_url, contact_url: https://www.bramptonlibrary.ca/services/accessibility/services-for-people-with-disabilities
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2169,10 +1988,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   diagnosis_gate_notes: Verbatim, and this is the whole gate: 'Our Visiting Library Service is designed to bring library materials to members of the community who have difficulty visiting a library branch… a contactless drop-off and pick-up service outside your home with the help of volunteers.' PURELY FUNCTIONAL — not diagnostic, not age-gated. Do not narrow it and do not broaden it. Cost, verbatim: 'The service is free to residents with your Caledon Public Library card.'
   typical_annual_value_notes: Free with a Caledon Public Library card.
   application_lifecycle: one_time
-  overview_url: https://caledon.library.on.ca/visiting-library-service/
-  eligibility_url: https://caledon.library.on.ca/visiting-library-service/
-  apply_url: https://caledon.library.on.ca/visiting-library-service/
-  contact_url: https://caledon.library.on.ca/visiting-library-service/
+  overview_url, eligibility_url, apply_url, contact_url: https://caledon.library.on.ca/visiting-library-service/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2303,8 +2119,7 @@ LOCAL RESOURCES
   serves_municipalities: Barrie|Orillia|Hamilton|Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn|Oakville|Burlington|Milton|Halton Hills|Mississauga|Brampton|Caledon
   address: 2972 Islington Ave, Unit 2-5, Toronto, ON
   phone: 416-633-0614
-  overview_url: https://karis.org/
-  contact_url: https://karis.org/
+  overview_url, contact_url: https://karis.org/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2320,8 +2135,7 @@ LOCAL RESOURCES
   administers_programs: prog_dso
   address: 5975 Whittle Rd, Suite 250, Mississauga, ON L4Z 3N1
   phone: 1-888-941-1121
-  overview_url: https://www.dsocwr.ca/
-  intake_url: https://www.dsocwr.ca/
+  overview_url, intake_url: https://www.dsocwr.ca/
   contact_url: https://www.dsocwr.ca/contact-us
   last_verified_date: 2026-08-20
   confidence: high
@@ -2338,9 +2152,7 @@ LOCAL RESOURCES
   administers_programs: prog_passport_baseline|prog_passport_full
   address: 53 Bond St, Oakville, ON L6K 1L8
   phone: 905-844-7864
-  overview_url: https://cwsds.ca/
-  intake_url: https://cwsds.ca/
-  contact_url: https://cwsds.ca/
+  overview_url, intake_url, contact_url: https://cwsds.ca/
   last_verified_date: 2026-06-03
   confidence: high
 
@@ -2373,8 +2185,7 @@ LOCAL RESOURCES
   parent_org: Community Living Ontario
   address: 6695 Millcreek Drive, Unit 1, Mississauga, ON L5N 5R8
   phone: 905-542-2694
-  overview_url: https://www.clmiss.ca/
-  contact_url: https://www.clmiss.ca/
+  overview_url, contact_url: https://www.clmiss.ca/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2391,8 +2202,7 @@ LOCAL RESOURCES
   parent_org: Community Living Ontario
   address: 34 Church St W, Brampton, ON L6X 1H3
   phone: 905-453-8841
-  overview_url: https://www.bramptoncaledoncl.ca/
-  contact_url: https://www.bramptoncaledoncl.ca/
+  overview_url, contact_url: https://www.bramptoncaledoncl.ca/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2406,8 +2216,7 @@ LOCAL RESOURCES
   geography_type: municipal
   serves_municipalities: Mississauga|Brampton|Caledon
   phone: 905-453-5775
-  overview_url: https://fspeel.org/developmental-services/
-  intake_url: https://fspeel.org/developmental-services/
+  overview_url, intake_url: https://fspeel.org/developmental-services/
   contact_url: https://fspeel.org/
   last_verified_date: 2026-06-03
   confidence: medium
@@ -2422,9 +2231,7 @@ LOCAL RESOURCES
   geography_type: municipal
   serves_municipalities: Mississauga|Brampton|Caledon
   phone: 905-273-4900
-  overview_url: https://www.pccn.ca/
-  intake_url: https://www.pccn.ca/
-  contact_url: https://www.pccn.ca/
+  overview_url, intake_url, contact_url: https://www.pccn.ca/
   last_verified_date: 2026-06-03
   confidence: high
 
@@ -2440,8 +2247,7 @@ LOCAL RESOURCES
   parent_org: Legal Aid Ontario
   address: 130 Dundas Street East, Suite 504, Mississauga, ON L5A 3V8
   phone: 905-896-2050
-  overview_url: https://mississaugalegalclinic.ca/
-  contact_url: https://mississaugalegalclinic.ca/
+  overview_url, contact_url: https://mississaugalegalclinic.ca/
   last_verified_date: 2026-06-03
   confidence: high
 
@@ -2457,8 +2263,7 @@ LOCAL RESOURCES
   parent_org: Legal Aid Ontario
   address: 24 Queen St E, Suite 700, Brampton, ON L6V 1A3
   phone: 905-455-0160
-  overview_url: https://www.northpeeldufferinjustice.ca/
-  contact_url: https://www.northpeeldufferinjustice.ca/
+  overview_url, contact_url: https://www.northpeeldufferinjustice.ca/
   last_verified_date: 2026-06-03
   confidence: high
 
@@ -2474,9 +2279,8 @@ LOCAL RESOURCES
   administers_programs: prog_ow
   address: 10 Peel Centre Dr, Brampton, ON L6T 4B9
   phone: 905-793-9200
-  overview_url: https://peelregion.ca/housing-social-support
+  overview_url, contact_url: https://peelregion.ca/housing-social-support
   intake_url: https://peelregion.ca/services/child-care-subsidy
-  contact_url: https://peelregion.ca/housing-social-support
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -2491,8 +2295,7 @@ LOCAL RESOURCES
   serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Mississauga|Brampton|Caledon|Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
   address: 222 Lesmill Road, Toronto, ON M3B 2T5
   phone: 1-833-775-3779
-  overview_url: https://www.kerrysplace.org/
-  contact_url: https://www.kerrysplace.org/
+  overview_url, contact_url: https://www.kerrysplace.org/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2508,9 +2311,7 @@ LOCAL RESOURCES
   parent_org: Findhelp Information Services
   address: 1 St Clair Ave W, 10th Floor, Toronto, ON M4V 1K6
   phone: 211
-  overview_url: https://211central.ca/
-  intake_url: https://211central.ca/
-  contact_url: https://211central.ca/
+  overview_url, intake_url, contact_url: https://211central.ca/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2526,9 +2327,8 @@ LOCAL RESOURCES
   administers_programs: prog_snip_peel|prog_kids_pathways_peel|prog_peel_respite_services
   address: 75 Watline Avenue, Unit 103, Mississauga, ON L4Z 3E5
   phone: 905-890-9432
-  overview_url: https://www.cdrcp.com/
+  overview_url, contact_url: https://www.cdrcp.com/
   intake_url: https://infopeel.ca/
-  contact_url: https://www.cdrcp.com/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2564,9 +2364,7 @@ LOCAL RESOURCES
   parent_org: Region of Peel (HWS stream) · Services and Housing In the Province / SHIP (CHO stream)
   address: 18186 Heart Lake Road, Caledon, ON L7K 1Z6
   phone: 519-927-5285
-  overview_url: https://www.peelregion.ca/housing-social-support/homeless-support/transitional-housing
-  intake_url: https://www.peelregion.ca/housing-social-support/homeless-support/transitional-housing
-  contact_url: https://www.peelregion.ca/housing-social-support/homeless-support/transitional-housing
+  overview_url, intake_url, contact_url: https://www.peelregion.ca/housing-social-support/homeless-support/transitional-housing
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -2582,9 +2380,8 @@ LOCAL RESOURCES
   administers_programs: prog_project_lifesaver_caledon
   address: Caledon, ON
   phone: 905-857-7651
-  overview_url: https://cmow.org/
+  overview_url, contact_url: https://cmow.org/
   intake_url: https://cmow.org/project-lifesaver/
-  contact_url: https://cmow.org/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2599,9 +2396,7 @@ LOCAL RESOURCES
   serves_municipalities: Mississauga|Brampton|Caledon
   parent_org: Vision Loss Rehabilitation Canada
   address: 10 Kingsbridge Garden Circle, Unit 402, Mississauga, ON L5R 3K6
-  overview_url: https://visionlossrehab.ca/en/locations
-  intake_url: https://visionlossrehab.ca/en/locations
-  contact_url: https://visionlossrehab.ca/en/locations
+  overview_url, intake_url, contact_url: https://visionlossrehab.ca/en/locations
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -2617,8 +2412,7 @@ LOCAL RESOURCES
   parent_org: Canadian Hearing Services
   address: 2227 South Millway, Suite 104, Mississauga, ON L5L 3R6
   phone: 1-866-518-0000
-  overview_url: https://www.chs.ca/hearing-clinics/mississauga
-  intake_url: https://www.chs.ca/hearing-clinics/mississauga
+  overview_url, intake_url: https://www.chs.ca/hearing-clinics/mississauga
   contact_url: https://www.chs.ca/
   last_verified_date: 2026-08-20
   confidence: medium
@@ -2671,9 +2465,8 @@ LOCAL RESOURCES
   parent_org: EveryMind Mental Health Services
   address: Peel Region (intake by phone and online)
   phone: 905-451-4655
-  overview_url: https://wheretostart.ca/
+  overview_url, contact_url: https://wheretostart.ca/
   intake_url: https://wheretostart.ca/request-an-intake/
-  contact_url: https://wheretostart.ca/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2688,9 +2481,8 @@ LOCAL RESOURCES
   serves_municipalities: Mississauga|Brampton|Caledon
   address: 85A Aventura Court, Mississauga, ON L5T 2Y6
   phone: 905-795-3500
-  overview_url: https://everymind.ca/
+  overview_url, contact_url: https://everymind.ca/
   intake_url: https://wheretostart.ca/request-an-intake/
-  contact_url: https://everymind.ca/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2707,7 +2499,6 @@ LOCAL RESOURCES
   address: Mississauga, ON (Trillium Health Partners — Women's and Children's Health)
   phone: 905-568-3806
   overview_url: https://www.icdspeel.ca/
-  intake_url: https://www.icdspeel.ca/how-to-refer
-  contact_url: https://www.icdspeel.ca/how-to-refer
+  intake_url, contact_url: https://www.icdspeel.ca/how-to-refer
   last_verified_date: 2026-08-20
   confidence: medium

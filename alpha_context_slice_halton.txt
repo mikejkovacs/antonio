@@ -104,10 +104,8 @@ LOCAL PROGRAMS — REGION OF HALTON
   typical_annual_value_notes: Fare subsidy on Burlington/Oakville/Milton transit; amount varies by municipality and rider type. Milton moved to a 100% subsidy for eligible low-income residents in 2025; Burlington/Oakville are partial. Approval lasts 1 year, then reapply.
   application_lifecycle: periodic
   renewal_interval_years: 1
-  overview_url: https://www.halton.ca/for-residents/employment-and-financial-assistance/subsidized-passes-for-low-income-transit-(split)
-  eligibility_url: https://www.halton.ca/for-residents/employment-and-financial-assistance/subsidized-passes-for-low-income-transit-(split)
+  overview_url, eligibility_url, contact_url: https://www.halton.ca/for-residents/employment-and-financial-assistance/subsidized-passes-for-low-income-transit-(split)
   apply_url: https://one.halton.ca/311/s/split-application
-  contact_url: https://www.halton.ca/for-residents/employment-and-financial-assistance/subsidized-passes-for-low-income-transit-(split)
   last_verified_date: 2026-06-03
   confidence: high
 
@@ -130,10 +128,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   diagnosis_gate_notes: No diagnostic gate. Low-income households; RGI rent = ~30% of gross household income. Disability lever: a wheelchair-accessible / modified-unit stream (via a Medical Request Form) and an additional-bedroom medical request; plus a Special Priority Policy stream. Long waits (~7-10 years for a 1-bedroom).
   typical_annual_value_notes: Rent geared to income (~30% of gross household income) instead of market rent. Value varies; multi-year waits.
   application_lifecycle: one_time
-  overview_url: https://www.halton.ca/for-residents/housing-supports-and-services/assisted-housing
-  eligibility_url: https://www.halton.ca/for-residents/housing-supports-and-services/assisted-housing
-  apply_url: https://www.halton.ca/for-residents/housing-supports-and-services/assisted-housing
-  contact_url: https://www.halton.ca/for-residents/housing-supports-and-services/assisted-housing
+  overview_url, eligibility_url, apply_url, contact_url: https://www.halton.ca/for-residents/housing-supports-and-services/assisted-housing
   action_url: https://www.halton.ca/Repository/HATCH-Application-Form
   last_verified_date: 2026-06-03
   confidence: high
@@ -156,10 +151,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   diagnosis_gate_notes: No income test. Functional/disability eligibility — unable to use conventional transit due to disability; a medical practitioner certifies. Three-category framework (Unconditional/Conditional/Temporary). Registration via a joint Halton specialized-transit application administered by Oakville Transit (mobility@oakville.ca); reviewed within ~14 days.
   typical_annual_value_notes: FREE for registered adult users with PRESTO since May 1, 2025; a required support person rides free.
   application_lifecycle: one_time
-  overview_url: https://www.oakvilletransit.ca/accessibility/care-a-van/
-  eligibility_url: https://www.oakvilletransit.ca/accessibility/care-a-van/
-  apply_url: https://www.oakvilletransit.ca/accessibility/care-a-van/
-  contact_url: https://www.oakvilletransit.ca/accessibility/care-a-van/
+  overview_url, eligibility_url, apply_url, contact_url: https://www.oakvilletransit.ca/accessibility/care-a-van/
   action_url: https://www.oakvilletransit.ca/getmedia/2d496b9f-3d83-4b59-80a7-2b3177fef094/transit-specialized-transit-application.pdf
   last_verified_date: 2026-06-03
   confidence: high
@@ -182,10 +174,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   diagnosis_gate_notes: No income test. Functional eligibility in three categories (Unconditional/Conditional/Temporary); a doctor must sign. Joint Halton specialized-transit application (shared with Oakville + Milton), ~14-day review, possible in-person assessment.
   typical_annual_value_notes: Same fare as conventional Burlington Transit (PRESTO/cash). The regional SPLIT subsidy can reduce fares for eligible low-income riders.
   application_lifecycle: one_time
-  overview_url: https://www.burlington.ca/en/transit/specialized-transit.aspx
-  eligibility_url: https://www.burlington.ca/en/transit/specialized-transit.aspx
-  apply_url: https://www.burlington.ca/en/transit/specialized-transit.aspx
-  contact_url: https://www.burlington.ca/en/transit/specialized-transit.aspx
+  overview_url, eligibility_url, apply_url, contact_url: https://www.burlington.ca/en/transit/specialized-transit.aspx
   action_url: https://www.burlington.ca/en/transit/resources/Accessibility-Transit/Specialized-Transit-Application-Form.pdf
   last_verified_date: 2026-06-03
   confidence: high
@@ -208,10 +197,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   diagnosis_gate_notes: No income test. Functional eligibility — cannot consistently use conventional transit due to disability; same three-category framework. Joint Halton application (administered by Oakville Transit); ~14-day review; 60-day appeal window.
   typical_annual_value_notes: Fare not published on the program page (cash/TokenTransit on board) — re-verify the fare. Milton's 2025 low-income fare subsidy may apply.
   application_lifecycle: one_time
-  overview_url: https://www.milton.ca/en/living-in-milton/milton-access.aspx
-  eligibility_url: https://www.milton.ca/en/living-in-milton/milton-access.aspx
-  apply_url: https://www.milton.ca/en/living-in-milton/milton-access.aspx
-  contact_url: https://www.milton.ca/en/living-in-milton/milton-access.aspx
+  overview_url, eligibility_url, apply_url, contact_url: https://www.milton.ca/en/living-in-milton/milton-access.aspx
   action_url: https://www.milton.ca/en/living-in-milton/resources/Transit/2025-Specialized-Transit-Form-v2-2025-03-11_FINAL-es.pdf
   last_verified_date: 2026-06-03
   confidence: high
@@ -234,11 +220,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   diagnosis_gate_notes: No income test. DUAL gate: seniors 65+ (proof of age) OR persons with a disability (a medical practitioner certifies). Our population qualifies via the disability stream. Separate Town application (different forms per stream); mail to the Town.
   typical_annual_value_notes: Base fare not published on the page (re-verify). The regional SPLIT program subsidizes ~50% of user fares for eligible low-income riders.
   application_lifecycle: one_time
-  overview_url: https://www.haltonhills.ca/live/transportation/transit/activan
-  eligibility_url: https://www.haltonhills.ca/live/transportation/transit/activan
-  apply_url: https://www.haltonhills.ca/live/transportation/transit/activan
-  contact_url: https://www.haltonhills.ca/live/transportation/transit/activan
-  action_url: https://www.haltonhills.ca/live/transportation/transit/activan
+  overview_url, eligibility_url, apply_url, contact_url, action_url: https://www.haltonhills.ca/live/transportation/transit/activan
   last_verified_date: 2026-06-03
   confidence: high
 
@@ -264,10 +246,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   typical_annual_value_notes: $400 credit per eligible family member per year toward Town of Oakville recreation programs.
   application_lifecycle: periodic
   renewal_interval_years: 1
-  overview_url: https://www.oakville.ca/parks-recreation-culture/programs-activities/affordable-access/
-  eligibility_url: https://www.oakville.ca/parks-recreation-culture/programs-activities/affordable-access/
-  apply_url: https://www.oakville.ca/parks-recreation-culture/programs-activities/affordable-access/
-  contact_url: https://www.oakville.ca/parks-recreation-culture/programs-activities/affordable-access/
+  overview_url, eligibility_url, apply_url, contact_url: https://www.oakville.ca/parks-recreation-culture/programs-activities/affordable-access/
   last_verified_date: 2026-06-03
   confidence: medium
 
@@ -291,10 +270,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   typical_annual_value_notes: A percentage discount on program fees, scaled by income and household size (online calculator).
   application_lifecycle: periodic
   renewal_interval_years: 2
-  overview_url: https://www.burlington.ca/en/recreation/recreation-fee-assistance.aspx
-  eligibility_url: https://www.burlington.ca/en/recreation/recreation-fee-assistance.aspx
-  apply_url: https://www.burlington.ca/en/recreation/recreation-fee-assistance.aspx
-  contact_url: https://www.burlington.ca/en/recreation/recreation-fee-assistance.aspx
+  overview_url, eligibility_url, apply_url, contact_url: https://www.burlington.ca/en/recreation/recreation-fee-assistance.aspx
   action_url: https://webforms.burlington.ca/Parks-and-Recreation/Recreation-Fee-Assistance
   program_mechanics: Approvals remain valid for two years, but you must still submit program-specific requests seasonally within that window.
   last_verified_date: 2026-08-17
@@ -322,10 +298,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   typical_annual_value_notes: Up to $300 per person per year toward Town of Milton recreation programs (no single-visit passes).
   application_lifecycle: periodic
   renewal_interval_years: 1
-  overview_url: https://www.milton.ca/en/arts-and-recreation/financial-assistance.aspx
-  eligibility_url: https://www.milton.ca/en/arts-and-recreation/financial-assistance.aspx
-  apply_url: https://www.milton.ca/en/arts-and-recreation/financial-assistance.aspx
-  contact_url: https://www.milton.ca/en/arts-and-recreation/financial-assistance.aspx
+  overview_url, eligibility_url, apply_url, contact_url: https://www.milton.ca/en/arts-and-recreation/financial-assistance.aspx
   action_url: https://forms.milton.ca/Community/Financial-Assistance-Request
   last_verified_date: 2026-06-03
   confidence: medium
@@ -350,10 +323,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   typical_annual_value_notes: Up to 50% off one seasonal program/pass per season; day camps free up to 3 weeks per child.
   application_lifecycle: periodic
   renewal_interval_years: 1
-  overview_url: https://www.haltonhills.ca/community-support
-  eligibility_url: https://www.haltonhills.ca/community-support
-  apply_url: https://www.haltonhills.ca/community-support
-  contact_url: https://www.haltonhills.ca/community-support
+  overview_url, eligibility_url, apply_url, contact_url: https://www.haltonhills.ca/community-support
   last_verified_date: 2026-06-03
   confidence: medium
 
@@ -376,9 +346,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   diagnosis_gate_notes: No fixed diagnosis gate — income/need-based and varies per benefit. Many health items need documentation from a medical professional/vendor confirming need and cost, so a disability/medical need is functionally required for the disability-relevant items. Emergency dental limited to ages 18–64.
   typical_annual_value_notes: Verified per-item maxes: bath aids $500, orthotics $350, medication $500, custom footwear $2,000, hospital bed $3,000 (bariatric $3,600), car seat $150, booster $125, crib $250. Eyeglasses/lifts/ADP top-ups covered (amount unpublished).
   application_lifecycle: one_time
-  overview_url: https://www.halton.ca/for-residents/employment-and-financial-assistance/low-income-program
-  eligibility_url: https://www.halton.ca/for-residents/employment-and-financial-assistance/low-income-program
-  apply_url: https://www.halton.ca/for-residents/employment-and-financial-assistance/low-income-program
+  overview_url, eligibility_url, apply_url: https://www.halton.ca/for-residents/employment-and-financial-assistance/low-income-program
   appeal_window: N/A
   retroactive_window: N/A (no reimbursement for pre-approval purchases — strictly prospective).
   funding_period_rules: Discretionary; subject to Region budget; one-time per need.
@@ -404,10 +372,8 @@ LOCAL PROGRAMS — REGION OF HALTON
   diagnosis_gate_notes: No disability gate — a general housing-stability benefit for any at-risk Halton household. Disability-relevant by inclusion (caregiving households facing housing instability commonly need it).
   typical_annual_value_notes: No dollar maximums published; sized to the arrears/cost. Asset test: under $5,000 (single/couple) or under $10,000 (families). In 2024 it supported 2,234 households.
   application_lifecycle: one_time
-  overview_url: https://www.halton.ca/for-residents/housing-supports-and-services/housing/housing-stability-fund
-  eligibility_url: https://www.halton.ca/for-residents/housing-supports-and-services/housing/housing-stability-fund
-  apply_url: https://one.halton.ca/311/s/hsf-home-page
-  action_url: https://one.halton.ca/311/s/hsf-home-page
+  overview_url, eligibility_url: https://www.halton.ca/for-residents/housing-supports-and-services/housing/housing-stability-fund
+  apply_url, action_url: https://one.halton.ca/311/s/hsf-home-page
   appeal_window: N/A
   retroactive_window: N/A
   funding_period_rules: Discretionary; subject to Region budget; one-time per need.
@@ -435,8 +401,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   typical_annual_value_notes: Value = the deferred year-over-year tax INCREASE, not the whole bill. Interest-free; accumulated deferral cannot exceed 75% of the current value assessment; becomes a lien repayable on sale or loss of principal residence.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.halton.ca/the-region/finance-and-transparency/property-taxes
-  eligibility_url: https://www.halton.ca/the-region/finance-and-transparency/property-taxes
+  overview_url, eligibility_url: https://www.halton.ca/the-region/finance-and-transparency/property-taxes
   apply_url: https://www.halton.ca/Repository/Property-Tax-Increase-Deferral-Program-Application
   appeal_window: N/A
   retroactive_window: N/A (apply within 45 days of the final tax bill each year; no retroactive prior years).
@@ -464,9 +429,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   typical_annual_value_notes: Free fare for one support person per trip (the support person can change); the card is free; valid 3 years.
   application_lifecycle: periodic
   renewal_interval_years: 3
-  overview_url: https://www.oakvilletransit.ca/accessibility/support-person-id-card/
-  eligibility_url: https://www.oakvilletransit.ca/accessibility/support-person-id-card/
-  apply_url: https://www.oakvilletransit.ca/accessibility/support-person-id-card/
+  overview_url, eligibility_url, apply_url: https://www.oakvilletransit.ca/accessibility/support-person-id-card/
   action_url: https://www.oakvilletransit.ca/getmedia/4f88eb9f-1373-4859-8a42-bed2bccaebb5/transit-support-person-application.pdf
   program_mechanics: Complete the application including a health professional's medical certification; submit in person, by email, or by fax. Present the card to the driver each trip a support person travels; one rides free (the person can change). Renew every 3 years.
   last_verified_date: 2026-08-06
@@ -490,11 +453,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   diagnosis_gate_notes: No income test and no diagnosis gate. Support is arranged to match the participant's need; 1:1 Aquadapt swim lessons are specifically for participants with disabilities.
   typical_annual_value_notes: Regular program fees apply to the participant. The support person / PSW is free — except at the Healing Waters drop-in swim, where both pay.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.oakville.ca/parks-recreation-culture/programs-activities/inclusion-support/
-  eligibility_url: https://www.oakville.ca/parks-recreation-culture/programs-activities/inclusion-support/
-  apply_url: https://www.oakville.ca/parks-recreation-culture/programs-activities/inclusion-support/
-  contact_url: https://www.oakville.ca/parks-recreation-culture/programs-activities/inclusion-support/
-  action_url: https://www.oakville.ca/parks-recreation-culture/programs-activities/inclusion-support/
+  overview_url, eligibility_url, apply_url, contact_url, action_url: https://www.oakville.ca/parks-recreation-culture/programs-activities/inclusion-support/
   last_verified_date: 2026-08-17
   confidence: high
 
@@ -516,11 +475,8 @@ LOCAL PROGRAMS — REGION OF HALTON
   diagnosis_gate_notes: Stated as for all ages and abilities, with no disability-type gate — unlike the physical-disability-only gates on several charitable equipment programs.
   typical_annual_value_notes: Regular program fees apply; fee assistance is a separate application.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://burlington.ca/en/recreation/accessible-recreation.aspx
-  eligibility_url: https://burlington.ca/en/recreation/accessible-recreation.aspx
-  apply_url: https://www.burlington.ca/en/live-and-play/Registration-Information.asp
-  contact_url: https://burlington.ca/en/recreation/accessible-recreation.aspx
-  action_url: https://www.burlington.ca/en/live-and-play/Registration-Information.asp
+  overview_url, eligibility_url, contact_url: https://burlington.ca/en/recreation/accessible-recreation.aspx
+  apply_url, action_url: https://www.burlington.ca/en/live-and-play/Registration-Information.asp
   last_verified_date: 2026-08-17
   confidence: high
 
@@ -542,11 +498,9 @@ LOCAL PROGRAMS — REGION OF HALTON
   diagnosis_gate_notes: No diagnosis gate, but there is a real functioning-level expectation: ICAN serves participants who can manage in larger group settings of 15-30 people with staff assistance and can handle transitions in a faster-paced environment. Milton does not publish a staffing ratio. It is not a 1:1 programme.
   typical_annual_value_notes: Inclusion support is provided by paid Town staff at no extra cost; regular program fees still apply.
   application_lifecycle: periodic
-  overview_url: https://www.milton.ca/en/arts-and-recreation/inclusion.aspx
-  eligibility_url: https://www.milton.ca/en/arts-and-recreation/inclusion.aspx
+  overview_url, eligibility_url, action_url: https://www.milton.ca/en/arts-and-recreation/inclusion.aspx
   apply_url: https://www.milton.ca/en/arts-and-recreation/town-of-milton-summer-camp-inclusion-supports.aspx
   contact_url: https://forms.milton.ca/ContactUs/Recreation
-  action_url: https://www.milton.ca/en/arts-and-recreation/inclusion.aspx
   last_verified_date: 2026-08-17
   confidence: high
 
@@ -569,11 +523,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   diagnosis_gate_notes: Participant must have an intellectual/developmental disability, be able to toilet independently, and be able to work with a 1:10 group ratio. The age band is 20-35 — there is an upper bound, so this is not an answer for someone older.
   typical_annual_value_notes: 12-week registered session. Fall 2026: residents $152.28, non-residents $182.73. Support workers attend at no additional charge.
   application_lifecycle: periodic
-  overview_url: https://www.haltonhills.ca/play/recreation/programs/youth-programs-services
-  eligibility_url: https://www.haltonhills.ca/play/recreation/programs/youth-programs-services
-  apply_url: https://www.haltonhills.ca/play/recreation/programs/youth-programs-services
-  contact_url: https://www.haltonhills.ca/play/recreation/programs/youth-programs-services
-  action_url: https://www.haltonhills.ca/play/recreation/programs/youth-programs-services
+  overview_url, eligibility_url, apply_url, contact_url, action_url: https://www.haltonhills.ca/play/recreation/programs/youth-programs-services
   last_verified_date: 2026-08-17
   confidence: medium
 
@@ -600,12 +550,8 @@ LOCAL PROGRAMS — REGION OF HALTON
   typical_annual_value_notes: $575 reduction on the current year's property taxes.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.burlington.ca/en/property-taxes/low-income-seniors-property-tax-rebate.aspx
-  amount_url: https://www.burlington.ca/en/property-taxes/low-income-seniors-property-tax-rebate.aspx
-  eligibility_url: https://www.burlington.ca/en/property-taxes/low-income-seniors-property-tax-rebate.aspx
-  apply_url: https://webforms.burlington.ca/Finance/Low-Income-Property-Tax-Program
-  contact_url: https://www.burlington.ca/en/property-taxes/low-income-seniors-property-tax-rebate.aspx
-  action_url: https://webforms.burlington.ca/Finance/Low-Income-Property-Tax-Program
+  overview_url, amount_url, eligibility_url, contact_url: https://www.burlington.ca/en/property-taxes/low-income-seniors-property-tax-rebate.aspx
+  apply_url, action_url: https://webforms.burlington.ca/Finance/Low-Income-Property-Tax-Program
   funding_period_rules: Deadline: December 31 of the current tax year.
   program_mechanics: Documentation: most recent (one year prior) T5007 Statement of Benefits with payments in Box 11, plus confirmation from the Ministry of Children, Community and Social Services of ODSP income support.
   last_verified_date: 2026-08-17
@@ -630,9 +576,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   diagnosis_gate_notes: Gated only on holding a valid Ontario Accessible Parking Permit (free to obtain, renew or replace from ServiceOntario) or a City-issued veteran permit.
   typical_annual_value_notes: Free parking for the maximum time allowed, in municipal lots and garages.
   application_lifecycle: one_time
-  overview_url: https://www.burlington.ca/en/roads-parking-and-traffic/parking-exemptions.aspx
-  eligibility_url: https://www.burlington.ca/en/roads-parking-and-traffic/parking-exemptions.aspx
-  contact_url: https://www.burlington.ca/en/roads-parking-and-traffic/parking-exemptions.aspx
+  overview_url, eligibility_url, contact_url: https://www.burlington.ca/en/roads-parking-and-traffic/parking-exemptions.aspx
   last_verified_date: 2026-08-17
   confidence: high
 
@@ -655,11 +599,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   typical_annual_value_notes: 2025-26 season fee $184 + HST ($207.92). Capped at 1,100 driveways.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.oakville.ca/transportation-roads/roads-sidewalks/snow-clearing/driveway-windrow-snow-clearing/
-  eligibility_url: https://www.oakville.ca/transportation-roads/roads-sidewalks/snow-clearing/driveway-windrow-snow-clearing/
-  apply_url: https://www.oakville.ca/transportation-roads/roads-sidewalks/snow-clearing/driveway-windrow-snow-clearing/
-  contact_url: https://www.oakville.ca/transportation-roads/roads-sidewalks/snow-clearing/driveway-windrow-snow-clearing/
-  action_url: https://www.oakville.ca/transportation-roads/roads-sidewalks/snow-clearing/driveway-windrow-snow-clearing/
+  overview_url, eligibility_url, apply_url, contact_url, action_url: https://www.oakville.ca/transportation-roads/roads-sidewalks/snow-clearing/driveway-windrow-snow-clearing/
   funding_period_rules: Season runs Dec 1 - Mar 31. Priority registration opens in early October, before general registration.
   last_verified_date: 2026-08-17
   confidence: high
@@ -684,11 +624,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   typical_annual_value_notes: $150 + HST regular; approximately $75 + HST for eligible residents — a 50% reduction approved by Council in June 2026, alongside a response-time improvement from 12 hours to 8.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.burlington.ca/en/roads-parking-and-traffic/windrow-clearing-for-persons-with-disabilities.aspx
-  eligibility_url: https://www.burlington.ca/en/roads-parking-and-traffic/windrow-clearing-for-persons-with-disabilities.aspx
-  apply_url: https://www.burlington.ca/en/roads-parking-and-traffic/windrow-clearing-for-persons-with-disabilities.aspx
-  contact_url: https://www.burlington.ca/en/roads-parking-and-traffic/windrow-clearing-for-persons-with-disabilities.aspx
-  action_url: https://www.burlington.ca/en/roads-parking-and-traffic/windrow-clearing-for-persons-with-disabilities.aspx
+  overview_url, eligibility_url, apply_url, contact_url, action_url: https://www.burlington.ca/en/roads-parking-and-traffic/windrow-clearing-for-persons-with-disabilities.aspx
   funding_period_rules: Season Dec 1 - Mar 31; registration dates for the coming season are announced each September.
   last_verified_date: 2026-08-17
   confidence: high
@@ -712,11 +648,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   typical_annual_value_notes: $69 for the season.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.milton.ca/en/living-in-milton/windrow-removal-program.aspx
-  eligibility_url: https://www.milton.ca/en/living-in-milton/windrow-removal-program.aspx
-  apply_url: https://www.milton.ca/en/living-in-milton/windrow-removal-program.aspx
-  contact_url: https://www.milton.ca/en/living-in-milton/windrow-removal-program.aspx
-  action_url: https://www.milton.ca/en/living-in-milton/windrow-removal-program.aspx
+  overview_url, eligibility_url, apply_url, contact_url, action_url: https://www.milton.ca/en/living-in-milton/windrow-removal-program.aspx
   funding_period_rules: Season Dec 1 - Mar 31. Registration windows close ahead of the season; a mid-winter applicant waits for the next one.
   last_verified_date: 2026-08-17
   confidence: high
@@ -739,11 +671,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   diagnosis_gate_notes: Registered ActiVan members only, so it inherits ActiVan's eligibility (persons with a disability, and seniors 65+).
   typical_annual_value_notes: Each book: $20 face value (20 x $1 coupons) for $12. Low-income residents, including those on OW or ODSP, buy at 50% of that cost through SPLIT.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.haltonhills.ca/live/transportation/transit/taxi-programs
-  eligibility_url: https://www.haltonhills.ca/live/transportation/transit/taxi-programs
-  apply_url: https://www.haltonhills.ca/live/transportation/transit/taxi-programs
-  contact_url: https://www.haltonhills.ca/live/transportation/transit/taxi-programs
-  action_url: https://www.haltonhills.ca/live/transportation/transit/taxi-programs
+  overview_url, eligibility_url, apply_url, contact_url, action_url: https://www.haltonhills.ca/live/transportation/transit/taxi-programs
   last_verified_date: 2026-08-17
   confidence: high
 
@@ -766,11 +694,8 @@ LOCAL PROGRAMS — REGION OF HALTON
   typical_annual_value_notes: Up to 40 tags per 12-month period, free.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.halton.ca/for-residents/recycling-waste/recycling-and-waste-tools/order-diaper-or-healthcare-bag-tags
-  eligibility_url: https://www.halton.ca/for-residents/recycling-waste/recycling-and-waste-tools/order-diaper-or-healthcare-bag-tags
-  apply_url: https://apps.halton.ca/SelfServiceWebE/Request.mvc/DiaperDisposal
-  contact_url: https://www.halton.ca/for-residents/recycling-waste/recycling-and-waste-tools/order-diaper-or-healthcare-bag-tags
-  action_url: https://apps.halton.ca/SelfServiceWebE/Request.mvc/DiaperDisposal
+  overview_url, eligibility_url, contact_url: https://www.halton.ca/for-residents/recycling-waste/recycling-and-waste-tools/order-diaper-or-healthcare-bag-tags
+  apply_url, action_url: https://apps.halton.ca/SelfServiceWebE/Request.mvc/DiaperDisposal
   program_mechanics: Waste goes in black garbage bags with the tag visible and is collected every other week with regular garbage. Drop-off alternative, no tag or order needed: Halton Waste Management Site, 5400 Regional Rd 25, Milton (Mon-Sat 8:00-16:30); Leferink Transfer Station, 57 Armstrong Ave, Georgetown (Mon-Fri 8:00-16:30, Sat 9:00-15:00); Norjohn Transfer Station, 5030 Mainway Rd, Burlington (Sat 9:00-13:00).
   last_verified_date: 2026-08-17
   confidence: high
@@ -793,9 +718,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   diagnosis_gate_notes: Residents living with a disability or physical limitation and no one available to help. A medical professional must sign a confirmation form. The designated cart location has to be at the front or side of the house, accessible and free of obstacles.
   typical_annual_value_notes: Free.
   application_lifecycle: one_time
-  overview_url: https://www.halton.ca/for-residents/recycling-waste/wheeled-cart-waste-collection-program
-  eligibility_url: https://www.halton.ca/for-residents/recycling-waste/wheeled-cart-waste-collection-program
-  contact_url: https://www.halton.ca/for-residents/recycling-waste/wheeled-cart-waste-collection-program
+  overview_url, eligibility_url, contact_url: https://www.halton.ca/for-residents/recycling-waste/wheeled-cart-waste-collection-program
   funding_period_rules: Availability is gated by the wheeled-cart rollout phase for your address, not by a date the Region publishes centrally. Requests are made after your household is notified.
   last_verified_date: 2026-08-17
   confidence: medium
@@ -821,11 +744,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   diagnosis_gate_notes: Ontario Works recipients aged 18-64. ODSP recipients are NOT eligible for this programme and should use the provincial ODSP dental benefit (Accerta-administered) instead. It is for urgent need, not ongoing routine dental care, and it is not an insurance plan.
   typical_annual_value_notes: Covers emergency care for pain, infection or trauma, and non-emergency services in special circumstances. Denture coverage requires predetermination; limits and maximums apply. All fee-guide-bound and pre-approved.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.halton.ca/for-residents/public-health/oral-health/financial-assistance-for-dental-treatment
-  eligibility_url: https://www.halton.ca/for-residents/public-health/oral-health/financial-assistance-for-dental-treatment
-  apply_url: https://www.halton.ca/for-residents/public-health/oral-health/financial-assistance-for-dental-treatment
-  contact_url: https://www.halton.ca/for-residents/public-health/oral-health/financial-assistance-for-dental-treatment
-  action_url: https://www.halton.ca/for-residents/public-health/oral-health/financial-assistance-for-dental-treatment
+  overview_url, eligibility_url, apply_url, contact_url, action_url: https://www.halton.ca/for-residents/public-health/oral-health/financial-assistance-for-dental-treatment
   program_mechanics: Eligible adults must contact Halton Region by calling 311 BEFORE visiting the dentist, to confirm Ontario Works coverage. Nothing is reimbursed after the fact without that pre-approval. The Canada Dental Care Plan can be coordinated with these benefits if the dentist agrees.
   last_verified_date: 2026-08-17
   confidence: high
@@ -849,9 +768,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   diagnosis_gate_notes: The programme as a whole names three populations: people with severe and chronic mental illness and/or cognitive difficulties or impairments; frail older adults not eligible for long-term care; and people with developmental disabilities. That is a blended list across four sites, not a per-site promise — the two publicly named residences describe their own eligibility in psychiatric and cognitive-impairment terms. An adult with a developmental disability and no psychiatric comorbidity should confirm fit at intake rather than assume a placement.
   typical_annual_value_notes: No rates published. Fee assistance is available at one named site; billing at the other routes through the Office of the Public Guardian and Trustee.
   application_lifecycle: one_time
-  overview_url: https://www.halton.ca/for-residents/housing-supports-and-services/housing/housing-with-related-supports
-  eligibility_url: https://www.halton.ca/for-residents/housing-supports-and-services/housing/housing-with-related-supports
-  contact_url: https://www.halton.ca/for-residents/housing-supports-and-services/housing/housing-with-related-supports
+  overview_url, eligibility_url, contact_url: https://www.halton.ca/for-residents/housing-supports-and-services/housing/housing-with-related-supports
   last_verified_date: 2026-08-17
   confidence: medium
 
@@ -874,11 +791,8 @@ LOCAL PROGRAMS — REGION OF HALTON
   diagnosis_gate_notes: For deceased Halton residents whose estates cannot cover the cost of a funeral. NOT restricted to Ontario Works or ODSP recipients — it sits under Halton's Low-Income Financial Assistance umbrella, not the Ontario Works programme.
   typical_annual_value_notes: Two tiers, neither with a published dollar figure: basic support (simple burial or cremation, graveside service only, no visitation) and traditional support (burial or cremation, visitation and service).
   application_lifecycle: one_time
-  overview_url: https://www.halton.ca/for-residents/employment-and-financial-assistance/low-income-program
-  eligibility_url: https://www.halton.ca/for-residents/employment-and-financial-assistance/low-income-program
-  apply_url: https://one.halton.ca/311/s/lifa-funeral-home-page
-  contact_url: https://www.halton.ca/for-residents/employment-and-financial-assistance/low-income-program
-  action_url: https://one.halton.ca/311/s/lifa-funeral-home-page
+  overview_url, eligibility_url, contact_url: https://www.halton.ca/for-residents/employment-and-financial-assistance/low-income-program
+  apply_url, action_url: https://one.halton.ca/311/s/lifa-funeral-home-page
   program_mechanics: Do not order or pay for any service or item before getting approval from Halton Region staff — anything purchased before approval is not reimbursed. This applies to the funeral contract itself.
   last_verified_date: 2026-08-17
   confidence: high
@@ -902,11 +816,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   typical_annual_value_notes: Free.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.haltonpolice.ca/services/vulnerable-person-registry/
-  eligibility_url: https://www.haltonpolice.ca/services/vulnerable-person-registry/
-  apply_url: https://www.haltonpolice.ca/services/vulnerable-person-registry/
-  contact_url: https://www.haltonpolice.ca/services/vulnerable-person-registry/
-  action_url: https://www.haltonpolice.ca/services/vulnerable-person-registry/
+  overview_url, eligibility_url, apply_url, contact_url, action_url: https://www.haltonpolice.ca/services/vulnerable-person-registry/
   funding_period_rules: Registration expires annually. A reminder goes out one month before expiry, but renewing is the registrant's responsibility.
   last_verified_date: 2026-08-17
   confidence: high
@@ -930,11 +840,8 @@ LOCAL PROGRAMS — REGION OF HALTON
   diagnosis_gate_notes: Students 18-21 with a developmental or intellectual disability who are registered at an HDSB school (Oakville site) or an HCDSB school (Milton site). Referral comes through the school board's transition/Community Pathways programme, not by open application.
   typical_annual_value_notes: Unpaid internship, no fee. One school year (nine months at the Oakville site).
   application_lifecycle: one_time
-  overview_url: https://projectsearchhalton.ca/about1.html
-  eligibility_url: https://www.hcdsb.org/project-search-frequently-asked-questions/
-  apply_url: https://www.hcdsb.org/project-search-frequently-asked-questions/
-  contact_url: https://projectsearchhalton.ca/about1.html
-  action_url: https://www.hcdsb.org/project-search-frequently-asked-questions/
+  overview_url, contact_url: https://projectsearchhalton.ca/about1.html
+  eligibility_url, apply_url, action_url: https://www.hcdsb.org/project-search-frequently-asked-questions/
   funding_period_rules: Annual intake. Apply in winter or early spring for a September start; pre-placement medical clearances and police checks are due in mid-August before the cohort begins.
   last_verified_date: 2026-08-17
   confidence: high
@@ -957,11 +864,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   diagnosis_gate_notes: Aged 18 or over and not in school; must be able to work independently, WITHOUT the aid of a support worker; must meet Canadian Language Benchmark Level 6. Those two requirements exclude a person with a more significant developmental disability, despite the programme's name. Assessment and registration required; space is limited.
   typical_annual_value_notes: No cost stated.
   application_lifecycle: periodic
-  overview_url: https://merton.hcdsb.org/developmental-disabilities-program-grow/
-  eligibility_url: https://merton.hcdsb.org/developmental-disabilities-program-grow/
-  apply_url: https://merton.hcdsb.org/developmental-disabilities-program-grow/
-  contact_url: https://merton.hcdsb.org/developmental-disabilities-program-grow/
-  action_url: https://merton.hcdsb.org/developmental-disabilities-program-grow/
+  overview_url, eligibility_url, apply_url, contact_url, action_url: https://merton.hcdsb.org/developmental-disabilities-program-grow/
   last_verified_date: 2026-08-17
   confidence: high
 
@@ -983,9 +886,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   eligible_diagnosis_categories: developmental_disability
   diagnosis_gate_notes: Adults with a developmental disability in crisis or complex-needs situations. DSO confirmation is the route in. Catchment is North Halton — Halton Hills and Milton — not the whole region.
   application_lifecycle: one_time
-  overview_url: https://clnh.on.ca/
-  eligibility_url: https://clnh.on.ca/
-  contact_url: https://clnh.on.ca/
+  overview_url, eligibility_url, contact_url: https://clnh.on.ca/
   last_verified_date: 2026-08-17
   confidence: medium
 
@@ -1011,9 +912,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   typical_annual_value_high: 3000
   typical_annual_value_notes: Three bands, confirmed on the fund's own page 2026-08-20: up to $1,000 (prescribed medication, recreation, respite) · up to $2,000 (emergency) · up to $3,000 (equipment).
   application_lifecycle: one_time
-  overview_url: https://www.erinoakkids.ca/
-  eligibility_url: https://www.erinoakkids.ca/
-  contact_url: https://www.erinoakkids.ca/
+  overview_url, eligibility_url, contact_url: https://www.erinoakkids.ca/
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -1035,9 +934,8 @@ LOCAL PROGRAMS — REGION OF HALTON
   diagnosis_gate_notes: No diagnosis or age gate — Burlington's are for customers of any age. A library card is needed to borrow.
   typical_annual_value_notes: Free.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.bpl.on.ca/news/sensory-kits
+  overview_url, contact_url: https://www.bpl.on.ca/news/sensory-kits
   eligibility_url: https://www.bpl.on.ca/resources/kits
-  contact_url: https://www.bpl.on.ca/news/sensory-kits
   last_verified_date: 2026-08-17
   confidence: high
 
@@ -1059,8 +957,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   diagnosis_gate_notes: No gate — free to download and use.
   typical_annual_value_notes: Free.
   application_lifecycle: one_time
-  overview_url: https://www.haltonhills.ca/
-  contact_url: https://www.haltonhills.ca/
+  overview_url, contact_url: https://www.haltonhills.ca/
   last_verified_date: 2026-08-17
   confidence: medium
 
@@ -1082,8 +979,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   diagnosis_gate_notes: Players with disabilities; ages 5-15 plus an 18+ stream.
   typical_annual_value_notes: Registration fee applies; the adult stream's pricing is not published.
   application_lifecycle: periodic
-  overview_url: https://www.burlingtonsoccer.com/
-  contact_url: https://www.burlingtonsoccer.com/
+  overview_url, contact_url: https://www.burlingtonsoccer.com/
   last_verified_date: 2026-08-17
   confidence: medium
 
@@ -1107,8 +1003,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   typical_annual_value_notes: Current-year fee not published.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://rockonline.ca/
-  contact_url: https://rockonline.ca/
+  overview_url, contact_url: https://rockonline.ca/
   last_verified_date: 2026-08-17
   confidence: medium
 
@@ -1130,8 +1025,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   diagnosis_gate_notes: Public park amenity — no eligibility, no registration.
   typical_annual_value_notes: Free.
   application_lifecycle: one_time
-  overview_url: https://www.oakville.ca/
-  contact_url: https://www.oakville.ca/
+  overview_url, contact_url: https://www.oakville.ca/
   last_verified_date: 2026-08-17
   confidence: medium
 
@@ -1154,8 +1048,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   typical_annual_value_notes: Free fare; no cap, no renewal.
   application_lifecycle: one_time
   overview_url: https://www.milton.ca/en/living-in-milton/fares-and-passes.aspx
-  eligibility_url: https://www.oakvilletransit.ca/fares/
-  contact_url: https://www.oakvilletransit.ca/fares/
+  eligibility_url, contact_url: https://www.oakvilletransit.ca/fares/
   last_verified_date: 2026-08-17
   confidence: medium
 
@@ -1180,10 +1073,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   application_lifecycle: annual
   renewal_interval_years: 1
   overview_url: https://www.haltonhills.ca/play/recreation
-  eligibility_url: https://www.haltonhills.ca/play/recreation/programs/camps
-  apply_url: https://www.haltonhills.ca/play/recreation/programs/camps
-  contact_url: https://www.haltonhills.ca/play/recreation/programs/camps
-  action_url: https://www.haltonhills.ca/play/recreation/programs/camps
+  eligibility_url, apply_url, contact_url, action_url: https://www.haltonhills.ca/play/recreation/programs/camps
   funding_period_rules: Registration for inclusion support closes TWO WEEKS before the programme's start date — earlier than regular camp registration.
   last_verified_date: 2026-08-17
   confidence: high
@@ -1206,10 +1096,8 @@ LOCAL PROGRAMS — REGION OF HALTON
   diagnosis_gate_notes: A registration stream designed specifically for individuals with disabilities. Staff-to-participant ratios run 1:3 to 1:1. ICAN support is explicitly NOT required to join.
   typical_annual_value_notes: Standard programme fees; no separately published price. Milton's Financial Assistance programme (up to $300/year/person, income-based) applies to recreation fees generally.
   application_lifecycle: periodic
-  overview_url: https://www.milton.ca/en/arts-and-recreation/inclusion.aspx
-  eligibility_url: https://www.milton.ca/en/arts-and-recreation/inclusion.aspx
+  overview_url, eligibility_url, contact_url: https://www.milton.ca/en/arts-and-recreation/inclusion.aspx
   apply_url: https://townofmilton.perfectmind.com
-  contact_url: https://www.milton.ca/en/arts-and-recreation/inclusion.aspx
   last_verified_date: 2026-08-17
   confidence: medium
 
@@ -1231,9 +1119,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   diagnosis_gate_notes: Adults with exceptionalities.
   typical_annual_value_notes: Fee not published.
   application_lifecycle: periodic
-  overview_url: https://www.haltonhills.ca/play/recreation
-  eligibility_url: https://www.haltonhills.ca/play/recreation
-  contact_url: https://www.haltonhills.ca/play/recreation
+  overview_url, eligibility_url, contact_url: https://www.haltonhills.ca/play/recreation
   last_verified_date: 2026-08-17
   confidence: medium
 
@@ -1256,9 +1142,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   diagnosis_gate_notes: Adults with a developmental disability. Adult residential supports are reached through Developmental Services Ontario, so a DSO eligibility confirmation is the practical gate.
   typical_annual_value_notes: Host families are paid a per-diem.
   application_lifecycle: one_time
-  overview_url: https://www.clburlington.ca/
-  eligibility_url: https://www.clburlington.ca/
-  contact_url: https://www.clburlington.ca/
+  overview_url, eligibility_url, contact_url: https://www.clburlington.ca/
   last_verified_date: 2026-08-17
   confidence: medium
 
@@ -1282,8 +1166,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   typical_annual_value_notes: MCCSS-funded; no fee to the participant.
   application_lifecycle: one_time
   overview_url: https://www.clburlington.ca/
-  eligibility_url: https://www.dsocwr.ca/
-  contact_url: https://www.dsocwr.ca/
+  eligibility_url, contact_url: https://www.dsocwr.ca/
   last_verified_date: 2026-08-17
   confidence: medium
 
@@ -1306,10 +1189,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   diagnosis_gate_notes: OAP-registered children four and under (the provincial definition is 12-48 months). Entry requires a Caregiver-Mediated Early Years invitation via AccessOAP. A child already receiving core clinical services, or with an active behaviour plan, is not eligible in the same year.
   typical_annual_value_notes: Free. 12 weeks, with follow-up; the provincial rule allows up to 6 months per child.
   application_lifecycle: one_time
-  overview_url: https://woodview.ca/halton-autism/caregiver-mediated-early-years/
-  eligibility_url: https://woodview.ca/halton-autism/caregiver-mediated-early-years/
-  apply_url: https://woodview.ca/halton-autism/caregiver-mediated-early-years/
-  contact_url: https://woodview.ca/halton-autism/caregiver-mediated-early-years/
+  overview_url, eligibility_url, apply_url, contact_url: https://woodview.ca/halton-autism/caregiver-mediated-early-years/
   last_verified_date: 2026-08-17
   confidence: medium
 
@@ -1331,9 +1211,7 @@ LOCAL PROGRAMS — REGION OF HALTON
   diagnosis_gate_notes: Two entry paths: high-school co-op placements for teens in Life Skills/Special Education programmes, and adults in North Halton who are not in school and not already CLNH clients. Halton Hills and Milton only — Burlington and Oakville are served by different Community Living chapters.
   typical_annual_value_notes: No cost to the trainee. This is training, not paid employment.
   application_lifecycle: one_time
-  overview_url: https://clnh.on.ca/cafe-catering-restaurant/
-  eligibility_url: https://clnh.on.ca/cafe-catering-restaurant/
-  contact_url: https://clnh.on.ca/cafe-catering-restaurant/
+  overview_url, eligibility_url, contact_url: https://clnh.on.ca/cafe-catering-restaurant/
   last_verified_date: 2026-08-17
   confidence: high
 
@@ -1500,8 +1378,7 @@ LOCAL RESOURCES
   serves_municipalities: Barrie|Orillia|Hamilton|Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn|Oakville|Burlington|Milton|Halton Hills|Mississauga|Brampton|Caledon
   address: 2972 Islington Ave, Unit 2-5, Toronto, ON
   phone: 416-633-0614
-  overview_url: https://karis.org/
-  contact_url: https://karis.org/
+  overview_url, contact_url: https://karis.org/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1514,8 +1391,7 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Hamilton|Burlington
-  overview_url: https://www.woodview.ca/
-  contact_url: https://www.woodview.ca/
+  overview_url, contact_url: https://www.woodview.ca/
   last_verified_date: 2026-06-02
   confidence: high
 
@@ -1531,8 +1407,7 @@ LOCAL RESOURCES
   parent_org: Hamilton Health Sciences / McMaster Children's Hospital
   address: 325 Wellington St N, Hamilton, ON L8L 0A4 (at RJCHC)
   phone: 905-521-2100 ext. 78972
-  overview_url: https://www.hamiltonhealthsciences.ca/mcmaster-childrens-hospital/areas-of-care/autism-program/
-  contact_url: https://www.hamiltonhealthsciences.ca/mcmaster-childrens-hospital/areas-of-care/autism-program/
+  overview_url, contact_url: https://www.hamiltonhealthsciences.ca/mcmaster-childrens-hospital/areas-of-care/autism-program/
   last_verified_date: 2026-06-02
   confidence: high
 
@@ -1548,8 +1423,7 @@ LOCAL RESOURCES
   administers_programs: prog_dso
   address: 5975 Whittle Rd, Suite 250, Mississauga, ON L4Z 3N1
   phone: 1-888-941-1121
-  overview_url: https://www.dsocwr.ca/
-  intake_url: https://www.dsocwr.ca/
+  overview_url, intake_url: https://www.dsocwr.ca/
   contact_url: https://www.dsocwr.ca/contact-us
   last_verified_date: 2026-08-20
   confidence: high
@@ -1566,9 +1440,7 @@ LOCAL RESOURCES
   administers_programs: prog_passport_baseline|prog_passport_full
   address: 53 Bond St, Oakville, ON L6K 1L8
   phone: 905-844-7864
-  overview_url: https://cwsds.ca/
-  intake_url: https://cwsds.ca/
-  contact_url: https://cwsds.ca/
+  overview_url, intake_url, contact_url: https://cwsds.ca/
   last_verified_date: 2026-06-03
   confidence: high
 
@@ -1601,8 +1473,7 @@ LOCAL RESOURCES
   parent_org: Community Living Ontario
   address: 3057 Mainway, Burlington, ON L7M 1A1
   phone: 905-336-2225
-  overview_url: https://www.clburlington.ca/
-  contact_url: https://www.clburlington.ca/
+  overview_url, contact_url: https://www.clburlington.ca/
   last_verified_date: 2026-06-03
   confidence: high
 
@@ -1618,8 +1489,7 @@ LOCAL RESOURCES
   parent_org: Community Living Ontario
   address: 1333 Dorval Street, Suite 300, Oakville, ON L6M 4G2
   phone: 905-844-0146
-  overview_url: https://oakcl.org/
-  contact_url: https://oakcl.org/
+  overview_url, contact_url: https://oakcl.org/
   last_verified_date: 2026-06-03
   confidence: high
 
@@ -1635,8 +1505,7 @@ LOCAL RESOURCES
   parent_org: Community Living Ontario
   address: 917-B Nipissing Road, Milton, ON L9T 5E3
   phone: 905-878-2337
-  overview_url: https://clnh.on.ca/
-  contact_url: https://clnh.on.ca/
+  overview_url, contact_url: https://clnh.on.ca/
   last_verified_date: 2026-06-03
   confidence: high
 
@@ -1652,8 +1521,7 @@ LOCAL RESOURCES
   parent_org: Legal Aid Ontario
   address: 700 Dorval Drive, Suite 400, Oakville, ON L6K 3V3
   phone: 905-875-2069
-  overview_url: https://www.haltonlegal.ca/
-  contact_url: https://www.haltonlegal.ca/
+  overview_url, contact_url: https://www.haltonlegal.ca/
   last_verified_date: 2026-06-03
   confidence: high
 
@@ -1669,8 +1537,7 @@ LOCAL RESOURCES
   administers_programs: prog_ow
   address: Halton Regional Centre, 1151 Bronte Road, Oakville, ON L6M 3L1
   phone: 905-825-6000
-  overview_url: https://www.halton.ca/for-residents/employment-and-financial-assistance
-  contact_url: https://www.halton.ca/for-residents/employment-and-financial-assistance
+  overview_url, contact_url: https://www.halton.ca/for-residents/employment-and-financial-assistance
   last_verified_date: 2026-06-03
   confidence: medium
 
@@ -1685,9 +1552,8 @@ LOCAL RESOURCES
   serves_municipalities: Oakville|Burlington|Milton|Halton Hills
   address: 471 Pearl St, Burlington, ON
   phone: 905-878-9785
-  overview_url: https://rockonline.ca/
+  overview_url, contact_url: https://rockonline.ca/
   intake_url: https://rockonline.ca/rocks-24-7-crisis-line/
-  contact_url: https://rockonline.ca/
   last_verified_date: 2026-08-17
   confidence: high
 
@@ -1702,8 +1568,7 @@ LOCAL RESOURCES
   serves_municipalities: Oakville|Burlington|Milton|Halton Hills
   parent_org: Canadian Mental Health Association Halton Region Branch / Halton Regional Police Service
   phone: 1-877-825-9011
-  overview_url: https://www.haltonpolice.ca/en/services-and-reporting/crisis-outreach-and-support.aspx
-  intake_url: https://www.haltonpolice.ca/en/services-and-reporting/crisis-outreach-and-support.aspx
+  overview_url, intake_url: https://www.haltonpolice.ca/en/services-and-reporting/crisis-outreach-and-support.aspx
   contact_url: https://halton.cmha.ca/our-programs-and-services/
   last_verified_date: 2026-08-17
   confidence: high
@@ -1718,9 +1583,7 @@ LOCAL RESOURCES
   geography_type: region
   serves_municipalities: Oakville|Burlington|Milton|Halton Hills
   phone: 905-693-4270
-  overview_url: https://halton.cmha.ca/our-programs-and-services/
-  intake_url: https://halton.cmha.ca/our-programs-and-services/
-  contact_url: https://halton.cmha.ca/our-programs-and-services/
+  overview_url, intake_url, contact_url: https://halton.cmha.ca/our-programs-and-services/
   last_verified_date: 2026-08-17
   confidence: high
 
@@ -1736,8 +1599,7 @@ LOCAL RESOURCES
   parent_org: Joseph Brant Hospital
   address: 1245 Lakeshore Rd, Burlington, ON
   phone: 905-632-3737 ext. 2023
-  overview_url: https://www.josephbranthospital.ca/areas-of-care/mental-health-services/psychiatric-emergency-service
-  contact_url: https://www.josephbranthospital.ca/areas-of-care/mental-health-services/psychiatric-emergency-service
+  overview_url, contact_url: https://www.josephbranthospital.ca/areas-of-care/mental-health-services/psychiatric-emergency-service
   last_verified_date: 2026-08-17
   confidence: medium
 
@@ -1753,8 +1615,7 @@ LOCAL RESOURCES
   parent_org: Halton Healthcare
   address: 217 Main St E, Milton, ON L9T 1N9
   phone: 905-693-4240
-  overview_url: https://www.mississaugahaltonhealthline.ca/displayservice.aspx?id=111236
-  contact_url: https://www.mississaugahaltonhealthline.ca/displayservice.aspx?id=111236
+  overview_url, contact_url: https://www.mississaugahaltonhealthline.ca/displayservice.aspx?id=111236
   last_verified_date: 2026-08-17
   confidence: high
 
@@ -1769,8 +1630,7 @@ LOCAL RESOURCES
   serves_municipalities: Oakville|Burlington|Milton|Halton Hills
   parent_org: ROCK (Reach Out Centre for Kids)
   phone: 905-878-9785
-  overview_url: https://rockonline.ca/
-  contact_url: https://rockonline.ca/
+  overview_url, contact_url: https://rockonline.ca/
   last_verified_date: 2026-08-17
   confidence: high
 
@@ -1785,8 +1645,7 @@ LOCAL RESOURCES
   serves_municipalities: Burlington|Oakville|Milton
   address: 370 Shoreacres Rd, Burlington, ON L7L 2H5
   phone: 905-633-7700
-  overview_url: https://camelotcentre.com/
-  contact_url: https://camelotcentre.com/
+  overview_url, contact_url: https://camelotcentre.com/
   last_verified_date: 2026-08-17
   confidence: high
 
@@ -1801,8 +1660,7 @@ LOCAL RESOURCES
   serves_municipalities: Burlington
   address: 2225 New St, Burlington, ON L7R 1J2
   phone: 289-981-9048
-  overview_url: https://jigsawcentre.ca
-  contact_url: https://jigsawcentre.ca
+  overview_url, contact_url: https://jigsawcentre.ca
   last_verified_date: 2026-08-17
   confidence: high
 
@@ -1818,8 +1676,7 @@ LOCAL RESOURCES
   parent_org: Adults in Motion
   address: 141 Bronte Rd, Oakville, ON
   phone: 289-400-3723
-  overview_url: https://adultsinmotion.org/locations/oakville
-  contact_url: https://adultsinmotion.org/locations/oakville
+  overview_url, contact_url: https://adultsinmotion.org/locations/oakville
   last_verified_date: 2026-08-17
   confidence: high
 
@@ -1834,8 +1691,7 @@ LOCAL RESOURCES
   serves_municipalities: Halton Hills
   parent_org: Links2Care
   address: 360 Guelph St, Unit 33, Georgetown, ON
-  overview_url: https://www.links2care.ca/
-  contact_url: https://www.links2care.ca/
+  overview_url, contact_url: https://www.links2care.ca/
   last_verified_date: 2026-08-17
   confidence: high
 
@@ -1851,8 +1707,7 @@ LOCAL RESOURCES
   parent_org: Bob Rumball Canadian Centre of Excellence for the Deaf
   address: Milton, ON
   phone: 416-993-7008
-  overview_url: https://www.bobrumball.org/contact-us/
-  contact_url: https://www.bobrumball.org/contact-us/
+  overview_url, contact_url: https://www.bobrumball.org/contact-us/
   last_verified_date: 2026-08-19
   confidence: medium
 
@@ -1865,8 +1720,7 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Oakville|Burlington|Milton|Halton Hills
-  overview_url: https://www.acclaimhealth.ca/
-  contact_url: https://www.acclaimhealth.ca/
+  overview_url, contact_url: https://www.acclaimhealth.ca/
   last_verified_date: 2026-08-17
   confidence: medium
 
@@ -1881,8 +1735,7 @@ LOCAL RESOURCES
   serves_municipalities: Milton|Halton Hills
   address: Milton area, ON
   phone: 905-878-7673
-  overview_url: https://www.thedarlinghomeforkids.ca/
-  contact_url: https://www.thedarlinghomeforkids.ca/
+  overview_url, contact_url: https://www.thedarlinghomeforkids.ca/
   last_verified_date: 2026-08-17
   confidence: medium
 
@@ -1897,8 +1750,7 @@ LOCAL RESOURCES
   serves_municipalities: Oakville|Burlington|Milton|Halton Hills
   address: PO Box 80059 Appleby Line, Burlington, ON L7L 6B1
   phone: 289-878-2165
-  overview_url: https://haltondownsyndrome.com/
-  contact_url: https://haltondownsyndrome.com/
+  overview_url, contact_url: https://haltondownsyndrome.com/
   last_verified_date: 2026-08-17
   confidence: high
 
@@ -1911,8 +1763,7 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Oakville|Burlington|Milton|Halton Hills
-  overview_url: https://diverselearners.ca/
-  contact_url: https://diverselearners.ca/
+  overview_url, contact_url: https://diverselearners.ca/
   last_verified_date: 2026-08-17
   confidence: medium
 
@@ -1927,8 +1778,7 @@ LOCAL RESOURCES
   serves_municipalities: Burlington
   parent_org: St. Joseph's Healthcare Hamilton
   address: Hamilton, ON
-  overview_url: https://www.stjoes.ca/
-  contact_url: https://www.stjoes.ca/
+  overview_url, contact_url: https://www.stjoes.ca/
   last_verified_date: 2026-08-17
   confidence: medium
 
@@ -1944,8 +1794,7 @@ LOCAL RESOURCES
   parent_org: Fedcap Canada
   address: Oakville, ON
   phone: 289-815-5944
-  overview_url: https://fedcapcanada.ca/
-  contact_url: https://fedcapcanada.ca/
+  overview_url, contact_url: https://fedcapcanada.ca/
   last_verified_date: 2026-08-17
   confidence: medium
 
@@ -1961,8 +1810,7 @@ LOCAL RESOURCES
   administers_programs: prog_odsp
   parent_org: Ministry of Children, Community and Social Services
   address: Burlington, ON
-  overview_url: https://www.ontario.ca/page/ontario-disability-support-program
-  contact_url: https://www.ontario.ca/page/ontario-disability-support-program
+  overview_url, contact_url: https://www.ontario.ca/page/ontario-disability-support-program
   last_verified_date: 2026-08-17
   confidence: medium
 
@@ -1976,8 +1824,7 @@ LOCAL RESOURCES
   geography_type: region
   serves_municipalities: Oakville|Burlington|Milton|Halton Hills
   parent_org: Special Olympics Ontario
-  overview_url: https://www1.specialolympicsontario.com/
-  contact_url: https://www1.specialolympicsontario.com/
+  overview_url, contact_url: https://www1.specialolympicsontario.com/
   last_verified_date: 2026-08-17
   confidence: medium
 
@@ -1990,8 +1837,7 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Oakville|Burlington|Milton|Halton Hills
-  overview_url: https://www.independentlivinghalton.ca/
-  contact_url: https://www.independentlivinghalton.ca/
+  overview_url, contact_url: https://www.independentlivinghalton.ca/
   last_verified_date: 2026-08-17
   confidence: medium
 
@@ -2005,8 +1851,7 @@ LOCAL RESOURCES
   geography_type: region
   serves_municipalities: Oakville|Burlington|Milton|Halton Hills
   phone: 211
-  overview_url: https://halton.cioc.ca/
-  contact_url: https://halton.cioc.ca/
+  overview_url, contact_url: https://halton.cioc.ca/
   last_verified_date: 2026-08-17
   confidence: high
 
@@ -2020,9 +1865,8 @@ LOCAL RESOURCES
   geography_type: region
   serves_municipalities: Oakville|Burlington|Milton|Halton Hills
   phone: 1-855-416-8255
-  overview_url: https://woodview.ca/about-us/lead-agency/one-stop-talk/
+  overview_url, contact_url: https://woodview.ca/about-us/lead-agency/one-stop-talk/
   intake_url: https://onestoptalk.ca/
-  contact_url: https://woodview.ca/about-us/lead-agency/one-stop-talk/
   last_verified_date: 2026-08-17
   confidence: medium
 
@@ -2035,9 +1879,8 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: region
   serves_municipalities: Oakville|Milton|Halton Hills
-  overview_url: https://www.projectautismcanada.com/
+  overview_url, contact_url: https://www.projectautismcanada.com/
   intake_url: https://www.projectautismcanada.com/super-ability-crew
-  contact_url: https://www.projectautismcanada.com/
   last_verified_date: 2026-08-17
   confidence: medium
 
@@ -2053,9 +1896,8 @@ LOCAL RESOURCES
   parent_org: Monarch House
   address: 1405 North Service Road East, Unit 103, Oakville, ON L6H 1A7
   phone: 905-849-7993
-  overview_url: https://monarchhouse.ca/oakville/
+  overview_url, contact_url: https://monarchhouse.ca/oakville/
   intake_url: https://monarchhouse.ca/funding-assistance/
-  contact_url: https://monarchhouse.ca/oakville/
   last_verified_date: 2026-08-17
   confidence: medium
 
@@ -2069,8 +1911,7 @@ LOCAL RESOURCES
   geography_type: municipal
   serves_municipalities: Burlington
   parent_org: Canadian Red Cross
-  overview_url: https://www.redcross.ca/
-  contact_url: https://www.redcross.ca/
+  overview_url, contact_url: https://www.redcross.ca/
   last_verified_date: 2026-08-17
   confidence: medium
 

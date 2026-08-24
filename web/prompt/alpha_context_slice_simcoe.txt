@@ -294,11 +294,9 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: No diagnosis gate and no income test. Eligibility is functional — a treating licensed health-care professional completes Part B (can the applicant walk ~175 m with/without a device, board/alight unaided, recognize when/where to board, travel independently, need a support person or service animal). Three categories: unconditional/permanent, temporary (up to 1 year), conditional/seasonal. Active registrants of another GTHA accessible service (TTC Wheel-Trans, YRT Mobility, Peel TransHelp, etc.) also qualify as visitors. Decision within 7 calendar days.
   typical_annual_value_notes: Fare is the same zone-based fare as conventional LINX: $2 / $4 / $6 cash by number of fare zones crossed (LINX Card gives ~10% adult / 15% senior-student discount; children 5 and under ride free). No separate registration fee. No standalone amount page — fare lives on the LINX fare chart.
   application_lifecycle: one_time
-  overview_url: https://simcoe.ca/residents/linx-transit/accessible-transit/
-  eligibility_url: https://simcoe.ca/residents/linx-transit/accessible-transit/
-  apply_url: https://simcoe.ca/wp-content/uploads/2025/07/Simcoe-County-Linx-Plus-Application.pdf
+  overview_url, eligibility_url: https://simcoe.ca/residents/linx-transit/accessible-transit/
+  apply_url, action_url: https://simcoe.ca/wp-content/uploads/2025/07/Simcoe-County-Linx-Plus-Application.pdf
   contact_url: https://simcoe.ca/residents/linx-transit/
-  action_url: https://simcoe.ca/wp-content/uploads/2025/07/Simcoe-County-Linx-Plus-Application.pdf
   program_mechanics: Register once (Part A self + Part B licensed health-care professional functional assessment). Eligibility decided within 7 days; categories unconditional/temporary/conditional. Book by phone up to 7 days ahead; door-to-door within ~1 km of conventional LINX routes; weekday service only. Fare paid as exact cash or LINX Card.
   last_verified_date: 2026-08-20
   confidence: high
@@ -322,11 +320,8 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: No diagnostic gate. Eligibility: at least one household member 16+; Canadian citizen / permanent resident / refugee claimant with no removal order; household assets under $50,000; no outstanding social-housing arrears; homeowners must agree to sell within 6 months. RGI rent is about 30% of household income. The accessible/modified-unit stream is the disability hook — it requires a physician's written verification of disability plus a Housing Preference Availability Form.
   typical_annual_value_notes: RGI subsidy = the difference between market rent and ~30%-of-income rent; value varies by income and unit. County inventory ~1,292 RGI units + ~360 affordable units. Waits are multi-year (commonly several years; secondary reporting cites ~7 years for some household types) — no single published figure.
   application_lifecycle: one_time
-  overview_url: https://simcoe.ca/residents/housing/access-to-housing/
-  eligibility_url: https://simcoe.ca/residents/housing/access-to-housing/
-  apply_url: https://service.simcoe.ca/communityhousing/s
-  contact_url: https://simcoe.ca/residents/housing/access-to-housing/
-  action_url: https://service.simcoe.ca/communityhousing/s
+  overview_url, eligibility_url, contact_url: https://simcoe.ca/residents/housing/access-to-housing/
+  apply_url, action_url: https://service.simcoe.ca/communityhousing/s
   funding_period_rules: Open waitlist (no deadline); annual income review while housed.
   program_mechanics: Apply once to the Centralized Waitlist (online portal or in person at 1110 Highway 26, Midhurst). RGI rent ~30% of income; eligibility re-reviewed annually. Accessible-unit applicants attach a physician disability verification + Housing Preference form. Special-priority categories can advance the queue.
   last_verified_date: 2026-08-20
@@ -351,11 +346,8 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   typical_annual_value_high: 15000
   typical_annual_value_notes: Up to $15,000 per dwelling: accessibility modifications up to $5,000 are a NON-repayable grant; amounts above $5,000 and essential-repair funds are a 10-year forgivable loan (forgiven with continued ownership/occupancy; repayable on sale/transfer/death). Soft costs incl. legal up to $1,000.
   application_lifecycle: one_time
-  overview_url: https://simcoe.ca/residents/housing/affordable-housing-programs/
-  eligibility_url: https://simcoe.ca/residents/housing/affordable-housing-programs/
-  apply_url: https://simcoe.ca/wp-content/uploads/2025/07/Application-Package-Ontario-Renovates-Repairs-2025-2026-fillable.pdf
-  contact_url: https://simcoe.ca/residents/housing/affordable-housing-programs/
-  action_url: https://simcoe.ca/wp-content/uploads/2025/07/Application-Package-Ontario-Renovates-Repairs-2025-2026-fillable.pdf
+  overview_url, eligibility_url, contact_url: https://simcoe.ca/residents/housing/affordable-housing-programs/
+  apply_url, action_url: https://simcoe.ca/wp-content/uploads/2025/07/Application-Package-Ontario-Renovates-Repairs-2025-2026-fillable.pdf
   alt_action_urls: https://simcoe.ca/ontariorenovates
   retroactive_window: N/A — work started before approval is ineligible; no retroactive reimbursement.
   funding_period_rules: Year-round intake, first-come-first-served, allocation-limited (IAH funding cycle); one-time per household; loan secured by mortgage/security interest, repayments reinvested.
@@ -381,11 +373,8 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: No diagnostic gate. Open to County residents on Ontario Works or ODSP, and (for the health items) to low-income residents NOT on social assistance, assessed on income/assets/shelter. Items excluded if covered by another plan. Domiciliary Care Assistance is explicitly for low-income seniors and persons with special needs unable to live fully independently (a direct disability hook).
   typical_annual_value_notes: Varies by item. Housing Retention: max $1,500 (singles/couples) or $3,500 (families) per 24-month period. Eyeglasses/dentures/emergency dental, adult dental, funerals/burials, Domiciliary Care: amounts assessed case-by-case; no fixed annual cap published.
   application_lifecycle: periodic
-  overview_url: https://simcoe.ca/residents/ontario-works/programs/
-  eligibility_url: https://simcoe.ca/residents/ontario-works/programs/
-  apply_url: https://simcoe.ca/residents/ontario-works/programs/
+  overview_url, eligibility_url, apply_url, action_url: https://simcoe.ca/residents/ontario-works/programs/
   contact_url: https://simcoe.ca/residents/ontario-works/contact/
-  action_url: https://simcoe.ca/residents/ontario-works/programs/
   appeal_window: Follows the provincial OW internal-review + Social Benefits Tribunal route; no County-specific window published.
   funding_period_rules: Per-request / as-needed discretionary; Housing Retention capped per 24-month period; funerals must be pre-approved before the service.
   program_mechanics: Apply via a County OW office; discretionary, last-resort after other coverage. Health items income/asset/shelter-assessed and excluded if another plan covers them. OW/ODSP status substitutes for the income test. Domiciliary Care funds shelter/food/supervision in approved private-home settings.
@@ -410,11 +399,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: No income test and no specific diagnosis required. Eligibility is functional: a medical/physical/cognitive disability that prevents using conventional transit, confirmed by a health-care professional on the application. Cognitive/developmental barriers qualify, not only mobility.
   typical_annual_value_notes: A public-transit fare service (shared-ride, door-to-door); riders pay a fare comparable to local conventional transit. No standalone published amount.
   application_lifecycle: one_time
-  overview_url: https://www.wasagabeach.com/programs-services/transit/
-  eligibility_url: https://www.wasagabeach.com/programs-services/transit/
-  apply_url: https://www.wasagabeach.com/programs-services/transit/
-  contact_url: https://www.wasagabeach.com/programs-services/transit/
-  action_url: https://www.wasagabeach.com/programs-services/transit/
+  overview_url, eligibility_url, apply_url, contact_url, action_url: https://www.wasagabeach.com/programs-services/transit/
   alt_action_urls: https://www.collingwood.ca/|https://www.clearview.ca/municipal-services/public-transit
   funding_period_rules: Register once; book trips per ride.
   program_mechanics: Application co-signed by a health-care professional confirms functional eligibility; shared-ride, door-to-door booking; fare per trip. Operated under contract by Landmark Bus Lines for the three municipalities.
@@ -438,11 +423,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: No income test. Eligibility = New Tecumseth resident who is 65+ OR has special mobility-assistance requirements (the disability hook). Trip-purpose limited (medical, groceries, seniors' centre, Community Living, Children's Treatment Network).
   typical_annual_value_notes: Fare-based door-to-door service: about $3 in-town / $5 inter-community each way (re-verify current fares). Not a cash benefit.
   application_lifecycle: one_time
-  overview_url: https://newtecumseth.ca/en/living-in-our-community/Community_Transportation_Program.aspx
-  eligibility_url: https://newtecumseth.ca/en/living-in-our-community/Community_Transportation_Program.aspx
-  apply_url: https://newtecumseth.ca/en/living-in-our-community/Community_Transportation_Program.aspx
-  contact_url: https://newtecumseth.ca/en/living-in-our-community/Community_Transportation_Program.aspx
-  action_url: https://newtecumseth.ca/en/living-in-our-community/Community_Transportation_Program.aspx
+  overview_url, eligibility_url, apply_url, contact_url, action_url: https://newtecumseth.ca/en/living-in-our-community/Community_Transportation_Program.aspx
   funding_period_rules: Register once; pre-book each trip.
   program_mechanics: Register as 65+ or special-mobility-needs resident; pre-book door-to-door trips for approved purposes; pay per-trip fare.
   last_verified_date: 2026-06-26
@@ -468,10 +449,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   typical_annual_value_notes: 100% subsidy up to $150 per individual per 12 months; covers swim/skate passes, lessons, museum day-camps, minor sport registration.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.collingwood.ca/recreation
-  eligibility_url: https://www.collingwood.ca/recreation
-  apply_url: https://www.collingwood.ca/recreation
-  contact_url: https://www.collingwood.ca/recreation
+  overview_url, eligibility_url, apply_url, contact_url: https://www.collingwood.ca/recreation
   funding_period_rules: Per 12-month window; re-apply annually.
   program_mechanics: Financial need verified by a local health/social-service agency; then register and the fee (up to $150) is waived/credited.
   last_verified_date: 2026-08-20
@@ -497,10 +475,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   typical_annual_value_notes: Up to $500 per family per year, tiered (100% first registrant, scaling down to 25% for the fourth); first-come, first-served while the annual pool lasts.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.tiny.ca/recreation-community/programs-and-registration/affordable-recreation-program
-  eligibility_url: https://www.tiny.ca/recreation-community/programs-and-registration/affordable-recreation-program
-  apply_url: https://www.tiny.ca/recreation-community/programs-and-registration/affordable-recreation-program
-  contact_url: https://www.tiny.ca/recreation-community/programs-and-registration/affordable-recreation-program
+  overview_url, eligibility_url, apply_url, contact_url: https://www.tiny.ca/recreation-community/programs-and-registration/affordable-recreation-program
   action_url: https://watvnew.com/contact-us/support-application/
   funding_period_rules: Annual capped pool; first-come, first-served; re-apply yearly.
   program_mechanics: Submit financial info to We Are The Villagers; tiered subsidy (100%/.../25% by registrant) up to $500/family/yr applied to registration fees.
@@ -527,11 +502,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   typical_annual_value_notes: Up to 25% off recreation fees, maximum $200 per participant per year.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.innisfil.ca/community-recreation/recreation-wellness-programs/registered-programs/fee-assistance-program
-  eligibility_url: https://www.innisfil.ca/community-recreation/recreation-wellness-programs/registered-programs/fee-assistance-program
-  apply_url: https://www.innisfil.ca/community-recreation/recreation-wellness-programs/registered-programs/fee-assistance-program
-  contact_url: https://www.innisfil.ca/community-recreation/recreation-wellness-programs/registered-programs/fee-assistance-program
-  action_url: https://www.innisfil.ca/community-recreation/recreation-wellness-programs/registered-programs/fee-assistance-program
+  overview_url, eligibility_url, apply_url, contact_url, action_url: https://www.innisfil.ca/community-recreation/recreation-wellness-programs/registered-programs/fee-assistance-program
   funding_period_rules: Per participant per year; re-apply annually.
   program_mechanics: Apply with proof of financial need; 25% fee discount (max $200/participant/yr) applied to recreation registration.
   last_verified_date: 2026-08-20
@@ -555,11 +526,8 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: No diagnosis gate; income/financial-need based, assessed by We Are The Villagers (proof of residency + ID + documentation of household income or financial need). Disability relevance = recreation-affordability lever.
   typical_annual_value_notes: Subsidy amounts and covered programs are not published on the township page — assessed and distributed by the partner charity (We Are The Villagers). Re-verify the amount/cap at refresh.
   application_lifecycle: annual
-  overview_url: https://www.oro-medonte.ca/playing-here/recreational-programs/recreation-fee-assistance-program/
-  eligibility_url: https://www.oro-medonte.ca/playing-here/recreational-programs/recreation-fee-assistance-program/
-  apply_url: https://watvnew.com/contact-us/support-application/
-  contact_url: https://www.oro-medonte.ca/playing-here/recreational-programs/recreation-fee-assistance-program/
-  action_url: https://watvnew.com/contact-us/support-application/
+  overview_url, eligibility_url, contact_url: https://www.oro-medonte.ca/playing-here/recreational-programs/recreation-fee-assistance-program/
+  apply_url, action_url: https://watvnew.com/contact-us/support-application/
   funding_period_rules: Partner-administered (We Are The Villagers); re-apply per program/season.
   program_mechanics: Apply to We Are The Villagers with residency + ID + income/need documentation; charity assesses need and distributes the recreation assistance.
   last_verified_date: 2026-08-20
@@ -583,9 +551,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: A disability such that you cannot use conventional Barrie Transit independently and need an attendant to accompany you. The attendant must be 12 or older.
   typical_annual_value_notes: One attendant travels free with the cardholder; the rider pays their own fare. Obtained via the Attendant Card application.
   application_lifecycle: one_time
-  overview_url: https://www.barrie.ca/services-payments/permits-licences-applications/barrie-transit-attendant-card
-  eligibility_url: https://www.barrie.ca/services-payments/permits-licences-applications/barrie-transit-attendant-card
-  apply_url: https://www.barrie.ca/services-payments/permits-licences-applications/barrie-transit-attendant-card
+  overview_url, eligibility_url, apply_url: https://www.barrie.ca/services-payments/permits-licences-applications/barrie-transit-attendant-card
   action_url: https://www.barrie.ca/media/6396
   program_mechanics: Complete the Attendant Card application form and submit by mail, fax, email, or in person at the transit terminal. One attendant (12+) then travels free with the cardholder, who pays their own fare.
   last_verified_date: 2026-08-06
@@ -609,9 +575,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: A disability such that you cannot travel independently on conventional or specialized transit; the application is completed by a regulated health-care professional (physician, nurse practitioner, psychologist, physiotherapist, occupational therapist, and others).
   typical_annual_value_notes: Support person travels free on LINX conventional and specialized service; the rider pays their own fare. First card free; free replacement for a damaged card.
   application_lifecycle: one_time
-  overview_url: https://simcoe.ca/residents/linx-transit/accessible-transit/support-persons-linx/
-  eligibility_url: https://simcoe.ca/residents/linx-transit/accessible-transit/support-persons-linx/
-  apply_url: https://simcoe.ca/residents/linx-transit/accessible-transit/support-persons-linx/
+  overview_url, eligibility_url, apply_url: https://simcoe.ca/residents/linx-transit/accessible-transit/support-persons-linx/
   action_url: https://simcoe.ca/wp-content/uploads/2023/12/LINX-Support-Person-Application.pdf
   program_mechanics: A regulated health-care professional completes the application certifying the need; submit to the County Transit Department. The card covers a support person free on both conventional and specialized LINX; the rider pays their own fare.
   last_verified_date: 2026-08-20
@@ -639,11 +603,8 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   typical_annual_value_notes: Cancels the year-over-year tax INCREASE to a maximum of $250. Midland's own worked example is the clearest thing to carry: an increase of $200 is cancelled in full ($200); an increase of $600 is cancelled to the $250 cap; a DECREASE pays $0. Budget for nothing in a year your assessment falls.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.innisfil.ca/resident-services/property-taxes
-  amount_url: https://www.innisfil.ca/resident-services/property-taxes
-  eligibility_url: https://www.innisfil.ca/resident-services/property-taxes
+  overview_url, amount_url, eligibility_url, contact_url: https://www.innisfil.ca/resident-services/property-taxes
   apply_url: https://www.midland.ca/living-here/property-taxes/tax-relief-rebate-programs/
-  contact_url: https://www.innisfil.ca/resident-services/property-taxes
   retroactive_window: None — 'Applications cannot be made for prior years' (Innisfil).
   program_mechanics: Apply to your own lower-tier municipality's tax office, annually, on that town's form. Relief is a CANCELLATION of the tax increase applied against the tax account, not a cheque. Innisfil: June 1 - December 31 window, 12 consecutive months' ownership. Midland: by December 31 of the year relief is sought, no ownership-duration rule published, help line 705-526-4275 ext. 2226.
   last_verified_date: 2026-08-20
@@ -669,11 +630,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   typical_annual_value_notes: No dollar figure is published — the benefit is the deferral of whatever that year's increase turns out to be. Omitted rather than estimated.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.barrie.ca/services-payments/permits-licences-applications/property-tax-deferral-application
-  eligibility_url: https://www.barrie.ca/services-payments/permits-licences-applications/property-tax-deferral-application
-  apply_url: https://www.barrie.ca/services-payments/permits-licences-applications/property-tax-deferral-application
-  contact_url: https://www.barrie.ca/services-payments/permits-licences-applications/property-tax-deferral-application
-  action_url: https://www.barrie.ca/services-payments/permits-licences-applications/property-tax-deferral-application
+  overview_url, eligibility_url, apply_url, contact_url, action_url: https://www.barrie.ca/services-payments/permits-licences-applications/property-tax-deferral-application
   program_mechanics: Annual application by August 31 through Service Barrie Online. Taxes must be current at the time of applying. Taxes are frozen at the base year (the year before the application); the deferred total accrues no interest and is repaid in full on sale of the property. A deferral is a debt against the house, not a discount.
   last_verified_date: 2026-08-20
   confidence: high
@@ -696,11 +653,8 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: ODSP receipt is a CATEGORICAL eligibility route parallel to the income test — the same 'and/or' structure as Barrie's tax deferral. Verbatim from the application at online.innisfil.ca/Transit, read at source 2026-08-20: 'Only Innisfil residents in households below the Low Income Cut-Off established by Statistics Canada or currently receiving Ontario Works or Ontario Disability Support Program payments will be eligible.' Proof list includes 'Statement of Ontario Disability Support benefits (if applicable)' alongside Notice of Assessment, proof of residence, Child Tax Benefit and HST notice.
   typical_annual_value_notes: ⚠ THE DISCOUNT SIZE IS NOT PUBLISHED as of 2026-08-20. Timestamped negative, method: full-body reads of the Town transit page and of the COMPLETE application form — the form states no figure anywhere. The 2019-era '50%' figure appears on neither live source and must not be carried. What IS published: the Town covers up to $10 of a trip fare for up to 50 subsidized trips per month (raised from 30), under the distance-based pricing structure introduced 2026-07-01; standard flat minimums are $3.25 single passenger and $6.50 for UberX. Ask the Town what the Fair Transit discount is — it is on the phone ledger, not guessed here.
   application_lifecycle: periodic
-  overview_url: https://www.innisfil.ca/resident-services/transportation-parking/transit
-  eligibility_url: https://online.innisfil.ca/Transit
-  apply_url: https://online.innisfil.ca/Transit
-  contact_url: https://www.innisfil.ca/resident-services/transportation-parking/transit
-  action_url: https://online.innisfil.ca/Transit
+  overview_url, contact_url: https://www.innisfil.ca/resident-services/transportation-parking/transit
+  eligibility_url, apply_url, action_url: https://online.innisfil.ca/Transit
   program_mechanics: Apply on the Town's online form (server-rendered, no account needed). Attach proof: Notice of Assessment, or an ODSP/OW statement, plus proof of Innisfil residence. Written decision in about 5 business days. Tick the 'Fee Assistance in Recreation' box on the same form to be auto-approved for recreation fee assistance — one form, two programmes.
   last_verified_date: 2026-08-20
   confidence: high
@@ -723,10 +677,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: Verbatim 2026-08-20: 'The City is dedicated to providing meaningful recreation opportunities for participants experiencing disability through both adapted and integrated program options.' The published support-need test, verbatim: 'A participant usually benefits from one-to-one support in a recreation program if they: Need or currently have additional support in a school setting · Have a safety plan in place at their school setting · Engage in behaviours often that could affect their safety or the safety of others · Need extra support at home for personal care such as feeding or toileting · Are currently using services from a disability or mental health agency.' Age scope verbatim: 'Inclusive camp experiences are provided for kinder-age, school-age and youth campers (i.e. […]
   typical_annual_value_notes: The 1:1 support is a PAID ADD-ON: 'There is an additional cost and separate registration required for inclusion one-to-one support staff.' The amount is not published. A 'Summer camp one-to-one support subsidy' is named on the page but not priced — on the phone ledger (705-739-4220 ext. 4773), not guessed.
   application_lifecycle: periodic
-  overview_url: https://www.barrie.ca/community-recreation-environment/recreation-programs/inclusion-programs-services
-  eligibility_url: https://www.barrie.ca/community-recreation-environment/recreation-programs/inclusion-programs-services
-  apply_url: https://www.barrie.ca/community-recreation-environment/recreation-programs/inclusion-programs-services
-  contact_url: https://www.barrie.ca/community-recreation-environment/recreation-programs/inclusion-programs-services
+  overview_url, eligibility_url, apply_url, contact_url: https://www.barrie.ca/community-recreation-environment/recreation-programs/inclusion-programs-services
   program_mechanics: Register for the program through play.barrie.ca, then contact Inclusion Services to request one-to-one support — a separate registration and a separate charge. Support is rationed by staff availability, so register early in the season.
   last_verified_date: 2026-08-20
   confidence: high
@@ -750,10 +701,8 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: Verbatim from ILS's own page 2026-08-20: 'To be eligible for homemaking services you must meet the following requirements: Be an adult with a physical disability or a senior 55 years or older · Be able to direct your own care · Have a safe home environment · Live within the Barrie and Area region · Be able to provide the cleaning equipment and products required.' The exclusion, also verbatim: 'Homemaking services are not available to individuals already receiving government-funded support services that include a homemaking service.'
   typical_annual_value_notes: Fee-for-service on a sliding scale, from ILS's own words rather than a directory: 'The ILS homemaking service is a fee-for-service program that is subsidized by Ontario Health with a subsidized rate based on your income.' Dose: 'a minimum one-hour visit up to a maximum of four hours per month'.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://ilssimcoe.ca/programs/homemaking-services/
-  eligibility_url: https://ilssimcoe.ca/programs/homemaking-services/
-  apply_url: https://ilssimcoe.ca/contact/
-  contact_url: https://ilssimcoe.ca/contact/
+  overview_url, eligibility_url: https://ilssimcoe.ca/programs/homemaking-services/
+  apply_url, contact_url: https://ilssimcoe.ca/contact/
   program_mechanics: Call ILS; an assessment establishes eligibility and the income-scaled rate. You supply the cleaning equipment and products. Visits are pre-scheduled, one hour minimum, four hours per month maximum, weekdays 8-5.
   last_verified_date: 2026-08-20
   confidence: high
@@ -776,10 +725,8 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: Nine clauses, verbatim from ILS's own page 2026-08-20: 'Be 16 years of age or older. Be insured under the Health Insurance Act of Ontario. Have a permanent physical disability. Require assistance with activities of daily living, such as bathing, dressing, toileting and transferring. Be able to direct your own care. Be able to live safely unattended and manage their own affairs to living independently. Have your medical needs met by an existing community health networks. The home has the physical features necessary to enable services to be provided safely.' TWO EXCLUSIONS THAT DECIDE CASES: 'We do not provide support in long-term care, hospitals or other care settings', and 'If you are receiving insurance benefits for Attendant Care Services that meet your assessed care needs you will not b […]
   typical_annual_value_notes: Cost is NOT published on ILS's own page. The 'None' in the 211 record is directory-only and is not carried. Say the cost is not published and give the number.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://ilssimcoe.ca/programs/personal-support-services/
-  eligibility_url: https://ilssimcoe.ca/programs/personal-support-services/
-  apply_url: https://ilssimcoe.ca/contact/
-  contact_url: https://ilssimcoe.ca/contact/
+  overview_url, eligibility_url: https://ilssimcoe.ca/programs/personal-support-services/
+  apply_url, contact_url: https://ilssimcoe.ca/contact/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -802,10 +749,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: Verbatim 2026-08-20: 'We provide emergency, essential and preventive dental care to eligible children, adults and seniors based on services covered under publicly funded dental programs (OW, ODSP, NIHB, OSDCP and HSO).' And the ODSP line: 'Ontario Disability Support Program (ODSP) - if you are on ODSP you are covered for basic dental care.' ⚠ THE STREAMS ARE NOT THE SAME SIZE and the page says so: OW recipients get only the 'Adult Emergency Dental Program which covers emergency dental procedures'. Carry the difference — it is exactly the kind of thing a family plans around.
   typical_annual_value_notes: No charge to the patient beyond what the underlying public plan covers; the health unit bills the plan. ODSP = basic dental care; OW = emergency procedures only.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.simcoemuskokahealth.org/Topics/Dental/Dental-Clinics
-  eligibility_url: https://www.simcoemuskokahealth.org/Topics/Dental/Dental-Clinics
-  apply_url: https://www.simcoemuskokahealth.org/Topics/Dental/Dental-Clinics
-  contact_url: https://www.simcoemuskokahealth.org/Topics/Dental/Dental-Clinics
+  overview_url, eligibility_url, apply_url, contact_url: https://www.simcoemuskokahealth.org/Topics/Dental/Dental-Clinics
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -828,10 +772,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: The developmental hook, verbatim 2026-08-20: 'The HBHC Program may be for you if you are pregnant, have an infant or a pre-school child, and • have concerns about your child's growth and development and need support with how you help your child reach their milestones • would like support with building and maintaining a strong bond and connection with your child • are interested in support with adjusting to postpartum changes and parenthood • need support with understanding your new baby and how to respond to them • would like support meeting your parenting goals • have other needs that make pregnancy and parenting challenging like housing, finances, your own health, being new to Canada.' No diagnosis is required. […]
   typical_annual_value_notes: Free: 'provides free home visiting services.'
   application_lifecycle: one_time
-  overview_url: https://www.simcoemuskokahealth.org/HealthUnit/Services/HealthyBabiesHealthyChildren.aspx
-  eligibility_url: https://www.simcoemuskokahealth.org/HealthUnit/Services/HealthyBabiesHealthyChildren.aspx
-  apply_url: https://www.simcoemuskokahealth.org/HealthUnit/Services/HealthyBabiesHealthyChildren.aspx
-  contact_url: https://www.simcoemuskokahealth.org/HealthUnit/Services/HealthyBabiesHealthyChildren.aspx
+  overview_url, eligibility_url, apply_url, contact_url: https://www.simcoemuskokahealth.org/HealthUnit/Services/HealthyBabiesHealthyChildren.aspx
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -853,9 +794,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: ⚠ BROADER THAN THE ORGANISATION'S NAME SUGGESTS. 211 record, verified 2025-11-19: 'Eligibility: Individuals of legal working age must be resident of Ontario and eligible to work in Canada. … Services at this site are open to all client groups but have a special focus on Deaf, deafened and hard of hearing people as well as those living with other barriers to using spoken communication.' First-party: 'Our Employment Services consultants specialize in working with individuals who have identified hearing loss as a barrier to finding or maintaining employment.'
   typical_annual_value_notes: Employment services free (211 gives 'Fees: None', and lists Better Jobs Ontario and the Canada-Ontario Job Grant under this site — both Employment Ontario programmes). Deaf Access's own page says neither 'free' nor 'Employment Ontario', so attribute the free claim to 211. ONE ITEM IS CHARGED and the agency says so: sign-language CLASSES for employees working alongside culturally Deaf staff are 'fee for service'.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.deafaccess.ca/employment-services/
-  eligibility_url: https://www.deafaccess.ca/employment-services/
-  apply_url: https://www.deafaccess.ca/employment-services/
+  overview_url, eligibility_url, apply_url: https://www.deafaccess.ca/employment-services/
   contact_url: https://www.deafaccess.ca/contact/
   last_verified_date: 2026-08-20
   confidence: high
@@ -877,9 +816,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: Verbatim 2026-08-20: 'American Sign Language (ASL) - English Interpreters provide deaf and hard of hearing people, and those using spoken English in our community, with mutual access to clear communication with one another.' Catchment verbatim: 'provide communication access in a variety of settings throughout Simcoe County and Muskoka.'
   typical_annual_value_notes: Cost is NOT published. Do not invent one.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.deafaccess.ca/interpreting-notetaking/
-  eligibility_url: https://www.deafaccess.ca/interpreting-notetaking/
-  apply_url: https://www.deafaccess.ca/interpreting-notetaking/
+  overview_url, eligibility_url, apply_url: https://www.deafaccess.ca/interpreting-notetaking/
   contact_url: https://www.deafaccess.ca/contact/
   last_verified_date: 2026-08-20
   confidence: high
@@ -904,10 +841,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   typical_annual_value_notes: Verbatim: 'Funding is provided by the Ministry of Children, Community, and Social Services. There is no fee for this service. The program will take into consideration other funds your family receives for respite when developing the plan.' No per-family amount is published.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.catulpa.on.ca/programs/childrens-respite-services
-  eligibility_url: https://www.catulpa.on.ca/programs/childrens-respite-services
-  apply_url: https://www.catulpa.on.ca/programs/childrens-respite-services
-  contact_url: https://www.catulpa.on.ca/programs/childrens-respite-services
+  overview_url, eligibility_url, apply_url, contact_url: https://www.catulpa.on.ca/programs/childrens-respite-services
   program_mechanics: Apply directly to Catulpa year-round. A psychological assessment showing a full-scale IQ of 70 or below is the documentary gate. A Family Respite Plan is developed with a worker and re-filed annually alongside a Renewal Application. Catulpa also runs a Brief Resource Service — one to three sessions with a Family Resource Worker for families who have one or two goals (finding a camp, accessing respite money) rather than ongoing case management — and an enhanced respite funding stream for children who qualify for the Family Resource Program.
   last_verified_date: 2026-08-20
   confidence: high
@@ -929,10 +863,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: Verbatim, read in a driven browser 2026-08-20 (curl gets a Cloudflare 403, not a page): 'CRITERIA FOR SERVICE: Children (under 18 years old) diagnosed with an Intellectual Disability and Adults who are deemed eligible and referred through Developmental Services Ontario and are living at home with their parent/guardian.' Geographic area, verbatim and NOT to be paraphrased into a municipality list because it does not map onto one: 'The area bounded by Elmvale with Horseshoe Valley Road to the north, 9th line of Oro to the east, Simcoe County boundary to the south, Highway 27 up to Thornton and Base Borden from Highway 27 to 90 on the west.'
   typical_annual_value_notes: Family Relief funding amount is not published. Residential Respite is fee-for-service and the rate is NOT published — verbatim: 'Services are available on a fee-for-service basis, with fees due after booking and prior to service commencement.' The rate is on the phone ledger (705-726-9082 ext. 2259), not estimated here.
   application_lifecycle: periodic
-  overview_url: https://www.empowersimcoe.ca/family-services/
-  eligibility_url: https://www.empowersimcoe.ca/family-services/
-  apply_url: https://www.empowersimcoe.ca/family-services/
-  contact_url: https://www.empowersimcoe.ca/family-services/
+  overview_url, eligibility_url, apply_url, contact_url: https://www.empowersimcoe.ca/family-services/
   program_mechanics: Children: online application plus diagnostic documentation, direct to Empower Simcoe. Adults: Developmental Services Ontario 1-855-277-2121 first — Empower cannot take an adult referral directly. Residential Respite: book through the Respite Coordinator; fees are due after booking and BEFORE the stay, and additional assessments may be required to tailor the placement.
   last_verified_date: 2026-08-20
   confidence: high
@@ -956,10 +887,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: E3 publishes NO disability gate and NO age split of its own. Its entire eligibility prose, verbatim 2026-08-20: 'Eligibility is determined through an application process.' The route IS the gate: 'Register via Developmental Services Ontario to start' — and DSO's statutory function under SIPDDA is adults 18+ with a developmental disability (loc_dso_central_east). State the gate as DSO's, in DSO's words, not as E3's. The 211 record's children's/adult age split is a bare age statement with no disability content and is NOT carried.
   typical_annual_value_notes: $150 per day or $150 per overnight stay, from E3's own page 2026-08-20: 'Families can arrange respite care for a fee of $150 per day or $150 per overnight stay.' ⚠ THREE TIMES the $50 figure in the 211 record (last updated 2026-01-09) — a $100-a-night error on the exact number a caregiver budgets against. Use $150, sourced to E3.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://e3.ca/services/respite-services/
-  amount_url: https://e3.ca/services/respite-services/
-  eligibility_url: https://e3.ca/services/respite-services/
-  apply_url: https://e3.ca/services/respite-services/
+  overview_url, amount_url, eligibility_url, apply_url: https://e3.ca/services/respite-services/
   contact_url: https://e3.ca/
   last_verified_date: 2026-08-20
   confidence: high
@@ -983,10 +911,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: Three tiers, three gates, all verbatim 2026-08-20. RECREATION: 'Recreation equipment can be borrowed for two weeks by families living in Simcoe County or York Region who have kids and youth with disabilities or developmental needs, REGARDLESS OF CTN STATUS.' THERAPY: 'Therapy equipment can be borrowed for up to 12 weeks by families who are actively receiving OT/PT services through CTN.' COMPLEX CLINICAL: 'can be borrowed for long periods of time (up to one year) by families of kids and youth who receive OT/PT services through CTN.' The 'regardless of CTN status' clause is the one that opens the door to non-clients and it is why this row exists.
   typical_annual_value_notes: Free loan; no fee published.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.ctnsy.ca/Program-Services/Equipment-Loan-Program.aspx
-  eligibility_url: https://www.ctnsy.ca/Program-Services/Equipment-Loan-Program.aspx
-  apply_url: https://www.ctnsy.ca/Program-Services/Equipment-Loan-Program.aspx
-  contact_url: https://www.ctnsy.ca/Program-Services/Equipment-Loan-Program.aspx
+  overview_url, eligibility_url, apply_url, contact_url: https://www.ctnsy.ca/Program-Services/Equipment-Loan-Program.aspx
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1010,10 +935,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: Verbatim 2026-08-20: 'Families of kids and youth with disabilities and developmental needs often face additional costs that can add to the challenges of daily life. The CTN Family Fund helps address some of these pressures by providing modest, financial support for essential needs not fully funded through other sources. Support may be used for items such as transportation to appointments, therapeutic or safety equipment and some medications. While limited, this support can make a meaningful difference for families facing immediate financial barriers.'
   typical_annual_value_notes: Amount is undefined beyond 'modest' and 'limited'. Do not invent a figure.
   application_lifecycle: one_time
-  overview_url: https://www.ctnsy.ca/About-Us/CTN-Family-Fund.aspx
-  eligibility_url: https://www.ctnsy.ca/About-Us/CTN-Family-Fund.aspx
-  apply_url: https://www.ctnsy.ca/About-Us/CTN-Family-Fund.aspx
-  contact_url: https://www.ctnsy.ca/About-Us/CTN-Family-Fund.aspx
+  overview_url, eligibility_url, apply_url, contact_url: https://www.ctnsy.ca/About-Us/CTN-Family-Fund.aspx
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1034,10 +956,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: FOUR criteria, verbatim 2026-08-20: 'Mild-Moderate dementia or cognitive impairment (open to those with Parkinson's Disease, Stroke, etc. with cognitive changes) · Requires assistance with Instrumental Activities of Daily Living (IADLs), cueing for ADLs · Requires no more than one person assistance for transfers and mobility · Responsive behaviours need to have a management plan.' NO AGE GATE IS PUBLISHED — confirmed by reading the whole page; the four bullets contain no age term. ⚠ THE FOURTH BULLET IS A REAL GATE: a family whose relative has unmanaged responsive behaviours is not yet eligible, and should be told that rather than turned away at the door. […]
   typical_annual_value_notes: Verbatim: 'Monday to Friday, 9:30am to 3pm, $30 per day · Lunch & snacks are provided · Facilitated by a Recreational Therapist, PSW, and trained volunteers.'
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.matthews.house/memory-care-dementia-day-program
-  amount_url: https://www.matthews.house/memory-care-dementia-day-program
-  eligibility_url: https://www.matthews.house/memory-care-dementia-day-program
-  apply_url: https://www.matthews.house/memory-care-dementia-day-program
+  overview_url, amount_url, eligibility_url, apply_url: https://www.matthews.house/memory-care-dementia-day-program
   contact_url: https://www.matthews.house/
   last_verified_date: 2026-08-20
   confidence: high
@@ -1059,9 +978,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: ⚠ THE GATE IS FUNCTIONAL AND LINGUISTIC, NOT DIAGNOSTIC — flagged rather than dressed up. Verbatim 2026-08-20: 'Si vous éprouvez des difficultés dans les domaines de la santé, de l'alimentation, des finances, du logement, de l'éducation, de l'emploi, de la santé mentale et plus, et que vous êtes à la recherche d'autres personnes qui parlent le français, veuillez communiquer avec la navigatrice du système en français.' The words handicap / incapacité / besoins particuliers do NOT appear. The referral form's own reason-for-referral checklist is broader still and names 'Mental Health (coping skills, psychological assessments)', 'Income and Social Status', 'Housing', 'Justice or Legal', 'Healthy Child Development' and 'Services via OTN'. […]
   typical_annual_value_notes: Free; no fee published.
   application_lifecycle: one_time
-  overview_url: https://www.chigamik.ca/fr/services/allied-health/navigation-du-systeme-en-francais
-  eligibility_url: https://www.chigamik.ca/fr/services/allied-health/navigation-du-systeme-en-francais
-  apply_url: https://www.chigamik.ca/fr/services/allied-health/navigation-du-systeme-en-francais
+  overview_url, eligibility_url, apply_url: https://www.chigamik.ca/fr/services/allied-health/navigation-du-systeme-en-francais
   contact_url: https://www.chigamik.ca/fr/a-notre-sujet/devenez-client
   last_verified_date: 2026-08-20
   confidence: high
@@ -1085,10 +1002,9 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: Verbatim from /services-offerts/ 2026-08-20: 'Notre service francophone travaille en étroite collaboration avec les parents, les écoles et les organismes communautaires pour soutenir les enfants et les jeunes qui présentent des difficultés LÉGÈRES OU MODÉRÉES en santé mentale tel que : Estime de soi · Gestion des émotions · Problèmes de comportement · Problèmes d'habileté sociale · Dépression · Anxiété · TDA/H · Stress.' The mild-to-moderate limit must ship with the row. Catchment verbatim: 'La Clé offre des services de santé mentale aux enfants et aux jeunes du comté de Simcoe jusqu'à l'âge de 18 ans', and delivery: 'Nous offrons des services dans toutes les écoles francophones du comté de Simcoe.'
   typical_annual_value_notes: Free, stated twice: 'Ce service est gratuit et confidentiel' and 'Doit-on payer pour obtenir les services de santé mentale jeunesse de La Clé ? Non, nos services sont entièrement gratuits.'
   application_lifecycle: one_time
-  overview_url: https://lacle.ca/enfance-famille/sej/
+  overview_url, contact_url: https://lacle.ca/enfance-famille/sej/
   eligibility_url: https://lacle.ca/enfance-famille/sej/services-offerts/
   apply_url: https://lacle.ca/enfance-famille/sej/comment-sinscrire/
-  contact_url: https://lacle.ca/enfance-famille/sej/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1113,10 +1029,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   typical_annual_value_notes: Maximum $500 per individual, and the pot is divided evenly among eligible applicants — so the actual amount depends on how many apply. ELIGIBLE EXPENSES, verbatim and the sharpest thing on the page: 'Eligible expenses include recreation and therapy programs, as well as assistive devices and equipment (e.g., bikes, tablets) FOLLOWING THE GUIDELINES OF THE PROVINCIAL SSAH PROGRAM' — so what SSAH will fund is the test.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.dsasc.ca/bursaries.html
-  amount_url: https://www.dsasc.ca/bursaries.html
-  eligibility_url: https://www.dsasc.ca/bursaries.html
-  apply_url: https://www.dsasc.ca/bursaries.html
+  overview_url, amount_url, eligibility_url, apply_url: https://www.dsasc.ca/bursaries.html
   contact_url: https://www.dsasc.ca/contact-us.html
   funding_period_rules: Annual cycle: applications have opened around September 1 with an early-October deadline; notification November 1; receipts submitted by June 1; reimbursement within 30 days of submission. Divided evenly among eligible applicants to a $500 per-person cap.
   last_verified_date: 2026-08-20
@@ -1142,10 +1055,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   typical_annual_value_notes: Maximum $600 per individual; funding divided evenly among eligible applicants.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.dsasc.ca/bursaries.html
-  amount_url: https://www.dsasc.ca/bursaries.html
-  eligibility_url: https://www.dsasc.ca/bursaries.html
-  apply_url: https://www.dsasc.ca/bursaries.html
+  overview_url, amount_url, eligibility_url, apply_url: https://www.dsasc.ca/bursaries.html
   contact_url: https://www.dsasc.ca/contact-us.html
   funding_period_rules: Annual cycle: opens around September 1, early-October deadline, notification November 1, receipts by June 1, reimbursed within 30 days. Applications were closed when last checked on 2026-08-20.
   last_verified_date: 2026-08-20
@@ -1170,10 +1080,8 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: Verbatim from the County's live page 2026-08-20: 'People who have high prescription drug or other health-related costs and who are no longer eligible for assistance due to the amount of their income may be eligible to receive Extended Health Benefits. People are required to continue to meet the prescribed asset limits to be eligible and MUST HAVE BEEN IN RECEIPT OF ONTARIO WORKS ASSISTANCE IN THE MONTH IMMEDIATELY BEFORE THE MONTH IN WHICH THEY BECAME INELIGIBLE.' The two disability items, verbatim from the benefit list: 'consumer contribution for an assistive device and eligibility assessment under the Assistive Devices Program (ADP)' and 'batteries and necessary repairs for mobility devices'.
   typical_annual_value_notes: Also covers prescription drugs, vision care for dependent children, diabetic and surgical supplies and dressings, 'medical transportation costs over $15 per month per benefit unit', and routine eye exams once per 24 months. ⚠ DURATION IS NOT PUBLISHED — 'How long a person can receive these benefits for will depend upon the type of income they are receiving.' Do not invent a window.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://simcoe.ca/residents/ontario-works/benefits/
-  eligibility_url: https://simcoe.ca/residents/ontario-works/benefits/
-  apply_url: https://simcoe.ca/residents/ontario-works/contact/
-  contact_url: https://simcoe.ca/residents/ontario-works/contact/
+  overview_url, eligibility_url: https://simcoe.ca/residents/ontario-works/benefits/
+  apply_url, contact_url: https://simcoe.ca/residents/ontario-works/contact/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1194,11 +1102,8 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: Verbatim 2026-08-20: 'Accessible transportation in Orillia is provided through the City's Orillia Wheelchair Limousine Service (OWLS). Residents can apply for this application-based, curb-to-curb service if they are unable to use conventional public transit and need the assistance of a wheelchair-accessible vehicle.' Support-person provision, verbatim: 'Support persons ride free of charge. Riders who require a support person must show a need for assistance with mobility, communication, accessibility, or personal or medical care. A support person may be a personal support worker, volunteer, family member, or friend.' Constraint: 'A registered OWLS client cannot act as an attendant.'
   typical_annual_value_notes: See prog_orillia_transit_accessible_fares for the fare, which is the same $2.00 as conventional transit. Companions who are not support persons 'must pay the fares they would pay if they were travelling on conventional transit.'
   application_lifecycle: one_time
-  overview_url: https://www.orillia.ca/en/living-here/transit/accessible-transportation/
+  overview_url, eligibility_url, apply_url, contact_url: https://www.orillia.ca/en/living-here/transit/accessible-transportation/
   amount_url: https://www.orillia.ca/en/living-here/transit/transit-schedule-and-fares/
-  eligibility_url: https://www.orillia.ca/en/living-here/transit/accessible-transportation/
-  apply_url: https://www.orillia.ca/en/living-here/transit/accessible-transportation/
-  contact_url: https://www.orillia.ca/en/living-here/transit/accessible-transportation/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1219,11 +1124,8 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: CNIB, verbatim 2026-08-20: 'Those with a valid CNIB card may ride Orillia Transit for free.' A credential gate, no application. Support person, verbatim: 'Support Persons apply to both conventional and specialized transportation services'; 'Neither service can charge fares to support persons. People who need assistance from a support person when travelling must demonstrate this need.'
   typical_annual_value_notes: ⚠ PHRASED TRUE IN BOTH WINDOWS. Orillia Transit and OWLS charge a single fare of $2.00 for all adults and seniors alike, with a $10.00 7-day pass and a $30.00 30-day pass. These are reduced rates set under the City's affordable transit initiative, which applies to EVERY rider regardless of income and which the City has committed to through March 31, 2027; the rates after that date are set by Council and are not yet published. The City's own sentence: 'Through the affordable transit initiative, reduced fares are currently in place until March 31, 2027.' THE INITIATIVE KILLED THE USUAL DISCOUNTS — there is no separate senior fare and no separate student fare to be had, because the one flat adult fare already sits below them; teens ride free. So a family comparing Orillia with Barrie will find no concession card to apply for here.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.orillia.ca/en/living-here/transit/transit-schedule-and-fares/
-  amount_url: https://www.orillia.ca/en/living-here/transit/transit-schedule-and-fares/
-  eligibility_url: https://www.orillia.ca/en/living-here/transit/transit-schedule-and-fares/
-  apply_url: https://www.orillia.ca/en/living-here/transit/accessible-transportation/
-  contact_url: https://www.orillia.ca/en/living-here/transit/accessible-transportation/
+  overview_url, amount_url, eligibility_url: https://www.orillia.ca/en/living-here/transit/transit-schedule-and-fares/
+  apply_url, contact_url: https://www.orillia.ca/en/living-here/transit/accessible-transportation/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1244,9 +1146,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: A credential gate — a provincially-issued Accessible Parking Permit, no municipal application. Verbatim 2026-08-20: 'Individuals displaying a valid provincially-issued accessible parking permit can park for free in all municipal paid parking locations (in any of the parking spots, not just the designated accessible parking spots), but are required to abide by any time limits that may apply to that location. A waterfront parking permit is required to park in waterfront spillover areas.'
   typical_annual_value_notes: Exemption from payment only; no dollar value published.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.barrie.ca/services-payments/transportation-parking/parking
-  eligibility_url: https://www.barrie.ca/services-payments/transportation-parking/parking
-  contact_url: https://www.barrie.ca/services-payments/transportation-parking/parking
+  overview_url, eligibility_url, contact_url: https://www.barrie.ca/services-payments/transportation-parking/parking
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1267,9 +1167,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: Credential gate. Verbatim 2026-08-20: 'Marked accessible spaces are free for vehicles displaying a valid accessible parking permit.' Scope: downtown on-street and municipal lots; 'Parking is enforced Monday to Saturday from 9:00 a.m. to 5:30 p.m.'
   typical_annual_value_notes: Current posted rates on the same page: $3.00 / $1.75 on-street, $1.00-$1.25 in lots; Passport Parking is the live payment app.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.orillia.ca/en/roads-and-environment/parking/
-  eligibility_url: https://www.orillia.ca/en/roads-and-environment/parking/
-  contact_url: https://www.orillia.ca/en/roads-and-environment/parking/
+  overview_url, eligibility_url, contact_url: https://www.orillia.ca/en/roads-and-environment/parking/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1290,9 +1188,8 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: Credential gate. Verbatim 2026-08-20: 'Am I permitted to park for free if I have an Accessible Parking Permit? — Individuals displaying a valid Accessible Parking Permit are permitted to park for free in all municipal paid parking locations but are required to abide by any time limits or restrictions that may apply to that location.'
   typical_annual_value_notes: Exemption from payment only.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.collingwood.ca/parking
+  overview_url, contact_url: https://www.collingwood.ca/parking
   eligibility_url: https://www.collingwood.ca/parking/waterfront-parking
-  contact_url: https://www.collingwood.ca/parking
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1313,9 +1210,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: Credential gate. Town-wide sentence verbatim 2026-08-20: 'Parking is free in Town-owned lots with a valid accessible parking permit.' Repeated per lot as: 'Accessible parking spots are free if you have an Accessible Parking Permit' (found twice in the live body, under Innisfil Beach Park and under the Shore Acres / Guest Road block). ⚠ THE TWO ARE NOT IDENTICAL IN SCOPE — ship the town-wide sentence as the rule and the per-lot sentence alongside it.
   typical_annual_value_notes: 2026 fee-schedule figures on the page: Innisfil Beach Park 'Cars, boat trailers, and vehicles cost $10.60 per hour up to a maximum of $53.10'; Shore Acres / Guest Road '$6.20 per hour up to a maximum of $39.80'. Penalty for parking in an accessible space without a permit: $310.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.innisfil.ca/resident-services/transportation-parking/parking
-  eligibility_url: https://www.innisfil.ca/resident-services/transportation-parking/parking
-  contact_url: https://www.innisfil.ca/resident-services/transportation-parking/parking
+  overview_url, eligibility_url, contact_url: https://www.innisfil.ca/resident-services/transportation-parking/parking
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1337,11 +1232,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   typical_annual_value_notes: Free.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.barriepolice.ca/safety/vulnerable-person-registry/
-  eligibility_url: https://www.barriepolice.ca/safety/vulnerable-person-registry/
-  apply_url: https://www.barriepolice.ca/safety/vulnerable-person-registry/
-  contact_url: https://www.barriepolice.ca/safety/vulnerable-person-registry/
-  action_url: https://www.barriepolice.ca/safety/vulnerable-person-registry/
+  overview_url, eligibility_url, apply_url, contact_url, action_url: https://www.barriepolice.ca/safety/vulnerable-person-registry/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1363,11 +1254,8 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: NOT DEMENTIA-ONLY. Alzheimer Society of Simcoe County, verbatim 2026-08-20: 'Individuals with conditions such as Alzheimer's Disease, Dementia, Autism Spectrum Disorder, acquired Brain Injuries, or Mental Health challenges', available 'to vulnerable residents of Simcoe County of all ages'. Barrie Police's own eligibility list, verbatim: 'Be living with a cognitive impairment such as Alzheimer's, dementia, autism, or another condition that may place them at risk of wandering · Reside with a caregiver or in the non-secure section of a facility · Be registered with the Barrie Police Vulnerable Persons Registry' · 'Reside in the city of Barrie'. […]
   typical_annual_value_notes: $500 to enrol, covering the transmitter, bracelet and batteries — that figure is agreed by both live sources. ⚠ THE ONGOING COST IS CONTESTED BETWEEN TWO LIVE SOURCES AND IS DELIBERATELY OMITTED RATHER THAN HEDGED: the Alzheimer Society says '$500, with no additional fees at this time' plus a yearly mailed supply 'annually for as long as you registered'; Barrie Police says '$500 for one year. After the first year, batteries, bracelets and administration fees are $120 annually or $10 per month.' Ask before you commit — the question is on the phone ledger (ASSC 705-722-1066 ext. 234, cross-check Barrie Police 705-725-7025).
   application_lifecycle: periodic
-  overview_url: https://alzheimer.ca/simcoecounty/en/node/3783
-  amount_url: https://alzheimer.ca/simcoecounty/en/node/3783
+  overview_url, amount_url, apply_url, contact_url: https://alzheimer.ca/simcoecounty/en/node/3783
   eligibility_url: https://www.barriepolice.ca/safety/project-lifesaver/
-  apply_url: https://alzheimer.ca/simcoecounty/en/node/3783
-  contact_url: https://alzheimer.ca/simcoecounty/en/node/3783
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1388,11 +1276,8 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: Verbatim 2026-08-20: 'Do you or a loved one have medical, access, or functional needs that would place you at higher risk during an emergency event? … If you are on oxygen, have a physical disability that would make it difficult to evacuate or have other medical needs, you are strongly encouraged to fill out the Tay Township Accessibility and Functional Needs Registry as part of your Emergency Preparedness Plan.' NOT age-gated, despite living under a /living-here/seniors/ path. Free.
   typical_annual_value_notes: Free.
   application_lifecycle: one_time
-  overview_url: https://www.tay.ca/en/living-here/seniors.aspx
-  eligibility_url: https://www.tay.ca/en/living-here/seniors.aspx
-  apply_url: https://forms.tay.ca/Fire-Department/FNR-Form
-  contact_url: https://www.tay.ca/en/living-here/seniors.aspx
-  action_url: https://forms.tay.ca/Fire-Department/FNR-Form
+  overview_url, eligibility_url, contact_url: https://www.tay.ca/en/living-here/seniors.aspx
+  apply_url, action_url: https://forms.tay.ca/Fire-Department/FNR-Form
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1414,8 +1299,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   typical_annual_value_notes: The Township pays the non-resident membership fee. For scale, Midland Public Library's published non-resident rates are $200/yr household, $150/yr individual, $35 for one month — so the reimbursement is worth roughly $150-$200 a year, and choosing badly costs the family a year of the wrong services rather than money.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://midlandlibrary.com/memberships-general-services/
-  eligibility_url: https://midlandlibrary.com/memberships-general-services/
+  overview_url, eligibility_url: https://midlandlibrary.com/memberships-general-services/
   contact_url: https://www.tiny.ca/
   program_mechanics: Choose one of the four systems and join it; the Township pays the non-resident membership fee. Midland renews annually for non-residents (every two years for Midland residents). Before choosing, ask the library whether its home-delivery service reaches your address in Tiny — neither Midland nor Wasaga Beach publishes its delivery area.
   last_verified_date: 2026-08-20
@@ -1649,8 +1533,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: Full eligibility list, verbatim [sic]: 'Live at home and are having difficulty with daily living activities · Would benefit from a small group, social, recreational and supportive atmosphere · HAVE A COGNITIVE DISABILITY AND ARE ABLE TO COPE WITHIN A MORE GENERIC PROGRAMS · REQUIRE SERVICES RELATED TO PHYSICAL DISABILITY, CHRONIC ILLNESS OR CONDITION, DIMINISHED FUNCTIONAL AND/OR PHYSICAL IMPAIRMENT, COMMUNICATION DISABILITY AND SOCIAL ISOLATION · 18 YEARS OF AGE OR OLDER.'
   typical_annual_value_notes: It costs money, it does not pay money: $26.50 + HST per person per day when read 2026-08-20, lunch and a snack included. ⚠ THE MISSED-DAY RULE BITES, verbatim: 'notify the program 48 hours in advance or will be charged 1/2 program attendance fee… No Shows will incur full program costs.'
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://simcoe.ca/residents/seniors/adult-day-programs/
-  amount_url: https://simcoe.ca/residents/seniors/adult-day-programs/
+  overview_url, amount_url: https://simcoe.ca/residents/seniors/adult-day-programs/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1761,8 +1644,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   typical_annual_value_notes: The support person's admission is free; the participant still pays the normal programme fee.
   application_lifecycle: periodic
   overview_url: https://www.barrie.ca/community-recreation-environment/recreation-programs/inclusion-programs-services/inclusion
-  apply_url: https://www.barrie.ca/community-recreation-environment/recreation-programs/inclusion-programs-services
-  contact_url: https://www.barrie.ca/community-recreation-environment/recreation-programs/inclusion-programs-services
+  apply_url, contact_url: https://www.barrie.ca/community-recreation-environment/recreation-programs/inclusion-programs-services
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1805,8 +1687,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: The fare table row, verbatim 2026-08-20: 'Visually impaired (valid CNIB card required) | FREE'. A CREDENTIAL GATE, NOT AN APPLICATION — the CNIB card is the whole test. Scope stated on the same page: 'The below fares, passes and ride cards apply to fixed routes, Transit ON Demand, and Specialized Transit services.'
   typical_annual_value_notes: Free travel. Barrie adult fares sit on the same published table if you need to size what is being waived.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.barrie.ca/services-payments/transportation-parking/barrie-transit/fares-passes
-  amount_url: https://www.barrie.ca/services-payments/transportation-parking/barrie-transit/fares-passes
+  overview_url, amount_url: https://www.barrie.ca/services-payments/transportation-parking/barrie-transit/fares-passes
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1871,8 +1752,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   typical_annual_value_notes: Verbatim: 'Eligible Orillia residents receive a 70% discount on monthly FUN Pass Memberships.' The fee schedule was published as 'effective as of May 1, 2026' when read 2026-08-20 — quote the percentage and check the current schedule.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.orilliarec.ca/parks-facilities-and-rentals/orillia-recreation-centre/
-  amount_url: https://www.orilliarec.ca/parks-facilities-and-rentals/orillia-recreation-centre/
+  overview_url, amount_url: https://www.orilliarec.ca/parks-facilities-and-rentals/orillia-recreation-centre/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1960,8 +1840,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   application_lifecycle: annual
   renewal_interval_years: 1
   overview_url: https://www.penetanguishene.ca/recreation-and-culture/recreation-programs/access-to-affordable-recreation/
-  eligibility_url: https://www.penetanguishene.ca/media/cofc3ehp/access-to-affordable-recreation-application-fillable.pdf
-  apply_url: https://www.penetanguishene.ca/media/cofc3ehp/access-to-affordable-recreation-application-fillable.pdf
+  eligibility_url, apply_url: https://www.penetanguishene.ca/media/cofc3ehp/access-to-affordable-recreation-application-fillable.pdf
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2110,8 +1989,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: Verbatim 2026-08-20: 'A support person will not be charged while assisting a rider*' and the footnote '*A support person is defined as a person who assists the rider with communication, mobility or medical needs.'
   typical_annual_value_notes: The support person's fare is waived. Colltrans fares when read 2026-08-20: adults $2.25, seniors 60+ and students $1.75; monthly adult $41.00, seniors $31.00, BLINK $41.00.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.collingwood.ca/community-access-mobility/public-transit
-  amount_url: https://www.collingwood.ca/community-access-mobility/public-transit
+  overview_url, amount_url: https://www.collingwood.ca/community-access-mobility/public-transit
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2176,8 +2054,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: CNIB: both live fare tables carry the row verbatim 2026-08-20 — One-way Transit Fees 'Visually Impaired (CNIB Card) | FREE' and Monthly Transit Pass 'Visually Impaired (CNIB Card) | FREE'. A credential gate with no application. SUPPORT PERSON, verbatim: 'A support person can travel for free with confirmed eligibility. Complete the application form and follow the submission instructions.' Note the difference: the CNIB waiver is automatic, the support-person waiver is not.
   typical_annual_value_notes: Free travel. For scale, the tables read 2026-08-20 gave one-way adult $2.00, senior 60+ $1.50, student $1.50, youth 6-19 $1.50, child under 5 free; monthly adult $40, senior $30, student $30, youth $5.
   application_lifecycle: one_time
-  overview_url: https://www.wasagabeach.com/programs-services/transit/
-  amount_url: https://www.wasagabeach.com/programs-services/transit/
+  overview_url, amount_url: https://www.wasagabeach.com/programs-services/transit/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2198,8 +2075,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: Verbatim: 'The Town of Collingwood provides accessible and inclusive aquatic facilities. Features include accessible change rooms, showers, pool access supports such as ramp entry and lift equipment, and LOW SENSORY SWIM TIMES WHEN POSSIBLE. Lesson accommodations are available upon request.' Support- person provision: the Family/Accessible Change Room is intended for 'Individuals with special needs accompanied by an opposite gender support worker.'
   typical_annual_value_notes: Ordinary admission applies — single admission was $5.50 and a Frequent Swim Card $41.81 on the schedule read 2026-08-20. Collingwood's Affordable Recreation Program (carried separately) can offset it.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.collingwood.ca/recreation/aquatics
-  amount_url: https://www.collingwood.ca/recreation/aquatics
+  overview_url, amount_url: https://www.collingwood.ca/recreation/aquatics
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2358,8 +2234,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: Verbatim: 'PASSAGES PROGRAM IS A FEE FOR SERVICE PROGRAM THAT SUPPORTS PEOPLE WITH AN INTELLECTUAL DISABILITY to build on strengths and interests by exploring meaningful opportunities in the community.' And: 'Passages (Fee for service programs) are offered for BOTH ADULTS AND YOUTH.' No DSO confirmation is required — which is why it answers the unfunded-family question.
   typical_annual_value_notes: ⚠ NO PRICE IS PUBLISHED AND THE ABSENCE IS THE FACT, verbatim: 'Fees an Agency charges will vary based on the needs of people supported AT THE TIME OF THEIR INTAKE MEETING… Staff ratios can vary greatly for each person and will also have a bearing on cost.' Do not invent a figure.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.class.on.ca/services/fee-for-service
-  amount_url: https://www.class.on.ca/services/fee-for-service
+  overview_url, amount_url: https://www.class.on.ca/services/fee-for-service
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2494,8 +2369,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: ⚠ A DISABILITY-ADJACENT ROW, NOT A DISABILITY ROW — there is no disability eligibility prose here and the hook is caregiving. What earns it a place: a grandparent raising a disabled grandchild qualifies on the CHILD'S means rather than their own, and receipt of Temporary Care Assistance is independently named by the County's child care page as a qualifying route into fee subsidy.
   typical_annual_value_notes: Verbatim: 'The maximum amount of assistance… is $274 FOR THE FIRST CHILD AND $224 FOR EACH ADDITIONAL CHILD. The maximum amount of assets a child in temporary care can have is $500 PER CHILD.' Monthly maxima as published 2026-08-20; rates are set provincially and change.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://simcoe.ca/residents/ontario-works/financial-assistance/
-  amount_url: https://simcoe.ca/residents/ontario-works/financial-assistance/
+  overview_url, amount_url: https://simcoe.ca/residents/ontario-works/financial-assistance/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2585,8 +2459,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   diagnosis_gate_notes: Verbatim 2026-08-20: 'Challenger Baseball is an adaptive baseball program specifically designed to empower CHILDREN, YOUTH AND ADULTS LIVING WITH PHYSICAL AND/OR COGNITIVE DISABILITIES.' The Barrie programme states ages 5 to 18 and that 'Space is limited.' Catchment grain: NO RESIDENCY RULE IS PUBLISHED — it is venue-scoped, at Painswick C off Ashford Drive in Barrie, not residency-scoped.
   typical_annual_value_notes: ⚠ PHRASE THE FEE WAIVER WITH ITS YEAR, verbatim: 'There is NO COST TO PLAYERS IN 2026 thanks to the Jays Care Foundation.' Do not ship 'free' unqualified — confirm the current season.
   application_lifecycle: periodic
-  overview_url: https://barriebaseball.com/challenger-baseball-2/
-  amount_url: https://barriebaseball.com/challenger-baseball-2/
+  overview_url, amount_url: https://barriebaseball.com/challenger-baseball-2/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2828,8 +2701,7 @@ LOCAL RESOURCES
   serves_municipalities: Barrie|Orillia|Hamilton|Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn|Oakville|Burlington|Milton|Halton Hills|Mississauga|Brampton|Caledon
   address: 2972 Islington Ave, Unit 2-5, Toronto, ON
   phone: 416-633-0614
-  overview_url: https://karis.org/
-  contact_url: https://karis.org/
+  overview_url, contact_url: https://karis.org/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2844,8 +2716,7 @@ LOCAL RESOURCES
   serves_municipalities: Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Mississauga|Brampton|Caledon|Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
   address: 222 Lesmill Road, Toronto, ON M3B 2T5
   phone: 1-833-775-3779
-  overview_url: https://www.kerrysplace.org/
-  contact_url: https://www.kerrysplace.org/
+  overview_url, contact_url: https://www.kerrysplace.org/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2861,9 +2732,7 @@ LOCAL RESOURCES
   administers_programs: prog_dso
   address: 240 Edward Street, Unit 3, Aurora, ON L4G 3S9
   phone: 1-855-277-2121
-  overview_url: https://yssn.ca/access-services/dso-cer/
-  intake_url: https://yssn.ca/access-services/dso-cer/
-  contact_url: https://yssn.ca/access-services/dso-cer/
+  overview_url, intake_url, contact_url: https://yssn.ca/access-services/dso-cer/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2879,9 +2748,7 @@ LOCAL RESOURCES
   administers_programs: prog_ctn_equipment_loan|prog_ctn_family_fund|prog_ctn_family_fund_york
   address: Sites across York: Georgina (Keswick), Markham, Newmarket, Richmond Hill, Vaughan (Maple)
   phone: 1-866-377-0286
-  overview_url: https://www.ctnsy.ca/
-  intake_url: https://www.ctnsy.ca/
-  contact_url: https://www.ctnsy.ca/
+  overview_url, intake_url, contact_url: https://www.ctnsy.ca/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2895,9 +2762,8 @@ LOCAL RESOURCES
   geography_type: region
   serves_municipalities: Barrie|Orillia|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
   phone: 1-866-377-0286
-  overview_url: https://ysanetwork.ca/
+  overview_url, contact_url: https://ysanetwork.ca/
   intake_url: https://ysanetwork.ca/contact-us/
-  contact_url: https://ysanetwork.ca/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2913,8 +2779,7 @@ LOCAL RESOURCES
   administers_programs: prog_passport_baseline|prog_passport_full|prog_catulpa_childrens_respite
   address: 165 Ferris Lane, Barrie, ON L4M 2Y1
   phone: 705-733-3227
-  overview_url: https://www.catulpa.on.ca/programs/passport-program
-  intake_url: https://www.catulpa.on.ca/programs/passport-program
+  overview_url, intake_url: https://www.catulpa.on.ca/programs/passport-program
   contact_url: https://www.catulpa.on.ca/
   last_verified_date: 2026-08-20
   confidence: high
@@ -2931,8 +2796,7 @@ LOCAL RESOURCES
   administers_programs: prog_empower_family_relief|prog_icdp
   address: 39 Fraser Court, Barrie, ON L4N 5J5 (Orillia: 35 West St N, L3V 5B9)
   phone: 705-726-9082
-  overview_url: https://www.empowersimcoe.ca/
-  intake_url: https://www.empowersimcoe.ca/
+  overview_url, intake_url: https://www.empowersimcoe.ca/
   contact_url: https://www.empowersimcoe.ca/about/
   last_verified_date: 2026-08-20
   confidence: high
@@ -2948,9 +2812,8 @@ LOCAL RESOURCES
   serves_municipalities: New Tecumseth|Bradford West Gwillimbury|Adjala-Tosorontio|Essa|Innisfil
   address: 233 Church Street, Alliston, ON L9R 2B7
   phone: 705-435-4792
-  overview_url: https://www.class.on.ca/
+  overview_url, contact_url: https://www.class.on.ca/
   intake_url: https://www.class.on.ca/apply-now
-  contact_url: https://www.class.on.ca/
   last_verified_date: 2026-06-26
   confidence: high
 
@@ -2965,9 +2828,7 @@ LOCAL RESOURCES
   serves_municipalities: Midland|Penetanguishene|Tiny|Tay|Springwater|Severn|Oro-Medonte
   address: 339 Olive Street, Midland, ON L4R 2R4
   phone: 705-526-4253
-  overview_url: https://www.clhmidland.on.ca/
-  intake_url: https://www.clhmidland.on.ca/
-  contact_url: https://www.clhmidland.on.ca/
+  overview_url, intake_url, contact_url: https://www.clhmidland.on.ca/
   last_verified_date: 2026-06-26
   confidence: high
 
@@ -2983,8 +2844,7 @@ LOCAL RESOURCES
   address: 100 Pretty River Parkway N, Collingwood, ON L9Y 4X2
   phone: 705-445-6351
   overview_url: https://e3.ca/
-  intake_url: https://e3.ca/contact
-  contact_url: https://e3.ca/contact
+  intake_url, contact_url: https://e3.ca/contact
   last_verified_date: 2026-06-26
   confidence: high
 
@@ -3000,9 +2860,8 @@ LOCAL RESOURCES
   parent_org: Ontario Health atHome
   address: 15 Sperling Drive, Suite 100, Barrie, ON L4M 6K9
   phone: 705-721-8010
-  overview_url: https://ontariohealthathome.ca/region/north-simcoe-muskoka/
+  overview_url, contact_url: https://ontariohealthathome.ca/region/north-simcoe-muskoka/
   intake_url: https://ontariohealthathome.ca/find-my-local-office/
-  contact_url: https://ontariohealthathome.ca/region/north-simcoe-muskoka/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3018,8 +2877,7 @@ LOCAL RESOURCES
   parent_org: Legal Aid Ontario
   address: 71 Colborne Street East, Orillia, ON L3V 1T5
   phone: 705-326-6444
-  overview_url: https://www.communitylegalclinic.ca/
-  intake_url: https://www.communitylegalclinic.ca/
+  overview_url, intake_url: https://www.communitylegalclinic.ca/
   contact_url: https://www.legalaid.on.ca/legal-clinics/community-legal-clinic-simcoe-haliburton-kawartha-lakes/
   last_verified_date: 2026-08-20
   confidence: high
@@ -3055,8 +2913,7 @@ LOCAL RESOURCES
   parent_org: CLH Developmental Support Services
   address: #6-230 Aberdeen Blvd, Midland, ON L4R 5N4
   phone: 705-526-0311
-  overview_url: https://www.clhmidland.on.ca/networks-of-specialized-care/
-  intake_url: https://www.clhmidland.on.ca/networks-of-specialized-care/
+  overview_url, intake_url: https://www.clhmidland.on.ca/networks-of-specialized-care/
   contact_url: http://www.community-networks.ca/about-us/
   last_verified_date: 2026-08-20
   confidence: high
@@ -3090,9 +2947,7 @@ LOCAL RESOURCES
   parent_org: Royal Victoria Regional Health Centre
   address: Barrie (satellites in Alliston, Bradford, Collingwood, Innisfil, Midland, Orillia)
   phone: 705-739-5696
-  overview_url: https://www.rvh.on.ca/areas-of-care/paediatrics/children-development-services/
-  intake_url: https://www.rvh.on.ca/areas-of-care/paediatrics/children-development-services/
-  contact_url: https://www.rvh.on.ca/areas-of-care/paediatrics/children-development-services/
+  overview_url, intake_url, contact_url: https://www.rvh.on.ca/areas-of-care/paediatrics/children-development-services/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3106,9 +2961,7 @@ LOCAL RESOURCES
   geography_type: municipal
   serves_municipalities: Midland|Penetanguishene|Tiny|Tay
   address: Midland/Penetanguishene area (North Simcoe)
-  overview_url: https://www.midland.ca/
-  intake_url: https://www.midland.ca/
-  contact_url: https://www.midland.ca/
+  overview_url, intake_url, contact_url: https://www.midland.ca/
   last_verified_date: 2026-06-26
   confidence: medium
 
@@ -3124,9 +2977,8 @@ LOCAL RESOURCES
   parent_org: Ontario Health atHome
   address: 11 Allstate Parkway, Suite 500, Markham, ON L3R 9T8 (corporate office)
   phone: 1-833-515-1234
-  overview_url: https://ontariohealthathome.ca/region/central/
+  overview_url, contact_url: https://ontariohealthathome.ca/region/central/
   intake_url: https://ontariohealthathome.ca/
-  contact_url: https://ontariohealthathome.ca/region/central/
   last_verified_date: 2026-08-21
   confidence: medium
 
@@ -3159,9 +3011,8 @@ LOCAL RESOURCES
   parent_org: Town of Midland
   address: 320 King Street, Midland, ON
   phone: 705-526-4216
-  overview_url: https://midlandlibrary.com/
+  overview_url, contact_url: https://midlandlibrary.com/
   intake_url: https://midlandlibrary.com/memberships-general-services/
-  contact_url: https://midlandlibrary.com/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3263,9 +3114,8 @@ LOCAL RESOURCES
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
   address: PO Box 20035, Barrie, ON L4M 6E9
   phone: 705-734-2673
-  overview_url: https://www.copedogs.org/
+  overview_url, contact_url: https://www.copedogs.org/
   intake_url: https://www.copedogs.org/programs/apply-for-a-dog/
-  contact_url: https://www.copedogs.org/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3281,9 +3131,7 @@ LOCAL RESOURCES
   parent_org: Canadian Forces Morale and Welfare Services (CFMWS)
   address: 56 Gibraltar Road, Bldgs. E-123, PO Box 1000 Station Main, CFB Borden, ON L0M 1C0
   phone: 705-424-1200
-  overview_url: https://cfmws.ca/borden/borden-family-resource-centre
-  intake_url: https://cfmws.ca/borden/borden-family-resource-centre
-  contact_url: https://cfmws.ca/borden/borden-family-resource-centre
+  overview_url, intake_url, contact_url: https://cfmws.ca/borden/borden-family-resource-centre
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3299,9 +3147,8 @@ LOCAL RESOURCES
   administers_programs: prog_matthews_house_memory_care
   address: 131 Wellington Street East, Alliston, ON L9R 1G7
   phone: 705-435-7218
-  overview_url: https://www.matthews.house/
+  overview_url, contact_url: https://www.matthews.house/
   intake_url: https://www.matthews.house/memory-care-dementia-day-program
-  contact_url: https://www.matthews.house/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3317,9 +3164,7 @@ LOCAL RESOURCES
   administers_programs: prog_chigamik_fls_navigation
   address: 287, promenade Bayshore, Midland, ON L4R 0H1
   phone: 705-527-4154
-  overview_url: https://www.chigamik.ca/fr/a-notre-sujet/devenez-client
-  intake_url: https://www.chigamik.ca/fr/a-notre-sujet/devenez-client
-  contact_url: https://www.chigamik.ca/fr/a-notre-sujet/devenez-client
+  overview_url, intake_url, contact_url: https://www.chigamik.ca/fr/a-notre-sujet/devenez-client
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3335,9 +3180,8 @@ LOCAL RESOURCES
   administers_programs: prog_la_cle_sej
   address: 63, rue Main, Penetanguishene, ON
   phone: 705-549-3116
-  overview_url: https://lacle.ca/enfance-famille/sej/
+  overview_url, contact_url: https://lacle.ca/enfance-famille/sej/
   intake_url: https://lacle.ca/enfance-famille/sej/comment-sinscrire/
-  contact_url: https://lacle.ca/enfance-famille/sej/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3371,9 +3215,8 @@ LOCAL RESOURCES
   administers_programs: prog_barrie_visiting_library_service|prog_barrie_library_sensory_kits
   parent_org: City of Barrie
   phone: 705-728-1010
-  overview_url: https://www.barrielibrary.ca/about-bpl/accessibility
+  overview_url, contact_url: https://www.barrielibrary.ca/about-bpl/accessibility
   intake_url: https://www.barrielibrary.ca/about-bpl/get-a-card
-  contact_url: https://www.barrielibrary.ca/about-bpl/accessibility
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3390,9 +3233,8 @@ LOCAL RESOURCES
   parent_org: City of Orillia
   address: 36 Mississaga Street West, Orillia, ON L3V 3A6
   phone: 705-325-2338
-  overview_url: https://www.orilliapubliclibrary.ca/about-us/accessibility/
+  overview_url, contact_url: https://www.orilliapubliclibrary.ca/about-us/accessibility/
   intake_url: https://www.orilliapubliclibrary.ca/about-us/library-memberships/
-  contact_url: https://www.orilliapubliclibrary.ca/about-us/accessibility/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3409,9 +3251,8 @@ LOCAL RESOURCES
   parent_org: Town of Innisfil
   address: 967 Innisfil Beach Road, Innisfil, ON
   phone: 705-431-7410
-  overview_url: https://www.innisfilidealab.ca/accessibility-at-the-library/
+  overview_url, contact_url: https://www.innisfilidealab.ca/accessibility-at-the-library/
   intake_url: https://www.innisfilidealab.ca/cela/
-  contact_url: https://www.innisfilidealab.ca/accessibility-at-the-library/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3428,8 +3269,7 @@ LOCAL RESOURCES
   parent_org: Town of Bradford West Gwillimbury
   address: 425 Holland Street West, Bradford, ON L3Z 0J2
   phone: 905-775-3328
-  overview_url: https://bradford.library.on.ca/iguana/www.main.cls?surl=accessibility
-  contact_url: https://bradford.library.on.ca/iguana/www.main.cls?surl=accessibility
+  overview_url, contact_url: https://bradford.library.on.ca/iguana/www.main.cls?surl=accessibility
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3444,8 +3284,7 @@ LOCAL RESOURCES
   serves_municipalities: Collingwood
   parent_org: Town of Collingwood
   phone: 705-445-1571
-  overview_url: https://collingwoodpubliclibrary.ca/about/accessibility
-  contact_url: https://collingwoodpubliclibrary.ca/about/accessibility
+  overview_url, contact_url: https://collingwoodpubliclibrary.ca/about/accessibility
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3461,9 +3300,8 @@ LOCAL RESOURCES
   parent_org: Town of New Tecumseth
   address: 17 Victoria St. E., Alliston, ON L9R 1T3
   phone: 705-435-5651
-  overview_url: https://ntpl.ca/your-library/accessibility/
+  overview_url, contact_url: https://ntpl.ca/your-library/accessibility/
   intake_url: https://ntpl.ca/your-library/library-services/
-  contact_url: https://ntpl.ca/your-library/accessibility/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3496,9 +3334,8 @@ LOCAL RESOURCES
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
   address: 234 Ste. Marie St., Collingwood, ON L9Y 3K5
   phone: 705-445-1543
-  overview_url: https://breakingdownbarriers.ca/
+  overview_url, contact_url: https://breakingdownbarriers.ca/
   intake_url: https://breakingdownbarriers.ca/programs-and-services/direct-funding/
-  contact_url: https://breakingdownbarriers.ca/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3513,9 +3350,8 @@ LOCAL RESOURCES
   serves_municipalities: Barrie|Orillia|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn
   address: 199 Campbell Street, Collingwood, ON L9Y 4J9
   phone: 2-1-1
-  overview_url: https://communityconnection.ca/
+  overview_url, contact_url: https://communityconnection.ca/
   intake_url: https://cc.search211.ca/
-  contact_url: https://communityconnection.ca/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3531,8 +3367,7 @@ LOCAL RESOURCES
   parent_org: Spinal Cord Injury Ontario
   phone: 1-877-422-1112
   overview_url: https://www.sciontario.org/
-  intake_url: https://www.sciontario.org/contact-us/
-  contact_url: https://www.sciontario.org/contact-us/
+  intake_url, contact_url: https://www.sciontario.org/contact-us/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3566,9 +3401,7 @@ LOCAL RESOURCES
   parent_org: Enaahtig Healing Lodge and Learning Centre
   address: 334 West Street North, Orillia, ON L3V 5E3
   phone: 705-330-4059
-  overview_url: https://www.enaahtig.ca/locations
-  intake_url: https://www.enaahtig.ca/locations
-  contact_url: https://www.enaahtig.ca/locations
+  overview_url, intake_url, contact_url: https://www.enaahtig.ca/locations
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3584,9 +3417,7 @@ LOCAL RESOURCES
   parent_org: Mackenzie Health
   address: 570 Bryne Drive, Unit H, Barrie, ON L4N 9P6
   phone: 1-888-577-6955
-  overview_url: https://www.mackenziehealth.ca/programs-services/mental-health/centre-for-behaviour-health-sciences
-  intake_url: https://www.mackenziehealth.ca/programs-services/mental-health/centre-for-behaviour-health-sciences
-  contact_url: https://www.mackenziehealth.ca/programs-services/mental-health/centre-for-behaviour-health-sciences
+  overview_url, intake_url, contact_url: https://www.mackenziehealth.ca/programs-services/mental-health/centre-for-behaviour-health-sciences
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3602,9 +3433,7 @@ LOCAL RESOURCES
   parent_org: Mackenzie Health and March of Dimes Canada
   address: 570 Bryne Dr, Unit H, Barrie, ON L4N 9P6
   phone: 705-728-9143
-  overview_url: https://www.mackenziehealth.ca/programs-services/mental-health/centre-for-behaviour-health-sciences-for-adults/york-simcoe-brain-injury-services/york-simcoe-brain-injury-services
-  intake_url: https://www.mackenziehealth.ca/programs-services/mental-health/centre-for-behaviour-health-sciences-for-adults/york-simcoe-brain-injury-services/york-simcoe-brain-injury-services
-  contact_url: https://www.mackenziehealth.ca/programs-services/mental-health/centre-for-behaviour-health-sciences-for-adults/york-simcoe-brain-injury-services/york-simcoe-brain-injury-services
+  overview_url, intake_url, contact_url: https://www.mackenziehealth.ca/programs-services/mental-health/centre-for-behaviour-health-sciences-for-adults/york-simcoe-brain-injury-services/york-simcoe-brain-injury-services
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3620,8 +3449,7 @@ LOCAL RESOURCES
   address: 89 Edgehill Drive, Barrie, ON
   phone: 705-984-4441
   overview_url: https://www.osgbehaviour.ca/
-  intake_url: https://www.osgbehaviour.ca/contact
-  contact_url: https://www.osgbehaviour.ca/contact
+  intake_url, contact_url: https://www.osgbehaviour.ca/contact
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3637,9 +3465,7 @@ LOCAL RESOURCES
   parent_org: Barrie Area Native Advisory Circle (BANAC)
   address: 125 Bell Farm Rd, Suite 200, Barrie, ON
   phone: 705-721-9554
-  overview_url: https://mamaway.ca/clinic-information/
-  intake_url: https://mamaway.ca/clinic-information/
-  contact_url: https://mamaway.ca/clinic-information/
+  overview_url, intake_url, contact_url: https://mamaway.ca/clinic-information/
   last_verified_date: 2026-08-20
   confidence: high
 

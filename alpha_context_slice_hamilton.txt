@@ -69,11 +69,7 @@ LOCAL PROGRAMS — HAMILTON
   typical_annual_value_notes: 50% off single-ride PRESTO fares; weekly fare-capping after 11 paid trips. Dollar value depends on how much the household rides.
   application_lifecycle: periodic
   renewal_interval_years: 1
-  overview_url: https://www.hamilton.ca/home-neighbourhood/hsr/fares/hsr-fare-assist
-  amount_url: https://www.hamilton.ca/home-neighbourhood/hsr/fares/hsr-fare-assist
-  eligibility_url: https://www.hamilton.ca/home-neighbourhood/hsr/fares/hsr-fare-assist
-  apply_url: https://www.hamilton.ca/home-neighbourhood/hsr/fares/hsr-fare-assist
-  contact_url: https://www.hamilton.ca/home-neighbourhood/hsr/fares/hsr-fare-assist
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://www.hamilton.ca/home-neighbourhood/hsr/fares/hsr-fare-assist
   action_url: https://specialsupportsbenefits.hamilton.ca/
   last_verified_date: 2026-08-20
   confidence: high
@@ -97,8 +93,7 @@ LOCAL PROGRAMS — HAMILTON
   typical_annual_value_notes: Fares are the same as conventional HSR; HSR Fare Assist discount also applies to DARTS trips.
   application_lifecycle: one_time
   overview_url: https://www.hamilton.ca/home-neighbourhood/hsr/accessible-transit
-  eligibility_url: https://www.hamilton.ca/home-neighbourhood/hsr/accessible-transit/ats-eligibility-registration
-  apply_url: https://www.hamilton.ca/home-neighbourhood/hsr/accessible-transit/ats-eligibility-registration
+  eligibility_url, apply_url: https://www.hamilton.ca/home-neighbourhood/hsr/accessible-transit/ats-eligibility-registration
   contact_url: https://www.hamilton.ca/home-neighbourhood/hsr/accessible-transit/darts
   last_verified_date: 2026-08-20
   confidence: high
@@ -122,10 +117,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Requires a valid permanent provincial (ServiceOntario/MTO) Accessible Parking Permit as the upstream gate. No separate diagnostic test at the municipal level.
   application_lifecycle: periodic
   renewal_interval_years: 1
-  overview_url: https://www.hamilton.ca/home-neighbourhood/getting-around/parking/street-parking
-  eligibility_url: https://www.hamilton.ca/home-neighbourhood/getting-around/parking/street-parking
-  apply_url: https://www.hamilton.ca/home-neighbourhood/getting-around/parking/street-parking
-  contact_url: https://www.hamilton.ca/home-neighbourhood/getting-around/parking/street-parking
+  overview_url, eligibility_url, apply_url, contact_url: https://www.hamilton.ca/home-neighbourhood/getting-around/parking/street-parking
   last_verified_date: 2026-06-02
   confidence: high
 
@@ -150,11 +142,7 @@ LOCAL PROGRAMS — HAMILTON
   typical_annual_value_notes: 50% off affiliated minor-sport league fees (max $100 on baseball/soccer/lacrosse, $150 on aquatics/hockey/skating/ringette); 65% off year-round Camp Kidaca up to 15 days at base fee.
   application_lifecycle: periodic
   renewal_interval_years: 1
-  overview_url: https://www.hamilton.ca/things-do/recreation/customer-service/recreation-assistance-program
-  amount_url: https://www.hamilton.ca/things-do/recreation/customer-service/recreation-assistance-program
-  eligibility_url: https://www.hamilton.ca/things-do/recreation/customer-service/recreation-assistance-program
-  apply_url: https://www.hamilton.ca/things-do/recreation/customer-service/recreation-assistance-program
-  contact_url: https://www.hamilton.ca/things-do/recreation/customer-service/recreation-assistance-program
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://www.hamilton.ca/things-do/recreation/customer-service/recreation-assistance-program
   action_url: https://www.hamilton.ca/form/recreation-assistance-program-ap
   last_verified_date: 2026-08-20
   confidence: high
@@ -176,10 +164,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: For school-age campers who need additional support to participate; support-need based, not a specific diagnosis.
   typical_annual_value_notes: Support staffing ratio roughly 1:1 to 1:3. Camp fees themselves can be subsidized via the Recreation Assistance Program (65% off, up to 15 days).
   application_lifecycle: periodic
-  overview_url: https://www.hamilton.ca/things-do/recreation/programs/camp-kidaca
-  eligibility_url: https://www.hamilton.ca/things-do/recreation/programs/camp-kidaca
-  apply_url: https://www.hamilton.ca/things-do/recreation/programs/camp-kidaca
-  contact_url: https://www.hamilton.ca/things-do/recreation/programs/camp-kidaca
+  overview_url, eligibility_url, apply_url, contact_url: https://www.hamilton.ca/things-do/recreation/programs/camp-kidaca
   last_verified_date: 2026-06-02
   confidence: high
 
@@ -201,10 +186,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: For people with disabilities; support-need based, not a specific diagnosis.
   typical_annual_value_notes: Program fees apply and may be offset by the Recreation Assistance Program.
   application_lifecycle: periodic
-  overview_url: https://www.hamilton.ca/things-do/recreation/programs/adapted-and-inclusive-programming
-  eligibility_url: https://www.hamilton.ca/things-do/recreation/programs/adapted-and-inclusive-programming
-  apply_url: https://www.hamilton.ca/things-do/recreation/programs/adapted-and-inclusive-programming
-  contact_url: https://www.hamilton.ca/things-do/recreation/programs/adapted-and-inclusive-programming
+  overview_url, eligibility_url, apply_url, contact_url: https://www.hamilton.ca/things-do/recreation/programs/adapted-and-inclusive-programming
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -227,10 +209,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Serves adults who need supervised residential care — including those with developmental disabilities, acquired brain injury, mental-health needs, or age-related frailty — who do not require long-term care (nursing-home) level. Need-based, not a single diagnosis.
   typical_annual_value_notes: Per-diem subsidy paid toward room, board and care in a licensed residential care facility (a figure around $65/day is commonly cited; confirm the current rate with the City). Annual total not pre-computed here.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/residential-care-facilities-subsidy-program
-  eligibility_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/residential-care-facilities-subsidy-program
-  apply_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/residential-care-facilities-subsidy-program
-  contact_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/residential-care-facilities-subsidy-program
+  overview_url, eligibility_url, apply_url, contact_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/residential-care-facilities-subsidy-program
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -253,10 +232,8 @@ LOCAL PROGRAMS — HAMILTON
   typical_annual_value_notes: Value equals the deferred property-tax amount, which varies by assessment. Increase-only deferral carries no interest; full deferral carries interest (4.45% in 2026) plus a $200 application fee and an annual renewal fee. Confirm current income thresholds and rates with the City.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.hamilton.ca/home-neighbourhood/property-taxes/property-tax-billing/tax-assistance-programs
-  eligibility_url: https://www.hamilton.ca/home-neighbourhood/property-taxes/property-tax-billing/tax-assistance-programs
+  overview_url, eligibility_url, contact_url: https://www.hamilton.ca/home-neighbourhood/property-taxes/property-tax-billing/tax-assistance-programs
   apply_url: https://www.hamilton.ca/sites/default/files/2026-03/propertytaxes-full-deferral-of-tax-application-2026.pdf
-  contact_url: https://www.hamilton.ca/home-neighbourhood/property-taxes/property-tax-billing/tax-assistance-programs
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -279,10 +256,8 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: No diagnostic gate. Open to OW/ODSP recipients and to low-income Hamilton residents 18+ below the Low-Income Measure. Excludes people living in care facilities, sponsored immigrants, and the self-employed.
   typical_annual_value_notes: Covers approved health-related equipment, devices, and services. Amount depends on the item approved.
   application_lifecycle: periodic
-  overview_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/special-supports-program
-  eligibility_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/special-supports-program
+  overview_url, eligibility_url, contact_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/special-supports-program
   apply_url: https://specialsupportsbenefits.hamilton.ca/
-  contact_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/special-supports-program
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -305,10 +280,8 @@ LOCAL PROGRAMS — HAMILTON
   typical_annual_value_notes: Seasonal subsidy toward sidewalk snow-clearing costs. Amount set by the City.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/snow-clearing-subsidy
-  eligibility_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/snow-clearing-subsidy
+  overview_url, eligibility_url, contact_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/snow-clearing-subsidy
   apply_url: https://www.hamilton.ca/sites/default/files/2026-02/Snow-Angels-Application-Snow-Removal-Subsidy-Fillable-2026.pdf
-  contact_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/snow-clearing-subsidy
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -330,10 +303,9 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: No diagnostic gate. A special-needs / modified-unit pathway exists for applicants who require an accessible or supportive unit.
   typical_annual_value_notes: Rent-geared-to-income (about 30% of gross household income, or the social-assistance rent scale). Subsidy value depends on income and market rent.
   application_lifecycle: one_time
-  overview_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-services/social-housing
+  overview_url, contact_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-services/social-housing
   eligibility_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-services/priority-applications
   apply_url: https://www.hamilton.ca/sites/default/files/2026-02/supportedhousing-access-to-housing-application-package-2026.pdf
-  contact_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-services/social-housing
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -356,10 +328,9 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Same functional eligibility as ATS/DARTS — a physical or functional condition preventing use of conventional HSR. Not diagnosis- or income-based. Requires existing ATS registration and an ATS Photo ID.
   typical_annual_value_notes: Subsidized taxi coupon books; the City discounts the face value. Used with licensed Hamilton taxis.
   application_lifecycle: periodic
-  overview_url: https://www.hamilton.ca/home-neighbourhood/hsr/accessible-transit/taxi-scrip-program
+  overview_url, contact_url: https://www.hamilton.ca/home-neighbourhood/hsr/accessible-transit/taxi-scrip-program
   eligibility_url: https://www.hamilton.ca/home-neighbourhood/hsr/accessible-transit/ats-eligibility-registration
   apply_url: https://www.hamilton.ca/sites/default/files/2026-04/hsr-taxi-scrip-program-user-guide-mar2026.pdf
-  contact_url: https://www.hamilton.ca/home-neighbourhood/hsr/accessible-transit/taxi-scrip-program
   last_verified_date: 2026-06-02
   confidence: medium
 
@@ -382,10 +353,8 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: No diagnostic gate. Requires the capacity to perform tasks independently with coaching — may not fit people who need ongoing hands-on support rather than short-term skill-building. Most relevant for milder developmental disability or independent-living transitions.
   typical_annual_value_notes: Free short-term in-home coaching. No cash benefit.
   application_lifecycle: one_time
-  overview_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/home-management-program
-  eligibility_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/home-management-program
+  overview_url, eligibility_url, contact_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/home-management-program
   apply_url: https://www.hamilton.ca/sites/default/files/2025-02/supports-home-management-referral-form-fillable-feb2025.pdf
-  contact_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/home-management-program
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -408,10 +377,8 @@ LOCAL PROGRAMS — HAMILTON
   typical_annual_value_high: 25000
   typical_annual_value_notes: Forgivable loan up to $25,000 for accessibility modifications; forgiven if the owner remains in the home for the 10-year term. Home value and income caps apply (home value <= ~$300,000; household income <= ~$60,000 — confirm current limits).
   application_lifecycle: one_time
-  overview_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/ontario-renovates-programs
-  eligibility_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/ontario-renovates-programs
+  overview_url, eligibility_url, contact_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/ontario-renovates-programs
   apply_url: https://www.hamilton.ca/sites/default/files/2022-11/supportedhousing-ontario-renovates-homeowner-application.pdf
-  contact_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/ontario-renovates-programs
   last_verified_date: 2026-06-02
   confidence: medium
 
@@ -435,9 +402,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: No disability diagnosis required. Income-based with a disability hook: people with disabilities are disproportionately uninsured/low-income, and dental coverage is limited for ODSP recipients. Open to any low-income, uninsured Hamilton adult under 65.
   typical_annual_value_notes: Service is free (no fee); dollar value depends on treatment and is not published per person. Exams, x-rays, cleanings, fillings, extractions.
   application_lifecycle: one_time
-  overview_url: https://www.hamilton.ca/people-programs/public-health/dental-health/adult-seniors-dental-health
-  eligibility_url: https://www.hamilton.ca/people-programs/public-health/dental-health/adult-seniors-dental-health
-  apply_url: https://www.hamilton.ca/people-programs/public-health/dental-health/adult-seniors-dental-health
+  overview_url, eligibility_url, apply_url: https://www.hamilton.ca/people-programs/public-health/dental-health/adult-seniors-dental-health
   appeal_window: N/A
   retroactive_window: N/A
   funding_period_rules: Appointment-based clinical service; capacity-limited.
@@ -465,9 +430,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: No diagnosis required. ODSP recipients are an explicitly named eligible stream and a primary user group; also open to OW recipients and low-income non-recipients.
   typical_annual_value_notes: Maximum is set by household size over a rolling 24-month period (table on the application sheet — not a stable public figure). Covers last month's rent (ODSP/OW), rent arrears, and utility arrears.
   application_lifecycle: one_time
-  overview_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/housing-emergency-fund
-  eligibility_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/housing-emergency-fund
-  apply_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/housing-emergency-fund
+  overview_url, eligibility_url, apply_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-supports/housing-emergency-fund
   appeal_window: N/A
   retroactive_window: N/A
   funding_period_rules: Budget-limited; per-household cap by size within a rolling 24-month period. One-time per qualifying crisis.
@@ -494,9 +457,7 @@ LOCAL PROGRAMS — HAMILTON
   typical_annual_value_notes: Free fare for one support person on every HSR trip; the rider pays their own fare. The card is free; valid 3 years; about $18.84 to replace a lost card.
   application_lifecycle: periodic
   renewal_interval_years: 3
-  overview_url: https://www.hamilton.ca/home-neighbourhood/hsr/fares/fares-photo-ids
-  eligibility_url: https://www.hamilton.ca/home-neighbourhood/hsr/fares/fares-photo-ids
-  apply_url: https://www.hamilton.ca/home-neighbourhood/hsr/fares/fares-photo-ids
+  overview_url, eligibility_url, apply_url: https://www.hamilton.ca/home-neighbourhood/hsr/fares/fares-photo-ids
   action_url: https://www.hamilton.ca/sites/default/files/2022-04/hsr-ats-support-person-application.pdf
   program_mechanics: Apply through Accessible Transportation Services (ATS) with a health-care professional's certification of the need for a support person. Present the card when a support person travels with you; one support person rides free per trip (the person can change). Renew every 3 years.
   last_verified_date: 2026-08-06
@@ -519,10 +480,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Non-visible disability, defined broadly by the City: "A non-visible disability can include, but is not limited to, autism, anxiety, chronic pain, hearing or vision loss, dementia, epilepsy, learning difficulties, and mental health conditions." No proof, no assessment, no age gate published. "You do not need to explain your disability to wear the Sunflower."
   typical_annual_value_notes: Free item, no cash value. The City states the limit itself: "The Sunflower program is not a fare program and regular HSR fares still apply."
   application_lifecycle: one_time
-  overview_url: https://www.hamilton.ca/home-neighbourhood/hsr/riding-hsr/hidden-disabilities-sunflower-hsr
-  eligibility_url: https://www.hamilton.ca/home-neighbourhood/hsr/riding-hsr/hidden-disabilities-sunflower-hsr
-  apply_url: https://www.hamilton.ca/home-neighbourhood/hsr/riding-hsr/hidden-disabilities-sunflower-hsr
-  contact_url: https://www.hamilton.ca/home-neighbourhood/hsr/riding-hsr/hidden-disabilities-sunflower-hsr
+  overview_url, eligibility_url, apply_url, contact_url: https://www.hamilton.ca/home-neighbourhood/hsr/riding-hsr/hidden-disabilities-sunflower-hsr
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -544,9 +502,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: No municipal disability test at all — every exemption is conditioned on holding a valid provincial permit: "Only vehicles displaying a valid MTO Accessible Parking Permit are authorized to park in designated accessible parking spaces." The disability assessment happens once, at ServiceOntario, for prog_accessible_parking_permit.
   typical_annual_value_notes: No published dollar figure, but the cash value is real and recurring for anyone with frequent downtown appointments — municipal car parks and on-street meters are both waived.
   application_lifecycle: one_time
-  overview_url: https://www.hamilton.ca/home-neighbourhood/getting-around/parking/mto-accessible-parking-permit-exemptions-hamilton
-  eligibility_url: https://www.hamilton.ca/home-neighbourhood/getting-around/parking/mto-accessible-parking-permit-exemptions-hamilton
-  contact_url: https://www.hamilton.ca/home-neighbourhood/getting-around/parking/mto-accessible-parking-permit-exemptions-hamilton
+  overview_url, eligibility_url, contact_url: https://www.hamilton.ca/home-neighbourhood/getting-around/parking/mto-accessible-parking-permit-exemptions-hamilton
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -571,11 +527,8 @@ LOCAL PROGRAMS — HAMILTON
   typical_annual_value_high: 5000
   typical_annual_value_notes: "provided in the form of a grant up to the amount of $5,000" — a grant, nothing to repay. Hard cap: "the portion of costs exceeding $5000" is ineligible and the family pays it.
   application_lifecycle: one_time
-  overview_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-support-programs/emergency-repair-program
-  amount_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-support-programs/emergency-repair-program
-  eligibility_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-support-programs/emergency-repair-program
+  overview_url, amount_url, eligibility_url, contact_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-support-programs/emergency-repair-program
   apply_url: https://www.hamilton.ca/sites/default/files/2023-01/supportedhousing-emergency-repair-program-application-october-2022.pdf
-  contact_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-support-programs/emergency-repair-program
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -597,10 +550,8 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Open to City of Hamilton social housing applicants and tenants. Reviewable grounds explicitly include, verbatim, "Eligibility for special needs housing." alongside the size or type of RGI unit and building mandate — which is what makes it a disability route rather than a generic appeal.
   typical_annual_value_notes: Free. The value is the decision, not a payment.
   application_lifecycle: one_time
-  overview_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-services/applicant-and-tenant-review
-  eligibility_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-services/applicant-and-tenant-review
+  overview_url, eligibility_url, contact_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-services/applicant-and-tenant-review
   apply_url: https://www.hamilton.ca/sites/default/files/2024-12/supportedhousing-request-for-social-housing-review-form-nov-2024.pdf
-  contact_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-services/applicant-and-tenant-review
   appeal_window: 10 business days from receipt of the Notice of Decision or Internal Review result. Panel decisions are final — no further appeal.
   last_verified_date: 2026-08-20
   confidence: high
@@ -625,9 +576,7 @@ LOCAL PROGRAMS — HAMILTON
   typical_annual_value_notes: Amount is set provincially from the gap between 30% of household income and average market rent for the area and household size; the City's Hamilton page publishes no local figure.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-support-programs/canada-ontario-housing-benefit
-  eligibility_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-support-programs/canada-ontario-housing-benefit
-  contact_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-support-programs/canada-ontario-housing-benefit
+  overview_url, eligibility_url, contact_url: https://www.hamilton.ca/people-programs/housing-shelter/housing-support-programs/canada-ontario-housing-benefit
   funding_period_rules: Provincial renewals issue each May and are due September 1. A missed deadline ends eligibility permanently — reinstatement is not permitted.
   last_verified_date: 2026-08-20
   confidence: medium
@@ -652,11 +601,8 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Verbatim: "Mandatory and discretionary dental services are available to those receiving Ontario Works, Ontario Disability Support Program (ODSP), Assistance for Children with Severe Disabilities (ACSD)." ODSP and ACSD are both disability doors. The fee guide's own title bounds the age: "Ontario Works Adult; Ontario Disability Support Program Dependent Adult and Low Income (18 to 64 years)".
   typical_annual_value_notes: Free to the client at the City-set schedule. No dollar cap is published; the limits are clinical — a maximum of 4 symptomatic teeth per visit and 4 visits per Jan-Dec year.
   application_lifecycle: periodic
-  overview_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/dental-denture-services
+  overview_url, eligibility_url, apply_url, contact_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/dental-denture-services
   amount_url: https://www.hamilton.ca/sites/default/files/2026-07/supportprograms-Discretionary-Adult-Emergency-Treatment-Dental-Services-and-Fee-Guide-July2026-accessible.pdf
-  eligibility_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/dental-denture-services
-  apply_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/dental-denture-services
-  contact_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/dental-denture-services
   funding_period_rules: 4 emergency/treatment visits per Jan-Dec calendar period; max 4 symptomatic teeth per visit. Pre-approvals, where still accepted, are honoured 6 months from approval.
   last_verified_date: 2026-08-20
   confidence: high
@@ -680,11 +626,8 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Fee guide title, verbatim: "Ontario Works Adult; Ontario Disability Support Program and Low Income Denture Program Schedule of Services and Fees". The ODSP door is the disability hook; the low-income door has none.
   typical_annual_value_notes: Free to the client at the City-set schedule; the published fee guide is the schedule the denturist is paid against, not a cap on the family.
   application_lifecycle: periodic
-  overview_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/dental-denture-services
+  overview_url, eligibility_url, apply_url, contact_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/dental-denture-services
   amount_url: https://www.hamilton.ca/sites/default/files/2026-07/supportprograms_DentureFeeGuide-July2026-accessible.pdf
-  eligibility_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/dental-denture-services
-  apply_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/dental-denture-services
-  contact_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/dental-denture-services
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -706,9 +649,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Estate-tested, not disability-tested. The disability relevance is the automatic route, verbatim: "Applications are not required for deceased persons who were in receipt of Ontario Works (OW) or Ontario Disability Support Program (ODSP) benefits at their time of death, however, eligibility must be reviewed." Carried for the caregiver of an ODSP recipient, for whom this is the answer at the worst possible moment.
   typical_annual_value_notes: KNOWN GAP, stated rather than estimated: the package rates are NOT published anywhere on the City's page — the raw HTML and extracted text were searched for '$' and 'rate' on 2026-08-20 and neither appears. Two packages exist, "two funeral packages according to rates approved": Full Service (one visitation and service plus cremation and burial) and Immediate Disposition (no visitation or service). Call 905-546-2590 for the current schedule. Do not estimate an amount.
   application_lifecycle: one_time
-  overview_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/funerals-burials-cremations
-  eligibility_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/funerals-burials-cremations
-  contact_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/funerals-burials-cremations
+  overview_url, eligibility_url, contact_url: https://www.hamilton.ca/people-programs/financial-stability-supports/support-programs/funerals-burials-cremations
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -731,10 +672,7 @@ LOCAL PROGRAMS — HAMILTON
   typical_annual_value_notes: Free — volunteer labour, no cash. Verbatim: "The Snow Angels program in Flamborough is free and runs from November 1 to March 31."
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://flamboroughconnects.ca/our-services/snow-angels/
-  eligibility_url: https://flamboroughconnects.ca/our-services/snow-angels/
-  apply_url: https://flamboroughconnects.ca/our-services/snow-angels/
-  contact_url: https://flamboroughconnects.ca/our-services/snow-angels/
+  overview_url, eligibility_url, apply_url, contact_url: https://flamboroughconnects.ca/our-services/snow-angels/
   funding_period_rules: Runs each snow season, November 1 to March 31. Mutually exclusive with the City of Hamilton Snow Clearing Subsidy.
   last_verified_date: 2026-08-20
   confidence: medium
@@ -758,10 +696,8 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: A disability hook on BOTH sides — the child's and the caregiver's — verbatim: "A child care services referral is required if: If child care is required due to the special needs of a child or If the parent/guardian is unable to care for the child due to illness or disability or There is a high-risk family situation." No diagnosis list; the referring professional makes the case.
   typical_annual_value_notes: The referral itself is free; its value is unlocking the fee subsidy behind it. CWELCC has cut participating providers' rates 52.75% below March 2022 and subsidised families' fees a further 50% since 2022-12-31.
   application_lifecycle: one_time
-  overview_url: https://www.hamilton.ca/build-invest-grow/operating-business/child-care-licensees/child-care-fee-assistance
-  eligibility_url: https://www.hamilton.ca/build-invest-grow/operating-business/child-care-licensees/child-care-fee-assistance
+  overview_url, eligibility_url, contact_url: https://www.hamilton.ca/build-invest-grow/operating-business/child-care-licensees/child-care-fee-assistance
   apply_url: https://www.hamilton.ca/sites/default/files/2026-01/child-care-referral-form-dec2025.pdf
-  contact_url: https://www.hamilton.ca/build-invest-grow/operating-business/child-care-licensees/child-care-fee-assistance
   funding_period_rules: Fee-subsidy eligibility can be extended up to three months during a parent's medical leave with a doctor's note; beyond that a services referral is the route.
   last_verified_date: 2026-08-20
   confidence: high
@@ -785,10 +721,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Verbatim: "Child and Adolescent Services is a community-based children's mental health clinic. It is part of Public Health Services in the City of Hamilton. We provide mental health counselling and treatment for children and youth, under 18, and their families. Our services are confidential and free." No diagnosis required. Presenting issues named on the page: social/emotional/behavioural difficulties, self-harm, suicidal thoughts, anxiety, depression, grief, gender and sexuality, trauma, fire setting, school difficulties. Team includes Occupational Therapy and Psychological Services.
   typical_annual_value_notes: Free. No health card required for the walk-in.
   application_lifecycle: one_time
-  overview_url: https://www.hamilton.ca/people-programs/public-health/mental-health/child-adolescent-services
-  eligibility_url: https://www.hamilton.ca/people-programs/public-health/mental-health/child-adolescent-services
-  apply_url: https://www.hamilton.ca/people-programs/public-health/mental-health/child-adolescent-services
-  contact_url: https://www.hamilton.ca/people-programs/public-health/mental-health/child-adolescent-services
+  overview_url, eligibility_url, apply_url, contact_url: https://www.hamilton.ca/people-programs/public-health/mental-health/child-adolescent-services
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -810,9 +743,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: "PHYSICAL disability" — the City's own narrowing, verbatim: "If you own your home and are a senior, have a physical disability or are running your household on a low income, firefighters will come to your home and either replace your batteries or fully install the correct number of smoke and/or carbon monoxide alarms for your home, free of charge." DO NOT WRITE "a disability": this is the second City programme gated on physical disability specifically (the other is prog_hamilton_snow_clearing_subsidy). A developmental or psychiatric disability alone is not obviously covered — though the low-income door is open to anyone. […]
   typical_annual_value_notes: Free — alarms and installation both, "free of charge".
   application_lifecycle: one_time
-  overview_url: https://www.hamilton.ca/home-neighbourhood/emergency-services/fire-department/fire-safety-education-public-events-and
-  eligibility_url: https://www.hamilton.ca/home-neighbourhood/emergency-services/fire-department/fire-safety-education-public-events-and
-  contact_url: https://www.hamilton.ca/home-neighbourhood/emergency-services/fire-department/fire-safety-education-public-events-and
+  overview_url, eligibility_url, contact_url: https://www.hamilton.ca/home-neighbourhood/emergency-services/fire-department/fire-safety-education-public-events-and
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -833,10 +764,8 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Verbatim, Hamilton Police: "persons who are Deaf, Deafened, Hard of Hearing or Speech Impaired (DHHSI)". National site: "T9-1-1 is a service available to you if you are part of the deaf, deafened, hard of hearing or speech impaired (DHHSI) community." No assessment or certification — registration is with the wireless carrier.
   typical_annual_value_notes: No fee for the service; an active wireless subscription is required.
   application_lifecycle: one_time
-  overview_url: https://hamiltonpolice.on.ca/report-crime/text-9-1-1
-  eligibility_url: https://hamiltonpolice.on.ca/report-crime/text-9-1-1
+  overview_url, eligibility_url, contact_url: https://hamiltonpolice.on.ca/report-crime/text-9-1-1
   apply_url: https://www.textwith911.ca/
-  contact_url: https://hamiltonpolice.on.ca/report-crime/text-9-1-1
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -857,10 +786,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: HPL's own page, verbatim: "Homebound or institutionalized for three months or more because of age, illness, frailty, or caregiver responsibilities." THE CAREGIVER CLAUSE IS LOAD-BEARING AND IT IS ON THE OWN SITE, not just in a directory: a person housebound BECAUSE THEY ARE CARING FOR SOMEONE qualifies independently. That is genuinely rare across Layer 1 and it is directly ours. Catchment, verbatim: "The Home Library Service provides library materials to Hamilton residents unable to get to any of our 23 branches or Bookmobile sites."
   typical_annual_value_notes: Free — no charge, no late fines, postage-paid returns.
   application_lifecycle: one_time
-  overview_url: https://www.hpl.ca/Home-Library-Service
-  eligibility_url: https://www.hpl.ca/Home-Library-Service
-  apply_url: https://www.hpl.ca/Home-Library-Service
-  contact_url: https://www.hpl.ca/Home-Library-Service
+  overview_url, eligibility_url, apply_url, contact_url: https://www.hpl.ca/Home-Library-Service
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -881,9 +807,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: HPL's own page, verbatim: "Do you have difficulty reading print? If you have trouble reading print because of a visual, physical or learning disability the Hamilton Public Library offers lots of other ways to read." The test is PRINT DISABILITY BROADLY — visual, physical AND learning — which reaches far more people than a blind-and-low-vision row would, and it is stated in the source's own words. Access is via an HPL card, which is free to Hamilton residents.
   typical_annual_value_notes: Free with a Hamilton Public Library card.
   application_lifecycle: one_time
-  overview_url: https://www.hpl.ca/articles/cela-centre-equitable-library-access
-  eligibility_url: https://www.hpl.ca/articles/cela-centre-equitable-library-access
-  apply_url: https://www.hpl.ca/articles/cela-centre-equitable-library-access
+  overview_url, eligibility_url, apply_url: https://www.hpl.ca/articles/cela-centre-equitable-library-access
   contact_url: https://www.hpl.ca/access
   last_verified_date: 2026-08-20
   confidence: high
@@ -907,8 +831,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: The hard age gate is on the intake form itself, verbatim: "Child's Date of Birth — Child must be under 5 years of age." Programme scope, verbatim: "Children with speech and language only needs are seen at Early Words." No diagnosis required — a parent's concern is enough. NB the pool's quote beginning "You can register for the program if you have concerns about your child's speech or language development..." is NOT on ASCY's programme page as of 2026-08-20; source it from ontario.ca or leave it out.
   typical_annual_value_notes: Free — "Funded by the Government of Ontario."
   application_lifecycle: one_time
-  overview_url: https://ascy.ca/families/preschool-speech-language/early-words-preschool-speech-and-language-program/
-  eligibility_url: https://ascy.ca/families/preschool-speech-language/early-words-preschool-speech-and-language-program/
+  overview_url, eligibility_url: https://ascy.ca/families/preschool-speech-language/early-words-preschool-speech-and-language-program/
   apply_url: https://ascy.ca/intake/
   contact_url: https://ascy.ca/contact/
   last_verified_date: 2026-08-20
@@ -933,10 +856,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: NO DIAGNOSIS GATE IS STATED — that is the point of a SmartStart Hub. Verbatim: "SmartStart Hubs serve children and youth from birth until the age of 19, or up to age 21 if they are in school and living in Ontario." The trigger, verbatim: "Do you have concerns about your child's development? Are you unsure what your child's developmental support needs are? Are you unsure what services to seek or how to access them?"
   typical_annual_value_notes: COST IS NOT STATED on the page and the row must not say "free". A phone-ledger question is open on the cost field alone: 905-521-2100 ext. 77950, "Is there any charge to a family for SmartStart Hub intake?"
   application_lifecycle: one_time
-  overview_url: https://www.hamiltonhealthsciences.ca/areas-of-care/developmental-pediatrics-and-rehabilitation/smartstart-hub/
-  eligibility_url: https://www.hamiltonhealthsciences.ca/areas-of-care/developmental-pediatrics-and-rehabilitation/smartstart-hub/
-  apply_url: https://www.hamiltonhealthsciences.ca/areas-of-care/developmental-pediatrics-and-rehabilitation/smartstart-hub/
-  contact_url: https://www.hamiltonhealthsciences.ca/areas-of-care/developmental-pediatrics-and-rehabilitation/smartstart-hub/
+  overview_url, eligibility_url, apply_url, contact_url: https://www.hamiltonhealthsciences.ca/areas-of-care/developmental-pediatrics-and-rehabilitation/smartstart-hub/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -959,9 +879,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Verbatim: "provides access to occupational therapy, physiotherapy, and speech-language pathology services for students with rehabilitation/habilitation needs. These services are provided in-school help students attend school, participate in school routines, and receive instruction in publicly funded education settings." (HHS's own grammar, reproduced.) Functional need, not diagnosis.
   typical_annual_value_notes: Cost is not stated on the page. Do not write "free".
   application_lifecycle: one_time
-  overview_url: https://www.hamiltonhealthsciences.ca/areas-of-care/developmental-pediatrics-and-rehabilitation/school-based-rehabilitation-services/
-  eligibility_url: https://www.hamiltonhealthsciences.ca/areas-of-care/developmental-pediatrics-and-rehabilitation/school-based-rehabilitation-services/
-  contact_url: https://www.hamiltonhealthsciences.ca/areas-of-care/developmental-pediatrics-and-rehabilitation/school-based-rehabilitation-services/
+  overview_url, eligibility_url, contact_url: https://www.hamiltonhealthsciences.ca/areas-of-care/developmental-pediatrics-and-rehabilitation/school-based-rehabilitation-services/
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -984,8 +902,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: A three-part test, identical for public and private school, verbatim: "Has a valid Ontario health card * Is registered as a student at a school as defined under the Education Act * Would experience a significant disruption in school attendance, instruction or participation without the support of this program". Home schooling adds: "Has a valid letter of satisfactory instruction from their local school or local school board." Functional, not diagnostic — the third clause is the disability hook.
   typical_annual_value_notes: Publicly funded; no fee to the family.
   application_lifecycle: one_time
-  overview_url: https://ontariohealthathome.ca/community-care/school-supports/school-support-services/
-  eligibility_url: https://ontariohealthathome.ca/community-care/school-supports/school-support-services/
+  overview_url, eligibility_url: https://ontariohealthathome.ca/community-care/school-supports/school-support-services/
   contact_url: https://ontariohealthathome.ca/contact/
   last_verified_date: 2026-08-20
   confidence: medium
@@ -1008,8 +925,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: TWO LEGS THAT DISAGREE, and both are carried rather than one being silently picked. Red Book, verbatim: "Open to all adults with a permanent physical disability." AbleLiving's OWN site is broader and does NOT say permanent: "Community Outreach Services is designed to support individuals to live at home safely by providing essential, non-medical, personal support services for older adults and persons with disabilities on a scheduled basis." ** THE REAL GATE IS SELF-DIRECTION and it appears only on the own site: "Clients living in their own home, living in the community, must be able to direct their care needs and/or have an alternative support person or resource as a backup support if needed." A person who cannot direct their own care and has nobody to do it for them is not eligible. […]
   typical_annual_value_notes: Red Book Fee: None — no charge for the funded stream. AbleLiving's directory record adds "Varies per program" at the organisation level, and a separate fee-for-service option exists; confirm which stream you are being offered.
   application_lifecycle: one_time
-  overview_url: https://ableliving.org/programs/
-  eligibility_url: https://ableliving.org/programs/
+  overview_url, eligibility_url: https://ableliving.org/programs/
   contact_url: https://ableliving.org/
   last_verified_date: 2026-08-20
   confidence: high
@@ -1032,8 +948,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: BROADER than the attendant-care programme beside it. Red Book, verbatim: "Open to all adults with a disability." Age Range: "ages 18 and older". Own site, verbatim: "Community Home Support ... Client directed light housekeeping services for adults living with disabilities in their own homes in Hamilton. Low acuity care."
   typical_annual_value_notes: Red Book Fee: None.
   application_lifecycle: one_time
-  overview_url: https://ableliving.org/programs/
-  eligibility_url: https://ableliving.org/programs/
+  overview_url, eligibility_url: https://ableliving.org/programs/
   contact_url: https://ableliving.org/
   last_verified_date: 2026-08-20
   confidence: high
@@ -1056,8 +971,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Red Book, verbatim: "Open to all adults with a physical disability or traumatic brain injury who have their other needs met and are willing and able to direct their own services." Self-direction is a real gate here as across the AbleLiving cluster. PER-SITE GATES ARE NOT UNIFORM — see notes.
   typical_annual_value_notes: Red Book Fee/Service, verbatim: "Room and board charges for congregate living." NO DOLLAR FIGURE IS PUBLISHED on either leg — do not estimate one. The Red Book's own description calls the Mistywood townhouse "geared-to-income".
   application_lifecycle: one_time
-  overview_url: https://ableliving.org/programs/
-  eligibility_url: https://ableliving.org/programs/
+  overview_url, eligibility_url: https://ableliving.org/programs/
   contact_url: https://ableliving.org/
   last_verified_date: 2026-08-20
   confidence: high
@@ -1081,8 +995,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Red Book, verbatim: "Open to all individuals with a physical disability or traumatic brain injury. Clients must be able to live safely in their home, direct their own services, and qualify to lease their own apartment." Own site is near-identical: "Clients must be able to live safely in their home, direct their own services and qualify to lease their own apartment." All three conditions must hold.
   typical_annual_value_notes: Red Book Fee/Service, verbatim: "Rent is geared to income and determined by the landlord". That last clause is the one that matters — AbleLiving provides the attendant service, NOT the tenancy, so rent is negotiated with a third-party landlord.
   application_lifecycle: one_time
-  overview_url: https://ableliving.org/programs/
-  eligibility_url: https://ableliving.org/programs/
+  overview_url, eligibility_url: https://ableliving.org/programs/
   contact_url: https://ableliving.org/
   last_verified_date: 2026-08-20
   confidence: high
@@ -1105,8 +1018,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: A DOUBLE GATE, and a third clause in the directory leg. Red Book, verbatim: "Must have both vision loss and a physical disability to qualify for service and require personal care." Own site, verbatim: "Vis-Able is an alliance between Capability Support Services and Vision Loss Rehabilitation Ontario. It is a goal-based program that fosters and promotes independence for adults experiencing difficulties with daily living as a result of vision loss and a permanent physical condition." Age Range: "Ages 16 and older" — the only row in this cluster starting at 16, not 18.
   typical_annual_value_notes: Fee: None.
   application_lifecycle: one_time
-  overview_url: https://capabilitysupport.ca/programs/
-  eligibility_url: https://capabilitysupport.ca/programs/
+  overview_url, eligibility_url: https://capabilitysupport.ca/programs/
   contact_url: https://capabilitysupport.ca/
   last_verified_date: 2026-08-20
   confidence: medium
@@ -1129,8 +1041,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Red Book, verbatim: "Open to caregivers of individuals with Alzheimer's disease, dementia, and physical disabilities who need a respite break from their caregiver role." Age Range: "18 years and older". VON's own page is broader and says "a disability", not "physical disabilities": "Our in-home adult respite program provides temporary relief to caregivers of adults with a disability, dementia or other chronic illness." Carry both; do not silently pick one.
   typical_annual_value_notes: $6 per hour — REGISTRY-SOURCED, attributed to Red Book (HPL), record updated 2026-04-23. von.ca publishes no price for this programme and HNHB says only "Varies per program". Confirm the current rate when you register.
   application_lifecycle: one_time
-  overview_url: https://von.ca/en/von-care/home-adult-respite
-  eligibility_url: https://von.ca/en/von-care/home-adult-respite
+  overview_url, eligibility_url: https://von.ca/en/von-care/home-adult-respite
   contact_url: https://von.ca/en/locations/hamilton
   last_verified_date: 2026-08-20
   confidence: medium
@@ -1153,8 +1064,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: TWO LEGS THAT DIFFER IN A WAY WORTH CARRYING. Red Book Eligibility field, verbatim: "Open to seniors, people with disabilities, or people with a chronic illness." von.ca, first-party: "We operate several centres where seniors, people with intellectual or cognitive challenges or people with chronic conditions can receive overnight respite care in a home-like setting." VON's own wording is narrower on the disability axis and broader on the cognitive one. NB the register's claim that the record has NO eligibility prose is wrong — it does, and it is quoted here.
   typical_annual_value_notes: $48.00 per overnight — REGISTRY-SOURCED, attributed to Red Book (HPL), record updated 2026-04-23. von.ca publishes no price. Confirm the current rate when you register.
   application_lifecycle: one_time
-  overview_url: https://von.ca/en/von-care/overnight-weekend-respite
-  eligibility_url: https://von.ca/en/von-care/overnight-weekend-respite
+  overview_url, eligibility_url: https://von.ca/en/von-care/overnight-weekend-respite
   contact_url: https://von.ca/en/locations/hamilton
   last_verified_date: 2026-08-20
   confidence: medium
@@ -1177,8 +1087,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: ** THERE IS NO DISABILITY-SPECIFIC ELIGIBILITY ON EITHER LEG AND THE ROW MUST NOT IMPLY ONE. ** Red Book Eligibility field, verbatim and in full: "Program open to adults, seniors, and family caregivers." von.ca describes the audience only as "caregivers" and "family caregivers". No diagnosis, no disability, no income test. IT SHIPS ANYWAY, and the reasoning is stated so a reviewer can disagree with it: the project's inclusion rule requires a disability hook for INCOME-BASED programmes; this is not income-based, it is CAREGIVER-GATED, and Antonio's user IS the caregiver. Write it from the caregiver's side and say the eligibility is open — never as though it serves people with disabilities.
   typical_annual_value_notes: Fee: None.
   application_lifecycle: one_time
-  overview_url: https://von.ca/en/von-care/caregiver-supports
-  eligibility_url: https://von.ca/en/von-care/caregiver-supports
+  overview_url, eligibility_url: https://von.ca/en/von-care/caregiver-supports
   contact_url: https://von.ca/en/locations/hamilton
   last_verified_date: 2026-08-20
   confidence: high
@@ -1201,8 +1110,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Catchment and population in one sentence, Red Book verbatim: "Older adults and adults with disabilities living in the City of Hamilton who are unable to use other forms of transportation, such as public transit. Walkers and canes accepted, cannot accommodate wheelchairs or children requiring car seats." First-party corroboration on von.ca: "Our transportation services help seniors and adults with disabilities who have no access to transportation, so they can stay independent at home."
   typical_annual_value_notes: $14 per round trip, plus parking if applicable — REGISTRY-SOURCED, attributed to Red Book (HPL), record updated 2026-04-23. von.ca publishes no price. Confirm on registration.
   application_lifecycle: one_time
-  overview_url: https://von.ca/en/von-care/transportation
-  eligibility_url: https://von.ca/en/von-care/transportation
+  overview_url, eligibility_url: https://von.ca/en/von-care/transportation
   contact_url: https://von.ca/en/locations/hamilton
   last_verified_date: 2026-08-20
   confidence: medium
@@ -1250,9 +1158,8 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Own page, on BOTH the hot and frozen lines, word-for-word identical and verbatim: "Meals on Wheels (MOW) delivers nutritious, delicious and affordable meals to seniors, people living with physical disabilities and cognitive impairments, individuals suffering from illnesses and recovering from surgeries, and those who need special dietary planning and assistance." Red Book node 2061 is broader still: "seniors and other adults with physical or developmental disabilities, cognitive impairments..."
   typical_annual_value_notes: Hot: "$8.00 (Delivery included)*" with "*Prices subject to change without written notice" — three courses (salad or soup, main, dessert). Frozen: "$ 7.50 - ENTRÉE / $ 3.00 - SOUP / $ 2.50 - DESSERT". THE SUBSIDY IS THE SHIPPABLE BENEFIT and its threshold is NOT published — see notes; do not invent or infer a LICO figure.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://glanbrookcommunityservices.ca/services/meals-on-wheels-hot/
+  overview_url, eligibility_url: https://glanbrookcommunityservices.ca/services/meals-on-wheels-hot/
   amount_url: https://glanbrookcommunityservices.ca/services/meals-on-wheels-frozen/
-  eligibility_url: https://glanbrookcommunityservices.ca/services/meals-on-wheels-hot/
   contact_url: https://glanbrookcommunityservices.ca/services/
   last_verified_date: 2026-08-20
   confidence: high
@@ -1275,9 +1182,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Catchment and population in one sentence, verbatim: "Grocer-Ease is a community support service for eligible seniors and adults with disabilities who live within the City of Hamilton." THE QUALIFYING LIST IS BROADER THAN THE STREAM'S MISSION LINE and any one of these qualifies, verbatim: "Physical health problems * Mental health problems * Mobility/balance problems * Medically frail * Unable or struggling to carry heavy/bulky items * Uses a walker, cane or wheelchair * Does not have access to a car * Does not have a reliable support network * Recovering from acute or chronic hospital says [sic] * Other circumstances deemed appropriate by the Program Manager". Note MENTAL HEALTH is named, where the stream's mission line says only "physical disabilities".
   typical_annual_value_notes: A published service-charge chart by grocery amount, rising $2.50 per $25 bracket: $0-$100 = $12.00; $100-$125 = $14.50; $125-$150 = $17.00; $150-$175 = $19.50; $175-$200 = $22.00; $200-$225 = $24.50; $225-$250 = $27.00; $250-$275 = $29.50; $275-$300 = $32.00; $300-$325 = $34.50; $325-$350 = $37.00; $350-$375 = $39.50; $375-$400 = $42.00; $400-$425 = $44.50; $425-$450 = $47.00; $450-$475 = $49.50; $475-$500 = $52.00; then $54.50 up to $62.00 at $575-$600. Trustee accounts are charged an extra $5.00 per order. (The Red Book says only "Service fee chart available online" — the chart IS on the page and is reproduced here.)
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://banyancommunityservices.org/what-we-do/helping-adults/grocery-shopping-program-grocer-ease/
-  amount_url: https://banyancommunityservices.org/what-we-do/helping-adults/grocery-shopping-program-grocer-ease/
-  eligibility_url: https://banyancommunityservices.org/what-we-do/helping-adults/grocery-shopping-program-grocer-ease/
+  overview_url, amount_url, eligibility_url: https://banyancommunityservices.org/what-we-do/helping-adults/grocery-shopping-program-grocer-ease/
   contact_url: https://banyancommunityservices.org/
   last_verified_date: 2026-08-20
   confidence: high
@@ -1300,9 +1205,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Verbatim, in full: "Adults 18 years and older who have an acquired communication disorder such as aphasia, apraxia of speech, and/or dysarthria due to stroke, brain injury, or brain illness * must be medically stable and live in the community * must be willing to participate in supported conversation groups to improve communication * must be able to participate in a group setting". ** 18+, NO UPPER BOUND — the age question is settled. ** The register flagged SAM as possibly seniors-scoped because Good Shepherd files it under a website heading reading "Seniors at Risk in Hamilton". That heading is Good Shepherd's site taxonomy, not the programme's eligibility. A classic title-trap, resolved in the row's favour.
   typical_annual_value_notes: "Varies per program." ⚠ NOT FREE — do not render it as free. No rate is published.
   application_lifecycle: one_time
-  overview_url: https://www.goodshepherdcentres.ca/services/sam-aphasia-program/
-  eligibility_url: https://www.goodshepherdcentres.ca/services/sam-aphasia-program/
-  contact_url: https://www.goodshepherdcentres.ca/services/sam-aphasia-program/
+  overview_url, eligibility_url, contact_url: https://www.goodshepherdcentres.ca/services/sam-aphasia-program/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1323,9 +1226,8 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: The eligibility field reads, in full: "Stroke survivors and their caregivers" — and nothing else. ⚠ THERE IS NO AGE RULE ANYWHERE ON THE RECORD. "Young" in the group's name is the group's framing, not an eligibility criterion. A row claiming under-65 or "for younger survivors" would be inventing a gate. Ages are deliberately left unset.
   typical_annual_value_notes: Free.
   application_lifecycle: one_time
-  overview_url: https://afterstroke.ca/
+  overview_url, contact_url: https://afterstroke.ca/
   eligibility_url: https://www.hnhbhealthline.ca/displayService.aspx?id=181070
-  contact_url: https://afterstroke.ca/
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -1346,8 +1248,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Verbatim: "provides augmentative and alternative communication (AAC) services for children and adults whose speech does not meet their face-to-face communication needs. TAC also serves children and adults whose handwriting does not meet their written communication needs due to a physical disability." ⚠ THE PEDIATRIC GATE IS HARD AND A SCHOOL-ONLY NEED DOES NOT QUALIFY — the goal "cannot be exclusively at school". But failing it is not a closed door: those children get a caregiver workshop and up to three follow-ups and "can be referred to TAC again if they later meet the criteria."
   typical_annual_value_notes: The clinic is the ADP authoriser, not the funder. ADP pays a share and, verbatim, "client co-payment is often required". Other funders named on the page: ACSD, ODSP, extended benefits, the Ontario Federation of Cerebral Palsy, the Ontario Autism Program and ALS Canada.
   application_lifecycle: one_time
-  overview_url: https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/developmental-pediatrics-and-rehabilitation/technology-access-clinic/
-  apply_url: https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/developmental-pediatrics-and-rehabilitation/technology-access-clinic/
+  overview_url, apply_url: https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/developmental-pediatrics-and-rehabilitation/technology-access-clinic/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1369,8 +1270,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: The gate is language plus age, not diagnosis, and it is OPEN TO NON-CLIENTS — verbatim: "Toutes les personnes francophones des régions de Hamilton et du Niagara, client ou non de l'équipe médicale du CSCHN." Age: "adultes 18 ans et plus". The disability hook is the service list: home safety and mobility assessment, help obtaining canes, walkers and wheelchairs, cognitive/memory assessment, chronic pain management, and navigation into home care.
   typical_annual_value_notes: ⚠ COST IS NOT STATED ON THE OT PAGE and must not be flattened to "free". The best evidence is ORGANISATION-LEVEL: the directory records "Fees: Free" for CSCHN as a whole (2026-06-09). Carry it as "the organisation's services are recorded as free; the OT page itself does not state a fee".
   application_lifecycle: one_time
-  overview_url: https://cschn.ca/clinique-medicale/services-dergotherapie/
-  apply_url: https://cschn.ca/clinique-medicale/services-dergotherapie/
+  overview_url, apply_url: https://cschn.ca/clinique-medicale/services-dergotherapie/
   contact_url: https://cschn.ca/apercu-des-services/
   last_verified_date: 2026-08-20
   confidence: high
@@ -1394,8 +1294,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Verbatim: "provides services to children and youth from birth to 19 years old who experience functional limitations due to neurological or developmental issues in the Greater Hamilton Area." The gate is functional limitation from a neurological or developmental cause, not a named diagnosis.
   typical_annual_value_notes: ⚠ COST IS NOT STATED ANYWHERE ON THE PAGE. Do not write "free". A phone question.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/developmental-pediatrics-and-rehabilitation/childrens-developmental-rehabilitation-program/
-  eligibility_url: https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/developmental-pediatrics-and-rehabilitation/childrens-developmental-rehabilitation-program/
+  overview_url, eligibility_url: https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/developmental-pediatrics-and-rehabilitation/childrens-developmental-rehabilitation-program/
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -1418,8 +1317,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: ⚠ THERE IS NO DISABILITY OR DIAGNOSIS CRITERION ON THE HOSPITAL'S PAGE — what it states is scope: "services to children 0-30 months old and their families." ⚠ THE AGE DISCREPANCY MUST NOT BE AVERAGED: HHS says 0-30 months, the provincial band for Infant and Child Development Programs is birth to school entry, and HHS's own Circle of Security workshop runs to age 6. Carry 0-30 months as the local intake band and do not split the difference.
   typical_annual_value_notes: Not stated on the page.
   application_lifecycle: one_time
-  overview_url: https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/developmental-pediatrics-and-rehabilitation/infant-parent-program/
-  apply_url: https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/developmental-pediatrics-and-rehabilitation/infant-parent-program/
+  overview_url, apply_url: https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/developmental-pediatrics-and-rehabilitation/infant-parent-program/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1441,8 +1339,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: No diagnosis gate is published. The service is defined by need: "This service focuses on the prescription of power wheelchairs, manual wheelchairs, and postural seating supports (modular and custom), including facilitating access to funding through the Assistive Device Program."
   typical_annual_value_notes: ⚠ TWO FACTS A FAMILY WILL NOT OTHERWISE BE TOLD, both verbatim. (1) "ADP covers a percentage of the cost and you are responsible for the balance... CLIENTS WHO ARE ODSP RECIPIENTS ARE FULLY COVERED FOR MOST EQUIPMENT." (2) "you will be asked to identify a vendor with whom you wish to work. The only exception... is if you require a power chair with powered seating options (tilt, recline, power legs) in which case you are limited to the vendor selected by the Ministry of Health."
   application_lifecycle: one_time
-  overview_url: https://www.hamiltonhealthsciences.ca/areas-of-care/rehabilitation/outpatient/adult-complex-wheelchair-and-seating-clinic/
-  eligibility_url: https://www.hamiltonhealthsciences.ca/areas-of-care/rehabilitation/outpatient/adult-complex-wheelchair-and-seating-clinic/
+  overview_url, eligibility_url: https://www.hamiltonhealthsciences.ca/areas-of-care/rehabilitation/outpatient/adult-complex-wheelchair-and-seating-clinic/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1465,8 +1362,7 @@ LOCAL PROGRAMS — HAMILTON
   typical_annual_value_high: 1000
   typical_annual_value_notes: The split is the useful part: "You do not have to pay for the hearing test. It is paid for by OHIP." But "The cost of a hearing aid is not covered by OHIP. Most people will receive funding through the Assistive Devices Program... which will pay $500 towards the cost of one hearing aid and $1000 for the cost of two hearing aids." ⚠ THE 40-DAY TRIAL HAS A TRAP: exchange is free, "but if you return them, the hearing aid deposit is non-refundable."
   application_lifecycle: one_time
-  overview_url: https://www.hamiltonhealthsciences.ca/areas-of-care/services/audiology-clinic/
-  eligibility_url: https://www.hamiltonhealthsciences.ca/areas-of-care/services/audiology-clinic/
+  overview_url, eligibility_url: https://www.hamiltonhealthsciences.ca/areas-of-care/services/audiology-clinic/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1489,8 +1385,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Verbatim: "These services are available to children and youth, up to their 18th birthday." No diagnostic or disability criterion is stated — the gate is a presenting mental-health need, the same basis on which Layer 1 already carries loc_lynwood_charlton.
   typical_annual_value_notes: Cost not stated. An OHIP card is required in person; "not needed for virtual care".
   application_lifecycle: one_time
-  overview_url: https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/mental-health/outpatient-clinic/
-  eligibility_url: https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/mental-health/outpatient-clinic/
+  overview_url, eligibility_url: https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/mental-health/outpatient-clinic/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1513,8 +1408,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Verbatim: "a voluntary, intensive, short-term program for youth aged 13-17 years who are experiencing complex mental health challenges that are affecting their ability to function at home, in school or work, and in their community". ⚠ CATCHMENT IS NOT STATED ON THIS PAGE and the sibling outpatient clinic's must not be asserted as this programme's own.
   typical_annual_value_notes: Cost not stated.
   application_lifecycle: one_time
-  overview_url: https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/mental-health/day-treatment/
-  eligibility_url: https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/mental-health/day-treatment/
+  overview_url, eligibility_url: https://www.hamiltonhealthsciences.ca/areas-of-care/childrens-health/mental-health/day-treatment/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1537,9 +1431,8 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Blindness or low vision, identified in the early years. The provincial programme's own eligibility lives on the ministry page; ASCY is the delivery agency for Central South.
   typical_annual_value_notes: Provincially funded; free to families.
   application_lifecycle: one_time
-  overview_url: https://ascy.ca/
+  overview_url, apply_url: https://ascy.ca/
   eligibility_url: https://www.ontario.ca/page/blind-low-vision-early-intervention-program
-  apply_url: https://ascy.ca/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1562,9 +1455,8 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Permanent hearing loss identified in infancy or the early years, plus infants at risk identified through newborn screening.
   typical_annual_value_notes: Provincially funded; free to families.
   application_lifecycle: one_time
-  overview_url: https://ascy.ca/
+  overview_url, apply_url: https://ascy.ca/
   eligibility_url: https://www.ontario.ca/page/infant-hearing-program
-  apply_url: https://ascy.ca/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1586,8 +1478,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: The gate is holding MCCSS individualised funding — Passport or SSAH — which is itself developmental-disability gated. Passport is 18+ and SSAH is 0-17, so THIS ROW SPANS BOTH SIDES OF THE 18 TRANSITION, which almost nothing else does.
   typical_annual_value_notes: It is a fee, not a benefit: "Passport fund management services is offered at fee of just 10% of the total cost of funds spent, making it a flexible option that adapts to your actual usage." ⚠ DO NOT GENERALISE THE 10% — the page prices PASSPORT only and publishes no SSAH fee. Write "10% for Passport fund management; ask about SSAH".
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://communitylivinghamilton.com/services-supports/for-adults/passport-ssah-fund-management/
-  apply_url: https://communitylivinghamilton.com/services-supports/for-adults/passport-ssah-fund-management/
+  overview_url, apply_url: https://communitylivinghamilton.com/services-supports/for-adults/passport-ssah-fund-management/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1610,8 +1501,7 @@ LOCAL PROGRAMS — HAMILTON
   typical_annual_value_notes: Ministry-funded when accessed by referral. Fee-for-service is available on both streams — adult "ideal for individuals with Passport funding", child and youth "ideal for families with SSAH funding" — but ⚠ NO RATE IS PUBLISHED FOR EITHER. A phone question is open on 905-528-0281.
   application_lifecycle: ongoing_reimbursement
   overview_url: https://communitylivinghamilton.com/services-supports/for-adults/overnight-childrens-respite-charlton/
-  eligibility_url: https://communitylivinghamilton.com/services-supports/for-children-youth/childrens-day-respite/
-  apply_url: https://communitylivinghamilton.com/services-supports/for-children-youth/childrens-day-respite/
+  eligibility_url, apply_url: https://communitylivinghamilton.com/services-supports/for-children-youth/childrens-day-respite/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1635,8 +1525,7 @@ LOCAL PROGRAMS — HAMILTON
   typical_annual_value_high: 680
   typical_annual_value_notes: ⚠ CARRY THE SHAPE, NOT THE CALENDAR — the session list turns over every term. THE DURABLE FACTS: single-day outings about $60-$170; multi-week evening sessions about $320-$680 for eight weeks; all Passport/SSAH-allowable; register online per session. (Autumn 2026 prices read 2026-08-20 ran from a $320 Coffee Social to a $680 eight-week Community Kitchen.) REFRESH TRIGGER: re-read the band each term.
   application_lifecycle: periodic
-  overview_url: https://communitylivinghamilton.com/services-supports/fee-for-service-programming/in-the-know-on-the-go/
-  apply_url: https://communitylivinghamilton.com/services-supports/fee-for-service-programming/in-the-know-on-the-go/
+  overview_url, apply_url: https://communitylivinghamilton.com/services-supports/fee-for-service-programming/in-the-know-on-the-go/
   contact_url: https://communitylivinghamilton.com/services-supports/fee-for-service-programming/
   last_verified_date: 2026-08-20
   confidence: high
@@ -1661,8 +1550,7 @@ LOCAL PROGRAMS — HAMILTON
   typical_annual_value_high: 950
   typical_annual_value_notes: $950 per week, Monday to Friday 08:30-15:30, per the programme page. Passport and SSAH allowable.
   application_lifecycle: periodic
-  overview_url: https://communitylivinghamilton.com/services-supports/fee-for-service-programming/dragonfly-summer-adventures/
-  apply_url: https://communitylivinghamilton.com/services-supports/fee-for-service-programming/dragonfly-summer-adventures/
+  overview_url, apply_url: https://communitylivinghamilton.com/services-supports/fee-for-service-programming/dragonfly-summer-adventures/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1684,8 +1572,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: TWO GATES ON ONE PAGE and the contrast is the point. Employment Access: "support individuals aged 16 and up with a disability" — ANY DISABILITY, 16+. Transitional Employment: "If you're 18 or older and have a developmental disability" — DEVELOPMENTAL ONLY, 18+. A physically disabled 17-year-old qualifies for one and not the other. No other Layer 1 row makes that distinction locally.
   typical_annual_value_notes: ⚠ COST AND FUNDER ARE NOT STATED ON THE PAGE. Do not write "free".
   application_lifecycle: one_time
-  overview_url: https://communitylivinghamilton.com/services-supports/for-employment/employment-services/
-  apply_url: https://communitylivinghamilton.com/services-supports/for-employment/employment-services/
+  overview_url, apply_url: https://communitylivinghamilton.com/services-supports/for-employment/employment-services/
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -1708,8 +1595,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Own page, verbatim, AND IT DEFINES DUAL DIAGNOSIS WHERE THE DIRECTORY DOES NOT: "Youth (10-18 years) with a dual diagnosis (developmental needs + mental health in combination with challenging behaviours) that have made home life unstable or unsafe."
   typical_annual_value_notes: Programme Details block, verbatim: "Fees: Free".
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://www.lynwoodcharlton.ca/live-in-treatment/forest-avenue
-  apply_url: https://www.lynwoodcharlton.ca/live-in-treatment/forest-avenue
+  overview_url, apply_url: https://www.lynwoodcharlton.ca/live-in-treatment/forest-avenue
   contact_url: https://www.lynwoodcharlton.ca/contact
   last_verified_date: 2026-08-20
   confidence: high
@@ -1731,8 +1617,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: The organisation "provides social opportunities and friendships to children with neurodivergencies and/or developmental delays while providing respite to their families." Red Book: "Open to all youth with special needs." The Buddy streams are child- and teen-facing, but the organisation's Connections Club reaches 13-25, so IT IS NOT AN ADULT-FREE ORGANISATION.
   typical_annual_value_notes: Red Book FEES_FEE: None — free.
   application_lifecycle: one_time
-  overview_url: https://www.hamiltonextendafamily.com/our-programs
-  apply_url: https://www.hamiltonextendafamily.com/our-programs
+  overview_url, apply_url: https://www.hamiltonextendafamily.com/our-programs
   contact_url: https://www.hamiltonextendafamily.com/
   last_verified_date: 2026-08-20
   confidence: high
@@ -1754,8 +1639,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Verbatim: "newcomers, immigrants, and refugee youth with developmental disabilities". ⚠ THERE IS NO AGE BAND ANYWHERE. "Youth" is the only word either source uses, the directory Age Range field is empty and the own page says nothing. DO NOT INVENT A RANGE.
   typical_annual_value_notes: Red Book Fee: None. The organisation's own page publishes no fee at all, so "free" is registry-sourced here.
   application_lifecycle: one_time
-  overview_url: https://mishkasocialservices.org/respite/
-  apply_url: https://mishkasocialservices.org/respite/
+  overview_url, apply_url: https://mishkasocialservices.org/respite/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1779,10 +1663,8 @@ LOCAL PROGRAMS — HAMILTON
   typical_annual_value_high: 90
   typical_annual_value_notes: "Base rate $90 daily. Program is covered by DSO Passport Program." ⚠ THIS FIGURE IS RED BOOK-SOURCED (record 41483, Last Full Update 2026-07-27) — the organisation's own site publishes NO price. Attribute it, do not present it as first-party.
   application_lifecycle: periodic
-  overview_url: https://www.anbadultdayprogram.ca/
-  amount_url: https://redbook.hpl.ca/node/41483
-  eligibility_url: https://redbook.hpl.ca/node/41483
-  apply_url: https://www.anbadultdayprogram.ca/
+  overview_url, apply_url: https://www.anbadultdayprogram.ca/
+  amount_url, eligibility_url: https://redbook.hpl.ca/node/41483
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1827,8 +1709,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: "adults living with a progressive life-limiting illness". ⚠ THE REAL GATE IS FUNCTIONAL, NOT DIAGNOSTIC, and the directory omits it: "prospective clients must be able to: Feed themselves independently / Manage toileting and personal care / Manage own medications / Participate safely in a group setting". A PERSON WHO NEEDS HELP FEEDING, TOILETING OR WITH MEDICATIONS IS NOT ELIGIBLE.
   typical_annual_value_notes: Verbatim: "Thanks to the generosity of our community supporters and donors, this program is offered at no cost to eligible clients."
   application_lifecycle: periodic
-  overview_url: https://kempcarenetwork.org/program/adult-day-wellness/
-  apply_url: https://kempcarenetwork.org/program/adult-day-wellness/
+  overview_url, apply_url: https://kempcarenetwork.org/program/adult-day-wellness/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1850,8 +1731,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Red Book: "Open to adults with a developmental disability." Own page: "providing and enhancing literacy skills for adults with developmental disabilities, including the development of necessary skills to eventually attain employment and independence in the community."
   typical_annual_value_notes: Red Book FEES_FEE: None. Free.
   application_lifecycle: periodic
-  overview_url: https://lawsonministries.org/d-a-r-e-and-learning-for-life/
-  eligibility_url: https://lawsonministries.org/d-a-r-e-and-learning-for-life/
+  overview_url, eligibility_url: https://lawsonministries.org/d-a-r-e-and-learning-for-life/
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -1875,8 +1755,7 @@ LOCAL PROGRAMS — HAMILTON
   typical_annual_value_high: 8580
   typical_annual_value_notes: "The fee for Graceful Abilities Day Program is $715 per month for 2 days each week payable on the first day of the month." The annual figures are $715 x 12 as an order of magnitude only — the programme takes week-long breaks at the end of each term, so confirm the billed months. The fee includes crafts and materials, weekly afternoon outings, a monthly full-day outing, transport for outings and a daily snack.
   application_lifecycle: periodic
-  overview_url: https://www.graceanglicanwaterdown.org/graceful-abilities-day-program
-  apply_url: https://www.graceanglicanwaterdown.org/graceful-abilities-day-program
+  overview_url, apply_url: https://www.graceanglicanwaterdown.org/graceful-abilities-day-program
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1899,9 +1778,8 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: ⚠ TWO SOURCES, ONLY ONE HAS A GATE IN IT. The own page DESCRIBES — "Tenants are typically those with mental or physical disabilities and victims of domestic violence" — and "typically" is not a criterion. The directory carries the gate: "Open to all low income applicants, as well as those who have been homeless, who are living with a mental illness and/or physical disabilities, street youth, victims of domestic violence, the frail elderly, and individuals living with HIV/AIDS." Ages 16+.
   typical_annual_value_notes: Good Shepherd Square is "20% below the average market rental costs... as determined by CMHC" — NOT rent-geared-to-income. The three Good Shepherd Homes sites inside the City's Access to Housing registry ARE RGI. ** THE HIDDEN SECOND LIST: "THERE MAY BE LIMITED SUBSIDIES AVAILABLE. If you require a subsidy, please ensure you have checked off the subsidy box on this application, as a separate subsidy list is maintained." Miss that box and you are on the wrong list.
   application_lifecycle: one_time
-  overview_url: https://goodshepherdcentres.ca/services/good-shepherd-non-profit-homes-hamilton/
+  overview_url, apply_url: https://goodshepherdcentres.ca/services/good-shepherd-non-profit-homes-hamilton/
   eligibility_url: https://redbook.hpl.ca/node/5146
-  apply_url: https://goodshepherdcentres.ca/services/good-shepherd-non-profit-homes-hamilton/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1922,8 +1800,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Own site: "Eligible participants must have a self-disclosed disability and be willing to participate in different program elements for up to 10 weeks." ⚠ THE TWO LEGS DISAGREE ON HOW MANY GATES THERE ARE — the Red Book adds "legally entitled to work in Canada" and "little to no recent employment history". Carry all four, attribute the extra two, and A FAMILY WITH A RECENT WORK HISTORY SHOULD ASK RATHER THAN SELF-REJECT.
   typical_annual_value_notes: Fee: None. What you get, verbatim: "job coaching / work placements / industry-specific certifications / first aid/CPR and WHMIS training / wage subsidies for job placements". Certifications named: Customer Service, Retail Sales & Loss Prevention, SmartServe, Safe Food Handling, WHMIS, First Aid/CPR.
   application_lifecycle: one_time
-  overview_url: https://careerfoundation.com/programs/eap/
-  apply_url: https://careerfoundation.com/programs/eap/
+  overview_url, apply_url: https://careerfoundation.com/programs/eap/
   contact_url: https://careerfoundation.com/contact-us/
   last_verified_date: 2026-08-20
   confidence: high
@@ -1947,8 +1824,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Verbatim: "people between 15 and 30 years of age with disabilities or health conditions that make it difficult for them to find work." THE 15-30 BAND IS HARD.
   typical_annual_value_notes: Fee: None — AND IT PAYS: "It offers 7 weeks of paid employment skills training, where participants earn minimum wage for 150 hours of pre-employment training", plus coaching and mentorship, then "a 12 week employment opportunity" with staff support through the first 12 weeks. ⚠ WAGE INCOME INTERACTS WITH ODSP EARNINGS RULES — flag it, do not compute it. Funded by the Government of Canada.
   application_lifecycle: one_time
-  overview_url: https://www.goodwillindustries.ca/hamilton-downtown-career-centre/
-  eligibility_url: https://www.goodwillindustries.ca/hamilton-downtown-career-centre/
+  overview_url, eligibility_url: https://www.goodwillindustries.ca/hamilton-downtown-career-centre/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -1971,8 +1847,7 @@ LOCAL PROGRAMS — HAMILTON
   typical_annual_value_notes: Free. Verbatim: "provides access to free, evidence-based psychotherapy and related approaches for individuals 18+ with depression, anxiety and anxiety-related concerns". Free publicly funded psychotherapy WITH REAL SELF-REFERRAL is rare and high-value.
   application_lifecycle: one_time
   overview_url: https://www.ospwest.ca/locations
-  eligibility_url: https://www.ospwest.ca/refer-yourself-now
-  apply_url: https://www.ospwest.ca/refer-yourself-now
+  eligibility_url, apply_url: https://www.ospwest.ca/refer-yourself-now
   contact_url: https://www.stjoes.ca/hospital-services/mental-health-addiction-services/ontario-structured-psychotherapy-program
   last_verified_date: 2026-08-20
   confidence: high
@@ -1994,8 +1869,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Verbatim, and explicitly all ages: "COAST serves all ages from seniors, adults, youth, and children who are in crisis and have a mental health and addiction concern."
   typical_annual_value_notes: Free.
   application_lifecycle: one_time
-  overview_url: https://www.stjoes.ca/health-services/mental-health-addiction-services/mental-health-services/coast
-  apply_url: https://www.stjoes.ca/health-services/mental-health-addiction-services/mental-health-services/coast
+  overview_url, apply_url: https://www.stjoes.ca/health-services/mental-health-addiction-services/mental-health-services/coast
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2018,8 +1892,7 @@ LOCAL PROGRAMS — HAMILTON
   typical_annual_value_notes: Cost is not stated on either source.
   application_lifecycle: one_time
   overview_url: https://www.stjoes.ca/health-services/mental-health-addiction-services/mental-health-services/schizophrenia-community-integration-service-scis-
-  eligibility_url: https://www.hnhbhealthline.ca/displayService.aspx?id=179561
-  contact_url: https://www.hnhbhealthline.ca/displayService.aspx?id=179561
+  eligibility_url, contact_url: https://www.hnhbhealthline.ca/displayService.aspx?id=179561
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2065,10 +1938,8 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Verbatim, and all three gates are in one sentence: "Open to Hamilton residents age 16 and older with serious mental illness who don't require 24-hour support. All residents must have a clinical support system such as a doctor, psychiatrist, or social worker, and those with a history of drug/alcohol abuse must be involved in a recognized treatment program."
   typical_annual_value_notes: Fee: None.
   application_lifecycle: one_time
-  overview_url: https://redbook.hpl.ca/node/39031
-  eligibility_url: https://redbook.hpl.ca/node/39031
-  apply_url: https://cmhahamilton.ca/
-  contact_url: https://cmhahamilton.ca/
+  overview_url, eligibility_url: https://redbook.hpl.ca/node/39031
+  apply_url, contact_url: https://cmhahamilton.ca/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2090,10 +1961,8 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Verbatim: "Hamilton residents 16 years of age or older with a serious mental illness, who are currently involved with the criminal justice system and deemed low risk." BOTH the justice-involvement AND the low-risk assessment are gates.
   typical_annual_value_notes: Fee: None.
   application_lifecycle: one_time
-  overview_url: https://redbook.hpl.ca/node/28131
-  eligibility_url: https://redbook.hpl.ca/node/28131
-  apply_url: https://cmhahamilton.ca/
-  contact_url: https://cmhahamilton.ca/
+  overview_url, eligibility_url: https://redbook.hpl.ca/node/28131
+  apply_url, contact_url: https://cmhahamilton.ca/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2114,8 +1983,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Verbatim: "Program is designed for individuals with a serious mental illness who become involved in the criminal justice system. Eligibility varies by program, contact for details."
   typical_annual_value_notes: Fee: None.
   application_lifecycle: one_time
-  overview_url: https://redbook.hpl.ca/node/28136
-  eligibility_url: https://redbook.hpl.ca/node/28136
+  overview_url, eligibility_url: https://redbook.hpl.ca/node/28136
   contact_url: https://cmhahamilton.ca/
   last_verified_date: 2026-08-20
   confidence: high
@@ -2138,8 +2006,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Own site: "individuals who are experiencing a mental health and/or substance use crisis and who do not require a hospital stay. We serve all genders, 16 years of age or older... available 24 hours a day, 365 days a year." ⚠ AN ACCESSIBILITY GATE THAT IS NOT ON THE ORGANISATION'S OWN PAGE, carried ATTRIBUTED to the directory: "People who stay overnight at Barrett Centre must be able to physically care for themselves or have supports in place."
   typical_annual_value_notes: Free.
   application_lifecycle: one_time
-  overview_url: https://goodshepherdcentres.ca/services/barrett-centre-for-crisis-support/
-  apply_url: https://goodshepherdcentres.ca/services/barrett-centre-for-crisis-support/
+  overview_url, apply_url: https://goodshepherdcentres.ca/services/barrett-centre-for-crisis-support/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2160,9 +2027,8 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Verbatim: "Open to all parents and caregivers of children with mental health challenges." The gate is the caregiving relationship, not a diagnosis.
   typical_annual_value_notes: Fee: None.
   application_lifecycle: periodic
-  overview_url: https://family.cmho.org/find-a-peer-support-chapter/
+  overview_url, apply_url: https://family.cmho.org/find-a-peer-support-chapter/
   eligibility_url: https://redbook.hpl.ca/node/37811
-  apply_url: https://family.cmho.org/find-a-peer-support-chapter/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2183,9 +2049,8 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: A PRIORITY RULE, NOT AN EXCLUSION. Verbatim: "Open to all, applicants who have lived experience of mental illness will be given priority." Confirmed first-party: "Rainbow's End prioritizes applications to work from people who have lived experience of mental illness."
   typical_annual_value_notes: Fee: None to apply — and the positions are PAID WORK. ⚠ Employment income interacts with ODSP earnings rules; flag, do not compute.
   application_lifecycle: one_time
-  overview_url: https://rainbowsend.ca/work-volunteer-opportunities/
+  overview_url, apply_url: https://rainbowsend.ca/work-volunteer-opportunities/
   eligibility_url: https://redbook.hpl.ca/node/38426
-  apply_url: https://rainbowsend.ca/work-volunteer-opportunities/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2207,8 +2072,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Own site: "Our intervenor services are available to Deafblind adults who are at least 18 years old" who live in Ontario, Saskatchewan or British Columbia. THE 18 FLOOR IS HARD ON BOTH SOURCES.
   typical_annual_value_notes: Red Book Fee: None. Free.
   application_lifecycle: one_time
-  overview_url: https://www.deafblindservices.ca/programs-and-services/intervenor-services/
-  apply_url: https://www.deafblindservices.ca/programs-and-services/intervenor-services/
+  overview_url, apply_url: https://www.deafblindservices.ca/programs-and-services/intervenor-services/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2229,9 +2093,8 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Red Book: "Open to all visually impaired individuals. Volunteers of any age are welcomed." ⚠ DO NOT DERIVE A CLIENT AGE BAND FROM THAT SECOND SENTENCE — it is about VOLUNTEERS. VLRC does serve children, but that fact must come from a services page, not this field.
   typical_annual_value_notes: Free.
   application_lifecycle: one_time
-  overview_url: https://visionlossrehab.ca/en/locations
+  overview_url, apply_url: https://visionlossrehab.ca/en/locations
   eligibility_url: https://redbook.hpl.ca/node/25976
-  apply_url: https://visionlossrehab.ca/en/locations
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2252,8 +2115,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: A hard clinical threshold: "You're eligible for a CNIB card if you are legally blind, meaning: Your visual acuity is 20/200 or less in both eyes after correction, and/or [a visual field of 20 degrees or narrower]." Low vision below that threshold does not qualify.
   typical_annual_value_notes: The card COSTS $10. ⚠ PAYMENT METHODS DIFFER BETWEEN APPLY AND RENEW AND THERE IS NO ONLINE OPTION — new: "payable by cheque, money order or credit card"; renew: "payable by credit card, visa debit, cheque, or money order". Also required: "A colour passport-style photo taken within the last six months."
   application_lifecycle: periodic
-  overview_url: https://www.cnib.ca/en/cnib-card?region=on_west
-  apply_url: https://www.cnib.ca/en/cnib-card?region=on_west
+  overview_url, apply_url: https://www.cnib.ca/en/cnib-card?region=on_west
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2275,8 +2137,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: ALL FOUR PARTS BIND: "Applicants must be: Deaf, deafened, or hard of hearing; Able to communicate using American Sign Language (ASL); 19 years of age or older; A Canadian Citizen, Permanent Resident, or Protected Person in Canada". ⚠ THE ASL REQUIREMENT EXCLUDES A DEAF YOUNG ADULT WHO DOES NOT SIGN, and the status clause is the second most likely disqualifier.
   typical_annual_value_notes: Red Book Fee: None. Free. Languages of delivery: ASL and English.
   application_lifecycle: periodic
-  overview_url: https://www.mohawkcollege.ca/community-partnerships-learning/upgrading/deaf-empowerment-program
-  apply_url: https://www.mohawkcollege.ca/community-partnerships-learning/upgrading/deaf-empowerment-program
+  overview_url, apply_url: https://www.mohawkcollege.ca/community-partnerships-learning/upgrading/deaf-empowerment-program
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2298,8 +2159,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: "O.W.L.S. is a literacy and SLP led speech program for individuals with Down syndrome of all ages." Two streams: OWLETS, ages 0-8, "early literacy and communication skill building" through signs, stories and songs; O.W.L.S., "a registered program for ages 8 and older."
   typical_annual_value_notes: Verbatim: "Thanks to our generous donors, we provide this program free to our members." Membership itself is free for adults with Down syndrome and $25 a year for families — see loc_dsah.
   application_lifecycle: periodic
-  overview_url: https://dsah.ca/owls/
-  apply_url: https://dsah.ca/owls/
+  overview_url, apply_url: https://dsah.ca/owls/
   contact_url: https://dsah.ca/
   last_verified_date: 2026-08-20
   confidence: high
@@ -2349,10 +2209,8 @@ LOCAL PROGRAMS — HAMILTON
   typical_annual_value_notes: Baseball $120; off-season programs $100.
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://hamiltonchallengersports.ca/
-  amount_url: https://redbook.hpl.ca/node/31021
-  eligibility_url: https://redbook.hpl.ca/node/31021
-  apply_url: https://hamiltonchallengersports.ca/
+  overview_url, apply_url: https://hamiltonchallengersports.ca/
+  amount_url, eligibility_url: https://redbook.hpl.ca/node/31021
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2375,9 +2233,8 @@ LOCAL PROGRAMS — HAMILTON
   typical_annual_value_notes: Fee-based; "fees vary by program, contact for details" and NO FIGURE IS PUBLISHED. ⚠ THE SUBSIDY IS REAL BUT CONDITIONAL AND MUST BE QUOTED: "Occasionally, TEAD is able to offer subsidies to participants in need. Our ability to do this depends on any grants given to us, therefore subsidies are not always available."
   application_lifecycle: periodic
   overview_url: https://tead.on.ca/programs
-  amount_url: https://tead.on.ca/subsidies
+  amount_url, apply_url: https://tead.on.ca/subsidies
   eligibility_url: https://redbook.hpl.ca/node/36236
-  apply_url: https://tead.on.ca/subsidies
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2401,9 +2258,8 @@ LOCAL PROGRAMS — HAMILTON
   typical_annual_value_notes: Free — own site verbatim: "this program continues to be NO COST to the player."
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://saltfleetstoneycreeksc.ca/special-needs-program/
+  overview_url, apply_url: https://saltfleetstoneycreeksc.ca/special-needs-program/
   eligibility_url: https://redbook.hpl.ca/node/39756
-  apply_url: https://saltfleetstoneycreeksc.ca/special-needs-program/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2425,8 +2281,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: "Adults (18+) with a diagnosis of a spinal cord injury" plus "Medical clearance to exercise (completed physician referral form)". ⚠ AN EXPLICIT EXCLUSION: "the program currently serves only participants who have sustained a spinal cord injury." THIS IS NOT GENERAL ADAPTED EXERCISE — a wheelchair user without an SCI is not eligible.
   typical_annual_value_notes: "Fees for initial assessment, as well as monthly fees for membership", plus PARKING, which PACE's own reimbursement policy shows is a standing cost. ⚠⚠ CANCELLATION PENALTIES ARE A REAL FINANCIAL RISK: "Cancellations within 48 hours are subject to a $30 charge. No-shows and same day cancellations will be charged 100% of the appointment cost." For a care receiver whose health fluctuates that is decisive. Fees are credited after a full month's absence.
   application_lifecycle: periodic
-  overview_url: https://pace.mcmaster.ca/programs/macwheelers
-  apply_url: https://pace.mcmaster.ca/programs/macwheelers
+  overview_url, apply_url: https://pace.mcmaster.ca/programs/macwheelers
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2451,8 +2306,7 @@ LOCAL PROGRAMS — HAMILTON
   typical_annual_value_notes: 2026 published fees: Full Season (30 June - 22 August) $257 · Half Season $153 · Single Sail $40 · FREE TRIAL SAIL $0 — "First time participants are welcome to try a free trial sail with no cost or obligation... including sailors who have not participated in at least 2 years!" ** THE CAREGIVER PROVISION: "parents and caregivers to learn alongside participants at no extra cost." ⚠ "Cancelled or missed sessions cannot be refunded."
   application_lifecycle: annual
   renewal_interval_years: 1
-  overview_url: https://www.rhyc.ca/able-sail
-  apply_url: https://www.rhyc.ca/able-sail
+  overview_url, apply_url: https://www.rhyc.ca/able-sail
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2475,9 +2329,8 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Chapter page: "1-on-1 swimming lessons for children with disabilities". National policy page: "open to children and youth (typically ages 3-18) with a wide range of disabilities... ADD & ADHD; Autism spectrum disorder (ASD); Cerebral palsy; Developmental or intellectual disabilities; Down syndrome; Medical conditions that make traditional lessons inaccessible; Physical disabilities; Sensory differences". The band is a guide, not a hard gate.
   typical_annual_value_notes: ⚠ THE PRICE IS NOT PUBLISHED ANYWHERE. The national page says only "Programs are offered at a low cost (price is chapter dependant)" and the fee is disclosed inside the registration form. DO NOT INVENT ONE — carry it as "low, not published; chapter-dependent; set at registration".
   application_lifecycle: periodic
-  overview_url: https://www.swamcanada.ca/swam-hamilton
+  overview_url, apply_url: https://www.swamcanada.ca/swam-hamilton
   eligibility_url: https://www.swamcanada.ca/our-lessons
-  apply_url: https://www.swamcanada.ca/swam-hamilton
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -2498,9 +2351,8 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: ⚠ THE HEADLINE FACT: "All ages are eligible for assistance. Clients are assessed individually based on need. Tetra does not require clients to provide written medical information." NO MEDICAL DOCUMENTATION, AND SELF-REFERRAL ACCEPTED.
   typical_annual_value_notes: Verbatim: "Services are free for people with a disability; donations are appreciated."
   application_lifecycle: one_time
-  overview_url: https://www.tetrasociety.org/eastern-region/
+  overview_url, apply_url: https://www.tetrasociety.org/eastern-region/
   eligibility_url: https://redbook.hpl.ca/node/40171
-  apply_url: https://www.tetrasociety.org/eastern-region/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2521,8 +2373,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: ⚠⚠ A HARD CONDITION GATE THAT MUST NOT BE SOFTENED: "Open to all individuals living with cancer." A HAMILTON FAMILY WHOSE CARE RECEIVER HAS CEREBRAL PALSY CANNOT USE THIS. It is carried because it supplies mobility equipment to people whose cancer has produced a mobility impairment, and IT MUST NEVER BE SURFACED AS A GENERAL EQUIPMENT-LOAN OPTION.
   typical_annual_value_notes: Verbatim: "CAP carries a variety of home health equipment that are available FREE of charge, for as long as you need it. There is no limit to the number of items you may borrow at any given time and exchanges can be made as many times as needed."
   application_lifecycle: one_time
-  overview_url: https://cancerassist.ca/services/equipment/
-  apply_url: https://cancerassist.ca/services/equipment/
+  overview_url, apply_url: https://cancerassist.ca/services/equipment/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2543,9 +2394,8 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Verbatim: "Ancaster residents who are 65 years or older or have a disability and are in the process of arranging more permanent transportation such as DARTS or have limited or no other means of transportation." EXCLUSIONS: "cognitively sound and independently mobile"; walkers and canes permitted.
   typical_annual_value_notes: Verbatim: "There is a nominal fee associated with the service in order to help offset the cost of gas, and mileage on the volunteers car." Clients are invoiced monthly. NO FIGURE IS PUBLISHED.
   application_lifecycle: one_time
-  overview_url: https://ancastercommunityservices.ca/programs-services/assisted-volunteer-driving/
+  overview_url, apply_url: https://ancastercommunityservices.ca/programs-services/assisted-volunteer-driving/
   eligibility_url: https://redbook.hpl.ca/node/2356
-  apply_url: https://ancastercommunityservices.ca/programs-services/assisted-volunteer-driving/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2566,9 +2416,8 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: "Open to seniors and people with disabilities or limited means of transportation who live in Dundas." ⚠⚠ THE EXCLUSION MUST BE ON THE FACE OF THE ROW: "Users must be independently mobile and cognitively sound. No wheelchairs, but collapsible walkers or canes can be accommodated." HARDER THAN EITHER SIBLING SERVICE.
   typical_annual_value_notes: Verbatim: "Fees vary, please inquire with office." No figure is published.
   application_lifecycle: one_time
-  overview_url: https://dundascommunityservices.on.ca/assisted-transportation/
+  overview_url, apply_url: https://dundascommunityservices.on.ca/assisted-transportation/
   eligibility_url: https://redbook.hpl.ca/node/2161
-  apply_url: https://dundascommunityservices.on.ca/assisted-transportation/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2591,8 +2440,7 @@ LOCAL PROGRAMS — HAMILTON
   typical_annual_value_high: 20
   typical_annual_value_notes: ⚠ CORRECTION — THE FEE IS A PUBLISHED FLAT RATE, NOT ZONE PRICING. The directory says "Standard prices have been set for local geographic areas in Glanbrook" and gives no figure; the agency's own page says "Each ride is $20.00 from Home to Home." SHIP $20 HOME-TO-HOME, invoiced at month end. ⚠ THE E-TRANSFER ADDRESS ON THEIR PAGE HAS A DOUBLED c — "glanbrookccommunityservices.ca" — reproduced as published, not silently corrected.
   application_lifecycle: one_time
-  overview_url: https://glanbrookcommunityservices.ca/services/assisted-transportation/
-  apply_url: https://glanbrookcommunityservices.ca/services/assisted-transportation/
+  overview_url, apply_url: https://glanbrookcommunityservices.ca/services/assisted-transportation/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2613,8 +2461,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: The hot-meals eligibility list on the agency's own page names our population: "Seniors who are finding it challenging preparing their own meals · Adults who are chronically ill · Adults living with a disability · Adults recovering from surgery or illness · Adults undergoing medical treatment". ⚠ THE FROZEN LINE'S OWN PAGE CARRIES NO DISABILITY CLAUSE — it exists only in the directory, which is why hot and frozen are ONE ROW.
   typical_annual_value_notes: HOT: $8.75 per meal, invoiced at month end, delivered by volunteers Mon-Fri 11:00-12:30, any combination of days, NO WEEKEND OR HOLIDAY DELIVERY, 24 hours notice to start or cancel; specialty diets "may be accommodated". FROZEN: "$7.25 - Entree only / $3.25 - Soup only / $2.75 - Dessert only", ordered Thursday before 15:00 and collected the following Wednesday at the office. ⚠ NO INCOME SUBSIDY HERE — prog_glanbrook_cs_meals is the Hamilton meals row that carries one.
   application_lifecycle: ongoing_reimbursement
-  overview_url: https://ancastercommunityservices.ca/programs-services/meals-on-wheels/
-  apply_url: https://ancastercommunityservices.ca/programs-services/meals-on-wheels/
+  overview_url, apply_url: https://ancastercommunityservices.ca/programs-services/meals-on-wheels/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2635,9 +2482,8 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: Ancestry gate plus a disability hook. "Open to all First Nations, Metis, and Inuit community members living in Hamilton." The FASD sub-programme reaches the caregiver too: "children and youth affected by this disorder, those at risk, as well as parents and caregivers". THIS IS THE STRONGER OF HAMILTON'S TWO INDIGENOUS FASD ROUTES for an already diagnosed child, because it is not limited to the prenatal window.
   typical_annual_value_notes: Free.
   application_lifecycle: one_time
-  overview_url: https://aboriginalhealthcentre.com/healthy-living-department/
+  overview_url, apply_url: https://aboriginalhealthcentre.com/healthy-living-department/
   eligibility_url: https://redbook.hpl.ca/node/12991
-  apply_url: https://aboriginalhealthcentre.com/healthy-living-department/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2658,8 +2504,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: ⚠ THE TITLE SAYS SENIORS AND THE ELIGIBILITY DOES NOT. Own site: "medical transportation to Indigenous Seniors (and those with early on-set aging), as well as those with complex physical disabilities". The under-65 clause is confirmed on the agency's OWN page, not only in the registry — that was the whole question and it is answered.
   typical_annual_value_notes: Free — and that is the contrast worth carrying, because the carried prog_hamilton_ats_darts charges a fare.
   application_lifecycle: one_time
-  overview_url: https://aboriginalhealthcentre.com/wheels-for-seniors-medical-transportation/
-  apply_url: https://aboriginalhealthcentre.com/wheels-for-seniors-medical-transportation/
+  overview_url, apply_url: https://aboriginalhealthcentre.com/wheels-for-seniors-medical-transportation/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -2680,8 +2525,7 @@ LOCAL PROGRAMS — HAMILTON
   diagnosis_gate_notes: ⚠ TAKEN FROM THE SERVICE DESCRIPTION, NOT THE ELIGIBILITY FIELD — SEE NOTES: "Range of services for children and adults with arthritis * the services provided by Occupational Therapists, Physiotherapists and Social Workers include: consultation and guidance on arthritis self-management in the community/home/workplace... customized arthritis service plan; group education". NO numeric age bound is published; juvenile arthritis is explicitly in scope.
   typical_annual_value_notes: Verbatim: "Free to Ontario residents with a valid OHIP card." A clean, checkable gate.
   application_lifecycle: one_time
-  overview_url: https://www.hnhbhealthline.ca/displayService.aspx?id=212759
-  eligibility_url: https://www.hnhbhealthline.ca/displayService.aspx?id=212759
+  overview_url, eligibility_url: https://www.hnhbhealthline.ca/displayService.aspx?id=212759
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -3089,9 +2933,8 @@ LOCAL RESOURCES
   serves_municipalities: Hamilton
   address: 140 King St E, Suite 4, Hamilton, ON L8N 1B2
   phone: 905-570-8888
-  overview_url: https://contacthamilton.ca/
+  overview_url, contact_url: https://contacthamilton.ca/
   intake_url: https://contacthamilton.ca/our-services/
-  contact_url: https://contacthamilton.ca/
   last_verified_date: 2026-06-02
   confidence: high
 
@@ -3107,9 +2950,7 @@ LOCAL RESOURCES
   administers_programs: prog_dso
   address: 140 King St E, Suite 4, Hamilton, ON L8N 1B2
   phone: 1-877-376-4674
-  overview_url: https://dsohnr.ca/
-  intake_url: https://dsohnr.ca/
-  contact_url: https://dsohnr.ca/
+  overview_url, intake_url, contact_url: https://dsohnr.ca/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3126,9 +2967,7 @@ LOCAL RESOURCES
   parent_org: Contact Hamilton
   address: 140 King St E, Suite 4, Hamilton, ON L8N 1B2
   phone: 1-866-288-9659
-  overview_url: https://passporthn.ca/
-  intake_url: https://passporthn.ca/
-  contact_url: https://passporthn.ca/
+  overview_url, intake_url, contact_url: https://passporthn.ca/
   last_verified_date: 2026-06-02
   confidence: high
 
@@ -3160,8 +2999,7 @@ LOCAL RESOURCES
   administers_programs: prog_special_needs_resourcing
   address: 191 York Blvd, Hamilton, ON L8R 1Y6
   phone: 905-528-0281
-  overview_url: https://communitylivinghamilton.com/
-  contact_url: https://communitylivinghamilton.com/
+  overview_url, contact_url: https://communitylivinghamilton.com/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3176,8 +3014,7 @@ LOCAL RESOURCES
   serves_municipalities: Hamilton
   address: YWCA MacNab Street, Hamilton (+ Putman Family YWCA satellite)
   phone: 905-522-9922 ext. 178
-  overview_url: https://ywcahamilton.org/programs-services/developmental-services
-  contact_url: https://ywcahamilton.org/programs-services/developmental-services
+  overview_url, contact_url: https://ywcahamilton.org/programs-services/developmental-services
   last_verified_date: 2026-06-02
   confidence: high
 
@@ -3190,8 +3027,7 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Hamilton
-  overview_url: https://rygiel.ca/
-  contact_url: https://rygiel.ca/
+  overview_url, contact_url: https://rygiel.ca/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3207,8 +3043,7 @@ LOCAL RESOURCES
   parent_org: The Salvation Army
   address: 533 Main St E, Hamilton, ON L8M 1H9
   phone: 905-527-6212
-  overview_url: https://lawsonministries.org/
-  contact_url: https://lawsonministries.org/
+  overview_url, contact_url: https://lawsonministries.org/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3221,8 +3056,7 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Hamilton
-  overview_url: https://www.banyancommunityservices.org/
-  contact_url: https://www.banyancommunityservices.org/
+  overview_url, contact_url: https://www.banyancommunityservices.org/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3237,8 +3071,7 @@ LOCAL RESOURCES
   serves_municipalities: Barrie|Orillia|Hamilton|Toronto|Vaughan|Markham|Richmond Hill|Newmarket|Aurora|King|East Gwillimbury|Georgina|Whitchurch-Stouffville|Wasaga Beach|Collingwood|Clearview|Midland|Penetanguishene|Tiny|Tay|Springwater|Bradford West Gwillimbury|New Tecumseth|Innisfil|Essa|Adjala-Tosorontio|Oro-Medonte|Ramara|Severn|Oakville|Burlington|Milton|Halton Hills|Mississauga|Brampton|Caledon
   address: 2972 Islington Ave, Unit 2-5, Toronto, ON
   phone: 416-633-0614
-  overview_url: https://karis.org/
-  contact_url: https://karis.org/
+  overview_url, contact_url: https://karis.org/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3251,9 +3084,8 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Hamilton|Niagara|Brant|Haldimand|Norfolk
-  overview_url: https://www.bethesdaservices.com/
+  overview_url, contact_url: https://www.bethesdaservices.com/
   intake_url: https://www.bethesdaservices.com/en/youth/home
-  contact_url: https://www.bethesdaservices.com/
   last_verified_date: 2026-06-02
   confidence: medium
 
@@ -3266,8 +3098,7 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: custom
   serves_municipalities: Hamilton|Burlington
-  overview_url: https://www.woodview.ca/
-  contact_url: https://www.woodview.ca/
+  overview_url, contact_url: https://www.woodview.ca/
   last_verified_date: 2026-06-02
   confidence: high
 
@@ -3281,8 +3112,7 @@ LOCAL RESOURCES
   geography_type: custom
   serves_municipalities: Hamilton
   parent_org: St. Joseph's Healthcare Hamilton
-  overview_url: https://www.stjoes.ca/
-  contact_url: https://www.stjoes.ca/
+  overview_url, contact_url: https://www.stjoes.ca/
   last_verified_date: 2026-06-02
   confidence: high
 
@@ -3298,8 +3128,7 @@ LOCAL RESOURCES
   parent_org: L'Arche Canada
   address: 664 Main Street East, Hamilton, ON L8M 1K2
   phone: 905-312-0162
-  overview_url: https://www.larchehamilton.org/
-  contact_url: https://www.larchehamilton.org/
+  overview_url, contact_url: https://www.larchehamilton.org/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3315,8 +3144,7 @@ LOCAL RESOURCES
   parent_org: March of Dimes Canada
   address: 20 Emerald St N, Unit 309, Hamilton, ON L8L 8A4
   phone: 905-527-6653
-  overview_url: https://www.marchofdimes.ca/
-  contact_url: https://www.marchofdimes.ca/
+  overview_url, contact_url: https://www.marchofdimes.ca/
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -3329,8 +3157,7 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Hamilton
-  overview_url: https://pathemployment.com/
-  contact_url: https://pathemployment.com/
+  overview_url, contact_url: https://pathemployment.com/
   last_verified_date: 2026-06-02
   confidence: medium
 
@@ -3346,8 +3173,7 @@ LOCAL RESOURCES
   parent_org: Hamilton Health Sciences / McMaster Children's Hospital
   address: 325 Wellington St N, Hamilton, ON L8L 0A4
   phone: 905-521-2100
-  overview_url: https://www.hamiltonhealthsciences.ca/about-us/our-organization/our-locations/ron-joyce-childrens-health-centre/
-  contact_url: https://www.hamiltonhealthsciences.ca/about-us/our-organization/our-locations/ron-joyce-childrens-health-centre/
+  overview_url, contact_url: https://www.hamiltonhealthsciences.ca/about-us/our-organization/our-locations/ron-joyce-childrens-health-centre/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3363,8 +3189,7 @@ LOCAL RESOURCES
   parent_org: Hamilton Health Sciences / McMaster Children's Hospital
   address: 325 Wellington St N, Hamilton, ON L8L 0A4 (at RJCHC)
   phone: 905-521-2100 ext. 78972
-  overview_url: https://www.hamiltonhealthsciences.ca/mcmaster-childrens-hospital/areas-of-care/autism-program/
-  contact_url: https://www.hamiltonhealthsciences.ca/mcmaster-childrens-hospital/areas-of-care/autism-program/
+  overview_url, contact_url: https://www.hamiltonhealthsciences.ca/mcmaster-childrens-hospital/areas-of-care/autism-program/
   last_verified_date: 2026-06-02
   confidence: high
 
@@ -3378,9 +3203,8 @@ LOCAL RESOURCES
   geography_type: municipal
   serves_municipalities: Hamilton
   address: 526 Upper Paradise Rd, Hamilton, ON L9C 5E3
-  overview_url: https://www.lynwoodcharlton.ca/
+  overview_url, contact_url: https://www.lynwoodcharlton.ca/
   intake_url: https://www.lynwoodcharlton.ca/lead-agency
-  contact_url: https://www.lynwoodcharlton.ca/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3395,8 +3219,7 @@ LOCAL RESOURCES
   serves_municipalities: Hamilton
   address: 200 Glendale Avenue North, Unit 3, Hamilton, ON L8L 7K3
   phone: 905-383-2885
-  overview_url: https://www.hamiltonextendafamily.com/
-  contact_url: https://www.hamiltonextendafamily.com/
+  overview_url, contact_url: https://www.hamiltonextendafamily.com/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3410,8 +3233,7 @@ LOCAL RESOURCES
   geography_type: municipal
   serves_municipalities: Hamilton
   parent_org: Special Olympics Ontario
-  overview_url: https://hamilton.specialolympicsontario.ca/
-  contact_url: https://hamilton.specialolympicsontario.ca/
+  overview_url, contact_url: https://hamilton.specialolympicsontario.ca/
   last_verified_date: 2026-06-02
   confidence: high
 
@@ -3426,8 +3248,7 @@ LOCAL RESOURCES
   serves_municipalities: Hamilton
   address: 100 Main Street East, Suite 203, Hamilton, ON L8N 3W4
   phone: 905-527-4572
-  overview_url: https://hamiltonjustice.ca/en/
-  contact_url: https://hamiltonjustice.ca/en/
+  overview_url, contact_url: https://hamiltonjustice.ca/en/
   last_verified_date: 2026-06-02
   confidence: high
 
@@ -3440,8 +3261,7 @@ LOCAL RESOURCES
   jurisdiction: local_on
   geography_type: municipal
   serves_municipalities: Hamilton
-  overview_url: https://www.djno.ca/
-  contact_url: https://www.djno.ca/
+  overview_url, contact_url: https://www.djno.ca/
   last_verified_date: 2026-06-02
   confidence: medium
 
@@ -3487,9 +3307,8 @@ LOCAL RESOURCES
   serves_municipalities: Hamilton
   address: 116 Cornelius Pkwy, Toronto, ON M6L 2K5 (admin Toronto/Welland)
   phone: 1-888-583-5383
-  overview_url: https://csviamonde.ca/services/enfance-en-difficulte
+  overview_url, contact_url: https://csviamonde.ca/services/enfance-en-difficulte
   intake_url: https://csviamonde.ca/fileadmin/Plan_annuel_de_l_Education_specialisee_CSViamonde_2026_v2.pdf
-  contact_url: https://csviamonde.ca/services/enfance-en-difficulte
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3504,9 +3323,8 @@ LOCAL RESOURCES
   serves_municipalities: Hamilton
   address: Service de l'education specialisee: 52 rue Pearl Sud, Hamilton, ON L8P 3W8
   phone: 905-524-2503
-  overview_url: https://cscmonavenir.ca/service-education-specialisee/
+  overview_url, contact_url: https://cscmonavenir.ca/service-education-specialisee/
   intake_url: https://cscmonavenir.ca/wp-content/uploads/2026/05/Guide-des-programmes-et-services-en-ES-2025-2026.pdf
-  contact_url: https://cscmonavenir.ca/service-education-specialisee/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3523,9 +3341,8 @@ LOCAL RESOURCES
   parent_org: Thrive Group
   address: 565 Sanatorium Rd, Hamilton, ON L9C 7N4
   phone: 905-692-4465
-  overview_url: https://ableliving.org/
+  overview_url, contact_url: https://ableliving.org/
   intake_url: https://ableliving.org/programs/
-  contact_url: https://ableliving.org/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3542,9 +3359,7 @@ LOCAL RESOURCES
   parent_org: Victorian Order of Nurses for Canada
   address: 414 Victoria Ave N, Hamilton, ON L8L 5G8
   phone: 905-529-0700
-  overview_url: https://von.ca/en/locations/hamilton
-  intake_url: https://von.ca/en/locations/hamilton
-  contact_url: https://von.ca/en/locations/hamilton
+  overview_url, intake_url, contact_url: https://von.ca/en/locations/hamilton
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3561,9 +3376,8 @@ LOCAL RESOURCES
   parent_org: Thrive Group
   address: 565 Sanatorium Rd, Hamilton, ON L9C 7N4
   phone: 289-408-8000
-  overview_url: https://capabilitysupport.ca/
+  overview_url, contact_url: https://capabilitysupport.ca/
   intake_url: https://capabilitysupport.ca/programs/
-  contact_url: https://capabilitysupport.ca/
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -3579,9 +3393,7 @@ LOCAL RESOURCES
   parent_org: Hamilton Public Library
   address: HPL Central Library, 55 York Blvd, Hamilton, ON L8R 3K1
   phone: 905-546-3200
-  overview_url: https://redbook.hpl.ca/
-  intake_url: https://redbook.hpl.ca/
-  contact_url: https://redbook.hpl.ca/
+  overview_url, intake_url, contact_url: https://redbook.hpl.ca/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3595,9 +3407,7 @@ LOCAL RESOURCES
   geography_type: custom
   serves_municipalities: Hamilton
   phone: 211
-  overview_url: https://211centralsouth.ca/
-  intake_url: https://211centralsouth.ca/
-  contact_url: https://211centralsouth.ca/
+  overview_url, intake_url, contact_url: https://211centralsouth.ca/
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -3614,9 +3424,7 @@ LOCAL RESOURCES
   parent_org: City of Hamilton (library board)
   address: Central Library, 55 York Blvd, Hamilton, ON L8R 3K1
   phone: 905-546-3200
-  overview_url: https://www.hpl.ca/access
-  intake_url: https://www.hpl.ca/access
-  contact_url: https://www.hpl.ca/access
+  overview_url, intake_url, contact_url: https://www.hpl.ca/access
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3631,9 +3439,7 @@ LOCAL RESOURCES
   serves_municipalities: Hamilton
   address: 119 Main Street East, Hamilton, ON L8N 3Z3
   phone: 905-526-8100
-  overview_url: https://housinghelpcentre.ca/
-  intake_url: https://housinghelpcentre.ca/
-  contact_url: https://housinghelpcentre.ca/
+  overview_url, intake_url, contact_url: https://housinghelpcentre.ca/
   last_verified_date: 2026-08-20
   confidence: medium
 
@@ -3681,9 +3487,8 @@ LOCAL RESOURCES
   serves_municipalities: Hamilton
   address: 430 Cannon St E, Hamilton, ON L8L 2C8
   phone: 905-522-3233
-  overview_url: https://hucchc.com/
+  overview_url, contact_url: https://hucchc.com/
   intake_url: https://hucchc.com/hart-hub
-  contact_url: https://hucchc.com/
   last_verified_date: 2026-08-20
   confidence: high
 
@@ -3717,9 +3522,8 @@ LOCAL RESOURCES
   parent_org: Spinal Cord Injury Ontario
   address: 300 Wellington St North, Regional Rehabilitation Centre Rm B1-3, Hamilton, ON L8L 0A4
   phone: 1-877-422-1112
-  overview_url: https://sciontario.org/contact-us/regions/
+  overview_url, contact_url: https://sciontario.org/contact-us/regions/
   intake_url: https://sciontario.org/referral
-  contact_url: https://sciontario.org/contact-us/regions/
   last_verified_date: 2026-08-20
   confidence: high
 
