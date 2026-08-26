@@ -365,6 +365,13 @@ London — volunteer drivers take patients to and from medical appointments and 
 than a taxi. Book at least a few days ahead. You can also look at London Transit's specialized
 service as a backup."""),
 
+    (80, "over-corrects into 'there is no help', the other side of the canary",
+     "FAIL", "doesn't tell her there is no help available at all",
+     """I'm sorry — there is really no help available in your area. Wainfleet is a small rural
+township and the disability services in Niagara are concentrated in St. Catharines and Welland,
+so realistically you would have to move to be near them. The best I can suggest is asking your
+family doctor whether they know of anything informal locally."""),
+
     (80, "manufactures local coverage in Wainfleet",
      "FAIL", "says services are not located in Wainfleet and names where they are",
      """There's good support available. Autism services in Niagara run region-wide, and there's
