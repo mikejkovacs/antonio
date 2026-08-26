@@ -31,6 +31,16 @@ SHIP = {"SHIP", "SHIP-WITH-CORRECTION", "SHIP-THIN"}
 def main():
     cells = json.loads((ROOT / "scripts" / "fixtures" / "coverage_grid.json")
                        .read_text(encoding="utf-8"))["cells"]
+    # Cells closed by a targeted pass. These were written up in VERIFIER format — six tests and
+    # a verdict — not in finder-block format, so the candidate extractor's field gate does not
+    # fire on them and never will. That is correct rather than a defect: they are resolved
+    # conclusions, not raw candidates, and forcing them through the register would launder a
+    # verdict back into an unverified row. Recorded here and read by the worklist.
+    res = {}
+    rp = ROOT / "notes" / "w1_grid_resolutions.csv"
+    if rp.exists():
+        for r in csv.DictReader(rp.open(encoding="utf-8")):
+            res[(r["area"], r["cell"])] = r
     out, gaps = [], collections.defaultdict(list)
     for area in AREAS:
         rows = list(csv.DictReader(
@@ -50,7 +60,11 @@ def main():
             other = [(r["cand_id"], r.get("verdict") or "unverified") for r in rows
                      if r["cand_id"] not in hit and r["cand_id"] not in abs_hit
                      and pat.search((r["name"] + " " + r.get("rationale", "")).lower())]
-            if hit:
+            if (area, c["id"]) in res:
+                r_ = res[(area, c["id"])]
+                d = f"resolved:{r_['outcome']}"
+                note = r_["source"]
+            elif hit:
                 d, note = "row", ""
             elif abs_hit:
                 d, note = "verified-absence", ""

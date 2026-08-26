@@ -27,15 +27,15 @@ ottawa,community_legal_clinic,Advocacy & legal,row,O108;O109;O110;O174;O175;O362
 ottawa,developmental_services_agency,Providers,row,O043;O083;O153;O154;O169;O170,,
 ottawa,respite_provider,Providers,row,O004;O013;O014;O015;O018;O064,O052;O178,
 ottawa,family_hub,Providers,row,O013;O014;O018;O025;O079;O195,,
-ottawa,rgi_additional_bedroom,Housing,GAP,,,
-ottawa,child_care_fee_subsidy,Children & early years,edit-covers-it,,,O056[EDIT]
+ottawa,rgi_additional_bedroom,Housing,resolved:row,,,notes/w1_pool/ottawa/findings/17_grid_gap_rgi_bedroom.md
+ottawa,child_care_fee_subsidy,Children & early years,resolved:edit,,,notes/w1_pool/ottawa/ottawa_pool_v2.csv
 durham,discretionary_health_benefits,Income & discretionary assistance,row,D013;D108;D113;D160;D213,,
 durham,housing_stability_fund,Income & discretionary assistance,row,D102;D144;D207;D208,,
 durham,property_tax_relief_disability,Income & discretionary assistance,row,D005;D006;D013;D032;D175;D176,,
 durham,cohb_local_admin,Income & discretionary assistance,row,D103,,
-durham,residential_care_subsidy,Income & discretionary assistance,rejected-verify-absence,,,D114[REJECT]
+durham,residential_care_subsidy,Income & discretionary assistance,resolved:verified-absence,,,notes/w1_pool/durham/verify_batches/batch_3_verdicts.md
 durham,rgi_housing_registry,Housing,row,D103;D207;D287,,
-durham,home_accessibility_repair,Housing,GAP,,,
+durham,home_accessibility_repair,Housing,resolved:verified-absence,,,notes/w1_pool/durham/findings/17_grid_gaps.md
 durham,snow_or_yard_assistance,Housing,row,D003;D008;D009;D020;D022;D179,,
 durham,specialized_transit,Transit,row,D121,,
 durham,support_person_transit_card,Transit,row,D015;D016;D236,,
@@ -44,7 +44,7 @@ durham,recreation_fee_subsidy,Recreation,row,D001;D002;D028;D029;D031;D033,,
 durham,adapted_inclusive_recreation,Recreation,row,D001;D002;D010;D015;D016;D033,,
 durham,camp_subsidy,Recreation,row,D002;D011;D012;D028;D030;D031,,
 durham,public_health_dental,Health & personal support,row,D108;D113;D121;D213,,
-durham,homemaking_support,Health & personal support,GAP,,,
+durham,homemaking_support,Health & personal support,resolved:row,,,notes/w1_pool/durham/findings/17_grid_gaps.md
 durham,accessible_parking_municipal,Access & mobility,row,D022;D023;D093;D138;D139;D140,,
 durham,dso_office,Intake & routing bodies,row,D153;D154;D203;D204;D205;D233,,
 durham,passport_agency,Intake & routing bodies,row,D145;D154;D167;D203,,
@@ -53,7 +53,7 @@ durham,oh_athome_branch,Intake & routing bodies,row,D021;D089;D106;D107;D137;D14
 durham,smartstart_or_child_access,Intake & routing bodies,row,D001;D006;D016;D019;D021;D026,,
 durham,community_info_211,Intake & routing bodies,row,D099;D214,,
 durham,cmsm_social_services_office,Intake & routing bodies,row,D001;D007;D014;D028;D033;D034,,
-durham,community_legal_clinic,Advocacy & legal,DEFERRED,,,D052[unverified]
+durham,community_legal_clinic,Advocacy & legal,resolved:row,,,notes/w1_pool/durham/findings/17_grid_gaps.md
 durham,developmental_services_agency,Providers,row,D095;D129;D153;D154;D155;D203,,
 durham,respite_provider,Providers,row,D085;D088;D091;D106;D107;D143,,
 durham,family_hub,Providers,row,D143;D154;D155;D205;D249;D260,,
@@ -90,9 +90,9 @@ waterloo,family_hub,Providers,row,W036;W057;W064;W083;W085;W086,,
 waterloo,rgi_additional_bedroom,Housing,row,W049,,
 waterloo,child_care_fee_subsidy,Children & early years,row,W024;W064;W147;W148,,
 london,discretionary_health_benefits,Income & discretionary assistance,row,L007;L034;L099;L111;L112;L151,,
-london,housing_stability_fund,Income & discretionary assistance,GAP,,,
+london,housing_stability_fund,Income & discretionary assistance,resolved:row,,,notes/w1_pool/london/findings/17_grid_gaps.md
 london,property_tax_relief_disability,Income & discretionary assistance,row,L003;L015;L019;L078;L196;L208,,
-london,cohb_local_admin,Income & discretionary assistance,GAP,,,
+london,cohb_local_admin,Income & discretionary assistance,resolved:row,,,notes/w1_pool/london/findings/17_grid_gaps.md
 london,residential_care_subsidy,Income & discretionary assistance,row,L149,,
 london,rgi_housing_registry,Housing,row,L051;L119,,
 london,home_accessibility_repair,Housing,row,L003;L015;L019;L115,,
@@ -117,7 +117,7 @@ london,community_legal_clinic,Advocacy & legal,row,L072;L075;L078;L100,,
 london,developmental_services_agency,Providers,row,L043;L044;L046;L047;L049;L057,,
 london,respite_provider,Providers,row,L009;L011;L043;L048;L049;L056,,
 london,family_hub,Providers,row,L049;L084;L105;L130;L159;L198,,
-london,rgi_additional_bedroom,Housing,GAP,,,
+london,rgi_additional_bedroom,Housing,resolved:row,,,notes/w1_pool/london/findings/17_grid_gaps.md
 london,child_care_fee_subsidy,Children & early years,row,L004;L012;L030;L052;L110;L211,,
 niagara,discretionary_health_benefits,Income & discretionary assistance,row,N029;N037;N063;N070;N088;N122,,
 niagara,housing_stability_fund,Income & discretionary assistance,row,N063;N138,,
@@ -143,7 +143,7 @@ niagara,oh_athome_branch,Intake & routing bodies,row,N030;N052;N074;N103;N119;N1
 niagara,smartstart_or_child_access,Intake & routing bodies,row,N016;N019;N022;N028;N029;N032,,
 niagara,community_info_211,Intake & routing bodies,row,N053;N054;N062;N067;N101;N196,,
 niagara,cmsm_social_services_office,Intake & routing bodies,row,N029;N037;N063;N064;N067;N098,,
-niagara,community_legal_clinic,Advocacy & legal,DEFERRED,,,N148[unverified];N203[unverified]
+niagara,community_legal_clinic,Advocacy & legal,resolved:row,,,notes/w1_pool/niagara/findings/17_grid_deferred_legal.md
 niagara,developmental_services_agency,Providers,row,N055;N058;N073;N075;N076;N078,,
 niagara,respite_provider,Providers,row,N052;N053;N054;N056;N057;N074,,
 niagara,family_hub,Providers,row,N076;N206,,

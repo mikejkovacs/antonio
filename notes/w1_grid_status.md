@@ -63,3 +63,45 @@ subsetting, which is consistent rather than coincidental.
 These are a worklist, not dispositions. `coverage_grid_dispositions.csv` takes `row_ids` that must
 resolve in `data/`, and these are pool `cand_id`s which do not exist there yet. The dispositions
 get written as the rows are authored; this says **what to author**.
+
+
+---
+
+# CLOSED — 150 of 150 cells, 2026-08-26
+
+```
+  row                        140   a verified pool row covers it
+  resolved:row                 7   closed by a targeted pass
+  resolved:verified-absence    2   closed as an evidenced absence
+  resolved:edit                1   folds into a carried row
+  GAP                          0
+```
+
+**Zero gaps in all five areas.** The ten cells the worklist opened were closed by four small
+targeted passes — and every one of them changed something, which is the argument for running the
+grid before authoring rather than after.
+
+## What closing them produced
+
+| cell | outcome |
+|---|---|
+| ottawa `rgi_additional_bedroom` | Service Manager Directive 25-01 + the Registry's own form. Routing depends on housing status: RGI recipients apply through their provider, others through the CWL Administrator. |
+| london `rgi_additional_bedroom` | HDN 2026-278, the binding notice the pool did not carry — and a lever nobody had found: an adult dependent with a medically documented disability **counts as a household member in their own right**, so gets a bedroom as of right rather than by exception. |
+| london `housing_stability_fund` | **Two mutually exclusive programmes** — City and County, nine of nine answers disjoint. |
+| london `cohb_local_admin` | Invitation-only both sides; Middlesex publishes a door to the referring body and London publishes none. Accepting COHB means leaving the community-housing waitlist. |
+| durham `home_accessibility_repair` | **Verified absence**, both tiers, on a 1,247-page budget, a full-text corpus and 4,435 municipal URLs. Plus a correction: Whitby's D004 grant is for non-profits and small businesses — a homeowner cannot apply, so it must not be indexed here. |
+| durham `homemaking_support` | **Not absent** — a statutory service funded at 5,000 hours for "the frail, elderly **and** ill/disabled", with no page on a 2,420-URL sitemap and no published intake number. Its own careers pages are what proved the service line exists. |
+| durham `community_legal_clinic` | D052 verified; the pool row never mentioned **ODSP**, which is both a named practice area and an automatic financial qualifier. |
+| niagara `community_legal_clinic` | N148 verified, medium → high; five satellites by municipality, and a stale 2022 page still naming three towns the clinic no longer serves. |
+| durham `residential_care_subsidy` | **Verified absence** — the programme ended, and its successor refuses the population the archived row would have sent to it. |
+| ottawa `child_care_fee_subsidy` | Folds into a carried row. |
+
+## The resolutions are recorded, not laundered
+
+`notes/w1_grid_resolutions.csv`. These four passes wrote in **verifier** format — six tests and a
+verdict — not finder-block format, so the candidate extractor's field gate does not fire on them
+and never will. That is correct rather than a defect: **they are resolved conclusions, not raw
+candidates**, and pushing them through the register would launder a verdict back into an
+unverified row. The worklist reads the resolutions directly.
+
+The grid dispositions proper still get written at authoring time, when `row_ids` exist in `data/`.
