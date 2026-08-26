@@ -67,3 +67,31 @@ carried and York additionally carries an exceptional-circumstances route
 (`prog_york_child_care_fee_subsidy`). Fee subsidy is a CMSM-delivered, high-dollar program whose
 access route for a **disabled parent** (as distinct from a disabled child) varies locally. That
 is a second candidate cell, on the same reasoning.
+
+
+---
+
+## ⚠ The repealed grounds leaked into my own grid cell (2026-08-26)
+
+This document flags that `london.ca`'s hosted MMAH guide is built on the **repealed** SHRA/
+O. Reg. 298/01, and that its prescriptive list of grounds is no longer the provincial rule — and
+then I wrote those same grounds into the coverage-grid cell's label as though they were the test.
+Corrected; the label now names no grounds at all.
+
+**Three areas, measured, each different — which is the case for the cell:**
+
+| area | what it actually says |
+|---|---|
+| **London** | HDN 2026-278 (23 Feb 2026) gives *"one bedroom for any two members… who are spouses"* — **no spousal exception**. Its real lever is quieter and bigger: an adult dependent with a medically documented disability, and a dependent adult child as defined in the ODSP Act, **count as household members in their own right**, so they get a bedroom *as of right* rather than by exception. |
+| **Ottawa** | Directive 25-01 puts *"walkers, wheelchairs, scooters"* on the **exclusion** list for the equipment ground. |
+| **Kingston** | a scooter **can** qualify on storage grounds. |
+
+**London publishes no additional-bedroom form**, verified three independent ways: the complete
+80+-notice HDN library, the 2026-07 Application Checklist (Part 2 lists every extra document and
+this is not one), and Form 3000 itself — `grep -i bedroom` returns **0 hits in 19,741
+characters**. The decision is nonetheless **appealable on a 10-business-day clock** — *"size of
+unit"* is on the internal-review list, which is independent proof the determination gets made.
+
+**Ottawa's routing depends on housing status**: households already receiving RGI apply through
+their housing provider, households not receiving it through the CWL Administrator. Two forms, two
+destinations, one entitlement.

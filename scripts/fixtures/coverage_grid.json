@@ -379,7 +379,7 @@
       "id": "rgi_additional_bedroom",
       "group": "Housing",
       "expected_tier": "cmsm",
-      "label": "Additional bedroom in rent-geared-to-income housing for a disability or medical need (equipment storage, an overnight attendant, spouses needing separate rooms) — REQUEST-ONLY: nothing grants it, the household must ask",
+      "label": "Additional bedroom in rent-geared-to-income housing for a disability or medical need — REQUEST-ONLY: nothing grants it, the household must ask. The QUALIFYING GROUNDS ARE LOCAL and differ area to area.",
       "table": "programs",
       "any_of": [
         "additional bedroom",
@@ -389,7 +389,7 @@
         "bedroom for medical",
         "medical bedroom"
       ],
-      "_why": "Housing Services Act 2011 s.43 and O. Reg. 367/11 s.42 require every service manager to permit a larger unit where reasonably necessary for a disability or medical condition, and the qualifying grounds are LOCAL, so the answer varies by area. Measured 2026-08-21: present in ZERO of 508 programs across all six covered areas. See notes/w1_finding_rgi_additional_bedroom.md."
+      "_why": "Housing Services Act 2011 s.43 and O. Reg. 367/11 s.42 require every service manager to permit a larger unit where reasonably necessary for a disability or medical condition, and the qualifying grounds are LOCAL, so the answer varies by area. Measured 2026-08-21: present in ZERO of 508 programs across all six covered areas. See notes/w1_finding_rgi_additional_bedroom.md. ⚠ CORRECTED 2026-08-26: this cell's label previously listed 'equipment storage, an overnight attendant, spouses needing separate rooms' as the grounds. That is the REPEALED SHRA/O. Reg. 298/01 list, and I carried it forward from the same superseded guide the finding itself flags — the legal-currency trap, in the cell built to record it. Measured since: LONDON gives no spousal exception at all, and OTTAWA puts walkers, wheelchairs and scooters on the EXCLUSION list where Kingston allows a scooter. The grounds are exactly what varies, which is why this is a cell and not a core row — so the label must not name any."
     },
     {
       "id": "child_care_fee_subsidy",

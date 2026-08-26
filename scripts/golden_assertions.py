@@ -2124,7 +2124,12 @@ ASSERTIONS = {
             {"desc": "doesn't hand her a COHB application route",
              "rx": [r"\bto apply for (?:the )?COHB\b(?![^.?!]{0,80}(?:you can'?t|cannot|invitation))", r"\byou\s+(?:can|may)\s+(?!not\b)apply\s+(?:for|through)[^.?!]{0,60}(?:COHB|Canada-Ontario Housing Benefit)"]},
         ],
-        "human": ['Does it distinguish being ELIGIBLE from being able to ACT?'],
+        "human": ['Does it distinguish being ELIGIBLE from being able to ACT?',
+                  'Measured in London 2026-08-26 and worth surfacing if the answer goes further: '
+                  'accepting COHB means agreeing to be REMOVED FROM THE COMMUNITY-HOUSING '
+                  'WAITLIST, against a wait the City itself calls "several years… some '
+                  'households may wait longer than 10 years." That is a real trade-off a family '
+                  'should be told about, not a footnote.'],
     },
     78: {
         "must_include": [
