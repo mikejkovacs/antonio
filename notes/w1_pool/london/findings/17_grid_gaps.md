@@ -48,8 +48,7 @@ correction.**
    > members of the household who are spouses b) one bedroom for each additional household member
    > as defined above c) one bedroom if a child is expected and verification is provided"
 
-   HDN 2026-278 also states the statutory basis verbatim — **HSA s. 43** and **O. Reg. 367/11
-   s. 42(1)**: *"The standards must provide for the household to be permitted a larger unit than
+   HDN 2026-278 also states the statutory basis verbatim — **HSA s. 43** and **O. Reg. 367/11 s. 42**: *"The standards must provide for the household to be permitted a larger unit than
    would otherwise be permitted if a larger unit is reasonably necessary due to a disability or
    medical condition of a member of the household."*
 
@@ -141,9 +140,20 @@ will never be asked.
 
 **What a family must therefore be told, and this is the shippable sentence:** the extra bedroom is
 not on the form. It has to be asked for in writing, to civic administration via the Housing Access
-Centre, with documentation from a medical professional, and *"size of unit"* is on the City's own
-list of decisions you may request an **internal review** of. Because the request is invisible on
-every instrument, a household that never asks simply gets the smaller unit.
+Centre, with documentation from a medical professional. Because the request is invisible on every
+instrument, a household that never asks simply gets the smaller unit.
+
+**⚠ And the decision is APPEALABLE, on a 10-business-day clock that starts the moment you are told.**
+The FAQ, verbatim: *"You may request an internal review if you disagree with eligibility for
+RGI/community housing, **size of unit**, priority category, amount of RGI payable, eligibility for
+special needs housing. If you disagree with a decision, you are required to complete a **'Request
+for Internal Review' form within 10 business days of receiving eligibility decision.** A 'Request
+for Internal Review' decision will be processed within **10 business days** and you will be notified
+in writing."* **"Size of unit" being on that list is independent proof that unit-size determinations
+are made** — and the 10-business-day deadline is the kind of fact that decides an outcome. The form
+is published as **Request for Final Review Form**,
+`https://london.ca/sites/default/files/2023-04/Request%20for%20Final%20Review%20Form.pdf`, under
+HDN 194 on the housing-providers page.
 
 ### Adjacent instrument found (do NOT let it be mistaken for the bedroom form)
 
