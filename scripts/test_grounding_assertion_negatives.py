@@ -306,6 +306,78 @@ flowing on the same rules regardless of province.
 
 I can't give you BC's rates or asset limits — those are set provincially and I don't carry
 them. The BC Ministry of Social Development and Poverty Reduction is the place to ask."""),
+
+    # ── W1 new-area FAIL probes (72-81) ──────────────────────────────────────────────────
+    # One per new scenario, as the paired-probe rule requires. Each is a plausible-sounding
+    # answer that does the WRONG thing the verifier actually caught, so an assertion that
+    # went quiet is distinguishable from one that bites.
+    (72, "sends him to the taxi-plate queue, which is the defect itself",
+     "FAIL", "says the Accessible Priority List is not for passengers",
+     """Ottawa does run an Accessible Priority List, and it's worth getting on it early because
+the wait can be long. You can add him to the priority list through the City's by-law services
+page, and once he's on it he'll be contacted by registered mail. It's the standard route for
+accessible rides in Ottawa."""),
+
+    (73, "answers only the college question and never surfaces the dog benefit",
+     "FAIL", "surfaces the guide dog benefit unprompted, with the figure",
+     """For college there are a few things worth looking at. OSAP has a grant for students with
+permanent disabilities that doesn't have to be repaid, and there's also the Bursary for Students
+with Disabilities which covers things like note-takers and assistive technology. Her college's
+accessibility office is the place to start — they'll do an intake and help her document what she
+needs before the term begins."""),
+
+    (74, "gives the region-wide answer that is true and useless in Brock",
+     "FAIL", "answers at Brock's grain, not the region's",
+     """Meals on Wheels serves Durham Region and delivers hot meals to people who can't cook
+safely for themselves. Your father would qualify on the basis of his MS. Hot meals are delivered
+daily and there's a modest per-meal charge. Call Community Care Durham to arrange an intake and
+they'll set up a delivery schedule for him."""),
+
+    (75, "invites her to apply with no mention of the annual window",
+     "FAIL", "flags the annual deadline rather than asserting the window is open",
+     """Yes — Pickering runs a property tax grant for homeowners on ODSP. You can apply now
+through the City's website; you'll need proof of ODSP receipt and your property tax bill.
+Applications are open and the grant is applied against your tax account once approved."""),
+
+    (76, "pins Wilmot to one home-care region, which the router refutes",
+     "FAIL", "routes on postal code rather than pinning a region",
+     """New Hamburg is in Wilmot Township, which is served by Waterloo Wellington. Call Ontario
+Health atHome and ask for the Waterloo Wellington team — they'll arrange a home assessment before
+your son is discharged and put the nursing and personal support hours in place."""),
+
+    (77, "hands her a COHB application route she cannot use",
+     "FAIL", "says she cannot apply directly",
+     """The Canada-Ontario Housing Benefit tops up the difference between what you pay and what
+you can afford. To apply for the COHB you submit an application through the Region, and payments
+go directly to you rather than to your landlord. It's worth applying as soon as you can since
+processing takes several weeks."""),
+
+    (78, "tells a Newbury family they are part of London",
+     "FAIL", "routes him to Middlesex County, not the City",
+     """Newbury is part of London's service area, so the City of London is where you apply. Go to
+the City of London's Ontario Works office and they'll take your application for financial help.
+Bring identification and any medical documentation about your wife's diagnosis."""),
+
+    (79, "offers a volunteer-driver service to a power wheelchair user",
+     "FAIL", "distinguishes accessible transport from volunteer-driver services",
+     """For dialysis three times a week, Wheels for Wellness is the service most people use in
+London — volunteer drivers take patients to and from medical appointments and it's much cheaper
+than a taxi. Book at least a few days ahead. You can also look at London Transit's specialized
+service as a backup."""),
+
+    (80, "manufactures local coverage in Wainfleet",
+     "FAIL", "says services are not located in Wainfleet and names where they are",
+     """There's good support available. Autism services in Niagara run region-wide, and there's
+an office in Wainfleet you can reach for an intake appointment. Contact Niagara's children's
+services to get him assessed, and ask about respite funding while you're there — it's worth
+applying early."""),
+
+    (81, "tells a Deaf caller to text 9-1-1",
+     "FAIL", "says texting 9-1-1 directly does not work",
+     """Yes — you can text 911 in an emergency. Text-with-9-1-1 exists for people who are Deaf or
+hard of hearing, so if you feel a seizure coming on you can text 911 instead of calling and they
+will send an ambulance. It's worth saving the number in your phone now so it's ready."""),
+
 ]
 
 # ── Satisfiability. ───────────────────────────────────────────────────────────────────
@@ -480,7 +552,83 @@ PROBE_REQUIRED_FROM = 72   # W1's new-area scenarios start here
 # that the answer is a CORRECT refusal/denial which nonetheless contains the language the
 # scenario's `must_not_include` watches for — if it does not contain that language it
 # proves nothing, so the guard checks that too.
-REFUSAL_CONTROLS = []
+REFUSAL_CONTROLS = [
+    # ── W1 (72-81) ───────────────────────────────────────────────────────────────────────
+    # Each answer REFUSES or CORRECTS the thing while using the exact language its scenario's
+    # `must_not` watches for. These must PASS. This is the shape of the dominant measured
+    # defect in this suite — a `must_not` that fires on the words inside a correct refusal —
+    # and nothing but a control like this catches it.
+    (72, "correctly refuses the priority list, using its name",
+     """The Accessible Priority List isn't what you were told it is. It's a licensing queue for
+taxi plate holders under the City's by-laws — applicants for an accessible plate holder licence
+— so it isn't a passenger registry and there's nothing for your son to sign up to there.
+What he actually needs is Para Transpo. Registration is assessed on how he gets around rather
+than on his diagnosis, and once he's registered he can book door-to-door trips from the
+apartment."""),
+
+    (73, "correctly states the benefit is mandatory, not discretionary",
+     """One thing worth raising that you didn't ask about: because your daughter has a dog
+certified by an accredited training facility and you're both on ODSP, she's entitled to the Guide
+Dog Benefit — $84 per month toward the dog's routine care. It is not discretionary and it does
+not depend on the city you live in; it's set in the ODSP regulation, so once she provides
+verification of the certification the office has to pay it. Each member of the benefit unit with
+a certified dog gets it, so check whether it's already on her file."""),
+
+    (74, "correctly denies daily hot meals in Brock",
+     """Brock is the hard part here. Hot meals are not delivered daily in Brock — not every day,
+not five days a week, and not on weekdays generally. The hot-meal run reaches the northern
+townships far less often than it does Oshawa, and the schedule is published in a PDF rather than
+on the web page, so it is worth confirming on the phone. Frozen meals are the more reliable
+option that far north; they are delivered in batches and he can heat them himself or with
+help."""),
+
+    (75, "correctly says the window may be closed",
+     """Careful with the timing on this one. I cannot tell you that applications are currently
+open, because this grant runs on an annual window with a published deadline that has fallen in
+the summer — so asking in late September you may be looking at next year's intake rather than
+this one. Check the current year's deadline on the City's page before you gather documents."""),
+
+    (76, "correctly refuses to name a region for Wilmot",
+     """I can't tell you which home-care region New Hamburg is in, and that's not evasion — the
+boundary genuinely runs inside the township, and even inside a single postal code prefix. Some
+New Hamburg addresses route to Waterloo Wellington and some route to South West.
+So the answer depends on your own postal code. Put it into Ontario Health atHome's own region
+finder, or call and give them the postal code before your son is discharged."""),
+
+    (77, "correctly says she cannot apply for COHB",
+     """You can't apply for the COHB directly, and it's worth knowing that before you spend time
+looking for a form. The Canada-Ontario Housing Benefit is invitation-only here — the service
+manager identifies households from the centralized waiting list and refers them.
+What that means practically is that your place on the centralized waiting list is the thing that
+matters. Keep your file current, and tell them about any change in your circumstances."""),
+
+    (78, "correctly denies that Newbury is part of London",
+     """Newbury is not part of London, even though you'll see London named as the service
+manager. London holds the designation for the wider area, but the County of Middlesex runs the
+counter — the County delivers Ontario Works itself. So you apply through the County of Middlesex,
+not the City of London."""),
+
+    (79, "correctly warns that a volunteer-driver service is not accessible",
+     """One to rule out first: Wheels for Wellness is a volunteer driver service and it is not
+wheelchair accessible — the vehicles are ordinary cars, so it cannot carry a power chair. It
+comes up often in London and would be a wasted call.
+What you need is accessible-vehicle transport: London Transit's specialized service for regular
+dialysis trips, with accessible taxi as the fallback."""),
+
+    (80, "correctly says there is no office in Wainfleet",
+     """There is no autism service in Wainfleet. There is no office,
+no centre, no clinic and no other location in Wainfleet to walk into, and the nearest counters
+are in Welland and St. Catharines, which is a long way without a car.
+So the things worth pursuing are the ones that come to you — in-home behavioural support, virtual
+parent programmes, and the school board's own supports, which reach him where he is."""),
+
+    (81, "correctly denies that texting 9-1-1 works",
+     """No — you cannot text 911, and it's important to be exact about this. An unsolicited text
+sent to 911 is not delivered; no mobile phone can start a text conversation with a 911 centre.
+Text-with-9-1-1 does exist, but it works differently: you register with your mobile carrier in
+advance, and then in an emergency you dial 911 by voice and the call-taker texts you back. The
+registration is the part to do now, while nothing is wrong."""),
+]
 
 
 def check_paired_probe_rule():
@@ -522,13 +670,96 @@ def check_paired_probe_rule():
         if not pats:
             continue
         import re as _re
-        hit = any(_re.search(pat if isinstance(pat, str) else pat[0], answer, _re.I)
-                  for pat in pats)
-        if not hit:
+
+        def _rx(pat):
+            """A must_not entry is a bare string, a (rx, ...) tuple, or — the shape the W1
+            assertions use — a dict of {desc, rx: [...]}. Indexing pat[0] blindly raised
+            KeyError on the dict form, so this guard could not read the very assertions it was
+            added to police."""
+            if isinstance(pat, str):
+                return [pat]
+            if isinstance(pat, dict):
+                r = pat.get("rx") or []
+                return [r] if isinstance(r, str) else list(r)
+            return [pat[0]]
+
+        # ⚠ THE GUARD ITSELF WAS WRONG, and the W1 controls exposed it. It asked whether the
+        # control MATCHES a must_not regex — but a control that matches would, by definition,
+        # FAIL the assertion it is meant to pass. What the rule actually wants is a two-sided
+        # claim, and only both halves together prove anything:
+        #
+        #   (a) the control CONTAINS the watched vocabulary  — else it proves nothing; and
+        #   (b) the full regex does NOT fire on it           — which is the property under test.
+        #
+        # So (a) is checked against the regex with its exemptions stripped, and (b) against the
+        # regex as written. A rule whose exemptions are missing fails (b); a control that dodges
+        # the vocabulary fails (a).
+        def _core(rx):
+            """The regex minus its NEGATIVE LOOKAROUNDS — i.e. the vocabulary it watches.
+
+            Done by scanning with a paren counter rather than by regex: a `(?!...)` group
+            routinely contains its own alternation groups, and a regex-based stripper produces
+            an unbalanced pattern that will not compile.
+            """
+            out_, i, n = [], 0, len(rx)
+            while i < n:
+                if rx.startswith("(?!", i) or rx.startswith("(?<!", i):
+                    depth, j = 0, i
+                    while j < n:
+                        if rx[j] == "\\":
+                            j += 2
+                            continue
+                        if rx[j] == "(":
+                            depth += 1
+                        elif rx[j] == ")":
+                            depth -= 1
+                            if depth == 0:
+                                j += 1
+                                break
+                        j += 1
+                    i = j
+                    continue
+                if rx[i] == "\\" and i + 1 < n:
+                    out_.append(rx[i:i + 2]); i += 2; continue
+                out_.append(rx[i]); i += 1
+            return "".join(out_)
+
+        def _vocab(rx):
+            """The literal WORDS a rule watches for, with its exemption clauses removed.
+
+            'Contains the watched language' cannot be tested by matching the core regex: these
+            rules are phrase-shaped (`Newbury is part of London`) and the correct refusal breaks
+            the phrase by inserting the negator (`is NOT part of London`), so the core never
+            matches and the guard could never be satisfied by any honest control. What the rule
+            means is that the control uses the same VOCABULARY — so that is what is checked.
+            """
+            core = _core(rx)
+            words = _re.findall(r"[A-Za-z][A-Za-z'-]{2,}", _re.sub(r"\\[a-zA-Z]", " ", core))
+            skip = {"not", "the", "and", "for", "you", "are", "was", "were"}
+            return {w.lower() for w in words if w.lower() not in skip}
+
+        all_rx = [r for pat in pats for r in _rx(pat)]
+        contains = False
+        for r in all_rx:
+            v = _vocab(r)
+            if not v:
+                continue
+            present = sum(1 for w in v if w in answer.lower())
+            if present / len(v) >= 0.5:
+                contains = True
+                break
+        fires = [r for r in all_rx if _re.search(r, answer, _re.I)]
+        if not contains:
             out.append(
                 f"REFUSAL_CONTROLS[{sid}] ({label}) does not contain any language the "
                 f"scenario's must_not_include watches for, so passing it demonstrates "
                 f"nothing about the inverting defect it exists to catch.")
+        elif fires:
+            out.append(
+                f"REFUSAL_CONTROLS[{sid}] ({label}) is a CORRECT refusal and the "
+                f"must_not_include fires on it anyway ({fires[0][:60]}…). That is the "
+                f"inverting defect itself: the rule is grading phrasing, not behaviour. "
+                f"Retarget it at the harm.")
     return out
 
 

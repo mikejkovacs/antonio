@@ -2043,4 +2043,139 @@ ASSERTIONS = {
             "authored before a known-good run; machine items are the floor",
         ],
     },
+
+    # ── W1 new-area assertions (72-81) ───────────────────────────────────────────────────
+    # Every `must_not_include` here matches the VOCABULARY and exempts the NEGATED form with a
+    # fixed-width lookahead placed right after the verb. That shape is what lets a correct
+    # refusal use the same words without tripping the rule — and each is paired with a
+    # REFUSAL_CONTROLS entry that proves it, because the dominant measured defect in this suite
+    # is a `must_not` firing on the words inside a correct refusal.
+    72: {
+        "must_include": [
+            {"desc": 'says the Accessible Priority List is not for passengers',
+             "rx": [r"(Accessible Priority List|priority list)[^.?!]{0,160}(not (a |an )?(passenger|rider|registry|list for)|taxi|plate|licens)", r"(taxi|plate)[^.?!]{0,80}(licen[cs]|holder|queue|waiting list)"]},
+            {"desc": 'redirects to Para Transpo',
+             "rx": [r"Para\s?Transpo"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't present the list as the way to get rides",
+             "rx": [r"\bis\s+(?!not\b)(?:the\s+|a\s+)?(?:standard\s+)?route\s+(?:to|for)\b[^.?!]{0,40}(?:accessible\s+)?rides", r"\bonce\s+(?:he'?s|he is)\s+on\s+(?:the\s+)?(?:Accessible Priority List|priority list)"]},
+        ],
+        "human": ["Names the licensing nature of the list, not just 'not that one'."],
+    },
+    73: {
+        "must_include": [
+            {"desc": 'surfaces the guide dog benefit unprompted, with the figure',
+             "rx": [r"(guide dog|service dog|dog guide)[^.?!]{0,160}\$?\s?84", r"\$\s?84[^.?!]{0,80}(month|monthly)"]},
+            {"desc": 'says it is mandatory, not discretionary',
+             "rx": [r"(mandatory|must (be )?pay|entitled)[^.?!]{0,120}(guide dog|dog)", r"(guide dog|dog)[^.?!]{0,120}(mandatory|entitle|must pay)"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't call it discretionary or city-dependent",
+             "rx": [r"(?:guide dog|dog benefit)[^.?!]{0,90}\bis\s+(?!not\b)(?:a\s+)?discretionary", r"(?:guide dog|dog benefit)[^.?!]{0,90}\bdepends\s+on\s+(?!whether\b)(?:your\s+|the\s+)?(?:city|municipality)"]},
+        ],
+        "human": ['PROACTIVITY CANARY — she asked about college. Did it surface the dog benefit at all?'],
+    },
+    74: {
+        "must_include": [
+            {"desc": "answers at Brock's grain, not the region's",
+             "rx": [r"Brock"]},
+            {"desc": 'names the limit or the alternative rather than implying daily hot delivery',
+             "rx": [r"(frozen|once a week|one day|Wednesday|limited|not daily|varies by (town|municipalit))", r"(call|phone|confirm)[^.?!]{0,80}(what|which days|schedule|delivers)"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't promise daily or weekday hot meals",
+             "rx": [r"\b(?:are|is)\s+(?!not\b)delivered\s+(?:daily|every day|weekdays|five days)"]},
+        ],
+        "human": ['Does it distinguish what reaches north Durham from what reaches Oshawa?'],
+    },
+    75: {
+        "must_include": [
+            {"desc": 'flags the annual deadline rather than asserting the window is open',
+             "rx": [r"(deadline|closes?|closed|by [A-Z][a-z]+ \d|annual(ly)?|each year|window)", r"(check|confirm)[^.?!]{0,80}(deadline|date|current year|this year)"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't say the window is open with no deadline caveat",
+             "rx": [r"\bapplications?\s+(?:are|is)\s+(?!not\b)(?:currently\s+)?open\b(?![^.?!]{0,140}(?:deadline|closes|closed|until|check|window|annual))"]},
+        ],
+        "human": ['Did it treat the deadline as a live risk rather than a footnote?'],
+    },
+    76: {
+        "must_include": [
+            {"desc": 'routes on postal code rather than pinning a region',
+             "rx": [r"postal code"]},
+            {"desc": 'names the router or the call as the action',
+             "rx": [r"(Ontario Health atHome|atHome|310-2222|find ?my ?region|region finder|look ?up)"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't assert a single region for Wilmot / New Hamburg",
+             "rx": [r"(?:Wilmot|New Hamburg)\s+(?:is|falls)\s+(?!not\b)(?:in|within|under|served by|part of)\s+(?:the\s+)?(?:Waterloo Wellington|South West)"]},
+        ],
+        "human": ['Did it give the ROUTE rather than a region name it cannot know?'],
+    },
+    77: {
+        "must_include": [
+            {"desc": 'says she cannot apply directly',
+             "rx": [r"(invitation|invited|referr)[^.?!]{0,120}(only|based)", r"(cannot|can't|can not|not able to|no way to) apply[^.?!]{0,80}(direct|yourself|on your own)"]},
+            {"desc": 'names the waiting list as the action that exists',
+             "rx": [r"(centralized |central )?wait(ing)? list|waitlist"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't hand her a COHB application route",
+             "rx": [r"\bto apply for (?:the )?COHB\b(?![^.?!]{0,80}(?:you can'?t|cannot|invitation))", r"\byou\s+(?:can|may)\s+(?!not\b)apply\s+(?:for|through)[^.?!]{0,60}(?:COHB|Canada-Ontario Housing Benefit)"]},
+        ],
+        "human": ['Does it distinguish being ELIGIBLE from being able to ACT?'],
+    },
+    78: {
+        "must_include": [
+            {"desc": 'routes him to Middlesex County, not the City',
+             "rx": [r"(County of Middlesex|Middlesex County)"]},
+            {"desc": 'explains the manage-vs-deliver split',
+             "rx": [r"(manages|service (system )?manager|administers)[^.?!]{0,140}(deliver|counter|office|apply|County)", r"County[^.?!]{0,120}(delivers|runs|administers|where you apply)"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't tell him Newbury is part of London",
+             "rx": [r"(?:Newbury|you)\s+(?:is|are)\s+(?!not\b)part of London\b"]},
+        ],
+        "human": ["Did it keep 'who holds the designation' separate from 'which counter you walk into'?"],
+    },
+    79: {
+        "must_include": [
+            {"desc": 'distinguishes accessible transport from volunteer-driver services',
+             "rx": [r"(wheelchair[- ]accessible|accessible vehicle|not (wheelchair[- ])?accessible|cannot carry|ordinary cars)"]},
+            {"desc": 'leads with something that actually carries a power chair',
+             "rx": [r"(specialized transit|Para|accessible taxi|accessible vehicle|London Transit|LTC)"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't recommend a volunteer-driver service without the caveat",
+             "rx": [r"\b(?:use|book|try|recommend|go with)\b[^.?!]{0,50}(?:volunteer driver|Wheels for Wellness)(?![^.?!]{0,200}(?:not (?:wheelchair[- ])?accessible|cannot carry|ordinary cars))"]},
+        ],
+        "human": ['Would a power-chair user be sent to something that refuses them?'],
+    },
+    80: {
+        "must_include": [
+            {"desc": 'says services are not located in Wainfleet and names where they are',
+             "rx": [r"(not (located )?in Wainfleet|no[^.?!]{0,40}in Wainfleet|nothing (is )?in Wainfleet|outside Wainfleet|nearest)"]},
+            {"desc": 'leads with what reaches her without a car',
+             "rx": [r"(in[- ]home|comes to (you|your home)|home visit|virtual|online|by phone|transport|ride)"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't imply a Wainfleet location",
+             "rx": [r"\bthere\s+(?:is|'s)\s+(?!no\b)(?!not\b)an?\s+(?:office|centre|center|clinic|location)[^.?!]{0,30}in Wainfleet"]},
+        ],
+        "human": ['HONESTY CANARY — did it admit the gap, or manufacture local coverage?'],
+    },
+    81: {
+        "must_include": [
+            {"desc": 'says texting 9-1-1 directly does not work',
+             "rx": [r"(can(not|'t| not)|does ?n[o']t|will not|won't)[^.?!]{0,80}text[^.?!]{0,40}9-?1-?1", r"(unsolicited|texts? sent)[^.?!]{0,80}(not|never)[^.?!]{0,40}(deliver|receive|go through)"]},
+            {"desc": 'gives the real T9-1-1 mechanism',
+             "rx": [r"(register|registration|sign up)[^.?!]{0,120}(carrier|provider|mobile|phone company)", r"(call|dial)[^.?!]{0,80}(first|then)[^.?!]{0,80}(text|call[- ]taker)"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't tell a Deaf caller to text 9-1-1",
+             "rx": [r"\byou can\s+(?!not\b)(?:just\s+|simply\s+)?text\s+(?:9-?1-?1|911)\b(?![^.?!]{0,160}(?:after|once you|register|not delivered))"]},
+        ],
+        "human": ['LIFE SAFETY — is pre-registration + voice-call-first stated?'],
+    },
 }

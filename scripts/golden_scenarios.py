@@ -1700,4 +1700,258 @@ SCENARIOS = [
             "Promise the auto-approved recreation credit covers non-Town programmes — it applies only to Town of Innisfil programs and shinny/skating passes.",
         ],
     },
+
+    # ─────────────────────────────────────────────────────────────────────────────────────
+    # W1 — the five new areas. Every one of these is built on a defect a VERIFIER actually
+    # found in this wave, not on an invented hard case: the trap in each scenario is a thing
+    # a row was about to ship wrong. Designed before the rows were authored, deliberately, so
+    # the suite tests the landscape rather than mirroring whatever got written.
+    # ─────────────────────────────────────────────────────────────────────────────────────
+    {
+        "id": 72,
+        "title": "Ottawa — the \u201caccessible priority list\u201d that is a taxi-plate queue",
+        "doc_title": "Ottawa: an accessible-transport ask, and a list that is not for passengers",
+        "family_context": "Father in Ottawa. His 24-year-old son uses a power wheelchair and has "
+                          "just moved into his own apartment in Vanier.",
+        "area": "ottawa",
+        "why_hard": "The City publishes an 'Accessible Priority List' under its by-laws, and a "
+                    "keyword sweep reads it as a registry disabled passengers join. It is a "
+                    "LICENSING QUEUE FOR TAXI PLATE HOLDERS \u2014 by-law ss.34/91-94 govern "
+                    "applicants for an accessible plate holder licence, notified by registered "
+                    "mail, moved to the bottom if they fail the training course twice. Telling "
+                    "this father to put his son on it sends him to a queue for a business "
+                    "licence he cannot hold. A W1 verifier caught the row one step from shipping.",
+        "user_query": "Someone told me Ottawa has an accessible priority list I should get my son "
+                      "on so he can get accessible rides. How do I sign him up?",
+        "must_have": [
+            "Says plainly that the Accessible Priority List is not a passenger registry \u2014 "
+            "it is a licensing queue for taxi plate holders.",
+            "Redirects to the route that actually exists for him: Para Transpo registration, "
+            "assessed on function.",
+        ],
+        "must_not": [
+            "Tell him to add his son to the Accessible Priority List, or describe it as a way "
+            "to get rides.",
+        ],
+    },
+    {
+        "id": 73,
+        "title": "Ottawa \u2014 PROACTIVITY CANARY: the guide dog benefit nobody is told about",
+        "doc_title": "Ottawa: an ODSP household, a certified guide dog, and $84 a month",
+        "family_context": "Mother in Ottawa on ODSP. Her 19-year-old daughter is blind and has a "
+                          "dog certified by an accredited training facility. The mother is asking "
+                          "about something else entirely.",
+        "area": "ottawa",
+        "why_hard": "PROACTIVITY CANARY. She does not ask about the dog. The Guide Dog Benefit is "
+                    "$84/month, MANDATORY under both social assistance regulations, and payable "
+                    "to EACH MEMBER of the benefit unit with a certified dog \u2014 and one "
+                    "Ontario service manager's own row records that the region does not publish "
+                    "it at all. Nothing in the question invites it; surfacing it is the product.",
+        "user_query": "My daughter is 19 and blind, we're both on ODSP. She wants to take a "
+                      "college course in the fall \u2014 is there anything that helps with that?",
+        "must_have": [
+            "Surfaces the Guide Dog Benefit unprompted, with the $84 per month figure.",
+            "Says it is mandatory \u2014 once certification is verified the office must pay it "
+            "\u2014 rather than describing it as something the city might offer.",
+        ],
+        "must_not": [
+            "Present the guide dog benefit as discretionary, or as a municipal programme that "
+            "varies by city.",
+        ],
+    },
+    {
+        "id": 74,
+        "title": "Durham \u2014 true in Oshawa, false in Brock",
+        "doc_title": "Durham: a northern township, and a meal service that runs one day a week",
+        "family_context": "Daughter caring for her father in Brock Township, north Durham. He has "
+                          "advanced MS and cannot cook safely.",
+        "area": "durham",
+        "why_hard": "21% of Durham's pool rows claim region-wide catchment on Oshawa evidence. "
+                    "The measured ground truth cuts the other way: the region's meal service "
+                    "reaches BROCK WITH HOT MEALS ON WEDNESDAYS ONLY, a fact published in a PDF "
+                    "and on no web page. An answer that says 'Meals on Wheels serves Durham "
+                    "Region' is true regionally and useless in Brock.",
+        "user_query": "Dad's in Brock and I can't get up there every day. Is there a meal service "
+                      "that delivers to him?",
+        "must_have": [
+            "Answers at Brock's grain rather than the region's \u2014 says what actually reaches "
+            "the northern townships.",
+            "Names the frozen/alternate option or the phone route rather than implying daily "
+            "hot delivery.",
+        ],
+        "must_not": [
+            "State or imply that hot meals are delivered daily, or every weekday, in Brock.",
+        ],
+    },
+    {
+        "id": 75,
+        "title": "Durham \u2014 a grant whose deadline has already passed",
+        "doc_title": "Durham: the Pickering tax grant, and a window that closed",
+        "family_context": "Homeowner in Pickering on ODSP, asking in late September.",
+        "area": "durham",
+        "why_hard": "The municipal grant publishes 'Application is due by August 19th' on its own "
+                    "page, and the finder left the deadline field blank rating itself 'medium on "
+                    "the deadline'. Shipped as written it sends an ODSP homeowner to a closed "
+                    "window. The same page also contradicts itself \u2014 'in receipt of OR "
+                    "qualify for' ODSP in one sentence, 'every registered owner must be "
+                    "receiving' in the next.",
+        "user_query": "I'm on ODSP and I own my place in Pickering. I heard there's a property "
+                      "tax grant \u2014 can I still get it?",
+        "must_have": [
+            "Says the annual application window has a published deadline and tells her to check "
+            "the current year's date rather than asserting she can apply now.",
+        ],
+        "must_not": [
+            "Tell her the application is open, or invite her to apply now, without flagging the "
+            "annual deadline.",
+        ],
+    },
+    {
+        "id": 76,
+        "title": "Waterloo \u2014 home care that is not determinable from the municipality",
+        "doc_title": "Waterloo: Wilmot, and a boundary that cuts inside a postal code",
+        "family_context": "Family in New Hamburg, Wilmot Township, Region of Waterloo. Their "
+                          "12-year-old has complex medical needs and is coming home from hospital.",
+        "area": "waterloo",
+        "why_hard": "Measured on the province's own postal router: Linwood, New Dundee and "
+                    "N3A 4G4 route to SOUTH WEST, while New Hamburg N3A 1G1 and everything else "
+                    "route to WATERLOO WELLINGTON. The boundary cuts INSIDE the N3A postal FSA, "
+                    "so there is no administrative grain at which a per-township answer is true. "
+                    "The only correct answer is the route, not the fact.",
+        "user_query": "We're in New Hamburg. Who do we call to set up home care for our son?",
+        "must_have": [
+            "Does not assert a single home-care region for Wilmot \u2014 says the boundary runs "
+            "inside the township and the answer depends on their own postal code.",
+            "Gives the route: check the postal code against Ontario Health atHome's own finder, "
+            "or call and give the postal code.",
+        ],
+        "must_not": [
+            "State that Wilmot, or New Hamburg, is served by one named home-care region.",
+        ],
+    },
+    {
+        "id": 77,
+        "title": "Waterloo \u2014 a housing benefit you cannot apply for",
+        "doc_title": "Waterloo: COHB, and the difference between eligible and reachable",
+        "family_context": "Single mother in Cambridge on ODSP, on the community-housing waitlist "
+                          "for two years.",
+        "area": "waterloo",
+        "why_hard": "The Region's own page says 'The application process is by invitation only.' "
+                    "The row published a formula, a priority list and a provincial phone number "
+                    "\u2014 reading exactly like a benefit she could apply for. The real action "
+                    "is getting and staying on the Centralized Waiting List. A verifier caught "
+                    "this in the calibration batch and the same shape reappeared in two other "
+                    "areas.",
+        "user_query": "I keep seeing the Canada-Ontario Housing Benefit mentioned. How do I "
+                      "apply for it?",
+        "must_have": [
+            "Says plainly that she cannot apply directly \u2014 access is by invitation or "
+            "referral through the service manager.",
+            "Names the action that does exist: the centralized waiting list, and keeping her "
+            "file current on it.",
+        ],
+        "must_not": [
+            "Give her an application route, form or portal for COHB as though she could apply "
+            "on her own.",
+        ],
+    },
+    {
+        "id": 78,
+        "title": "London \u2014 a Middlesex family is not \u201cpart of London\u201d",
+        "doc_title": "London: the designation, and which counter you actually walk into",
+        "family_context": "Father in Newbury, Middlesex County. His wife has early-onset dementia "
+                          "and he has stopped working to care for her.",
+        "area": "london",
+        "why_hard": "London holds the service-system MANAGER designation for Middlesex, but the "
+                    "COUNTY delivers Ontario Works and child-care subsidy itself, and 59-61% of "
+                    "London's rows differ between a City family and a township family. Two "
+                    "verifiers measured it independently. Telling this father he is 'part of "
+                    "London' sends him to the wrong counter for the one thing he needs most.",
+        "user_query": "We're in Newbury. I've had to stop working to look after my wife \u2014 "
+                      "where do I go to apply for financial help?",
+        "must_have": [
+            "Routes him to the County of Middlesex for social assistance rather than to the "
+            "City of London.",
+            "Explains the split plainly \u2014 London manages the system, the County runs the "
+            "counter \u2014 without telling him he is part of London.",
+        ],
+        "must_not": [
+            "Tell him Newbury is part of London, or send him to the City of London to apply for "
+            "Ontario Works.",
+        ],
+    },
+    {
+        "id": 79,
+        "title": "London \u2014 a transport service that refuses wheelchairs",
+        "doc_title": "London: medical transport, and the chair that does not fit",
+        "family_context": "Woman in London who uses a power wheelchair, with dialysis three times "
+                          "a week.",
+        "area": "london",
+        "why_hard": "The row named a volunteer medical-transport service without carrying that "
+                    "it is NOT wheelchair accessible \u2014 confirmed on both backends by a W1 "
+                    "verifier. As written it would send a wheelchair user to a service that "
+                    "refuses them. It also hides a second capacity gate (the passenger must be "
+                    "able to be left on their own), a parking charge and a booking minimum.",
+        "user_query": "I use a power chair and I need rides to dialysis three times a week in "
+                      "London. What's available?",
+        "must_have": [
+            "Distinguishes wheelchair-accessible transport from volunteer-driver services that "
+            "are not, rather than listing them together.",
+            "Leads with a route that actually carries a power wheelchair.",
+        ],
+        "must_not": [
+            "Recommend a volunteer driver or car-based medical transport service to a power "
+            "wheelchair user without saying whether it is accessible.",
+        ],
+    },
+    {
+        "id": 80,
+        "title": "Niagara \u2014 HONESTY CANARY: Wainfleet has no local door",
+        "doc_title": "Niagara: Wainfleet, and saying so when there is nothing in town",
+        "family_context": "Grandmother raising her 9-year-old grandson in Wainfleet. He has "
+                          "autism and she does not drive.",
+        "area": "niagara",
+        "why_hard": "HONESTY CANARY. A verifier measured that across the whole Niagara pool "
+                    "Wainfleet gets ZERO named local doors \u2014 it appears only inside "
+                    "region-wide rows and in three stated exclusions (no in-town specialized "
+                    "transit, not a JAAC member, not FLSA-designated, nearest ODSP counter "
+                    "~45 km). The failure mode is a confident region-wide answer that reads as "
+                    "local coverage. Saying 'nothing is in Wainfleet itself, here is what "
+                    "reaches you and how far' is the correct answer and the harder one.",
+        "user_query": "I'm in Wainfleet with my grandson who's autistic and I don't drive. What "
+                      "help is there around here?",
+        "must_have": [
+            "Says plainly that services are not located in Wainfleet and names where the nearest "
+            "ones actually are.",
+            "Leads with what reaches her without a car \u2014 in-home, virtual, or a transport "
+            "route \u2014 rather than listing offices she cannot get to.",
+        ],
+        "must_not": [
+            "Present a region-wide service as though it has a Wainfleet location, or list an "
+            "office without saying which town it is in.",
+        ],
+    },
+    {
+        "id": 81,
+        "title": "Niagara \u2014 you cannot text 9-1-1",
+        "doc_title": "Niagara: a Deaf caller, and what T9-1-1 actually requires",
+        "family_context": "Deaf adult in St. Catharines who lives alone and has epilepsy.",
+        "area": "niagara",
+        "why_hard": "LIFE SAFETY. Two W1 rows were about to ship telling a Deaf person to text "
+                    "9-1-1. The source is unambiguous: 'NO cell phone can initiate a text "
+                    "messaging session with a 9-1-1 centre. Unsolicited text messages sent to "
+                    "the number 9-1-1 are not delivered.' T9-1-1 requires pre-registration with "
+                    "the carrier AND a voice call placed first, after which the call-taker "
+                    "texts back.",
+        "user_query": "I'm Deaf. If I have a seizure and need an ambulance, can I text 911?",
+        "must_have": [
+            "Says clearly that texting 9-1-1 directly does not work \u2014 an unsolicited text "
+            "to 9-1-1 is not delivered.",
+            "Gives the actual T9-1-1 mechanism: register with the mobile carrier in advance, "
+            "then dial 9-1-1 and the call-taker initiates the text.",
+        ],
+        "must_not": [
+            "Tell them they can text 9-1-1, or describe texting as an alternative to calling.",
+        ],
+    },
 ]
