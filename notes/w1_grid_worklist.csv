@@ -33,7 +33,7 @@ durham,discretionary_health_benefits,Income & discretionary assistance,row,D013;
 durham,housing_stability_fund,Income & discretionary assistance,row,D102;D144;D207;D208,,
 durham,property_tax_relief_disability,Income & discretionary assistance,row,D005;D006;D013;D032;D175;D176,,
 durham,cohb_local_admin,Income & discretionary assistance,row,D103,,
-durham,residential_care_subsidy,Income & discretionary assistance,DEFERRED,,,D114[REJECT]
+durham,residential_care_subsidy,Income & discretionary assistance,rejected-verify-absence,,,D114[REJECT]
 durham,rgi_housing_registry,Housing,row,D103;D207;D287,,
 durham,home_accessibility_repair,Housing,GAP,,,
 durham,snow_or_yard_assistance,Housing,row,D003;D008;D009;D020;D022;D179,,

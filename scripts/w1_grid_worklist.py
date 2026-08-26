@@ -57,8 +57,16 @@ def main():
             elif any(v == "EDIT" for _, v in other):
                 d = "edit-covers-it"          # folds into a carried row; the cell IS answered
                 note = ";".join(f"{c_}[{v}]" for c_, v in other if v == "EDIT")
+            elif any(v == "REJECT" for _, v in other):
+                # ⚠ NOT the same as deferred. A REJECT was verified and did not survive — often
+                # because the service ENDED, which makes the cell a verified-absence rather than
+                # a thing to go and find. Lumping it in with never-verified rows sends someone
+                # hunting for a programme a verifier has already established is gone.
+                d = "rejected-verify-absence"
+                note = ";".join(f"{c_}[{v}]" for c_, v in other if v == "REJECT")
+                gaps[area].append((c["id"], d))
             elif other:
-                d = "DEFERRED"                # found, but cut from the verified subset
+                d = "DEFERRED"                # found, never verified — cut from the subset
                 note = ";".join(f"{c_}[{v}]" for c_, v in other[:4])
                 gaps[area].append((c["id"], d))
             else:
@@ -85,7 +93,11 @@ def main():
         g = gaps[area]
         dfr = [c for c, k in g if k == "DEFERRED"]
         hol = [c for c, k in g if k == "GAP"]
-        print(f"  {area:<9} deferred {len(dfr)}  ·  real gap {len(hol)}")
+        rej = [c for c, k in g if k == "rejected-verify-absence"]
+        print(f"  {area:<9} deferred {len(dfr)}  ·  real gap {len(hol)}  ·  rejected {len(rej)}")
+        if rej:
+            print(f"      REJECTED (verified and did not survive — disposition as an ABSENCE, "
+                  f"do not go hunting): {', '.join(rej)}")
         if dfr:
             print(f"      DEFERRED (found, cut from the subset — pull from the deferred pile): "
                   f"{', '.join(dfr)}")
