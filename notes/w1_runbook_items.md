@@ -2380,3 +2380,20 @@ the version segment and re-read.**
 **And a companion trap on the same host:** e-Laws served **byte-identical 54,247-byte SPA shells
 for two different regulations**. Every e-Laws "LOADED-OK (curl)" in the register is a
 misleading-200 — the shell is the same regardless of which law you asked for.
+
+## 135. I repeated method item 119's mistake: `git add` on a directory, mid-write
+
+**2026-08-28.** Method item 119 records that `git add -- notes/w1_pool/` swept 13 in-flight
+finder files, and sharpens the rule to "name FILES, not directories". While ten authoring agents
+were mid-run I ran `git add -- notes/w1_pool/authoring/` and committed a staging file **nine rows
+behind its working tree**. The agent noticed and said so.
+
+**No work was lost** — the working tree is authoritative and the next commit captures it — but
+the commit is a snapshot of a file nobody had finished writing, which is exactly the state that
+makes a later `git show` misleading.
+
+**The rule was right and I did not follow it.** The sharper form: **while agents are writing,
+commit nothing in their output directory at all.** Naming files individually is not enough
+protection when the files themselves are still growing; the only safe commit is after the last
+agent reports. If an interim safety commit is genuinely wanted, say in the message that the
+files are mid-write.
