@@ -212,4 +212,83 @@ LOCAL MULTI-PROGRAM INTERACTION RULES
 LOCAL RESOURCES
 ==============================================================================
 
-# local_resources (0 rows)
+# local_resources (5 rows)
+
+--- loc_dsohnr (Developmental Services Ontario Hamilton Niagara Region)
+  resource_id: loc_dsohnr
+  name: Developmental Services Ontario Hamilton Niagara Region
+  short_name: DSOHNR
+  plain_language_summary: DSOHNR is the regional front door to Ontario-funded adult developmental services. You apply here (from age 16, confirmed at 18) to be found eligible — which is what unlocks Passport funding and adult supports. It's the local office of the province-wide DSO system.
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: dso_region
+  serves_municipalities: Hamilton|Haldimand|Norfolk|Brant|Fort Erie|Grimsby|Lincoln|Niagara Falls|Niagara-on-the-Lake|Pelham|Port Colborne|St. Catharines|Thorold|Wainfleet|Welland|West Lincoln
+  administers_programs: prog_dso
+  address: 140 King St E, Suite 4, Hamilton, ON L8N 1B2
+  phone: 1-877-376-4674
+  overview_url, intake_url, contact_url: https://dsohnr.ca/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_passport_hn (Passport Hamilton Niagara)
+  resource_id: loc_passport_hn
+  name: Passport Hamilton Niagara
+  short_name: Passport HN
+  plain_language_summary: Passport HN runs the Passport funding program locally — the money adults with a developmental disability can use for community participation, respite, and caregiver relief. Once DSO confirms eligibility, this is the office that helps set up and manage your Passport funding.
+  resource_type: program_administrator
+  jurisdiction: local_on
+  geography_type: dso_region
+  serves_municipalities: Hamilton|Haldimand|Norfolk|Brant|Fort Erie|Grimsby|Lincoln|Niagara Falls|Niagara-on-the-Lake|Pelham|Port Colborne|St. Catharines|Thorold|Wainfleet|Welland|West Lincoln
+  administers_programs: prog_passport_baseline|prog_passport_full
+  parent_org: Contact Hamilton
+  address: 140 King St E, Suite 4, Hamilton, ON L8N 1B2
+  phone: 1-866-288-9659
+  overview_url, intake_url, contact_url: https://passporthn.ca/
+  last_verified_date: 2026-06-02
+  confidence: high
+
+--- loc_oh_athome_hnhb (Ontario Health atHome (Hamilton Niagara Haldimand Brant))
+  resource_id: loc_oh_athome_hnhb
+  name: Ontario Health atHome (Hamilton Niagara Haldimand Brant)
+  short_name: OH atHome (HNHB)
+  plain_language_summary: Ontario Health atHome arranges government-funded home and community care — personal support, nursing, and therapy at home, plus help getting into long-term care. The HNHB office is the one that serves Hamilton.
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: oh_athome_region
+  serves_municipalities: Hamilton|Haldimand|Norfolk|Brant|Burlington|Fort Erie|Grimsby|Lincoln|Niagara Falls|Niagara-on-the-Lake|Pelham|Port Colborne|St. Catharines|Thorold|Wainfleet|Welland|West Lincoln
+  address: 211 Pritchard Road, Unit 1, Hamilton, ON L8J 0G5
+  phone: 1-833-515-1234
+  overview_url: https://ontariohealthathome.ca/region/hamilton-niagara-haldimand-brant/
+  contact_url: https://ontariohealthathome.ca/contact/
+  last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_bethesda (Bethesda Services)
+  resource_id: loc_bethesda
+  name: Bethesda Services
+  short_name: Bethesda
+  plain_language_summary: Bethesda is a long-running not-for-profit (since 1937) delivering autism (OAP) services, children's behaviour services, clinical ABA, and autism respite and camps for children and youth. It serves the Hamilton area from a Niagara base.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Hamilton|Brant|Haldimand|Norfolk|Fort Erie|Grimsby|Lincoln|Niagara Falls|Niagara-on-the-Lake|Pelham|Port Colborne|St. Catharines|Thorold|Wainfleet|Welland|West Lincoln
+  overview_url, contact_url: https://www.bethesdaservices.com/
+  intake_url: https://www.bethesdaservices.com/en/youth/home
+  last_verified_date: 2026-06-02
+  confidence: medium
+
+--- loc_mch_autism_program (McMaster Children's Hospital Autism Program)
+  resource_id: loc_mch_autism_program
+  name: McMaster Children's Hospital Autism Program
+  short_name: MCH Autism Program (OAP)
+  plain_language_summary: McMaster Children's Hospital delivers Ontario Autism Program (OAP) services locally — free Foundational Family Services, Caregiver-Mediated Early Years, Entry to School, and school support, plus fee-based clinical therapy. Provincial OAP intake is through AccessOAP; this is who delivers it in the Hamilton region.
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: ctc_catchment
+  serves_municipalities: Hamilton|Burlington|Brant|Haldimand|Norfolk|Fort Erie|Grimsby|Lincoln|Niagara Falls|Niagara-on-the-Lake|Pelham|Port Colborne|St. Catharines|Thorold|Wainfleet|Welland|West Lincoln
+  parent_org: Hamilton Health Sciences / McMaster Children's Hospital
+  address: 325 Wellington St N, Hamilton, ON L8L 0A4 (at RJCHC)
+  phone: 905-521-2100 ext. 78972
+  overview_url, contact_url: https://www.hamiltonhealthsciences.ca/mcmaster-childrens-hospital/areas-of-care/autism-program/
+  last_verified_date: 2026-06-02
+  confidence: high

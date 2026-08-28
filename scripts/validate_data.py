@@ -393,9 +393,6 @@ SERVICE_SYSTEM_ROLES = {
 # a reason. Keep the list short: a token here is a catchment X2/X3 cannot join, so it is a
 # hole in the check, not a convenience.
 NON_MUNICIPALITY_CATCHMENT_TOKENS = {
-    "Niagara": "the Niagara REGION as a whole, on bodies whose catchment predates onboarding "
-               "it municipality-by-municipality. Replace with the 12 lower-tier names when "
-               "Niagara is covered.",
     "Haldimand": "Haldimand County — out of scope; named on regional bodies so the row states "
                  "its real catchment. MMAH spells the municipality 'Haldimand County'.",
     "Norfolk": "Norfolk County — out of scope; same reason and same spelling caveat.",

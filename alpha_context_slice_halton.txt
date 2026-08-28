@@ -1359,7 +1359,7 @@ LOCAL RESOURCES
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: oh_athome_region
-  serves_municipalities: Hamilton|Niagara|Haldimand|Norfolk|Brant|Burlington
+  serves_municipalities: Hamilton|Haldimand|Norfolk|Brant|Burlington|Fort Erie|Grimsby|Lincoln|Niagara Falls|Niagara-on-the-Lake|Pelham|Port Colborne|St. Catharines|Thorold|Wainfleet|Welland|West Lincoln
   address: 211 Pritchard Road, Unit 1, Hamilton, ON L8J 0G5
   phone: 1-833-515-1234
   overview_url: https://ontariohealthathome.ca/region/hamilton-niagara-haldimand-brant/
@@ -1403,7 +1403,7 @@ LOCAL RESOURCES
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: ctc_catchment
-  serves_municipalities: Hamilton|Burlington|Brant|Niagara|Haldimand|Norfolk
+  serves_municipalities: Hamilton|Burlington|Brant|Haldimand|Norfolk|Fort Erie|Grimsby|Lincoln|Niagara Falls|Niagara-on-the-Lake|Pelham|Port Colborne|St. Catharines|Thorold|Wainfleet|Welland|West Lincoln
   parent_org: Hamilton Health Sciences / McMaster Children's Hospital
   address: 325 Wellington St N, Hamilton, ON L8L 0A4 (at RJCHC)
   phone: 905-521-2100 ext. 78972

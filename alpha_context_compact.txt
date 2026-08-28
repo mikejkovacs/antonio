@@ -21381,7 +21381,7 @@ LOCAL RESOURCES (LOCAL TIER)
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: dso_region
-  serves_municipalities: Hamilton|Niagara|Haldimand|Norfolk|Brant
+  serves_municipalities: Hamilton|Haldimand|Norfolk|Brant|Fort Erie|Grimsby|Lincoln|Niagara Falls|Niagara-on-the-Lake|Pelham|Port Colborne|St. Catharines|Thorold|Wainfleet|Welland|West Lincoln
   administers_programs: prog_dso
   address: 140 King St E, Suite 4, Hamilton, ON L8N 1B2
   phone: 1-877-376-4674
@@ -21397,7 +21397,7 @@ LOCAL RESOURCES (LOCAL TIER)
   resource_type: program_administrator
   jurisdiction: local_on
   geography_type: dso_region
-  serves_municipalities: Hamilton|Niagara|Haldimand|Norfolk|Brant
+  serves_municipalities: Hamilton|Haldimand|Norfolk|Brant|Fort Erie|Grimsby|Lincoln|Niagara Falls|Niagara-on-the-Lake|Pelham|Port Colborne|St. Catharines|Thorold|Wainfleet|Welland|West Lincoln
   administers_programs: prog_passport_baseline|prog_passport_full
   parent_org: Contact Hamilton
   address: 140 King St E, Suite 4, Hamilton, ON L8N 1B2
@@ -21414,7 +21414,7 @@ LOCAL RESOURCES (LOCAL TIER)
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: oh_athome_region
-  serves_municipalities: Hamilton|Niagara|Haldimand|Norfolk|Brant|Burlington
+  serves_municipalities: Hamilton|Haldimand|Norfolk|Brant|Burlington|Fort Erie|Grimsby|Lincoln|Niagara Falls|Niagara-on-the-Lake|Pelham|Port Colborne|St. Catharines|Thorold|Wainfleet|Welland|West Lincoln
   address: 211 Pritchard Road, Unit 1, Hamilton, ON L8J 0G5
   phone: 1-833-515-1234
   overview_url: https://ontariohealthathome.ca/region/hamilton-niagara-haldimand-brant/
@@ -21518,7 +21518,7 @@ LOCAL RESOURCES (LOCAL TIER)
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
-  serves_municipalities: Hamilton|Niagara|Brant|Haldimand|Norfolk
+  serves_municipalities: Hamilton|Brant|Haldimand|Norfolk|Fort Erie|Grimsby|Lincoln|Niagara Falls|Niagara-on-the-Lake|Pelham|Port Colborne|St. Catharines|Thorold|Wainfleet|Welland|West Lincoln
   overview_url, contact_url: https://www.bethesdaservices.com/
   intake_url: https://www.bethesdaservices.com/en/youth/home
   last_verified_date: 2026-06-02
@@ -21620,7 +21620,7 @@ LOCAL RESOURCES (LOCAL TIER)
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: ctc_catchment
-  serves_municipalities: Hamilton|Burlington|Brant|Niagara|Haldimand|Norfolk
+  serves_municipalities: Hamilton|Burlington|Brant|Haldimand|Norfolk|Fort Erie|Grimsby|Lincoln|Niagara Falls|Niagara-on-the-Lake|Pelham|Port Colborne|St. Catharines|Thorold|Wainfleet|Welland|West Lincoln
   parent_org: Hamilton Health Sciences / McMaster Children's Hospital
   address: 325 Wellington St N, Hamilton, ON L8L 0A4 (at RJCHC)
   phone: 905-521-2100 ext. 78972
