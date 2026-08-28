@@ -1,6 +1,6 @@
 ---
 name: ontario-expansion-prereqs
-description: "SCOPE IS 12 AREAS = 76.1% of Ontario. AS OF 2026-08-20: W0 COMPLETE — all six covered areas at/near the bar and LIVE. Three deploys shipped+wire-verified: Toronto corrections ($3.34) · Toronto row build 37→84 rows + core (gate ~$15) · the four-area TIER-1 wave (178 rows + CDCP core fix, full gate PASSED ~$15.1, Barrie probe cold-wrote 301,321 = core+slice exact). Slices 49-67K, prefixes ≤303K. TIER-2 SHELVES (~193 verified items, 4 files) = the retrieval forcing function — owner chose fork A. DECIDED 2026-08-20: RETRIEVAL BEFORE W1 (SESSION R1 block in the plan, paste-ready); W1 unblocks when the full-vs-retrieval diff is green. Anchor: notes/w0p2b_session_state.md."
+description: "SCOPE IS 12 AREAS = 76.1% of Ontario. W0 COMPLETE. **W1 (Ottawa · Durham · Waterloo · London · Niagara) IS DEEP IN FLIGHT as of 2026-08-28** — 776 SHIP-class rows verified across 895 verdicts, coverage grid CLOSED at 150/150, 10 golden scenarios with paired probes, URL de-dup shipped and proven lossless. NOT yet authored into data/ — all five areas still show 0 programs. ⚠ R1 did NOT build retrieval: it measured index+fetch as COSTING MORE ($0.088 vs $0.061/turn) and retired the slice-size trigger. Remaining: author 776 rows + 21 symmetry cells + Hamilton's missing CMSM row → regenerate → TWO GATES (~$45-54, measured, owner stop point) → ship. Anchors: notes/w1_session_state.md, notes/w1_verification_calibration.md."
 metadata: 
   node_type: memory
   type: project
@@ -390,3 +390,26 @@ plus 5 sibling-analogue gap rows and two live-wrongness crosswalk corrections.
 3. **Run `scripts/audit_sibling_analogues.py` per area.** It found 5 real gaps in the six covered
    areas that every prior sweep missed — and its own first version had a false-absence blind spot,
    now fixed, which is why it prints the nearest-named local rows under every flag.
+
+---
+
+## W1 STATE, 2026-08-28 (this supersedes the "retrieval before W1" line above)
+
+**R1 ran and decided NOT to build retrieval.** It measured index+fetch at **$0.088/warm turn
+against today's $0.061** — the second pass re-reads the cached prefix, and that read is larger
+than everything the split removed — and **retired the 50K slice-size trigger**. The live trigger
+is core past ~300K from fed/prov depth; core is ~233K. So W1 was never blocked on a retrieval
+diff, and the budget question was resolved by de-duplication instead.
+
+**Done:** 895 verdicts / 776 SHIP-class rows · grid 150/150 · scenarios 72-81 with paired probes
+(52 probes all behaving) · URL de-duplication shipped, proven lossless across 2,630 rows, worth
+43 tok/row and 6,285 tokens off core · every area inside the 120K slice budget (ottawa 128 rows,
+durham 159, waterloo 161, niagara 161, london 167).
+
+**Not done:** the rows are still in `notes/w1_pool/<area>/<area>_pool_v2.csv` and **not in
+`data/`**. Also outstanding: the 21 (area × service-system) symmetry cells, Hamilton's missing
+`cmsm` body row, and the ~469 deliberately-deferred rows.
+
+**Measured, and load-bearing for planning:** verification costs **7,629 agent tokens/row**; two
+gates cost **~$45-54**, not the brief's ~$10; ~380-469 verified rows stay deferred under the
+ship-157-per-area option. See [[verification-is-editing]] and [[ingest-shape-blindness]].
