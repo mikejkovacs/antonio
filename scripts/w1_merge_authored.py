@@ -57,7 +57,10 @@ def main():
             batch = f.name.replace(f"_{table}.csv", "")
             got = list(csv.DictReader(f.open(encoding="utf-8")))
             if not got:
-                warnings.append(f"{f.name}: empty")
+                # Header-only is a normal outcome: a batch can legitimately produce no rows for
+                # one table. Say which, so it does not read as a failed write.
+                warnings.append(f"{f.name}: header only, 0 rows — fine if this batch authored "
+                                f"nothing for this table, a lost file if not")
                 continue
             # 1. COLUMN SET must match exactly. A missing column silently blanks a served field;
             #    an extra one is a schema invention that validate_data will reject downstream.
@@ -84,8 +87,18 @@ def main():
                 #    A warning, not an error: two genuinely different programmes can share a name.
                 k = norm(r.get("name"))
                 if k and k in live_names:
-                    warnings.append(f"{f.name}: {rid} name matches live {live_names[k]} — "
-                                    f"extend that row's catchment instead of authoring a duplicate?")
+                    # ⚠ NOT always a duplicate, and the distinction matters. A `local_on` row
+                    # naming the LOCAL DELIVERY of a `provincial_on` programme is correct
+                    # modelling, not duplication — measured on prog_durham_icd against the
+                    # province-wide prog_icdp, which carries no municipalities at all. Say which
+                    # shape this is so a reviewer does not collapse a real local row.
+                    live_j = {r2["jurisdiction"] for r2 in live if r2[idcol] in live_names[k]}
+                    shape = ("local delivery of a province-wide row — likely CORRECT, check the "
+                             "provincial row is still the entitlement"
+                             if "provincial_on" in live_j and r.get("jurisdiction") == "local_on"
+                             else "possible duplicate — extend that row's catchment instead?")
+                    warnings.append(f"{f.name}: {rid} name matches live {live_names[k]} "
+                                    f"({shape})")
                 if k:
                     seen_names[k].append(rid)
                 # 4. MUNICIPALITY SPELLING. A misspelt name silently NARROWS a catchment, which
