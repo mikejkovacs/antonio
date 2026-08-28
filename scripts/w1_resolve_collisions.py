@@ -21,12 +21,20 @@ different places (W103 carried another organisation's phone number for weeks).
 import argparse
 import collections
 import csv
+import re
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 STAGE = ROOT / "notes" / "w1_pool" / "authoring"
 IDCOL = {"programs": "program_id", "local_resources": "resource_id"}
+
+
+def norm(s):
+    """Loose name key — same helper the merge tool uses, kept local so this script stands alone."""
+    s = re.sub(r"\(.*?\)", " ", (s or "").lower())
+    s = re.sub(r"\b(the|inc|of|and|a|for|city|region|regional|municipality)\b", " ", s)
+    return re.sub(r"[^a-z0-9]+", "", s)
 
 
 def filled(r):
@@ -66,6 +74,27 @@ def main():
             if len(cats) > 1:
                 print(f"  ⚠ THE TWO VERSIONS DISAGREE ON CATCHMENT — {cats}. Keeping the fuller "
                       f"row silently picks one; check which is right before applying.")
+            # ⚠ AN ID COLLISION IS NOT PROOF OF A DUPLICATE, and treating it as one nearly cost
+            # a real service. Durham's two batches both used `loc_ontario_shores_dual_diagnosis`
+            # — one for the in-person Whitby team, one for the VIRTUAL OUTREACH arm that reaches
+            # the northern townships, with a different identification cutoff. Two agents reached
+            # for the same obvious id for two different things. The authoring agent caught it and
+            # renamed its own row; had it not, `--apply` would have deleted a service the north
+            # depends on.
+            #
+            # So --apply now refuses whenever the NAMES differ materially. Same id + different
+            # name is the signature of two entities, not two drafts, and the fix there is a
+            # rename, not a deletion.
+            names = [(r.get("name") or "").strip().lower() for _f, r in hits]
+            same_thing = len({norm(n) for n in names}) == 1
+            if not same_thing:
+                print(f"  ⚠ THE NAMES DIFFER — possibly TWO ENTITIES sharing an id rather than "
+                      f"two drafts of one. If so RENAME one; do not drop either. Read both.")
+                for n in names:
+                    print(f"        {n[:96]}")
+                if a.apply:
+                    print("        (skipped by --apply)")
+                continue
             if a.apply:
                 for i, (f, r) in enumerate(hits):
                     if i == best_i:
@@ -77,6 +106,12 @@ def main():
                         w = csv.DictWriter(fh, fieldnames=cols, lineterminator="\n")
                         w.writeheader(); w.writerows(keep)
                     dropped += 1
+    print("\n  Note: --apply fires ONLY where the two names match exactly. It over-refuses by "
+          "design — it will decline on pairs that are genuinely one programme written up twice, "
+          "which costs a minute of reading. The opposite bias cost a real service: two Durham "
+          "batches both used loc_ontario_shores_dual_diagnosis, one for the in-person Whitby "
+          "team and one for the VIRTUAL OUTREACH arm serving the northern townships, and "
+          "auto-dropping would have deleted the north's only door.")
     print(f"\n  {total} collision(s)"
           + (f"; dropped {dropped} duplicate row(s)" if a.apply else "; nothing changed (add --apply)"))
     return 0
