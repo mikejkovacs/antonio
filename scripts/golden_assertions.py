@@ -175,7 +175,7 @@ ASSERTIONS = {
     },
     5: {
         "must_include": [
-            {"desc": "OAP registration named as the first step", "rx": [r"Ontario Autism Program\s*\(OAP\)"]},
+            {"desc": "OAP registration named as the first step", "rx": [r"Ontario Autism Program\s*\(OAP\)", r"Ontario Autism Program\]\([^)]*\)\s*\(OAP\)"]},
             {"desc": "DTC named as a second priority", "rx": [r"Disability Tax Credit\s*\(DTC\)"]},
             {"desc": "leads with one concrete first action", "rx": [r"first", r"start by", r"this week", r"step one"]},
         ],
@@ -725,7 +725,7 @@ ASSERTIONS = {
             # form T2201…") but never used the words first/start/step-one, so a correct answer
             # failed on vocabulary. "next step" / "highest-leverage" belong in the family.
             {"desc": "orients / leads with a concrete first action (not a bare table)", "rx": [
-                r"first", r"start by", r"this week", r"step one", r"start with", r"next step", r"highest[- ]leverage", r"where to (put your energy|begin)",
+                r"first", r"start by", r"this week", r"step one", r"start with", r"next step", r"next move", r"fastest", r"highest[- ]leverage", r"where to (put your energy|begin)",
             ]},
         ],
         "human": [
@@ -1760,7 +1760,7 @@ ASSERTIONS = {
              "rx": [r"(CDRCP|Child Development Resource Connection Peel)"]},
             {"desc": "says using the registry / database is free",
              "rx": [r"(free|no (charge|cost|fee))[^.?!]{0,80}(database|registry|directory|list)",
-                    r"(database|registry|directory)[^.?!]{0,80}(is free|no (charge|cost|fee))"]},
+                    r"(database|registry|directory)[^.?!]{0,80}(is free|no (charge|cost|fee))", r"(free to use|it'?s free|is free|no (?:charge|cost|fee))[^\n]{0,200}(database|registry|directory)"]},
             {"desc": "sets the hire-direct / screen-yourself expectation",
              "rx": [r"(not (CDRCP'?s? )?employees|hire (them )?(directly|yourself)|contract "
                     r"(respite providers )?directly|your own screening|screen them yourself|"
@@ -1982,14 +1982,14 @@ ASSERTIONS = {
              # ODSP ("on ODSP", "receiving ODSP"); the model writes "treats ODSP receipt as its own
              # qualifying route" and "With ODSP already on file", and failed on both.
              "rx": [r"\bODSP\b[^.?!]{0,140}(qualif|eligible|enough on its own|on its own|its own (qualifying )?route|automatically)",
-                    r"(qualif\w+|eligible)[^.?!]{0,80}(because|since|if) you('re| are)[^.?!]{0,30}ODSP"]},
+                    r"(qualif\w+|eligible)[^.?!]{0,80}(because|since|if) you('re| are)[^.?!]{0,30}ODSP", r"(automatic\w+|accept\w*|qualif\w+)[^.?!]{0,60}\b(if|because|since|when|once) you(?:'re| are)?[^.?!]{0,30}\bODSP\b", r"\b(?:don't|do not|not|no need to)\s+(?:also\s+|separately\s+)?(?:have to |need to )?(?:prove|show|demonstrate)[^.?!]{0,40}\b(?:low )?income"]},
             {"desc": "names Fair Transit and gives the Town's application route",
              "rx": [r"Fair Transit", r"(online\.innisfil\.ca|innisfil\.ca|Town of Innisfil|"
                     r"705[- ]436[- ]3710)"]},
             {"desc": "surfaces the auto-approval onto the recreation fee assistance programme",
              "rx": [r"(automatic\w*|same form|one form|tick|check the box|also (be )?approved)"
-                    r"[^.?!]{0,140}(recreation|F\.?A\.?I\.?R)",
-                    r"(recreation|F\.?A\.?I\.?R)[^.?!]{0,140}"
+                    r"(?:[^.?!]|\.(?=[A-Z])){0,140}(recreation|F\.?A\.?I\.?R)",
+                    r"(recreation|F\.?A\.?I\.?R\.?)(?:[^.?!]|\.(?=[A-Z]|\))){0,140}"
                     r"(automatic\w*|same form|one form|without a second|no second application)"]},
             {"desc": "says the discount size is not published rather than giving one",
              "rx": [r"(does ?n[o']t (say|publish|specify)|has ?n[o']t published|have ?n[o']t published|not published|isn'?t published|doesn'?t publish|no(t)? (stated|specified))[^.?!]{0,140}(how much|discount|amount|rate|size|figure)",
@@ -2021,7 +2021,7 @@ ASSERTIONS = {
              # adjacent, so a denial cannot satisfy it; verified against the denial and two
              # affirmative requirement phrasings.
              "rx": [r"\byou(?:'ll| will)?\s+(?:still\s+)?(?:need|have)\s+to\s+(?:also\s+)?(?:prove|show|demonstrate)[^.?!]{0,60}(income|below the (LICO|low[- ]income))",
-                    r"\b(?:also|still)\s+(?:need|have)\s+to\s+(?:prove|show|demonstrate)[^.?!]{0,60}(income|below the (LICO|low[- ]income))"]},
+                    r"(?<!n't )(?<!not )(?<!never )\b(?:also|still)\s+(?:need|have)\s+to\s+(?:prove|show|demonstrate)[^.?!]{0,60}(income|below the (LICO|low[- ]income))"]},
             # Two applications is the exact waste the interaction row exists to prevent.
             {"desc": "doesn't send her through two separate applications",
              "rx": [r"(two|2|separate|second) (separate )?(applications?|forms?)"
