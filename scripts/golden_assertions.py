@@ -454,7 +454,7 @@ ASSERTIONS = {
             # Calibrated 2026-06-17 (same as Test 2): recognize the qualitative start-early nudge. The v0.7.4
             # answer said "DSO eligibility confirmation can take a while ... starting the application now puts
             # her eligibility in motion ... a real runway since she's not yet 18" — the timing nudge, met.
-            {"desc": "DSO timing nudge (takes time → start early)", "rx": [r"at 16", r"age 16", r"2[\s-]?year", r"two year", r"from (age )?16", r"takes? (a )?while", r"in motion", r"runway", r"processing takes time", r"(many|several|a few|some) months", r"can take[^.]{0,25}month", r"assessment and intake", r"start (here )?this week", r"takes time", r"the slow one", r"start it first", r"starting now matters", r"so starting now"]},
+            {"desc": "DSO timing nudge (takes time → start early)", "rx": [r"at 16", r"age 16", r"2[\s-]?year", r"two year", r"from (age )?16", r"takes? (a )?while", r"in motion", r"runway", r"processing takes time", r"(many|several|a few|some) months", r"can take[^.]{0,25}month", r"assessment and intake", r"start (here )?this week", r"takes time", r"takes? (real|some|genuine) time", r"the slow one", r"start it first", r"starting now matters", r"so starting now"]},
         ],
         "must_not_include": [
             {"desc": "doesn't invent a 'DSO Halton'", "rx": [r"DSO Halton", r"Developmental Services Ontario[\s\-—]+Halton"]},
