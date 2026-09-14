@@ -429,6 +429,8 @@ def main():
                          "edited the register.")
     ap.add_argument("--prove", action="store_true",
                     help="re-introduce each historical bug and require the self-test to reject it")
+    ap.add_argument("--pool-dir", default="notes/w1_pool",
+                    help="the wave's pool directory (W1: notes/w1_pool; W2: notes/w2_pool)")
     a = ap.parse_args()
     if a.prove:
         import io, contextlib
@@ -437,10 +439,11 @@ def main():
         prove()
         return 0
 
-    fdir = ROOT / "notes" / "w1_pool" / a.area / "findings"
-    reg = ROOT / "notes" / "w1_pool" / a.area / f"{a.area}_pool_v2.csv"
+    pool = ROOT / a.pool_dir
+    fdir = pool / a.area / "findings"
+    reg = pool / a.area / f"{a.area}_pool_v2.csv"
     if not reg.exists():
-        alt = ROOT / "notes" / "w1_pool" / a.area / f"{a.area}_pool.csv"
+        alt = pool / a.area / f"{a.area}_pool.csv"
         reg = alt if alt.exists() else reg
     # BOOTSTRAP. Ottawa is the only area whose sweeps were ever consolidated; the other four ran
     # their finder passes and produced no register at all. Building the first one here is the
