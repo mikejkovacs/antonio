@@ -1993,6 +1993,42 @@ last only because W1's block was already written and scoped, and widening it add
 - **Carry the area-name aliases** — an Amherstburg or Leamington family writes "Essex", never "Windsor".
 - **Collisions: measured, Windsor breaks nothing.** Confirm from the exclusion diff anyway.
 
+**What W2 inherits from W1 (written 2026-09-14 at W1's close-out; the runbook is v1.15 and carries all of
+it — this list is what supersedes the template text below, not a second method):**
+1. **⛔ 211 is not a modality.** The template's step 2 lists "211 Ontario"; the owner stopped it 2026-08-21.
+   Replacements are in runbook Phase B's table: the healthline family (`swhealthline`/`erie…` — establish the
+   FAMILY first, enumerate its region parameter), `dsontario.ca/funded-services` by county, the Public
+   Accounts schedule (existence, never currency), eSCRIBE enumerate-never-search, the by-law/policy/form leg,
+   an OHT directory if Windsor-Essex has one. State the recall cost in the dossier rather than absorb it.
+2. **The budgets are 120K/155K slice, 360K/400K prefix, and the number you report is PREFIX HEADROOM.**
+   London serves 382,554 real tokens; Windsor is the same shape at nine municipalities. Project the slice in
+   ROWS through the renderer (`w1_staged_slice_size.py`) and confirm nothing is truncated — the caps are
+   guards above the live maximum now, not a serving shape (runbook Phase D2, principle 13).
+3. **Verification is editing.** Brief verifiers for "what moved" with `SHIP-WITH-CORRECTION` first-class;
+   subset spine-first before paying six-test rates (`w1_subset_select.py`); expect ~98% of rows to move and
+   ~7.6K agent tokens per row (`notes/w1_verification_calibration.md`).
+4. **Convergence is read off the register** (`w1_extract_pool_candidates.py` + `w1_convergence_report.py`),
+   never off a pass's report; every finder runs the extractor on its own output before reporting.
+5. **Windsor/Essex is London/Middlesex again** — designation ≠ counter (find who runs the OW counter for the
+   seven Essex lower tiers), the SSM-city lead-in, and a First Nation check: **Caldwell First Nation
+   (Leamington) and Walpole Island are in or beside this area.** If either administers its own Ontario Works,
+   it joins the spine only through `validate_data.SPINE_EXEMPTIONS` with a verified office (runbook Phase A
+   step 4; item 138). Never because a name appears in a catchment.
+6. **Authoring shape:** `service_system_role` is an enum, one tagged body per system per area; federal or
+   provincial rows are never an area batch's to author; merge through `w1_merge_authored.py`; every
+   correction a family could be misdirected without goes in the served summary FIRST.
+7. **The gate:** two gates if one control cannot fit the window (the standing suite now attaches ELEVEN
+   covered areas — it will not); every scenario from 72 ships a FAIL probe and a refusal control; read the
+   canaries by hand and expect the big control to be the arm that misses proactivity. **This gate is also the
+   gate for W1's ungated cap lift** (`notes/w1_decision_local_summary_cap.md`) — read it as one.
+8. **Pending from W1 that rides W2's per-wave steps:** Hamilton's missing CMSM row (symmetry audit; Hamilton
+   is W2's retro area); TVCC and CSCN catchment verdicts for the three London-area Nations (X2 warnings, per-row
+   verdicts, never a sweep); recalibrate `validate_data`'s token estimate (~3.5% high) before the gate.
+   Canary 28 and the VON-via-DSO nit are F8's, not W2's.
+9. **Agents:** scratch directory and browser tab given IN THE PROMPT; commit nothing in an output directory
+   while agents write; a hostname in a brief is a hypothesis; an instrument is a hypothesis until measured on
+   this terrain.
+
 Follow the W1 per-area steps (Phase A geography → the six E0d-measured modalities plus the four assigned
 blind-spot categories → Fable critic at ≤2 shippable finds + the category-coverage check → six-test verification → depth rubric → grid → golden scenarios + locale fixtures →
 interactions), then the per-wave steps (symmetry audit, regenerate + measure, gate, ship, close-out).
@@ -2142,7 +2178,7 @@ file tracks only session status:
 | **S1 — the municipality spine + the ask** | ✅ **DONE 2026-08-17 — SHIPPED + LIVE.** Spine 34→414 rows at zero served cost · aliases 233→46 · `york` resolved (1.17M) · served-beats-unserved · ask plumbed + fuzzy with guards (59 parity fixtures) · **0 live locale tokens lost across the remaining arc.** Two gates, zero sustained regressions, $14.66. Bought the Bramalea grounding finding → prompt v0.9.4 + reachability check. Two assertions deliberately red → W0 step 0 |
 | **W0 — retro the six covered areas** | ⏸ **PART 1 DONE + SHIPPED 2026-08-17.** Halton 25 → **83 rows**; grid 9 unbacked cells → 1 `phone-pending`. Two gates, 0 sustained regressions, ~$19–20 (corrected 2026-08-18; was misrecorded ~$26). Symmetry audit fixed; E0d's pool recovered; funder register built; runbook v1.12. **Slice budget 45K/50K → 60K/80K on the first measurement of a completed area.** **Locked decision 4 REVERSED** — 180 everyday names re-admitted, fuzzy attach now gap-based, risky bare names cue-gated not dropped. **PART 2 COMPLETE (2026-08-20): all six areas retro'd and LIVE across three wire-verified deploys** — Toronto corrections ($3.34) · Toronto row build 37→84 local rows + 2 core rows (w0p2b ≈$14–16) · four-area tier-1 178 rows + 7 interactions + ~79 edits + the CDCP core fix (w0p2c ≈$15.1). Convergence labels honest and non-uniform: Hamilton converged · Peel/Simcoe accepted by ruling · York swept-not-converged. Retro cost a RANGE, 29–79%; breaker never tripped. Verification movement 32–64% (×4). **Structural trigger → owner fork A: ~193 verified items shelved as tier-2 → RETRIEVAL BEFORE W1. W0 total ≈$52–54** |
 | **R1 — retrieval measured (not built) + the shelf shipped** | ✅ **DONE 2026-08-20 — SHIPPED + LIVE + WIRE-VERIFIED.** Retrieval measured at 27% of served bytes and cost-NEGATIVE → not built; budgets raised as the declared change instead; **218 tier-2 rows + 5 sibling-analogue rows shipped** (Layer 1 337→508 programs). Gate PASS, 0 sustained regressions, proactivity intact vs the 737K full arm (**the last runnable one**). Probe wire-verified to 7 tokens. ≈$36. Symmetry audit → 1 honest phone-pending. ~~NEXT — block written, paste-ready (2026-08-20).~~ Stable-cached-core constraint · full-vs-retrieval golden diff (proactivity is the bar; carries the #52 watch) · tier-2 shelves as first cargo · budgets stay until the diff is green · Barrie/Orillia flag decision carried. W1 unblocks when the diff is green |
-| W1 — Ottawa · Durham · Waterloo · London · Niagara | ✅ **UNBLOCKED — R1 shipped 2026-08-20.** READY (was "after W0" — retrieval ships first, owner 2026-08-20) — block written. **Ottawa runs Sonnet finders as E0d's second sample**; retro + Halton batch moved out to W0 |
-| **W2 — Windsor** | READY after W1 — block written. Final onboarding wave; completes the 12 areas at 76.1% of Ontario |
+| W1 — Ottawa · Durham · Waterloo · London · Niagara | ✅ **DONE 2026-09-14 — SHIPPED + LIVE + WIRE-VERIFIED.** 769 verified rows (895 verdicts, 98.5% moved, 0 refuted); two gates split by area, ship bar met, $49 sticker; deploy `1c79140`; London prefix 382,554 real on the wire. Three owner decisions on ship day: slice line 120K→155K rather than hold 52 rows back · First Nations spine exemption (3 London-area Nations) · truncation caps lifted UNGATED (293 rows had been cut mid-sentence) — **W2's gate is that change's gate.** Runbook v1.15 folds in 139 method items. Records: `notes/w1_session_state.md`, `notes/w1_runbook_items.md`, `notes/w1_decision_*.md` |
+| **W2 — Windsor** | READY — block written and **updated 2026-09-14 with "What W2 inherits from W1"** (211 stop, budgets, verification-as-editing, First Nations check for Caldwell/Walpole Island, the ungated cap lift). Final onboarding wave; completes the 12 areas at 76.1% of Ontario |
 | ~~W3 … W7~~ | ⚠ **OUT OF SCOPE 2026-08-14.** Partition kept in `notes/ontario_wave_manifest.md` for reference only. Re-entering them is a new owner decision |
 | E2 — refresh method | PENDING — runs after W2 (was "after wave 3"; the arc is now four sessions long) |
