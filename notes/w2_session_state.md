@@ -20,8 +20,8 @@ the 12 areas, taking coverage to 76.1% of Ontario. Method: `landscape_onboarding
 
 | phase | state |
 |---|---|
-| A — geography (incl. Caldwell / Walpole Island First Nations check) | ⏳ agent running |
-| B — finder passes (01 municipal · 03 cmsm · 04 provlocal · 05 news · 06 snowball · 07 browser · 08/09/10 axes; NO 211) | queued behind A |
+| A — geography (incl. Caldwell / Walpole Island First Nations check) | ✅ DONE — committed `012627e` (Phase A) + `af4d93a` (spine rows, prompt prose, fixtures). NOT the London shape: the City runs the counter for all nine. Erie St. Clair uniform. Caldwell FN does not administer OW → no exemption. Exclusion diff: riverside/roseland/mount carmel dropped symmetrically; puce risky-bare. |
+| B — finder passes (01 municipal · 03 cmsm · 04 provlocal · 05 news · 06 snowball · 07 browser · 08/09/10 axes; NO 211) | ⏳ ALL NINE LAUNCHED in parallel 2026-09-14 evening, **Sonnet-5 finders** (the W2 block's rule: Ottawa, the E0d second sample, cleared on Sonnet — 508 candidates, 176 verified at 99% moved), Opus orchestrator, sub-agents ≤2 one level deep. Common wrapper: scratchpad `w2_finder_common.txt` (copy at `notes/w2_pool/00_finder_task_wrapper.md`). Axes split: a = Indigenous · francophone · registries+PSAP · volunteer transport · SEAC · institutions · fiscal intermediaries; b = condition assocs · national chapters alphabetical · adapted sport · service dogs · MFRC · meals · food · camps by geography · attendant services; c = sexuality · abuse prevention · justice · hospice <65 · DTC/RDSP · fee-for-service · EarlyON streams · training layer · interprovincial (N/A). |
 | B pass 2 (gapfill · angles · index-snowball) | — |
 | register freeze → Fable critic (≤2 shippable finds) | — |
 | C — verification (spine-first subset; SHIP-WITH-CORRECTION) | — |
