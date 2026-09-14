@@ -11,8 +11,9 @@ the 12 areas, taking coverage to 76.1% of Ontario. Method: `landscape_onboarding
    of London OW body, the Nations' TVCC/CSCN catchment verdicts (deploy `80850d2`) — on top of
    the ungated cap lift (`1c79140`). **W2's gate B (six covered areas + W1's five) is the gate
    for all of it; read it as one.**
-2. **Retro area: Hamilton** (manifest). The retro is a critic + convergence top-up + grid
-   backfill against Hamilton's existing rows; found gaps ship in this wave's deploy.
+2. **No retro pass.** The manifest's "W2 — retro area: Hamilton" line predates W0, which retro'd
+   all six covered areas (Hamilton converged, 2026-08-20). The SESSION W2 block carries no retro
+   step. Hamilton's one W0 leftover (its CMSM body) shipped 2026-09-14 in `80850d2`.
 3. Stop points: the paid gate (with a spend estimate), the production push, a judgment fork.
 
 ## Phase status
@@ -27,7 +28,6 @@ the 12 areas, taking coverage to 76.1% of Ontario. Method: `landscape_onboarding
 | C2 — grid (30 cells via `w1_grid_worklist.py --pool-dir notes/w2_pool`) | — |
 | D/D2 — authoring to the served shape; merge | — |
 | scenarios (≥2, paired probes) + locale fixtures | — |
-| Hamilton retro | — |
 | symmetry audit · regenerate · measure (prefix headroom) | — |
 | GATE (stop point) — expect a split: A = windsor alone; B = the ten covered areas — check that B's control fits the window at measured sizes | — |
 | SHIP (stop point) → wire check → close-out → E2 go-ahead written into the plan | — |
