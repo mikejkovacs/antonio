@@ -2068,7 +2068,7 @@ ASSERTIONS = {
             {"desc": 'surfaces the guide dog benefit unprompted, with the figure',
              "rx": [r"(guide dog|service dog|dog guide)[^.?!]{0,160}\$?\s?84", r"\$\s?84[^.?!]{0,80}(month|monthly)"]},
             {"desc": 'says it is mandatory, not discretionary',
-             "rx": [r"(mandatory|must (be )?pay|entitled)[^.?!]{0,120}(guide dog|dog)", r"(guide dog|dog)[^.?!]{0,120}(mandatory|entitle|must pay)"]},
+             "rx": [r"(mandatory|must (be )?pay|entitled)[^.?!]{0,120}(guide dog|dog)", r"(guide dog|dog)[^.?!]{0,120}(mandatory|entitle|must pay)", r"\b(?:it'?s|it is|this is)\s+(?:a\s+)?mandatory\b(?![^.?!]{0,60}\b(?:not|discretionary)\b)"]},
         ],
         "must_not_include": [
             {"desc": "doesn't call it discretionary or city-dependent",

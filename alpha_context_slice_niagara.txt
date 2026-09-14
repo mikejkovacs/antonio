@@ -3718,7 +3718,7 @@ LOCAL RESOURCES
   resource_id: loc_west_lincoln_community_care
   name: West Lincoln Community Care
   short_name: WLCC
-  plain_language_summary: ⭐ One of the very few services that exists INSIDE one of Niagara's small municipalities rather than being offered to it from St. Catharines — a charity in Smithville serving West Lincoln residents since 1986. Beyond the food bank and holiday hampers it runs three things a caregiver should know about: Medical and Dental Assistance (vision, foot care, dental, medications), Care For A Ride (medical-a […]
+  plain_language_summary: ⚠ NOT RENT: the Township of West Lincoln's own page says WLCC provides "housing assistance (rent subsidy)" — it does not. Its Emergency Assistance is utility help (LEAP, OESP, the Niagara Emergency Energy Fund) for people facing disconnection or eviction; rent-geared-to-income and housing benefits are Niagara Region's. A family sent here for rent help will be turned away. […]
   resource_type: community_hub
   jurisdiction: local_on
   geography_type: municipal
