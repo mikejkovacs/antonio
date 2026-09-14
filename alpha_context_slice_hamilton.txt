@@ -2920,7 +2920,7 @@ LOCAL MULTI-PROGRAM INTERACTION RULES
 LOCAL RESOURCES
 ==============================================================================
 
-# local_resources (56 rows)
+# local_resources (58 rows)
 
 --- loc_contact_hamilton (Contact Hamilton for Children's and Developmental Services)
   resource_id: loc_contact_hamilton
@@ -3801,4 +3801,36 @@ LOCAL RESOURCES
   phone: 905-541-3723
   overview_url: https://adultsinmotion.org/day-programs
   last_verified_date: 2026-08-20
+  confidence: high
+
+--- loc_young_caregivers (Young Caregivers Association)
+  resource_id: loc_young_caregivers
+  name: Young Caregivers Association
+  short_name: Young Caregivers
+  plain_language_summary: Support, counselling and — unusually — WEEKLY RESPITE for young carers aged 5 to 25: children and teenagers looking after a family member with an illness or disability. Its Powerhouse programme covers summer camp, weekly respite, life skills, group and individual counselling, teen and young-adult programmes, and Powerhouse in Schools, delivered with Niagara school boards since 2014. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Fort Erie|Grimsby|Lincoln|Niagara Falls|Niagara-on-the-Lake|Pelham|Port Colborne|St. Catharines|Thorold|Wainfleet|Welland|West Lincoln|Hamilton
+  address: 318 Ontario St, Unit 7A, St. Catharines, ON L2R 5L8
+  phone: 905-932-4708
+  overview_url, intake_url, contact_url: https://youngcaregivers.ca/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_snsc (Southern Network of Specialized Care (SNSC), hosted by Bethesda)
+  resource_id: loc_snsc
+  name: Southern Network of Specialized Care (SNSC), hosted by Bethesda
+  short_name: SNSC
+  plain_language_summary: One of Ontario's Community Networks of Specialized Care, hosted by Bethesda in Thorold and serving Hamilton, Niagara, Brant/Brantford, Haldimand and Norfolk. It supports adults with developmental disabilities who have high support and complex needs — complex support coordination, health care facilitation, urgent response and case resolution, and capacity-building for other agencies. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Fort Erie|Grimsby|Lincoln|Niagara Falls|Niagara-on-the-Lake|Pelham|Port Colborne|St. Catharines|Thorold|Wainfleet|Welland|West Lincoln|Hamilton
+  administers_programs: prog_ddjcm
+  parent_org: Bethesda (accountability agency)
+  address: 3280 Schmon Parkway, Thorold, ON L2V 4Y6
+  phone: 905-684-6918
+  overview_url, intake_url, contact_url: https://www.bethesdaservices.com/en/adult/southern-network-of-specialized-care
+  last_verified_date: 2026-08-22
   confidence: high

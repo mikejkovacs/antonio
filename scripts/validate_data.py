@@ -193,8 +193,36 @@ SIZE_WARN_CORE_TOKENS = 280_000
 # degrades against either the control (303K) or the full arm (576K), these numbers come back
 # down and per-query retrieval inside a slice is due — with a measured number behind it instead
 # of an assumption, which is the one thing the 2026-08-17 raise could not offer.
-SIZE_FAIL_SLICE_TOKENS = 120_000  # reopens per-query retrieval inside an area
-SIZE_WARN_SLICE_TOKENS = 90_000
+#
+# ── RAISED AGAIN 2026-09-14 (session W1). ─────────────────────────────────────────────────
+#
+# The 120K line did what its own comment said it would: it was a ceiling on R1's batch, and the
+# next batch had to re-justify it. W1 authored 769 verified rows into five areas and four slices
+# landed past it — niagara 141,147 · london 135,316 · waterloo 123,612 · durham 120,648. The
+# overrun is row COUNT from composite finder blocks splitting into several real rows, not depth
+# (665–778 real tokens/row against a 720 projection). A 52-row spine-first hold-back was built
+# (scripts/w1_trim_proposal.py) and NOT applied: the owner chose to ship every verified row.
+#
+# What justified moving the number rather than the rows, in order:
+#   1. The PREFIX line is the one that describes a real turn, and every W1 area fits under it:
+#      core 240,555 + niagara = 381,702, the worst; all four W1 areas sit in the 360K warn band.
+#      The 400K fail line is untouched.
+#   2. Cost is ~2 cents per warm turn for families in those four areas (≈$0.112 vs $0.091 at
+#      the pre-W1 deepest served prefix) and zero for everyone else.
+#   3. Retrieval does not rescue this — R1 measured it twice as costing MORE, and more rows do
+#      not change that arithmetic (the saving and the second-pass cost grow together).
+#   4. The gate that runs anyway answers the only open question: does 375K degrade recall or
+#      proactivity. If it does, these numbers come back down and the trim proposal is applied
+#      WITH a measured reason. The full arm the gate validates against is still larger.
+#
+# 145K fail ≈ the deepest slice this batch produced plus one small depth pass; same rule as
+# before — a ceiling on THIS batch, re-justified by the next one. 120K warn = the old fail line,
+# so the next wave hears about it before it is binding. Prefix warn/fail unchanged (360K/400K):
+# niagara has ~18K of prefix headroom left, and THAT is the number the next depth pass must
+# watch — the day core + deepest slice cannot fit under 400K is when per-query retrieval on the
+# requirements/evidence/joins block (retrieval_design.md §11.4) is due, not before.
+SIZE_FAIL_SLICE_TOKENS = 145_000  # reopens per-query retrieval inside an area
+SIZE_WARN_SLICE_TOKENS = 120_000
 
 # ── THE CHECK THAT WAS MISSING: what a real turn actually costs ────────────────────────────
 # Core and slice had independent budgets and NOTHING checked their sum — but no family is ever

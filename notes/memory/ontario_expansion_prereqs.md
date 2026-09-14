@@ -1,6 +1,6 @@
 ---
 name: ontario-expansion-prereqs
-description: "SCOPE IS 12 AREAS = 76.1% of Ontario. W0 COMPLETE. **W1 (Ottawa · Durham · Waterloo · London · Niagara) IS DEEP IN FLIGHT as of 2026-08-28** — 776 SHIP-class rows verified across 895 verdicts, coverage grid CLOSED at 150/150, 10 golden scenarios with paired probes, URL de-dup shipped and proven lossless. NOT yet authored into data/ — all five areas still show 0 programs. ⚠ R1 did NOT build retrieval: it measured index+fetch as COSTING MORE ($0.088 vs $0.061/turn) and retired the slice-size trigger. Remaining: author 776 rows + 21 symmetry cells + Hamilton's missing CMSM row → regenerate → TWO GATES (~$45-54, measured, owner stop point) → ship. Anchors: notes/w1_session_state.md, notes/w1_verification_calibration.md."
+description: "SCOPE IS 12 AREAS = 76.1% of Ontario. W0 COMPLETE. **W1 (Ottawa · Durham · Waterloo · London · Niagara) AUTHORED + MERGED 2026-09-14** — 769 verified rows in data/ (924 programs, 599 local resources), artifacts regenerated, all checks green. Owner RAISED the slice ceiling (warn 120K / fail 145K; prefix 360K/400K untouched) rather than hold back 52 verified rows: every W1 prefix fits under 400K (worst niagara 381,702), cost ≈2¢/turn for those families only, and retrieval was measured twice as costing MORE. Remaining: First Nations spine decision (owner) → TWO GATES (~$45-54, owner stop point) → ship (owner stop point) → close-out (runbook v1.15 from method items 120-137, Hamilton CMSM row). Anchors: notes/w1_session_state.md, notes/w1_runbook_items.md §137."
 metadata: 
   node_type: memory
   type: project
@@ -413,3 +413,13 @@ durham 159, waterloo 161, niagara 161, london 167).
 **Measured, and load-bearing for planning:** verification costs **7,629 agent tokens/row**; two
 gates cost **~$45-54**, not the brief's ~$10; ~380-469 verified rows stay deferred under the
 ship-157-per-area option. See [[verification-is-editing]] and [[ingest-shape-blindness]].
+
+## W1 status 2026-09-14 — merged, ceiling raised, gate next
+
+769 authored rows merged into `data/` and validated; served artifacts regenerated. Four slices
+sat past the 120K line and the owner chose to **raise the ceiling (120K warn / 145K fail) and ship
+every verified row** rather than apply the 52-row spine-first hold-back (`w1_trim_proposal.py`,
+kept as the measured fallback if the gate degrades). Rationale and the pattern it establishes:
+`notes/w1_runbook_items.md` §137 and the block above `SIZE_FAIL_SLICE_TOKENS` in
+`scripts/validate_data.py`. **The binding number is now prefix headroom** (niagara ~18K under
+400K), not slice size; that is what reopens retrieval, per [[retrieval-cache-interaction]].

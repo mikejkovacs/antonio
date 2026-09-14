@@ -1220,7 +1220,7 @@ number for an area not listed above.
 PROGRAMS (FEDERAL + PROVINCIAL — apply everywhere in Ontario)
 ==============================================================================
 
-# programs (75 rows)
+# programs (79 rows)
 
 --- prog_dtc (Disability Tax Credit)
   program_id: prog_dtc
@@ -3074,6 +3074,91 @@ PROGRAMS (FEDERAL + PROVINCIAL — apply everywhere in Ontario)
   appeal_window: Internal Review within 30 days → Social Benefits Tribunal.
   program_mechanics: Tell the caseworker and provide verification of certification from an accredited training facility — a certificate from a designated facility, or the handler's registration card from Ontario's Ministry of the Attorney General. The amount is then added to the monthly payment. It is MANDATORY: once certification is verified the office must pay it. ⚠ NOBODY IS TOLD TO ASK. It is set provincially and delivered by the local office, and at least one service manager (York) does not publish it at all.
   last_verified_date: 2026-08-21
+  confidence: high
+
+--- prog_mno_elcc_drc (ELCC Developmental Resource Consultant Program — Métis Nation of Ontario)
+  program_id: prog_mno_elcc_drc
+  name: ELCC Developmental Resource Consultant Program — Métis Nation of Ontario
+  short_name: MNO ELCC DRC
+  plain_language_summary: For Métis children aged 0 to 12 and their families, the Métis Nation of Ontario provides a Developmental Resource Consultant — a free navigator and advocate who helps with developmental needs, getting educational resources, Individual Education Planning, behaviour planning, specialized placement for children with exceptionalities, mental health and learning disabilities, and communication within early-years settings. The consultant works alongside your child's early-years educators and brings parents, guardians and educators together around one set of recommendations. It is reached by email — DRCsupport@metisnation.org — and it runs Ontario-wide, so a family in Brock or Uxbridge reaches it on exactly the same terms as one in Oshawa.
+  jurisdiction: provincial_on
+  administering_body: Métis Nation of Ontario — Early Learning and Child Care
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  age_max: 12
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability|mental_health|any
+  diagnosis_gate_notes: ⚠ THE ELIGIBILITY IS ETHNIC AND THE ROW SAYS SO PLAINLY: 'for Métis children, their families and educators'. This is not an Indigenous-general programme. ⚠ AGE BAND IS PUBLISHED: 'provide support to Métis children 0-12 years through providing advocacy and navigation services.' A 13-year-old is outside it. The nine areas the programme addresses, verbatim: 'Developmental needs · Accessing Educational Resources · Social isolation · Individual Education Planning · Behavioural Planning · Specialized placement for children with exceptionalities · Mental health or learning disabilities · Communications within early years' settings.'
+  typical_annual_value_notes: Free — an MNO direct-benefit programme.
+  application_lifecycle: ongoing_reimbursement
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://www.metisnation.org/programs-and-services/education-training/early-learning-and-child-care/elcc-developmental-resource-consultant/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- prog_mpac_disability_property_tax_exemption (Exemption for Seniors and Persons with a Disability (property assessment) — MPAC)
+  program_id: prog_mpac_disability_property_tax_exemption
+  name: Exemption for Seniors and Persons with a Disability (property assessment) — MPAC
+  short_name: MPAC Disability Property Tax Exemption
+  plain_language_summary: If you renovated, modified or custom-built a home so that a person with a disability could live there instead of somewhere with on-site care, part of the property's assessed value can be made exempt from property tax. The disability route is NOT age-gated — the seniors limb needs someone 65 or older, but a family with a disabled child or a disabled adult under 65 qualifies on the disability limb. Read the second criterion carefully, because it is a real bar: without the improvements, the person would have to live in a residence where on-site care is provided. A convenience renovation will not qualify. The amount depends on which route you are on. For an existing home that was renovated, the exempt amount is the INCREASE in assessed value the renovation caused — so if the value went from $185,000 to $200,000, the exempt portion is $15,000. For a custom-built home the exemption is a flat 10% of the assessment, applying to the residential building plus up to one acre of land. Contact MPAC on 1-866-296-6722 and be ready to show that the improvements were necessary. One duty that outlasts the application: you must tell MPAC about changes to the property or its use, and the exemption stops when the person stops living there.
+  jurisdiction: provincial_on
+  administering_body: Municipal Property Assessment Corporation (MPAC), under the Assessment Act
+  program_type: tax_credit
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: "Improvements were made to an existing residential home, or a new home was constructed specifically to accommodate a senior (aged 65 or older) or a person with a disability, and: the senior or person with a disability lives in the home as their personal residence; if not for the improvements, the senior or person with a disability would have to live in a residence where on-site care would be provided; renovations or modifications were made to the property after May 15, 1984; you are not operating a business that provides care services to seniors or persons with a disability." ⚠ THE ASYMMETRY IS THE POINT: the senior limb is age-gated at 65+, the DISABILITY limb is NOT age-gated. A family with a disabled child or a disabled adult under 65 is in scope. […]
+  typical_annual_value_notes: Two formulas, both published with worked examples. EXISTING HOME RENOVATED OR MODIFIED: the exempt amount is the increase in assessed value caused by the renovation — "Previous pre-renovation value: $185,000; New post-renovation value: $200,000; Tax-exempt portion: the difference... is $15,000; Taxable portion: $185,000." CUSTOM-BUILT HOME: "the exemption is set at 10% of the assessment", to recognise that custom features may require a larger floor area and modifications such as wider doorways and hallways; for acreage, "the 10% exemption only applies to the residential building plus up to one acre of land" (worked example: total $200,000, house plus garage plus 1 acre $160,000, exempt $16,000, taxable $184,000).
+  application_lifecycle: one_time
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://www.mpac.ca/en/MakingChangesUpdates/ExemptionSeniorsandPersonsDisability
+  program_mechanics: Three limbs: (1) an existing residential home renovated or modified; (2) a custom-built home; (3) a temporary garden suite with a property-specific by-law or order under the Planning Act — the garden-suite limb is SENIORS ONLY and has no disability route. Contact MPAC directly; there is no municipal application.
+  last_verified_date: 2026-08-22
+  confidence: medium
+
+--- prog_ccs_transportation_ontario (Volunteer Driving Program (Wheels of Hope) and Travel Treatment Fund — Canadian Cancer Society, Ontario)
+  program_id: prog_ccs_transportation_ontario
+  name: Volunteer Driving Program (Wheels of Hope) and Travel Treatment Fund — Canadian Cancer Society, Ontario
+  short_name: CCS driving program / travel fund
+  plain_language_summary: The Canadian Cancer Society runs volunteer drivers to and from cancer treatment in Ontario, plus a separate Travel Treatment Fund that offsets fuel and taxi or public transit fares. Two rules decide whether this is for you, and most people find out too late. You must be able to get in and out of a vehicle without assistance, and "we are unable to transport wheelchairs" — a wheelchair user cannot use the driving program. And you cannot refer yourself: a member of your healthcare team at the hospital or cancer clinic has to refer you. If both of those work for you, ask your team to request a referral form from transportation@cancer.ca. Application forms for the travel fund vary by province, so use the Ontario one.
+  jurisdiction: provincial_on
+  administering_body: Canadian Cancer Society
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability
+  diagnosis_gate_notes: The gate is being in active cancer treatment, plus two functional rules, verbatim: "To use our driving program, you must be able to get in and out of a vehicle without assistance. If you cannot travel independently, you must bring a travel escort (at least 18 years of age) with you in the vehicle to each of your appointments. Please note, we are unable to transport wheelchairs." ⛔ A WHEELCHAIR USER CANNOT USE THIS PROGRAM. That is the single most important sentence on the page for our population and it is easy to miss.
+  typical_annual_value_notes: The driving program is a service, not a payment. The Travel Treatment Fund offsets "fuel and taxi or public transit fares"; "Application forms vary by province", so an Ontario family must use the Ontario form.
+  application_lifecycle: ongoing_reimbursement
+  overview_url, amount_url, eligibility_url, contact_url: https://cancer.ca/en/living-with-cancer/how-we-can-help/transportation
+  apply_url: https://cancer.ca/en/living-with-cancer/how-we-can-help
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- prog_sot_child_youth_disability_reimbursement (National Child and Youth Disability Reimbursement Program (Support Our Troops))
+  program_id: prog_sot_child_youth_disability_reimbursement
+  name: National Child and Youth Disability Reimbursement Program (Support Our Troops)
+  short_name: SOT disability reimbursement
+  plain_language_summary: If you are a serving Canadian Armed Forces member — Regular OR Reserve Force — with a school-aged child with a disability who needs accommodations to access their education, this reimburses up to $1,500 for assessments and therapies and up to $1,000 for equipment, per child, per fiscal year. Homeschooled children count. There is no pre-approval: you submit paid invoices, the professional documentation validating the need and your Member Personnel Record Resume together, inside one of three application windows. Read the exclusions before you plan: camps, respite care and tutoring are all excluded, as are warranties, repairs, cellular devices, delivery fees and accessories. The form only appears on the page during a window — join the notification list rather than looking for a form now.
+  jurisdiction: federal
+  administering_body: Support Our Troops (Canadian Forces Morale and Welfare Services)
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  age_min: 4
+  age_max: 21
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Verbatim: "Currently serving Regular and Reserve Force CAF members with dependent school-aged children with disabilities who require accommodations to access their education. Dependent school-aged children must be enrolled in an accredited elementary or secondary school or following a homeschool program. Additional populations will be considered on a case-by-case basis." ⭐ RESERVE FORCE IS EXPLICITLY INCLUDED, which matters because Reserve families live in ordinary communities, not on a base.
+  typical_annual_value_high: 2500
+  typical_annual_value_notes: ⚠ THE CAP IS PER CHILD, NOT PER APPLICANT. "The program provides a one-time reimbursement per category of support per child per fiscal year": assessments/therapies up to $1,500 and equipment up to $1,000, each "not already covered by insurance", with "One reimbursement request for assessments/therapies per child per fiscal year". A family with two disabled children can claim for each. ⚠ "This program is entirely funded by charitable donations, submissions are accepted only while funding is available" and "Submitting the reimbursement request form does not guarantee funding."
+  application_lifecycle: annual
+  renewal_interval_years: 1
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://cfmws.ca/support-services/education/education-supports/national-child-and-youth-disability-reimbursement-program
+  funding_period_rules: ⚠ THE DEADLINE STRUCTURE IS WHAT A FAMILY LOSES MONEY ON. "Reimbursement requests will be accepted within designated application windows or until the maximum funding amount for the application window is reached, whichever comes first." FOR FY2026-27 THE WINDOWS ARE: Window 1, 15 June 2026 at 06:00 – 3 July 2026 at 16:00; Window 2, 15 October 2026 at 06:00 – 5 November 2026 at 16:00; Window 3, 15 February 2027 at 06:00 – 5 March 2027 at 16:00. "All application window open and close times are listed in Eastern Time (ET)." "Each application window accepts receipts dated at any time during the fiscal year, starting 1 April 2026." A window can also close early once its funding is exhausted. PHRASE IT AS THE THREE-WINDOW STRUCTURE PLUS THE DATES, which is correct before, during and after each window.
+  last_verified_date: 2026-08-22
   confidence: high
 
 
@@ -9059,7 +9144,7 @@ DIAGNOSES LOOKUP
 LOCAL RESOURCES — PROVINCE-WIDE ORGS
 ==============================================================================
 
-# local_resources (9 rows)
+# local_resources (15 rows)
 
 --- loc_arch (ARCH Disability Law Centre)
   resource_id: loc_arch
@@ -9178,4 +9263,92 @@ LOCAL RESOURCES — PROVINCE-WIDE ORGS
   overview_url: https://www1.specialolympicsontario.com/athlete-eligibility/
   last_verified_date: 2026-08-06
   confidence: high
+
+--- loc_reporton (ReportON — reporting abuse or neglect of an adult with a developmental disability)
+  resource_id: loc_reporton
+  name: ReportON — reporting abuse or neglect of an adult with a developmental disability
+  short_name: ReportON
+  plain_language_summary: ReportON is a provincial telephone line and email address where anyone can report actual or suspected abuse or neglect of an adult with a developmental disability. You do not have to give your name or contact details. Toll-free 1-800-575-2222, TTY 1-844-309-1025, or reportONdisability@ontario.ca.
+  resource_type: intake_routing
+  jurisdiction: provincial_on
+  geography_type: province
+  phone: 1-800-575-2222
+  overview_url, intake_url, contact_url: https://www.cscn.ca/need-help-now
+  last_verified_date: 2026-08-22
+  confidence: medium
+
+--- loc_amethyst_school (Amethyst School — Provincial Demonstration School, London)
+  resource_id: loc_amethyst_school
+  name: Amethyst School — Provincial Demonstration School, London
+  short_name: Amethyst School
+  plain_language_summary: Amethyst is Ontario's provincial DEMONSTRATION school for students with a severe learning disability, at 1515 Cheapside Street in London. It is a ONE-YEAR placement, most students are between 11 and 15 when they apply, and all students are taught using the Empower reading programme developed by SickKids, with maths intervention programmes also provided. […]
+  resource_type: service_provider
+  jurisdiction: provincial_on
+  geography_type: province
+  serves_municipalities: London|Adelaide-Metcalfe|Lucan Biddulph|Middlesex Centre|Newbury|North Middlesex|Southwest Middlesex|Strathroy-Caradoc|Thames Centre
+  parent_org: Ontario Ministry of Education (Provincial and Demonstration Schools Branch)
+  address: 1515 Cheapside Street, London ON
+  overview_url, contact_url: https://pdsbnet.ca/en/schools/amethyst-school/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_mccss_west_region (Ontario Ministry of Children, Community and Social Services — West Region office (ACSD and SSAH))
+  resource_id: loc_mccss_west_region
+  name: Ontario Ministry of Children, Community and Social Services — West Region office (ACSD and SSAH)
+  short_name: MCCSS West Region
+  plain_language_summary: This is the provincial office that administers Assistance for Children with Severe Disabilities and Special Services at Home for the whole of London and Middlesex — and for nine other areas across the west. It is at 217 York Street, Suite 203 in downtown London, and it is FREE to apply. […]
+  resource_type: program_administrator
+  jurisdiction: provincial_on
+  geography_type: custom
+  serves_municipalities: London|Adelaide-Metcalfe|Lucan Biddulph|Middlesex Centre|Newbury|North Middlesex|Southwest Middlesex|Strathroy-Caradoc|Thames Centre
+  administers_programs: prog_acsd|prog_ssah
+  address: 217 York St, Suite 203, London ON (mail: PO Box 5217, London N6A 5P9)
+  phone: 519-438-5111
+  overview_url, intake_url, contact_url: https://www.southwesthealthline.ca/displayService.aspx?id=14064
+  last_verified_date: 2026-08-22
+  confidence: medium
+
+--- loc_deafblind_ontario (DeafBlind Ontario Services — London supported living homes)
+  resource_id: loc_deafblind_ontario
+  name: DeafBlind Ontario Services — London supported living homes
+  short_name: DeafBlind Ontario Services
+  plain_language_summary: A provincial charity running 24/7 staffed, barrier-free supported living homes — and there are THREE of them in London. Read the eligibility for the inclusion, not the exclusion, because the organisation's name understates who it serves: this is a good fit for people who are deafblind, AND ALSO for people living with a DEVELOPMENTAL DISABILITY who are Deaf, hard of hearing, or use non-traditional […]
+  resource_type: service_provider
+  jurisdiction: provincial_on
+  geography_type: province
+  serves_municipalities: London
+  overview_url: https://deafblindontario.com/services-for-individuals/deafblind-supported-living-homes/
+  intake_url, contact_url: https://deafblindontario.com/apply-for-service/
+  last_verified_date: 2026-08-22
+  confidence: medium
+
+--- loc_afped (AFPED+ — Association francophone des troubles d'apprentissage)
+  resource_id: loc_afped
+  name: AFPED+ — Association francophone des troubles d'apprentissage
+  short_name: AFPED+
+  plain_language_summary: The only francophone association in Ontario providing direct support to parents of children with dyslexia, dysgraphia, ADD/ADHD and other learning disabilities. Activities — conferences, information and support evenings — are for members, at a member price, so joining is the way in. […]
+  resource_type: advocacy_legal
+  jurisdiction: provincial_on
+  geography_type: province
+  serves_municipalities: Ottawa
+  address: 240, boulevard Centrum, Unite 105, Orleans, Ontario K1E 3J4
+  phone: 613 604-2845
+  overview_url, contact_url: https://afped.ca/
+  last_verified_date: 2026-08-22
+  confidence: medium
+
+--- loc_reso_surdite (RESO — Regroupement des parents et amis des enfants sourds et malentendants franco-ontariens)
+  resource_id: loc_reso_surdite
+  name: RESO — Regroupement des parents et amis des enfants sourds et malentendants franco-ontariens
+  short_name: RESO
+  plain_language_summary: A Franco-Ontarian parent and family organisation for deaf and hard-of-hearing children, teaching LSQ (Quebec Sign Language) alongside French. It runs LSQ courses, a DICO LSQ mobile app, downloadable French–LSQ activity sheets, parent information sheets, webinars, an FAQ and 'Allo RESO', and sells dictionaries and bilingual LSQ–French posters and flashcards through a small shop. […]
+  resource_type: advocacy_legal
+  jurisdiction: provincial_on
+  geography_type: province
+  address: C.P. 175, Clarence Creek, ON K0A 1N0
+  phone: 613-722-3336
+  overview_url, contact_url: https://www.resosurdite.com
+  intake_url: https://resosurdite.com/qui-nous-sommes.html
+  last_verified_date: 2026-08-22
+  confidence: medium
 

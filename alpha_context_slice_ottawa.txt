@@ -37,7 +37,969 @@ GEOGRAPHY CROSSWALK — OTTAWA
 LOCAL PROGRAMS — OTTAWA
 ==============================================================================
 
-# programs (0 rows)
+# programs (42 rows)
+
+--- prog_ottawa_community_pass (OC Transpo Community Pass)
+  program_id: prog_ottawa_community_pass
+  name: OC Transpo Community Pass
+  short_name: Community Pass
+  plain_language_summary: If you get ODSP, this is the cheapest way to ride in Ottawa — one monthly pass good on the bus, the O-Train and Para Transpo. Apply by phone on 613-560-5000 with the 9-digit identification number from your ODSP documents or benefit cheque stubs, and a Presto card registered in your own name. Allow 10 days for approval, then use the discount within 30 days or you lose it. Once it is issued you do not have to renew it every two years — it stays valid as long as you qualify for ODSP or until you turn 65.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: City of Ottawa (OC Transpo)
+  program_type: discount_access
+  acquisition_model: entitlement
+  age_min: 18
+  age_max: 65
+  gateway_program_id: prog_odsp
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnostic gate of its own. Eligibility is ODSP receipt: 'available to Ontario Disability Support Program (ODSP) recipients'.
+  typical_annual_value_notes: $43.25 a month and $1.75 a ride under the fare schedule effective 1 January 2026. Trips between a rural zone and the urban area are a flat $11.00 one way. Valid on bus, O-Train and Para Transpo.
+  application_lifecycle: one_time
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://www.octranspo.com/en/fares/reduced-fares/community-pass
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- prog_ottawa_para_transpo (Para Transpo (door-to-door specialized transit))
+  program_id: prog_ottawa_para_transpo
+  name: Para Transpo (door-to-door specialized transit)
+  short_name: Para Transpo
+  plain_language_summary: Door-to-door shared-ride transit across Ottawa for people who cannot use the regular bus or O-Train because of a disability. You do not apply to OC Transpo — the eligibility application goes to Lifemark, the City's assessor, by mail, fax or drop-off at 2121 Carling Avenue Unit 12. Lifemark must decide within 14 calendar days, and if they have not decided by day 14 you are granted temporary eligibility until they do. If you are refused you have the right to appeal, and the instructions come with the refusal letter — they are not published anywhere online. Bookings are by phone on 613-560-5000 (option 1), daily 7:00 am to 5:00 pm, one day ahead.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: City of Ottawa (OC Transpo); functional-eligibility assessment contracted to Lifemark Health Group
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: true
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Functional, not diagnostic. Three categories, aligned to IASR O. Reg. 191/11 and the AODA: Unconditional (the disability prevents conventional transit use), Temporary (time-limited), Conditional (barrier-specific — Seasonal, Physical barriers, Variable health conditions, Special/Ticketed events).
+  typical_annual_value_notes: Fares effective 1 January 2026: $4.15 cash, $4.10 adult, $1.75 Community Pass / EquiPass, $11.00 flat for a rural-to-urban trip, $138.50 adult monthly. Three payment tracks now: ParaPay/ParaPass, Presto, and O-Payment — but O-Payment (credit/debit/mobile wallet) works for the Adult fare only, is not accepted for rural fares, and cannot pay another person's fare. ParaPay cannot be used on OC Transpo buses or the O-Train.
+  application_lifecycle: periodic
+  overview_url: https://www.octranspo.com/en/para-transpo/
+  amount_url: https://www.octranspo.com/en/para-transpo/para-fares/
+  eligibility_url, apply_url: https://www.octranspo.com/en/para-transpo/para-registration/
+  contact_url: https://www.octranspo.com/en/contact-us/#para-transpo-cs
+  appeal_window: A refused applicant has a right of appeal. Verbatim: 'If the applicant is denied eligibility, they have the right to appeal. Information on the appeal process will be sent with the eligibility notification letter.' The process itself is NOT published online — it is disclosed only in the refusal letter. No published deadline.
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- prog_ottawa_para_taxi_coupons (Para Transpo Taxi Coupon Program)
+  program_id: prog_ottawa_para_taxi_coupons
+  name: Para Transpo Taxi Coupon Program
+  short_name: Taxi Coupons
+  plain_language_summary: If you are registered for Para Transpo you can buy taxi coupon books at a deep discount — $18 buys a book worth $40 in fares, up to eight books a month. There is no separate application. Order by phone on 613-842-3670 or by mail, or sign up for Automatic Ordering. If you live in a rural part of Ottawa this matters more than it sounds: a trip from one rural address to another is offered only through the coupon program, not by Para Transpo at all.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: City of Ottawa (OC Transpo)
+  program_type: discount_access
+  acquisition_model: entitlement
+  age_min: 0
+  gateway_program_id: prog_ottawa_para_transpo
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No gate of its own — eligibility follows Para Transpo registration.
+  typical_annual_value_notes: $18 buys a coupon book worth $40 in taxi fares (a 55% discount); up to 8 books a month. Books contain $1, $2 and $5 denominations. Coupons cannot be used to tip and the driver gives no change, so carry cash for the remainder. Non-refundable, not replaced if lost or stolen, non-transferable.
+  application_lifecycle: ongoing_reimbursement
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://www.octranspo.com/en/para-transpo/taxi-coupons/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- prog_ottawa_a_card (OC Transpo a-card (Accessibility Card))
+  program_id: prog_ottawa_a_card
+  name: OC Transpo a-card (Accessibility Card)
+  short_name: a-card
+  plain_language_summary: A free card for people who need a support person with them on the bus or O-Train — the support person always rides free, and if you have a valid CNIB card your own travel is free too. There are two routes: show a valid CNIB card, or bring photo ID and documentation from an authorised health-care professional. Eleven professions can sign, including a certified teacher, which is often the easiest signature to get for a school-age applicant. The card has your photo, not the support person's, so you can bring different people on different trips. You must apply in person at the OC Transpo Customer Service Centre on Level 3 of the Rideau Centre — the card is not available online or by phone, and it is not valid on Para Transpo.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: City of Ottawa (OC Transpo)
+  program_type: discount_access
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any|sensory
+  diagnosis_gate_notes: Route 1: a valid CNIB card (free travel for the cardholder). Route 2: any disability requiring a support person, evidenced by documentation from an authorised health-care professional — Physician/Surgeon, Physiotherapist, Psychiatrist/Psychologist, Ophthalmologist/Optometrist, Registered Nurse/Nurse Practitioner, Chiropractor, Registered Social Worker, Occupational/Recreational Therapist, Audiologist/Speech-Language Pathologist, Certified Orientation and Mobility Instructor, or Certified teacher.
+  typical_annual_value_notes: The card is free. A support person always rides free. CNIB-route holders also travel free themselves.
+  application_lifecycle: one_time
+  overview_url, amount_url: https://www.octranspo.com/en/our-services/accessibility/
+  eligibility_url, apply_url: https://www.octranspo.com/en/our-services/accessibility/support-persons/
+  contact_url: https://www.octranspo.com/en/contact-us/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- prog_ottawa_priority_seating_card (OC Transpo Priority Seating card (invisible disabilities))
+  program_id: prog_ottawa_priority_seating_card
+  name: OC Transpo Priority Seating card (invisible disabilities)
+  short_name: Priority Seating card
+  plain_language_summary: If you have an invisible disability, OC Transpo will give you a free Priority Seating card. Showing it makes it easier to ask for a Cooperative Seating spot without having to explain yourself to a stranger. No medical documentation is needed — bring valid government photo ID to the Customer Service Centre on Level 3 of the Rideau Centre during regular business hours, and they take your photo and issue the card on the spot.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: City of Ottawa (OC Transpo)
+  program_type: discount_access
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Self-declared invisible disability. NO medical documentation is required — worth saying positively, because families assume otherwise.
+  typical_annual_value_notes: Free.
+  application_lifecycle: one_time
+  overview_url, amount_url, eligibility_url, apply_url: https://www.octranspo.com/en/our-services/accessibility/cooperative-seating/
+  contact_url: https://www.octranspo.com/en/contact-us/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- prog_ottawa_accessible_taxi (Accessible taxicab service rights (City of Ottawa Vehicle For Hire By-law No. 2016-272))
+  program_id: prog_ottawa_accessible_taxi
+  name: Accessible taxicab service rights (City of Ottawa Vehicle For Hire By-law No. 2016-272)
+  short_name: Accessible taxi rights
+  plain_language_summary: Ottawa's taxi by-law gives you enforceable rights when you request an accessible taxi — but only if the person travelling is registered with Para Transpo or with a community support agency and can show proof. With that proof, the fare is the amount on the meter, and the driver owes you eight specific things: bring the car as close as lawfully possible to the accessible entrance you name, ring the bell and wait at least three minutes, walk you to and from the immediate interior of the building, carry your items, fasten your seat belt, secure your mobility aids, ask about your needs before helping you in, and call paramedics and wait if you need medical attention en route and no family member is present. If a broker or driver refuses, you can escalate to the Chief License Inspector through 3-1-1.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: City of Ottawa (Chief License Inspector, By-law and Regulatory Services)
+  program_type: legal_mechanism
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any|physical_disability|mental_health|sensory
+  diagnosis_gate_notes: The by-law's own definition is broader than most and is quotable: "'person with a disability' means a person who has a persistent physical, mental, psychiatric or sensory impairment, or a person with an injury causing mobility impairment." Mental and psychiatric impairment are named. The OPERATIVE gate, however, is registration: s.45(1) owes priority accessible service only where 'the person with a disability to whom the accessible taxicab service is to be provided is registered with Para Transpo or with a community support agency and provides proof of such registration.' No proof, no entitlement.
+  typical_annual_value_notes: No subsidy. s.45(2) specifies: 'the fare for the trip shall be the amount shown on the taxi meter.'
+  application_lifecycle: ongoing_reimbursement
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://ottawa.ca/en/living-ottawa/laws-licences-and-permits/laws/laws-z/vehicle-hire-law-no-2016-272
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- prog_ottawa_tax_deferral_full (Full property tax deferral program (City of Ottawa))
+  program_id: prog_ottawa_tax_deferral_full
+  name: Full property tax deferral program (City of Ottawa)
+  short_name: Full tax deferral
+  plain_language_summary: If you own and live in your home in Ottawa and you receive disability benefits, the City can defer your whole property tax bill at 5% a year interest. There is no age floor on the disability route. Two ceilings decide it and most applicants are caught by the second: household gross income of $59,397.64 or less, and a current value assessment of no more than $498,000 (both 2026 figures, re-set every year). Two things to plan around before you apply. It is not free — there is a non-refundable fee to apply, another to renew each year, and you pay any legal costs including an annual title search. And the deferred taxes become due and payable in full the moment you stop meeting the criteria, if you sell or transfer, or on your death unless a spouse who still qualifies survives you — so coming off disability benefits makes the whole balance payable at once.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: City of Ottawa (Revenue Services)
+  program_type: income_support
+  acquisition_model: entitlement
+  age_min: 18
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: family
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Four routes, not two. 65 or older; OR 60-64 in receipt of an OAS Allowance (Spouse's Allowance if widowed); OR 55+ on a pension or pension annuity under the Income Tax Act; OR a person living with a disability receiving disability benefits. THE DISABILITY ROUTE CARRIES NO AGE FLOOR. No diagnostic gate — receipt of disability benefits is the test.
+  typical_annual_value_notes: Defers the full tax bill. Interest 5% per annum on deferred amounts. Amounts already in arrears at the time of application keep attracting 'the regular interest rate of 1.25% per month (15% per annum)'. Non-refundable application fee AND non-refundable annual renewal fee, plus all legal costs (title searches) charged to the tax account. 2026 ceilings: household gross income $59,397.64 (CPI-indexed) and current value assessment $498,000, Residential or Farm tax class. Both re-set annually — a 2027 applicant must re-read the page.
+  application_lifecycle: annual
+  overview_url, amount_url, eligibility_url, contact_url: https://ottawa.ca/en/living-ottawa/taxes/property-taxes/tax-adjustments-rebates-and-deferrals/full-property-tax-deferral-program
+  apply_url, action_url: https://ottawa.ca/en/forms/property-tax-and-water-utility-bill-deferral-program
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- prog_ottawa_tax_deferral_partial (Partial property tax deferral program (City of Ottawa))
+  program_id: prog_ottawa_tax_deferral_partial
+  name: Partial property tax deferral program (City of Ottawa)
+  short_name: Partial tax deferral
+  plain_language_summary: The smaller sibling of the full deferral: instead of the whole bill, this defers only the year-over-year increase in your property taxes. The eligibility test is word-for-word identical to the full program, so if you receive disability benefits there is no age floor here either. The increase has to be more than $100 AND more than 5% over last year's taxes before anything can be deferred, and total relief is capped at 75% of your home's current assessed value. The same warnings apply — fees to apply and to renew, legal costs, and the deferred amount becomes payable in full if you stop qualifying, sell, or die without a spouse who still qualifies.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: City of Ottawa (Revenue Services)
+  program_type: income_support
+  acquisition_model: entitlement
+  age_min: 18
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: family
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Four routes, not two. 65 or older; OR 60-64 in receipt of an OAS Allowance (Spouse's Allowance if widowed); OR 55+ on a pension or pension annuity under the Income Tax Act; OR a person living with a disability receiving disability benefits. THE DISABILITY ROUTE CARRIES NO AGE FLOOR. No diagnostic gate — receipt of disability benefits is the test. Confirmed word-for-word identical to the Full deferral's criterion.
+  typical_annual_value_notes: Relief is the total tax increase over the previous year, verbatim: 'Total amount of tax relief available is restricted to a maximum of 75% of the current assessed value of the property.' Trigger, verbatim: 'Real property tax increase must be greater than $100 and 5% over the real property taxes of the previous year.' Interest 5% per annum. Same 2026 ceilings as the Full program: income $59,397.64, CVA $498,000, both re-set annually.
+  application_lifecycle: annual
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://ottawa.ca/en/living-ottawa/taxes/property-taxes/tax-adjustments-rebates-and-deferrals/partial-property-tax-deferral-program
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- prog_ottawa_water_deferral (Water utility deferral program (City of Ottawa))
+  program_id: prog_ottawa_water_deferral
+  name: Water utility deferral program (City of Ottawa)
+  short_name: Water deferral
+  plain_language_summary: The water-bill twin of the property tax deferral: if you own and live in your home and receive disability benefits, the City will defer your water bill at 5% a year interest, secured as a lien on the property. The same 2026 caps apply — $59,397.64 household income and $498,000 assessed value. Two things the page makes clear and families miss. You must renew every single year by 30 September (a first application has until 31 December), and it is not free: there is a non-refundable fee charged when your application is received, whether or not it succeeds, another fee every renewal year, and you carry the legal costs. And this is an owner-occupier program — a renter with a disability cannot use it at any income.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: City of Ottawa (Revenue Services)
+  program_type: income_support
+  acquisition_model: entitlement
+  age_min: 18
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: family
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Four routes, not two. 65 or older; OR 60-64 in receipt of an OAS Allowance (Spouse's Allowance if widowed); OR 55+ on a pension or pension annuity under the Income Tax Act; OR a person living with a disability receiving disability benefits. THE DISABILITY ROUTE CARRIES NO AGE FLOOR. No diagnostic gate — receipt of disability benefits is the test.
+  typical_annual_value_notes: Full deferral of the water bill at 5% per annum; the deferred amount is a lien under Municipal Act, 2001 ss.319(4)/349(3). Non-refundable application fee charged 'upon receipt of the application' (i.e. whether or not it is approved), non-refundable renewal fee each subsequent year, and 'all legal costs associated with the deferral' including annual title searches. 2026 caps: $59,397.64 gross household income and $498,000 CVA, both CPI/annually re-set.
+  application_lifecycle: annual
+  overview_url, amount_url, eligibility_url, contact_url: https://ottawa.ca/en/living-ottawa/water-utility-bills/water-utility-deferral-program
+  apply_url, action_url: https://ottawa.ca/en/forms/property-tax-and-water-utility-bill-deferral-program
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- prog_ottawa_snow_go (Snow Go (City of Ottawa snow-clearing matching service))
+  program_id: prog_ottawa_snow_go
+  name: Snow Go (City of Ottawa snow-clearing matching service)
+  short_name: Snow Go
+  plain_language_summary: Snow Go finds you a vetted snow-clearing contractor at an affordable rate if you are 60 or older or a person with a disability. There is no income test for this part. It is a matching service, not a service — you pay the contractor yourself. You reach it through your local community support agency, and which agency depends on your postal code, except that francophone residents anywhere in Ottawa route to Centre de services Guigues. The program runs seasonally: as of 22 August 2026 applications for the 2025/26 season were closed and the 2026/27 intake had not opened, so check before relying on it.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: City of Ottawa, delivered by nine community support agencies by FSA plus one city-wide francophone agency
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: 'Older adults (60 years or older) OR persons with a disability.' No income test on Snow Go itself; no age floor on the disability route.
+  typical_annual_value_notes: No subsidy. 'A matching service... Residents who participate in this program are responsible for paying the individual or contractor removing the snow.' The subsidy is the separate Snow Go Assist program.
+  application_lifecycle: annual
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://ottawa.ca/en/family-and-social-services/financial-and-social-assistance/other-supports-and-community-resources/get-help-clearing-snow
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- prog_ottawa_snow_go_assist (Snow Go Assist (City of Ottawa snow-clearing subsidy))
+  program_id: prog_ottawa_snow_go_assist
+  name: Snow Go Assist (City of Ottawa snow-clearing subsidy)
+  short_name: Snow Go Assist
+  plain_language_summary: Snow Go Assist is the money part: it pays half the cost of each snow-clearing visit, up to about $250 for the season ($450 if you live in a rural area with unusually high costs). You have to be 60 or older or a person with a disability, and income-tested — under $46,500 if you live alone, under $56,000 for a household of two or more. There is one rule people are caught by: no one living in the home can be physically able to do the work. Funds are limited and it is first come, first served, so apply as soon as the season's intake opens.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: City of Ottawa, delivered by nine community support agencies by FSA plus one city-wide francophone agency
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: family
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: 'Older adults (60 years or older) or persons with a disability', PLUS an income test, PLUS the rule the finder missed entirely: 'Have no one living in the home who is physically able to do the work.' A household with an able-bodied adult is out regardless of income. Proof of income accepted: GIS, ODSP, Canada Pension Plan Disability Benefit, Ontario Works, 'plus proof of disability and/or senior (60 years or older)'.
+  typical_annual_value_low: 0
+  typical_annual_value_high: 450
+  typical_annual_value_notes: Reimbursement of 50% of the cost of snow clearing per event, to a seasonal maximum of about $250 (The Olde Forge's own published figure); a rural top-up raises the seasonal maximum to $450 'if you live in a rural area and have an excessively high cost for your snow removal. The amount paid will depend on the number of applicants and available funding.' Income ceilings: single under $46,500; household of two or more under $56,000. 'Funds are limited and are assessed on income and first come first served basis' — it can run out.
+  application_lifecycle: annual
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://ottawa.ca/en/family-and-social-services/financial-and-social-assistance/other-supports-and-community-resources/get-help-clearing-snow
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- prog_ottawa_inclusive_recreation (City of Ottawa Inclusive Recreation (specialized programs and services))
+  program_id: prog_ottawa_inclusive_recreation
+  name: City of Ottawa Inclusive Recreation (specialized programs and services)
+  short_name: Inclusive Recreation
+  plain_language_summary: The City runs recreation programs built for children, youth and adults with disabilities, sorted by four kinds of need (developmental, cognitive, therapeutic, and medically fragile or technology dependent) across three age bands. Most are booked through Register Ottawa; a few — the Variety Adult Day Program, the Acquired Brain Injury program, and Spirit for youth — you have to phone about instead, and Spirit for children needs a referral from CHEO. Two support services matter most and are easy to miss: Shared Care gives a child one-to-one support so they can take part in an ordinary camp (up to two weeks in the summer, first come first served, and you should register for it right after you book the camp), and Inclusive Mentor support coaches the program staff instead, for a child who needs adaptations rather than one-to-one help.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: City of Ottawa (Recreation, Cultural and Facility Services)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 5
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: developmental_disability|intellectual_disability|physical_disability|any
+  diagnosis_gate_notes: The City's own structured grid: four needs types (Developmental, Cognitive, Therapeutic, Medically fragile or technology dependent) crossed against three age bands (Adult 18+, Youth approximate ages 13 to 17, Child ages 5 to 12). Private inclusive swim lessons are any age.
+  typical_annual_value_notes: Program fees per Register Ottawa. Financial assistance is available through Hand in Hand, and the universal Play Free offering carries no fee.
+  application_lifecycle: periodic
+  overview_url, amount_url, eligibility_url, contact_url: https://ottawa.ca/en/recreation-and-parks/inclusive-recreation-and-accessible-places/specialized-programs-and-services
+  apply_url, action_url: https://register.ottawa.ca/
+  last_verified_date: 2026-08-22
+  confidence: medium
+
+--- prog_ottawa_rgi_housing (Rent-Geared-to-Income housing in Ottawa (Centralized Wait List))
+  program_id: prog_ottawa_rgi_housing
+  name: Rent-Geared-to-Income housing in Ottawa (Centralized Wait List)
+  short_name: Ottawa RGI housing
+  plain_language_summary: Subsidised housing in Ottawa is applied for in one place — The Social Housing Registry of Ottawa, an independent non-profit, not the City and not Ottawa Community Housing. One application covers 50 housing providers. Rent is set at about 30% of your household income. The wait is measured in years, and there is one rule that costs people everything: you get one offer, and if you decline it your file is cancelled and you reapply with a new application date. Applications go in by mail or in person at Suite 110, 240 Catherine Street — never by fax. If you need an accessible or modified unit, say so on the application and ask for the Modified/Accessible Questionnaire; if a household member has a life-threatening medical condition, a licensed physician completes a separate priority form.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: The Social Housing Registry of Ottawa (independent non-profit), on behalf of the City of Ottawa as Service Manager
+  program_type: income_support
+  acquisition_model: discretionary_allocation
+  age_min: 16
+  is_gateway: true
+  is_means_tested: true
+  means_tested_on: family
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnostic gate. Two disability-relevant mechanisms: accessibility need is a first-class field on the application, captured in detail by the Modified/Accessible Questionnaire (form dated 07-2025); and 'LPAS - Life Threatening Medical' priority requires a licensed physician to complete a special form. NOTE THE SCREEN-OUT the finder flagged and it is real: 'You are able to live independently and make your own arrangements for support services.'
+  typical_annual_value_notes: Free to apply. RGI rent is capped at about 30% of household income (adjusted family net income). Asset limits introduced by the Province on 1 July 2023 and in force as read 2026-08-22: $50,000 for a single person, $75,000 for two or more. HOUSEHOLD INCOME LIMITS, from the live table: 1-Bedroom $62,000, 2-Bedroom $74,000, 3-Bedroom $80,000, 4-Bedroom or greater $94,500.
+  application_lifecycle: one_time
+  overview_url, contact_url: https://housingregistry.ca/
+  amount_url, eligibility_url, apply_url: https://housingregistry.ca/the-process/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- prog_ottawa_cohb (Portable Housing Benefit — Ottawa (Canada-Ontario Housing Benefit))
+  program_id: prog_ottawa_cohb
+  name: Portable Housing Benefit — Ottawa (Canada-Ontario Housing Benefit)
+  short_name: Ottawa PHB / COHB
+  plain_language_summary: A monthly rent benefit that belongs to you rather than to a building, so you can move with it — but only within Ottawa. You cannot apply for it directly. You have to already be on the Centralized Wait List at The Social Housing Registry of Ottawa, and the City invites households from priority groups that are set fresh for each round of funding and are not published. The amount is the gap between 30% of your net income (line 23600 on your notice of assessment) divided by twelve, and 80% of Ottawa's average market rent. If you are invited you find your own private rental in Ottawa. Keep your contact details current with the Registry — an invitation-only benefit is lost by a stale phone number.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: Province of Ontario, administered locally by the City of Ottawa (Housing and Homelessness Services); applicants are drawn from The Social Housing Registry of Ottawa's Centralized Wait List
+  program_type: income_support
+  acquisition_model: discretionary_allocation
+  age_min: 16
+  gateway_program_id: prog_ottawa_rgi_housing
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: family
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: UNRESOLVED, DELIBERATELY. The City's live page names NO priority groups: 'Priority groups are approved for each Portable Housing Benefit program when funding is available.' The phrase 'Seniors Aged 60+ and People with Disabilities' comes from a council report (escribe DocumentId=208197), not from the City's public eligibility page, so whether that is one combined category or two independent routes cannot be settled from the operator's own surface. Ship it as: priority groups are set per funding round and are not published.
+  typical_annual_value_notes: Monthly benefit = the difference between 30 per cent of net income reported on the notice of assessment (line 23600 adjusted family net income) divided by 12, and 80 per cent of the average market rent for Ottawa. Council-report history, dated to the report and NOT current-year capacity: $11.8M since the 2020-21 launch; $2.2M for 2024-25 across roughly 247 households at an average monthly subsidy of $954; a further $1.8M allocated 2023-24 for asylum claimants.
+  application_lifecycle: annual
+  overview_url, amount_url, eligibility_url, contact_url: https://ottawa.ca/en/family-and-social-services/housing-and-homelessness/subsidized-housing/portable-housing-benefit
+  apply_url: https://housingregistry.ca/the-process/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- prog_ottawa_residential_services_homes (Residential Services Homes subsidy (City of Ottawa; formerly Domiciliary Hostels))
+  program_id: prog_ottawa_residential_services_homes
+  name: Residential Services Homes subsidy (City of Ottawa; formerly Domiciliary Hostels)
+  short_name: Residential Services Homes
+  plain_language_summary: A City-funded board-and-lodging subsidy for adults who need some supervision to live safely but not a nursing home — most residents are living with a psychiatric, developmental or physical illness or disability. It buys a furnished room (usually shared), meals, housekeeping and laundry, medication management, 24-hour urgent response, and social activities. If you are eligible for Ontario Works or ODSP you are deemed financially eligible automatically; otherwise assets must be under $40,000 and net monthly income under $2,101.07. Subsidised residents put their monthly income toward board and lodging and keep $149 for personal needs. Applying is two parts: you complete Part 1, and a doctor, nurse or social worker completes Part 2. Call 613-580-2424 ext. 26586 or email CommunitySupports@ottawa.ca. There is a hard mobility bar — you must be able to move and change position independently or with an assistive device.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: City of Ottawa (Community Supports, Community and Social Services)
+  program_type: income_support
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: care_receiver
+  eligible_diagnosis_categories: mental_health|developmental_disability|intellectual_disability|physical_disability
+  diagnosis_gate_notes: Admission eligibility, verbatim: 'Be a person living with psychiatric, developmental, physical illness and/or disability or frailty.' HARD MOBILITY EXCLUSION, verbatim: 'Be able to walk and change position or use an assistive device to move and change position independently', and be able to 'bathe, dress, take care of one's toileting or qualify for community care services'. Also required: 18 or older; resident of the City of Ottawa; willing to share a room; safe non-violent behaviour in a group setting; medication and treatment compliance; compliance with any court-ordered plan or community treatment order; responsible alcohol/substance use 'and if applicable, be compliant with a prescribed addiction treatment program'; independent finances OR Power of Attorney for Finance / Public Guardia […]
+  typical_annual_value_notes: Persons eligible for Ontario Works or ODSP are deemed financially eligible. Others qualify if assets are under $40,000 and current net monthly income is under $2,101.07 '(subject to change)', as published 2026-08-22. 'Couples are treated as separate applicants regardless of their choice of living situation.' Subsidised residents 'must contribute their monthly income to board and lodging costs less $149 for personal needs.'
+  application_lifecycle: one_time
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://ottawa.ca/en/family-and-social-services/financial-and-social-assistance/apply-financial-assistance/residential-services-homes
+  appeal_window: 'If you do not qualify for a subsidy, we will contact you and give you the reasons why. If you disagree with this decision, you may appeal the decision.' NO deadline is published — say so rather than implying one.
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- prog_ottawa_funeral_assistance (Financial help with a funeral (City of Ottawa, under Ontario Works / Essential Health and Social Supports))
+  program_id: prog_ottawa_funeral_assistance
+  name: Financial help with a funeral (City of Ottawa, under Ontario Works / Essential Health and Social Supports)
+  short_name: Ottawa funeral assistance
+  plain_language_summary: The City can help pay for a funeral, burial or cremation if the person who died lived in Ottawa and was getting Ontario Works or ODSP, or was low-income and eligible for Essential Health and Social Supports. The single most important thing: apply to the City BEFORE you sign anything with a funeral home, mosque or cemetery. If the death happens after hours or on a weekend, tell the provider you intend to apply. Call 3-1-1 Monday to Friday 8:30 am to 4 pm, choose your language first (1 English, 2 French), then 4 for Community and Social Services and 3 for Ontario Works. A caseworker looks at the finances of the person who died AND their spouse, including assets, RRSPs and life insurance. The City recovers its costs and releases the Proof of Death Certificate only afterwards, which can take up to six months — in the meantime the funeral home's paperwork can be used to cancel phone and internet accounts.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: City of Ottawa (Community and Social Services / Ontario Works)
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: family
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnostic gate. Eligibility is assistance status, verbatim: 'At the time of death, the deceased must have been: A resident of the city of Ottawa and Getting Ontario Works or the Ontario Disability Support Program (ODSP) or Low income and eligible or receiving Essential Health and Social Supports.' Residency is the DECEASED'S at time of death, not the applicant's.
+  typical_annual_value_notes: No dollar figure is published — Ottawa does not publish the provincial OW policy guideline of $2,250; it is decided case by case. Invoices must be received within 30 days of application (including burial if it has not yet occurred).
+  application_lifecycle: one_time
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://ottawa.ca/en/family-and-social-services/financial-and-social-assistance/apply-financial-assistance/funerals
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- prog_ottawa_ciss (Children's Inclusion Support Services (CISS) — Ottawa special needs resourcing in licensed child care)
+  program_id: prog_ottawa_ciss
+  name: Children's Inclusion Support Services (CISS) — Ottawa special needs resourcing in licensed child care
+  short_name: CISS Ottawa
+  plain_language_summary: If your child needs extra support to take part in a licensed child care program, nursery school or licensed home child care in Ottawa, CISS sends a Resource Consultant in at no cost to you. They build a Program Inclusion Plan with the program, and the City can also fund the program to hire a program assistant. No diagnosis is required. You do not apply directly — you raise the need at child-care registration and the program connects with CISS — but you can use their Resource Library yourself: books, book kits, disability awareness kits, toys and equipment are lent to parents and guardians as well as to programs. Intake is Ginette Bedard, 613-736-1913 ext. 231, intake-ciss@afchildrensservices.ca. Service is available in English and French.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: City of Ottawa (Children's Services), delivered by Andrew Fleck Children's Services
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  age_max: 12
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: CCEYA definition quoted by both the City and Andrew Fleck: 'A child whose cognitive, physical, social, emotional or communicative needs, or whose needs relating to overall development, are of such a nature that additional supports are required for the child.' Explicitly: 'A child does not require a diagnosis.'
+  typical_annual_value_notes: Free — 'at no additional cost to families'. Separately, Enhanced Staff Support Funding is paid to the child care programme (not to the family) 'to hire a program assistant'.
+  application_lifecycle: ongoing_reimbursement
+  overview_url, apply_url, contact_url: https://afchildrensservices.ca/childrens-inclusion-support-services/
+  amount_url, eligibility_url: https://ottawa.ca/en/family-and-social-services/childrens-services/special-needs-child-care/inclusion-support-children-special-needs
+  last_verified_date: 2026-08-22
+  confidence: medium
+
+--- prog_ottawa_connect_protect (MedicAlert Connect Protect — Ottawa Police Service)
+  program_id: prog_ottawa_connect_protect
+  name: MedicAlert Connect Protect — Ottawa Police Service
+  short_name: Connect Protect Ottawa
+  plain_language_summary: You can give Ottawa police, in advance, what an officer would need to know if they ever meet the person you care for — a current photo, medical conditions, past wandering history, and how to approach them. The police give a worked example: a child with autism who does not like to be approached head-on but responds better from his left side. It is national, so it travels if your family member is in another Canadian city. Two things to budget for: it costs $129.99 a year plus a one-time $75 activation fee, so $204.99 in the first year, and the subscription renews automatically. You register with MedicAlert at medicalert.ca/subscription-plans — not with the police.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: Ottawa Police Service, in partnership with MedicAlert Foundation Canada
+  program_type: service_eligibility_gateway
+  acquisition_model: entitlement
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any|autism|intellectual_disability|developmental_disability|mental_health
+  diagnosis_gate_notes: Not age- or diagnosis-restricted — registers 'anyone who may be vulnerable'. OPS names 'individuals living with Alzheimer's disease, autism, and other vulnerable populations'; the predecessor Autism Registry was open to any vulnerable-sector person living with autism, FASD, dementia, TBI, brain disease, mental illness, MS, diabetes or epilepsy.
+  typical_annual_value_notes: THIS PROGRAM COSTS MONEY. $129.99 per year plus a one-time $75 activation fee = $204.99 in year one, then $129.99 a year, as published 22 August 2026. It auto-renews: 'At the end of your initial term, your subscription will automatically renew.' Prices carry no effective date — a subscription price moves without notice.
+  application_lifecycle: annual
+  overview_url, eligibility_url, contact_url: https://www.ottawapolice.ca/en/community-safety-and-crime-prevention/community-safety-and-well-being/connect-protect/
+  amount_url, apply_url: https://www.medicalert.ca/connect-protect
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- prog_ottawa_carleton_attendant_services (Attendant Services Program (Carleton University and Algonquin College residences))
+  program_id: prog_ottawa_carleton_attendant_services
+  name: Attendant Services Program (Carleton University and Algonquin College residences)
+  short_name: Carleton Attendant Services
+  plain_language_summary: Ontario students with physical disabilities living in residence at Carleton University or Algonquin College get attendant care at no cost — 24 hours a day, 12 months a year, in specially designed suites. Attendants help with rising and retiring, toileting, personal hygiene, dressing, laundry, light housekeeping, setting up books and computers, and eating in the cafeteria; morning routines are pre-scheduled around class times and everything else is on demand by cellphone, usually answered within ten minutes. Three things families do not expect: this is a separate application from your academic and housing applications, you must re-apply and be reassessed every single year, and a student away for a semester (other than summer) comes back as a new client and redoes the whole intake.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: Carleton University Attendant Services Program (Ontario Ministry of Health funding, formerly via the Champlain LHIN; the home-care successor body is Ontario Health atHome)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 17
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability
+  diagnosis_gate_notes: Three gates, all of which must hold and none of which is geographic: (a) an ONTARIO student — 'at no cost to Ontario students with physical disabilities living in residence'; (b) enrolled at Carleton University OR Algonquin College; (c) LIVING IN RESIDENCE. An Ottawa family whose disabled adult child commutes from home to either campus gets nothing from this programme.
+  typical_annual_value_notes: No cost to the student — funded through the health system. Academic and housing costs are separate; 'Students from Ontario are encouraged to apply to OSAP.'
+  application_lifecycle: annual
+  overview_url, apply_url, contact_url: https://carleton.ca/attendant-services-program/
+  amount_url, eligibility_url: https://carleton.ca/attendant-services-program/about/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- prog_ottawa_reach_legal_referral (Reach Legal Referral Services (a programme of ABLE2, formerly Reach Canada))
+  program_id: prog_ottawa_reach_legal_referral
+  name: Reach Legal Referral Services (a programme of ABLE2, formerly Reach Canada)
+  short_name: Reach Legal Referral
+  plain_language_summary: If you have a disability and a legal problem of any kind, Reach connects you with a lawyer, mediator or paralegal from a network of more than 200 — and the first up to three hours are free and confidential. Know where the free part ends: 'If additional time is required, clients and legal professionals will negotiate the terms of representation.' An ODSP appeal can use three hours quickly, so ask about cost before you pass that point. Referrals are taken online or by phone only, never in person. It covers rights and legal issues generally — it is not an ODSP-only service and it is not a guardianship service. It reaches Ottawa and the wider Champlain region.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: ABLE2 (formerly Citizen Advocacy Ottawa)
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Any disability type — physical, mental health, developmental, learning, deaf/hard-of-hearing, chronic pain. ABLE2's own framing: 'Individuals with disabilities, who are amongst the most economically vulnerable in our community.'
+  typical_annual_value_notes: Up to three hours of free, confidential, personal legal services through a referral network of more than 200 lawyers, mediators and paralegals. Beyond three hours the client negotiates terms with the private professional — this is a referral service, not a legal clinic.
+  application_lifecycle: one_time
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://www.able2.org/programs/reach-legal-services/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- prog_ottawa_odawa_llc (Life Long Care (Odawa Native Friendship Centre))
+  program_id: prog_ottawa_odawa_llc
+  name: Life Long Care (Odawa Native Friendship Centre)
+  short_name: Odawa Life Long Care
+  plain_language_summary: Odawa Native Friendship Centre runs a bundle of in-home and community supports for urban Indigenous people in Ottawa — adult day programming, congregate dining, transportation, home maintenance and repair, security checks, friendly visiting, a caregiver volunteer, hospice and bereavement support, and Indigenous Support Services that does referrals, advocacy and information. Eligibility is decided through an intake process, so start with a phone call. Be aware of the age skew: the programme's target group is described as 'of all ages', but the objective and five of the nine services are written for older people, so ask directly whether a working-age family member fits. The durable contact is lifelongcare@odawa.on.ca and 613-722-3811 ext. 302.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: Odawa Native Friendship Centre
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any|physical_disability|intellectual_disability
+  diagnosis_gate_notes: Target group, verbatim: 'Chronically ill, cognitively impaired, physically disabled, frail and elderly urban Indigenous people of all ages.' AN ACCESS GATE THE FINDER DID NOT HAVE, verbatim: 'Eligibility to be pre-determined through an intake process.' Not open access.
+  typical_annual_value_notes: Home Maintenance and Repair is a 'paid service assumed by clients' — Odawa arranges it, the client pays the contractor. The page NEVER states that the rest is free; the finder inferred that by absence. Flag rather than assert.
+  application_lifecycle: ongoing_reimbursement
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://odawa.ca/programs/xxxlife-long-care2/
+  last_verified_date: 2026-08-22
+  confidence: medium
+
+--- prog_ottawa_cheo_play_and_learn (CHEO Play and Learn — developmental playgroup inside the WOCRC EarlyON centre (Kanata))
+  program_id: prog_ottawa_cheo_play_and_learn
+  name: CHEO Play and Learn — developmental playgroup inside the WOCRC EarlyON centre (Kanata)
+  short_name: CHEO Play and Learn
+  plain_language_summary: A CHEO-run drop-in playgroup held inside the Western Ottawa Community Resource Centre's EarlyON centre in Kanata, for families who are waiting for CHEO services or who have concerns about their child's development. It is free and you do not register — indoor playgroups are first come, first served until the room is full. That is only true of the drop-ins: WOCRC's free workshops always need registration, booked through Eventbrite. Contact CHEO on 613-831-5112. It runs at one address in Kanata, so it is a west-end service rather than a city-wide one.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: CHEO, hosted at the Western Ottawa Community Resource Centre EarlyON Child and Family Centre
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  age_max: 6
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any|developmental_disability
+  diagnosis_gate_notes: No diagnosis needed. THE ELIGIBILITY FRAMING IS THE ROW'S WEAKEST LEG: the finder's phrase 'families waiting for CHEO services or families who have concerns about their child's development' could NOT be found at source this pass. Treat it as the finder's paraphrase, not a quote. EarlyON generally serves birth to 6; the page does NOT state an age band for the CHEO sessions specifically.
+  typical_annual_value_notes: Free — the EarlyON no-cost drop-in model.
+  application_lifecycle: ongoing_reimbursement
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://wocrc.ca/program/earlyon-cfc-programs-and-workshops/
+  last_verified_date: 2026-08-22
+  confidence: medium
+
+--- prog_ottawa_wocrc_transportation (Accessible transportation (Western Ottawa Community Resource Centre))
+  program_id: prog_ottawa_wocrc_transportation
+  name: Accessible transportation (Western Ottawa Community Resource Centre)
+  short_name: WOCRC Transportation
+  plain_language_summary: Volunteer-driver transportation for seniors and adults living with physical disabilities across west and rural Ottawa — Bells Corners, Barrhaven, Kanata, Carp, West Carleton and Goulbourn. You need to be able to transfer safely and independently into a vehicle. Fares are published and depend on distance and whether you are in the suburban or rural band: suburban runs $12 for 1-10 km up to $42 for 71-90 km, rural is $11 return up to 30 km, $19.50 return beyond that, and $10 return for grocery trips. Book ahead by phone on 613-591-3686, option 3. This is one of the few services in this batch whose catchment really is bounded — WOCRC's transportation arm requires you to live inside it.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: Western Ottawa Community Resource Centre (WOCRC)
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability
+  diagnosis_gate_notes: WOCRC's own words: 'accessible transportation for seniors and adults living with physical disabilities... available to individuals who are able to transfer safely and independently into a vehicle.' PHYSICAL disability, and a transfer-capability gate. No numeric age floor is published.
+  typical_annual_value_notes: Fees as published and read 2026-08-22. SUBURBAN: $12 (1-10 km), $17 (11-30 km), $22 (31-50 km), $32 (51-70 km), $42 (71-90 km), $0.50/km over 91 km. RURAL: $11 return (0-30 km), $19.50 return (31+ km), $10 return for grocery trips. The 2025-dated image filenames on the fee table are a build date, NOT a fee effective date — do not present them as one.
+  application_lifecycle: ongoing_reimbursement
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://wocrc.ca/program/transportation/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- prog_swam_ottawa (S.W.A.M. Ottawa — one-on-one swimming lessons for children with special needs)
+  program_id: prog_swam_ottawa
+  name: S.W.A.M. Ottawa — one-on-one swimming lessons for children with special needs
+  short_name: SWAM Ottawa
+  plain_language_summary: One-to-one swimming lessons for children aged 3 to 16 with a wide variety of special needs, run by volunteer instructors at the Jack Purcell pool in Centretown. The pool is the reason to know about this one: it is a warm therapeutic pool, maximum depth 1.5 m, fully wheelchair accessible, with universal change rooms that have adult changing tables and lifts to get in and out of the water. Parking passes are available for the community-centre lot down Jack Purcell Lane. Enrol on the Register page of their site — do not phone the pool and do not use the contact form to register, and note this is not the City of Ottawa's Swim City program.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: S.W.A.M. Canada — Ottawa chapter
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 3
+  age_max: 16
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: autism|physical_disability|intellectual_disability|developmental_disability|sensory|any
+  diagnosis_gate_notes: Verbatim: 'SWAM runs one-on-one swimming lessons for kids aged 3-16 years with a wide variety of special needs.'
+  typical_annual_value_notes: Self-described as 'affordable and accessible' — first-party, not a search summary. THE PRICE IS NOT PUBLISHED ANYWHERE on the site. Do not invent one. (Same shape as the carried Hamilton row.)
+  application_lifecycle: periodic
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://www.swamottawa.ca/
+  last_verified_date: 2026-08-22
+  confidence: medium
+
+--- prog_ottawa_ysb_youth_mh_court_worker (Youth Mental Health Court Worker Program (Youth Services Bureau of Ottawa))
+  program_id: prog_ottawa_ysb_youth_mh_court_worker
+  name: Youth Mental Health Court Worker Program (Youth Services Bureau of Ottawa)
+  short_name: YSB Youth MH Court Worker
+  plain_language_summary: A free court worker for young people aged 12 to 17 who are in conflict with the law and also have serious mental health problems. You do not need a lawyer to start this — the referral form goes straight to the court worker, and the page invites families to contact her directly. She builds an individual plan, arranges court-ordered psychiatric fitness assessments where needed, speeds up access to mental health services, does short-term one-to-one counselling as a bridge between services, and follows up. She also supports family members directly and acts as the liaison between the courts, the lawyers and you. Michelle Pasztor, 613-808-0524 or 613-738-7776 ext. 264, mpasztor@ysb.ca. Services are offered in French and English.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: Youth Services Bureau of Ottawa (YSB)
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 12
+  age_max: 17
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: mental_health
+  diagnosis_gate_notes: YSB's own wording and nothing wider: 'The Youth Mental Health Court serves youth (12 to 17) who are in conflict with the law, who also have serious mental health problems', and 'mentally ill youth'. Older youth are served where the charge occurred before the 18th birthday. *** DO NOT ATTRIBUTE 'developmental needs (including Acquired Brain Injury), or chronic behavioural problems' TO YSB — see notes.
+  typical_annual_value_notes: Free.
+  application_lifecycle: one_time
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://www.ysb.ca/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- prog_ottawa_icec_lacite (Integration communautaire par l'education cooperative (ICEC) — College La Cite, Ottawa campus)
+  program_id: prog_ottawa_icec_lacite
+  name: Integration communautaire par l'education cooperative (ICEC) — College La Cite, Ottawa campus
+  short_name: ICEC (La Cite)
+  plain_language_summary: A two-year Ontario College Certificate at La Cite's Ottawa campus, in French, for people with an intellectual disability, an autism spectrum disorder or significant learning challenges. It teaches employability and community-living skills through adapted college courses plus paid co-op work placements. Apply through ontariocolleges.ca (program code 41668) or contact the coordinator, Julie Richer, on 613-742-2483 ext. 2375; an interview is a mandatory step. Three admission conditions decide most applications and are easy to miss: you must be able to arrange your own transport to the college AND to the placement, you must not require constant supervision, and you must actually need curriculum modification. You also need an OSSD or to be at least 19 at the start of the school year, and documented proof of the disability — a psychological assessment or an IEP, for example.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: College La Cite
+  program_type: education
+  acquisition_model: discretionary_allocation
+  age_min: 17
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: intellectual_disability|autism|developmental_disability
+  diagnosis_gate_notes: Verbatim: 'Le programme permet aux personnes ayant une deficience intellectuelle, un trouble du spectre de l'autisme ou des defis d'apprentissage significatifs d'accroitre leurs competences essentielles relatives a l'employabilite et a la vie en communaute.' Admission requires documented proof: 'Preuve attestant une deficience intellectuelle, un trouble du spectre de l'autisme ou des defis d'apprentissage significatifs (p.ex. : evaluation psychologique, plan d'enseignement individualise, etc.).' THREE FURTHER CONDITIONS THE FINDER DID NOT CARRY, all verbatim from Conditions generales d'admission: 'Le candidat devra aussi demontrer la capacite a assurer son propre transport afin de se rendre au College et au milieu de stage'; 'un niveau d'autonomie qui ne necessite pas une supervision const […]
+  typical_annual_value_notes: Tuition 1 498,13 $ per etape for the 2026-2027 year, plus per-etape ancillary fees (Bureau d'aide financiere $24.52, Carte etudiante $13.00 step 1 only, Frais - pratique a l'emploi $115.00, Frais laboratoire $55.00 step 1 / $35.00 step 2, Orientation professionnelle $35.43, Rendement etudiant/dossier $18.22, and others). TWO CAVEATS THE PAGE MAKES ITSELF: 'seuls les frais des deux premieres etapes sont presentes ici' — only the first two steps' fees are shown though the programme has more — and 'Les frais d'etudes sont presentes a titre indicatif et sont sujets a changement.' DO NOT present this as the cost of the programme. Co-op placements are PAID: 'Les stages cooperatifs sont des experiences en milieu de travail remunerees dans votre domaine d'etudes.'
+  application_lifecycle: periodic
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://www.collegelacite.ca/en/programmes/41668
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- prog_ottawa_cheo_oap_ffs (Ontario Autism Program Foundational Family Services — delivered by CHEO)
+  program_id: prog_ottawa_cheo_oap_ffs
+  name: Ontario Autism Program Foundational Family Services — delivered by CHEO
+  short_name: CHEO Foundational Family Services
+  plain_language_summary: CHEO is Ottawa's local delivery agent for the free Foundational Family Services stream of the Ontario Autism Program — caregiver education, peer support, workshops and navigation, not clinical treatment. The catalogue includes Sibling Support groups banded 5-8, 9-12 and 13+, Emotional Regulation groups for 5-8 and 9-12, a puberty workshop, toileting and transition content, virtual one-to-one Behaviour Consultation appointments with a Behaviour Therapist, and a Neurodevelopmental Health Patient and Family Advisory Committee open to families whether or not they are CHEO patients. If you are not sure where to start, the front door is a one-to-one intake call with a 1Call1Click.ca intake worker, and you do not need a diagnosis in hand to make that call. Because CHEO is a designated agency for its MCCSS programmes, a francophone family has a right to these services in French.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: CHEO, delivering the Ontario Autism Program (MCCSS) Foundational Family Services stream
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  age_max: 17
+  gateway_program_id: prog_oap_foundational
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: autism
+  diagnosis_gate_notes: An ASD diagnosis is required to register for Foundational Family Services. NOTE the separate, ungated door: intake and navigation triage runs through 1Call1Click.ca regardless of diagnosis status, so a family with a concern and no diagnosis still has a first call to make.
+  typical_annual_value_notes: Not labelled 'free' anywhere on CHEO's page. The carried provincial row prog_oap_foundational documents Foundational Family Services as free / no-cost / no-waitlist by provincial design. TREATED AS FREE BY INFERENCE FROM THE PROVINCIAL ROW — marked as an inference, not quoted as a CHEO fact.
+  application_lifecycle: ongoing_reimbursement
+  overview_url, amount_url, eligibility_url, contact_url: https://www.cheo.on.ca/en/clinics-services-programs/family-foundational-services.aspx
+  apply_url, alt_action_urls: https://forms.cheo.on.ca/en/Autism-Program/Foundational-Family-Services
+  action_url: https://forms.1call1click.ca/Self-Scheduling/1Call1Click-Virtual-Appointment
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- prog_octranspo_access_pass (OC Transpo Access Pass)
+  program_id: prog_octranspo_access_pass
+  name: OC Transpo Access Pass
+  short_name: Access Pass
+  plain_language_summary: A monthly OC Transpo pass for registered Para Transpo customers who also ride regular buses and the O-Train. $43.25 a month as published 2026-08-22, and it must sit on a Presto card — you cannot buy it through ParaPay. In the urban zone you still pay a $2.75 top-up for each Para Transpo trip; in the Para Transpo rural zone you pay a flat $11.00 a trip instead, which is the figure a rural family should budget against. Apply by phone on 613-560-5000 (allow 10 days), by mail or fax (at least three weeks plus mailing time), or in person, which is the only same-day route. One honest warning from OC Transpo itself: if you never use conventional transit, do not buy this pass.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: OC Transpo (City of Ottawa)
+  program_type: discount_access
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnostic test of its own — the gate is registration as a Para Transpo customer, and Para Transpo's own gate is being 'unable to take conventional transit... due to a disability'. Ottawa residency is an explicit eligibility criterion, not merely a service area.
+  typical_annual_value_notes: $43.25/month as published 2026-08-22 (the page's own 'effective January 1, 2025' label is stale against current figures — do not carry the 2025 date). Published break-even bands: the pass beats an Adult pass at 'Less than 32 trips per month on Para Transpo' AND '13 or more trips per month on OC Transpo'; an Adult pass wins at '34 or more trips per month on Para Transpo'.
+  application_lifecycle: periodic
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://www.octranspo.com/en/fares/reduced-fares/access-pass
+  confidence: high
+
+--- prog_ottawa_hand_in_hand (Ottawa Hand in Hand (recreation fee support))
+  program_id: prog_ottawa_hand_in_hand
+  name: Ottawa Hand in Hand (recreation fee support)
+  short_name: Hand in Hand
+  plain_language_summary: City of Ottawa fee support for recreation and culture programs — $185 per person per year, for residents of Ottawa only. If you receive ODSP or Assistance for Children with Severe Disabilities, that receipt is itself your way in; you do not have to pass an income test. A parent can transfer all or part of their own entitlement to a child. Applications are approved in person: go to your local recreation or culture facility, or any City Client Service Centre. You are asked to pay at least 25 per cent of the program cost yourself.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: City of Ottawa — Recreation, Cultural and Facility Services
+  program_type: reimbursement_funding
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: family
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnosis test. Eligibility sentence, verbatim: 'If you are already a participant in a community or social service agency program, if you are an individual or family with a low-income OR A FAMILY MEMBER WITH A DISABILITY, you may qualify.' The accepted proofs are a named list: receipt of Essential Health and Social Supports · evidence of receipt of ODSP · evidence of receipt of ACSD · evidence of receipt of GIS · a means test using the Low Income Cut-Off T451E Notice. ODSP and ACSD are DIRECT DOCUMENTARY ROUTES IN, not merely examples of who might pass LICO; LICO (by the named T451E form) is the fallback route.
+  typical_annual_value_low: 185
+  typical_annual_value_high: 185
+  typical_annual_value_notes: $185 per person per year, as published 2026-08-22. Verbatim: 'Each qualifying individual, or member of a family, is eligible for an annual amount of fee support ($185 per person). Applicants are encouraged to pay a minimum of 25 per cent of the program cost. A parent or guardian can transfer all, or a portion of their Ottawa Hand in Hand fee support entitlement to a child or children.' The page speaks of an annual 'subscription period' without fixing dates — do not invent a calendar year.
+  application_lifecycle: annual
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://ottawa.ca/en/recreation-and-parks/register-courses-and-camps/registration-terms-and-cancellations/financial-support-ottawa-hand-hand
+  confidence: high
+
+--- prog_octranspo_travel_training (OC Transpo Travel Training Program)
+  program_id: prog_octranspo_travel_training
+  name: OC Transpo Travel Training Program
+  short_name: Travel Training
+  plain_language_summary: One-to-one coaching in how to ride OC Transpo buses and the O-Train safely and independently, paced to the person with no time limit. Important: OC Transpo does not deliver it. Around 100 partner agencies that already serve people with disabilities run the training with their own clients, so the first call is to your agency, not to OC Transpo. If no partner agency covers you, email accessibility@octranspo.com and ask for the Tool Kit — the same materials, so a friend, family member or informal helper can do the training with you. The manuals come in English and French.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: OC Transpo (City of Ottawa), delivered by ~100 partner agencies
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnostic gate published. Framed for 'persons with disabilities' and seniors. Practical access depends on whether a partner agency serves you — the Tool Kit exists precisely because agency coverage is not uniform.
+  typical_annual_value_notes: ⚠ 'FREE' IS NOT SOURCED. The page states no fee and no price anywhere. What it does state is that the pass is conditional property: 'Travel Training passes belong to the City of Ottawa and OC Transpo. Cards can be recalled at any time if there are concerns about how they are being used'; 'Cards are for active travel training only — not for everyday personal use'; 'Cards are not meant for riders who already travel for free, like children aged 10 and under.' Say: no fee is published; OC Transpo issues the Travel Training pass and manuals to the participant, and the pass remains OC Transpo property and is recallable.
+  application_lifecycle: one_time
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://www.octranspo.com/en/our-services/accessibility/travel-training/
+  confidence: high
+
+--- prog_ottawa_ehss (Essential Health and Social Supports (City of Ottawa))
+  program_id: prog_ottawa_ehss
+  name: Essential Health and Social Supports (City of Ottawa)
+  short_name: EHSS
+  plain_language_summary: Ottawa's one combined door for urgent, one-off costs: emergency dental, eye exams and glasses, fuel and hydro arrears, rent arrears and deposits, cremations and burials, and extreme-heat supports. You apply by calling 3-1-1 (choose your language, then 4 for Community and Social Services), Monday to Friday 8:30 am to 4 pm. If you are in crisis, say so on the call — the City gives a priority appointment. Two things to plan for: if you have a spouse or partner, both of you must attend the intake appointment, and the City will not pay for something you have already bought. Deaf, hard-of-hearing and speech-disabled callers can use Bell Relay 7-1-1 or Canada Video Relay Service. If you are turned down you can ask for an internal review, in writing, through your Ontario Works office.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: City of Ottawa — Community and Social Services
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: family
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnosis test — this is an income/asset-tested emergency fund, in scope because it is a named documentary route into Ottawa Hand in Hand and because disability-related costs sit among the things it covers. ⚠ THE DISABILITY-SPECIFIC ITEM LIST IS NOT ON THE APPLICATION PAGE THIS ROW CITES. The frequently-quoted list ('may help to pay for things like: … Assistive Devices Program (ADP) 25% consumer contribution … Bathroom aids … Surgical and diabetic supplies') and the ODSP clause ('If you are receiving Ontario Works or ODSP, talk to your case worker. A case worker must first approve your application') do NOT appear in the live text of the apply-financial-assistance page. They live on a different EHSS page that has not been typed. […]
+  typical_annual_value_notes: No fixed benefit amount — need-based. THE TABLES ARE THE ELIGIBILITY, and both columns matter. ASSETS by family size (applicant / applicant+spouse): 0 dependants $5,000/$7,500; 1 $5,500/$8,000; 2 $6,000/$8,500; 3 $6,500/$9,000; 4 $7,000/$9,500; 5 $7,500/$10,000; 6 $8,000/$10,500; 7 $8,500/$11,000 — note the couple column tops out at $11,000, not $8,500. INCOME (LICO, monthly/annual net): 1 person $2,159.08/$25,909; 2 $2,627.75/$31,533; 3 $3,272.08/$39,265; 4 $4,082.17/$48,986; 5 $4,648.42/$55,781; 6 $5,155.17/$61,862; 7+ $5,662/$67,944. ⚠ The page says, verbatim: 'LICO is an income threshold set by the Government of Canada and changes yearly. CURRENTLY, THE 2022 THRESHOLD IS USED TO DETERMINE ELIGIBILITY.' These are the City's current administrative thresholds, not the current-year LICO. Carry the sentence; do not resolve it. […]
+  application_lifecycle: ongoing_reimbursement
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://ottawa.ca/en/family-and-social-services/financial-and-social-assistance/apply-financial-assistance/essential-health-and-social-supports-ehss
+  appeal_window: Internal review. Verbatim: 'you can ask for a review of our decision. This is called an INTERNAL REVIEW. To make an Internal Review request, you must WRITE A LETTER and provide it to your ONTARIO WORKS OFFICE. The person who does the review will not be the same person who made the original decision.' No number of days is published on the page.
+  program_mechanics: APPLY: call 3-1-1, Monday to Friday 8:30 am to 4 pm. The IVR is TWO steps — language, then 4 for Community and Social Services. Bell Relay 7-1-1 and Canada Video Relay Service are published for D/deaf, hard-of-hearing and speech-disabled callers. CRISIS PATH, verbatim: 'If you are in a CRISIS OR EMERGENCY SITUATION, EXPLAIN YOUR CRISIS DURING THE CALL to get a priority appointment.' BOTH PARTNERS MUST ATTEND, verbatim: 'If you are married, have a partner or are in a spousal relationship, BOTH YOU AND YOUR PARTNER MUST ATTEND THE INTAKE APPOINTMENT.' Assessment happens 'during a telephone interview OR IN PERSON by a case worker at one of our Employment and Social Service Centres'. Proof of Ottawa residency is required. The City will not pay for already-purchased items. Note the sibling Home Support Services page publishes 3-1-1 hours of 8:30–4:30, half an hour later than EHSS's own page — carry EHSS's own hours on this row.
+  confidence: high
+
+--- prog_ottawa_rural_css_transportation (Rural transportation — Rural Community Support Services (Ottawa))
+  program_id: prog_ottawa_rural_css_transportation
+  name: Rural transportation — Rural Community Support Services (Ottawa)
+  short_name: Rural CSS transportation
+  plain_language_summary: Rides to scheduled appointments for seniors and adults with a physical disability in rural Ottawa, in agency passenger vans or with volunteer drivers. Three agencies split the rural map: Western Ottawa CRC (Nepean, Kanata, West Carleton) 613-591-3686 · ROSSS (Osgoode, Rideau-Goulbourn) 613-692-4697 · Eastern Ottawa Resource Centre (Gloucester, Orléans, Cumberland, Sarsfield, Navan, Vars) 613-741-6025. Book in advance. Cost depends on how far you travel from home, and financial help may be available if resources permit. Two limits worth knowing before you call: the main service is for people who do not use a wheelchair, and wheelchair-accessible rides can only be arranged from one rural area to another.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: Western Ottawa CRC, Rural Ottawa South Support Services and Eastern Ottawa Resource Centre
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 18
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability
+  diagnosis_gate_notes: ⚠ THE WHEELCHAIR EXCLUSION IS THE MOST CONSEQUENTIAL FACT ON THIS ROW, verbatim: 'Seniors and adults with a physical disability WHO DO NOT REQUIRE A WHEELCHAIR can arrange for rides to scheduled appointments via our passenger vans or with volunteers using their own vehicle.' A wheelchair user is excluded from the main service and gets only the narrower one: 'Wheelchair accessible transportation can be arranged for travel ONLY FROM ONE RURAL AREA TO ANOTHER RURAL AREA.' This is the difference between a booking and a refusal.
+  typical_annual_value_notes: 'Cost based on distance from client's home.' 'Financial assistance may be available… if resources permit.' ⚠ AND THE PARKING CLAUSE, verbatim: 'Free parking is available at several local hospitals. CLIENTS ARE ASKED TO PAY FOR PARKING WHERE FREE PARKING IS NOT AVAILABLE.' Exact assistance amounts and criteria are unpublished.
+  application_lifecycle: ongoing_reimbursement
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://www.octranspo.com/en/our-services/accessibility/rural-transportation-options/
+  confidence: high
+
+--- prog_ottawa_ontario_renovates_homeowner (Ontario Renovates — Homeowner stream (City of Ottawa))
+  program_id: prog_ottawa_ontario_renovates_homeowner
+  name: Ontario Renovates — Homeowner stream (City of Ottawa)
+  short_name: Ontario Renovates (Ottawa)
+  plain_language_summary: Up to $20,000 to make an owned home safe and usable — a $15,000 forgivable loan for essential repairs plus a $5,000 grant that is only for accessibility work such as ramps, handrails, chair or bath lifts and height-adjusted countertops. Open now, first come first served, with funding committed until 31 March 2027 — the money can run out before the date. Two rules that decide whether you get anything: get approval BEFORE any work starts (repairs done first are not eligible, and verified quotes are required), and to earn the forgiveness you must own and live in the house for the ten years after the work is finished. If you are under 65 you must produce a government disability document or a doctor's note. Email ontariorenovates@ottawa.ca or call 613-580-2424 ext. 12300, Monday to Friday 8:30 to 4:30 (TTY 613-580-2401).
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: City of Ottawa — Housing Solutions, Real Estate and Investments Services
+  program_type: reimbursement_funding
+  acquisition_model: discretionary_allocation
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: family
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Three independent routes in: 65+, disability, or living with a senior or a person with a disability. There is no age floor on the disability route. ⚠ THE DOCUMENTARY GATE, verbatim, and it is the one that stops families: 'Government disability document or doctor's note stating disability for homeowner UNDER 65 YEARS OF AGE.' An applicant 65+ produces no disability proof; an applicant under 65 must.
+  typical_annual_value_low: 0
+  typical_annual_value_high: 20000
+  typical_annual_value_notes: Up to $20,000 total: a 10-year forgivable loan of $15,000 plus a $5,000 grant restricted to accessibility modifications. Home-value ceiling $670,908 (MPAC). INCOME CEILING — CARRY THE FULL TABLE, not the endpoints, because the middle rows are where most households land: 1 person $40,000 · 2 $53,400 · 3 $65,400 · 4 $78,400 · 5 $88,400 · 6 $99,350 · 7+ $109,000. The MPAC ceiling and the income table carry no year stamp on the page — current as read 2026-08-22; do not assume annual indexation.
+  application_lifecycle: one_time
+  overview_url: https://ottawa.ca/en/family-and-social-services/housing-and-homelessness/ontario-renovates-program
+  amount_url, eligibility_url, apply_url, contact_url: https://ottawa.ca/en/family-and-social-services/housing-and-homelessness/ontario-renovates-program/homeowner
+  funding_period_rules: ⚠ 'Funding is limited and will be available on a FIRST-COME-FIRST-SERVED basis UNTIL MARCH 31, 2027.' As of 2026-08-22 this has not happened and the programme is open. Phrase as 'open now, first come first served, with funding committed only until 31 March 2027' — never 'ended March 2027', and never 'available until 2027' without the first-come qualifier, because the money can run out before the date.
+  program_mechanics: DOCUMENTS, all needed before applying: completed form with all signatures · photo ID for ALL homeowners AND household members · property tax paid up to date · MPAC assessment · CRA Notice of Assessment for EVERY HOUSEHOLD MEMBER OVER 18 · paid-up house insurance · verification of all liquid assets · and, for a homeowner under 65, a government disability document or doctor's note. The 'every adult in the household' scope is the practical obstacle in a multigenerational home. SUBMIT: print and complete the application form, then email ontariorenovates@ottawa.ca, or mail/deliver to City of Ottawa, Housing Solutions, Real Estate, and Investments Services, Ontario Renovates program, 100 Constellation Drive, 2ND FLOOR EAST, Ottawa ON K2G 6J8. (The water/tax deferral programme is at the same address on the 4th floor east — two different counters in one building.) ORDERING RULE, verbatim: 'Any repairs performed prior to loan/grant approval are not eligible for funding' and 'Verified project quotes are required.' A family that fixes an urgent accessibility problem first and applies after gets nothing. FORGIVENESS CLOCK, verbatim: 'To earn loan forgiveness, you must own and live in the house for 10-years after the repairs or modifications are complete.' ⚠ SAY WHAT THAT COSTS: a family that modifies a home for a disabled member and then has to move them into supported living inside ten years owes the loan back. That is a foreseeable and common path in this population.
+  confidence: high
+
+--- prog_ottawa_accessible_parking_privileges (Accessible Parking Permit privileges — City of Ottawa)
+  program_id: prog_ottawa_accessible_parking_privileges
+  name: Accessible Parking Permit privileges — City of Ottawa
+  short_name: APP privileges (Ottawa)
+  plain_language_summary: What an accessible parking permit actually gets you on Ottawa's streets: free parking at Pay & Display machines, time limits extended to four hours, up to four hours in 'no parking' zones, and at least one reserved space in every parking lot with 20 or more public spaces. The permit itself comes from ServiceOntario (1-800-267-8097), not from the City, and Ottawa honours permits from other places. ⚠ The big limit: these privileges do NOT apply off-street at federal buildings or private institutions — HOSPITAL AND AIRPORT PARKING IS NOT FREE — and City lots and garages charge their own permit-holder rate. Display the permit on the dashboard or sun visor with the expiry date visible.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: City of Ottawa (permit issued by ServiceOntario)
+  program_type: discount_access
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No City-level test, verbatim: 'Any person who holds an accessible parking permit (APP) is eligible.' The diagnostic gate lives upstream in the provincial permit. Temporary and permanent disabilities both.
+  typical_annual_value_notes: No dollar value published. Free at Pay & Display; a rate (not an exemption) applies in City-managed lots and garages — see the City's Municipal Parking Lots page.
+  application_lifecycle: one_time
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://ottawa.ca/en/city-hall/creating-equal-inclusive-and-diverse-city/accessibility-city/transportation/parking-permits/accessible-parking-permit-app
+  confidence: high
+
+--- prog_ottawa_tax_relief_sickness_poverty (Property tax cancellation — unable to pay due to sickness or extreme poverty (City of Ottawa))
+  program_id: prog_ottawa_tax_relief_sickness_poverty
+  name: Property tax cancellation — unable to pay due to sickness or extreme poverty (City of Ottawa)
+  short_name: s.357(1)(d.1) tax relief
+  plain_language_summary: A legal route to have property tax cancelled when illness or extreme poverty makes it impossible to pay. Be honest with yourself before you start: the City says plainly this is 'not an assistance program' and that the bar set in law and by the Assessment Review Board is 'exceptionally high'. Two things make it worth knowing anyway. A TENANT OR OCCUPANT CAN APPLY, not just the owner — the only instrument in Ottawa's property-tax set that a disabled renter can use. And if you are applying for someone else, put a signed letter of authorization in the envelope or the application is not validated. Applications for a tax year are due by the last day of February of the following year. Contact taxadjustments@ottawa.ca or 613-580-2444.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: City of Ottawa — Revenue Services
+  program_type: legal_mechanism
+  acquisition_model: discretionary_allocation
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: family
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: ⚠ NO DISABILITY TEST AND NO DISABILITY ADVANTAGE. Reached through 'sickness'. The frequently-misread point: the page's document list requires 'Copies of all T4 slips for all employment income, Old Age Security Pension, Canada Pension Plan Benefits, DISABILITY BENEFITS or for any other benefits or income you have received for the year of appeal' — i.e. disability benefits appear in an EXHAUSTIVE LIST OF INCOME TO DISCLOSE, not as a qualifying signal. Receiving ODSP is evidence of income here, and it counts against your claimed inability to pay. Telling a family their ODSP statement helps their case would be wrong.
+  typical_annual_value_notes: No fixed threshold or amount published. Verbatim: 'not an assistance program; it is a technical provision to address the most extreme cases where all options to make payment have been considered and exhausted… the threshold for qualification set in law and by the Assessment Review Board is exceptionally high.' And: the applications 'do not address any tax arrears for years prior to the year that is being applied for.' This row's value is stopping a family from spending weeks on a near-hopeless application.
+  application_lifecycle: annual
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://ottawa.ca/en/living-ottawa/taxes/property-taxes/tax-relief-and-deferrals/tax-relief-unable-pay-due-sickness-or-extreme-poverty
+  funding_period_rules: ⚠ A RECURRING ANNUAL DEADLINE, verbatim: 'The deadline for this type of application is the last day of February of the calendar year following the year which is being appealed.' Phrase it as the rule, never as a specific date. As of 2026-08-22 the open window is for tax year 2026, closing 28 February 2027; tax year 2025 closed 28 February 2026 and cannot be reopened, which the 'no prior arrears' sentence reinforces.
+  program_mechanics: ⚠ WHO MAY APPLY IS WIDER THAN THE SIBLING DEFERRAL PROGRAMMES, verbatim: 'An application may be made by: Property owner; TENANT, OCCUPANT OR OTHER PERSON IN POSSESSION OF THE LAND; or Spouse of any person listed above.' Every other Ottawa property-tax instrument in this set is owner-only. REPRESENTATIVE RULE, verbatim: 'Representatives or Agents making requests on behalf of a principal listed above must submit a LETTER OF AUTHORIZATION SIGNED BY THE PRINCIPAL in order to validate their application.' A caregiver applying for a family member needs that letter in the envelope. TWO-STEP REVIEW, verbatim: 'All applications are reviewed by Revenue Services to FIRST determine if there is an inability to pay. The SECOND step of the review is then completed to determine if the inability to pay is due to sickness or extreme poverty.' DOCUMENTS are required 'for all owners, the spouse of the applicant(s), AND ADULT OCCUPANTS of the property': CRA Notices of Assessment, T4 slips (including disability benefits), expense, bank and mortgage statements.
+  confidence: high
+
+--- prog_ottawa_rotary_home_childrens_respite (Ottawa Rotary Home — Children's Respite Program)
+  program_id: prog_ottawa_rotary_home_childrens_respite
+  name: Ottawa Rotary Home — Children's Respite Program
+  short_name: Rotary Home children's respite
+  plain_language_summary: Overnight and short-stay respite for children from birth to 21 with a physical disability, medical complexity or special needs, at 823 Rotary Way. Your family pays $10.00 a day; the Ministry funds about 90 per cent of the operating budget. Up to eight children stay each night, from a weekend away to as long as two weeks. Children can arrive with you or be brought straight from school by school bus, and many are discharged straight back to school — which is often what makes a respite booking possible at all. Book through Client Services on 613-236-3200. Two things to check first: the child must live at home with their parents in Eastern Ontario, and the Home cannot accept children with aggressive behaviours.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: The Ottawa Rotary Home (funded by MCCSS)
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 0
+  age_max: 21
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: physical_disability|developmental_disability
+  diagnosis_gate_notes: Children birth to 21 with a primary diagnosis of a physical disability — neuromuscular or musculoskeletal disability restricting mobility, medical complexity, or special needs. ⚠ HARD EXCLUSION, verbatim: 'due to the vulnerability of many of our participants who require wheelchairs or have limited mobility, we are UNABLE TO ACCEPT CHILDREN WITH AGGRESSIVE BEHAVIORS.' Two independent gates: the child must live in the Eastern region of Ontario AND live at home with their parents.
+  typical_annual_value_notes: $10.00 per day family contribution (2025 figure quoted on the organisation's own site). Verbatim: 'primarily funded by the Ministry of Children, Community and Social Services, covering 90% of our operating budget.'
+  application_lifecycle: ongoing_reimbursement
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://rotaryhome.ca/respite-overview/childrens-respite/
+  program_mechanics: BOOKING MECHANICS — the operational layer a caregiver actually plans around. Capacity: 'up to 8 CHILDREN PER NIGHT'. ⚠ SEASONAL BOOKING WINDOW: 'reservations available up to 25 DAYS IN ADVANCE FROM SEPTEMBER TO JUNE and up to 10 DAYS IN THE SUMMER MONTHS' — carry it as the two-season rule, never as a single number. Weekends: 'weekend bookings must include BOTH FRIDAY AND SATURDAY NIGHTS, with the option to extend to include Sunday night.' Length: 'from a weekend getaway to extended periods of UP TO 2 WEEKS.' Times: 'Check-ins typically occur between 15:00 and 16:30… discharges take place between 13:00 and 14:30.' TRANSPORT, verbatim and unusually useful: 'Children can arrive with their parents or be TRANSPORTED DIRECTLY FROM SCHOOL VIA SCHOOL BUS. Many of our children are discharged straight to school, and the bus picks them up directly from our location.' REGULAR PLANNED RELIEF is a distinct sub-programme on a fixed rota: 'four children visit our Home EVERY SEVEN WEEKS, typically arriving on Sunday evening and returning to school and then home on the following Friday… these dates are established at the beginning of the school year.'
+  confidence: high
+
+--- prog_ottawa_home_support_services (Home Support Services — homemaking subsidy (City of Ottawa))
+  program_id: prog_ottawa_home_support_services
+  name: Home Support Services — homemaking subsidy (City of Ottawa)
+  short_name: Ottawa Home Support Services
+  plain_language_summary: A subsidised light-housekeeping service from the City — floors, bathrooms, laundry, kitchen, light dusting — for people who have a documented medical reason they cannot do it themselves and little or no help at home. There is no age limit. If you already receive Ontario Works or ODSP you qualify on that basis alone and do not have to pass the income and asset test. Call 3-1-1 (choose your language, then 4 for Community and Social Services), Monday to Friday 8:30 am to 4:30 pm; Bell Relay 7-1-1 and Canada VRS are available. Eligibility is settled only after a home visit, and it must happen at the address where the service would be provided. Have your OHIP number, your SIN, your housing costs and proof you live in Ontario ready.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: City of Ottawa — Community and Social Services
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  is_gateway: false
+  is_means_tested: true
+  means_tested_on: family
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: Eligibility verbatim, all limbs: 'Have a DOCUMENTED MEDICAL REASON that prevents you from doing homemaking tasks on your own · Have LITTLE OR NO HELP with housekeeping tasks. For example, you live alone and have no family close by · ARE IN RECEIPT OF SOCIAL ASSISTANCE **OR** your assets and income are below the allowable amounts.' ⚠ THE SOCIAL-ASSISTANCE LIMB IS AN 'OR' — an OW or ODSP recipient does not have to pass the LICO table at all. That is the single most useful fact on this row for this population. NO AGE CRITERION appears anywhere in the eligibility list, despite the page sitting under older-adults content.
+  typical_annual_value_notes: No dollar amount for the service is published. The income and asset tables are BYTE-IDENTICAL to EHSS (prog_ottawa_ehss): assets $5,000–$8,500 single / $7,500–$11,000 with a spouse by family size; income (LICO) $25,909/yr for 1 person to $67,944/yr for 7+. Same caveat: the tables on the page are the 2022 LICO thresholds and the page states LICO changes yearly, so these are the City's current administrative thresholds and not the current-year LICO.
+  application_lifecycle: ongoing_reimbursement
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://ottawa.ca/en/family-and-social-services/financial-and-social-assistance/apply-financial-assistance/home-support-services
+  program_mechanics: APPLY: 3-1-1, IVR is TWO steps (language, then 4 for Community and Social Services), Mon–Fri 8:30 am to 4:30 pm. Bell Relay 7-1-1 / Canada Video Relay Service published. 'Eligibility can only be determined AFTER A HOME VISIT IS COMPLETED WHERE THE SERVICES ARE TO BE PROVIDED' — the visit must be at the service address, not anywhere convenient. DOCUMENTS: an OHIP number, a SIN, housing costs, and 'Documentation confirming you live in ONTARIO (and are not a visitor or a tourist)'. WHAT THE SERVICE IS, from the City's sibling page: 'light housekeeping … floors, bathrooms, laundry, kitchen, light dusting.'
+  confidence: high
+
+--- prog_first_words_ottawa_renfrew (First Words — Ottawa and Renfrew County Preschool Speech and Language Program)
+  program_id: prog_first_words_ottawa_renfrew
+  name: First Words — Ottawa and Renfrew County Preschool Speech and Language Program
+  short_name: First Words
+  plain_language_summary: Free screening, consultation and speech-language therapy for children from birth to school entry in Ottawa and Renfrew County. You do not need a diagnosis or a doctor's referral — start with the free online Communication Checkup at firstwords.ca (15 to 20 minutes, built for parents of children between 6 months and 4.5 years), or call the CHEO Access Team on 613-737-2757. If your child is younger than 6 months, phone rather than using the online tool. One timing rule worth putting in your calendar: if your child starts kindergarten this coming September, refer before 1 April. Service is in English and French, with cultural interpreters for other languages.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: Pinecrest-Queensway Community Health Centre (lead agency), with CHEO as a partner
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 0
+  age_max: 6
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnosis required — this is an early-identification programme reaching children before a formal diagnosis is necessarily in hand. Verbatim: 'First Words offers free preschool speech and language services to children ages 0 to school eligibility living in Ottawa and Renfrew County.' The site publishes developmental milestones with a 'refer IMMEDIATELY if your child shows the following' list — that list is the actionable content for a worried parent and should be read rather than summarised.
+  typical_annual_value_notes: Free. ⚠ DO NOT SHIP A WAIT-TIME FIGURE. The often-quoted 'most children receive assessment within six months' was NOT found first-party on the 2026-08-22 pass. Say 'wait times vary; ask at referral.'
+  application_lifecycle: one_time
+  overview_url, amount_url: https://www.firstwords.ca/
+  eligibility_url: https://www.firstwords.ca/about
+  apply_url, action_url: https://www.firstwords.ca/communication-checkup
+  contact_url: https://www.cheo.on.ca/en/clinics-services-programs/first-words-program.aspx
+  funding_period_rules: ⚠ A RECURRING ANNUAL CUT-OFF, verbatim: 'FOR ANY CHILD ENTERING KINDERGARTEN NEXT SEPTEMBER, YOU NEED TO GUIDE THEM BEFORE APRIL 1ST. The sooner you refer them, the better.' Phrase as 'if your child starts kindergarten this coming September, refer before 1 April', which reads true in every year. As of 2026-08-22 the April 2026 window has passed for the September 2026 cohort and the next closes 1 April 2027. Recommended cadence, verbatim: 'As a best practice, SCREEN YOUR CHILD'S COMMUNICATION EVERY 6 MONTHS', and 'You can use this free online screening tool AT ANY TIME.'
+  program_mechanics: TWO ROUTES IN. (1) The free online First Words Communication Checkup at firstwords.ca/communication-checkup — 'It takes 15-20 MINUTES', and it is 'created for parents and legal guardians of children, BETWEEN THE AGE OF 6 MONTHS TO 4.5 YEARS'. ⚠ The CHECKUP's window (6 months–4.5 years) is NARROWER than the PROGRAMME's window (0 to school entry): a family with a 3-month-old cannot use the online tool and must phone. (2) CHEO Access Team 613-737-2757, fax 613-738-4841. Ottawa Public Health's 613-PARENTS (613-580-6744) is a further parent line. WHAT IT DELIVERS, verbatim: 'free SCREENING, CONSULTATION, AND INTERVENTION services from birth to school entry' — intervention, not only assessment.
+  confidence: high
+
+--- prog_ottawa_anchor (ANCHOR — Alternate Neighbourhood Crisis Response (City of Ottawa))
+  program_id: prog_ottawa_anchor
+  name: ANCHOR — Alternate Neighbourhood Crisis Response (City of Ottawa)
+  short_name: ANCHOR
+  plain_language_summary: Inside a defined part of central Ottawa, you can call 2-1-1 instead of 9-1-1 when someone is in a mental-health or substance-use crisis, and civilian crisis responders come instead of police. Free, 24/7, for Ottawa residents 16 and over, launched in August 2024 and still a pilot. ⚠ One life-safety exception: if someone is unconscious or nodding out from an overdose, call 9-1-1. The boundaries are streets, not wards — north: Ottawa River and Beechwood Avenue/Hemlock Road · east: St-Laurent Boulevard · south: Carling Avenue, ON-417, Lees Avenue · west: Island Park Drive — and the City publishes an address lookup map. Most of Ottawa is outside it; outside the boundary, use 9-8-8 or the Distress Centre of Ottawa and Region on 613-238-3311. If you are not sure, call 2-1-1 anyway: ANCHOR runs a 'No Wrong Door' approach and will connect you to the right service.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: City of Ottawa — Community Safety and Well-Being Plan
+  program_type: direct_service
+  acquisition_model: entitlement
+  age_min: 16
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: mental_health
+  diagnosis_gate_notes: Not diagnosis-gated on its face, but explicitly framed around mental-health and substance-use crisis rather than general social need. IN SCOPE per the W1 scope ruling: for a family whose adult child with a developmental disability is in crisis, WHO ARRIVES AT THE DOOR is among the highest-stakes facts in the landscape, and the routing IS the value. Precedent already shipped twice — loc_coast_halton and prog_coast_hamilton.
+  typical_annual_value_notes: Free.
+  application_lifecycle: one_time
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://ottawa.ca/en/family-and-social-services/community-safety-and-well-being-cswb-plan/priorities/mental-well-being/alternate-neighbourhood-crisis-response-anchor/what-anchor
+  program_mechanics: ⚠ 'CALL 2-1-1 INSTEAD OF 9-1-1' IS CONDITIONAL, AND THE CARVE-OUT MUST TRAVEL WITH THE RULE, NOT AFTER IT. The City's own trigger list: call when a person 'is experiencing a mental health and/or substance use crisis · threatens suicide · is behaving erratically · IS EXPERIENCING AN OVERDOSE (IF UNCONSCIOUS OR NODDING OUT, CALL 9-1-1) · requires a well-being check · is in a verbal dispute · needs information or referrals'. 'NO WRONG DOOR', verbatim: 'A key component of ANCHOR is its ‘No Wrong Door’ approach. If you are unsure, call 2-1-1 and trained staff will assess the situation and connect you to the best service.' This reduces the cost of getting the boundary wrong. BOUNDARIES, verbatim: 'ANCHOR operates within the following boundaries: North: Ottawa River, Beechwood Avenue/Hemlock Road · East: St-Laurent Boulevard · South: Carling Avenue, ON-417, Lees Avenue · West: Island Park Drive.' Plus an address-lookup map: 'Use the map below to check if ANCHOR is available at your location.'
+  confidence: high
+
+--- prog_special_olympics_ottawa (Special Olympics Ontario — Greater Ottawa)
+  program_id: prog_special_olympics_ottawa
+  name: Special Olympics Ontario — Greater Ottawa
+  short_name: Special Olympics Ottawa
+  plain_language_summary: Year-round sport for people with an intellectual disability across Ottawa — over 500 athletes, more than 30 programmes in 25 sports, run in schools, community centres, parks and sports facilities all over the city. Where to start depends on age: 2 to 6 join Active Start, 7 to 12 FUNdamentals, and new athletes 13 to 21 are asked to come in through Youth Multisport. Registration is by lottery for any sport that fills, with a deadline before each season — check the current one. There is no in-person registration any more: register online through the CrowdChange portal, or by mail with the form, the waiver and a cheque. Fees are set per programme and are not published. If you receive Passport funding you may be able to claim the registration fee, but you have to do that yourself — Special Olympics Ottawa does not handle the claim.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_tier: single_tier
+  administering_body: Special Olympics Ontario — Greater Ottawa
+  program_type: direct_service
+  acquisition_model: discretionary_allocation
+  age_min: 2
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: intellectual_disability
+  diagnosis_gate_notes: 'enriching the lives of people with intellectual disabilities through sport'. Age bands confirmed: Active Start 2–6, FUNdamentals 7–12, Youth Multisport 13–21, core sport programmes 13+. The live page adds 'We welcome athletes as young as 2 years old.' Entry-pathway rules, verbatim: 'New athletes between ages of 13-21 are ENCOURAGED TO START their Special Olympics journey by entering through our Youth Multisport (13-21) Program' · 'Athletes ages 7-12 can register for the FUNdamentals Program' · 'Athletes ages 2-6 can register for the Active Start Program.'
+  typical_annual_value_notes: ⚠ THE FEE AMOUNT IS NOT PUBLISHED ANYWHERE ON THE PAGE. Fee-based, set per programme at registration. Do not let a downstream answer invent a figure. PASSPORT INTERACTION, verbatim: 'if you are eligible for funding through Passport Ontario you may be able to submit a claim for your Special Olympics registration fees… Note that SPECIAL OLYMPICS OTTAWA DOES NOT FACILITATE FUNDING OR CLAIMS.'
+  application_lifecycle: annual
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://ottawa.specialolympicsontario.ca/
+  funding_period_rules: ⚠ A SEASONAL, RECURRING REGISTRATION LOTTERY. Verbatim as read 2026-08-22: 'Fall/Winter 2026-27 Registration – Now Open! To be eligible for the lottery, athletes must register BEFORE AUGUST 31ST AT 11:59PM EST. THIS APPLIES FOR ALL SPORTS THAT REACH CAPACITY.' The durable form is 'Special Olympics Ottawa runs a registration lottery with a deadline before each season — check the current one.' Never ship a bare date without its year.
+  program_mechanics: ⚠ IN-PERSON REGISTRATION IS GONE, verbatim: 'Please note that Special Olympics Ottawa is NO LONGER OFFERING AN OPTION FOR IN-PERSON REGISTRATION.' Two channels only: the CrowdChange portal (soocommunity.crowdchange.ca/3717 — credit card, visa debit, Google Pay), or mail-in with form + waiver + CHEQUE, cheque being the only mail payment option, payable to 'Special Olympics Ottawa'. Mailing address: Special Olympics Ontario – Greater Ottawa, P.O. Box 23119, Ottawa. REGISTRATION CAUTIONS, published because families get them wrong: do not register for multiple programmes of the same sport · do not register for programmes that overlap in time · do not register for two programmes on the same day without travel time between them · read the programme descriptions first · REGISTER ONE ATHLETE AT A TIME · SAVE THE EMAILED RECEIPT, because 'the club treasurer may not have access to receipts.'
+  confidence: high
+
+--- prog_mfs_ncr_sensory_lending_library (MFS-NCR Sensory Lending Library)
+  program_id: prog_mfs_ncr_sensory_lending_library
+  name: MFS-NCR Sensory Lending Library
+  short_name: MFS-NCR Sensory Library
+  plain_language_summary: A lending library of sensory and assistive equipment for military families in the National Capital Region, for adults and children both. Twelve categories: fidget items, classroom, focus, homework aids, deep pressure therapy, sensory processing, weighted items, gross and fine motor aids, sleeping aids, sensory lights, auditory items and assistive devices. Once you are registered you can reserve and sign out three items at a time for two weeks. Register through the Military Family Services NCR site, and note there is a physical library you can visit, not just an online form.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_body: Military Family Services — National Capital Region (CFMWS)
+  program_type: direct_service
+  acquisition_model: entitlement
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: any
+  diagnosis_gate_notes: No diagnostic gate. THE REAL GATE IS MILITARY FAMILY MEMBERSHIP, not residence. Explicitly serves both 'adults and children'.
+  typical_annual_value_notes: Lending, not cash. No fee is stated on the live page either way. ⚠ DO NOT SHIP 'over 100 items available to all Military families' — that sentence is not on the current page and was presumably on the retired cafconnection.ca version. The twelve CATEGORIES are current and confirmed verbatim.
+  application_lifecycle: ongoing_reimbursement
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://www.cfmws.ca/
+  program_mechanics: BORROWING RULE, verbatim: 'Once a user is registered, they can reserve and sign-out 3 ITEMS AT A TIME FOR A 2-WEEK PERIOD.' The page publishes three distinct actions: 'Register for the Library', 'VISIT THE LIBRARY' and 'Meet with our Team' — so there is a physical location, which a forms-only framing hides. The catalogue is at librarycat.org/lib/MFS-NCR. ⚠ CONTACT ADDRESS IS IN CONFLICT AND THE DIFFERENCE IS A TWO-LETTER TRANSPOSITION. The finder carried 'mfsncr-sensorylibrary@cfmws.com'; the live page's own contact block, under Family Navigation, reads 'Contact MSFNCR@cfmws.com' — msf, not mfs, and no -sensorylibrary suffix. One of these is wrong and a mistyped mailbox fails silently. Flagged to notes/phone_ledger.md; confirm before it reaches a caregiver.
+  confidence: medium
+
+--- prog_horizons_life_ottawa (Horizons LIFE Program at Algonquin College (formerly Algonquin's AAADD))
+  program_id: prog_horizons_life_ottawa
+  name: Horizons LIFE Program at Algonquin College (formerly Algonquin's AAADD)
+  short_name: Horizons LIFE
+  plain_language_summary: A post-secondary-style day programme for adults with an intellectual disability or autism, running on Algonquin College's campus but NOT run by the college — Horizons Behaviour Consulting delivers it, and the college's own AAADD programme it replaces has been retired. Days balance functional literacy and numeracy, budgeting, cooking, job preparation, community outings to practise shopping, banking and transport, and social and leisure time. Its first Algonquin-campus term starts in autumn 2026. It charges a fee, and the fee is not published — ask when you call. Both Passport and Ontario Autism Program funding can be directed here: Horizons is an approved OAP provider. Contact info@horizonsbehaviourconsulting.com or 613-820-1919.
+  jurisdiction: local_on
+  serves_municipalities: Ottawa
+  administering_body: Horizons Behaviour Consulting
+  program_type: education
+  acquisition_model: discretionary_allocation
+  is_gateway: false
+  is_means_tested: false
+  eligible_diagnosis_categories: intellectual_disability|autism
+  diagnosis_gate_notes: Verbatim: 'designed to help ADULTS WITH INTELLECTUAL DISABILITIES AND AUTISM develop skills that will help them become more independent at home and in the community, and to help them develop the skills needed to gain meaningful employment.' ⚠ THE EXCLUSION, AND KEEP THE WORD 'CURRENTLY' — it is the operator leaving the door open: 'Please note that this program is NOT CURRENTLY DESIGNED for individuals requiring intensive behavioural intervention, medical support, or continuous 1:1 supervision.' A family told a flat 'no' will not ask again. 'Adults' with no numeric floor or ceiling published.
+  typical_annual_value_notes: ⚠ FEE-CHARGING, AND THE FEE IS NOT PUBLISHED. The widely-quoted '$2,750/term (fall/winter), $1,375 spring' figures are NOT on the operator's page — the strings '2,750', '2750' and 'tuition' appear zero times. DO NOT SHIP THEM. Say 'fee-charging; the fee is not published on the operator's page — ask when you contact them.' NOT Ministry-of-Colleges-accredited, therefore NOT OSAP-eligible. It IS a real Passport spend destination, and — the funding route neither pass found — the operator's own page title is 'Horizons Life Program at Algonquin College - Horizons Behaviour Consulting | APPROVED OAP PROVIDER', so an autistic young adult's Ontario Autism Program funding can be directed here too.
+  application_lifecycle: annual
+  overview_url, amount_url, eligibility_url, apply_url, contact_url: https://horizonsbehaviourconsulting.com/adult-life-program/
+  confidence: high
 
 
 ==============================================================================
@@ -58,4 +1020,1014 @@ LOCAL MULTI-PROGRAM INTERACTION RULES
 LOCAL RESOURCES
 ==============================================================================
 
-# local_resources (0 rows)
+# local_resources (64 rows)
+
+--- loc_modc_passport_eastern (March of Dimes Canada — Passport agency, Eastern Region)
+  resource_id: loc_modc_passport_eastern
+  name: March of Dimes Canada — Passport agency, Eastern Region
+  short_name: MoDC Passport (Eastern)
+  plain_language_summary: March of Dimes Canada is the agency that administers Passport funding for Ottawa and eastern Ontario — but you cannot start here. You apply to Developmental Services Ontario Eastern Region first, and DSOER transfers your approved application to March of Dimes, who put you on their list. Passport agencies contact people who are eligible; phoning them first will not move you up. […]
+  resource_type: program_administrator
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Ottawa
+  administers_programs: prog_passport_baseline|prog_passport_full
+  parent_org: March of Dimes Canada
+  address: 117 Centrepointe Dr, Suite 250, Ottawa ON K2G 5X3
+  phone: 613-596-3463; toll-free 1-877-695-7999
+  overview_url, contact_url: https://www.marchofdimes.ca/en-ca/programs/ddlsp/passport
+  intake_url: https://scsonline.ca/en/passport/
+  last_verified_date: 2026-08-22
+  confidence: medium
+
+--- loc_cheo (Children's Hospital of Eastern Ontario (CHEO))
+  resource_id: loc_cheo
+  name: Children's Hospital of Eastern Ontario (CHEO)
+  short_name: CHEO
+  plain_language_summary: CHEO is the children's hospital for Ottawa and eastern Ontario and it is also the region's Children's Treatment Centre — the place children's rehabilitation, developmental assessment and therapy actually come from. Older referral letters and many families still say 'OCTC' or 'Ottawa Children's Treatment Centre'; that organisation amalgamated into CHEO on 1 October 2016 and the name is gone, but it […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: ctc_catchment
+  serves_municipalities: Ottawa
+  address: 401 Smyth Road, Ottawa ON K1H 8L1 (main campus); satellite Children's Treatment Centre - West Ottawa at WOCRC, 2 MacNeil Court 3rd Flr, Kanata K2L 4H7
+  phone: 613-737-7600 (switchboard); Access Team 613-737-2757 / 1-866-391-2914
+  overview_url: https://www.cheo.on.ca/en/about-us/integrated-treatment-centre.aspx
+  intake_url, contact_url: https://www.cheo.on.ca/en/clinics-services-programs/access-team.aspx
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_cheo_access_team (CHEO Access Team (delivering SmartStart Hub services))
+  resource_id: loc_cheo_access_team
+  name: CHEO Access Team (delivering SmartStart Hub services)
+  short_name: CHEO Access Team / SmartStart Hub
+  plain_language_summary: One phone call instead of five. The Access Team is the single door into CHEO's children's rehabilitation and development services — thirteen of them, including diagnostic assessment for autism, developmental and physical delay, the FASD Assessment Clinic, occupational therapy, physiotherapy, speech therapy, social work, recreation therapy, respite, seating and mobility, the Clinic for Augmentative […]
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: ctc_catchment
+  serves_municipalities: Ottawa
+  address: Access Team, CHEO, 395 Smyth Road, Ottawa ON K1H 8L1
+  phone: 613-737-2757; toll-free 1-800-565-4839; fax 613-738-4841
+  overview_url, contact_url: https://www.cheo.on.ca/en/clinics-services-programs/access-team.aspx
+  intake_url: https://mychart.kidshealthalliance.ca/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_ottawa_community_social_services (City of Ottawa — Community and Social Services (Service System Manager))
+  resource_id: loc_ottawa_community_social_services
+  name: City of Ottawa — Community and Social Services (Service System Manager)
+  short_name: Ottawa Community and Social Services
+  plain_language_summary: The City of Ottawa is the service system manager for Ottawa — it runs Ontario Works, child care fee subsidy and special needs resourcing, social and subsidised housing, the residential services homes subsidy, discretionary health and social supports, and help with funeral costs. […]
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: cmsm
+  serves_municipalities: Ottawa
+  address: Community Supports, 370 Catherine Street, 3rd floor, Ottawa ON K1R 5T5
+  phone: 3-1-1; outside Ontario 1-866-261-9799; Community Supports 613-580-2424 ext. 26586; Revenue Services 613-580-2444 (TTY 613-580-2401)
+  overview_url: https://ottawa.ca/en/family-and-social-services
+  intake_url, contact_url: https://ottawa.ca/en/family-and-social-services/financial-and-social-assistance
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_ottawa_housing_registry (The Social Housing Registry of Ottawa)
+  resource_id: loc_ottawa_housing_registry
+  name: The Social Housing Registry of Ottawa
+  short_name: The Registry
+  plain_language_summary: The independent non-profit that runs Ottawa's centralized wait list for subsidised housing — not the City, and not Ottawa Community Housing, which is a common and costly mix-up. One application here reaches 50 housing providers, and there are separate forms for rent-geared-to-income, affordable housing (including Below Market Rent) and supportive housing. […]
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Ottawa
+  administers_programs: prog_ottawa_rgi_housing|prog_ottawa_cohb
+  address: Suite 110, 240 Catherine Street, Ottawa ON K2P 2G8
+  phone: 613-526-2088
+  overview_url, contact_url: https://housingregistry.ca/
+  intake_url: https://housingregistry.ca/the-process/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_mccss_east_regional_office (Ministry of Children, Community and Social Services — East region office (Ottawa))
+  resource_id: loc_mccss_east_regional_office
+  name: Ministry of Children, Community and Social Services — East region office (Ottawa)
+  short_name: MCCSS East region (Ottawa)
+  plain_language_summary: This is the office that processes Special Services at Home and ACSD applications for Ottawa — 347 Preston Street, 3rd floor. Approval runs through the Ministry Regional Office Director, not through Developmental Services Ontario, so this is a genuinely different door from the adult DSO pathway. […]
+  resource_type: program_administrator
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Ottawa
+  administers_programs: prog_ssah|prog_acsd
+  parent_org: Ministry of Children, Community and Social Services
+  address: 347 Preston Street, 3rd floor, Ottawa ON K1S 3H8
+  phone: 613-234-1188; 1-800-267-5111; SSAH/ACSD fax 613-787-5284; TTY 613-536-7304
+  overview_url, contact_url: https://www.ontario.ca/page/regional-offices-ministry-children-community-and-social-services
+  intake_url: https://www.ontario.ca/page/special-services-home
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_odsp_ottawa (Ontario Disability Support Program — Ottawa office (Income Support))
+  resource_id: loc_odsp_ottawa
+  name: Ontario Disability Support Program — Ottawa office (Income Support)
+  short_name: ODSP Ottawa
+  plain_language_summary: Which ODSP office serves you is decided by your address, so the reliable answer is Ontario's Social Assistance Office Finder rather than a street address — enter your address or postal code and it tells you where you belong. The number the City of Ottawa publishes for the ODSP office is 613-787-3951. […]
+  resource_type: program_administrator
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Ottawa
+  administers_programs: prog_odsp
+  parent_org: Ministry of Children, Community and Social Services
+  address: 351 Preston St, 2nd Floor, Ottawa ON K1S 2T7 (SINGLE-WITNESS — see notes)
+  phone: 613-787-3951 (published by the City of Ottawa); IVR 1-800-808-2268; fax 613-783-5958; TTY 613-787-3959
+  overview_url, contact_url: https://ottawa.ca/en/family-and-social-services/financial-and-social-assistance/ontario-disability-support-program
+  intake_url: https://www.ontario.ca/page/ontario-disability-support-program
+  last_verified_date: 2026-08-22
+  confidence: medium
+
+--- loc_cs_guigues (Montfort Renaissance — Centre de services Guigues)
+  resource_id: loc_cs_guigues
+  name: Montfort Renaissance — Centre de services Guigues
+  short_name: Centre de services Guigues
+  plain_language_summary: A French-language community centre at 159 Murray Street, in the old Ecole Guigues building, for seniors and adults living with a disability anywhere in Ottawa — it is the one agency in the City's snow-clearing network that is not limited to a postal-code zone, because it serves francophone residents city-wide. […]
+  resource_type: community_hub
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Ottawa
+  parent_org: Montfort Renaissance
+  address: 159 Murray Street, Ottawa ON (the former Ecole Guigues building)
+  phone: 613-241-1266
+  overview_url, contact_url: https://montfortrenaissance.ca/en/programs-and-services/services-for-seniors/centre-de-service-guigues/
+  last_verified_date: 2026-08-22
+  confidence: medium
+
+--- loc_olde_forge_crc (The Olde Forge Community Resource Centre)
+  resource_id: loc_olde_forge_crc
+  name: The Olde Forge Community Resource Centre
+  short_name: The Olde Forge
+  plain_language_summary: A west-end community resource centre at 2730 Carling Avenue with a much wider service list than its snow-clearing role suggests: an Adult Day Program, foot care, transportation, home help and maintenance, grocery support, an income tax clinic, friendly telephone chats, companion and caregiver respite, caregiver meditation, Oasis Senior Supportive Living, and senior technology services including ta […]
+  resource_type: community_hub
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Ottawa
+  address: 2730 Carling Avenue, Ottawa ON K2B 7J1
+  phone: 613-829-9777 (ext 231); fax 613-829-9318
+  overview_url, contact_url: https://www.oldeforge.ca/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_seochc (South-East Ottawa Community Health Centre)
+  resource_id: loc_seochc
+  name: South-East Ottawa Community Health Centre
+  short_name: SEOCHC
+  plain_language_summary: A community health centre with two sites — 1355 Bank Street Suite 600 and 3320 Paul Anka Drive — running a community support services bundle for south-east Ottawa: housekeeping, home maintenance, respite care, caregiver support, LunchAbility social outings, medical transportation, grocery support, and friendly visiting and handy helpers. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Ottawa
+  address: 1355 Bank Street, Suite 600, Ottawa ON K1H 8K7; and 3320 Paul Anka Drive, Ottawa ON K1V 0J9
+  phone: 613-737-5115; 613-247-1600; Access CSS 1-844-726-5115
+  overview_url, intake_url, contact_url: https://www.seochc.on.ca/
+  last_verified_date: 2026-08-22
+  confidence: medium
+
+--- loc_eorc (Eastern Ottawa Resource Centre / Centre de ressources de l'Est d'Ottawa)
+  resource_id: loc_eorc
+  name: Eastern Ottawa Resource Centre / Centre de ressources de l'Est d'Ottawa
+  short_name: EORC / CREO
+  plain_language_summary: The community support agency for Ottawa's east end — Blackburn Hamlet, Beacon Hill, Gloucester South, Orleans, Cumberland, Navan, Vars, Sarsfield and Carlsbad Springs, including the rural addresses out past them. Their Community Support Services are for older adults and adults with a physical disability, with no age floor on the disability route. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Ottawa
+  address: Satellite office 1515 Tenth Line Road, Orleans, Ottawa
+  phone: 613-741-6025 ext 300
+  overview_url, intake_url, contact_url: https://eorc-creo.ca/programs/seniors-and-adults-with-physical-disabilities-support-services/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_crcoc (Orleans-Cumberland Community Resource Centre / Centre de ressources communautaires Orleans-Cumberland)
+  resource_id: loc_crcoc
+  name: Orleans-Cumberland Community Resource Centre / Centre de ressources communautaires Orleans-Cumberland
+  short_name: CRCOC / OCCRC
+  plain_language_summary: The community resource centre for Orleans, Cumberland, Sarsfield, Navan, Vars and Carlsbad Springs, at 240 Centrum Boulevard, Unit 105 — fully bilingual, with an English and a French side to everything. For adults with physical disabilities and for seniors, this centre does not deliver the service itself: it hands you to the Eastern Ottawa Resource Centre, whose satellite office is at 1515 Tenth L […]
+  resource_type: community_hub
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Ottawa
+  address: 240 boul Centrum Blvd., Unit (unite) 105, Orleans, ON K1E 3J4
+  phone: 613 830-4357
+  overview_url, contact_url: https://www.crcoc.ca/en/
+  last_verified_date: 2026-08-22
+  confidence: medium
+
+--- loc_wocrc (Western Ottawa Community Resource Centre / Centre de ressources communautaires d'Ottawa Ouest)
+  resource_id: loc_wocrc
+  name: Western Ottawa Community Resource Centre / Centre de ressources communautaires d'Ottawa Ouest
+  short_name: WOCRC / CRCOO
+  plain_language_summary: The community resource centre for west and rural Ottawa — Bells Corners, Barrhaven, Kanata, Carp, West Carleton and Goulbourn. It runs accessible transportation for seniors and adults with physical disabilities with a published fare table, an EarlyON child and family centre in Kanata that also hosts a CHEO developmental playgroup, Snow Go Assist, telephone assurance, foot care clinics, and the Fos […]
+  resource_type: community_hub
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Ottawa
+  address: 2 MacNeil Court, Kanata ON K2L 4H7
+  phone: 613-591-3686
+  overview_url, contact_url: https://wocrc.ca/
+  intake_url: https://wocrc.ca/program/transportation/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_ciss_andrew_fleck (Children's Inclusion Support Services (Andrew Fleck Children's Services))
+  resource_id: loc_ciss_andrew_fleck
+  name: Children's Inclusion Support Services (Andrew Fleck Children's Services)
+  short_name: CISS / ACCESS Inclusion / Inclusion Ottawa
+  plain_language_summary: Andrew Fleck Children's Services runs Ottawa's inclusion support for licensed child care — Resource Consultants, Behaviour Consultants and Inclusion Facilitators who go into child care programs, nursery schools and licensed home child care and build a Program Inclusion Plan with the staff, at no cost to families. Intake is Ginette Bedard, 613-736-1913 ext. […]
+  resource_type: program_administrator
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Ottawa
+  administers_programs: prog_special_needs_resourcing
+  parent_org: Andrew Fleck Children's Services
+  address: 700 Industrial Avenue, Suite 600, Ottawa ON K1G 0Y9
+  phone: 613-736-1913 ext. 231 (intake)
+  overview_url, intake_url, contact_url: https://afchildrensservices.ca/childrens-inclusion-support-services/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_ottawa_city_ltc_homes (City of Ottawa — municipally-operated long-term care homes)
+  resource_id: loc_ottawa_city_ltc_homes
+  name: City of Ottawa — municipally-operated long-term care homes
+  short_name: City of Ottawa LTC homes
+  plain_language_summary: The City of Ottawa runs four of its own long-term care homes with 697 beds between them: Carleton Lodge in Nepean (161 beds, private and double accommodation), Centre d'accueil Champlain in Vanier (160 beds, private, semi-private and basic), Garry J. Armstrong in central Ottawa (160 beds, bilingual) and Peter D. Clark in Nepean (216 beds). […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Ottawa
+  parent_org: City of Ottawa
+  address: Carleton Lodge (Nepean); Centre d'accueil Champlain (Vanier); Garry J. Armstrong (central Ottawa); Peter D. Clark (Nepean)
+  phone: Ontario Health atHome 613-745-5525 / 1-833-515-1234 for admission and Adult Day Program referral
+  overview_url, intake_url, contact_url: https://ottawa.ca/en/family-and-social-services/long-term-care/care-and-services
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_tce_ottawa (Total Communication Environment (TCE))
+  resource_id: loc_tce_ottawa
+  name: Total Communication Environment (TCE)
+  short_name: TCE
+  plain_language_summary: An Ottawa agency for adults with multiple disabilities and complex communication needs, running four things: Home Share, where someone lives with a host family under an annual person-centred plan; Community Homes, covering 24-hour residential care, homeshare and supported independent living; a long-term care outreach arm that advocates for and supports people with developmental disabilities who ar […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Ottawa
+  address: B-229 Colonnade Rd., Nepean ON K2E 7K3
+  phone: 613-228-0999
+  overview_url, intake_url, contact_url: https://tceottawa.org/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_tamir (Tamir (Tamir Foundation))
+  resource_id: loc_tamir
+  name: Tamir (Tamir Foundation)
+  short_name: Tamir
+  plain_language_summary: A Jewish-community-rooted agency in Ottawa supporting people with developmental disabilities and autism, with both a children's stream (Keshet Community Connections) and an adult one — residential services, day services, consultation for families and organisations, and Judaic outreach including an accessible Siddur. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Ottawa
+  address: 11 Nadolny Sachs Private, Suite 218, Ottawa ON K2A 1R9
+  phone: 613-725-3519
+  overview_url, intake_url, contact_url: https://www.tamir.ca/
+  last_verified_date: 2026-08-22
+  confidence: medium
+
+--- loc_aiso (Association pour l'integration sociale d'Ottawa (AISO))
+  resource_id: loc_aiso
+  name: Association pour l'integration sociale d'Ottawa (AISO)
+  short_name: AISO
+  plain_language_summary: AISO is the only organisation in Ontario providing a full range of services to adults with an intellectual disability exclusively in French, and it is designated under the French Language Services Act. Six services: residential, adult support, respite, community participation support, employment support, and the Passport program. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Ottawa
+  address: 235 rue Donald, bureau 150, Ottawa ON K1K 1N1
+  phone: 613-744-2241
+  overview_url, contact_url: https://www.aiso.org/
+  intake_url: https://www.aiso.org/services/comment-avoir-acces-a-nos-services/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_liveworkplay (LiveWorkPlay)
+  resource_id: loc_liveworkplay
+  name: LiveWorkPlay
+  short_name: LiveWorkPlay
+  plain_language_summary: An Ottawa charity helping the community include people with intellectual disabilities, autistic people, and people with a dual diagnosis — the current wording matters, because an autistic adult without an intellectual disability is explicitly in scope. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Ottawa
+  address: 7 Bayview Station Road (Bayview Yards), Ottawa ON K1Y 2C5 — by appointment only
+  phone: 343-644-9998 (employment supports intake); 613-235-9550 (automated directory)
+  overview_url: https://liveworkplay.ca/about/
+  intake_url, contact_url: https://liveworkplay.ca/contact-us/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_spark_lifecare (Spark Lifecare)
+  resource_id: loc_spark_lifecare
+  name: Spark Lifecare
+  short_name: Spark Lifecare
+  plain_language_summary: A private, fee-for-service care agency with an Ottawa location page, offering personal support, companion care, attendant care, case management and complementary care for youth, adults and seniors. The reason it earns a place here is its Special Services at Home stream: they say they are experienced in supporting children and youth with developmental or physical disabilities, they will match you w […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Ottawa
+  phone: 613-290-9709; toll-free 1-888-201-0250; fax 1-888-244-1752
+  overview_url, contact_url: https://sparkcares.ca/locations/ottawa/
+  intake_url: https://sparkcares.ca/funding-source/special-services-at-home/
+  last_verified_date: 2026-08-22
+  confidence: medium
+
+--- loc_pprc (Performance Plus Rehabilitative Care Inc. (PPRC))
+  resource_id: loc_pprc
+  name: Performance Plus Rehabilitative Care Inc. (PPRC)
+  short_name: PPRC
+  plain_language_summary: One of Ottawa's Employment Ontario providers with a disability stream — free to jobseekers who self-identify as living with a disability or injury, generally 16 and over. They run pprc connect, a Paid Placement offer, and their own 'Ability' Employment Process, plus courses and a booked consultation. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Ottawa
+  address: 150 Elgin St, 10th Floor, Ottawa ON K2P 1L4
+  phone: 613-748-3220; 1-800-427-6214
+  overview_url, contact_url: https://www.pprc.ca/
+  intake_url: https://eoworks.ca/about-us/service-providers/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_able2 (ABLE2 (formerly Citizen Advocacy Ottawa))
+  resource_id: loc_able2
+  name: ABLE2 (formerly Citizen Advocacy Ottawa)
+  short_name: ABLE2
+  plain_language_summary: ABLE2 describes itself as the only organisation in Ottawa supporting people of all ages across the disability spectrum and their families. Three programs: Reach Legal Referral Services (up to three free hours with a lawyer, mediator or paralegal from a network of 200+), the Matching Program that pairs volunteers called Allies with people with disabilities called Friends, and the Fetal Alcohol Reso […]
+  resource_type: advocacy_legal
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Ottawa
+  administers_programs: prog_ottawa_reach_legal_referral
+  address: 1554 Carling Ave, PO Box M015, Ottawa ON K1Z 7M4 (mailing address only — fully remote since 2025-09-01)
+  phone: 613-761-9522 ext 452 / 453; 1-866-222-2138; TTY 613-725-6175
+  overview_url, contact_url: https://www.able2.org/about-us/
+  intake_url: https://www.able2.org/programs/reach-legal-services/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_clso (Community Legal Services of Ottawa / Services juridiques communautaires d'Ottawa)
+  resource_id: loc_clso
+  name: Community Legal Services of Ottawa / Services juridiques communautaires d'Ottawa
+  short_name: CLSO
+  plain_language_summary: Free legal help for low-income Ottawa residents from three offices — South at 1355 Bank Street Suite 406, Downtown at 1 Nicholas Street Suite 422, and West at 1299 Richmond Road, all on 613-733-0140. This is the ODSP appeal door most Ottawa caregivers need: denials, overpayments, deductions, holds, suspensions and cancellations, plus CPP-Disability, EI, WSIB and OAS appeals, housing law, immigrati […]
+  resource_type: advocacy_legal
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Ottawa
+  address: South/Sud: 1355 Bank Street, Suite 406, Ottawa K1H 8K7. Downtown/Centre-ville: 1 Nicholas Street, Suite 422, Ottawa K1N 7B7. West/Ouest: 1299 Richmond Road, Ottawa K2B 7Y4.
+  phone: 613-733-0140 (all three offices); fax 613-733-0401
+  overview_url, intake_url, contact_url: https://www.clsottawa.ca/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_dsancr (Down Syndrome Association - National Capital Region / Association Syndrome de Down Region de la Capitale Nationale)
+  resource_id: loc_dsancr
+  name: Down Syndrome Association - National Capital Region / Association Syndrome de Down Region de la Capitale Nationale
+  short_name: DSANCR
+  plain_language_summary: A genuinely bilingual family association for people with Down syndrome at every stage of life. When a baby is newly diagnosed they visit families in hospital. They run a play group, a picnic at Lac Philippe, the GO21 walk, a Halloween dinner and dance, and — the rarest thing in this landscape — recurring adult programming, including a free weekly craft club for adults 21 and over at the Diane Dean […]
+  resource_type: community_hub
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Ottawa
+  address: PO Box 8025 Stn T, Ottawa ON K1G 3H6
+  phone: 613-737-0658
+  overview_url, contact_url: https://dsancr.com/about
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_epilepsy_ottawa (Epilepsie Ottawa / Epilepsy Ottawa)
+  resource_id: loc_epilepsy_ottawa
+  name: Epilepsie Ottawa / Epilepsy Ottawa
+  short_name: Epilepsy Ottawa
+  plain_language_summary: The epilepsy organisation for Ottawa, at the Bronson Centre, 211 Bronson Avenue Suite 207 — 613-594-9255, 1-866-EPILEPSY, info@epilepsyottawa.ca. The caregiver limb is real and monthly: parents and caregivers of young or grown children with epilepsy meet once a month to support each other from a caregiver's perspective. Two things to check before you plan around them. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Ottawa
+  address: The Bronson Centre, 211 Bronson Ave, Suite 207, Ottawa ON
+  phone: 613-594-9255; 1-866-EPILEPSY
+  overview_url, intake_url: https://www.epilepsyottawa.ca/
+  contact_url: https://www.epilepsyottawa.ca/contact
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_ottawa_wheelchair_basketball (Ottawa Wheelchair Basketball (Ottawa-Carleton Wheelchair Sports Association))
+  resource_id: loc_ottawa_wheelchair_basketball
+  name: Ottawa Wheelchair Basketball (Ottawa-Carleton Wheelchair Sports Association)
+  short_name: Ottawa Wheelchair Basketball / OCWSA
+  plain_language_summary: Ottawa's wheelchair basketball club, running since 1976 and playing out of Carleton University, open to people of all ages, genders, abilities and athletic skill — you do not have to be a wheelchair user to play. It also runs Junior Ravens Wheelchair Basketball for young players, and does demonstrations, workshops and public speaking about the abilities of people with a disability. […]
+  resource_type: community_hub
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Ottawa
+  overview_url, contact_url: https://ocwsa.wordpress.com/
+  last_verified_date: 2026-08-22
+  confidence: medium
+
+--- loc_roger_neilson_house (Roger Neilson Children's Hospice (Roger Neilson House))
+  resource_id: loc_roger_neilson_house
+  name: Roger Neilson Children's Hospice (Roger Neilson House)
+  short_name: Roger Neilson House
+  plain_language_summary: A children's hospice at 399 Smyth Road — one of only a handful of paediatric hospice palliative care facilities in Canada — for children with a progressive, life-limiting illness and for their immediate and extended families. It runs two streams, not one: paediatric hospice palliative care, and a separate perinatal hospice palliative care program for families before and around birth, which is a di […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Ottawa
+  address: 399 Smyth Road, Ottawa ON
+  overview_url: https://www.rogerneilsonchildrenshospice.ca/
+  contact_url: https://www.rogerneilsonchildrenshospice.ca/about/
+  last_verified_date: 2026-08-22
+  confidence: medium
+
+--- loc_cnib_ottawa_hub (CNIB Ottawa Community Hub)
+  resource_id: loc_cnib_ottawa_hub
+  name: CNIB Ottawa Community Hub
+  short_name: CNIB Ottawa Hub
+  plain_language_summary: CNIB's Ottawa community hub at 425 Marche Way, Suite 104, in Lansdowne Park — the community and programming side of CNIB, not the clinical one. It is all ages: playgroups with tactile toys for young children and their parents, accessible technology for teens, braille book clubs for adults. […]
+  resource_type: community_hub
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Ottawa
+  parent_org: CNIB Foundation
+  address: 425 Marche Way, Suite 104, Ottawa ON K1S 5H6 (Lansdowne Park)
+  phone: 613-513-6980
+  overview_url, intake_url, contact_url: https://www.cnib.ca/en/event/ottawa-youth-games-club
+  last_verified_date: 2026-08-22
+  confidence: medium
+
+--- loc_cneo (Community Navigation of Eastern Ontario / Navigation communautaire de l'Est de l'Ontario (211 Eastern Ontario))
+  resource_id: loc_cneo
+  name: Community Navigation of Eastern Ontario / Navigation communautaire de l'Est de l'Ontario (211 Eastern Ontario)
+  short_name: CNEO / 211 Eastern Ontario
+  plain_language_summary: When you dial or text 2-1-1 in Ottawa, the person who answers works for CNEO — a bilingual non-profit navigating a curated database of over 7,000 local programs and services. It is free. CNEO also answers four other provincial and local helplines, and two of them matter directly to this project: ReportON, the reporting line for adults with developmental disabilities experiencing abuse or neglect, […]
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Ottawa
+  phone: 2-1-1 (dial or text); ReportON 1-800-575-2222, TTY 1-844-309-1025; Ontario Caregivers' Helpline 1-833-416-2273; Good2Talk 1-866-925-5454
+  overview_url, contact_url: https://cneo-nceo.ca/
+  intake_url: https://211easternontario.ca/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_mfs_ncr (Military Family Services - National Capital Region (MFS-NCR))
+  resource_id: loc_mfs_ncr
+  name: Military Family Services - National Capital Region (MFS-NCR)
+  short_name: MFS-NCR
+  plain_language_summary: The military family resource centre for Ottawa and Gatineau, at the Uplands Military Community Centre, 330 Croil Private, Building 471. For a serving or released member's family that includes someone with a disability, this is the navigation door: one-to-one navigational support, connection to community partners, a Sensory Lending Library with items for children and adults with complex needs, and […]
+  resource_type: community_hub
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Ottawa
+  parent_org: Canadian Forces Morale and Welfare Services (CFMWS)
+  address: Uplands Military Community Centre, 330 Croil Pvt, Bldg 471, Ottawa ON K1V 1J1
+  phone: 613-998-4888; MFRC Social Worker line 613-998-4885; Veteran Family Program mfsncr-vfp@cfmws.com; Family Information Line 1-800-866-4546
+  overview_url, intake_url, contact_url: https://cfmws.ca/
+  last_verified_date: 2026-08-22
+  confidence: medium
+
+--- loc_bpa_ottawa (Bureau of Pensions Advocates (BPA) - Ottawa)
+  resource_id: loc_bpa_ottawa
+  name: Bureau of Pensions Advocates (BPA) - Ottawa
+  short_name: BPA Ottawa
+  plain_language_summary: If Veterans Affairs Canada has refused your disability benefits application or awarded less than you expected, the Bureau of Pensions Advocates will represent you — free. In their own words the legal services are 'the same as those offered by a private lawyer, and are subject to the same solicitor-client privilege', except that they cost nothing. […]
+  resource_type: advocacy_legal
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Ottawa
+  parent_org: Veterans Affairs Canada
+  address: 2323 Riverside Drive, 2nd Floor, Ottawa ON K1A 0P5
+  phone: 1-877-228-2250
+  overview_url, intake_url, contact_url: https://www.veterans.gc.ca/en/contact-us
+  last_verified_date: 2026-08-22
+  confidence: medium
+
+--- loc_dsoer (Developmental Services Ontario Eastern Region (DSOER), administered by Service Coordination Support (SCS))
+  resource_id: loc_dsoer
+  name: Developmental Services Ontario Eastern Region (DSOER), administered by Service Coordination Support (SCS)
+  short_name: DSOER
+  plain_language_summary: The single door to adult developmental services in eastern Ontario. Free. You can start the application at 16, but services only begin at 18. Apply online at scsonline.ca/en/intake/application-dsoer/, register a myDSOjourney account and apply yourself, or call 1-855-376-3737. […]
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: dso_region
+  serves_municipalities: Ottawa
+  administers_programs: prog_dso
+  parent_org: Service Coordination Support (SCS)
+  address: 507 - 1400 St. Laurent Blvd, Ottawa, ON K1K 4H4
+  phone: 1-855-376-3737
+  overview_url: https://www.dsontario.ca/agencies/dso-eastern
+  intake_url, contact_url: https://scsonline.ca/services/dsoer/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_oh_athome_champlain (Ontario Health atHome — Champlain)
+  resource_id: loc_oh_athome_champlain
+  name: Ontario Health atHome — Champlain
+  short_name: OH atHome Champlain
+  plain_language_summary: The publicly funded route into home and community care across Ottawa and eastern Ontario, all ages: nursing and personal support workers at home, rapid response nursing, community nursing clinics, therapy and rehab, wound care, equipment and supplies, palliative support, and help getting a long-term care placement. […]
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: oh_athome_region
+  serves_municipalities: Ottawa
+  address: 4200 Labelle St, Suite 100, Ottawa, ON K1J 1J8; and 301 Moodie Dr., Suite 105, Ottawa, ON K2H 9C4 (listed as Bells Corners)
+  phone: 613-745-5525
+  overview_url, intake_url, contact_url: https://ontariohealthathome.ca/region/champlain/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_glebe_centre (The Glebe Centre (including Abbotsford House))
+  resource_id: loc_glebe_centre
+  name: The Glebe Centre (including Abbotsford House)
+  short_name: Glebe Centre
+  plain_language_summary: ⚠ Read this before you call: on its community programmes the Glebe Centre is a REFERRAL DIRECTORY, not a service. In its own words, staff 'manage a directory of businesses and individuals who provide services within the home… provide a list of workers or businesses. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Ottawa
+  address: 950 Bank Street, Ottawa, ON
+  phone: 613-230-5730
+  overview_url, intake_url: https://glebecentre.ca/programs/community-support-services/
+  contact_url: https://glebecentre.ca/
+  last_verified_date: 2026-08-22
+  confidence: medium
+
+--- loc_ottawa_west_community_support (Ottawa West Community Support / Services communautaires Ottawa-Ouest (OWCS/SCOO))
+  resource_id: loc_ottawa_west_community_support
+  name: Ottawa West Community Support / Services communautaires Ottawa-Ouest (OWCS/SCOO)
+  short_name: OWCS
+  plain_language_summary: A west-central Ottawa community support agency running far more than one service: an Adult Day Program ($20 a day including a hot lunch, Monday to Thursday 9:30 to 2:30 at 1137 Wellington St W, transport $10 as resources permit), personal support and RESPITE CARE 24 hours a day 365 days a year, homemaking ($35/hr, subsidised to $10/hr based on medical eligibility, two hours biweekly), heavy housec […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Ottawa
+  address: 1137 Wellington St W, Ottawa, ON K1Y 2Y8
+  phone: 613-728-6016
+  overview_url, contact_url: https://owcs.ca/
+  intake_url: https://owcs.ca/services/respite-care
+  last_verified_date: 2026-08-22
+  confidence: medium
+
+--- loc_good_companions (The Good Companions)
+  resource_id: loc_good_companions
+  name: The Good Companions
+  short_name: Good Companions
+  plain_language_summary: A central Ottawa community support centre at 670 Albert Street covering the area between the Queensway and the Ottawa River. It delivers the City's Snow Go and Snow Go Assist for its postal zone — up to 50 per cent of snow removal costs to a seasonal maximum of $250 — and keeps a directory of screened, insured contractors so you are not hiring a stranger blind. […]
+  resource_type: community_hub
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Ottawa
+  address: 670 Albert Street, Ottawa, ON K1R 6L2
+  phone: 613-236-0428
+  overview_url, contact_url: https://thegoodcompanions.ca/
+  intake_url: https://thegoodcompanions.ca/community-support-services/snow-go/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_rosss (Rural Ottawa South Support Services (ROSSS))
+  resource_id: loc_rosss
+  name: Rural Ottawa South Support Services (ROSSS)
+  short_name: ROSSS
+  plain_language_summary: The community support agency for rural south Ottawa — Osgoode and Rideau-Goulbourn, including Manotick, North Gower and Richmond. Meals on Wheels (fresh Monday, Wednesday and Friday; frozen on Wednesdays), an Adult Day Program, transportation, home support, named Caregiver Services and Caregiver Resources, 'A Friendly Voice', and social programmes. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Ottawa
+  address: 1096 Bridge St, Manotick, ON
+  phone: 613-692-4697
+  overview_url, contact_url: https://rosss.ca/
+  intake_url: https://rosss.ca/support-services/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_ottawa_rotary_home (The Ottawa Rotary Home)
+  resource_id: loc_ottawa_rotary_home
+  name: The Ottawa Rotary Home
+  short_name: Rotary Home
+  plain_language_summary: A purpose-built respite home at 823 Rotary Way, open 24 hours, for children and adults with physical disabilities, medical complexity or special needs from across eastern Ontario. It runs five programme lines: Children's Respite (birth to 21, $10 a day), a Medically Complex Program, a Preschool Program, Adult Respite and an Adult Day Program. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Ottawa
+  administers_programs: prog_ottawa_rotary_home_childrens_respite
+  address: 823 Rotary Way, Ottawa, ON
+  phone: 613-236-3200
+  overview_url: https://rotaryhome.ca/respite-overview/
+  intake_url: https://rotaryhome.ca/respite-overview/childrens-respite/
+  contact_url: https://rotaryhome.ca/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_personal_choice_independent_living (Personal Choice Independent Living / Choix personnel vie autonome)
+  resource_id: loc_personal_choice_independent_living
+  name: Personal Choice Independent Living / Choix personnel vie autonome
+  short_name: Personal Choice
+  plain_language_summary: Housing with attendant care for people 16 and over living with a PERMANENT physical disability, at two Ottawa sites — Bronson Avenue and Carpenter. Attendants help with routine daily living. Rent is geared to income at both locations, but you must be on the social housing registry list if you need the subsidy: the Housing Registry is 613-526-2088. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Ottawa
+  address: 520 Bronson Ave, Suite OFC, Ottawa, ON K1R 7Y9
+  phone: 613-238-2723
+  overview_url, intake_url, contact_url: https://www.champlainhealthline.ca/displayService.aspx?id=208805
+  last_verified_date: 2026-08-22
+  confidence: medium
+
+--- loc_oilrc (Ottawa Independent Living Resource Centre)
+  resource_id: loc_oilrc
+  name: Ottawa Independent Living Resource Centre
+  short_name: OILRC
+  plain_language_summary: An independent living centre at 103A-1400 St. Laurent Boulevard running three things: a Peer Support Program, the Direct Funding Program, and a fundraising art sale. Direct Funding is the significant one — it lets ADULTS WITH PHYSICAL DISABILITIES become the employer of their own attendants, with a budget built individually. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Ottawa
+  address: 103A-1400 St. Laurent Boulevard, Ottawa, ON K1K 4H4
+  phone: 613-236-2558
+  overview_url, contact_url: https://oilrc.com/
+  intake_url: https://oilrc.com/our-programs/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_aphasia_centre_ottawa (Aphasia Centre of Ottawa)
+  resource_id: loc_aphasia_centre_ottawa
+  name: Aphasia Centre of Ottawa
+  short_name: Aphasia Centre
+  plain_language_summary: Long-term support for people living with aphasia and for their families, delivered VIRTUALLY across Ottawa and eastern Ontario — so a family outside the city is served, and a family inside it may never visit the office. It is a membership organisation reached by referral, not a drop-in: ongoing group therapy, individual speech and language therapy from speech-language pathologists with communicati […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Ottawa
+  address: 2081 Merivale Road, Suite 300 (Country Place), Ottawa, ON
+  phone: 613-567-1119
+  overview_url, intake_url, contact_url: https://aphasiaottawa.org/
+  last_verified_date: 2026-08-22
+  confidence: medium
+
+--- loc_acclaim_ability_management (Acclaim Ability Management — WorkAbility jobseeker stream (Ottawa))
+  resource_id: loc_acclaim_ability_management
+  name: Acclaim Ability Management — WorkAbility jobseeker stream (Ottawa)
+  short_name: Acclaim WorkAbility
+  plain_language_summary: An Employment Ontario disability-stream service at 1600 Carling Avenue, free to jobseekers, generally 16 and up. The curriculum is disability-specific rather than generic job search: how to disclose a disability and request accommodations at work, and your rights and responsibilities under Labour Standards and the Human Rights Code. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Ottawa
+  address: 1600 Carling Ave, Suite 120, Ottawa, ON K1Z 1G3
+  phone: 613-274-3010
+  overview_url, intake_url, contact_url: https://eoworks.ca/about-us/service-providers/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_miracle_league_ottawa (Miracle League of Ottawa / La Ligue des Miracles d'Ottawa)
+  resource_id: loc_miracle_league_ottawa
+  name: Miracle League of Ottawa / La Ligue des Miracles d'Ottawa
+  short_name: Miracle League Ottawa
+  plain_language_summary: Adapted baseball on a custom-built, fully accessible rubberised barrier-free diamond at 3659 Navan Road in Orléans, starting at age 4. There are tiers by ability — a fully structured Major League and a gentle Minor League — so a parent's first question has an answer. Adapted equipment provided. It is fee-based; ask info@miracleleagueottawa.com for the current season's fees. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Ottawa
+  address: 3659 Navan Rd, Ottawa, ON K4B 1H9
+  overview_url, intake_url, contact_url: https://miracleleagueofottawa.com/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_cjfo (Clinique juridique francophone d'Ottawa (Centre de services communautaires Vanier))
+  resource_id: loc_cjfo
+  name: Clinique juridique francophone d'Ottawa (Centre de services communautaires Vanier)
+  short_name: CJFO
+  plain_language_summary: Ottawa's French-language community legal clinic, free and by appointment only, at 290 rue Dupuis. It gives ADVICE AND REPRESENTATION on government benefits — Ontario Works, ODSP, EI, CPP, OAS and GIS, including benefit denials, reductions and overpayments — and also covers housing law (tenants' rights, subsidised and rent-geared-to-income units, repairs, evictions), immigration, and elder law for […]
+  resource_type: advocacy_legal
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Ottawa
+  parent_org: Centre de services communautaires Vanier
+  address: 290, rue Dupuis, Ottawa, ON
+  phone: 613-744-2892
+  overview_url, intake_url, contact_url: https://cscvanier.com/en/our-services/clinique-juridique/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_vista_centre_abi (Vista Centre Brain Injury Services)
+  resource_id: loc_vista_centre_abi
+  name: Vista Centre Brain Injury Services
+  short_name: Vista Centre
+  plain_language_summary: Services for adults with an acquired brain injury, founded in 1985 — assisted living residences, day services and support groups. Age 18 and over, 'with special consideration being given to those individual 16 to 18 years of age', which matters at the school-to-adult transition. Important: the entry requirements differ by arm. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Ottawa
+  address: Assisted Living: 31 Van Lang Private #107, Ottawa K1Z 1A4. Day Services: 885 Meadowlands Dr #300, Ottawa K2C 3N2
+  phone: 613-234-4747
+  overview_url: https://vistacentre.ca/
+  intake_url, contact_url: https://vistacentre.ca/contact/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_lda_ottawa_carleton (Learning Disabilities Association of Ottawa-Carleton / Association des troubles d'apprentissage d'Ottawa-Carleton)
+  resource_id: loc_lda_ottawa_carleton
+  name: Learning Disabilities Association of Ottawa-Carleton / Association des troubles d'apprentissage d'Ottawa-Carleton
+  short_name: LDAO-C
+  plain_language_summary: Tutoring, advocacy and family support for learning disabilities and ADHD, at 450-1547 Merivale Road in the Emerald Plaza Tower. Named programmes: Rise Reading, Jump Math, Academic Coaching, individual one-to-one programmes, a Social Skills Program and Sunshine Day Camp. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Ottawa
+  address: 450-1547 Merivale Road, Ottawa, ON (Emerald Plaza Tower)
+  phone: 613-621-3043
+  overview_url, intake_url, contact_url: https://www.ldaottawa.com/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_pqchc (Pinecrest-Queensway Community Health Centre)
+  resource_id: loc_pqchc
+  name: Pinecrest-Queensway Community Health Centre
+  short_name: PQCHC
+  plain_language_summary: A community health centre in Ottawa's west end and the LEAD AGENCY for First Words, the free preschool speech and language programme for Ottawa and Renfrew County. CHEO is a partner, not the lead, though CHEO's Access Team also takes First Words referrals in parallel. Assessment and therapy are for children 0 to 5 years of age. […]
+  resource_type: program_administrator
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Ottawa
+  administers_programs: prog_first_words_ottawa_renfrew
+  overview_url, contact_url: https://pqchc.com/services/first-words
+  intake_url: https://www.firstwords.ca/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_ottawa_employment_ontario (City of Ottawa — Employment Ontario, Employment and People with Disabilities)
+  resource_id: loc_ottawa_employment_ontario
+  name: City of Ottawa — Employment Ontario, Employment and People with Disabilities
+  short_name: City of Ottawa EO
+  plain_language_summary: The City of Ottawa runs an Employment Ontario service for people with disabilities: career exploration, skills training, financial supports, workplace accommodation and inclusive employer networks. If you receive ODSP, the published route is to ask your ODSP case worker to refer you — an employment specialist then works with you on what supports you need to get and keep a job. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Ottawa
+  administers_programs: prog_odsp_employment
+  phone: 613-580-2424 ext. 14372
+  overview_url, intake_url: https://ottawa.ca/en/family-and-social-services/employment-ontario/employment-and-people-disabilities
+  contact_url: https://ottawa.ca/en/family-and-social-services/employment-ontario/contact-us
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_eo_ssm_wcg (Employment Ontario Service System Manager for Ottawa — WCG International Consultants Ltd.)
+  resource_id: loc_eo_ssm_wcg
+  name: Employment Ontario Service System Manager for Ottawa — WCG International Consultants Ltd.
+  short_name: EO SSM (WCG)
+  plain_language_summary: ⚠ WCG does NOT serve jobseekers — in its own words it 'focus[es] on leading and supporting employment Service Providers'. A caregiver who calls WCG is calling a contract manager. What is useful here is the network it runs: Ottawa has no single employment front door, and eoworks.ca lists the independently operated Ottawa organisations, each with its own intake. […]
+  resource_type: program_administrator
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Ottawa
+  overview_url: https://wcgservices.com/our-programs/employment-ontario-service-system-manager/
+  intake_url, contact_url: https://eoworks.ca/about-us/service-providers/
+  last_verified_date: 2026-08-22
+  confidence: medium
+
+--- loc_ocapdd (Ottawa-Carleton Association for Persons with Developmental Disabilities (Open Hands))
+  resource_id: loc_ocapdd
+  name: Ottawa-Carleton Association for Persons with Developmental Disabilities (Open Hands)
+  short_name: OCAPDD
+  plain_language_summary: Ottawa's largest developmental-services agency, founded in 1950 and operating as 'Open Hands': residences, day programmes, employment supports, supported independent living and community participation. You do not apply directly — 'Access to services are made by referrals by Developmental Services Ontario', so start at DSOER. In residential services, residents pay for their room out of ODSP. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Ottawa
+  address: 229 Colonnade Rd. S, Ottawa, ON K2E 7K3
+  phone: 613-569-8993
+  overview_url, contact_url: https://www.ocapdd.on.ca/
+  intake_url: https://www.dsontario.ca/agencies/dso-eastern
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_larche_ottawa (L'Arche Ottawa)
+  resource_id: loc_larche_ottawa
+  name: L'Arche Ottawa
+  short_name: L'Arche Ottawa
+  plain_language_summary: A faith-rooted community-living organisation, over 50 years old, where adults with developmental disabilities live in shared homes with assistants rather than in a staffed facility. It currently supports 23 core members in its homes and 4 in its Supported Independent Living programme, so places are few. Apply through Developmental Services Ontario Eastern Region, not directly. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Ottawa
+  parent_org: L'Arche Canada
+  address: 11 Rossland Ave, Ottawa, ON K2G 2K2
+  phone: 613-228-7136
+  overview_url, contact_url: https://www.champlainhealthline.ca/mobile/displayservice.aspx?id=212436
+  intake_url: https://www.dsontario.ca/agencies/dso-eastern
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_lao_ottawa_ilso (Ottawa Integrated Legal Services Office (Legal Aid Ontario))
+  resource_id: loc_lao_ottawa_ilso
+  name: Ottawa Integrated Legal Services Office (Legal Aid Ontario)
+  short_name: Ottawa ILSO
+  plain_language_summary: Legal Aid Ontario's Ottawa office, free, at 275 Slater Street Suite 1101, telephone 613-569-7448. Services are available in French at this location. ⚠ Its main use to you is knowing NOT to start here for an ODSP appeal: LAO's own November 2025 guidance says representation on ODSP appeals at this office comes through a referral from a COMMUNITY LEGAL CLINIC. […]
+  resource_type: advocacy_legal
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Ottawa
+  parent_org: Legal Aid Ontario
+  address: 275 Slater Street, Suite 1101, Ottawa, ON K1P 5H9
+  phone: 613-569-7448
+  overview_url, intake_url, contact_url: https://www.legalaid.on.ca/legal-clinics/
+  last_verified_date: 2026-08-22
+  confidence: medium
+
+--- loc_vlrc_ottawa (Vision Loss Rehabilitation Canada — Ottawa clinic)
+  resource_id: loc_vlrc_ottawa
+  name: Vision Loss Rehabilitation Canada — Ottawa clinic
+  short_name: VLRC Ottawa
+  plain_language_summary: The CLINICAL arm of vision-loss services in Ottawa — orientation and mobility training, independent living skills, low-vision assessment — at 1385 Bank Street, Suite 315. Services are BY APPOINTMENT, Monday to Friday 8:30 to 4:30. Call 1-844-887-8572 or fax 613-563-1898; anyone can refer, including yourself, through the 'Make a referral' form. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Ottawa
+  parent_org: Vision Loss Rehabilitation Canada
+  address: 1385 Bank St, Suite 315, Ottawa, ON K1H 8N4
+  phone: 1-844-887-8572
+  overview_url, contact_url: https://visionlossrehab.ca/en/locations
+  intake_url: https://visionlossrehab.ca/en/referrals
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_sciontario_ottawa (Spinal Cord Injury Ontario — Ottawa regional office)
+  resource_id: loc_sciontario_ottawa
+  name: Spinal Cord Injury Ontario — Ottawa regional office
+  short_name: SCIO Ottawa
+  plain_language_summary: The Ottawa regional office of Spinal Cord Injury Ontario, in The Bronson Centre at 211 Bronson Avenue, Unit 241. For people 16 and over with a physical disability that affects their mobility, and for their families — you do not necessarily need a spinal cord injury. Free. Service navigation, peer support and employment services. Call 1-877-422-1112, and PRESS 1 FOR SERVICE IN FRENCH. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Ottawa
+  parent_org: Spinal Cord Injury Ontario
+  address: The Bronson Centre, 211 Bronson Ave, Unit 241, Ottawa, ON K1R 6H5
+  phone: 1-877-422-1112
+  overview_url, contact_url: https://sciontario.org/contact-us/regions/
+  intake_url: https://sciontario.org/referral
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_voice_deaf_kids_ottawa (VOICE for Children Who Are Deaf and Hard of Hearing — Ottawa chapter)
+  resource_id: loc_voice_deaf_kids_ottawa
+  name: VOICE for Children Who Are Deaf and Hard of Hearing — Ottawa chapter
+  short_name: VOICE Ottawa
+  plain_language_summary: The Ottawa chapter of a provincial charity for children who are deaf or hard of hearing and their families, covering early years, children and youth, teens, and educators. Delivery is volunteer-led, so what runs depends on chapter capacity. There is no separate Ottawa phone number — the chapter is reached through the coordinator and through the head office at admin@voicefordeafkids.com.
+  resource_type: advocacy_legal
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Ottawa
+  parent_org: VOICE for Hearing Impaired Children (VOICE for Deaf Kids), Oakville
+  overview_url: https://www.voicefordeafkids.com
+  intake_url, contact_url: https://www.voicefordeafkids.com/Chapters
+  last_verified_date: 2026-08-22
+  confidence: medium
+
+--- loc_meals_on_wheels_ottawa (Meals on Wheels Ottawa / La Popote roulante Ottawa)
+  resource_id: loc_meals_on_wheels_ottawa
+  name: Meals on Wheels Ottawa / La Popote roulante Ottawa
+  short_name: Meals on Wheels Ottawa
+  plain_language_summary: City-wide meal delivery, and the eligibility is wider than most people assume: seniors 60+, adults who are chronically ill, adults who are 'differently-abled', adults convalescing from surgery or illness, and adults undergoing medical treatment. THE DISABILITY ROUTE HAS NO AGE FLOOR. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Ottawa
+  address: Ottawa, ON
+  phone: 613-233-2424
+  overview_url: https://mealsonwheels-ottawa.org/meal-program/
+  intake_url: https://mealsonwheels-ottawa.org/application-form/
+  contact_url: https://mealsonwheels-ottawa.org/faq/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_trott (Therapeutic Riding Association of Ottawa-Carleton (TROtt))
+  resource_id: loc_trott
+  name: Therapeutic Riding Association of Ottawa-Carleton (TROtt)
+  short_name: TROtt
+  plain_language_summary: The only CanTRA-accredited therapeutic riding centre in the Ottawa area, at 6362 Bank St. Unit 1 in Greely, accredited since February 2010 and running for over 50 years. Programmes for 'individuals with physical, mental, or developmental disabilities': riding skills classes; developmental classes that encourage movement exploration and build communication and life skills through sensory activities […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Ottawa
+  address: 6362 Bank St. Unit 1, Greely, ON K4P 1J4
+  phone: 613-821-1844
+  overview_url, contact_url: https://www.ottawatherapeuticriding.ca/
+  intake_url: https://www.ottawatherapeuticriding.ca/therapeutic-riding
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_hospice_care_ottawa (Hospice Care Ottawa — residential hospice care)
+  resource_id: loc_hospice_care_ottawa
+  name: Hospice Care Ottawa — residential hospice care
+  short_name: Hospice Care Ottawa
+  plain_language_summary: Free residential hospice care at three sites in Ottawa, with no age limit — which is why it is a real option for a working-age adult, not only for seniors. May Court Hospice, 114 Cameron Avenue, 613-260-2906 · Ruddy-Shenkman Hospice ('Hein House'), 110 McCurdy Drive, Kanata, 613-591-6002 · Maison de l'Est, the francophone site, INSIDE Résidence Cité Parkway at 380 ave LeBoutillier, 613-424-6560. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: municipal
+  serves_municipalities: Ottawa
+  address: May Court Hospice, 114 Cameron Avenue, Ottawa, ON K1S 0X1
+  phone: 613-796-6555
+  overview_url, intake_url: https://www.hospicecareottawa.ca/services/residential-hospice-care/
+  contact_url: https://www.hospicecareottawa.ca/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_royal_integrated_forensic (The Royal — Integrated Forensic Program (Ottawa and Brockville campuses))
+  resource_id: loc_royal_integrated_forensic
+  name: The Royal — Integrated Forensic Program (Ottawa and Brockville campuses)
+  short_name: The Royal — Forensic
+  plain_language_summary: Specialised mental-health treatment for people with serious mental illness who have come into contact with the criminal justice system. ⚠ Read the geography before you travel: the Ottawa campus is 1145 Carling Avenue, but FITT and FITT-DD are at the BROCKVILLE campus, about 110 km away, and FITT-DD is an exit route out of forensic inpatient care, not a door you can walk into. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Ottawa
+  parent_org: Royal Ottawa Health Care Group
+  address: 1145 Carling Ave, Ottawa, ON (Brockville campus: 1804 Highway 2 E, P.O. Box 1050, Brockville, ON K6V 5W7)
+  phone: 613-722-6521
+  overview_url, intake_url, contact_url: https://www.theroyal.ca/
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_vac_ottawa_area_office (Veterans Affairs Canada — Ottawa Area Office)
+  resource_id: loc_vac_ottawa_area_office
+  name: Veterans Affairs Canada — Ottawa Area Office
+  short_name: VAC Ottawa
+  plain_language_summary: The local Veterans Affairs Canada office for veterans and their dependants, free. Start with the toll-free line, 1-866-522-2122, Monday to Friday 8:30 to 4:30 LOCAL TIME, or use My VAC Account online; TTY 1-833-921-0071. VAC's own finder covers four different kinds of location, and picking the wrong one wastes a call: Area Offices, CAF Transition Centres, the Bureau of Pensions Advocates, and Serv […]
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Ottawa
+  parent_org: Veterans Affairs Canada
+  address: 2323 Riverside Dr, 2nd Fl, Suite 1, Ottawa, ON K1A 0P5 (single-source: a provider directory, not VAC's own site)
+  phone: 1-866-522-2122
+  overview_url, intake_url, contact_url: https://www.veterans.gc.ca/en/contact-us
+  last_verified_date: 2026-08-22
+  confidence: medium
+
+--- loc_cpsr_uottawa (Centre for Psychological Services and Research (CPSR) — University of Ottawa)
+  resource_id: loc_cpsr_uottawa
+  name: Centre for Psychological Services and Research (CPSR) — University of Ottawa
+  short_name: CPSR uOttawa
+  plain_language_summary: A low-cost psychology training clinic run by uOttawa's School of Psychology, open to the general public across the Ottawa–Gatineau region — you do not have to be a student. $100 an hour against roughly $250 in some community settings, and fees may be adjusted for household income; assessments are priced as packages and those prices are not published, so ask. […]
+  resource_type: service_provider
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Ottawa
+  parent_org: University of Ottawa, Faculty of Social Sciences
+  phone: 613-562-5289
+  overview_url, intake_url, contact_url: https://www.uottawa.ca/faculty-social-sciences/centre-psychological-services-research/client-services
+  last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_mno_ottawa_region_council (Ottawa Region Métis Council (Métis Nation of Ontario))
+  resource_id: loc_mno_ottawa_region_council
+  name: Ottawa Region Métis Council (Métis Nation of Ontario)
+  short_name: Ottawa Region Métis Council
+  plain_language_summary: The Métis Nation of Ontario's community council for Ottawa, at 214 Montreal Road. Office phone 613-748-1880 ext. 306 — but read the qualifier the council itself publishes: the office is 'accessible to clients VIA APPOINTMENT', so this is not a line you simply call and reach someone on. […]
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Ottawa
+  parent_org: Métis Nation of Ontario
+  address: 214 Montreal Road, Ottawa, ON K1L 8L8
+  phone: 613-748-1880 ext. 306
+  overview_url, intake_url, contact_url: https://www.metisnation.org/community-councils/council-contacts/
+  last_verified_date: 2026-08-22
+  confidence: medium
+
+--- loc_accesscss (AccessCSS (Access Community Support Services))
+  resource_id: loc_accesscss
+  name: AccessCSS (Access Community Support Services)
+  short_name: AccessCSS
+  plain_language_summary: A single search tool and referral point for community support services across eastern Ontario — AccessCSS is a network of provider agencies, not a provider itself, so what it does is FIND AND CONNECT you to the right member agency. It explicitly serves 'older adults, seniors AND ADULTS WITH DISABILITIES' and their loved ones. […]
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Ottawa
+  overview_url, contact_url: https://accesscss.ca/about
+  intake_url: https://accesscss.ca/find-services
+  last_verified_date: 2026-08-22
+  confidence: medium
+
+--- loc_daneo (DANEO — Disability Advocacy Network of Eastern Ontario / RAIPHEO)
+  resource_id: loc_daneo
+  name: DANEO — Disability Advocacy Network of Eastern Ontario / RAIPHEO
+  short_name: DANEO
+  plain_language_summary: A regional self-advocacy and family-network body for people labelled with an intellectual or developmental disability in eastern Ontario. In its own words it 'advocate[s] for the rights of citizens labelled with an intellectual/developmental disability to have access to the same opportunities and choices as other Ontarians', across housing options, community services, poverty and financial assista […]
+  resource_type: advocacy_legal
+  jurisdiction: local_on
+  geography_type: custom
+  serves_municipalities: Ottawa
+  overview_url, contact_url: https://daneo-raipheo.ca/
+  last_verified_date: 2026-08-22
+  confidence: medium

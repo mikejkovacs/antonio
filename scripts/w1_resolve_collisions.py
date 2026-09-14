@@ -44,6 +44,11 @@ def filled(r):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--apply", action="store_true")
+    ap.add_argument("--reviewed", default="",
+                    help="comma-separated ids I have READ and confirmed are one entity written "
+                         "up twice. Only these bypass the differing-names refusal. Deliberately "
+                         "per-id: a blanket override would reinstate exactly the auto-drop that "
+                         "nearly deleted Durham's northern outreach service.")
     a = ap.parse_args()
     total = dropped = 0
     for table, idcol in IDCOL.items():
@@ -86,7 +91,11 @@ def main():
             # name is the signature of two entities, not two drafts, and the fix there is a
             # rename, not a deletion.
             names = [(r.get("name") or "").strip().lower() for _f, r in hits]
-            same_thing = len({norm(n) for n in names}) == 1
+            reviewed = {x.strip() for x in a.reviewed.split(",") if x.strip()}
+            same_thing = len({norm(n) for n in names}) == 1 or rid in reviewed
+            if rid in reviewed and len({norm(n) for n in names}) > 1:
+                print("  (names differ, but this id was explicitly reviewed and confirmed one "
+                      "entity — resolving by completeness)")
             if not same_thing:
                 print(f"  ⚠ THE NAMES DIFFER — possibly TWO ENTITIES sharing an id rather than "
                       f"two drafts of one. If so RENAME one; do not drop either. Read both.")

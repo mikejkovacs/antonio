@@ -2397,3 +2397,59 @@ commit nothing in their output directory at all.** Naming files individually is 
 protection when the files themselves are still growing; the only safe commit is after the last
 agent reports. If an interim safety commit is genuinely wanted, say in the message that the
 files are mid-write.
+
+## 136. A federal or provincial row authored by several AREA batches lands in core N times
+
+**Measured 2026-08-28.** Three authoring batches — London, Niagara and Waterloo — each authored
+the CFMWS / Support Our Troops child-and-youth disability reimbursement as a row of its own:
+`prog_cfmws_child_youth_disability_reimbursement`, `prog_support_our_troops_child_youth_disability`,
+`prog_sot_child_youth_disability_reimbursement`.
+
+**Two were `federal` with an empty `serves_municipalities`, which is the correct shape — and that
+shape renders into CORE.** So the programme would have been served to *every user in every area*
+three times over, paid for on every warm turn. The third was `local_on` with twelve municipalities,
+which is simply the wrong jurisdiction for a national programme.
+
+**The id-collision check cannot catch this** — three different ids. Only the name-key check does,
+and it reports it as a warning among many.
+
+**Rule for any wave with per-area authoring:** a row whose `jurisdiction` is `federal` or
+`provincial_on` is by definition NOT that area's to author. Either it is already carried, or it
+belongs to whoever is authoring core — never to the area batch that happened to trip over it.
+Add it to the brief, and check for it explicitly at merge time: **group staged rows by name key
+and inspect every group whose members are not all `local_on`.**
+
+## 137. The slice ceiling was raised a third time — and the reasoning is now a pattern, not an event
+
+**Decided 2026-09-14 (owner).** W1's 769 authored rows put four slices past the 120K fail line
+(niagara 141,147 · london 135,316 · waterloo 123,612 · durham 120,648). A 52-row spine-first
+hold-back was built (`scripts/w1_trim_proposal.py`) and NOT applied. The owner chose to raise the
+ceiling (slice warn 120K / fail 145K; prefix 360K/400K untouched) and ship every verified row.
+
+**What made it a raise and not a trim, in the order that decided it:**
+1. The prefix line is the one that describes a real turn, and every W1 area fits under it
+   (worst: core 240,555 + niagara = 381,702; ~18K headroom).
+2. Cost is ~2¢ per warm turn for families in those four areas and zero for everyone else.
+3. Retrieval does not rescue it — measured twice as costing MORE — and more rows do not change
+   that arithmetic, because the saving and the second-pass cost grow together.
+4. The gate runs anyway and answers the only open question (does 375K degrade recall or
+   proactivity). If it does, the trim proposal is applied WITH a measured reason.
+
+**The pattern.** This is the third raise (45K/50K → 60K/80K → 90K/120K → 120K/145K), each one
+"a ceiling on THIS batch, re-justified by the next one." That is the right shape as long as the
+prefix line holds and the gate keeps passing — the slice budget is an early-warning instrument,
+not a serving limit. **The number to watch now is prefix headroom, not slice size.** Niagara's
+18K is one small depth pass. The day core + deepest slice cannot fit under 400K is the day
+per-query retrieval on the requirements/evidence/joins block (retrieval_design.md §11.4) is due.
+
+**Method rule for the next wave:** project the slice size BEFORE authoring, through the renderer
+(`w1_staged_slice_size.py` — raw field lengths overstate by ~20 points), and project it in ROWS,
+not tokens-per-row: W1's per-row cost landed inside projection (665–778 vs 720) and the overrun
+was entirely the count, from composite finder blocks splitting into several real rows.
+
+**A guard that broke because the data got better:** `test_cross_surface_negatives.py` named
+Fort Erie as its "not yet onboarded" probe. W1 onboarded Niagara and the live work queue went
+EMPTY (every covered municipality now ships content), so the probe failed on an improvement.
+Rewritten to CONSTRUCT the queue case from any municipality in the X3 gap — strip its content,
+expect the queue; seed one row, expect the asymmetry branch. Never name a live-data state in a
+guard that a later wave is supposed to change.

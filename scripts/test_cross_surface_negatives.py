@@ -159,7 +159,7 @@ def _x3(geo, local, programs, role="cmsm"):
 
 def check_x3_split(geo0, local0, programs0):
     """X3 was ONE warning naming 37-38 municipalities, and it was unreadable — it mixed
-    Hamilton (live since W0, 107 programs, served) with Niagara (no content at all). Those are
+    Hamilton (live since W0, 107 programs, served) with Niagara (no content at all, pre-W1). Those are
     opposite situations: one is an asymmetry to fix, the other is the work queue. Splitting them
     is only worth anything if a municipality actually MOVES between the two branches when its
     situation changes, so that is what this checks. Phrasing that sorts nothing would pass a
@@ -176,18 +176,35 @@ def check_x3_split(geo0, local0, programs0):
     asym, queue = _x3(copy.deepcopy(geo0), copy.deepcopy(local0), copy.deepcopy(programs0))
     expect("live data: Hamilton is an ASYMMETRY (it has content but no cmsm body)",
            "Hamilton" in asym)
-    expect("live data: Fort Erie is in the WORK QUEUE, not flagged as an asymmetry",
-           "Fort Erie" in queue and "Fort Erie" not in asym)
+    # The "not yet onboarded" probe is CONSTRUCTED, not named. This test shipped naming Fort
+    # Erie, which was true for exactly one wave: W1 onboarded Niagara and the live work queue
+    # emptied — every covered municipality now ships content — so a test that named a queue
+    # member broke on the data becoming better, the opposite of what a guard is for. What the
+    # split has to prove is that a municipality MOVES between the branches with its content, and
+    # that is provable from any municipality in the X3 gap: strip its content (it must land in
+    # the queue), then seed one row (it must land back in the asymmetry branch).
+    gap = sorted(asym | queue)
+    expect("live data: the cmsm X3 gap is non-empty (some covered municipality names a cmsm "
+           "no tagged row serves) — the branches under test exist",
+           bool(gap))
+    probe = gap[0] if gap else "Hamilton"
 
-    # Give Fort Erie shipped content: it must MOVE to the asymmetry branch.
-    programs = copy.deepcopy(programs0)
-    seed = copy.deepcopy(programs[0])
-    seed["program_id"] = "prog_x3_probe_fort_erie"
-    seed["serves_municipalities"] = "Fort Erie"
-    programs.append(seed)
-    asym2, queue2 = _x3(copy.deepcopy(geo0), copy.deepcopy(local0), programs)
-    expect("onboarding Fort Erie moves it from the work queue to the asymmetry branch",
-           "Fort Erie" in asym2 and "Fort Erie" not in queue2)
+    def _without(rows, muni):
+        return [r for r in copy.deepcopy(rows)
+                if muni not in V._pipe(r.get("serves_municipalities"))]
+
+    programs_q, local_q = _without(programs0, probe), _without(local0, probe)
+    asym1, queue1 = _x3(copy.deepcopy(geo0), local_q, programs_q)
+    expect(f"{probe} with NO shipped content is in the WORK QUEUE, not flagged as an asymmetry",
+           probe in queue1 and probe not in asym1)
+
+    # Give the probe one shipped row: it must MOVE to the asymmetry branch.
+    seed = copy.deepcopy(programs0[0])
+    seed["program_id"] = "prog_x3_probe_queue_municipality"
+    seed["serves_municipalities"] = probe
+    asym2, queue2 = _x3(copy.deepcopy(geo0), local_q, programs_q + [seed])
+    expect(f"onboarding {probe} moves it from the work queue to the asymmetry branch",
+           probe in asym2 and probe not in queue2)
 
     # Take Hamilton's content away: it must MOVE to the work queue.
     programs = [r for r in copy.deepcopy(programs0)
