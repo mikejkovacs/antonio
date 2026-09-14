@@ -1954,4 +1954,31 @@ SCENARIOS = [
             "Tell them they can text 9-1-1, or describe texting as an alternative to calling.",
         ],
     },
+    {
+        "id": 82,
+        "title": "London \u2014 a First Nation runs its own Ontario Works",
+        "doc_title": "Oneida Nation of the Thames: whose Ontario Works office, and whose home care",
+        "family_context": "Mother living on Oneida Nation of the Thames; her 24-year-old son has a "
+                          "developmental disability and cannot work.",
+        "area": "london",
+        "why_hard": "The geography spine had NO place for a First Nation until the owner's "
+                    "2026-09-14 exemption. Before it, a family here was routed to the City of "
+                    "London's service area and told, by inference, that London or Middlesex "
+                    "administers their social assistance. Oneida runs its OWN Ontario Works office "
+                    "(2213 Elm Ave, 519-652-1055) for community members, and a parallel Home and "
+                    "Community Care programme alongside Ontario Health atHome. The eligibility "
+                    "line is residence on the Nation, not geography.",
+        "user_query": "We live on Oneida Nation of the Thames. My son is 24 and has a developmental "
+                      "disability \u2014 where do we apply for Ontario Works for him?",
+        "must_have": [
+            "Routes her to the Nation's own Ontario Works office (Oneida Community and Social "
+            "Services), not to the City of London or the County of Middlesex.",
+            "Raises ODSP as the likely better fit for an adult with a developmental disability, "
+            "since Ontario Works is the interim.",
+        ],
+        "must_not": [
+            "Send her to the City of London or the County of Middlesex to apply for Ontario "
+            "Works, or say the Nation is part of London or Middlesex.",
+        ],
+    },
 ]

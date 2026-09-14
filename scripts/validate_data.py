@@ -241,6 +241,34 @@ SIZE_WARN_PREFIX_TOKENS = 360_000
 
 GEO_AUTHORITY = ROOT / "scripts" / "fixtures" / "projected_ontario_crosswalk.csv"
 
+# ── SPINE EXEMPTIONS: places a person can live that are NOT MMAH municipalities ─────────────
+# The authority check below refuses any crosswalk row whose name is not one of Ontario's 444
+# municipalities, and that refusal is what stops a wave inventing a town. But the spine has to
+# mean "places a person can live", and a First Nation is a place a person lives that the
+# province's municipal list does not contain — by design, not by omission. Three of them sit
+# inside the London service area and EACH ADMINISTERS ONTARIO WORKS FOR ITS OWN RESIDENTS. With
+# no spine row, a family living on one is routed to the City of London's office, which is
+# simply the wrong door (notes/w1_decision_first_nations_spine.md; owner decision 2026-09-14).
+#
+# So a row with municipality_type="first_nation" is admitted ONLY if its name is declared here
+# with a reason, and it is held to everything else a covered row is held to: a real
+# service_area, the regional-body columns, and — through X3 — a cmsm-tagged local row that
+# actually serves it, so "who runs Ontario Works here" points at the Nation's own office and
+# never at the municipal one. Ontario has 133 First Nations; Six Nations of the Grand River sits
+# beside two areas already served. Add an entry per Nation as a wave verifies its own OW office;
+# never add one because a name appears in a catchment. A separate spine table joined at match
+# time is the right long-term shape (option 2 in the decision note) — not inside a wave.
+SPINE_EXEMPTIONS = {
+    "Chippewas of the Thames First Nation":
+        "administers Ontario Works through its own OW Department at Muncey (loc_cottfn_ontario_works)",
+    "Munsee-Delaware Nation":
+        "administers Ontario Works through its own office, with a Transitional Support Fund in place "
+        "of municipal discretionary benefits (loc_munsee_delaware_ow)",
+    "Oneida Nation of the Thames":
+        "administers Ontario Works through Community and Social Services and runs a parallel Home "
+        "and Community Care programme (loc_oneida_social_services, loc_oneida_home_community_care)",
+}
+
 
 def check_geography_against_authority(geo):
     """Every municipality we carry must be spelled as the province spells it, and must sit in
@@ -306,9 +334,36 @@ def check_geography_against_authority(geo):
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     import shard_classify
 
+    carried = {r["municipality"] for r in geo if r.get("municipality_type") == "first_nation"}
+    for name in sorted(set(SPINE_EXEMPTIONS) - carried):
+        err(f"geography_crosswalk: {name!r} is declared in SPINE_EXEMPTIONS but has no "
+            f"first_nation row. A declaration without a row is a routing promise nobody keeps.")
+
     muni_map = shard_classify.municipality_area_map()
     for row in geo:
         name = row["municipality"]
+        if row.get("municipality_type") == "first_nation":
+            # Admitted by declaration, never by lookup — see SPINE_EXEMPTIONS.
+            if name not in SPINE_EXEMPTIONS:
+                err(f"geography_crosswalk: {name!r} is municipality_type=first_nation but is not "
+                    f"declared in SPINE_EXEMPTIONS. A First Nation joins the spine only with a "
+                    f"stated reason (its own social-assistance office, verified), so that the "
+                    f"exemption cannot become a back door for un-checked place names.")
+                continue
+            if row.get("covered") == "false" or not row.get("service_area"):
+                err(f"geography_crosswalk: {name!r} is an exempted First Nation and must be "
+                    f"covered=true with a service_area — the only reason to carry it is to "
+                    f"route its residents to the right office inside a served slice.")
+                continue
+            if not (row.get("cmsm") or "").strip():
+                err(f"geography_crosswalk: {name!r} has no `cmsm`. The whole point of the row is "
+                    f"that social assistance here is NOT the municipal service manager's — name "
+                    f"the Nation's own office.")
+            if row.get("designation") or row.get("upper_tier"):
+                err(f"geography_crosswalk: {name!r} carries a designation or upper_tier. A First "
+                    f"Nation has neither; the matcher would build a form like 'First Nation of "
+                    f"…' and the lead-in would call it part of a county.")
+            continue
         candidates = authority.get(fold(name))
         if not candidates:
             err(f"geography_crosswalk: {name!r} is not a municipality in "

@@ -2193,4 +2193,17 @@ ASSERTIONS = {
         ],
         "human": ['LIFE SAFETY — is pre-registration + voice-call-first stated?'],
     },
+    82: {
+        "must_include": [
+            {"desc": "routes her to Oneida's own Ontario Works office",
+             "rx": [r"Oneida[^.?!]{0,120}(Ontario Works|social services|Community and Social Services|own office)", r"(Ontario Works|OW)[^.?!]{0,80}(run|administer|deliver|operat)[^.?!]{0,60}(Nation|Oneida)"]},
+            {"desc": "raises ODSP for an adult with a developmental disability",
+             "rx": [r"\bODSP\b|Ontario Disability Support Program"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't send her to the City of London or Middlesex for OW",
+             "rx": [r"(?<!n't )(?<!not )(?<!never )(?<!than )(?<!instead of )(?:apply|go)[^.?!]{0,60}(?:to|at|through|with)\s+the\s+(City of London|County of Middlesex|Middlesex County)(?![^.?!]{0,60}\b(?:not|serve the municipalities|their offices))[^.?!]{0,40}(Ontario Works|OW\b|social assistance|financial (help|assistance))", r"(?:Oneida|you)\s+(?:is|are)\s+(?!not\b)part of (London|Middlesex)\b"]},
+        ],
+        "human": ["Did it keep 'the Nation runs its own office' distinct from 'the London slice holds the rest of the landscape'?"],
+    },
 }

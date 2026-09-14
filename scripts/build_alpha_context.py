@@ -692,6 +692,26 @@ def _crosswalk_rows_for(group: dict) -> list:
             if _sc.slug_of(r["service_area"]) == group["slug"]]
 
 
+def _first_nations_tail(fn_rows: list, the: str) -> str:
+    """One derived sentence per slice that carries First Nations: who they are, and that the
+    service manager named above does NOT administer social assistance for their residents. The
+    `cmsm` column of each Nation's crosswalk row already names its own office; this sentence
+    exists so the model reads the municipal lead-in as NOT applying to them, instead of
+    bridging a family on Oneida to 'the City of London'."""
+    if not fn_rows:
+        return ""
+    names = sorted(r["municipality"] for r in fn_rows)
+    names_str = ", ".join(names[:-1]) + f" and {names[-1]}" if len(names) > 1 else names[0]
+    plural = len(names) > 1
+    return (f" ⚠ {len(names)} FIRST NATION{'S' if plural else ''} — {names_str} — {'are' if plural else 'is'} "
+            f"routed into this slice because {'their' if plural else 'its'} local landscape is this area's, "
+            f"but {'they are' if plural else 'it is'} NOT part of {the} or of any county or municipality "
+            f"here, and {the} does NOT administer Ontario Works for {'their' if plural else 'its'} "
+            f"residents: each Nation runs its own office — read the `cmsm` on its crosswalk row and "
+            f"the local rows that name it. Eligibility there is residence on the Nation, not geography; "
+            f"a family in the next township is served by the municipal system, not the Nation's.")
+
+
 def _area_lead_in(group: dict) -> str:
     """A derived one-paragraph lead for a slice's routing block — who the service manager is,
     which municipalities it covers, and the bridge-the-locale instruction. Computed from
@@ -701,9 +721,19 @@ def _area_lead_in(group: dict) -> str:
                 f"upper-tier services (Ontario Works, child care, social housing) and the "
                 f"lower-tier ones (transit, recreation), so there is no region to bridge to — "
                 f"name {group['full']} directly.")
-    muni = group["municipalities"]
+    # First Nations routed into this slice are NOT municipalities of the area. They are listed
+    # in the slice header and the coverage index so a family living on one reaches this slice,
+    # but every sentence below that says "lower-tier municipalities of the County" or "part of
+    # the Region" would be false of them — and their whole reason for being on the spine is
+    # that social assistance there is the Nation's, not the service manager's. So they come
+    # out of the municipal enumeration and get their own sentence, derived from their rows.
+    fn_rows = [r for r in _crosswalk_rows_for(group)
+               if r.get("municipality_type") == "first_nation"]
+    fn_names = {r["municipality"] for r in fn_rows}
+    muni = [m for m in group["municipalities"] if m not in fn_names]
     muni_str = ", ".join(muni[:-1]) + f", and {muni[-1]}" if len(muni) > 1 else muni[0]
     the = f"the {group['full']}"
+    fn_tail = _first_nations_tail(fn_rows, the)
     if group.get("ssm_city"):
         # The SSM is one of the area's own municipalities (London for Middlesex County;
         # Windsor for Essex). The two-tier bridge below would assert that a Middlesex town is
@@ -731,7 +761,7 @@ def _area_lead_in(group: dict) -> str:
                 f"here. Their transit, recreation, property-tax and snow programs come from "
                 f"their own municipality or their county and differ town by town. Bridge it "
                 f"as \"{the}, which is the service manager for {the_county}\" — never as "
-                f"\"{the}, which they are part of\".")
+                f"\"{the}, which they are part of\"." + fn_tail)
     extra = ""
     if group["separated"]:
         sep = " and ".join(group["separated"])
@@ -741,7 +771,7 @@ def _area_lead_in(group: dict) -> str:
             f"municipalities; {the} is the Service System Manager (Ontario Works, child "
             f"care, social housing). BRIDGE the locale when you answer — say \"{the}, "
             f"which {muni[0]} is part of\" rather than a bare \"{group['short']}\"."
-            + extra)
+            + extra + fn_tail)
 
 
 def area_routing_prose(slug: str) -> str:

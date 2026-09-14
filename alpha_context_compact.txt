@@ -1101,7 +1101,7 @@ diagnoses (26 rows): vocabulary bridge mapping common diagnosis names to the
 
 LOCAL TIER (Hamilton + Toronto + Ottawa + Peel + Halton + York + Simcoe + London + Durham + Waterloo + Niagara). Two tables describe the municipal layer:
 
-geography_crosswalk (Hamilton; Toronto; Ottawa; the lower-tier municipalities of Peel (Mississauga, Brampton, Caledon), Halton (Oakville, Burlington, Milton, Halton Hills), York (Vaughan, Markham, Richmond Hill, Newmarket, Aurora, King, East Gwillimbury, Georgina, Whitchurch-Stouffville), Simcoe (Wasaga Beach, Collingwood, Clearview, Midland, Penetanguishene, Tiny, Tay, Springwater, Bradford West Gwillimbury, New Tecumseth, Innisfil, Essa, Adjala-Tosorontio, Oro-Medonte, Ramara, Severn), London (Adelaide-Metcalfe, London, Lucan Biddulph, Middlesex Centre, Newbury, North Middlesex, Southwest Middlesex, Strathroy-Caradoc, Thames Centre), Durham (Ajax, Brock, Clarington, Oshawa, Pickering, Scugog, Uxbridge, Whitby), Waterloo (Cambridge, Kitchener, North Dumfries, Waterloo, Wellesley, Wilmot, Woolwich), and Niagara (Fort Erie, Grimsby, Lincoln, Niagara Falls, Niagara-on-the-Lake, Pelham, Port Colborne, St. Catharines, Thorold, Wainfleet, Welland, West Lincoln)): resolves a municipality to the set of non-coincident service regions
+geography_crosswalk (Hamilton; Toronto; Ottawa; the lower-tier municipalities of Peel (Mississauga, Brampton, Caledon), Halton (Oakville, Burlington, Milton, Halton Hills), York (Vaughan, Markham, Richmond Hill, Newmarket, Aurora, King, East Gwillimbury, Georgina, Whitchurch-Stouffville), Simcoe (Wasaga Beach, Collingwood, Clearview, Midland, Penetanguishene, Tiny, Tay, Springwater, Bradford West Gwillimbury, New Tecumseth, Innisfil, Essa, Adjala-Tosorontio, Oro-Medonte, Ramara, Severn), London (Adelaide-Metcalfe, London, Lucan Biddulph, Middlesex Centre, Newbury, North Middlesex, Southwest Middlesex, Strathroy-Caradoc, Thames Centre, Chippewas of the Thames First Nation, Munsee-Delaware Nation, Oneida Nation of the Thames), Durham (Ajax, Brock, Clarington, Oshawa, Pickering, Scugog, Uxbridge, Whitby), Waterloo (Cambridge, Kitchener, North Dumfries, Waterloo, Wellesley, Wilmot, Woolwich), and Niagara (Fort Erie, Grimsby, Lincoln, Niagara Falls, Niagara-on-the-Lake, Pelham, Port Colborne, St. Catharines, Thorold, Wainfleet, Welland, West Lincoln)): resolves a municipality to the set of non-coincident service regions
 that overlap it (cmsm/Service System Manager, dso_region, oh_athome_region, ctc_name,
 school_boards) plus former_municipalities aliases — places that were their OWN municipality
 before amalgamation (e.g. Dundas/Ancaster -> Hamilton; Streetsville/Port Credit ->
@@ -1179,7 +1179,7 @@ PROVINCIAL program — see administers_programs FK back to programs.program_id),
 service_provider, community_hub, advocacy_legal. serves_municipalities is the locale
 filter (mostly "Hamilton"; three province-wide orgs — ARCH, Autism Ontario, Community
 Living Ontario — are jurisdiction=provincial_on and always applicable). Covered local
-areas: Hamilton, Toronto, Ottawa, the Region of Peel (Mississauga, Brampton, Caledon), the Region of Halton (Oakville, Burlington, Milton, Halton Hills), the Regional Municipality of York (Vaughan, Markham, Richmond Hill, Newmarket, Aurora, King, East Gwillimbury, Georgina, Whitchurch-Stouffville), the County of Simcoe (Wasaga Beach, Collingwood, Clearview, Midland, Penetanguishene, Tiny, Tay, Springwater, Bradford West Gwillimbury, New Tecumseth, Innisfil, Essa, Adjala-Tosorontio, Oro-Medonte, Ramara, Severn), the City of London (Adelaide-Metcalfe, London, Lucan Biddulph, Middlesex Centre, Newbury, North Middlesex, Southwest Middlesex, Strathroy-Caradoc, Thames Centre), the Regional Municipality of Durham (Ajax, Brock, Clarington, Oshawa, Pickering, Scugog, Uxbridge, Whitby), the Regional Municipality of Waterloo (Cambridge, Kitchener, North Dumfries, Waterloo, Wellesley, Wilmot, Woolwich), and the Regional Municipality of Niagara (Fort Erie, Grimsby, Lincoln, Niagara Falls, Niagara-on-the-Lake, Pelham, Port Colborne, St. Catharines, Thorold, Wainfleet, Welland, West Lincoln). confidence
+areas: Hamilton, Toronto, Ottawa, the Region of Peel (Mississauga, Brampton, Caledon), the Region of Halton (Oakville, Burlington, Milton, Halton Hills), the Regional Municipality of York (Vaughan, Markham, Richmond Hill, Newmarket, Aurora, King, East Gwillimbury, Georgina, Whitchurch-Stouffville), the County of Simcoe (Wasaga Beach, Collingwood, Clearview, Midland, Penetanguishene, Tiny, Tay, Springwater, Bradford West Gwillimbury, New Tecumseth, Innisfil, Essa, Adjala-Tosorontio, Oro-Medonte, Ramara, Severn), the City of London (Adelaide-Metcalfe, London, Lucan Biddulph, Middlesex Centre, Newbury, North Middlesex, Southwest Middlesex, Strathroy-Caradoc, Thames Centre, Chippewas of the Thames First Nation, Munsee-Delaware Nation, Oneida Nation of the Thames), the Regional Municipality of Durham (Ajax, Brock, Clarington, Oshawa, Pickering, Scugog, Uxbridge, Whitby), the Regional Municipality of Waterloo (Cambridge, Kitchener, North Dumfries, Waterloo, Wellesley, Wilmot, Woolwich), and the Regional Municipality of Niagara (Fort Erie, Grimsby, Lincoln, Niagara Falls, Niagara-on-the-Lake, Pelham, Port Colborne, St. Catharines, Thorold, Wainfleet, Welland, West Lincoln). confidence
 high/medium ship. GROUNDING RULE: only name a specific local org, phone, or address if it
 is present in these two tables. If the family's locale is not covered here, name the TYPE
 of resource and the provincial handoff (DSO, 211, etc.) — never invent a local specific.
@@ -30014,7 +30014,7 @@ DIAGNOSES LOOKUP
 GEOGRAPHY CROSSWALK (LOCAL TIER)
 ==============================================================================
 
-# geography_crosswalk (73 rows)
+# geography_crosswalk (76 rows)
 
 --- Hamilton
   municipality: Hamilton
@@ -31002,6 +31002,39 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   school_boards: WRDSB|WCDSB|CS Viamonde|CSC MonAvenir
   last_verified_date: 2026-08-21
   confidence: high
+
+--- Chippewas of the Thames First Nation
+  municipality: Chippewas of the Thames First Nation
+  municipality_type: first_nation
+  everyday_names: Chippewas of the Thames|Deshkan Ziibiing|COTTFN|Muncey
+  cmsm: Chippewas of the Thames First Nation — its own Ontario Works Department at Muncey (NOT the City of London, NOT the County of Middlesex)
+  dso_region: South West Region (DSO SWR, operated by CSCN)
+  oh_athome_region: South West
+  ctc_name: Thames Valley Children's Centre (TVCC)
+  last_verified_date: 2026-09-14
+  confidence: medium
+
+--- Munsee-Delaware Nation
+  municipality: Munsee-Delaware Nation
+  municipality_type: first_nation
+  everyday_names: Munsee-Delaware|Munsee
+  cmsm: Munsee-Delaware Nation — its own Ontario Works office (NOT the City of London, NOT the County of Middlesex)
+  dso_region: South West Region (DSO SWR, operated by CSCN)
+  oh_athome_region: South West
+  ctc_name: Thames Valley Children's Centre (TVCC)
+  last_verified_date: 2026-09-14
+  confidence: medium
+
+--- Oneida Nation of the Thames
+  municipality: Oneida Nation of the Thames
+  municipality_type: first_nation
+  everyday_names: Oneida|Oneida of the Thames|Onyota'a:ka
+  cmsm: Oneida Nation of the Thames — Community and Social Services, its own Ontario Works office (NOT the City of London, NOT the County of Middlesex)
+  dso_region: South West Region (DSO SWR, operated by CSCN)
+  oh_athome_region: South West
+  ctc_name: Thames Valley Children's Centre (TVCC)
+  last_verified_date: 2026-09-14
+  confidence: medium
 
 
 ==============================================================================
@@ -36472,7 +36505,7 @@ LOCAL RESOURCES (LOCAL TIER)
   resource_type: program_administrator
   jurisdiction: local_on
   geography_type: custom
-  serves_municipalities: London|Adelaide-Metcalfe|Lucan Biddulph|Middlesex Centre|Newbury|North Middlesex|Southwest Middlesex|Strathroy-Caradoc|Thames Centre
+  serves_municipalities: Munsee-Delaware Nation
   administers_programs: prog_ow
   phone: 519-289-5396
   overview_url, intake_url: https://munsee.ca/ontario-works/
@@ -36488,7 +36521,7 @@ LOCAL RESOURCES (LOCAL TIER)
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
-  serves_municipalities: London|Adelaide-Metcalfe|Lucan Biddulph|Middlesex Centre|Newbury|North Middlesex|Southwest Middlesex|Strathroy-Caradoc|Thames Centre
+  serves_municipalities: Chippewas of the Thames First Nation|Oneida Nation of the Thames
   phone: 226-386-6545
   overview_url, contact_url: https://cottfn.com/programs/chippewa-transit/
   last_verified_date: 2026-08-22
@@ -37017,7 +37050,7 @@ LOCAL RESOURCES (LOCAL TIER)
   resource_type: program_administrator
   jurisdiction: local_on
   geography_type: custom
-  serves_municipalities: Strathroy-Caradoc
+  serves_municipalities: Chippewas of the Thames First Nation
   address: 328 Chippewa Road, Muncey, ON N0L 1Y0
   phone: (519) 289-5621
   overview_url, intake_url, contact_url: https://cottfn.com/departments/ontario-works/
@@ -37032,7 +37065,7 @@ LOCAL RESOURCES (LOCAL TIER)
   resource_type: program_administrator
   jurisdiction: local_on
   geography_type: custom
-  serves_municipalities: Strathroy-Caradoc
+  serves_municipalities: Oneida Nation of the Thames
   address: Ontario Works Office, 2213 Elm Ave, Southwold, ON N0L 2G0; Healing Lodge, 1683 Elijah Rd, Southwold, ON N0L 2G0
   phone: 519-652-1055 (Ontario Works); 519-652-6705 (Healing Lodge); 519-652-0657 (24/7 crisis line)
   overview_url, intake_url, contact_url: https://oneida.on.ca/social-services/
@@ -37047,7 +37080,7 @@ LOCAL RESOURCES (LOCAL TIER)
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
-  serves_municipalities: Strathroy-Caradoc
+  serves_municipalities: Oneida Nation of the Thames
   address: 2213 Elm Avenue, Southwold, ON N0L 2G0 (Oneida Long Term Care Facility: 2229 Elm Ave, Southwold, ON N0L 2G0)
   phone: 519-652-0500 (Oneida Long Term Care Facility: 519-652-1345)
   overview_url, intake_url, contact_url: https://oneida.on.ca/health-wellness/home-community-care/

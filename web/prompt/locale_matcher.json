@@ -193,6 +193,8 @@
     "cherrywood": "durham",
     "chicopee": "waterloo",
     "chippawa": "niagara",
+    "chippewas of the thames": "london",
+    "chippewas of the thames first nation": "london",
     "christopher champlain": "waterloo",
     "churchill": "simcoe",
     "churchill meadows": "peel",
@@ -251,6 +253,7 @@
     "corbett": "london",
     "cornell": "york",
     "coronation gardens": "durham",
+    "cottfn": "london",
     "coulsons hill": "simcoe",
     "country hills": "waterloo",
     "county of durham": "durham",
@@ -289,6 +292,7 @@
     "dempsey": "halton",
     "denfield": "london",
     "derryville": "durham",
+    "deshkan ziibiing": "london",
     "dickson hill": "waterloo",
     "discovery bay": "durham",
     "dixie": "peel",
@@ -598,6 +602,7 @@
     "mount dennis": "toronto",
     "mount pleasant": "peel",
     "mount zion": "durham",
+    "muncey": "london",
     "mundil": "waterloo",
     "municipality of clarington": "durham",
     "municipality of middlesex centre": "london",
@@ -605,6 +610,9 @@
     "municipality of southwest middlesex": "london",
     "municipality of strathroy caradoc": "london",
     "municipality of thames centre": "london",
+    "munsee": "london",
+    "munsee delaware": "london",
+    "munsee delaware nation": "london",
     "munster": "ottawa",
     "musselmans lake": "york",
     "myrtle": "durham",
@@ -663,7 +671,11 @@
     "old town (niagara)": "niagara",
     "old victoria": "london",
     "olde berlin towne": "waterloo",
+    "oneida": "london",
+    "oneida nation of the thames": "london",
+    "oneida of the thames": "london",
     "oneill": "durham",
+    "onyotaa:ka": "london",
     "orillia": "simcoe",
     "orléans": "ottawa",
     "oro medonte": "simcoe",
@@ -3365,6 +3377,12 @@
     "chippawa": [
       "Chippawa, a former municipality of the City of Niagara Falls, in the Regional Municipality of Niagara"
     ],
+    "chippewas of the thames": [
+      "Chippewas of the Thames, a former municipality of the Chippewas of the Thames First Nation"
+    ],
+    "chippewas of the thames first nation": [
+      "the Chippewas of the Thames First Nation"
+    ],
     "chisholm": [
       "the Township of Chisholm"
     ],
@@ -3680,6 +3698,9 @@
     "coronation gardens": [
       "Coronation Gardens, a former municipality of the Town of Whitby, in the Regional Municipality of Durham"
     ],
+    "cottfn": [
+      "COTTFN, a former municipality of the Chippewas of the Thames First Nation"
+    ],
     "coulsons hill": [
       "Coulson's Hill, a former municipality of the Town of Bradford West Gwillimbury, in the County of Simcoe"
     ],
@@ -3848,6 +3869,9 @@
     ],
     "deseronto": [
       "the Town of Deseronto, in the County of Hastings"
+    ],
+    "deshkan ziibiing": [
+      "Deshkan Ziibiing, a former municipality of the Chippewas of the Thames First Nation"
     ],
     "dickson hill": [
       "Dickson Hill, a former municipality of the City of Cambridge, in the Regional Municipality of Waterloo"
@@ -5762,6 +5786,9 @@
     "mulmur township": [
       "the Township of Mulmur, in the County of Dufferin"
     ],
+    "muncey": [
+      "Muncey, a former municipality of the Chippewas of the Thames First Nation"
+    ],
     "mundil": [
       "Mundil, a former municipality of the Township of Woolwich, in the Regional Municipality of Waterloo"
     ],
@@ -5968,6 +5995,15 @@
     ],
     "municipality of whitestone": [
       "the Municipality of Whitestone"
+    ],
+    "munsee": [
+      "Munsee, a former municipality of the Munsee-Delaware Nation"
+    ],
+    "munsee delaware": [
+      "Munsee-Delaware, a former municipality of the Munsee-Delaware Nation"
+    ],
+    "munsee delaware nation": [
+      "the Munsee-Delaware Nation"
     ],
     "munster": [
       "Munster, a former municipality of the City of Ottawa"
@@ -6318,11 +6354,23 @@
     "onaping falls": [
       "Onaping Falls, a former municipality of the City of Greater Sudbury"
     ],
+    "oneida": [
+      "Oneida, a former municipality of the Oneida Nation of the Thames"
+    ],
+    "oneida nation of the thames": [
+      "the Oneida Nation of the Thames"
+    ],
+    "oneida of the thames": [
+      "Oneida of the Thames, a former municipality of the Oneida Nation of the Thames"
+    ],
     "oneill": [
       "O'Neill, a former municipality of the City of Oshawa, in the Regional Municipality of Durham"
     ],
     "onondaga": [
       "Onondaga, a former municipality of the County of Brant"
+    ],
+    "onyotaa:ka": [
+      "Onyota'a:ka, a former municipality of the Oneida Nation of the Thames"
     ],
     "opasatika": [
       "the Township of Opasatika"

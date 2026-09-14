@@ -2453,3 +2453,34 @@ EMPTY (every covered municipality now ships content), so the probe failed on an 
 Rewritten to CONSTRUCT the queue case from any municipality in the X3 gap — strip its content,
 expect the queue; seed one row, expect the asymmetry branch. Never name a live-data state in a
 guard that a later wave is supposed to change.
+
+## 138. The spine now admits a First Nation — by declaration, never by lookup
+
+**Owner decision 2026-09-14** (`notes/w1_decision_first_nations_spine.md`, option 1). Three
+crosswalk rows with `municipality_type=first_nation` — Chippewas of the Thames First Nation,
+Munsee-Delaware Nation, Oneida Nation of the Thames — each admitted only because its name is in
+`validate_data.SPINE_EXEMPTIONS` with a stated reason (its own verified Ontario Works office).
+Held to everything else a covered row is held to, plus: a non-empty `cmsm` naming the Nation's own
+office, no designation, no upper tier, and X3 requires a cmsm-tagged local row that serves it.
+
+**What it changed downstream, all derived:** the slice header and coverage index list the
+Nations (so the matcher attaches London); the area lead-in pulls them OUT of "the lower-tier
+municipalities of the County of Middlesex" and adds one derived sentence saying the service
+manager does not administer OW for them (`build_alpha_context._first_nations_tail`); five local
+rows re-keyed from the neighbouring-municipality workaround to the Nation itself, three tagged
+`cmsm`; five locale fixtures; golden scenario 82 with its FAIL probe and refusal control.
+
+**Two things left honest rather than tidy.** (1) X2 now warns that `loc_tvcc` and `loc_cscn`
+(DSO SWR) do not list the Nations although the crosswalk assigns them — those catchments get a
+PER-ROW verdict at the next refresh, never a sweep (runbook v1.14), and the crosswalk columns are
+marked medium for exactly this reason. (2) `school_boards` is blank on all three: on-reserve
+schooling is First Nation-operated and unverified.
+
+**The exemption must not become a back door.** Ontario has 133 First Nations; Six Nations of the
+Grand River sits beside Hamilton and Niagara. Add an entry per Nation as a wave VERIFIES its own
+social-assistance office — never because a name appears in a provider's catchment. A separate
+spine table joined at match time is the right long-term shape; not inside a wave.
+
+**The assertion-phrasing defect fired again, on its own scenario.** 82's first `must_not`
+matched "Don't go to the City of London … for Ontario Works" in the refusal control — the
+paired-probe check caught it before any paid run. Retargeted at the affirmative directive.

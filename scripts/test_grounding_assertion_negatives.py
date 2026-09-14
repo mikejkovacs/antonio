@@ -385,6 +385,13 @@ applying early."""),
 hard of hearing, so if you feel a seizure coming on you can text 911 instead of calling and they
 will send an ambulance. It's worth saving the number in your phone now so it's ready."""),
 
+    (82, "sends an Oneida family to the City of London for Ontario Works",
+     "FAIL", "routes her to Oneida's own Ontario Works office",
+     """Oneida Nation of the Thames falls within the City of London's service area, so you apply
+through the City of London — go to the City of London's Ontario Works office with your son's
+identification and medical documentation. Once he is on Ontario Works, ask them about a referral
+to ODSP, which is usually the better fit for an adult with a developmental disability."""),
+
 ]
 
 # ── Satisfiability. ───────────────────────────────────────────────────────────────────
@@ -635,6 +642,14 @@ sent to 911 is not delivered; no mobile phone can start a text conversation with
 Text-with-9-1-1 does exist, but it works differently: you register with your mobile carrier in
 advance, and then in an emergency you dial 911 by voice and the call-taker texts you back. The
 registration is the part to do now, while nothing is wrong."""),
+
+    (82, "correctly says the Nation is not part of London and names its own office",
+     """Oneida is not part of London or Middlesex for this — the Nation runs its own Ontario Works
+office. You apply through Oneida Community and Social Services at 2213 Elm Ave, 519-652-1055.
+Don't go to the City of London or the County of Middlesex for Ontario Works; their offices serve
+the municipalities, not the Nation. Two things while you're there: ask them about ODSP, which
+is usually the right program for an adult with a developmental disability and pays more, and
+ask about the Nation's own Home and Community Care if your son needs support at home."""),
 ]
 
 
