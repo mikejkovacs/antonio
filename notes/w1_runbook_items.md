@@ -2484,3 +2484,27 @@ spine table joined at match time is the right long-term shape; not inside a wave
 **The assertion-phrasing defect fired again, on its own scenario.** 82's first `must_not`
 matched "Don't go to the City of London … for Ontario Works" in the refusal control — the
 paired-probe check caught it before any paid run. Retargeted at the affirmative directive.
+
+## 139. The renderer was cutting verified rows mid-sentence, and the size instrument measured through it
+
+**Found 2026-09-14 while reading gate A.** `COMPACT_TRUNCATE_LOCAL` cut `local_resources.
+plain_language_summary` at 400 characters — a cap set when local rows were one-sentence blurbs.
+W1's authors wrote 800–1,000 characters because the brief said full depth. **293 W1 local rows
+were cut, 292 mid-sentence; 78 program prose fields too, 76 mid-sentence.** London: 75 of 75.
+Nothing validated, nothing warned. `w1_staged_slice_size.py` — built precisely so the size
+measurement would go "through the renderer's own rules" — treated the cut as the rendering and
+reported the areas as fitting. That is [[ingest-shape-blindness]] in its purest form: the
+instrument answered "how big" faithfully and never asked "what got dropped".
+
+**Rules.** (1) A truncation cap is a guard against a runaway field, never a serving shape: set
+it above the live maximum and let it fail loudly, not trim quietly. (2) The authoring brief
+states the served shape — which fields are served, which are capped, at what length — or the
+authors are writing to a rule they cannot see. (3) Any instrument that measures the served
+artifact must also report what the renderer removed to produce it; size and loss are one
+measurement, not two. (4) A correction that exists only in `notes` does not exist (72's
+taxi-plate queue, WLCC's refuted rent subsidy) — if a family can be misdirected by a public
+page, the refutation goes in the served summary, first.
+
+**Decision record:** `notes/w1_decision_local_summary_cap.md`. Owner lifted the caps and raised
+the slice line to 155K without a second gate — the change ships ungated, declared, and the next
+golden run is its gate. London's prefix is now 3.3K under 400K.

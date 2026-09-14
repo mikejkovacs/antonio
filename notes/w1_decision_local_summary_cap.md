@@ -61,3 +61,20 @@ a render rule rather than to the family.
 Whichever is chosen, the authoring brief for W2 must state the served shape: which fields are
 served, which are truncated, and at what length — a correction that only exists in `notes`
 does not exist.
+
+## DECIDED 2026-09-14 (owner): option A, without a re-gate
+
+Caps lifted above every live maximum (local summary 1,600; diagnosis_gate_notes 1,600;
+typical_annual_value_notes 1,200) — nothing is cut today and the caps remain as guards. Slice
+line raised to 155K. Measured after regeneration: london 154,447 · niagara 144,742 · waterloo
+134,397 · durham 127,579 · ottawa 83,793; core 242,247 (it carried eight cut rows too); **london's
+served prefix 396,694, 3.3K under the 400K line** — tighter than the 6.6K projected above.
+
+**The shipped bytes are NOT the gated bytes.** The gate (commit 045a637) ran on the truncated
+rendering; this change alters every slice and the core. The owner chose to bundle the
+validation into the next golden run rather than spend ~$50 on a second gate the same day. What
+that leaves ungraded is narrow and characterisable: the same rows, same fields, same facts,
+with sentences restored to their full length — no row added, moved or removed
+(`check_shard_reconstruction.py` green). The risk is the model reading more and surfacing less;
+the 834K control in gate A missing the guide-dog canary is the reason it is a risk and not a
+nit. **The next golden run must be read with that in mind: it is the gate for this change.**

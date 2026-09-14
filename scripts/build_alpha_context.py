@@ -142,17 +142,29 @@ COMPACT_FIELDS = {
 # longest live value per field (full coverage today, ~+3.7K tokens / <2% of the
 # prefix) and report_compact_truncations() flags anything that overruns again.
 # F1/RAG retires caps entirely (retrieval sends full rows).
+# ── RAISED 2026-09-14 (W1, owner decision) — THESE ARE GUARDS, NOT A SERVING SHAPE. ─────────
+# The caps below were set when the "live max" comments were true, and every one of them was a
+# few hundred characters above it. W1's authors wrote to the brief — full depth — and the
+# renderer silently cut what they wrote: 293 W1 local summaries at 400 chars (292 of them
+# mid-sentence, ~41K verified tokens gone, London 75 of 75 rows) and 78 program prose fields
+# (76 mid-sentence). Nothing validated, nothing warned, and the slice-size projector measured
+# THROUGH the cut as if it were the rendering. notes/w1_decision_local_summary_cap.md.
+#
+# Each cap now sits above the live maximum so it cuts nothing today and still stops a runaway
+# field. If one binds again, that is an authoring or budget conversation — never a silent cut.
+# The served bytes this raise produces were NOT golden-gated (owner, 2026-09-14: bundle into
+# the next run); the gated build is commit 045a637.
 COMPACT_TRUNCATE = {
-    "diagnosis_gate_notes": 800,        # live max 644 (prog_iep)
-    "typical_annual_value_notes": 900,  # live max 736 (prog_rdsp)
-    "funding_period_rules": 1000,       # live max 745 (prog_passport_baseline)
-    "program_mechanics": 4000,          # live max ~3,263 (prog_passport_*)
+    "diagnosis_gate_notes": 1600,       # live max 1,546 (prog_york_property_tax_deferral_pwd)
+    "typical_annual_value_notes": 1200, # live max 1,169 (prog_waterloo_ontario_renovates)
+    "funding_period_rules": 1000,       # live max 805
+    "program_mechanics": 4000,          # live max 3,413 (prog_passport_*)
 }
 
-# Truncation applied only to the local_resources block (keeps the provider
-# blurbs from ballooning the compact context).
+# Truncation applied only to the local_resources block. Was 400 (a one-sentence blurb);
+# W1 local summaries run 800-1,000 by design.
 COMPACT_TRUNCATE_LOCAL = {
-    "plain_language_summary": 400,
+    "plain_language_summary": 1600,     # live max 1,555 (loc_amethyst_school); see the block above
 }
 
 

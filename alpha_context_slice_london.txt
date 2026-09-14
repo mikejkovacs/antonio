@@ -226,7 +226,7 @@ LOCAL PROGRAMS — CITY OF LONDON
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: No diagnosis is required. Verbatim: "To be eligible for 1:1 designated inclusion support, your camper must meet at least one (1) or more of the following criteria: Your camper is prone to running away from supervision/into danger... has a history of acting aggressively toward themselves, their peers, and/or their caregivers... requires assistance with personal care and hygiene such as toileting, eating, dressing... works with and/or is supported by an educational assistant at school." Surprise Day Camp is for "youth between the ages of 12 to 21 years old with differing abilities". […]
+  diagnosis_gate_notes: No diagnosis is required. Verbatim: "To be eligible for 1:1 designated inclusion support, your camper must meet at least one (1) or more of the following criteria: Your camper is prone to running away from supervision/into danger... has a history of acting aggressively toward themselves, their peers, and/or their caregivers... requires assistance with personal care and hygiene such as toileting, eating, dressing... works with and/or is supported by an educational assistant at school." Surprise Day Camp is for "youth between the ages of 12 to 21 years old with differing abilities". Published exclusion: "We cannot support GI tube needs." Neighbourhood camps run 4-12 (junior 4-7, senior 7-12) and junior campers must be "school ready" including toilet trained — the designated-support route is the answer to that general gate.
   typical_annual_value_notes: Inclusion support is not separately priced. Camp fees as published: neighbourhood day camp 4-day $135.76 / 5-day $169.70; Specialty and Surprise 4-day $156 / 5-day $195; extended care $24.70 AM and $24.70 PM per 5-day week; PA day camp $32.50 with extended care $5.98 AM / $5.58 PM.
   application_lifecycle: annual
   overview_url, eligibility_url, apply_url, contact_url: https://london.ca/living-london/recreation/day-camps
@@ -984,7 +984,7 @@ LOCAL PROGRAMS — CITY OF LONDON
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: developmental_disability|intellectual_disability|mental_health
-  diagnosis_gate_notes: Verbatim: "To receive ESS a person must: have a diagnosis of a developmental disability; be 18 years of age or older; Must already be involved with RSA behavioural services; have special needs resulting from challenging behaviors or a mental health need (dual diagnosis) that place the individual or others at immediate risk, and are beyond the capacity of the person's current support system to manage; remain in or have a residence to return to during or upon completion of ESS." Two further criteria the source adds: "The individual's current needs have exhausted the resources and services of the provider/family/agency/staff" or "There is a need for a specialized assessment or treatment not available through other community services"; and "there must be evidence that the individual's existing […]
+  diagnosis_gate_notes: Verbatim: "To receive ESS a person must: have a diagnosis of a developmental disability; be 18 years of age or older; Must already be involved with RSA behavioural services; have special needs resulting from challenging behaviors or a mental health need (dual diagnosis) that place the individual or others at immediate risk, and are beyond the capacity of the person's current support system to manage; remain in or have a residence to return to during or upon completion of ESS." Two further criteria the source adds: "The individual's current needs have exhausted the resources and services of the provider/family/agency/staff" or "There is a need for a specialized assessment or treatment not available through other community services"; and "there must be evidence that the individual's existing supports can benefit from ESS and maintain the positive outcomes developed during the utilization of ESS."
   typical_annual_value_notes: Not published. RSA's clinical services are MCCSS-funded; its FAQ describes the services as free to people residing in the catchment area.
   application_lifecycle: one_time
   overview_url: https://www.regionalsupport.on.ca/enhanced-specialized-services
@@ -1196,7 +1196,7 @@ LOCAL PROGRAMS — CITY OF LONDON
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: "This service is intended for persons with disabilities, either permanent or temporary, which prevent them from being able to access London's standard fixed route transit service." THREE ELIGIBILITY CATEGORIES, verbatim: "Unconditional – All trips require specialized services, i.e for a permanent disability." "Temporary – All trips require specialized services for a limited duration i.e for a temporary disability such as during recovery from a hip/knee surgery." "Conditional – Trips taken by a person with disabilities who require specialized services under certain circumstances, such as with extreme weather or variable environmental barriers." The self-evaluation checklist names: Intellectual Disability · Respiratory Deficiency · Cardiac Deficiency · Traumatic Brain Injury · End Stage Rena […]
+  diagnosis_gate_notes: "This service is intended for persons with disabilities, either permanent or temporary, which prevent them from being able to access London's standard fixed route transit service." THREE ELIGIBILITY CATEGORIES, verbatim: "Unconditional – All trips require specialized services, i.e for a permanent disability." "Temporary – All trips require specialized services for a limited duration i.e for a temporary disability such as during recovery from a hip/knee surgery." "Conditional – Trips taken by a person with disabilities who require specialized services under certain circumstances, such as with extreme weather or variable environmental barriers." The self-evaluation checklist names: Intellectual Disability · Respiratory Deficiency · Cardiac Deficiency · Traumatic Brain Injury · End Stage Renal Failure · Mental Health · Orthopedic Injury · Other. ⚠ EXPLICITLY NOT A GATE: "Eligibility will not be based upon the following: The age of the applicant · The income of the applicant…"
   typical_annual_value_notes: Same fare structure as conventional London Transit. A support person travels FREE with confirmed eligibility (there is a separate Support Person Application Form). Companions are different and are NOT free: "All companions must each pay the same one way fare as the customer."
   application_lifecycle: one_time
   overview_url, amount_url, eligibility_url: https://www.londontransit.ca/our-services/specialized-transit/
@@ -1425,7 +1425,7 @@ LOCAL PROGRAMS — CITY OF LONDON
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: No eligibility gate to ride. The disability provisions, verbatim: "All our buses are wheelchair accessible with two (2) wheelchair spaces and an accessible lift. The lift can be used by passengers with limited mobility or who require a mobility aid which prevents them from boarding at the front of the bus. The lift can be deployed by the bus operator upon request; however, you must be able to maneuver your mobility aid into the designated area on the bus. The final decision concerning if the mobility aid can be safely loaded onto the bus will be at the discretion of operator." And: "Free Support Person Travel: We value the importance of support for individuals with disabilities. […]
+  diagnosis_gate_notes: No eligibility gate to ride. The disability provisions, verbatim: "All our buses are wheelchair accessible with two (2) wheelchair spaces and an accessible lift. The lift can be used by passengers with limited mobility or who require a mobility aid which prevents them from boarding at the front of the bus. The lift can be deployed by the bus operator upon request; however, you must be able to maneuver your mobility aid into the designated area on the bus. The final decision concerning if the mobility aid can be safely loaded onto the bus will be at the discretion of operator." And: "Free Support Person Travel: We value the importance of support for individuals with disabilities. Therefore, a support person can travel free of charge with someone who has an identified medical requirement for assistance." Service animals: "proper documentation is required, and service animals must wear their vest." Temporary inaccessible stops: "our riders will be given the option to board or exit the bus at the nearest accessible and safe location."
   typical_annual_value_notes: "All trips on Routes 1–3 are $5.00 one-way." Route 4 is distance-based, "ranging from $5 for short trips to $20 for longer trips"; the Sarnia–London fare is $20 one-way and the shortest-distance fares are $5. ⚠ The County publishes the Route 4 table only as an image — a Strathroy family's exact London fare has to come by phone. A 30-DAY PASS is being opened to all riders: "unlimited rides on Routes 1, 2 and 3 for 30 days at a discounted rate of $120", purchasable only through the Blaise Transit app, "non-refundable and cannot be cancelled", and a new pass can only be bought after the current one expires; its extension to Route 4 is under consideration and NOT available. Children five and under, veterans and support persons ride free on both fare blocks.
   application_lifecycle: ongoing_reimbursement
   overview_url, amount_url, eligibility_url, apply_url, contact_url: https://www.middlesex.ca/humanservices/communitysupports
@@ -1563,7 +1563,7 @@ LOCAL PROGRAMS — CITY OF LONDON
   is_means_tested: false
   eligible_diagnosis_categories: any
   diagnosis_gate_notes: "Registrant is either a senior and/or an adult with disabilities who require transportation." ⚠ NOTE THE AGE FLOOR: both sources say "adults" with disabilities. A Care Receiver under 18 is not covered by the published eligibility. ⚠⚠ AND THE ACCESSIBILITY CAVEAT IS THE MOST CONSEQUENTIAL THING ON THIS ROW, verbatim from the healthline record's Accessibility Notes: "Most vehicles non-accessible *** wheelchair acessible van available in some communities." [sic] This is presented elsewhere as an accessible transport service; most of the fleet is not.
-  typical_annual_value_notes: ⚠ FEES ARE FROM A COUNTY-HOSTED VON LETTER FILED UNDER /2024-05/ — over two years old. Print them with their date ("as published by the County in May 2024") and confirm on 519-245-3170; the healthline record and VON's own booking platform say only "Set fee" / "Cost is based on distance travelled." As published: "Under 10 kilometres round trip: $6.30 flat rate. Above 10 kilometres round trip: $0.60 per kilometre. Mileage starts at 274 Head St. N, Strathroy." Waiting: "no charge for the first hour that a Driver is waiting but the fee will begin after the initial hour waited. The cost will be $15.00 per hour or $7.50 per half hour." Parking is the client's. ⚠ MILEAGE IS MEASURED FROM STRATHROY, so a Newbury trip (~40 km round trip) costs roughly $24 where a Strathroy resident pays $6.30 — a real per-municipality difference that belongs in the answer. […]
+  typical_annual_value_notes: ⚠ FEES ARE FROM A COUNTY-HOSTED VON LETTER FILED UNDER /2024-05/ — over two years old. Print them with their date ("as published by the County in May 2024") and confirm on 519-245-3170; the healthline record and VON's own booking platform say only "Set fee" / "Cost is based on distance travelled." As published: "Under 10 kilometres round trip: $6.30 flat rate. Above 10 kilometres round trip: $0.60 per kilometre. Mileage starts at 274 Head St. N, Strathroy." Waiting: "no charge for the first hour that a Driver is waiting but the fee will begin after the initial hour waited. The cost will be $15.00 per hour or $7.50 per half hour." Parking is the client's. ⚠ MILEAGE IS MEASURED FROM STRATHROY, so a Newbury trip (~40 km round trip) costs roughly $24 where a Strathroy resident pays $6.30 — a real per-municipality difference that belongs in the answer. ⚠ THE FIVE-HOUR RULE: "if the duration of the appointment is greater than five (5) hours from the time of pick up to drop off, the client is billed for a four-way ride" — a dialysis or day-surgery day costs roughly double.
   application_lifecycle: ongoing_reimbursement
   overview_url, contact_url: https://von.ca/en/locations/middlesex-elgin
   amount_url: https://www.middlesex.ca/sites/default/files/2024-05/Accessible%20TRANS%20Middlesex%20Letter.pdf
@@ -1893,7 +1893,7 @@ LOCAL PROGRAMS — CITY OF LONDON
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: Terminal illness, or bereavement following an illness. Verbatim: "Living with a terminal illness can be an isolating experience and caring for someone can be challenging for a loved one. Our Volunteer Visiting Program provides companionship, comfort, and practical support for the person living with a terminal illness as well as respite care for their caregivers and family." Bereavement: "Whether you're living with a terminal illness or grieving the loss of someone due to illness in the past two years." ⚠ 18+ FOR THE COMMUNITY PROGRAMMES — published, explicit, and the opposite of the residence. A grieving 14-year-old in London is outside this gate. […]
+  diagnosis_gate_notes: Terminal illness, or bereavement following an illness. Verbatim: "Living with a terminal illness can be an isolating experience and caring for someone can be challenging for a loved one. Our Volunteer Visiting Program provides companionship, comfort, and practical support for the person living with a terminal illness as well as respite care for their caregivers and family." Bereavement: "Whether you're living with a terminal illness or grieving the loss of someone due to illness in the past two years." ⚠ 18+ FOR THE COMMUNITY PROGRAMMES — published, explicit, and the opposite of the residence. A grieving 14-year-old in London is outside this gate. (The charity does run some child-facing grief resources — a donated memory-making wagon described in a 2025 post — but that is a resource, not an enrolled programme, and it does not contradict the 18+ line.)
   typical_annual_value_notes: "All programs are offered at no cost, thanks to the generosity of our donors."
   application_lifecycle: ongoing_reimbursement
   overview_url, amount_url, eligibility_url, apply_url, contact_url: https://www.sjhospicelondon.com/hospice-programs
@@ -1960,7 +1960,7 @@ LOCAL PROGRAMS — CITY OF LONDON
   is_means_tested: true
   means_tested_on: family
   eligible_diagnosis_categories: physical_disability
-  diagnosis_gate_notes: Easter Seals' population — children, youth and adults with physical disabilities. The published criterion is: "be registered with Easter Seals Ontario and be age 6 – 42 years as of July 1 of the camping year." ⚠ FIVE ELIGIBILITY GATES THE POOL ROW LACKED, all first-party: "Camp is typically NOT able to meet the needs of children/youth who require skilled nursing care"; campers must "have no recurring history of problems with respiration, swallowing, or choking"; must "be able to communicate a consistent yes and no"; must "be able to receive assistance with physical care… from more than one caregiver"; and "there is no 1:1 care provided at camp" (ratio 1:2). […]
+  diagnosis_gate_notes: Easter Seals' population — children, youth and adults with physical disabilities. The published criterion is: "be registered with Easter Seals Ontario and be age 6 – 42 years as of July 1 of the camping year." ⚠ FIVE ELIGIBILITY GATES THE POOL ROW LACKED, all first-party: "Camp is typically NOT able to meet the needs of children/youth who require skilled nursing care"; campers must "have no recurring history of problems with respiration, swallowing, or choking"; must "be able to communicate a consistent yes and no"; must "be able to receive assistance with physical care… from more than one caregiver"; and "there is no 1:1 care provided at camp" (ratio 1:2). Easter Seals "has the right and duty to rescind an acceptance or to send a camper home early." There is a strict no-cellphone policy and campers may not email back.
   typical_annual_value_low: 225
   typical_annual_value_high: 2500
   typical_annual_value_notes: ⚠ THE POOL'S "camps are 100% donor-funded" IS WRONG AND SHIPPING IT WOULD MIS-INSTRUCT IN BOTH DIRECTIONS. The 2026 fee chart: Individual, ages 6–18 — subsidised $425, full fee $2,500. Individual, ages 19–26 — no subsidised rate, $2,500. Voyager 19+, ages 19–42 — no subsidised rate, $2,275. 5-day Family Camp, ages 0–18 — $225 per person subsidised, $300 full. 7-day Family Camp, ages 0–18 — $275 subsidised, $375 full. 7-day Family Camp, ages 19–42 — no subsidised rate, $375 per person. ⚠ THE SUBSIDISED RATE EXISTS ONLY FOR AGES 6–18: a 19-year-old pays $2,500. And the $425 subsidised rate is a figure a family aged 6–18 should be asking for BY NAME.
@@ -2097,7 +2097,7 @@ LOCAL PROGRAMS — CITY OF LONDON
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: autism
-  diagnosis_gate_notes: "Please note, that families must receive an invitation from the Ministry of Children, Community and Social Services through the Government of Ontario before participating in C-MEY." "You will be asked for your OAP Client Reference Number when you register for this program." ⚠⚠ THE HARD DISQUALIFIER, from the province's own page and NOT in the pool row: "If your child is receiving core clinical services or has an active behaviour plan, you're not eligible to receive caregiver-mediated early years programs." ⚠ THE COMPATIBILITY HALF, which is the good news: "Children who are receiving caregiver-mediated early years programs can receive other Ontario Autism Program supports (other than OAP core clinical services), special needs supports and/or early intervention programs at the same time… for […]
+  diagnosis_gate_notes: "Please note, that families must receive an invitation from the Ministry of Children, Community and Social Services through the Government of Ontario before participating in C-MEY." "You will be asked for your OAP Client Reference Number when you register for this program." ⚠⚠ THE HARD DISQUALIFIER, from the province's own page and NOT in the pool row: "If your child is receiving core clinical services or has an active behaviour plan, you're not eligible to receive caregiver-mediated early years programs." ⚠ THE COMPATIBILITY HALF, which is the good news: "Children who are receiving caregiver-mediated early years programs can receive other Ontario Autism Program supports (other than OAP core clinical services), special needs supports and/or early intervention programs at the same time… for example, foundational family services or urgent response services." AGES: JASPER and PRT state "children 12 to 48 months at start of intervention"; SOCIAL ABCs IS 12 TO 42 MONTHS, stated separately by the province.
   typical_annual_value_notes: "Programs are free of charge and available for up to six months per child." JASPER specifically: "8-12 weeks in length. Appointments are 30-45 minutes and occur once or twice per week."
   application_lifecycle: one_time
   overview_url, amount_url, eligibility_url: https://www.ontario.ca/page/ontario-autism-program-caregiver-mediated-early-years-programs
@@ -2242,7 +2242,7 @@ LOCAL RESOURCES
   resource_id: loc_london_accessibility
   name: City of London — Accessibility (Accessibility Specialist)
   short_name: City of London Accessibility
-  plain_language_summary: The City's AODA function, with a named Accessibility Specialist. There are three different routes here and picking the right one saves time. If your child needs an accommodation to take part in a City programme or service — a day camp, a pool, a community centre — that is a CUSTOMER ACCOMMODATION REQUEST. […]
+  plain_language_summary: The City's AODA function, with a named Accessibility Specialist. There are three different routes here and picking the right one saves time. If your child needs an accommodation to take part in a City programme or service — a day camp, a pool, a community centre — that is a CUSTOMER ACCOMMODATION REQUEST. If a City building or service was inaccessible and you want to say so, that is the ACCESSIBILITY COMPLAINT AND FEEDBACK FORM. A service disruption is reported through the City's service portal, not through either form. There is a fourth, more concretely useful route the page buries: questions about the City's assistive devices, and requests for City documents in an alternate format, go directly to the Accessibility Specialist at 519-661-2489 ext. 2425 or accessibility@london.ca.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: municipal
@@ -2257,7 +2257,7 @@ LOCAL RESOURCES
   resource_id: loc_middlesex_accessibility
   name: County of Middlesex — Accessibility and the Middlesex Accessibility Advisory Committee (MAAC)
   short_name: Middlesex Accessibility / MAAC
-  plain_language_summary: The County of Middlesex and all eight of its local municipalities run one joint accessibility plan and one joint advisory committee, so the same commitments apply in Newbury as in Strathroy. What that means for a family, concretely: service animals and support persons are allowed so you can use County and municipal services; information is provided in accessible formats on request; you can use you […]
+  plain_language_summary: The County of Middlesex and all eight of its local municipalities run one joint accessibility plan and one joint advisory committee, so the same commitments apply in Newbury as in Strathroy. What that means for a family, concretely: service animals and support persons are allowed so you can use County and municipal services; information is provided in accessible formats on request; you can use your own personal assistive devices; and where a service is temporarily disrupted the County must publish the reason, how long it is expected to last, what alternative facilities or services exist, and who to contact. Middlesex County Connect gives a free ride to a support person accompanying a person with a disability who needs one. Feedback and complaints have two channels — an online accessible feedback form and a printable form you can mail or fax, which matters if you cannot use the web form. Contact Sarah Savoie, Accessibility Coordinator, 519-631-1460 ext. 167, ssavoie@middlesex.ca.
   resource_type: advocacy_legal
   jurisdiction: local_on
   geography_type: region
@@ -2272,7 +2272,7 @@ LOCAL RESOURCES
   resource_id: loc_middlesex_community_navigator
   name: Community Navigator — County of Middlesex
   short_name: Middlesex Community Navigator
-  plain_language_summary: If you live in Middlesex County there is one person whose whole job is to work out which programme fits you, connect you to it, and help you compile and complete the paperwork. The County says it plainly: if you are a resident of Middlesex County you qualify — no referral required, no eligibility requirements, and no cost. […]
+  plain_language_summary: If you live in Middlesex County there is one person whose whole job is to work out which programme fits you, connect you to it, and help you compile and complete the paperwork. The County says it plainly: if you are a resident of Middlesex County you qualify — no referral required, no eligibility requirements, and no cost. They cover housing and income applications, utility and rental arrears, help with heating including propane, gas, wood and oil, referrals to mental health, addiction, food, clothing and employment agencies, temporary housing, education, social assistance, and outreach where the Navigator and a CMHA worker will meet people who are unsheltered. For a rural family with no transit and a stack of forms, this is the warmest front door in the county. Call 519-930-1012 or email communitynavigator@middlesex.ca.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: region
@@ -2287,7 +2287,7 @@ LOCAL RESOURCES
   resource_id: loc_newbury_community_services
   name: Village of Newbury — Community Listings and the Newbury Services Office
   short_name: Newbury Community Listings
-  plain_language_summary: Newbury's own community listings page is, in practice, the whole of what the village publishes about local services — eight entries, three of which are a ball park, a by-law and a wastewater plant. The one worth knowing about is the Newbury Services Office: a staffed counter in a village of about 440 people that will help you fill out money orders, cheques and applications, and that provides appli […]
+  plain_language_summary: Newbury's own community listings page is, in practice, the whole of what the village publishes about local services — eight entries, three of which are a ball park, a by-law and a wastewater plant. The one worth knowing about is the Newbury Services Office: a staffed counter in a village of about 440 people that will help you fill out money orders, cheques and applications, and that provides applications for a Social Insurance Number, birth and death certificates, marriage licences and Ontario Housing. Commissioner of Oath services are available for a fee. That is Newbury's own answer to the County's Community Navigator, and for a caregiver drowning in forms it is the most useful thing in the village. Also listed: the Four Counties Transit Bus, described only as "moderate fare transportation to and from the hospital for appointments or day programs" with no phone, operator or schedule; and the W. Bayne Library, open Mondays 2pm-6pm and Thursdays 3pm-7pm, which stocks forms for talking books — the CNIB/CELA route through a village library. Animal control goes to the Humane Society London and Middlesex, 1-877-909-0519. Village office 519-693-4941, office@newbury.ca, 22910 Hagerty Rd.
   resource_type: community_hub
   jurisdiction: local_on
   geography_type: municipal
@@ -2302,7 +2302,7 @@ LOCAL RESOURCES
   resource_id: loc_cms_dental_hygiene
   name: CMS Dental Hygiene Services — mobile dental hygiene (Middlesex County)
   short_name: CMS Dental Hygiene
-  plain_language_summary: A registered dental hygienist in private practice who has provided mobile dental hygiene care since 2009 in Lambton, Middlesex, Elgin and Chatham-Kent counties — coming to you at home or in a long-term care facility. It is the second clause of who they serve that matters here: seniors AND people who are unable to get to a dental office regularly. That is a disability door, not an age one. […]
+  plain_language_summary: A registered dental hygienist in private practice who has provided mobile dental hygiene care since 2009 in Lambton, Middlesex, Elgin and Chatham-Kent counties — coming to you at home or in a long-term care facility. It is the second clause of who they serve that matters here: seniors AND people who are unable to get to a dental office regularly. That is a disability door, not an age one. Services include an oral hygiene assessment of the head and neck, oral cancer screening, removal of plaque and tartar, stain polishing, fluoride, desensitisation, denture cleaning and labelling, oral care aids, treatment for periodontal disease, dry-mouth assessment and comfort products, temporary restorations and fillings. Fees are set against the Ontario Dental Hygiene Association Fee Guide and the practice says its fees are on average lower than a traditional dental clinic — and the work may be covered by Veterans Affairs, NIHB, ODSP or another extended dental plan. Wheelchair accessible. Call or text 519-350-6267.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2316,7 +2316,7 @@ LOCAL RESOURCES
   resource_id: loc_london_childrens_services
   name: City of London — Children's Services (child care service system manager)
   short_name: London Children's Services
-  plain_language_summary: This is the City department a London family deals with for licensed child care: the child-care fee subsidy, the therapeutic referral route for a child who needs extra support, and appeals. Call 519-661-4834 or email childcare@london.ca — and yes, you can do all of it by phone or in person without touching the online portal. […]
+  plain_language_summary: This is the City department a London family deals with for licensed child care: the child-care fee subsidy, the therapeutic referral route for a child who needs extra support, and appeals. Call 519-661-4834 or email childcare@london.ca — and yes, you can do all of it by phone or in person without touching the online portal. The City is the designated service system manager for child care across London AND Middlesex, but that designation is about who holds the responsibility, not about which counter you walk into: if you live in one of the eight Middlesex municipalities the County of Middlesex runs its own subsidy and its own counter.
   resource_type: program_administrator
   jurisdiction: local_on
   geography_type: cmsm
@@ -2332,7 +2332,7 @@ LOCAL RESOURCES
   resource_id: loc_middlesex_human_services
   name: County of Middlesex — Human Services (Ontario Works, child care, HPP, Discretionary Benefits)
   short_name: Middlesex Human Services
-  plain_language_summary: This is the counter a family in any of the eight Middlesex municipalities walks into for Ontario Works, the child-care fee subsidy, the Homelessness Prevention Program and discretionary benefits including burial assistance. The City of London holds the legal service-manager designation for the whole area, but the County delivers these three services itself as the City's agent for the county — so y […]
+  plain_language_summary: This is the counter a family in any of the eight Middlesex municipalities walks into for Ontario Works, the child-care fee subsidy, the Homelessness Prevention Program and discretionary benefits including burial assistance. The City of London holds the legal service-manager designation for the whole area, but the County delivers these three services itself as the City's agent for the county — so you apply to the County, not to London. The office is at 399 Ridout Street North in London, which confuses people: the County's head office is physically inside the city, and that does not make you a London client. Call 519-434-7321; discretionary benefits are benefits@middlesex.ca and child care is childcare@middlesex.ca (ext. 2289). The County also employs a Community Navigator who will help you compile and complete applications, free, with no referral — 519-930-1012.
   resource_type: program_administrator
   jurisdiction: local_on
   geography_type: region
@@ -2348,7 +2348,7 @@ LOCAL RESOURCES
   resource_id: loc_london_transit_commission
   name: London Transit Commission (LTC)
   short_name: London Transit
-  plain_language_summary: London's public transit operator, and the body that issues the Support Person Pass and the CNIB Transit Pass and sells the City's Income-Related monthly pass. Two locations; the address for returning a Support Person application is 450 Highbury Avenue North, London ON N5W 5L2. General enquiries 519-451-1340. […]
+  plain_language_summary: London's public transit operator, and the body that issues the Support Person Pass and the CNIB Transit Pass and sells the City's Income-Related monthly pass. Two locations; the address for returning a Support Person application is 450 Highbury Avenue North, London ON N5W 5L2. General enquiries 519-451-1340. LTC serves the City of London only — if you live in one of the eight Middlesex municipalities your inter-community service is Middlesex County Connect, which is a completely different fare structure and a different support-person rule.
   resource_type: program_administrator
   jurisdiction: local_on
   geography_type: municipal
@@ -2365,7 +2365,7 @@ LOCAL RESOURCES
   resource_id: loc_london_middlesex_css
   name: London Middlesex Community Support Services (CSS) Network — Central Intake
   short_name: London Middlesex CSS Intake
-  plain_language_summary: One phone number registers a person for community support services across nineteen member agencies in London and Middlesex — meals, transportation, adult day programmes, caregiver support, brain injury services and more. Eligibility is adults 55 and older, OR adults under 55 with a disability, dementia, acquired brain injury or a palliative diagnosis — and supports are also available for CAREGIVER […]
+  plain_language_summary: One phone number registers a person for community support services across nineteen member agencies in London and Middlesex — meals, transportation, adult day programmes, caregiver support, brain injury services and more. Eligibility is adults 55 and older, OR adults under 55 with a disability, dementia, acquired brain injury or a palliative diagnosis — and supports are also available for CAREGIVERS. No referral is needed and you can refer yourself. The intake covers London and Middlesex equally; what you actually get behind the number depends on where you live, because several member agencies serve only part of the area. Call 519-673-6617 or email lmcssintake@cheshirelondon.ca. One thing that stops caregivers at the door: before any referral is made, the network requires consent from the client or their Power of Attorney or Substitute Decision Maker — so a caregiver phoning about an adult child cannot complete a referral without that consent. Registration can be done in French; service is in English.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: custom
@@ -2380,7 +2380,7 @@ LOCAL RESOURCES
   resource_id: loc_meals_on_wheels_london
   name: Meals on Wheels London
   short_name: Meals on Wheels London
-  plain_language_summary: A London charity delivering meals and running the Wheels for Wellness transportation programme for adults 18 and over with a disability, and for people 55 and over, who live in the City of London. Register once through London Middlesex Community Support Services on 519-673-6617, then book on 519-660-1430. Frozen meal orders and rides both run out of this office. […]
+  plain_language_summary: A London charity delivering meals and running the Wheels for Wellness transportation programme for adults 18 and over with a disability, and for people 55 and over, who live in the City of London. Register once through London Middlesex Community Support Services on 519-673-6617, then book on 519-660-1430. Frozen meal orders and rides both run out of this office. Note that the vehicles are not wheelchair accessible and the service does not travel outside the City of London.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -2396,7 +2396,7 @@ LOCAL RESOURCES
   resource_id: loc_reach_out_247
   name: Reach Out 24/7 — mental health and addictions support line
   short_name: Reach Out 24/7
-  plain_language_summary: Free, 24/7, confidential mental health and addictions support for people in Elgin, London, Middlesex and Oxford. You can phone, TEXT the same number, or use web chat — all around the clock — and there are also in-person supports, walk-in and mobile crisis response, and a link to the 9-8-8 crisis service. […]
+  plain_language_summary: Free, 24/7, confidential mental health and addictions support for people in Elgin, London, Middlesex and Oxford. You can phone, TEXT the same number, or use web chat — all around the clock — and there are also in-person supports, walk-in and mobile crisis response, and a link to the 9-8-8 crisis service. The County of Middlesex says it plainly: if you need mental health and addictions help, Reach Out is the one service you should connect with. Service is published in French as well as English. 519-433-2023 or toll-free 1-866-933-2023.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: custom
@@ -2410,7 +2410,7 @@ LOCAL RESOURCES
   resource_id: loc_crest_support_services
   name: Crest Support Services (Lucan)
   short_name: Crest Support Services
-  plain_language_summary: Crest is a rare kind of agency: its front door accepts adults 18 and over with a developmental disability AND/OR a serious mental illness, which is exactly what a family living with a dual diagnosis needs. It has been supporting people for more than 40 years from 13570 Elginfield Rd in Lucan, and it is the only developmental-services provider physically located in the eight Middlesex municipalitie […]
+  plain_language_summary: Crest is a rare kind of agency: its front door accepts adults 18 and over with a developmental disability AND/OR a serious mental illness, which is exactly what a family living with a dual diagnosis needs. It has been supporting people for more than 40 years from 13570 Elginfield Rd in Lucan, and it is the only developmental-services provider physically located in the eight Middlesex municipalities outside Strathroy. Three arms with three different doors and three different reaches. Accommodation supports run from highly supervised environments to supported living, and you get in through Developmental Services Ontario South West Region on 1-855-437-6797, not through the agency; that arm names Ailsa Craig, Granton, Ilderton and Lucan. Connections is the day and vocational arm — a bake shop, lawn care and a woodworking shop as real training and employment placements — and you reach it on 519-227-6766 ext. 231, but note it is open to people ALREADY receiving Crest services, not to the public. Fees vary by programme and are not published. Website crestsupportservices.com; email info@crestsupportservices.ca.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -2426,7 +2426,7 @@ LOCAL RESOURCES
   resource_id: loc_regional_support_associates
   name: Regional Support Associates (RSA)
   short_name: RSA
-  plain_language_summary: RSA is the region's specialist clinical and case-management body for ADULTS 18 and over who have an intellectual or developmental disability and are experiencing emotional, behavioural or medical difficulties — including dual diagnosis. Five service lines: Behaviour Support Services, Complex Support Coordination, Health Care Facilitation, Dual Diagnosis Justice Case Management, and Enhanced Commun […]
+  plain_language_summary: RSA is the region's specialist clinical and case-management body for ADULTS 18 and over who have an intellectual or developmental disability and are experiencing emotional, behavioural or medical difficulties — including dual diagnosis. Five service lines: Behaviour Support Services, Complex Support Coordination, Health Care Facilitation, Dual Diagnosis Justice Case Management, and Enhanced Community Response. It is free for people living in the catchment area, which reaches from Sarnia and Essex in the west, south to Haldimand County and north to Owen Sound and the Bruce Peninsula. THE DOOR IS DEVELOPMENTAL SERVICES ONTARIO, NOT RSA — DSO South West Region, 1-855-437-6797, operated by CSCN in London, provides access to ALL RSA services. The one exception is Dual Diagnosis Justice Case Management, which you can reach by contacting RSA directly at rsaadmin@woodstockhospital.ca. Two things RSA cannot do, and they are the two things families most often want: it cannot help you obtain a residential placement, and it cannot help you access Passport. Both go back to DSO. Expect a prioritised waitlist, and tell RSA if your circumstances change — they say that can move you.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2444,7 +2444,7 @@ LOCAL RESOURCES
   resource_id: loc_cscn
   name: Community Services Coordination Network (CSCN) — DSO South West Region, Passport agency and Children's Services
   short_name: CSCN
-  plain_language_summary: CSCN is the single non-profit that holds three MCCSS mandates for this area: it IS Developmental Services Ontario South West Region, it is the Passport agency, and it runs Children's Services. One office at 171 Queens Avenue, Suite 750, London serves everyone — a Strathroy-Caradoc, Newbury or Parkhill family deals with the same London office as a London family, with no county satellite and no coun […]
+  plain_language_summary: CSCN is the single non-profit that holds three MCCSS mandates for this area: it IS Developmental Services Ontario South West Region, it is the Passport agency, and it runs Children's Services. One office at 171 Queens Avenue, Suite 750, London serves everyone — a Strathroy-Caradoc, Newbury or Parkhill family deals with the same London office as a London family, with no county satellite and no county-tier alternative. For a Newbury family 70 km away with no transit, that is a real burden and worth saying out loud. Adult developmental services, including Passport, go through DSO South West on 1-855-437-6797. Children's Services runs six programmes families rarely hear about, and two of them are exactly what a caregiver of a disabled teenager is looking for: Complex Special Needs Funding, and Future Ready, which supports youth with complex needs as they transition to adulthood. Call the London office and ask for a Children's Services Intake Worker. If you are in urgent need — your unpaid caregiver can no longer care for you, you are homeless, or your well-being is at risk — the urgent-support number is 1-877-480-2726. One practical limitation: CSCN's website uses a dropdown rather than a message box to protect privacy, so you cannot send a free-text enquiry through the site. Phone.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: dso_region
@@ -2462,7 +2462,7 @@ LOCAL RESOURCES
   resource_id: loc_salvation_army_london_village
   name: The Salvation Army London Village
   short_name: Salvation Army London Village
-  plain_language_summary: A cluster of respite, day, autism and sibling programmes for children and adults with developmental disabilities, all on one site at the corner of Dundas and Highbury in east London. It serves London and Middlesex County. Adults 18 and over get in through Developmental Services Ontario South West Region (519-963-1891 or 1-855-437-6797); children and youth 5-17, and anyone asking about fee-for-serv […]
+  plain_language_summary: A cluster of respite, day, autism and sibling programmes for children and adults with developmental disabilities, all on one site at the corner of Dundas and Highbury in east London. It serves London and Middlesex County. Adults 18 and over get in through Developmental Services Ontario South West Region (519-963-1891 or 1-855-437-6797); children and youth 5-17, and anyone asking about fee-for-service, contact a Program Supervisor directly on 519-455-4810. It is also a Passport fund manager — it will take over administering your Passport funding, for an administration fee that is not published. Note the accessibility: the cottages are accessible, the administration building is not.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2478,7 +2478,7 @@ LOCAL RESOURCES
   resource_id: loc_cheshire_independent_living
   name: Cheshire Independent Living Services
   short_name: Cheshire London
-  plain_language_summary: Cheshire provides attendant care and assisted living so an adult with a PHYSICAL disability can live independently at home — scheduled and unscheduled support for high-risk adults, and scheduled attendant outreach for daily activities. Its strapline is "Making Independence Possible within London and across Elgin, Middlesex, Huron, Oxford, and Perth Counties", and because the attendant comes to you […]
+  plain_language_summary: Cheshire provides attendant care and assisted living so an adult with a PHYSICAL disability can live independently at home — scheduled and unscheduled support for high-risk adults, and scheduled attendant outreach for daily activities. Its strapline is "Making Independence Possible within London and across Elgin, Middlesex, Huron, Oxford, and Perth Counties", and because the attendant comes to you, the usual county-transport problem does not apply here — that is rare in this area and worth saying. The support services are free; where housing is involved, rent is geared to income, and those are two different things. There are four programmes, not two: the two attendant-care streams, the London Middlesex Community Support Services referral route, and LEGHO — the Let's Go Home Program, for people going from hospital to home or arriving in the emergency department with needs related to the social determinants of health. Reaching a care coordinator at Ontario Health atHome is one way in, but not the only one: Cheshire publishes direct "I'm interested in..." enquiry buttons for each programme and its own referral form. 519-439-4246 ext 310, cheshire.info@cheshirelondon.ca.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2494,7 +2494,7 @@ LOCAL RESOURCES
   resource_id: loc_hvpi_london_middlesex
   name: Home Visiting Program for Infants (Infant Child Development Program) — London-Middlesex, run by CPRI
   short_name: Home Visiting Program for Infants
-  plain_language_summary: This is Ontario's Infant Child Development Program as it is delivered here — a free, mostly home-based early-intervention service for children from birth to school entry who have a developmental disability or are at risk of developmental delay. Locally it is NOT called the Infant Child Development Program: the name you will see is Home Visiting Program for Infants. […]
+  plain_language_summary: This is Ontario's Infant Child Development Program as it is delivered here — a free, mostly home-based early-intervention service for children from birth to school entry who have a developmental disability or are at risk of developmental delay. Locally it is NOT called the Infant Child Development Program: the name you will see is Home Visiting Program for Infants. The most important thing about it is what it does not require: "The Program works with children based on functional needs and concerns; a medical diagnosis is not required, you do not need a referral from your doctor." Parents, physicians and community agencies can all refer. What you get: assessment to work out needs and connect you to resources; information about what your child's needs mean for your home routines; early intervention built around your family's usual routines rather than in a clinic; support for parent-child interaction; and joint planning with other services. The practical way in is the TVCC SmartStart Hub line, 519-685-8716 — the register publishes no direct public intake number, and that is a real gap.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2510,7 +2510,7 @@ LOCAL RESOURCES
   resource_id: loc_parkwood_wheelchair_seating
   name: Adult Wheelchair and Seating Program — Parkwood Institute, St. Joseph's Health Care London
   short_name: Parkwood Wheelchair and Seating
-  plain_language_summary: The adult seating and wheeled-mobility clinic for this region, at Parkwood Institute. Its therapists are REGISTERED AUTHORIZERS with the Assistive Devices Program, which is what makes it the right door — an ADP claim needs an authorizer. You, a health-care professional, a care provider or a family member can request an assessment, but a medical referral is still needed; both halves are true. […]
+  plain_language_summary: The adult seating and wheeled-mobility clinic for this region, at Parkwood Institute. Its therapists are REGISTERED AUTHORIZERS with the Assistive Devices Program, which is what makes it the right door — an ADP claim needs an authorizer. You, a health-care professional, a care provider or a family member can request an assessment, but a medical referral is still needed; both halves are true. You will need a valid OHIP card or an alternate payment plan. There is no fee for the therapists' service; the equipment is a different matter. Plan for months, not weeks: the assessment is booked by the programme secretary who contacts you about a month beforehand, takes an hour and a half to two hours with two Seating Program therapists, and includes you choosing your vendor. Then a second appointment starts the prescription with the vendor present, then equipment trials over one or several more appointments, then fitting, which may itself take several appointments. THE FUNDING TRAP TO KNOW IN ADVANCE: funding must be in place BEFORE the vendor can order your equipment, the funding process takes a few weeks to a few months, and — this is the part nobody tells families — you must let your vendor know when funding has arrived for every source EXCEPT ADP and ODSP, which flow without you chasing them. Interpretation is available on request. 519-646-6100 ext 42199.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2527,7 +2527,7 @@ LOCAL RESOURCES
   resource_id: loc_tvcc
   name: Thames Valley Children's Centre (TVCC)
   short_name: TVCC
-  plain_language_summary: TVCC is the Children's Treatment Centre for this area — therapy, autism and behavioural services, adaptive technology, specialty clinics and school therapy for children and youth with physical, behavioural, communication or developmental needs, from birth to 19. […]
+  plain_language_summary: TVCC is the Children's Treatment Centre for this area — therapy, autism and behavioural services, adaptive technology, specialty clinics and school therapy for children and youth with physical, behavioural, communication or developmental needs, from birth to 19. Families can self-refer for most services using TVCC's own referral form; the exception is School Therapy Services, where only the school can refer. There is a free offer on every page of TVCC's site that is easy to miss and is exactly the sort of thing worth taking up: "Book a free 'Talk With Me' consultation for parents/caregivers of children/youth with autism." THERE ARE TWO LONDON SITES, not one: London-South at 779 Base Line Road East (519-685-8700 / 1-866-590-8822) and London-North at 745 Fanshawe Park Road West, Unit 4 (519-930-2533) — a north-London family has a closer site and a different number. There is also a staffed site in Strathroy. Two practical things before you visit: all TVCC sites are nut, latex and fragrance-free, and there is a self-screening requirement before attending. Intake 519-685-8716 in the London calling area, or 1-866-590-8822 ext 58716 from outside it; for Autism and Behavioural Services, 1-866-590-8822 press 1.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: ctc_catchment
@@ -2545,7 +2545,7 @@ LOCAL RESOURCES
   resource_id: loc_tvcc_strathroy
   name: TVCC — Strathroy site
   short_name: TVCC Strathroy
-  plain_language_summary: TVCC's staffed office inside Middlesex County, at 114 Albert Street in Strathroy — 519-245-0999. It is the local door for early childhood speech, language and feeding/swallowing assessment and therapy (tykeTALK), and for Strathroy-Caradoc, Adelaide-Metcalfe, Southwest Middlesex and Newbury families it is materially closer than TVCC's Base Line Road site in London. […]
+  plain_language_summary: TVCC's staffed office inside Middlesex County, at 114 Albert Street in Strathroy — 519-245-0999. It is the local door for early childhood speech, language and feeding/swallowing assessment and therapy (tykeTALK), and for Strathroy-Caradoc, Adelaide-Metcalfe, Southwest Middlesex and Newbury families it is materially closer than TVCC's Base Line Road site in London. Services are free, covered by the Ministry of Children, Community and Social Services, and a family can refer directly. New referrals 519-663-0273 or 1-877-818-8255.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: ctc_catchment
@@ -2562,7 +2562,7 @@ LOCAL RESOURCES
   resource_id: loc_tandem
   name: Tandem — 24/7 children's crisis line and coordinated access for live-in treatment
   short_name: Tandem
-  plain_language_summary: One number, 519-433-0334, answered day or night, that is simultaneously the 24/7 crisis line for children and youth in London and Middlesex AND the single intake for three agencies: Vanier Children's Mental Wellness for birth to 18, Humana Community Services for ages 13 to 18, and Merrymount for birth to 12. It is for children and youth from birth to age 18 and their parents or guardians. […]
+  plain_language_summary: One number, 519-433-0334, answered day or night, that is simultaneously the 24/7 crisis line for children and youth in London and Middlesex AND the single intake for three agencies: Vanier Children's Mental Wellness for birth to 18, Humana Community Services for ages 13 to 18, and Merrymount for birth to 12. It is for children and youth from birth to age 18 and their parents or guardians. Since 1 April it is also the coordinated access point for children's LIVE-IN (residential) treatment across London-Middlesex, Huron Perth and Oxford Elgin — and the live-in pathway now covers three agencies, including CPRI, the provincial institute, whose residential door you would never guess is a local phone number. There is no downloadable referral form: you call, and the Tandem team gives you the intake form. There is also a walk-in ("Talk-In") stream. Bilingual intake is available through Vanier on 519-433-3101, poste 228.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: custom
@@ -2578,7 +2578,7 @@ LOCAL RESOURCES
   resource_id: loc_cls_western_law
   name: Community Legal Services (CLS) — Faculty of Law, Western University
   short_name: CLS Western Law
-  plain_language_summary: A Legal Aid-funded community legal clinic and student clinical programme at Western Law, where services are provided by law students supervised by staff lawyers. Two ways to qualify: meet Legal Aid Ontario's financial eligibility requirements, OR be a Fanshawe College or Western University student — the student route needs no income test, which is an unusual door and easy to miss. […]
+  plain_language_summary: A Legal Aid-funded community legal clinic and student clinical programme at Western Law, where services are provided by law students supervised by staff lawyers. Two ways to qualify: meet Legal Aid Ontario's financial eligibility requirements, OR be a Fanshawe College or Western University student — the student route needs no income test, which is an unusual door and easy to miss. Your legal issue must be in the London/Middlesex jurisdiction and in an area they cover. THE THING TO KNOW BEFORE YOU CALL: CLS DOES NOT DO ODSP OR ONTARIO WORKS. There is no social assistance and no Social Benefits Tribunal work here. Its areas are criminal law, housing and landlord-tenant, small claims, family law, provincial offences and student appeals. If you have an ODSP denial, this is the wrong clinic and CLS publishes an External Legal Resources page for exactly that situation. The first step is now an online intake form — there are separate ones for criminal/provincial/municipal offences, civil and landlord-tenant, and family — and then a call to 519-661-3352 to check eligibility and book. Walk-in appointments are not accepted.
   resource_type: advocacy_legal
   jurisdiction: local_on
   geography_type: custom
@@ -2595,7 +2595,7 @@ LOCAL RESOURCES
   resource_id: loc_epilepsy_swo
   name: Epilepsy Southwestern Ontario (ESWO)
   short_name: Epilepsy SWO
-  plain_language_summary: The epilepsy organisation for London and Middlesex — free education, support groups, a student support programme, a youth programme, a peer-to-peer network and Project UPLIFT, a free eight-week skill-building programme for adults 18 and over with epilepsy OR their support persons. […]
+  plain_language_summary: The epilepsy organisation for London and Middlesex — free education, support groups, a student support programme, a youth programme, a peer-to-peer network and Project UPLIFT, a free eight-week skill-building programme for adults 18 and over with epilepsy OR their support persons. There is a caregiver stream: the UPLIFT intake offers Caregiver UPLIFT alongside Adult UPLIFT, and the session types include a "parent of someone with epilepsy" group. Refer yourself — 519-433-4073 or info@epilepsyswo.ca; the LHSC clinics can also refer in through a Clinic To Community Referral Form. Two things to plan around. UPLIFT is virtual: groups of five to eight people meet weekly for an hour over Zoom, you must confirm you have a reliable internet connection, and you must commit to attending each session. And THE OFFICE IS NOT IN LONDON and is not a walk-in: the mailing address is 98 Centre St., St. Thomas, and "our office is only open by appointment only". You are served by phone and by virtual programmes, not by a counter. Named regional educators: Sandra Pidduck for paediatrics and Lynda DeBuck for adults, both on 519-433-4073. Enquiries get a reply in 24-48 business hours.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2611,7 +2611,7 @@ LOCAL RESOURCES
   resource_id: loc_munsee_delaware_ow
   name: Munsee-Delaware Nation — Ontario Works office and Transitional Support Fund
   short_name: Munsee-Delaware Nation OW
-  plain_language_summary: If you live on Munsee-Delaware Nation, this is your Ontario Works office — not the County of Middlesex and not the City of London. That matters beyond social assistance itself: the Nation's own page says Ontario Works AND ODSP clients may be eligible for employment assistance or DISCRETIONARY BENEFITS through this office. […]
+  plain_language_summary: If you live on Munsee-Delaware Nation, this is your Ontario Works office — not the County of Middlesex and not the City of London. That matters beyond social assistance itself: the Nation's own page says Ontario Works AND ODSP clients may be eligible for employment assistance or DISCRETIONARY BENEFITS through this office. A Munsee-Delaware member on ODSP who applies to the County or the City for discretionary benefits is at the wrong counter. The same office also runs a Transitional Support Fund that helps low-income community members with utility and rent arrears and other housing-related costs — the actionable line if you are facing a disconnection notice. To apply for Ontario Works, contact the office to schedule an intake appointment, and be ready with: birth certificate, Social Insurance Number, Status Card, health card, bank account information, income tax assessments, driver's education, proof of assets, proof of shelter costs, proof of income from any source, and address and employment information for the past 12 months. You must attend the intake appointment with your spouse or common-law partner AND any dependants aged 18 or over — so a young adult in the household has to come too. Band office (519) 289-5396.
   resource_type: program_administrator
   jurisdiction: local_on
   geography_type: custom
@@ -2627,7 +2627,7 @@ LOCAL RESOURCES
   resource_id: loc_chippewa_transit
   name: Chippewa Transit — Chippewas of the Thames First Nation
   short_name: Chippewa Transit
-  plain_language_summary: A scheduled bus from the Chippewas of the Thames and Oneida community centres into London, run by the Chippewas of the Thames First Nation out of its Employment and Training department. It is $5 one way or $60 for a monthly pass, and it is open to all ages. […]
+  plain_language_summary: A scheduled bus from the Chippewas of the Thames and Oneida community centres into London, run by the Chippewas of the Thames First Nation out of its Employment and Training department. It is $5 one way or $60 for a monthly pass, and it is open to all ages. Be clear about the shape of the service before you plan around it: it is ONE round trip a day, not two — the bus leaves Bear Creek Gas Bar at 7:15 AM, Chippewa Community Center 7:30, Oneida Community Center 7:45, then Fanshawe College 8:15, White Oaks Mall 8:35 and Westmount Mall 8:55; it returns from Westmount at 5:25 PM, reaching Oneida at 6:00 and Chippewa at 6:10. A 2pm medical appointment in London is not servable by this bus. It stops at Fanshawe College, which is the campus for the CICE programme. In winter, Chippewa Transit follows all Middlesex County bus cancellations. Nothing is published about wheelchair access, a support-person fare or any concession — those are questions for Amy Henry on 226-386-6545 or transportation@cottfn.com.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2641,7 +2641,7 @@ LOCAL RESOURCES
   resource_id: loc_sari_therapeutic_riding
   name: SARI Therapeutic Riding
   short_name: SARI
-  plain_language_summary: Adaptive horseback riding and related therapy for people with physical, cognitive or emotional disabilities, at 12659 Medway Road in Arva — which is in MIDDLESEX CENTRE, not London, and is one of very few disability-specific services with a physical site inside the eight county municipalities. Adaptive riding is explicitly reserved for participants with a disability. […]
+  plain_language_summary: Adaptive horseback riding and related therapy for people with physical, cognitive or emotional disabilities, at 12659 Medway Road in Arva — which is in MIDDLESEX CENTRE, not London, and is one of very few disability-specific services with a physical site inside the eight county municipalities. Adaptive riding is explicitly reserved for participants with a disability. Getting in has four steps and two of them are gates the pool row did not carry: send the Program Application and Waiver form to programmanager@sari.ca; complete the PHYSICIAN REFERRAL FORM, which is required for all mounted programmes, so a doctor's sign-off is needed; the Program Manager will contact you to confirm a place WHEN ONE BECOMES AVAILABLE, which means there is a waitlist, and to schedule an initial OCCUPATIONAL THERAPY ASSESSMENT; and then pay for the programme IN FULL up front, at the office, by e-transfer to office@sari.ca, or by phone on 519-384-4471. SARI runs six programmes, not one — Adaptive Riding, Occupational Therapy Services, Beyond the Saddle, Little Britches and Big Britches, an integrated farm-discovery Summer Camp for children aged 6-18, Grooming, and a new Nature-Based Equine Assisted Therapy stream. Office 519-666-1123, Office@SARI.ca.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2658,7 +2658,7 @@ LOCAL RESOURCES
   resource_id: loc_lda_london
   name: Learning Disabilities Association — London Region (LDA London)
   short_name: LDA London
-  plain_language_summary: The London-region chapter of the Learning Disabilities Association of Ontario, at 303 Richmond Street, Unit 205. For a child: academic tutoring, reading programmes, writing programmes, executive functioning programmes, Pathways To Post-Secondary, and summer camps. […]
+  plain_language_summary: The London-region chapter of the Learning Disabilities Association of Ontario, at 303 Richmond Street, Unit 205. For a child: academic tutoring, reading programmes, writing programmes, executive functioning programmes, Pathways To Post-Secondary, and summer camps. For a PARENT — and this is the arm most people miss — consultations, documentation analysis, SCHOOL ADVOCACY, parent advocacy workshops and parent groups. If you are fighting for an IEP, documentation analysis and school advocacy are exactly what you are looking for. Programmes are fee-based, and no amounts are published, but the organisation says this plainly and it is the most useful sentence on the page: "we do not want our fees to act as a barrier to any family registering for our programs. During the intake and registration for program phase, our staff would be pleased to discuss with you the option of reducing or waiving fees." Start with the New Client Registration Form; each programme and camp page links its own new-client and returning-client forms with the list of required documents. (519) 438-6213.
   resource_type: advocacy_legal
   jurisdiction: local_on
   geography_type: custom
@@ -2673,7 +2673,7 @@ LOCAL RESOURCES
   resource_id: loc_humana_community_services
   name: Humana Community Services — Parkhill Therapeutic Care Residence and four London sites
   short_name: Humana Community Services
-  plain_language_summary: Humana runs a Therapeutic Care Residence in PARKHILL, which is in the Municipality of North Middlesex — one of very few disability treatment beds physically inside the eight rural municipalities, and NOT part of London. It also has four sites in the city: Belton House, Maitland Street, Hardes Geddes House and King Street. […]
+  plain_language_summary: Humana runs a Therapeutic Care Residence in PARKHILL, which is in the Municipality of North Middlesex — one of very few disability treatment beds physically inside the eight rural municipalities, and NOT part of London. It also has four sites in the city: Belton House, Maitland Street, Hardes Geddes House and King Street. A residence is not a service you walk into: you are placed in it, and a family does not arrange placement directly. No route into the Parkhill residence is published on either side, and that is a real gap. The likely doors are the child's school board for the classroom side and children's mental-health intake through Tandem on 519-433-0334 for the treatment side — but neither is confirmed, and Parkhill's own number is 519-435-1099.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2687,7 +2687,7 @@ LOCAL RESOURCES
   resource_id: loc_acces_franco_sante_london
   name: Acces Franco-Sante London (AFSL)
   short_name: Acces Franco-Sante London
-  plain_language_summary: A staffed central access point where a francophone family gets information, coordination and navigation for health and social services, at 920 Huron Street in London. Its published services are mental health and addictions for youth, young adults and adults, mental health for children and youth, chronic-disease self-management, services for older people AND THEIR CAREGIVERS, and public-health serv […]
+  plain_language_summary: A staffed central access point where a francophone family gets information, coordination and navigation for health and social services, at 920 Huron Street in London. Its published services are mental health and addictions for youth, young adults and adults, mental health for children and youth, chronic-disease self-management, services for older people AND THEIR CAREGIVERS, and public-health services — so the honest description is mental health plus chronic disease plus caregiver support, and it is not a developmental-disability service. What matters most for a county family is a sentence AFSL publishes twice: "Nous desservons London et les comtes environnants" — we serve London and the surrounding counties. So a Strathroy-Caradoc or Lucan Biddulph francophone family is inside AFSL's own catchment, even though the French Language Services Act designation gives them no legal entitlement to French service from other bodies. To make an appointment, call (519) 670-1996. There is also a mental-health support line, 1-519-601-8055 or 1-844-360-8055, with the instruction to ask for services in French. AFSL has recently added a francophone Black health navigator.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: custom
@@ -2704,7 +2704,7 @@ LOCAL RESOURCES
   resource_id: loc_stjosephs_hospice_london
   name: St. Joseph's Hospice of London — residence
   short_name: St. Joseph's Hospice (residence)
-  plain_language_summary: The area's only residential hospice: ten private suites with 24-hour specialist palliative care at 485 Windermere Road, London, at NO CHARGE, serving London AND Middlesex. YOU CANNOT APPLY TO THE HOSPICE. The first step is to call Ontario Health atHome on (519) 473-2222 and say you would like to be considered for hospice care in London; a Care Coordinator is assigned. […]
+  plain_language_summary: The area's only residential hospice: ten private suites with 24-hour specialist palliative care at 485 Windermere Road, London, at NO CHARGE, serving London AND Middlesex. YOU CANNOT APPLY TO THE HOSPICE. The first step is to call Ontario Health atHome on (519) 473-2222 and say you would like to be considered for hospice care in London; a Care Coordinator is assigned. Anyone can make the referral — a health-care provider, a family member, or you can refer yourself — and you need a valid OHIP card. If the person is ALREADY IN HOSPITAL, do not start with that phone number: ask the hospital's Care Coordinator, who works with the Palliative Care Referral Team to explore hospice options. People also transfer from home or a retirement residence. Two exclusions to know: admission depends on eligibility decided by Home and Community Care AND on the hospice's ability to accommodate the care needs, so it can decline on complexity; and residents living in a long-term care setting are usually cared for where they are rather than transferred to hospice. For a family deciding between home and hospice, this is the operative detail: each suite has a sitting area with a sofa and a reclining sleeper chair so a loved one can stay overnight, plus a private balcony, an accessible washroom, in-suite climate control and a call bell at the bed and in the washroom. Tours and admission questions: Trang Pham, 519-931-3482.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2720,7 +2720,7 @@ LOCAL RESOURCES
   resource_id: loc_john_gordon_home
   name: John Gordon Home — Regional HIV/AIDS Connection (RHAC)
   short_name: John Gordon Home
-  plain_language_summary: A supportive residence at 596 Pall Mall Street, London, with eight one-bedroom apartment units and ONE DEDICATED RESPITE ROOM, for people 16 and over living with HIV/AIDS or hepatitis C. It serves the City of London and Middlesex County equally, along with several neighbouring counties. […]
+  plain_language_summary: A supportive residence at 596 Pall Mall Street, London, with eight one-bedroom apartment units and ONE DEDICATED RESPITE ROOM, for people 16 and over living with HIV/AIDS or hepatitis C. It serves the City of London and Middlesex County equally, along with several neighbouring counties. Three streams: Transitional Care, short-term housing with nursing care and personal supports, available for a maximum of 12 months; RESPITE CARE, for people not ready to return home after an illness or hospitalisation, FOR CAREGIVER RELIEF, or during short-term medical treatment, from several days to several weeks and explicitly episodic — which is what makes it usable as recurring respite; and End of Life Care. The Residential Care Program includes all meals, on-site staff 24 hours a day, 24-hour emergency assistance, ADMINISTRATION OF PRESCRIPTION MEDICATIONS and TRANSPORTATION FOR MEDICAL APPOINTMENTS, as well as help with laundry and housekeeping. Residents may be working on a personal harm-reduction model rather than abstinence, and RHAC's Counterpoint programme is a confidential service at 519-434-1601. There IS an occupancy fee and the amount is not published anywhere — ask what it is. There may also be a waiting list. No physician referral is required: call the Resident Care Coordinator or Executive Director on 519-433-3951.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2737,7 +2737,7 @@ LOCAL RESOURCES
   resource_id: loc_goadogs
   name: Golden Opportunity Assistance Dogs (GOADogs)
   short_name: GOADogs
-  plain_language_summary: A London assistance-dog organisation whose Placements programme provides highly trained canine companions for individuals with MOBILITY IMPAIRMENTS — note that is narrower than the "physical disabilities" in its mission statement, so quote the Placements wording when you ask about a placement. […]
+  plain_language_summary: A London assistance-dog organisation whose Placements programme provides highly trained canine companions for individuals with MOBILITY IMPAIRMENTS — note that is narrower than the "physical disabilities" in its mission statement, so quote the Placements wording when you ask about a placement. Its most useful offer is one almost nothing else in this area has: an OWNER TRAINING programme, which is the only local route that does not require joining a closed provincial waitlist. "For more information regarding our Pet First Aid classes, private in-home pet training or on how you may be able to benefit from partnership with an assistance dog through our owner training program, we encourage you to contact us." Dogs are placed primarily with people in "London and the immediate surrounding area" — that phrase is undefined, and rather than guessing, use what the organisation itself publishes: "For those who reside outside our immediate area, feel free to contact us and we will be happy to direct you to other organizations closer to you who may be able to meet your need for a skilled canine companion." So contact them and ask. 519-670-1809, info@GOADogs.ca. No cost is published anywhere — do not assume the dog is free, and do not assume it is not.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2752,7 +2752,7 @@ LOCAL RESOURCES
   resource_id: loc_community_living_london
   name: Community Living London (CLL)
   short_name: Community Living London
-  plain_language_summary: London's Community Living association, running day supports, community centres, family support and a specialised summer camp for people with developmental disabilities. The single most useful sentence on its community-services page is the heading over the activity list: THE FOLLOWING ACTIVITIES CAN BE ACCESSED WITH NO WAITING LIST. […]
+  plain_language_summary: London's Community Living association, running day supports, community centres, family support and a specialised summer camp for people with developmental disabilities. The single most useful sentence on its community-services page is the heading over the activity list: THE FOLLOWING ACTIVITIES CAN BE ACCESSED WITH NO WAITING LIST. Those activities are Snoezelen; the Summer Leisure Program (a specialised day camp for school-aged children and teens with developmental disabilities); Augmentative Communication, where trained staff work ONE ON ONE to build a communication plan and there is a dedicated room; an Adult Resource Lending Library; Community Leisure Connections (paid seasonal activities); Access Extra; Club at the Hub, an evening of socialising for adults 18 and over on the autism spectrum; Social Sexual Awareness Classes, educational workshops for people with disabilities about building healthy relationships; and F.Y.I. - Facilitating Your Independence, for adults 18+ with a developmental disability, covering leisure, practical learning, volunteering and public transportation instruction. There are also Family Support Workers — Jill McIntyre and Steffanie on 519-686-3000 — and a Family Support newsletter that is, in practice, the best funding directory in the area. Child and Youth Services are for children and youth under 18. 519-686-3000, info@cll.on.ca; Fee For Service (Passport dollars or personal funds) is ext. 396.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2769,7 +2769,7 @@ LOCAL RESOURCES
   resource_id: loc_swomfrc
   name: Southwestern Ontario Military Family Resource Centre (SWOMFRC)
   short_name: SWOMFRC
-  plain_language_summary: The Military Family Resource Centre for this area, at Building 50, Wolseley Barracks, 701 Oxford Street East, London. It provides family services to Canadian Armed Forces families across Southwestern Ontario, so a Newbury CAF family is served on exactly the same terms as a London one — the gate here is MILITARY AFFILIATION, NOT GEOGRAPHY, which is the opposite of almost everything else in this are […]
+  plain_language_summary: The Military Family Resource Centre for this area, at Building 50, Wolseley Barracks, 701 Oxford Street East, London. It provides family services to Canadian Armed Forces families across Southwestern Ontario, so a Newbury CAF family is served on exactly the same terms as a London one — the gate here is MILITARY AFFILIATION, NOT GEOGRAPHY, which is the opposite of almost everything else in this area. 519-660-5366, programs@swomfrc.ca. Two things to know: the centre's own web domain does not work (it is a parked page), so use the CFMWS community page for information and the swomfrc.ca EMAIL address, which is live. And SWOMFRC does not run a special-needs family programme — that support exists in the national Military Family Services programme, and SWOMFRC is the local body to help you claim it.
   resource_type: community_hub
   jurisdiction: local_on
   geography_type: custom
@@ -2785,7 +2785,7 @@ LOCAL RESOURCES
   resource_id: loc_von_middlesex_elgin_strathroy
   name: VON Canada, Middlesex-Elgin — Strathroy office
   short_name: VON Middlesex-Elgin (Strathroy)
-  plain_language_summary: The VON Middlesex-Elgin branch office in Strathroy, at 274 Head Street North, running volunteer-driver and accessible transportation, Host Family Respite for adults with a developmental disability, and Passport supports. 519-245-3170 or 1-800-265-7058 ext 248; Program Coordinator Liz Dupuis. […]
+  plain_language_summary: The VON Middlesex-Elgin branch office in Strathroy, at 274 Head Street North, running volunteer-driver and accessible transportation, Host Family Respite for adults with a developmental disability, and Passport supports. 519-245-3170 or 1-800-265-7058 ext 248; Program Coordinator Liz Dupuis. One practical point about the money: transportation mileage is measured from 274 Head St N, Strathroy, so a trip that starts in London is priced from about 35 km away — if you live in London or Dorchester, call the Dorchester office on 519-268-7028 instead.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2803,7 +2803,7 @@ LOCAL RESOURCES
   resource_id: loc_von_middlesex_elgin_dorchester
   name: VON Canada, Middlesex-Elgin — Dorchester office
   short_name: VON Middlesex-Elgin (Dorchester)
-  plain_language_summary: VON's second Middlesex-Elgin office, at the Dorchester Community Centre, 2066 Dorchester Rd, Dorchester ON N0L 1G2 — 519-268-7028, toll-free 1-866-252-1113, Mon-Fri 8am-4pm. This is the office whose published service area names LONDON: "wheelchair accessible and ambulatory transportation is available in Dorchester, London, Thorndale and surrounding areas." If you live in Thames Centre — Dorchester […]
+  plain_language_summary: VON's second Middlesex-Elgin office, at the Dorchester Community Centre, 2066 Dorchester Rd, Dorchester ON N0L 1G2 — 519-268-7028, toll-free 1-866-252-1113, Mon-Fri 8am-4pm. This is the office whose published service area names LONDON: "wheelchair accessible and ambulatory transportation is available in Dorchester, London, Thorndale and surrounding areas." If you live in Thames Centre — Dorchester and Thorndale are both in Thames Centre — this is your office, not Strathroy. Pre-booking is required and no fee figure is published for this office, only "set fee": ask. And note the accessibility, which is honestly stated: partially accessible, with wheelchair-accessible transportation available in SOME locations — neither VON office can promise you an accessible vehicle.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2820,7 +2820,7 @@ LOCAL RESOURCES
   resource_id: loc_four_counties_health_services
   name: Four Counties Health Services — Community Support Services (Newbury)
   short_name: Four Counties Health Services
-  plain_language_summary: A hospital site in Newbury, part of the Middlesex Hospital Alliance, running an Adult Day Away Program on Wednesdays and Thursdays 10am-3pm at $13 a day, and a Supportive Housing programme for residents of the adjacent Four Counties Community Villa where personal support workers provide personal care and homemaking so frail elderly people and people experiencing disability can stay safely in their […]
+  plain_language_summary: A hospital site in Newbury, part of the Middlesex Hospital Alliance, running an Adult Day Away Program on Wednesdays and Thursdays 10am-3pm at $13 a day, and a Supportive Housing programme for residents of the adjacent Four Counties Community Villa where personal support workers provide personal care and homemaking so frail elderly people and people experiencing disability can stay safely in their homes. Access is through a care coordinator at Ontario Health atHome. For Newbury, Southwest Middlesex and Adelaide-Metcalfe families this is genuinely the nearest adult day programme. 1824 Concession Dr, Newbury ON N0L 1Z0; 519-693-4441 ext 2443 (ext 2478 for Community Support Services). Wheelchair accessible.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2837,7 +2837,7 @@ LOCAL RESOURCES
   resource_id: loc_new_frontiers_support_services
   name: New Frontiers Support Services
   short_name: New Frontiers
-  plain_language_summary: A London charity founded in 1990 providing residential supports for adults with a developmental disability — group living and semi-independent living options — plus employment training, recreational programmes, training in daily living skills, life management, educational and social integration programmes, and counselling. […]
+  plain_language_summary: A London charity founded in 1990 providing residential supports for adults with a developmental disability — group living and semi-independent living options — plus employment training, recreational programmes, training in daily living skills, life management, educational and social integration programmes, and counselling. The level and duration of support varies with the person's needs; it is not a fixed package. The way in is not the agency: call Developmental Services Ontario South West Region at 1-855-437-6797. 557 Southdale Rd E, Suite 100, London ON N6E 1A2; 519-439-8000. Executive Director Michelle Palmer.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -2853,7 +2853,7 @@ LOCAL RESOURCES
   resource_id: loc_merrymount
   name: Merrymount Family Support and Crisis Centre
   short_name: Merrymount
-  plain_language_summary: A London charity, founded in 1874, running the Child Mental Wellness Program plus parenting groups, children's groups, community outreach, a Supervised Access Program and All Kids Belong, the area's Special Needs Resourcing service. Services are also available in French. […]
+  plain_language_summary: A London charity, founded in 1874, running the Child Mental Wellness Program plus parenting groups, children's groups, community outreach, a Supervised Access Program and All Kids Belong, the area's Special Needs Resourcing service. Services are also available in French. The thing most people do not realise about the Child Mental Wellness Program is that IT INCLUDES AN OVERNIGHT STAY — Merrymount's own orientation video follows a child from arrival through a typical day AND overnight stay, meals, activities, getting ready for bed and the morning routine. That makes it genuine caregiver respite, not just an outpatient crisis service. And that video is itself worth knowing about: it was made so children and caregivers can see what to expect BEFORE coming, to make intake and the first visit easier to understand. Self-refer to Intake on 519-434-6848 ext. 253, or be referred by a shelter, school, doctor or lawyer. 1064 Colborne St, London ON N6A 4B3.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2870,7 +2870,7 @@ LOCAL RESOURCES
   resource_id: loc_strathmere_lodge
   name: Strathmere Lodge (County of Middlesex long-term care home)
   short_name: Strathmere Lodge
-  plain_language_summary: The County of Middlesex's own not-for-profit long-term care home, 160 residents on a five-acre site outside Strathroy, rebuilt in 2006 — with a dementia special care area and SHORT-STAY RESPITE beds, which is the part most relevant to a family under 65. Two named people are worth asking for rather than the switchboard: Kristie Ouellette, Resident & Family Liaison, ext. […]
+  plain_language_summary: The County of Middlesex's own not-for-profit long-term care home, 160 residents on a five-acre site outside Strathroy, rebuilt in 2006 — with a dementia special care area and SHORT-STAY RESPITE beds, which is the part most relevant to a family under 65. Two named people are worth asking for rather than the switchboard: Kristie Ouellette, Resident & Family Liaison, ext. 6223, if you are navigating admission; and Behavioural Supports Ontario at ext. 6322 if the question is responsive behaviours. ⚠ You do not apply to the Lodge: applications, the waiting list and the monthly co-payment are all decided by Ontario Health atHome, on 519-473-2222 (the County's own page still calls it by its old name, HCCSS South West — that organisation no longer exists under that name). Subsidies are available for people who cannot afford the basic accommodation rate. Dental care is NOT provided and is the resident's own responsibility, though staff will book appointments and drive within Strathroy.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2886,7 +2886,7 @@ LOCAL RESOURCES
   resource_id: loc_london_middlesex_childcare_waitlist
   name: London and Middlesex Region Child Care Waitlist (OneHSN / "OneList")
   short_name: OneList child care waitlist
-  plain_language_summary: One online waitlist for licensed child care covering BOTH the City of London and the County of Middlesex — "One application. One list." ⚠ And one rule that catches families out, published only inside the system itself: "You must apply for child care prior to completing your child care subsidy application." If you go to the City or the County counter first asking for subsidy, you are in the wrong o […]
+  plain_language_summary: One online waitlist for licensed child care covering BOTH the City of London and the County of Middlesex — "One application. One list." ⚠ And one rule that catches families out, published only inside the system itself: "You must apply for child care prior to completing your child care subsidy application." If you go to the City or the County counter first asking for subsidy, you are in the wrong order. ⚠ The LIST is shared; the SUBSIDY is not. A London family applies to the City; a county family applies to the County — the system itself links to two different websites. It travels under two names, OneHSN and OneList, so search both. Extended hours: 3rd and 4th Tuesday, 8:30 to 6:00. One thing to know before you apply: "If your child has attended a child care centre in the past, information regarding outstanding child care fees may be shared between child care operators before your child is placed again."
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: custom
@@ -2901,7 +2901,7 @@ LOCAL RESOURCES
   resource_id: loc_london_housing_access_centre
   name: Housing Access Centre (City of London and County of Middlesex)
   short_name: Housing Access Centre
-  plain_language_summary: The single access centre for rent-geared-to-income community housing across BOTH the City of London and the County of Middlesex — one of the very few instruments in this area that is genuinely the same for a city family and a county family. ⚠ The thing to know before you apply is the sequencing, and it appears on no web page: alongside the housing application you complete an Independent Living Ass […]
+  plain_language_summary: The single access centre for rent-geared-to-income community housing across BOTH the City of London and the County of Middlesex — one of the very few instruments in this area that is genuinely the same for a city family and a county family. ⚠ The thing to know before you apply is the sequencing, and it appears on no web page: alongside the housing application you complete an Independent Living Assessment, and it requires that any support services you need are ALREADY ARRANGED — "If support services are required they must be arranged for by the applicant prior to housing." So case management, life-skills training, rehabilitation or treatment supports have to be lined up BEFORE the housing application can succeed. The form also needs a WITNESS SIGNATURE, so you cannot complete it alone. Housing Access Centre, Citi Plaza, 355 Wellington Street, Suite 248, London; 519-661-0861; hac@london.ca.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: custom
@@ -2917,7 +2917,7 @@ LOCAL RESOURCES
   resource_id: loc_lres
   name: London Regional Employment Services (LRES) — Employment Ontario Service System Manager
   short_name: LRES
-  plain_language_summary: The City of London is the Employment Ontario Service System Manager for a catchment covering the City of London, the County of Middlesex, St. Thomas–Elgin and Oxford. You do not walk into LRES itself — you walk into one of the providers it funds, and TWO OF THEM ARE DISABILITY-KEYED: Employment Solutions, which "help individuals with disabilities find work, and help employers create opportunities" […]
+  plain_language_summary: The City of London is the Employment Ontario Service System Manager for a catchment covering the City of London, the County of Middlesex, St. Thomas–Elgin and Oxford. You do not walk into LRES itself — you walk into one of the providers it funds, and TWO OF THEM ARE DISABILITY-KEYED: Employment Solutions, which "help individuals with disabilities find work, and help employers create opportunities", and LEADS Employment Services, which has been providing "specialized and customized services for people with disabilities and/or employment-related barriers" since 1986. ⚠ The provider lists for the City and for the County are DIFFERENT — do not give a Middlesex family the City list. In the county, Community Employment Choices has staffed locations at the Parkhill Library, in Strathroy, in Glencoe, in Lucan and in Dorchester. LRES: 355 Wellington Street, London; 519-661-2525; LRES@LRESNetwork.ca.
   resource_type: program_administrator
   jurisdiction: local_on
   geography_type: custom
@@ -2933,7 +2933,7 @@ LOCAL RESOURCES
   resource_id: loc_vanier_childrens_mental_wellness
   name: Vanier Children's Mental Wellness (also published as Vanier Children's Mental Health)
   short_name: Vanier
-  plain_language_summary: The MCCSS-designated lead agency for the child and youth mental health system across London and Middlesex County, and a direct treatment provider itself. The number to write down is TANDEM, 519-433-0334 — it is the crisis and intake line for the whole local system and it is 24/7. […]
+  plain_language_summary: The MCCSS-designated lead agency for the child and youth mental health system across London and Middlesex County, and a direct treatment provider itself. The number to write down is TANDEM, 519-433-0334 — it is the crisis and intake line for the whole local system and it is 24/7. Vanier's own programmes include family therapy, in-home family service, day treatment, live-in treatment, an Assertive Community Treatment team, the H.A.V.E.N. eating disorders programme, Ontario's Western Hub for Tele-Mental Health, drop-in and Talk-In clinics, and HOPE, peer support run by caregivers for caregivers. Services are delivered in London and in the rural Middlesex communities of Strathroy, Parkhill, Glencoe, Dorchester and Lucan. Most services are provincially funded and free at the point of use — "most", which is the word they use. ⚠ Vanier's own instruction about how to make contact: "In-person or telephone communication should be used instead of e-mail to discuss sensitive matters."
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: custom
@@ -2951,7 +2951,7 @@ LOCAL RESOURCES
   resource_id: loc_von_middlesex_elgin
   name: VON Canada — Middlesex-Elgin branch
   short_name: VON Middlesex-Elgin
-  plain_language_summary: The Victorian Order of Nurses' local branch, and one body running several very different services: accessible and volunteer-driver transportation across Middlesex and Elgin, Special Services at Home coordination for children with disabilities, Passport fund management for adults, a Familyhome shared-living programme, overnight and weekend respite, and an adult day programme with three overnight re […]
+  plain_language_summary: The Victorian Order of Nurses' local branch, and one body running several very different services: accessible and volunteer-driver transportation across Middlesex and Elgin, Special Services at Home coordination for children with disabilities, Passport fund management for adults, a Familyhome shared-living programme, overnight and weekend respite, and an adult day programme with three overnight respite beds at the Strathroy office. ⚠ THE CATCHMENT IS DIFFERENT FOR EACH ARM — do not answer the organisation, answer the arm. The branch page names only four communities (Elgin, London, Strathroy, Thames Centre); the transportation and Passport records reach further. Branch head office 1151 Florence St, London, 519-659-2273 option 0, Monday to Friday 8:30 to 4:30. Strathroy office 274 Head Street N, 519-245-3170 — ask for "Accessible Transportation".
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2968,7 +2968,7 @@ LOCAL RESOURCES
   resource_id: loc_middlesex_community_living
   name: Middlesex Community Living
   short_name: Middlesex Community Living
-  plain_language_summary: An independent local charity in Strathroy providing services to adults with developmental disabilities — caregiver respite, employment assistance, person-directed planning, residential supports, and social and recreational activities. It also runs a Host Family Partner programme, the room-and-board alternate-living model. […]
+  plain_language_summary: An independent local charity in Strathroy providing services to adults with developmental disabilities — caregiver respite, employment assistance, person-directed planning, residential supports, and social and recreational activities. It also runs a Host Family Partner programme, the room-and-board alternate-living model. ⚠ Do not phone the agency to apply: the route for funded services is Developmental Services Ontario South West Region, 1-855-437-6797. There is also a "Purchase Services & Programs" tier alongside the funded one, and it is not priced — ask. Its own catchment is broader than the directories say: "serving adults with developmental disabilities in Strathroy and the northern and western areas of Middlesex County." 82 Front St W, Strathroy; 519-245-1301.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2983,7 +2983,7 @@ LOCAL RESOURCES
   resource_id: loc_family_service_thames_valley
   name: Family Service Thames Valley
   short_name: FSTV
-  plain_language_summary: The Adult Protective Service Worker programme for London, Middlesex and Elgin — free advocacy, case management, crisis support and criminal-justice coordination for adults with a developmental disability living in the community. Referrals come through Developmental Services Ontario South West Region, 1-855-437-6797. […]
+  plain_language_summary: The Adult Protective Service Worker programme for London, Middlesex and Elgin — free advocacy, case management, crisis support and criminal-justice coordination for adults with a developmental disability living in the community. Referrals come through Developmental Services Ontario South West Region, 1-855-437-6797. ⭐ Its hours are unusual and useful for a working caregiver: Monday, Tuesday and Thursday 9 a.m. to 8 p.m., Wednesday 9 to 5, Friday 9 to 4. English and French, with interpreters available on request. FSTV also runs Passport programme services, so it is one of the places you can compare against for who administers your Passport funding. 500 South St, Suite 2, London; 519-433-0184.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2999,7 +2999,7 @@ LOCAL RESOURCES
   resource_id: loc_phss
   name: PHSS — Medical and Complex Care in Community
   short_name: PHSS
-  plain_language_summary: A London charity for adults who are medically fragile and technologically dependent, including people who are vent-dependent, and for adults with physical disabilities and complex medical needs. It runs two very different things from 620 Colborne Street: overnight respite with 24/7 specialised support at $15 a night for stays of 4 to 7 days, and a FREE weekday day programme for adults who are no l […]
+  plain_language_summary: A London charity for adults who are medically fragile and technologically dependent, including people who are vent-dependent, and for adults with physical disabilities and complex medical needs. It runs two very different things from 620 Colborne Street: overnight respite with 24/7 specialised support at $15 a night for stays of 4 to 7 days, and a FREE weekday day programme for adults who are no longer eligible for educational supports. Both go through Ontario Health atHome — there is no self-referral. The overnight service offers American Sign Language as well as English and French; the day programme does not. 519-660-6635.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -3016,7 +3016,7 @@ LOCAL RESOURCES
   resource_id: loc_hutton_house
   name: Hutton House
   short_name: Hutton House
-  plain_language_summary: A London charity serving adults with disabilities across London and Middlesex County. Its Day Break programme is the best "school has ended, now what" answer in this area for a young adult needing 24-hour care or support who lives at home with family — and its eligibility names Middlesex County explicitly. Ask for the Intake Specialist on 519-472-6381 or hhservices@huttonhouse.com. […]
+  plain_language_summary: A London charity serving adults with disabilities across London and Middlesex County. Its Day Break programme is the best "school has ended, now what" answer in this area for a young adult needing 24-hour care or support who lives at home with family — and its eligibility names Middlesex County explicitly. Ask for the Intake Specialist on 519-472-6381 or hhservices@huttonhouse.com. ⚠ Two addresses, both real: the organisation is at 654 Wonderland Road North and the Day Break programme runs at 140 Ann Street.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -3032,7 +3032,7 @@ LOCAL RESOURCES
   resource_id: loc_nlslm
   name: Neighbourhood Legal Services (London and Middlesex) Inc.
   short_name: NLSLM
-  plain_language_summary: The Legal Aid Ontario-funded community legal clinic for low-income people across the City of London AND all of Middlesex County — one of the genuinely area-uniform bodies here. What they do is exactly this population's problem set: "Primarily, we can assist with OW, ODSP, and CPP-D appeals, some employment matters, and landlord and tenant disputes." ⭐ If your income is from Ontario Works or ODSP y […]
+  plain_language_summary: The Legal Aid Ontario-funded community legal clinic for low-income people across the City of London AND all of Middlesex County — one of the genuinely area-uniform bodies here. What they do is exactly this population's problem set: "Primarily, we can assist with OW, ODSP, and CPP-D appeals, some employment matters, and landlord and tenant disputes." ⭐ If your income is from Ontario Works or ODSP you are automatically financially eligible; you may also qualify on CPP, WSIB or a minimal working income, and you can get advice even if you are employed. The two deadlines that decide an ODSP refusal are 30 days each: an Internal Review within 30 days of the decision, then an appeal to the Social Benefits Tribunal within 30 days of that. Contact them as soon as you have the written decision. ⚠ Two catches: the work is free IF you qualify financially, but "We only ask that you reimburse us for the medical reports we pay for on your behalf if you win your appeal"; and the office is closed Wednesday afternoons — Monday to Friday 9 to 5 EXCEPT Wednesday 9 to 12. Phone is the only usable channel: (519) 438-2890, TTY 711. French service: extension 44.
   resource_type: advocacy_legal
   jurisdiction: local_on
   geography_type: custom
@@ -3049,7 +3049,7 @@ LOCAL RESOURCES
   resource_id: loc_alice_saddy
   name: Alice Saddy Association
   short_name: Alice Saddy
-  plain_language_summary: A London charity that has been doing supported independent living since 1973 — individualised support plans for people living in their OWN homes, ranging from a few hours a week to 24 hours a day. Four living-support models: Share Your Home, where a neighbourly support provider opens their home; neighbourly supports, where a monitor lives nearby and provides a consistent overnight presence; monito […]
+  plain_language_summary: A London charity that has been doing supported independent living since 1973 — individualised support plans for people living in their OWN homes, ranging from a few hours a week to 24 hours a day. Four living-support models: Share Your Home, where a neighbourly support provider opens their home; neighbourly supports, where a monitor lives nearby and provides a consistent overnight presence; monitored living; and long-term care supports. ⚠ Answer the ARM, not the organisation: supported independent living is published as "throughout London", while the long-term-care community-participation arm covers "long term care facilities in London AND Middlesex County" — and that arm has its OWN referral form rather than going through the DSO waiting list. ⚠ And they explicitly do NOT run group homes: "While we don't provide group home living, we do support people to find secure housing." They also administer Passport funding for a 10% fee. 519-433-2801.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -3066,7 +3066,7 @@ LOCAL RESOURCES
   resource_id: loc_deafblind_ontario_london
   name: DeafBlind Ontario Services — London supported living homes
   short_name: DeafBlind Ontario (London)
-  plain_language_summary: A provincial charity running THREE supported living homes in the City of London for people who are deafblind, and for people with a developmental disability who are Deaf, hard of hearing or who use non-traditional forms of communication — accessible, barrier-free housing with support services 24/7. ⚠ Be clear what this is and is not: in London it is RESIDENTIAL ONLY. […]
+  plain_language_summary: A provincial charity running THREE supported living homes in the City of London for people who are deafblind, and for people with a developmental disability who are Deaf, hard of hearing or who use non-traditional forms of communication — accessible, barrier-free housing with support services 24/7. ⚠ Be clear what this is and is not: in London it is RESIDENTIAL ONLY. There is no community or outreach service here, so it is an answer for a family considering a residential move and not an answer for a family looking for support at home. There are TWO different application doors depending on which half of the eligibility you fall under: if the person is DEAFBLIND, apply through Access Intervenor Services (AIS), Ontario's single digital point of access for Intervenor Services. If the person has a DEVELOPMENTAL DISABILITY and is Deaf, hard of hearing or uses non-traditional communication, apply through Developmental Services Ontario — here that is DSO South West Region.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -3081,7 +3081,7 @@ LOCAL RESOURCES
   resource_id: loc_robarts_school_deaf
   name: Robarts School for the Deaf (Provincial School, London)
   short_name: Robarts School
-  plain_language_summary: One of Ontario's three Provincial Schools for the Deaf, run by the Ministry of Education, and it is in London — 1515 Cheapside Street. Elementary and secondary programmes for deaf students from pre-school to graduation, in a bilingual/bicultural environment using American Sign Language and English. […]
+  plain_language_summary: One of Ontario's three Provincial Schools for the Deaf, run by the Ministry of Education, and it is in London — 1515 Cheapside Street. Elementary and secondary programmes for deaf students from pre-school to graduation, in a bilingual/bicultural environment using American Sign Language and English. ⭐ TWO THINGS THAT CHANGE THE ANSWER FOR A RURAL FAMILY AND THAT YOU WOULD NEVER GUESS: the school provides "residential facilities five days per week for those students who do not live within reasonable commuting distance from the school", and "Transportation to Provincial Schools for students is provided by school boards." So a Newbury or Parkhill child can get a residential place and a bus, while a London child commutes. ⚠ You cannot apply as a parent. The route starts with YOUR CHILD'S OWN SCHOOL BOARD contacting the school's resource services, and admission is decided by the Provincial Schools Admission Committee with an IPRC recommendation. But you CAN phone for information: "Our resource team will consult with the student, family and school-based team to provide information and support the application process."
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -3097,7 +3097,7 @@ LOCAL RESOURCES
   resource_id: loc_amethyst_demonstration_school
   name: Amethyst Demonstration School (Provincial Demonstration School, London)
   short_name: Amethyst School
-  plain_language_summary: Ontario's provincial Demonstration School in London for students with SEVERE LEARNING DISABILITIES, run by the Ministry of Education's Provincial and Demonstration Schools Branch — the same branch and the same rules as Robarts. Like Robarts, it provides residential facilities five days a week for students who cannot reasonably commute, and transportation to Provincial Schools is provided by school […]
+  plain_language_summary: Ontario's provincial Demonstration School in London for students with SEVERE LEARNING DISABILITIES, run by the Ministry of Education's Provincial and Demonstration Schools Branch — the same branch and the same rules as Robarts. Like Robarts, it provides residential facilities five days a week for students who cannot reasonably commute, and transportation to Provincial Schools is provided by school boards. ⚠ A parent cannot apply. The process begins with your child's own school board contacting the school's resource services, and admission is decided by the Provincial Schools Admission Committee under Regulation 296 with an IPRC recommendation. Start with your child's special education team; the school's resource team will support the application.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -3111,7 +3111,7 @@ LOCAL RESOURCES
   resource_id: loc_cottfn_ontario_works
   name: Chippewas of the Thames First Nation (Deshkan Ziibiing) — Ontario Works Department
   short_name: COTTFN Ontario Works
-  plain_language_summary: The First Nation's OWN Ontario Works office at Muncey — financial assistance and employment supports for Chippewas of the Thames First Nation members in temporary need. A member living on reserve is served HERE, not by the County of Middlesex office and not by the City of London's. […]
+  plain_language_summary: The First Nation's OWN Ontario Works office at Muncey — financial assistance and employment supports for Chippewas of the Thames First Nation members in temporary need. A member living on reserve is served HERE, not by the County of Middlesex office and not by the City of London's. It also delivers two things the municipal offices do not: the Anishinabek Food Rights program, giving members access to monthly food baskets and basic necessities, and the Transitional Support Fund, which helps low-income members with housing, utility and household-related costs. 328 Chippewa Road, Muncey, ON N0L 1Y0; (519) 289-5621. The band office is at 320 Chippewa Road, 519-289-5555.
   resource_type: program_administrator
   jurisdiction: local_on
   geography_type: custom
@@ -3126,7 +3126,7 @@ LOCAL RESOURCES
   resource_id: loc_oneida_social_services
   name: Oneida Nation of the Thames — Community and Social Services (Ontario Works, Healing Lodge, Band Representation)
   short_name: Oneida social services
-  plain_language_summary: The Nation's own social-services division for Oneida Nation community members. Its Ontario Works office assesses eligibility, helps prepare applications, identifies financial benefits and provides family support — 2213 Elm Ave, Southwold, 519-652-1055. Two other things it runs matter and are easy to miss. […]
+  plain_language_summary: The Nation's own social-services division for Oneida Nation community members. Its Ontario Works office assesses eligibility, helps prepare applications, identifies financial benefits and provides family support — 2213 Elm Ave, Southwold, 519-652-1055. Two other things it runs matter and are easy to miss. The HEALING LODGE offers emergency shelter for up to six weeks with safety, crisis intervention, support and referrals for abused individuals and families 24/7/365, plus "advocacy in the areas of housing, legal issues, financial needs and medical assistance" — 1683 Elijah Rd, 519-652-6705, with a 24/7 crisis line on 519-652-0657. And the BAND REPRESENTATIVE PROGRAM provides a named advocate for child-welfare clients involved with the Children's Aid Society and represents the Nation as a party in all Family Court proceedings — for a family with a disabled child and a CAS file, that is a real advocate.
   resource_type: program_administrator
   jurisdiction: local_on
   geography_type: custom
@@ -3141,7 +3141,7 @@ LOCAL RESOURCES
   resource_id: loc_oneida_home_community_care
   name: Oneida Nation of the Thames — Home and Community Care
   short_name: Oneida Home and Community Care
-  plain_language_summary: A PARALLEL HOME-CARE SYSTEM run by the Nation itself, alongside Ontario Health atHome. It provides home and community based health services "to assist individuals of all ages with chronic and acute illness, disabilities, and the elderly to receive care in their homes within the Oneida Community" — client assessment, case management, referrals and links to other community and external health servic […]
+  plain_language_summary: A PARALLEL HOME-CARE SYSTEM run by the Nation itself, alongside Ontario Health atHome. It provides home and community based health services "to assist individuals of all ages with chronic and acute illness, disabilities, and the elderly to receive care in their homes within the Oneida Community" — client assessment, case management, referrals and links to other community and external health services, personal care support (bathing, grooming, dressing, simple dressings, blood pressure and blood sugar and medication monitoring), and a LOAN CUPBOARD for short-term medical equipment. All ages, explicitly. 2213 Elm Avenue, Southwold; 519-652-0500. (The Oneida Long Term Care Facility is a separate service at 2229 Elm Ave, 519-652-1345 — two Elm Avenue addresses, two numbers, read the label.)
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -3156,7 +3156,7 @@ LOCAL RESOURCES
   resource_id: loc_namerind_friendship_centre
   name: N'Amerind (London) Friendship Centre
   short_name: N'Amerind
-  plain_language_summary: London's Friendship Centre, and its Life Long Care Program provides culturally appropriate, holistic support for Indigenous elders, chronically ill and disabled individuals — transportation, home visits, CAREGIVER SUPPORT and hospice care, addressing physical, emotional, mental and spiritual needs. […]
+  plain_language_summary: London's Friendship Centre, and its Life Long Care Program provides culturally appropriate, holistic support for Indigenous elders, chronically ill and disabled individuals — transportation, home visits, CAREGIVER SUPPORT and hospice care, addressing physical, emotional, mental and spiritual needs. There is no central intake and no referral: you contact the programme coordinator directly, Laurel Day, lday@namerind.on.ca, 519-672-0131 ext. 139. ⚠ One thing to ask about before you count on it: the programme description names "disabled individuals", while the direct-service-user description says "Indigenous seniors and at-risk individuals" — the two sentences do not agree, so an under-65 disabled person should phone and ask which one governs. Main office 260 Colborne St., London, 519-672-0131, Monday to Friday 8:30 to 4:30. There is also a courthouse office at 80 Dundas St., 519-432-4104.
   resource_type: community_hub
   jurisdiction: local_on
   geography_type: municipal
@@ -3171,7 +3171,7 @@ LOCAL RESOURCES
   resource_id: loc_cpri
   name: Child and Parent Resource Institute (CPRI)
   short_name: CPRI
-  plain_language_summary: A provincially operated tertiary centre for children and youth with complex needs, physically in London at 600 Sanatorium Road. Two of its outpatient clinics matter most here: the Dual Diagnosis Behaviour and Anxiety Clinic, for children 2–18 with a developmental disability AND mental health concerns, and Interdisciplinary Autism Services, for children 18 and under with a suspected or confirmed co […]
+  plain_language_summary: A provincially operated tertiary centre for children and youth with complex needs, physically in London at 600 Sanatorium Road. Two of its outpatient clinics matter most here: the Dual Diagnosis Behaviour and Anxiety Clinic, for children 2–18 with a developmental disability AND mental health concerns, and Interdisciplinary Autism Services, for children 18 and under with a suspected or confirmed complex autism spectrum disorder. ⚠ Both are physician-gated: the outpatient referral form must be signed by your child's doctor, and a family cannot self-refer. ⚠ And CPRI now has TWO different front doors — outpatient referrals go to cpri.intake@ontario.ca (519-858-2774 / 1-877-494-2774), but LIVE-IN treatment referrals now go through Tandem on 519-433-0334 under a local coordinated-access pathway shared with Humana and Vanier. English and French, with French interpretation on request.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -3188,7 +3188,7 @@ LOCAL RESOURCES
   resource_id: loc_maac
   name: Middlesex Accessibility Advisory Committee (MAAC) and the County joint accessibility plan
   short_name: MAAC
-  plain_language_summary: One accessibility advisory committee for the County of Middlesex AND all eight lower-tier municipalities, working to a single instrument: the "Middlesex County and LMPs Joint Multi-Year Accessibility Plan 2022-2027" (LMPs meaning the lower-tier municipal partners). […]
+  plain_language_summary: One accessibility advisory committee for the County of Middlesex AND all eight lower-tier municipalities, working to a single instrument: the "Middlesex County and LMPs Joint Multi-Year Accessibility Plan 2022-2027" (LMPs meaning the lower-tier municipal partners). What it means for a family: the County commits to "Allow people with disabilities to use their own personal assistive devices", to "Accommodate the accessibility needs of people with disabilities", and that "Accessible formats and communication supports are available to the public upon request." ⚠ A JOINT PLAN IS NOT A JOINT COUNTER: if your complaint or accommodation request is about a lower-tier service — an arena, a pool, a municipal office — it goes to THAT municipality, not to the County. Strathroy-Caradoc, for example, has its own accessibility@strathroy-caradoc.ca and a published five-business-day response standard. And this is not London's committee: the City of London has its own advisory function, its own office (accessibility@london.ca, 519-661-2489 ext. 2425) and its own plan.
   resource_type: advocacy_legal
   jurisdiction: local_on
   geography_type: custom
@@ -3203,7 +3203,7 @@ LOCAL RESOURCES
   resource_id: loc_bial_r
   name: Brain Injury Association of London and Region
   short_name: BIAL&R
-  plain_language_summary: Peer support groups, a peer mentor programme, social leisure groups, education and a services directory for people living with the effects of a brain injury and their families, across London and Middlesex and neighbouring counties. You have to pre-register before attending — fill in the Support Group Participant Form and a Group Leader will contact you, so it is not an instant booking. […]
+  plain_language_summary: Peer support groups, a peer mentor programme, social leisure groups, education and a services directory for people living with the effects of a brain injury and their families, across London and Middlesex and neighbouring counties. You have to pre-register before attending — fill in the Support Group Participant Form and a Group Leader will contact you, so it is not an instant booking. ⚠ Two scheduling facts decide whether you get help this week. The London / Middlesex group meets the first Tuesday of each month, 6:30 to 8:30 p.m., at Lerners LLP, 85 Dufferin Ave, London — but there are NO MEETINGS IN DECEMBER, JULY AND AUGUST, so after the summer break the next sitting is the first Tuesday of September. And there is only ONE group for the whole of London AND Middlesex, and it sits in downtown London: for a county family the practical option is the virtual group, second Tuesday, 2 to 4 p.m., which is capacity-limited with a possible waitlist. Their own expectation: "our phones are answered when staff are available… We aim to respond to all messages within 5 business days." If it is urgent, they point to the Ontario Brain Injury Association 24/7 Helpline, 1-800-263-5404.
   resource_type: community_hub
   jurisdiction: local_on
   geography_type: custom
@@ -3220,7 +3220,7 @@ LOCAL RESOURCES
   resource_id: loc_wrrc_strathroy
   name: Women's Rural Resource Centre of Strathroy and Area
   short_name: WRRC
-  plain_language_summary: Education, prevention and support for individuals and families affected by violence against women in MIDDLESEX COUNTY — one of the very few bodies in this area whose own mission statement names the County as its service area. The help line is 24/7: 1-800-265-5390, and they say it is not only for an emergency — "WRRC has a 24/7 phone number you can call if you are in any kind of crisis, or just nee […]
+  plain_language_summary: Education, prevention and support for individuals and families affected by violence against women in MIDDLESEX COUNTY — one of the very few bodies in this area whose own mission statement names the County as its service area. The help line is 24/7: 1-800-265-5390, and they say it is not only for an emergency — "WRRC has a 24/7 phone number you can call if you are in any kind of crisis, or just need to talk through your options." Their own four headings are "I'm in Crisis Right Now", "I Want to Explore my Options" (a confidential risk-assessment conversation, whether you decide to leave the relationship or stay), "I'm on a Healing Journey" and "I Want to Change the World". There is also a Community Food Cupboard, open Mondays and Thursdays 10 a.m. to 7 p.m. 145 Beech Street, Strathroy; general line 519-246-1526.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -3236,7 +3236,7 @@ LOCAL RESOURCES
   resource_id: loc_ldsa
   name: London Down Syndrome Association
   short_name: LDSA
-  plain_language_summary: A volunteer-run registered charity supporting people with Down syndrome and their families across London and the surrounding counties — programmes, events, resources and advocacy, and an annual THERAPY BURSARY of up to $500 with no age restriction (applications 1 June to 31 August each year). […]
+  plain_language_summary: A volunteer-run registered charity supporting people with Down syndrome and their families across London and the surrounding counties — programmes, events, resources and advocacy, and an annual THERAPY BURSARY of up to $500 with no age restriction (applications 1 June to 31 August each year). It has no government funding: "We operate entirely on community support — donations, fundraising, and the generosity of our neighbours." It began as a parent support group through CPRI in 1983 and has served Elgin, Huron, Middlesex, Oxford and Perth Counties since. PO Box 52022 Commissioners RD, London; 1-888-376-7008; info@ldsa.ca.
   resource_type: community_hub
   jurisdiction: local_on
   geography_type: custom
@@ -3254,7 +3254,7 @@ LOCAL RESOURCES
   resource_id: loc_ddc_arva
   name: Diversified Dynamic Care (DDC) — Arva
   short_name: Diversified Dynamic Care
-  plain_language_summary: A privately operated, fee-for-service adult day programme at 11 St. Johns Drive in Arva — which puts it inside the Municipality of MIDDLESEX CENTRE, not London. That matters: it is the only adult day programme physically located in one of the eight county municipalities. […]
+  plain_language_summary: A privately operated, fee-for-service adult day programme at 11 St. Johns Drive in Arva — which puts it inside the Municipality of MIDDLESEX CENTRE, not London. That matters: it is the only adult day programme physically located in one of the eight county municipalities. The facility is 12,000 sq ft, wheelchair accessible, and "a Semi-lockdown facility so we can accommodate the needs of those that have physical and cognitive needs" — which is a wandering-risk answer. ⭐ And the hours are the longest in this area: 8:00 a.m. to 10:00 p.m., with "early drop-off and late pick-up… designed to accommodate caregivers who have work responsibilities or who need extended respite", and "We are open as needed on Saturdays." ⚠ Two things to ask before you go: whether the day programme takes an adult UNDER 65 with a developmental disability (the site's framing leans towards seniors), and whether Passport funding can be used. Nothing is priced. (519) 643-0001.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -3269,7 +3269,7 @@ LOCAL RESOURCES
   resource_id: loc_la_ribambelle
   name: La ribambelle, centre préscolaire francophone de London
   short_name: La ribambelle
-  plain_language_summary: The francophone licensed child-care and ON y va (EarlyON) operator for London — and "le seul service de garde agréé du Sud-ouest de l'Ontario qui est désigné sous la Loi sur les services en français", the only FLSA-designated licensed child-care operator in southwestern Ontario. […]
+  plain_language_summary: The francophone licensed child-care and ON y va (EarlyON) operator for London — and "le seul service de garde agréé du Sud-ouest de l'Ontario qui est désigné sous la Loi sur les services en français", the only FLSA-designated licensed child-care operator in southwestern Ontario. ⭐ For a francophone family with a child who may need extra support, the thing that makes this row matter is a staff role: an "intervenante en éducation" whose job is to know every service available in French AND English that can support a child's particular developmental needs, and to work with the educators and the family to put the specialists' strategies into practice. Age groups: poupons 0–18 months, bambins 18–30 months, préscolaires 30 months to 5 years, plus ON y va for 0–6. ⚠ The child-care place is in London; the fee subsidy behind it is not the same body for everyone — a London family applies to the City, and a Middlesex family driving into London for francophone care applies to the COUNTY, 519-434-7321 ext. 2289. Siège social 403 Springbank Drive, London; 1-519-472-2334.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -3284,7 +3284,7 @@ LOCAL RESOURCES
   resource_id: loc_quad_county_support_services
   name: Quad County Support Services
   short_name: Quad County
-  plain_language_summary: A developmental-services agency rooted in rural Ontario, running supported independent living, residential supports, family supports, employment and a host-family model for adults with developmental disabilities. Its four counties are Middlesex, Elgin, Chatham-Kent and Lambton, and the part inside this area is SOUTHWEST MIDDLESEX: an office at 195 Wellington St, Wardsville (519-693-4812) and Resid […]
+  plain_language_summary: A developmental-services agency rooted in rural Ontario, running supported independent living, residential supports, family supports, employment and a host-family model for adults with developmental disabilities. Its four counties are Middlesex, Elgin, Chatham-Kent and Lambton, and the part inside this area is SOUTHWEST MIDDLESEX: an office at 195 Wellington St, Wardsville (519-693-4812) and Residential Services at 203 Main St, Glencoe (519-287-2306). It has been running since 1963, when it began as a school for children with developmental disabilities. ⚠ You apply through Developmental Services Ontario, not to the agency: "Please visit Developmental Services Ontario to apply." It also runs Community Employment Choices, the county's Employment Ontario service — which is why that storefront, which publishes no disability wording of its own, is a disability door. info@quadcounty.ca.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -3301,7 +3301,7 @@ LOCAL RESOURCES
   resource_id: loc_dale_brain_injury
   name: Dale Brain Injury Services
   short_name: Dale Brain Injury
-  plain_language_summary: A London agency for adults with an acquired brain injury, running group programming five days a week with occasional evening and weekend activities — including the Nigel and Rhonda Gilby Centre for New Tomorrows day programme and a specialised Life After Stroke programme. Services can be short-term, transitional or LIFE-LONG. […]
+  plain_language_summary: A London agency for adults with an acquired brain injury, running group programming five days a week with occasional evening and weekend activities — including the Nigel and Rhonda Gilby Centre for New Tomorrows day programme and a specialised Life After Stroke programme. Services can be short-term, transitional or LIFE-LONG. ⭐ One of the eligibility routes is "caregiver requires respite" on its own, which is a clause families almost never find. Referrals come from Ontario Health atHome care coordinators and from hospitals. There are set fees, not published. 345 Saskatoon St, London; 519-668-0023 ext. 1126 for group services; Monday to Friday 10 a.m. to 4 p.m. English and French, with interpretation on request.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -3317,7 +3317,7 @@ LOCAL RESOURCES
   resource_id: loc_community_employment_choices
   name: Community Employment Choices (CEC)
   short_name: CEC
-  plain_language_summary: Free Employment Ontario job-seeker and employer services for MIDDLESEX COUNTY, with staffed locations in Strathroy, Parkhill, Lucan, Glencoe and Dorchester — and Dorchester is the only physical, staffed service point found anywhere in this area's disability-employment or developmental-services layer for Thames Centre. […]
+  plain_language_summary: Free Employment Ontario job-seeker and employer services for MIDDLESEX COUNTY, with staffed locations in Strathroy, Parkhill, Lucan, Glencoe and Dorchester — and Dorchester is the only physical, staffed service point found anywhere in this area's disability-employment or developmental-services layer for Thames Centre. ⭐ The reason to know about it: CEC's own website contains no disability wording at all and reads like a generic employment storefront, but it has been OPERATED SINCE 1999 BY QUAD COUNTY SUPPORT SERVICES, a developmental-services agency, sharing the same board and executive director — so the warm handoff from supported employment to a job placement is real. Job seeker and employer services are both free, and employer incentives cover wages, apprenticeship and placement. ⚠ There is NO London location: a London jobseeker with a disability goes to LEADS or Hutton House instead. 16 B Second Street, Strathroy; 519-245-4500 ext. 200 or 1-888-478-2111 ext. 200; Monday to Friday 9:00 to 16:30.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -3334,7 +3334,7 @@ LOCAL RESOURCES
   resource_id: loc_leads_employment_services
   name: LEADS Employment Services
   short_name: LEADS
-  plain_language_summary: A London-headquartered not-for-profit that has been providing specialised, customised employment services for people with disabilities and employment-related barriers across southwestern Ontario since 1986 — including post-employment supports, and training and accommodation advice for employers. It serves people 15 and over who are of legal working age. […]
+  plain_language_summary: A London-headquartered not-for-profit that has been providing specialised, customised employment services for people with disabilities and employment-related barriers across southwestern Ontario since 1986 — including post-employment supports, and training and accommodation advice for employers. It serves people 15 and over who are of legal working age. ⚠ Read the exclusion, because it lands exactly at transition-planning age: you must NOT be attending full-time school or training, so a 17-year-old still in secondary school does not qualify for the main service — pair that with the school-based transition routes rather than treating it as a dead end. (There is a youth volunteer stream, which sits interestingly beside that rule.) It is by appointment, not walk-in: "Call for appointment." There is a Strathroy office as well as the London base, and the offices are wheelchair accessible. Toll-free 1-866-955-3237; "Si vous souhaitez être servi en français, veuillez composer le numéro indiqué ci-dessus."
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -3349,7 +3349,7 @@ LOCAL RESOURCES
   resource_id: loc_lifespin
   name: LIFE*SPIN
   short_name: LIFE*SPIN
-  plain_language_summary: A London anti-poverty charity that turns out to be one of the most useful disability-navigation doors in the city. Its free Community Advocate helps complete ODSP, CPP-Disability, Assistive Devices, home modification, DISABILITY TAX CREDIT, low-cost internet and pension applications — including chasing doctors for the medical reports those applications live or die on. […]
+  plain_language_summary: A London anti-poverty charity that turns out to be one of the most useful disability-navigation doors in the city. Its free Community Advocate helps complete ODSP, CPP-Disability, Assistive Devices, home modification, DISABILITY TAX CREDIT, low-cost internet and pension applications — including chasing doctors for the medical reports those applications live or die on. It also runs a Community Food Box delivered to the door, a Free Store at 872 Dundas Street, an income tax clinic, and a shelf of free plain-language guidebooks including an Assistance for Children with Severe Disabilities guide (with an Arabic translation), a 17-page summary of the Assistive Devices Program, and an RDSP guide. Office 866A Dundas Street; 519-438-8676; Monday to Wednesday 9 to 4 (closed 12:00–12:30), Thursday and Friday by appointment.
   resource_type: advocacy_legal
   jurisdiction: local_on
   geography_type: municipal
@@ -3367,7 +3367,7 @@ LOCAL RESOURCES
   resource_id: loc_sjhc_osi_clinic
   name: Operational Stress Injury (OSI) Clinic, Parkwood Institute — St. Joseph's Health Care London
   short_name: Parkwood OSI Clinic
-  plain_language_summary: A specialised outpatient mental-health clinic at Parkwood Institute in London for veterans, currently serving Canadian Forces members and eligible RCMP members experiencing mental health conditions as a result of their operational service. It has run since 2003 and treats through individual therapy, group therapy, medication, couples and/or family counselling, and education, at no cost — it is ful […]
+  plain_language_summary: A specialised outpatient mental-health clinic at Parkwood Institute in London for veterans, currently serving Canadian Forces members and eligible RCMP members experiencing mental health conditions as a result of their operational service. It has run since 2003 and treats through individual therapy, group therapy, medication, couples and/or family counselling, and education, at no cost — it is fully funded by Veterans Affairs Canada. It covers all of southwestern Ontario, the GTA, Hamilton and Niagara, and northern and western Ontario, so a Strathroy-Caradoc veteran has the same claim as a Londoner. ⚠ Two things to be clear about. VETERANS AFFAIRS CANADA DECIDES WHO IS ELIGIBLE, not the hospital — 1-866-522-2122 (English) or 1-877-678-4711 (French). And the client is the member or veteran: a spouse is reached through couples or family counselling as part of the member's care, not as a client in their own right — a military spouse seeking her own support is routed to the military family resource centre instead.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -3384,7 +3384,7 @@ LOCAL RESOURCES
   resource_id: loc_chs_london
   name: Canadian Hearing Services — London Region
   short_name: CHS London
-  plain_language_summary: Canadian Hearing Services' London office, serving London and Middlesex and seven other counties. It runs two things, and the second is the one most people miss. The Communication Devices Program is an e-store with an in-person wrapper — "a full range of technical devices which promote better communication", with "initial consultation to installation and training"; device costs vary. […]
+  plain_language_summary: Canadian Hearing Services' London office, serving London and Middlesex and seven other counties. It runs two things, and the second is the one most people miss. The Communication Devices Program is an e-store with an in-person wrapper — "a full range of technical devices which promote better communication", with "initial consultation to installation and training"; device costs vary. ⭐ GENERAL SUPPORT SERVICES is the Layer-1 one: "Guidance, advocacy, support and counselling to Deaf and hard of hearing individuals who need assistance managing everyday life events such as completing government forms, navigating systems, and coping with hearing loss. Services include help with: completing forms and applications · renewing driver's license and health card · navigating government services · attending meetings with yourself where additional support is needed." Support services are FREE; devices and sign-language interpreting have set fees. NO REFERRAL IS NEEDED for either — call, fax or email. English, French and American Sign Language. 301 Oxford St W, Unit 4, London; 1-866-518-0000; TTY 1-877-215-9530.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -3400,7 +3400,7 @@ LOCAL RESOURCES
   resource_id: loc_all_and_every
   name: All & Every
   short_name: All & Every
-  plain_language_summary: A private, fee-for-service provider of in-home special education, life-skills and community support in the London area, listed by the London District Catholic School Board under London-Middlesex. It works with clients "from teenagers to adults" on academic and everyday skills, regulation and independence — and, unusually, "We also teach strategies to the family members and caretakers who love and […]
+  plain_language_summary: A private, fee-for-service provider of in-home special education, life-skills and community support in the London area, listed by the London District Catholic School Board under London-Middlesex. It works with clients "from teenagers to adults" on academic and everyday skills, regulation and independence — and, unusually, "We also teach strategies to the family members and caretakers who love and care for our clients", which is a caregiver-training offer you rarely see priced and published. Community Supports and Special Education Supports are $60 for 60 minutes; a KTEA-3 academic achievement assessment is $450 for the short form or $750 for the long form. There is a free consultation to start. ⚠ Nothing is published about how far they will travel, so a family outside London should ask whether in-person service is offered before booking — the online option is the part that genuinely reaches the whole area.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -3413,7 +3413,7 @@ LOCAL RESOURCES
   resource_id: loc_special_olympics_london
   name: Special Olympics Ontario — London Community
   short_name: Special Olympics London
-  plain_language_summary: The London community club of Special Olympics Ontario — year-round sport training and competition for people with an intellectual disability, with its own posted sport calendar. To join as a NEW athlete, use Special Olympics Ontario's provincial athlete-registration portal: it asks for contact information for TWO people who can help in an emergency, and the terms must be signed by the athlete's le […]
+  plain_language_summary: The London community club of Special Olympics Ontario — year-round sport training and competition for people with an intellectual disability, with its own posted sport calendar. To join as a NEW athlete, use Special Olympics Ontario's provincial athlete-registration portal: it asks for contact information for TWO people who can help in an emergency, and the terms must be signed by the athlete's legal guardian. If you have taken part with Special Olympics Ontario before, do NOT fill in that form — contact your Community to re-register instead. ⚠ Fees and age ranges are not published at the London level, so ask; 519-455-3323.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -3430,7 +3430,7 @@ LOCAL RESOURCES
   resource_id: loc_mcsn
   name: Middlesex Children's Services Network (MCSN)
   short_name: MCSN
-  plain_language_summary: A County planning table, not a service — service providers meeting to coordinate children's services across Middlesex County. There is nothing here for a family to apply to. The one family-facing fact is that membership is open: "The Network will consist of any organization, agency or individual with a mandate and/or interest in the provision of service and/or the well-being of children and their […]
+  plain_language_summary: A County planning table, not a service — service providers meeting to coordinate children's services across Middlesex County. There is nothing here for a family to apply to. The one family-facing fact is that membership is open: "The Network will consist of any organization, agency or individual with a mandate and/or interest in the provision of service and/or the well-being of children and their families residing in Middlesex County" — so a parent advocate could in principle sit at a service-system planning table. Contact through the County: 519-434-7321.
   resource_type: community_hub
   jurisdiction: local_on
   geography_type: custom

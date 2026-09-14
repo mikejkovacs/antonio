@@ -472,7 +472,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   is_means_tested: true
   means_tested_on: family
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: ⚠ THE DISABILITY TEST IS RECEIPT-BASED, NOT DTC-BASED — the row previously had this backwards, and no York town publishes DTC eligibility on its own. All nine were loaded 2026-08-20. THE TEST: receipt of ODSP, Social Assistance Reform Act disability amounts, or GAINS for the Disabled — PLUS, in Whitchurch-Stouffville, Newmarket, Markham and Aurora, you must ALSO be eligible to claim the disability amount under the Income Tax Act (the DTC). Income must be $23,000 or less for one person, $40,000 or less for a family of two or more. […]
+  diagnosis_gate_notes: ⚠ THE DISABILITY TEST IS RECEIPT-BASED, NOT DTC-BASED — the row previously had this backwards, and no York town publishes DTC eligibility on its own. All nine were loaded 2026-08-20. THE TEST: receipt of ODSP, Social Assistance Reform Act disability amounts, or GAINS for the Disabled — PLUS, in Whitchurch-Stouffville, Newmarket, Markham and Aurora, you must ALSO be eligible to claim the disability amount under the Income Tax Act (the DTC). Income must be $23,000 or less for one person, $40,000 or less for a family of two or more. THREE FORMULATIONS, and the wording varies by town: CONJUNCTIVE (receipt AND DTC) in Whitchurch-Stouffville, Newmarket, Markham and — on its FORM only, its page publishes no test at all — Aurora; RECEIPT-ONLY in East Gwillimbury, Georgina, Richmond Hill and King; and CATEGORY LABEL ONLY, with no test on the page, in Aurora, King and Vaughan. ⛔ A family that is DTC-eligible but NOT receiving ODSP, SARA disability amounts or GAINS will be refused in all nine towns — check your own town's page or form before assuming you qualify or do not. ⭐ THE 55-64 FALLBACK, and it is exactly for the family this row used to mis-advise: the regional application also carries a PARTIAL deferral for a 'Low-Income Senior' aged 55 to 64 — age and income only, NO disability test — where a reassessment-year increase exceeds $100. It is inside our population and it is a route no one has told them about. Do not model it as a disability stream. The 65+ full stream is out of V1 scope; the disability stream has no age floor.
   typical_annual_value_notes: The benefit is the deferred portion of the annual property-tax INCREASE (Regional, local and Provincial portions), not a fixed payout. Interest-free; repaid in full on sale or transfer of title, except a transfer to a spouse. ⚠ TWO LIMITS THE ROW PREVIOUSLY MISSED: East Gwillimbury, Richmond Hill and Aurora all publish that 'The amount of the tax deferral may be registered as a lien against the owner's property' — a lien shows on a title search and affects refinancing, which is not the same fact as 'repay on sale'. And East Gwillimbury, Newmarket, Markham, Richmond Hill and Aurora publish a ceiling: 'The cumulative amount of the deferred and outstanding taxes (including interest) cannot exceed 75% of the assessed value of the property.'
   application_lifecycle: annual
   renewal_interval_years: 1
@@ -555,7 +555,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   is_means_tested: true
   means_tested_on: income
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: Three covered populations, verbatim from the December 2025 Handbook: 'Ontario Works adult participants (18 and over) - Ontario Disability Support Program (ODSP) dependent adults (18 and over) - Eligible non-Social Assistance recipients (Non-SARS)'. THE OPEN DOOR, verbatim from the Region's practitioner page, read live 2026-08-20 (quoted as published, with no hyphen in 'Low income'): 'Low income residents not receiving social assistance who are ineligible or waiting to be deemed eligible for CDCP may apply for coverage through the York Region Ontario Works Adult Dental Program.' No diagnosis gate. […]
+  diagnosis_gate_notes: Three covered populations, verbatim from the December 2025 Handbook: 'Ontario Works adult participants (18 and over) - Ontario Disability Support Program (ODSP) dependent adults (18 and over) - Eligible non-Social Assistance recipients (Non-SARS)'. THE OPEN DOOR, verbatim from the Region's practitioner page, read live 2026-08-20 (quoted as published, with no hyphen in 'Low income'): 'Low income residents not receiving social assistance who are ineligible or waiting to be deemed eligible for CDCP may apply for coverage through the York Region Ontario Works Adult Dental Program.' No diagnosis gate. The disability-gated sub-benefit is the Dental Special Care Plan, which is 'limited to Ontario Disability Support Program (ODSP) and Assistance for Children with Severe Disabilities (ACSD) clients'. Ages 18-64: children 0-17 go to Healthy Smiles Ontario, 65+ to the Ontario Seniors Dental Care Program.
   typical_annual_value_notes: Treatment billed against York's own fee schedules; no annual dollar cap is published. Dentures are authorized once every five years, 'if required', with prior approval needed to replace earlier. Lab caps: $250 per new denture, $150 for repairs, relines or rebase, $30 polishing. NOT COVERED, verbatim from the Handbook's exclusion list: 'Anaesthesia services (General Anaesthetics, Deep Sedation or IV Sedation)'.
   application_lifecycle: periodic
   overview_url, apply_url: https://www.york.ca/support/ontario-works/financial-assistance-and-other-benefits
@@ -607,7 +607,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   is_means_tested: true
   means_tested_on: ontario_works_receipt
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: Receipt of Ontario Works in York Region, plus each benefit's own trigger. GUIDE DOG (Directive 7.7, 'October 2018', Updated 2026-04-14), verbatim: 'Each member of the benefit unit who, due to a disability, has a specially trained dog certified for use as a guide, hearing or service dog by an accredited training facility is eligible for an amount of $84 per month to assist with the costs for the routine care of the dog' — note it is per MEMBER of the benefit unit, not per dog. Verification: 'a certificate from the training facility or a registration card from the Ministry of the Attorney General'. […]
+  diagnosis_gate_notes: Receipt of Ontario Works in York Region, plus each benefit's own trigger. GUIDE DOG (Directive 7.7, 'October 2018', Updated 2026-04-14), verbatim: 'Each member of the benefit unit who, due to a disability, has a specially trained dog certified for use as a guide, hearing or service dog by an accredited training facility is eligible for an amount of $84 per month to assist with the costs for the routine care of the dog' — note it is per MEMBER of the benefit unit, not per dog. Verification: 'a certificate from the training facility or a registration card from the Ministry of the Attorney General'. MEDICAL TRANSPORTATION (Directive 7.2 Health benefits, Updated 2026-04-14 — NOT 7.7), verbatim: costs 'exceed $15 per benefit unit in a given month'; personal vehicle '40 cents in the rest of Ontario' (York is rest-of-Ontario); 'A monthly payment equivalent to a transportation pass can be issued if the participant is required to attend on-going appointments'; costs 'may include the cost of meals and accommodation en route'. Also mandatory in 7.2 and equally unpublished by York: 'The 25% consumer contribution for an assistive device is paid' and 'The costs for batteries and repairs for mobility devices such as wheelchairs are paid', in both cases 'if these costs are not otherwise reimbursed'.
   typical_annual_value_notes: Guide dog benefit $84/month per qualifying benefit-unit member ($1,008/year). Medical transportation is reimbursement above a $15/month floor, at 40 cents/km for a personal vehicle. The ADP 25% consumer contribution and mobility-device batteries and repairs are paid at cost. York publishes no figure for any of them.
   application_lifecycle: ongoing_reimbursement
   overview_url: https://www.york.ca/support/ontario-works/financial-assistance-and-other-benefits
@@ -734,7 +734,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   is_means_tested: true
   means_tested_on: income_and_assets
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: The public page says only 'Require financial help*' with the footnote 'This will be assessed by York Region staff'. What that footnote MEANS is in the Region's 51-page standards document, and exists nowhere public — verbatim: applicants must 'Be at least 18 years of age - Require supervision in activities of daily living - Not be eligible for long-term care - Not have assets valued at greater than TEN THOUSAND DOLLARS ($10,000.00) or exceed allowable asset limits under the Ontario Works Act or the Ontario Disability Support Program Act... […]
+  diagnosis_gate_notes: The public page says only 'Require financial help*' with the footnote 'This will be assessed by York Region staff'. What that footnote MEANS is in the Region's 51-page standards document, and exists nowhere public — verbatim: applicants must 'Be at least 18 years of age - Require supervision in activities of daily living - Not be eligible for long-term care - Not have assets valued at greater than TEN THOUSAND DOLLARS ($10,000.00) or exceed allowable asset limits under the Ontario Works Act or the Ontario Disability Support Program Act... - Not have an income that is greater than the amount determined in accordance with the following formula: Per Diem Rate x Number of Days in Month + Personal Allowance'; and either 'Have a physical, and/or developmental disability, and/or mental health diagnosis, documented by a medical doctor using the Medical Report (Appendix B-10)' or 'Be a frail and/or elderly person'. ⚠ THE $10,000 IS DATED, NOT CURRENT: it is the Region's 2021-22 standards figure (document served /CreationDate 2022-07-05, appendix forms EDOCS#9024697, December 2021). A family with $10,001 in savings is ineligible and nothing public says so. ⛔ NEVER SHIP A PER-DIEM OR PERSONAL-ALLOWANCE FIGURE — neither is published anywhere, and the income test is defined in terms of both.
   typical_annual_value_notes: A subsidised room-and-board placement in one of the listed homes; the resident contributes from income and keeps a personal allowance. Neither the per diem the Region pays nor the personal allowance is published — both are on the phone ledger, and the income test cannot be worked out without them.
   application_lifecycle: one_time
   overview_url, apply_url, contact_url: https://www.york.ca/support/housing/housing-supports
@@ -802,7 +802,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: physical_disability|mental_health|any
-  diagnosis_gate_notes: Three streams, verbatim: ABI Program — 'For adults 18 years and older, living with the effects of an acquired brain injury'; Aphasia Program — 'For adults 18 years and older living with aphasia or related communication disorders'; The Club — 'adults over the age of 18 who live with enhanced cognitive impairments and physical disabilities'. ⚠ THE EXCLUSIONS ARE THE REAL ELIGIBILITY, verbatim: 'Individuals are not eligible if they require the following: Two-person transfers - Extensive assistance with personal care (e.g., changing incontinence products, personal cleansing during toileting, consistent one-on-one support requirements, assistance with eating etc.) - Management of severe disinhibited behaviours or disruptive agitation - Management of any behaviours that are threatening to other […]
+  diagnosis_gate_notes: Three streams, verbatim: ABI Program — 'For adults 18 years and older, living with the effects of an acquired brain injury'; Aphasia Program — 'For adults 18 years and older living with aphasia or related communication disorders'; The Club — 'adults over the age of 18 who live with enhanced cognitive impairments and physical disabilities'. ⚠ THE EXCLUSIONS ARE THE REAL ELIGIBILITY, verbatim: 'Individuals are not eligible if they require the following: Two-person transfers - Extensive assistance with personal care (e.g., changing incontinence products, personal cleansing during toileting, consistent one-on-one support requirements, assistance with eating etc.) - Management of severe disinhibited behaviours or disruptive agitation - Management of any behaviours that are threatening to other clients or staff', plus 'The use of restraints and isolation are not allowed within the Adult Day Programs.' A family whose relative needs a two-person transfer or incontinence care will be refused, and should know that before the assessment.
   typical_annual_value_notes: Verbatim: 'Each program has a daily fee for service. Subsidies are available for qualified participants upon intake.' No figure and no subsidy criteria are published anywhere — the fee is on the phone ledger and is deliberately not guessed here.
   application_lifecycle: periodic
   overview_url, eligibility_url, apply_url, contact_url: https://www.york.ca/health/seniors-services/adult-day-programs
@@ -914,7 +914,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: physical_disability|any
-  diagnosis_gate_notes: ⚠ THE HOUSEHOLD GATES DIFFER TOWN BY TOWN AND EACH TOWN'S OWN SENTENCE IS ON ITS OWN ROW — paraphrase loses the answer, so read the town's row, not this one. What is true across them: the test is usually applied to EVERYONE in the household, not to the person with the disability, and the age at which another person in the house counts as able-bodied is different everywhere — Georgina 12, Aurora 16, Newmarket 18, Markham 60. Markham's 60 is the only age-60 floor in York and its medical route covers ages 12 to 60, squarely in our population. East Gwillimbury's wording is the narrowest of the nine — 'a permanent physical disability' — and neither adjective may be softened. […]
+  diagnosis_gate_notes: ⚠ THE HOUSEHOLD GATES DIFFER TOWN BY TOWN AND EACH TOWN'S OWN SENTENCE IS ON ITS OWN ROW — paraphrase loses the answer, so read the town's row, not this one. What is true across them: the test is usually applied to EVERYONE in the household, not to the person with the disability, and the age at which another person in the house counts as able-bodied is different everywhere — Georgina 12, Aurora 16, Newmarket 18, Markham 60. Markham's 60 is the only age-60 floor in York and its medical route covers ages 12 to 60, squarely in our population. East Gwillimbury's wording is the narrowest of the nine — 'a permanent physical disability' — and neither adjective may be softened. Newmarket is the only one that is means-tested as well, and its disability route runs on ODSP receipt rather than an income document.
   typical_annual_value_notes: Free in every town that clears, with two exceptions that matter to a household budget: Aurora charges a $200 non-refundable fee per household, and East Gwillimbury pays a $150 grant instead of clearing, capped at 75 grants and paid only after the resident has hired and paid a contractor. Newmarket's service is free but capped at 100 approved applicants, first come first served.
   application_lifecycle: annual
   renewal_interval_years: 1
@@ -1100,7 +1100,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   is_means_tested: true
   means_tested_on: low_income_or_senior_or_physical_disability
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: TWO ROUTES, verbatim from the Town's programme page, loaded 2026-08-20: 'Seniors (65 years or older) who demonstrate a financial limitation' — proof of age plus an Income Tax Assessment Notice showing 'income of $23,000 or less' for one person or '$40,000 or less' for a family of two or more; and 'Person with a disability that demonstrates a financial limitation. Must provide one of the following information: Ontario Disability Support Program (ODSP) Or in receipt of disability amounts under the Social Assistance Reform Act'. ⭐ The disability route needs NO income document — ODSP receipt IS the financial test. […]
+  diagnosis_gate_notes: TWO ROUTES, verbatim from the Town's programme page, loaded 2026-08-20: 'Seniors (65 years or older) who demonstrate a financial limitation' — proof of age plus an Income Tax Assessment Notice showing 'income of $23,000 or less' for one person or '$40,000 or less' for a family of two or more; and 'Person with a disability that demonstrates a financial limitation. Must provide one of the following information: Ontario Disability Support Program (ODSP) Or in receipt of disability amounts under the Social Assistance Reform Act'. ⭐ The disability route needs NO income document — ODSP receipt IS the financial test. ⚠ THE WHOLE-HOUSEHOLD GATE, verbatim: 'All applicants must confirm there are no able-bodied persons aged 18 or older in the dwelling capable of clearing snow.' A disabled parent living with a healthy 18-year-old does not qualify.
   typical_annual_value_notes: Free to the approved applicant, but rationed: 'a maximum of 100 approved applications on a first come, first serve basis'. Service level is about 75% of each residential driveway, with residual snow left on the apron and boulevard.
   application_lifecycle: annual
   renewal_interval_years: 1
@@ -1273,7 +1273,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   is_means_tested: true
   means_tested_on: household_income
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: ⭐ THE DISABILITY DOOR INVERTS THE USUAL RULE, verbatim from york.ca, read 2026-08-20: 'Parents/caregivers must have a need during child care hours due to: Being employed Attending an educational or training program Having an exceptional circumstance (in child or parent) such as a physical or social/emotional need that requires the child to be in child care.' Everywhere else the family needs a job to get child care; here the need can be the disability itself, in EITHER the child or the parent. The Region publishes a matching form on the same page — 'Form CCS 6: Verification for Need for Child Care - Special Needs, Significant Risk or Exceptional Circumstances' (york.ca/media/100431/download). […]
+  diagnosis_gate_notes: ⭐ THE DISABILITY DOOR INVERTS THE USUAL RULE, verbatim from york.ca, read 2026-08-20: 'Parents/caregivers must have a need during child care hours due to: Being employed Attending an educational or training program Having an exceptional circumstance (in child or parent) such as a physical or social/emotional need that requires the child to be in child care.' Everywhere else the family needs a job to get child care; here the need can be the disability itself, in EITHER the child or the parent. The Region publishes a matching form on the same page — 'Form CCS 6: Verification for Need for Child Care - Special Needs, Significant Risk or Exceptional Circumstances' (york.ca/media/100431/download). Base eligibility, verbatim: 'Live in York Region Have children younger than 13 years of age File their income tax return every year Meet financial eligibility requirements of the provincial income test.' Not eligible: temporary residents with no requirement to file taxes in Canada; tourists, visitors and people under an active deportation or exclusion order or arrest warrant.
   typical_annual_value_notes: Income limits published on the page, 2026-08-20: 2 persons $43,000 - 3 $53,000 - 4 $61,000 - 5 $68,000 - 6 $74,500 - 7 $80,500. The daily parent fee comes off the provincial income test and the Region publishes a calculator. Full-day care is subsidised for infants, toddlers and preschoolers; families with school-age children (ages 3.8 to 12) get before/after school care on instructional days plus full days on PA days and school breaks where the child is enrolled year-round.
   application_lifecycle: annual
   renewal_interval_years: 1
@@ -1298,7 +1298,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: Eligibility, verbatim from the Region's own intake form (form 23-2056): 'Households must: Reside in a Housing York Inc. building; Consent to service and participate in service plans.' NO age limit and NO income test — the tenancy is the gate. Disability hook, verbatim: supports offered 'when managing situations, such as: Mental health concerns; Complex family dynamics; Tenant conflict; System navigation; Eviction prevention; Hoarding, clutter, housekeeping', and from the brochure 'Advocating for client needs, including for physical and mental health supports'. […]
+  diagnosis_gate_notes: Eligibility, verbatim from the Region's own intake form (form 23-2056): 'Households must: Reside in a Housing York Inc. building; Consent to service and participate in service plans.' NO age limit and NO income test — the tenancy is the gate. Disability hook, verbatim: supports offered 'when managing situations, such as: Mental health concerns; Complex family dynamics; Tenant conflict; System navigation; Eviction prevention; Hoarding, clutter, housekeeping', and from the brochure 'Advocating for client needs, including for physical and mental health supports'. ⚠ THE REGION'S OWN BOUNDARY, verbatim, and it stops a wrong referral: 'People with severe primary mental health diagnosis may be better served by a mental health case manager or healthcare provider.' That route is YSSN Streamlined Access.
   typical_annual_value_notes: Free.
   application_lifecycle: ongoing_reimbursement
   overview_url, apply_url, contact_url: https://www.york.ca/health/seniors-services/support-services-seniors-and-housing-residents
@@ -1321,7 +1321,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: ⚠ NO DISABILITY GATE AND NO DISABILITY PROSE — this row is carried because the SERVICE is benefits navigation for households that overwhelmingly include disabled members, not because the programme names disability. Eligibility, verbatim from the Region's intake form (23-2056): 'Households must: Live in York Region; Not receive Ontario Works; Have financial or program navigation concerns; Consent to service.' ⚠ THE CATCHMENT CONTRADICTS ITSELF ACROSS THE REGION'S OWN TWO SOURCES AND IT IS NOT RESOLVED: the web page says the service is for 'individuals and families who live in community housing across York Region'; the intake form says only 'Live in York Region', with no housing condition. That difference decides whether a private-market York family with a disabled member can use it. […]
+  diagnosis_gate_notes: ⚠ NO DISABILITY GATE AND NO DISABILITY PROSE — this row is carried because the SERVICE is benefits navigation for households that overwhelmingly include disabled members, not because the programme names disability. Eligibility, verbatim from the Region's intake form (23-2056): 'Households must: Live in York Region; Not receive Ontario Works; Have financial or program navigation concerns; Consent to service.' ⚠ THE CATCHMENT CONTRADICTS ITSELF ACROSS THE REGION'S OWN TWO SOURCES AND IT IS NOT RESOLVED: the web page says the service is for 'individuals and families who live in community housing across York Region'; the intake form says only 'Live in York Region', with no housing condition. That difference decides whether a private-market York family with a disabled member can use it. Ask on the phone; do not assume either.
   typical_annual_value_notes: Free.
   application_lifecycle: ongoing_reimbursement
   overview_url, apply_url, contact_url: https://www.york.ca/health/seniors-services/support-services-seniors-and-housing-residents
@@ -1390,7 +1390,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: intellectual_disability|developmental_disability|autism
-  diagnosis_gate_notes: ⚠⚠ THE BOARD CONTRADICTS ITSELF AND BOTH SIDES ARE CARRIED HERE. Its web page says a candidate has 'an identification of a Mild Intellectual Disability or Developmental Disability or Autism'. Its own PEAK brochure PDF says 'Identified with an Intellectual Disability or Autism'. 'Developmental Disability' is on the page and not in the brochure, so a student identified with a Developmental Disability but not an Intellectual Disability qualifies on one board source and not the other. DO NOT PICK A SIDE — name the conflict and send the family to the school to settle it. […]
+  diagnosis_gate_notes: ⚠⚠ THE BOARD CONTRADICTS ITSELF AND BOTH SIDES ARE CARRIED HERE. Its web page says a candidate has 'an identification of a Mild Intellectual Disability or Developmental Disability or Autism'. Its own PEAK brochure PDF says 'Identified with an Intellectual Disability or Autism'. 'Developmental Disability' is on the page and not in the brochure, so a student identified with a Developmental Disability but not an Intellectual Disability qualifies on one board source and not the other. DO NOT PICK A SIDE — name the conflict and send the family to the school to settle it. ⚠ THE FUNCTIONAL SCREEN TRAVELS WITH THE ELIGIBILITY, verbatim from the brochure: 'Entering the last two years of secondary school, able to work and transit independently.' A student who needs a support person or door-to-door transit is excluded by that sentence, whatever their identification says. ⚠ The two sources also differ on hours: the page says '4-5 hours per day 5 days per week', the brochure says 'four hours per day and four or five days a week'.
   typical_annual_value_notes: No fee — it is part of the student's school program.
   application_lifecycle: annual
   overview_url, contact_url: https://www2.yrdsb.ca/student-support/special-education/work-experience-program
@@ -1533,7 +1533,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   is_gateway: true
   is_means_tested: false
   eligible_diagnosis_categories: sensory
-  diagnosis_gate_notes: DEAF AND HARD OF HEARING, verbatim: 'Diagnosis of permanent hearing loss in one or both ears ranging from mild to profound, confirmed by a qualified clinical audiologist with a recent supporting audiological assessment; The CELF-5 Language Battery has been administered ... with the Core Language, Receptive Language Index, and/or Expressive Language Index at 70 or below within a 90% confidence level.' BLIND AND LOW VISION, verbatim: 'An eye report completed by an ophthalmologist or an optometrist which indicates: a visual acuity of 20/70 or less in the better eye after correction; a visual field of 20 degrees or less; any progressive eye disease; Cortical Visual Impairment (CVI) ... requires alternative format(s), rather than conventional print, to access the curriculum ... […]
+  diagnosis_gate_notes: DEAF AND HARD OF HEARING, verbatim: 'Diagnosis of permanent hearing loss in one or both ears ranging from mild to profound, confirmed by a qualified clinical audiologist with a recent supporting audiological assessment; The CELF-5 Language Battery has been administered ... with the Core Language, Receptive Language Index, and/or Expressive Language Index at 70 or below within a 90% confidence level.' BLIND AND LOW VISION, verbatim: 'An eye report completed by an ophthalmologist or an optometrist which indicates: a visual acuity of 20/70 or less in the better eye after correction; a visual field of 20 degrees or less; any progressive eye disease; Cortical Visual Impairment (CVI) ... requires alternative format(s), rather than conventional print, to access the curriculum ... large print, e-text, braille.'
   typical_annual_value_notes: No dollar value — this is the gate to in-board Hearing Program and Services and Vision Programs and Services, to Specialist Blind/Low Vision Teachers and Deaf/Hard of Hearing Consultants, and to Specialized Equipment Allocation claims for amplification and FM systems, electronic magnifiers and communication aids.
   application_lifecycle: one_time
   overview_url, eligibility_url, contact_url: https://www.ycdsb.ca/programs-services/special-education/
@@ -1971,7 +1971,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF YORK
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: The gate is not a diagnosis and not an age — it is holding a valid Ontario Accessible Parking Permit, issued by the Ministry of Transportation through ServiceOntario on a physician's, nurse practitioner's, occupational therapist's, physiotherapist's or chiropractor's certification. No York municipality issues its own permit, and none of the three privileges asks for anything beyond the provincial permit — no residency test, no application, no registration with the town. ⚠ THE PRIVILEGE STOPS AT THE TOWN LINE: the same permit that exempts a driver from a three-hour limit in Richmond Hill exempts them from nothing in Markham, Newmarket, Vaughan, Georgina, King or Whitchurch-Stouffville. […]
+  diagnosis_gate_notes: The gate is not a diagnosis and not an age — it is holding a valid Ontario Accessible Parking Permit, issued by the Ministry of Transportation through ServiceOntario on a physician's, nurse practitioner's, occupational therapist's, physiotherapist's or chiropractor's certification. No York municipality issues its own permit, and none of the three privileges asks for anything beyond the provincial permit — no residency test, no application, no registration with the town. ⚠ THE PRIVILEGE STOPS AT THE TOWN LINE: the same permit that exempts a driver from a three-hour limit in Richmond Hill exempts them from nothing in Markham, Newmarket, Vaughan, Georgina, King or Whitchurch-Stouffville. ⚠ Aurora's is a PLACE, not a rule — five marked spaces downtown — so it does not help a family anywhere else in Aurora.
   typical_annual_value_low: 0
   typical_annual_value_notes: No town charges for the privilege and the provincial permit is free from ServiceOntario, so the dollar value is entirely in fines not paid and trips that become possible — nowhere in York is paid parking waived for permit holders. The downside risk is large and worth naming: misuse or a missing permit draws $350 in Richmond Hill, a $425 administrative penalty in Aurora, $300 in Georgina, and up to $5,000 in Markham and Vaughan under the Highway Traffic Act, with the permit seized.
   application_lifecycle: one_time
@@ -2171,7 +2171,7 @@ LOCAL RESOURCES
   resource_id: loc_karis
   name: Karis Disability Services
   short_name: Karis (formerly Christian Horizons)
-  plain_language_summary: Karis Disability Services (formerly Christian Horizons) supports adults 18 and over with a developmental disability — supportive living, community participation and employment supports — across most of southern Ontario, including Toronto, York, Simcoe, Halton, Peel and Hamilton. […]
+  plain_language_summary: Karis Disability Services (formerly Christian Horizons) supports adults 18 and over with a developmental disability — supportive living, community participation and employment supports — across most of southern Ontario, including Toronto, York, Simcoe, Halton, Peel and Hamilton. Funded supports are arranged through Developmental Services Ontario; community day and recreation activities are booked and paid for directly through MyCommunityHub, and Passport funding can be used.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2265,7 +2265,7 @@ LOCAL RESOURCES
   resource_id: loc_ctn_simcoe_york
   name: Children's Treatment Network of Simcoe York (CTNSY)
   short_name: CTN Simcoe York
-  plain_language_summary: CTN is the children's treatment network for York Region and Simcoe County — rehab, diagnostic and autism-diagnosis services for kids and youth. Its SmartStart Hub is a single front door, and its Coordinated Service Planning builds one 'Single Plan of Care' for a child with complex needs — this is the children's service-navigation a York family is most likely pointed to. […]
+  plain_language_summary: CTN is the children's treatment network for York Region and Simcoe County — rehab, diagnostic and autism-diagnosis services for kids and youth. Its SmartStart Hub is a single front door, and its Coordinated Service Planning builds one 'Single Plan of Care' for a child with complex needs — this is the children's service-navigation a York family is most likely pointed to. It also leads autism intake for the York Simcoe Autism Network.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: ctc_region
@@ -2357,7 +2357,7 @@ LOCAL RESOURCES
   resource_id: loc_cilt
   name: Centre for Independent Living in Toronto (CILT)
   short_name: CILT
-  plain_language_summary: CILT is where you apply for attendant care in Toronto and York Region. Its Attendant Service Application Centre (ASAC) is the single front door — one application covers every attendant-service agency in both regions, so you do not apply to each agency separately, and CILT keeps the shared waiting list. CILT also runs Direct Funding, the Ontario program that pays you to hire your own attendants. […]
+  plain_language_summary: CILT is where you apply for attendant care in Toronto and York Region. Its Attendant Service Application Centre (ASAC) is the single front door — one application covers every attendant-service agency in both regions, so you do not apply to each agency separately, and CILT keeps the shared waiting list. CILT also runs Direct Funding, the Ontario program that pays you to hire your own attendants. Read the gate before you invest time: attendant services here are for people 16 and older with a permanent physical disability who can direct their own care and have an OHIP card. Despite the words 'Independent Living' in the name, this is not the route for someone whose disability is only developmental.
   resource_type: program_administrator
   jurisdiction: local_on
   geography_type: custom
@@ -2374,7 +2374,7 @@ LOCAL RESOURCES
   resource_id: loc_jvs_toronto
   name: JVS Toronto
   short_name: JVS Toronto
-  plain_language_summary: JVS Toronto helps people with disabilities find and keep work. Most of its disability employment services are free and government-funded, including streams for people on ODSP and a six-month project with a paid work placement for adults 18 to 30 on the autism spectrum. […]
+  plain_language_summary: JVS Toronto helps people with disabilities find and keep work. Most of its disability employment services are free and government-funded, including streams for people on ODSP and a six-month project with a paid work placement for adults 18 to 30 on the autism spectrum. One program is different: the year-long RiseAbility skills program is fee-paying and the fees published on its own pages are large — $10,000 to $25,000 — while another JVS page lists the same program as free. Ask about cost first, on 416-787-1151, before you plan around it.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2391,7 +2391,7 @@ LOCAL RESOURCES
   resource_id: loc_aptus
   name: Aptus Treatment Centre
   short_name: Aptus
-  plain_language_summary: Aptus supports children and adults with developmental disabilities and complex needs, including dual diagnosis, across Toronto and York Region — supported living homes, day programs and clinical services. Important right now: Aptus is in a legal strike, and as of its last update the school programs and the adult day program at Samor Road are closed. Supported living is still running. […]
+  plain_language_summary: Aptus supports children and adults with developmental disabilities and complex needs, including dual diagnosis, across Toronto and York Region — supported living homes, day programs and clinical services. Important right now: Aptus is in a legal strike, and as of its last update the school programs and the adult day program at Samor Road are closed. Supported living is still running. Call 416-633-5775 to check what is open before you plan around it.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2407,7 +2407,7 @@ LOCAL RESOURCES
   resource_id: loc_meta_centre
   name: Meta Centre
   short_name: Meta Centre
-  plain_language_summary: Meta Centre has supported people with developmental disabilities, dual diagnoses and multiple disabilities across the GTA for forty years. Its respite runs in Toronto as well as Vaughan — Saturdays at 401 Champagne Drive, a Tuesday and Thursday evening social club, one Sunday a month, and holiday, March break and summer camps. […]
+  plain_language_summary: Meta Centre has supported people with developmental disabilities, dual diagnoses and multiple disabilities across the GTA for forty years. Its respite runs in Toronto as well as Vaughan — Saturdays at 401 Champagne Drive, a Tuesday and Thursday evening social club, one Sunday a month, and holiday, March break and summer camps. This is the one respite door in Toronto you can phone directly without a Developmental Services Ontario file: call Nicole Corasaniti at 416-736-0199 ext. 337 and ask for an intake. Fees are not published, so ask about cost on the same call.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2424,7 +2424,7 @@ LOCAL RESOURCES
   resource_id: loc_york_eis
   name: York Region Early Intervention Services
   short_name: York EIS
-  plain_language_summary: York Region delivers children's disability services directly, with its own staff and its own offices — infant and child development, inclusion support in child care, neonatal follow-up and autism sibling monitoring, all at no cost. One number reaches all of it: the KIDS Line, 1-888-703-KIDS (5437), and you can call it yourself without a referral or a diagnosis. […]
+  plain_language_summary: York Region delivers children's disability services directly, with its own staff and its own offices — infant and child development, inclusion support in child care, neonatal follow-up and autism sibling monitoring, all at no cost. One number reaches all of it: the KIDS Line, 1-888-703-KIDS (5437), and you can call it yourself without a referral or a diagnosis. There are six offices, in Georgina, Markham, Newmarket, Vaughan and two in Richmond Hill — and none in Aurora, King, East Gwillimbury or Whitchurch-Stouffville, which is worth knowing before you plan a trip.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: region
@@ -2441,7 +2441,7 @@ LOCAL RESOURCES
   resource_id: loc_oh_athome_york
   name: Ontario Health atHome — Central (the branch serving York Region and south Simcoe)
   short_name: OH atHome Central (York + south Simcoe)
-  plain_language_summary: Government-funded home care — nursing, personal support, therapy at home, and school health support services. One branch, Central, covers all of York Region AND the south-Simcoe municipalities of Bradford West Gwillimbury, New Tecumseth and Adjala-Tosorontio; its offices are in Markham, Newmarket and North York, and Newmarket is the closest one to the south-Simcoe towns. […]
+  plain_language_summary: Government-funded home care — nursing, personal support, therapy at home, and school health support services. One branch, Central, covers all of York Region AND the south-Simcoe municipalities of Bradford West Gwillimbury, New Tecumseth and Adjala-Tosorontio; its offices are in Markham, Newmarket and North York, and Newmarket is the closest one to the south-Simcoe towns. You never need to work out which office is yours; call 1-833-515-1234 and the line routes you to the nearest one. Anyone can make a referral with your consent, including you. This is also the body a francophone family can ask for French service from — it is designated under the French Language Services Act with no limit on which of its services that covers.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: oh_athome_region
@@ -2458,7 +2458,7 @@ LOCAL RESOURCES
   resource_id: loc_yssn_streamlined_access
   name: YSSN Streamlined Access (York Region mental health, addictions and dual diagnosis)
   short_name: YSSN Streamlined Access
-  plain_language_summary: Streamlined Access is York Region's single door to adult mental health, addictions and dual-diagnosis services — one intake instead of applying to agency after agency. It serves people 16 and over in York Region and South Simcoe, and it names dual diagnosis (mental illness together with a developmental disability) explicitly, which very little else in York does. […]
+  plain_language_summary: Streamlined Access is York Region's single door to adult mental health, addictions and dual-diagnosis services — one intake instead of applying to agency after agency. It serves people 16 and over in York Region and South Simcoe, and it names dual diagnosis (mental illness together with a developmental disability) explicitly, which very little else in York does. Call 289-340-0348 or 1-844-660-6602, weekdays 8:30am to 8:30pm.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: region
@@ -2474,7 +2474,7 @@ LOCAL RESOURCES
   resource_id: loc_mod_york
   name: March of Dimes Canada — York Region
   short_name: March of Dimes York
-  plain_language_summary: March of Dimes Canada is one of only two organisations that actually deliver attendant services in York Region, and it is also a disability-designated employment services provider here. Its York base is on Yonge Street in Richmond Hill, with a second attendant-services site in Newmarket. […]
+  plain_language_summary: March of Dimes Canada is one of only two organisations that actually deliver attendant services in York Region, and it is also a disability-designated employment services provider here. Its York base is on Yonge Street in Richmond Hill, with a second attendant-services site in Newmarket. Attendant services are not applied for here — they go through one application at CILT — but this is who shows up.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: region
@@ -2491,7 +2491,7 @@ LOCAL RESOURCES
   resource_id: loc_participation_house_markham
   name: Participation House Markham
   short_name: Participation House Markham
-  plain_language_summary: Participation House Markham is home to more than 100 adults with disabilities in York Region — three group homes and four assisted-living buildings in Markham. The thing families get wrong is that there are two different doors: assisted living is applied for through the attendant-services application at CILT, and the group homes are not. […]
+  plain_language_summary: Participation House Markham is home to more than 100 adults with disabilities in York Region — three group homes and four assisted-living buildings in Markham. The thing families get wrong is that there are two different doors: assisted living is applied for through the attendant-services application at CILT, and the group homes are not. Ask which one you are asking about before you fill anything in. Call 905-294-1008.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: region
@@ -2524,7 +2524,7 @@ LOCAL RESOURCES
   resource_id: loc_routes_cc
   name: Routes Connecting Communities (York Region community transportation)
   short_name: Routes CC
-  plain_language_summary: Routes Connecting Communities drives York Region residents who cannot use a regular bus or a taxi because of money, a physical condition or a mental health condition — and, unusually for this kind of service, it publishes no age requirement at all, so it is not a seniors-only programme. […]
+  plain_language_summary: Routes Connecting Communities drives York Region residents who cannot use a regular bus or a taxi because of money, a physical condition or a mental health condition — and, unusually for this kind of service, it publishes no age requirement at all, so it is not a seniors-only programme. It will travel up to a 160 km round trip, so out-of-region medical appointments are in scope, and fee help is available if money is the barrier. The catch is timing: rides have to be booked by 4pm on Wednesday for the following week. It is not a service you can use for an appointment booked at short notice. There is one accessible van, wheelchair passengers must bring a caregiver, and chairs wider than 28 inches cannot be carried.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: region
@@ -2537,7 +2537,7 @@ LOCAL RESOURCES
   resource_id: loc_chats
   name: CHATS — Community and Home Assistance to Seniors (York Region)
   short_name: CHATS
-  plain_language_summary: CHATS is York Region's community support agency — transportation, meals and in-home help. Two things a caregiver needs to know before counting on it. First, its own eligibility is not 'over 55': it is people over 55 AND adults who cannot use other publicly funded transportation because of physical or other barriers, so a younger disabled adult is not automatically excluded. […]
+  plain_language_summary: CHATS is York Region's community support agency — transportation, meals and in-home help. Two things a caregiver needs to know before counting on it. First, its own eligibility is not 'over 55': it is people over 55 AND adults who cannot use other publicly funded transportation because of physical or other barriers, so a younger disabled adult is not automatically excluded. Second, the wheelchair rule is the opposite of how it is usually reported: CHATS has no wheelchair service in York UNLESS the trip is going somewhere York's own paratransit does not serve. That exception is the whole answer — it makes CHATS the option for the out-of-region specialist appointment, which is exactly the hard trip.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: region
@@ -2551,7 +2551,7 @@ LOCAL RESOURCES
   resource_id: loc_csviamonde_specialed_york
   name: Conseil scolaire Viamonde — Education specialisee (York Region)
   short_name: CS Viamonde (York)
-  plain_language_summary: CS Viamonde is the French-language PUBLIC school board, and its territory includes York Region — but its York footprint is small: two schools, both in Richmond Hill. Special education runs through the CIPR (the French equivalent of the IPRC) and a PEI (the individual education plan). There is no Viamonde office in York, so the school itself is your contact. […]
+  plain_language_summary: CS Viamonde is the French-language PUBLIC school board, and its territory includes York Region — but its York footprint is small: two schools, both in Richmond Hill. Special education runs through the CIPR (the French equivalent of the IPRC) and a PEI (the individual education plan). There is no Viamonde office in York, so the school itself is your contact. If you are comparing the two French boards: Viamonde publishes nothing disability-specific for the transition to work, and MonAvenir does.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: school_board
@@ -2567,7 +2567,7 @@ LOCAL RESOURCES
   resource_id: loc_cscmonavenir_specialed_york
   name: Conseil scolaire catholique MonAvenir — Education specialisee (York Region)
   short_name: CSC MonAvenir (York)
-  plain_language_summary: CSC MonAvenir is the French-language CATHOLIC school board, and it has the larger French footprint in York: seven schools across five municipalities — Whitchurch-Stouffville, East Gwillimbury, Vaughan, Aurora and Markham. Special education runs through the CIPR (the French IPRC), and the board delivers a Classe d'apprentissage alternatif at Ecole catholique Pape-Francois in Stouffville. […]
+  plain_language_summary: CSC MonAvenir is the French-language CATHOLIC school board, and it has the larger French footprint in York: seven schools across five municipalities — Whitchurch-Stouffville, East Gwillimbury, Vaughan, Aurora and Markham. Special education runs through the CIPR (the French IPRC), and the board delivers a Classe d'apprentissage alternatif at Ecole catholique Pape-Francois in Stouffville. There is no MonAvenir office in York — call the school, or the board's toll-free line 1-877-646-9091.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: school_board
@@ -2583,7 +2583,7 @@ LOCAL RESOURCES
   resource_id: loc_yrdsb_transitions_hub
   name: YRDSB Transitions Hub and Transition Navigators
   short_name: YRDSB Transitions Hub
-  plain_language_summary: York Region District School Board keeps one place for everything about transitions — starting Kindergarten, moving between schools, the daily transitions inside a school day, and the big one, adulthood — with staff it calls Transition Navigators. […]
+  plain_language_summary: York Region District School Board keeps one place for everything about transitions — starting Kindergarten, moving between schools, the daily transitions inside a school day, and the big one, adulthood — with staff it calls Transition Navigators. The reason to know it exists is the email address: transition.strategy@yrdsb.ca reaches the people who do this work, where every other board channel routes you to a general line. It is a navigation surface, not a benefit — there is nothing to apply for.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: school_board
@@ -2599,7 +2599,7 @@ LOCAL RESOURCES
   resource_id: loc_ycdsb_seac
   name: YCDSB Special Education Advisory Committee and its York member associations
   short_name: YCDSB SEAC
-  plain_language_summary: The York Catholic board's Special Education Advisory Committee is made up of parent and community associations, and its own page says members are there as a resource for students with exceptional needs, their parents and guardians, schools, educators and the community. That makes the member list a short, board-vetted directory of places to call. […]
+  plain_language_summary: The York Catholic board's Special Education Advisory Committee is made up of parent and community associations, and its own page says members are there as a resource for students with exceptional needs, their parents and guardians, schools, educators and the community. That makes the member list a short, board-vetted directory of places to call. Five of the bodies on it are York-based disability organisations: Autism Ontario's York representation, Community Living York South, the Down Syndrome Association of York Region, the Learning Disabilities Association of York-Simcoe, and York Hills Centre for Children, Youth and Families. A sixth entry is York Region's own Early Intervention Services, which is the Region, not an association. Email SEACinfo@ycdsb.ca.
   resource_type: advocacy_legal
   jurisdiction: local_on
   geography_type: school_board
@@ -2615,7 +2615,7 @@ LOCAL RESOURCES
   resource_id: loc_kaylas_childrens_centre
   name: Kayla's Children Centre (Thornhill, Vaughan)
   short_name: Kayla's Children Centre
-  plain_language_summary: Kayla's Children Centre in Thornhill is one organisation doing what usually takes five, for children with disabilities and complex medical needs from six weeks old to 21: a licensed daycare and specialised school, an accredited high school, an on-site therapy clinic with physiotherapy, occupational therapy, speech-language pathology and music therapy, early intervention for infants, overnight and […]
+  plain_language_summary: Kayla's Children Centre in Thornhill is one organisation doing what usually takes five, for children with disabilities and complex medical needs from six weeks old to 21: a licensed daycare and specialised school, an accredited high school, an on-site therapy clinic with physiotherapy, occupational therapy, speech-language pathology and music therapy, early intervention for infants, overnight and weekend respite, adapted sports, life skills programs for teens, day and overnight camps, and a hydrotherapy pool — the only fully accessible therapy pool in York Region. It is at 36 Atkinson Avenue, Thornhill L4J 8C9. Call (905) 738-5542 or email office@kaylas.org.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -2632,7 +2632,7 @@ LOCAL RESOURCES
   resource_id: loc_hope_house_hospice
   name: Hope House Community Hospice (Aurora)
   short_name: Hope House Community Hospice
-  plain_language_summary: Hope House is worth knowing about long before anyone is dying. Its caregiver support and bereavement programs are free, you refer yourself, and you do not have to be a client of the hospice to use them. It supports caregivers of all ages, runs a children's grief program called HUUG, and has a service for young caregivers — a group nothing else in this data covers. […]
+  plain_language_summary: Hope House is worth knowing about long before anyone is dying. Its caregiver support and bereavement programs are free, you refer yourself, and you do not have to be a client of the hospice to use them. It supports caregivers of all ages, runs a children's grief program called HUUG, and has a service for young caregivers — a group nothing else in this data covers. Its catchment is King Township, south Aurora and Richmond Hill, but the clause that matters is the next one: people from other parts of York Region are welcome if the programs are not available at their local hospice. So ask, wherever you live. 15105 Yonge Street Unit 105, Aurora L4G 1M3, 905-727-6815.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -2648,7 +2648,7 @@ LOCAL RESOURCES
   resource_id: loc_margaret_bahen_hospice
   name: Margaret Bahen Hospice (Newmarket)
   short_name: Margaret Bahen Hospice
-  plain_language_summary: Margaret Bahen is a residential hospice in Newmarket that also runs visiting hospice services across the area and partners with five community hospice organisations to deliver palliative care and support groups throughout York Region. If you are comparing residences, one number decides a lot: Margaret Bahen works to roughly a three-month prognosis where Hill House works to one month, so they are n […]
+  plain_language_summary: Margaret Bahen is a residential hospice in Newmarket that also runs visiting hospice services across the area and partners with five community hospice organisations to deliver palliative care and support groups throughout York Region. If you are comparing residences, one number decides a lot: Margaret Bahen works to roughly a three-month prognosis where Hill House works to one month, so they are not interchangeable and the right door depends on where things stand. Call 905-967-1500 or email info@myhospice.ca.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: region
@@ -2664,7 +2664,7 @@ LOCAL RESOURCES
   resource_id: loc_hill_house_hospice
   name: Hill House Hospice (Richmond Hill)
   short_name: Hill House Hospice
-  plain_language_summary: Hill House is a residential hospice for adults, and the number that separates it from the other York residence is the prognosis it works to: about one month, where Margaret Bahen works to about three. Neither website spells that out, so a family comparing the two from their web pages alone would get it wrong. Call 905-737-9308. […]
+  plain_language_summary: Hill House is a residential hospice for adults, and the number that separates it from the other York residence is the prognosis it works to: about one month, where Margaret Bahen works to about three. Neither website spells that out, so a family comparing the two from their web pages alone would get it wrong. Call 905-737-9308. One note on the address on the internet: the .ca version of its domain does not exist, and searching it makes the organisation look closed — the live site is hillhousehospice.com.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -2679,7 +2679,7 @@ LOCAL RESOURCES
   resource_id: loc_hospice_georgina
   name: Hospice Georgina (Sutton West)
   short_name: Hospice Georgina
-  plain_language_summary: Hospice Georgina serves the north end of York Region from Sutton West, and it publishes one sentence that nothing else in this data says: there is no fee for services and you do not need an OHIP card. For a family without status, without coverage, or in the gap between coverages, that removes the question that stops most people from calling. […]
+  plain_language_summary: Hospice Georgina serves the north end of York Region from Sutton West, and it publishes one sentence that nothing else in this data says: there is no fee for services and you do not need an OHIP card. For a family without status, without coverage, or in the gap between coverages, that removes the question that stops most people from calling. It also supports bereaved children, which is rare in York. Unit C, PO Box 721, Sutton West L0E 1R0, (905) 722-9333.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -2694,7 +2694,7 @@ LOCAL RESOURCES
   resource_id: loc_hospice_vaughan
   name: Cortellucci Hospice Vaughan
   short_name: Cortellucci Hospice Vaughan
-  plain_language_summary: Cortellucci Hospice Vaughan fills a gap in York's largest city, which had no hospice at all in earlier sweeps of this landscape. It runs a 12-bed residence and a set of community services that start from diagnosis rather than from the last weeks: a personalised care plan, psychosocial and emotional support, in-home social visits, workshops, and wellness activities including yoga, meditation and re […]
+  plain_language_summary: Cortellucci Hospice Vaughan fills a gap in York's largest city, which had no hospice at all in earlier sweeps of this landscape. It runs a 12-bed residence and a set of community services that start from diagnosis rather than from the last weeks: a personalised care plan, psychosocial and emotional support, in-home social visits, workshops, and wellness activities including yoga, meditation and reiki, plus grief and bereavement support through individual counselling, support groups and memorial opportunities. The organisation's own words are that programs and services are provided to people of all ages, free of charge. 9383 Islington Avenue, Vaughan L4H 3G7, 905-850-6266.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -2710,7 +2710,7 @@ LOCAL RESOURCES
   resource_id: loc_evergreen_hospice_markham
   name: Evergreen Hospice (Markham)
   short_name: Evergreen Hospice
-  plain_language_summary: Evergreen Hospice serves Markham and the surrounding area from 5762 Highway 7. Its illness-support programs are open to people of all ages; its bereavement groups are for adults only, which is a real limit for a family with a grieving child. Evergreen also publishes something useful about the wider picture: there are no hospice residences currently operating in Markham, Stouffville or Thornhill — […]
+  plain_language_summary: Evergreen Hospice serves Markham and the surrounding area from 5762 Highway 7. Its illness-support programs are open to people of all ages; its bereavement groups are for adults only, which is a real limit for a family with a grieving child. Evergreen also publishes something useful about the wider picture: there are no hospice residences currently operating in Markham, Stouffville or Thornhill — so if a residence is what you need, you will be travelling. Call 905-472-4128.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -2725,7 +2725,7 @@ LOCAL RESOURCES
   resource_id: loc_bfo_york_region
   name: Bereaved Families of Ontario — York Region
   short_name: BFO York Region
-  plain_language_summary: Bereaved Families of Ontario York Region runs individual and group grief support for adults 18 and over, a separate stream for youth 17 to 24, and groups for people 55 and over. Know the gap before you call: there is no children's stream under 17. For a bereaved child in York the routes are Hope House's HUUG program in Aurora or Hospice Georgina, not this organisation. […]
+  plain_language_summary: Bereaved Families of Ontario York Region runs individual and group grief support for adults 18 and over, a separate stream for youth 17 to 24, and groups for people 55 and over. Know the gap before you call: there is no children's stream under 17. For a bereaved child in York the routes are Hope House's HUUG program in Aurora or Hospice Georgina, not this organisation. The crisis line is 1-855-310-2673.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: region
@@ -2741,7 +2741,7 @@ LOCAL RESOURCES
   resource_id: loc_special_olympics_york
   name: Special Olympics Ontario in York Region — York South and Newmarket & Area (York North)
   short_name: Special Olympics York
-  plain_language_summary: Special Olympics Ontario runs through local communities, and York has two: York South, coordinated by Margaret French, and Newmarket & Area, also called York North, coordinated by Leanne Harding. York South's published catchment names Richmond Hill, Markham, Thornhill, King City and Whitchurch-Stouffville — it does not name Vaughan, and yet York South runs bocce at Maple Community Centre in Vaugha […]
+  plain_language_summary: Special Olympics Ontario runs through local communities, and York has two: York South, coordinated by Margaret French, and Newmarket & Area, also called York North, coordinated by Leanne Harding. York South's published catchment names Richmond Hill, Markham, Thornhill, King City and Whitchurch-Stouffville — it does not name Vaughan, and yet York South runs bocce at Maple Community Centre in Vaughan. So if you live in Vaughan, do not read the catchment sentence and conclude you are not covered; ask. York South publishes per-sport fees between $15 and $110; York North does not publish its costs. Register through the provincial Athlete Intake Form.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: region
@@ -2757,7 +2757,7 @@ LOCAL RESOURCES
   resource_id: loc_islanders_sledge_hockey
   name: Islanders Sledge Hockey Club (Markham / Thornhill)
   short_name: Islanders Sledge Hockey
-  plain_language_summary: The Islanders Sledge Hockey Club has been running since 1986 out of the R. J. Clatworthy Arena in Markham, and in its own words it is open to players of all ages, genders and abilities — one of very few adapted sport options in York with no age ceiling. One thing to expect: there is no club phone number. […]
+  plain_language_summary: The Islanders Sledge Hockey Club has been running since 1986 out of the R. J. Clatworthy Arena in Markham, and in its own words it is open to players of all ages, genders and abilities — one of very few adapted sport options in York with no age ceiling. One thing to expect: there is no club phone number. The only way in is a web form, and the club says it will call you back within two business days. Cost is not published, so ask when they call.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -2771,7 +2771,7 @@ LOCAL RESOURCES
   resource_id: loc_chs_newmarket
   name: Canadian Hearing Services — Newmarket (York Region)
   short_name: CHS Newmarket
-  plain_language_summary: Canadian Hearing Services has a clinic on Yonge Street in Newmarket for hearing tests, hearing-aid consultations and follow-up, Monday to Friday. Two things decide whether it is affordable: THE HEARING TEST IS FREE ONLY AT 55 AND OVER — under 55 it costs $80, which is most of the people we serve — and TESTING STARTS AT AGE 5, not at any age. […]
+  plain_language_summary: Canadian Hearing Services has a clinic on Yonge Street in Newmarket for hearing tests, hearing-aid consultations and follow-up, Monday to Friday. Two things decide whether it is affordable: THE HEARING TEST IS FREE ONLY AT 55 AND OVER — under 55 it costs $80, which is most of the people we serve — and TESTING STARTS AT AGE 5, not at any age. CHS's wider services (counselling, ASL classes, interpreting, employment support) are organisational rather than necessarily delivered from this room, so ask when you book. No referral needed.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipality

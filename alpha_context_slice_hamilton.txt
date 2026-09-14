@@ -740,7 +740,7 @@ LOCAL PROGRAMS — HAMILTON
   is_means_tested: true
   means_tested_on: low_income_or_senior_or_physical_disability
   eligible_diagnosis_categories: physical_disability
-  diagnosis_gate_notes: "PHYSICAL disability" — the City's own narrowing, verbatim: "If you own your home and are a senior, have a physical disability or are running your household on a low income, firefighters will come to your home and either replace your batteries or fully install the correct number of smoke and/or carbon monoxide alarms for your home, free of charge." DO NOT WRITE "a disability": this is the second City programme gated on physical disability specifically (the other is prog_hamilton_snow_clearing_subsidy). A developmental or psychiatric disability alone is not obviously covered — though the low-income door is open to anyone. […]
+  diagnosis_gate_notes: "PHYSICAL disability" — the City's own narrowing, verbatim: "If you own your home and are a senior, have a physical disability or are running your household on a low income, firefighters will come to your home and either replace your batteries or fully install the correct number of smoke and/or carbon monoxide alarms for your home, free of charge." DO NOT WRITE "a disability": this is the second City programme gated on physical disability specifically (the other is prog_hamilton_snow_clearing_subsidy). A developmental or psychiatric disability alone is not obviously covered — though the low-income door is open to anyone. The companion smoke-alarm page does add a design point worth surfacing: "Make sure your smoke and CO alarms meet the needs of all your family members, including those with sensory or physical disabilities."
   typical_annual_value_notes: Free — alarms and installation both, "free of charge".
   application_lifecycle: one_time
   overview_url, eligibility_url, contact_url: https://www.hamilton.ca/home-neighbourhood/emergency-services/fire-department/fire-safety-education-public-events-and
@@ -922,7 +922,7 @@ LOCAL PROGRAMS — HAMILTON
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: physical_disability
-  diagnosis_gate_notes: TWO LEGS THAT DISAGREE, and both are carried rather than one being silently picked. Red Book, verbatim: "Open to all adults with a permanent physical disability." AbleLiving's OWN site is broader and does NOT say permanent: "Community Outreach Services is designed to support individuals to live at home safely by providing essential, non-medical, personal support services for older adults and persons with disabilities on a scheduled basis." ** THE REAL GATE IS SELF-DIRECTION and it appears only on the own site: "Clients living in their own home, living in the community, must be able to direct their care needs and/or have an alternative support person or resource as a backup support if needed." A person who cannot direct their own care and has nobody to do it for them is not eligible. […]
+  diagnosis_gate_notes: TWO LEGS THAT DISAGREE, and both are carried rather than one being silently picked. Red Book, verbatim: "Open to all adults with a permanent physical disability." AbleLiving's OWN site is broader and does NOT say permanent: "Community Outreach Services is designed to support individuals to live at home safely by providing essential, non-medical, personal support services for older adults and persons with disabilities on a scheduled basis." ** THE REAL GATE IS SELF-DIRECTION and it appears only on the own site: "Clients living in their own home, living in the community, must be able to direct their care needs and/or have an alternative support person or resource as a backup support if needed." A person who cannot direct their own care and has nobody to do it for them is not eligible. That sentence matters more than "permanent physical disability" and the Red Book does not carry it.
   typical_annual_value_notes: Red Book Fee: None — no charge for the funded stream. AbleLiving's directory record adds "Varies per program" at the organisation level, and a separate fee-for-service option exists; confirm which stream you are being offered.
   application_lifecycle: one_time
   overview_url, eligibility_url: https://ableliving.org/programs/
@@ -1843,7 +1843,7 @@ LOCAL PROGRAMS — HAMILTON
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: mental_health
-  diagnosis_gate_notes: INCLUSION: 18 or older, living in Ontario, needing help with anxiety, stress or worry, feeling down or hopeless, panic attacks, traumatic memories and flashbacks, social anxiety, phobias, or obsessive thoughts. ⚠⚠ THE EXCLUSION LIST IS DECISION-CHANGING AND MUST TRAVEL WITH THE ROW — "OSP will not meet your needs if:" you are in crisis, currently self-harming, have an addiction, have had mania or psychosis in the last 12 months, have an untreated eating or personality disorder, are actively suicidal or attempted suicide in the past six months, or "YOU HAVE MODERATE OR SEVERE COGNITIVE IMPAIRMENT." That last one lands on our population: someone with an intellectual disability and co-occurring anxiety would be turned away at screening. […]
+  diagnosis_gate_notes: INCLUSION: 18 or older, living in Ontario, needing help with anxiety, stress or worry, feeling down or hopeless, panic attacks, traumatic memories and flashbacks, social anxiety, phobias, or obsessive thoughts. ⚠⚠ THE EXCLUSION LIST IS DECISION-CHANGING AND MUST TRAVEL WITH THE ROW — "OSP will not meet your needs if:" you are in crisis, currently self-harming, have an addiction, have had mania or psychosis in the last 12 months, have an untreated eating or personality disorder, are actively suicidal or attempted suicide in the past six months, or "YOU HAVE MODERATE OR SEVERE COGNITIVE IMPAIRMENT." That last one lands on our population: someone with an intellectual disability and co-occurring anxiety would be turned away at screening. HONEST SCOPE: adults 18+ with anxiety or depression AND WITHOUT moderate or severe cognitive impairment.
   typical_annual_value_notes: Free. Verbatim: "provides access to free, evidence-based psychotherapy and related approaches for individuals 18+ with depression, anxiety and anxiety-related concerns". Free publicly funded psychotherapy WITH REAL SELF-REFERRAL is rare and high-value.
   application_lifecycle: one_time
   overview_url: https://www.ospwest.ca/locations
@@ -3064,7 +3064,7 @@ LOCAL RESOURCES
   resource_id: loc_karis
   name: Karis Disability Services
   short_name: Karis (formerly Christian Horizons)
-  plain_language_summary: Karis Disability Services (formerly Christian Horizons) supports adults 18 and over with a developmental disability — supportive living, community participation and employment supports — across most of southern Ontario, including Toronto, York, Simcoe, Halton, Peel and Hamilton. […]
+  plain_language_summary: Karis Disability Services (formerly Christian Horizons) supports adults 18 and over with a developmental disability — supportive living, community participation and employment supports — across most of southern Ontario, including Toronto, York, Simcoe, Halton, Peel and Hamilton. Funded supports are arranged through Developmental Services Ontario; community day and recreation activities are booked and paid for directly through MyCommunityHub, and Passport funding can be used.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -3415,7 +3415,7 @@ LOCAL RESOURCES
   resource_id: loc_hamilton_public_library
   name: Hamilton Public Library
   short_name: HPL
-  plain_language_summary: Hamilton's library board — 23 branches and a Bookmobile — with a genuinely maintained accessibility layer: service animals welcome, automatic doors, elevators, a hearing loop, wheelchair-accessible catalogue and checkout stations, magnifiers, text enlargers and C-Pen reading pens. Any library document can be provided in large print or another accessible format on request. […]
+  plain_language_summary: Hamilton's library board — 23 branches and a Bookmobile — with a genuinely maintained accessibility layer: service animals welcome, automatic doors, elevators, a hearing loop, wheelchair-accessible catalogue and checkout stations, magnifiers, text enlargers and C-Pen reading pens. Any library document can be provided in large print or another accessible format on request. It also publishes branch-level accessibility outages as dated alerts, so you can check before you travel. Two things you can apply for sit underneath it: the Home Library Service and CELA.
   resource_type: community_hub
   jurisdiction: local_on
   geography_type: municipal
@@ -3432,7 +3432,7 @@ LOCAL RESOURCES
   resource_id: loc_hamilton_housing_help_centre
   name: Hamilton Housing Help Centre
   short_name: Housing Help Centre
-  plain_language_summary: 119 Main Street East, 905-526-8100. This is where the City sends low-income and ODSP recipients living in the community to apply for the Housing Emergency Fund — rent arrears, last month's rent, utility arrears. It also does tenant and landlord support, the Ontario Electricity Support Program, a bed bug portal, rental listings and newcomer support, and it hands out Access to Housing application fo […]
+  plain_language_summary: 119 Main Street East, 905-526-8100. This is where the City sends low-income and ODSP recipients living in the community to apply for the Housing Emergency Fund — rent arrears, last month's rent, utility arrears. It also does tenant and landlord support, the Ontario Electricity Support Program, a bed bug portal, rental listings and newcomer support, and it hands out Access to Housing application forms. One exception to know: if you are on ODSP and staying in an emergency shelter, the City routes you to Housing Services at 350 King Street East instead, not here.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: municipal
@@ -3447,7 +3447,7 @@ LOCAL RESOURCES
   resource_id: loc_hric
   name: Hamilton Regional Indian Centre
   short_name: HRIC
-  plain_language_summary: An urban Indigenous centre in Hamilton since 1972, at 34 Ottawa Street North, 905-548-9593. For Indigenous community members it is a formal door into the City's Housing Emergency Fund — the City routes people here by name. It also runs housing and outreach programs, children's and family programs, and an Indigenous Community Mental Health Program offering individual sessions and virtual sharing ci […]
+  plain_language_summary: An urban Indigenous centre in Hamilton since 1972, at 34 Ottawa Street North, 905-548-9593. For Indigenous community members it is a formal door into the City's Housing Emergency Fund — the City routes people here by name. It also runs housing and outreach programs, children's and family programs, and an Indigenous Community Mental Health Program offering individual sessions and virtual sharing circles; you can self-refer for the healing and wellness stream by calling and asking for a Healing and Wellness Coordinator.
   resource_type: community_hub
   jurisdiction: local_on
   geography_type: municipal
@@ -3464,7 +3464,7 @@ LOCAL RESOURCES
   resource_id: loc_epilepsy_sco
   name: Epilepsy South Central Ontario
   short_name: Epilepsy SCO
-  plain_language_summary: The epilepsy organisation that serves Hamilton — free education, seizure first aid training, counselling and peer groups for adults, child and youth support including training for teachers and camp leaders, a Youth Empowerment Program, day camps for children with epilepsy, and HOBSCOTCH, an eight-week memory and attention course. There is a dedicated Hamilton phone line: 289-639-8393. […]
+  plain_language_summary: The epilepsy organisation that serves Hamilton — free education, seizure first aid training, counselling and peer groups for adults, child and youth support including training for teachers and camp leaders, a Youth Empowerment Program, day camps for children with epilepsy, and HOBSCOTCH, an eight-week memory and attention course. There is a dedicated Hamilton phone line: 289-639-8393. It has no Hamilton office — the offices are elsewhere — so call the Hamilton line rather than travelling anywhere.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -3480,7 +3480,7 @@ LOCAL RESOURCES
   resource_id: loc_hamilton_urban_core_chc
   name: Hamilton Urban Core Community Health Centre
   short_name: Hamilton Urban Core CHC
-  plain_language_summary: A community health centre at 430 Cannon Street East, 905-522-3233 — primary care with wrap-around supports, and no roster requirement. Its HART Hub is a walk-in access point for mental health, substance use and social supports: no appointment, no ID, no referral. That is the door at 430 Cannon Street East. […]
+  plain_language_summary: A community health centre at 430 Cannon Street East, 905-522-3233 — primary care with wrap-around supports, and no roster requirement. Its HART Hub is a walk-in access point for mental health, substance use and social supports: no appointment, no ID, no referral. That is the door at 430 Cannon Street East. The Residential Treatment and Recovery Program at 276 Aberdeen Avenue is part of the same hub but has no walk-in access — do not turn up there.
   resource_type: community_hub
   jurisdiction: local_on
   geography_type: municipal
@@ -3496,7 +3496,7 @@ LOCAL RESOURCES
   resource_id: loc_ascy
   name: Affiliated Services for Children and Youth (ASCY)
   short_name: ASCY
-  plain_language_summary: The agency that delivers three provincial early-identification programmes for Hamilton children: Early Words preschool speech and language, the Blind-Low Vision Early Intervention Program, and the Central South Infant Hearing Program. Parents can refer their own child through ascy.ca/intake. […]
+  plain_language_summary: The agency that delivers three provincial early-identification programmes for Hamilton children: Early Words preschool speech and language, the Blind-Low Vision Early Intervention Program, and the Central South Infant Hearing Program. Parents can refer their own child through ascy.ca/intake. Their catchments are NOT the same — Early Words is Hamilton only, while Blind-Low Vision and Infant Hearing also serve Niagara, Brant and Haldimand-Norfolk. Main office 905-574-6876.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -3514,7 +3514,7 @@ LOCAL RESOURCES
   resource_id: loc_sciontario_hamilton
   name: Spinal Cord Injury Ontario — Hamilton and Region
   short_name: SCIO Hamilton
-  plain_language_summary: A real regional office inside the Regional Rehabilitation Centre at 300 Wellington Street North, for adults 16 and over with a spinal cord injury. Free. Service navigation (practical help and advocacy from injury through rehab into the community), peer support, and employment services. […]
+  plain_language_summary: A real regional office inside the Regional Rehabilitation Centre at 300 Wellington Street North, for adults 16 and over with a spinal cord injury. Free. Service navigation (practical help and advocacy from injury through rehab into the community), peer support, and employment services. The peer program explicitly matches FAMILY MEMBERS as well as the person who was injured — so it is a door for the caregiver too. Medical and self-referrals both accepted: hamilton@sciontario.org or 1-877-422-1112.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -3807,7 +3807,7 @@ LOCAL RESOURCES
   resource_id: loc_young_caregivers
   name: Young Caregivers Association
   short_name: Young Caregivers
-  plain_language_summary: Support, counselling and — unusually — WEEKLY RESPITE for young carers aged 5 to 25: children and teenagers looking after a family member with an illness or disability. Its Powerhouse programme covers summer camp, weekly respite, life skills, group and individual counselling, teen and young-adult programmes, and Powerhouse in Schools, delivered with Niagara school boards since 2014. […]
+  plain_language_summary: Support, counselling and — unusually — WEEKLY RESPITE for young carers aged 5 to 25: children and teenagers looking after a family member with an illness or disability. Its Powerhouse programme covers summer camp, weekly respite, life skills, group and individual counselling, teen and young-adult programmes, and Powerhouse in Schools, delivered with Niagara school boards since 2014. Route by the young carer's age: ages 5-12 in Niagara, 905-932-4708; ages 12-25 in Niagara and virtual, 289-241-2701; counselling in Niagara and virtual, 905-708-4351. In person the service runs from one office in St. Catharines, so for a family in Wainfleet, West Lincoln, Pelham, Lincoln or Niagara-on-the-Lake the honest answer is virtual, or a drive.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -3822,7 +3822,7 @@ LOCAL RESOURCES
   resource_id: loc_snsc
   name: Southern Network of Specialized Care (SNSC), hosted by Bethesda
   short_name: SNSC
-  plain_language_summary: One of Ontario's Community Networks of Specialized Care, hosted by Bethesda in Thorold and serving Hamilton, Niagara, Brant/Brantford, Haldimand and Norfolk. It supports adults with developmental disabilities who have high support and complex needs — complex support coordination, health care facilitation, urgent response and case resolution, and capacity-building for other agencies. […]
+  plain_language_summary: One of Ontario's Community Networks of Specialized Care, hosted by Bethesda in Thorold and serving Hamilton, Niagara, Brant/Brantford, Haldimand and Norfolk. It supports adults with developmental disabilities who have high support and complex needs — complex support coordination, health care facilitation, urgent response and case resolution, and capacity-building for other agencies. ⚠ Access is normally through Developmental Services Ontario (1-877-376-4674) — "To access these services, contact Developmental Services Ontario" — with ONE exception that matters: the Dual Diagnosis Justice Case Management programme can be reached DIRECTLY on 1-800-789-1773 without going through DSO first.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom

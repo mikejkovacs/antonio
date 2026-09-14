@@ -257,7 +257,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF WATERLOO
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: No diagnostic gate but a hard FUNCTIONAL gate, verbatim: "Participants must be program ready, meaning they can follow staff direction, engage safely in a group setting, and participate in at least 50 percent of program activities with support if needed." And on the camps page: "If your child engages in behaviours at camp that may pose a safety risk to themselves or others, you will be contacted by City of Cambridge staff to discuss support options. This may include removal from the program or providing your own qualified support person." A family whose child has significant behavioural needs must be told this before they register, not after. […]
+  diagnosis_gate_notes: No diagnostic gate but a hard FUNCTIONAL gate, verbatim: "Participants must be program ready, meaning they can follow staff direction, engage safely in a group setting, and participate in at least 50 percent of program activities with support if needed." And on the camps page: "If your child engages in behaviours at camp that may pose a safety risk to themselves or others, you will be contacted by City of Cambridge staff to discuss support options. This may include removal from the program or providing your own qualified support person." A family whose child has significant behavioural needs must be told this before they register, not after. Also verbatim: staff are trained in "program adaptations, behaviour management, First Aid/CPR C & AED, and HIGH FIVE" but "do not provide the same level of support as educational assistants or behaviour therapists."
   typical_annual_value_notes: "Inclusion support is provided by City of Cambridge Inclusion Facilitators at no additional cost. The base camp fee associated with the inclusion support barcode will be applied to your account once enrollment in each specific camp week is completed by our team." CAVEAT, verbatim: "If a kinder or specialty camp with additional fees is selected, those fees must be paid prior to the first day of camp." The base camp fee is still payable — prog_cambridge_activities_for_less and the Region's child care subsidy are the routes that pay it.
   application_lifecycle: annual
   overview_url, eligibility_url, contact_url: https://www.cambridge.ca/resident-services/equity-accessibility/support-accommodations/
@@ -564,10 +564,10 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF WATERLOO
   is_means_tested: true
   means_tested_on: family
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: "The program has limited funding available to assist qualified low to moderate-income households by providing funds to do home repairs and HOME MODIFICATIONS FOR PERSONS WITH DISABILITIES." The income test carries an explicit social-assistance bypass, verbatim: "The total gross income of all household members (including those with disabilities) must be at or below the following amounts based on family size, OR the household receives Ontario Works or Ontario Disability Support Program financial support as the households' sole source of income." And: "If applicable, for households with disabled members, they can deduct the applicable Canada Revenue Agency (C.R.A.) tax credit for Persons with Disabilities, for the previous year (line 316 or 318)." NO AGE FLOOR OR CEILING anywhere in the fact […]
+  diagnosis_gate_notes: "The program has limited funding available to assist qualified low to moderate-income households by providing funds to do home repairs and HOME MODIFICATIONS FOR PERSONS WITH DISABILITIES." The income test carries an explicit social-assistance bypass, verbatim: "The total gross income of all household members (including those with disabilities) must be at or below the following amounts based on family size, OR the household receives Ontario Works or Ontario Disability Support Program financial support as the households' sole source of income." And: "If applicable, for households with disabled members, they can deduct the applicable Canada Revenue Agency (C.R.A.) tax credit for Persons with Disabilities, for the previous year (line 316 or 318)." NO AGE FLOOR OR CEILING anywhere in the fact sheet — this is a homeowner test, not an age test. Ownership test: "Own a home in Waterloo Region as your sole and principal residence (cannot own other property; including a cottage or have partial ownership of a property) with a maximum value of $600,000."
   typical_annual_value_low: 5000
   typical_annual_value_high: 25000
-  typical_annual_value_notes: ⚠ THE CEILING IS CONTESTED BETWEEN TWO FIRST-PARTY SOURCES AND WE SHIP BOTH QUOTES, NOT A NUMBER. Region web page: "You may qualify for up to $25,000 in forgivable loans to keep your home in good repair OR install accessibility features." Fact sheet: "There is a maximum of $25,000 per dwelling for homeowner repairs as a fully forgivable loan AND/OR up to $25,000 for eligible accessibility modifications for persons with disabilities (PLEASE NOTE: the maximum funding limits may be subject to change)." The fact sheet's own worked examples treat $25,000 as "the current maximum" ("$25,000 current maximum - $10,000 RRAP = $15,000") and describe a $26,000 project as already requiring a mortgage on title. DO NOT SHIP a ~$50,000 combined figure — that was the finder's arithmetic, not anyone's published number. A $5,000 non-repayable grant portion sits INSIDE the accessibility maximum. […]
+  typical_annual_value_notes: ⚠ THE CEILING IS CONTESTED BETWEEN TWO FIRST-PARTY SOURCES AND WE SHIP BOTH QUOTES, NOT A NUMBER. Region web page: "You may qualify for up to $25,000 in forgivable loans to keep your home in good repair OR install accessibility features." Fact sheet: "There is a maximum of $25,000 per dwelling for homeowner repairs as a fully forgivable loan AND/OR up to $25,000 for eligible accessibility modifications for persons with disabilities (PLEASE NOTE: the maximum funding limits may be subject to change)." The fact sheet's own worked examples treat $25,000 as "the current maximum" ("$25,000 current maximum - $10,000 RRAP = $15,000") and describe a $26,000 project as already requiring a mortgage on title. DO NOT SHIP a ~$50,000 combined figure — that was the finder's arithmetic, not anyone's published number. A $5,000 non-repayable grant portion sits INSIDE the accessibility maximum. FORGIVENESS IS NOT ALL-OR-NOTHING: a 10%-per-year depreciation schedule over ten years, with the fact sheet's own worked example — a $26,000 loan, house sold in year 6, 60% depreciated, $10,400 repayable. Promissory note for loans of $25,000 or less; mortgage on title above that.
   application_lifecycle: annual
   overview_url: https://www.regionofwaterloo.ca/programs-and-services/employment-and-financial-supports/financial-support-for-renters-and-homeowners/funding-for-home-repairs/
   amount_url, eligibility_url: https://www.regionofwaterloo.ca/media/z4lmvbaj/docs_admin-4195350-v3-or_ontario_renovates_-_fact_sheet.pdf
@@ -755,7 +755,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF WATERLOO
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: physical_disability|developmental_disability
-  diagnosis_gate_notes: Verbatim: "Have a developmental or physical disability. Require a specialized seating and mobility system that includes a: Supportive seating system, Specialized stroller system, Manual wheelchair, Power wheelchair, and/or Scooter." AGE: "your child or youth (until they have completed high school)" — 0 to end of secondary school, so no numeric age_max. Explicit hand-off at the top of the page: "Seating and Mobility Services for adult or young adults (those who have completed high school) contact the Assistive Devices Programs (ADP) for a list of ADP authorizers in your area." THREE ADP CONDITIONS the finder's row omitted, all from KidsAbility's vendor-list PDF: Ontario residency PLUS a valid OHIP card; the device must be needed for A MINIMUM OF SIX MONTHS; and "devices primarily used for s […]
+  diagnosis_gate_notes: Verbatim: "Have a developmental or physical disability. Require a specialized seating and mobility system that includes a: Supportive seating system, Specialized stroller system, Manual wheelchair, Power wheelchair, and/or Scooter." AGE: "your child or youth (until they have completed high school)" — 0 to end of secondary school, so no numeric age_max. Explicit hand-off at the top of the page: "Seating and Mobility Services for adult or young adults (those who have completed high school) contact the Assistive Devices Programs (ADP) for a list of ADP authorizers in your area." THREE ADP CONDITIONS the finder's row omitted, all from KidsAbility's vendor-list PDF: Ontario residency PLUS a valid OHIP card; the device must be needed for A MINIMUM OF SIX MONTHS; and "devices primarily used for sports, employment, or educational purposes are not eligible" — that last one is a live trap for a family seeking a chair for school.
   typical_annual_value_notes: ⚠ THE COST CLAIM IS TRUE BUT WAS ATTACHED TO THE WRONG PAGE — "75%" returns 0 hits on the seating-and-mobility page. Its actual source is KidsAbility's own ADP vendor-list PDF: "The ADP typically funds up to 75% of the approved device cost, while the remaining 25% is the client's responsibility, payable directly to the vendor" and "Individuals receiving Assistance for Children with Severe Disabilities, Ontario Works or Ontario Disability Support Program, may be eligible for full (100%) coverage." No fee is charged for the clinic itself. Equipment repairs are the client's cost and are arranged directly with the vendor.
   application_lifecycle: ongoing_reimbursement
   overview_url, eligibility_url, apply_url, contact_url: https://www.kidsability.ca/programs-services/seating-and-mobility/
@@ -982,7 +982,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF WATERLOO
   is_means_tested: true
   means_tested_on: family
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: Eligibility, verbatim: "You may be eligible for help at a free tax clinic if [you] are a current client of the Region of Waterloo Community Services Department, you have a modest income and a simple tax situation. Client of Community Services... means that you are accessing services through any of the following programs: Child Care Subsidy - R of W Employment Services - Waterloo Region Housing - On Housing Waitlist - ONTARIO WORKS - ONTARIO DISABILITY SUPPORT PROGRAM - Sunnyside Home or Supportive Housing - Emergency Shelters or Outreach." The documents list includes "Copy of CRA letter of Determination for Disability Tax Credit" — the clinic expects and handles DTC-determined returns — and "simple tax situation" includes "benefits such as Canada Pension Plan, DISABILITY INSURANCE, employm […]
+  diagnosis_gate_notes: Eligibility, verbatim: "You may be eligible for help at a free tax clinic if [you] are a current client of the Region of Waterloo Community Services Department, you have a modest income and a simple tax situation. Client of Community Services... means that you are accessing services through any of the following programs: Child Care Subsidy - R of W Employment Services - Waterloo Region Housing - On Housing Waitlist - ONTARIO WORKS - ONTARIO DISABILITY SUPPORT PROGRAM - Sunnyside Home or Supportive Housing - Emergency Shelters or Outreach." The documents list includes "Copy of CRA letter of Determination for Disability Tax Credit" — the clinic expects and handles DTC-determined returns — and "simple tax situation" includes "benefits such as Canada Pension Plan, DISABILITY INSURANCE, employment insurance, and social assistance."
   typical_annual_value_notes: Free. ⚠ DO NOT SHIP THE 2025 INCOME TABLE OR THE 2025 DATES — the Region has published a fresh sheet each year (2022, 2024 and 2025 editions exist) and the figures change.
   application_lifecycle: annual
   renewal_interval_years: 1
@@ -1007,7 +1007,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF WATERLOO
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: Verbatim from the Region: "When you are diagnosed with dementia before you are 65, it is called young onset dementia. To support the unique needs of persons living with this dementia, the Region created a social group called Young Onset Dementia Association (YODA)." ⚠ A FULL ELIGIBILITY SCREEN IS PUBLISHED AND IT IS RESTRICTIVE, from the Region's own booking record: the person must be "diagnosed before the age of 65 with a dementia"; be "in the early stages of memory loss"; be "independent with Activities of Daily Living, and able to self manage medications"; must NOT be exit-seeking; must NOT be living in a congregate care setting; and there must be a "local emergency contact who is able to pick-up... […]
+  diagnosis_gate_notes: Verbatim from the Region: "When you are diagnosed with dementia before you are 65, it is called young onset dementia. To support the unique needs of persons living with this dementia, the Region created a social group called Young Onset Dementia Association (YODA)." ⚠ A FULL ELIGIBILITY SCREEN IS PUBLISHED AND IT IS RESTRICTIVE, from the Region's own booking record: the person must be "diagnosed before the age of 65 with a dementia"; be "in the early stages of memory loss"; be "independent with Activities of Daily Living, and able to self manage medications"; must NOT be exit-seeking; must NOT be living in a congregate care setting; and there must be a "local emergency contact who is able to pick-up... within 45 minutes." A family whose relative needs personal care or wanders does NOT qualify — the finder's row implied they did. age_max 65 records the diagnosis-age gate, not a discharge age.
   typical_annual_value_notes: "The cost is $21.00 per day. Subsidies are available to those who qualify." ⚠ Both sides quoted: the wwhealthline record 209327 (updated 2026-02-17) says "$20 per day"; the Region's own page says $21.00. Carry the Region's figure — the index is stale on the fee, and a $1/day error compounds over a three-day-a-week programme.
   application_lifecycle: ongoing_reimbursement
   overview_url, amount_url, eligibility_url, apply_url, contact_url: https://www.regionofwaterloo.ca/programs-and-services/seniors-and-long-term-care/community-programs-for-older-adults/dementia-programs/
@@ -1149,7 +1149,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF WATERLOO
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: ⚠ READ HONESTLY: THE HOOK IS FUNCTIONAL, NOT DIAGNOSTIC, and it is a PRIORITY RULE rather than an eligibility gate. Verbatim: "What if I can't physically get to my designated program? The Food Bank is pleased to offer a hamper delivery service. To request support through our hamper delivery service, call our Centralized Food Assistance Outreach line at 519.743.5576 extension 340 or email needfood@thefoodbank.ca. Please note that PRIORITY IS GIVEN TO HOUSEHOLDS THAT ARE PHYSICALLY UNABLE TO VISIT A PROGRAM IN PERSON." And on the locker: "Note: Priority is given to households that are unable to access food hampers during regular hours." There is no ODSP clause and no disability category. Carry it as food delivery for people who cannot get there, not as a disability programme. […]
+  diagnosis_gate_notes: ⚠ READ HONESTLY: THE HOOK IS FUNCTIONAL, NOT DIAGNOSTIC, and it is a PRIORITY RULE rather than an eligibility gate. Verbatim: "What if I can't physically get to my designated program? The Food Bank is pleased to offer a hamper delivery service. To request support through our hamper delivery service, call our Centralized Food Assistance Outreach line at 519.743.5576 extension 340 or email needfood@thefoodbank.ca. Please note that PRIORITY IS GIVEN TO HOUSEHOLDS THAT ARE PHYSICALLY UNABLE TO VISIT A PROGRAM IN PERSON." And on the locker: "Note: Priority is given to households that are unable to access food hampers during regular hours." There is no ODSP clause and no disability category. Carry it as food delivery for people who cannot get there, not as a disability programme. No age is stated; the Network serves "children and adults".
   typical_annual_value_notes: Free. Expectation-setting from the page: "Don't be alarmed if some of the items you receive have passed their best before date", and "Many programs also try to consider your household's dietary and cultural needs" — the latter matters for a child on a texture-modified or restricted diet.
   application_lifecycle: ongoing_reimbursement
   overview_url, amount_url, eligibility_url, apply_url, contact_url: https://www.thefoodbank.ca/find-food/
@@ -1170,7 +1170,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF WATERLOO
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: Verbatim: "A vulnerable person is defined as a person who due to medical, cognitive, mental health or physical condition may exhibit patterns of behavior that may pose a danger to that person. Examples of Vulnerable Persons may include persons with autism, dementia, acquired brain injury, cerebral palsy that may cause a person to exhibit atypical behaviours (e.g. wandering, physical instability, inability to communicate, aggression, irrational fear, oversensitivity to sensory stimulus (sounds, lights, touch))." All ages, with a consent rule a caregiver must know, verbatim: "A vulnerable person who is under the age of 16 years must be registered by the parent/guardian. […]
+  diagnosis_gate_notes: Verbatim: "A vulnerable person is defined as a person who due to medical, cognitive, mental health or physical condition may exhibit patterns of behavior that may pose a danger to that person. Examples of Vulnerable Persons may include persons with autism, dementia, acquired brain injury, cerebral palsy that may cause a person to exhibit atypical behaviours (e.g. wandering, physical instability, inability to communicate, aggression, irrational fear, oversensitivity to sensory stimulus (sounds, lights, touch))." All ages, with a consent rule a caregiver must know, verbatim: "A vulnerable person who is under the age of 16 years must be registered by the parent/guardian. Once your child/dependent adult turns 16 THEY WILL NEED TO GIVE THEIR CONSENT to stay on the registry (if they are able to give consent)." The registering adult must be 18 or older. Other legal authority accepted: "a valid and unrevoked authorization or Power of Attorney for Personal Care", or "a court's authorization/appointment or other legal authority pursuant to legislation in Ontario (e.g., Public Guardian and Trustee)." The FAQ adds the complementary route: "In addition to individuals registering themselves, the parent/legal guardian, or other legal authority of a vulnerable person may voluntarily register an individual who is unable to do so or give consent."
   typical_annual_value_notes: Free — "open to anyone, free of charge."
   application_lifecycle: annual
   renewal_interval_years: 1
@@ -1604,8 +1604,8 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF WATERLOO
   is_means_tested: true
   means_tested_on: family
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: No diagnosis gate on the general list. THREE DISABILITY-RELEVANT DOORS: (1) WHEELCHAIR ACCESSIBLE UNIT — "If you need a wheelchair accessible unit, also fill out the Medical Form and submit it with your application" (rowcas-form-f014). (2) TERMINALLY ILL PRIORITY — "If you or someone you live with has been medically diagnosed with a terminal illness and have a life expectancy of two years or less, you can apply for terminally ill status"; needs the housing application, the Request for Terminally Ill Priority form and the Medical Form. (3) ADDITIONAL BEDROOM — "If you require an additional bedroom for one of the reasons listed on the application your doctor must fill in a request for additional bedroom form" (rowcas-form-f027). […]
-  typical_annual_value_notes: ⚠⚠ INCOME LIMITS ARE PER-MUNICIPALITY AND WELLESLEY AND WILMOT ARE MUCH LOWER. The Region's table has two columns — "Housing in Wellesley, Wilmot Township" and "Housing in Kitchener, Waterloo, Cambridge, North Dumfries, Woolwich Township". Annual Household Income Limits in force since 1 January 2026: Bachelor $34,500 / $41,500; 1 Bedroom $44,000 / $56,000; 2 Bedrooms $56,000 / $65,500; 3 Bedrooms $42,000 / $71,000; 4+ Bedrooms $50,000 / $83,500. NOTE THIS IS A BUILDING-LOCATION SPLIT ("Housing IN Wellesley, Wilmot"), not an applicant-residence split — it is where you want to live, not where you live now. ⚠ RECORDED AS FOUND: the Wellesley/Wilmot 3-bedroom limit of $42,000 is LOWER than that same column's 2-bedroom limit of $56,000 — an apparent error on the Region's own page. Quote it and flag it; do not silently 'fix' it. […]
+  diagnosis_gate_notes: No diagnosis gate on the general list. THREE DISABILITY-RELEVANT DOORS: (1) WHEELCHAIR ACCESSIBLE UNIT — "If you need a wheelchair accessible unit, also fill out the Medical Form and submit it with your application" (rowcas-form-f014). (2) TERMINALLY ILL PRIORITY — "If you or someone you live with has been medically diagnosed with a terminal illness and have a life expectancy of two years or less, you can apply for terminally ill status"; needs the housing application, the Request for Terminally Ill Priority form and the Medical Form. (3) ADDITIONAL BEDROOM — "If you require an additional bedroom for one of the reasons listed on the application your doctor must fill in a request for additional bedroom form" (rowcas-form-f027). A DOCTOR'S SIGNATURE IS THE GATE, which is the operative fact for a bedroom for equipment or an overnight attendant. ⭐ HOMELESS STATUS COVERS HOSPITAL DISCHARGE — the clause a family arranging a discharge needs: "Are waiting to get out of hospital or another treatment facility, cannot return to your previous residence, and will not be released until you find suitable housing" (rowcas-form-f009).
+  typical_annual_value_notes: ⚠⚠ INCOME LIMITS ARE PER-MUNICIPALITY AND WELLESLEY AND WILMOT ARE MUCH LOWER. The Region's table has two columns — "Housing in Wellesley, Wilmot Township" and "Housing in Kitchener, Waterloo, Cambridge, North Dumfries, Woolwich Township". Annual Household Income Limits in force since 1 January 2026: Bachelor $34,500 / $41,500; 1 Bedroom $44,000 / $56,000; 2 Bedrooms $56,000 / $65,500; 3 Bedrooms $42,000 / $71,000; 4+ Bedrooms $50,000 / $83,500. NOTE THIS IS A BUILDING-LOCATION SPLIT ("Housing IN Wellesley, Wilmot"), not an applicant-residence split — it is where you want to live, not where you live now. ⚠ RECORDED AS FOUND: the Wellesley/Wilmot 3-bedroom limit of $42,000 is LOWER than that same column's 2-bedroom limit of $56,000 — an apparent error on the Region's own page. Quote it and flag it; do not silently 'fix' it. ASSET LIMITS in force since 1 July 2023: $75,000 single, $100,000 for more than one person. ⚠ "Households with incomes near the Household Income Limit... may be too high to qualify for rent-geared-to-income assistance" — being under the limit gets you the list, not the subsidy.
   application_lifecycle: one_time
   overview_url, amount_url, eligibility_url: https://www.regionofwaterloo.ca/programs-and-services/housing-and-shelter/apply-for-community-housing/
   apply_url, action_url: https://waterloo.arcori-istcl.com/waitlist
@@ -2161,7 +2161,7 @@ LOCAL RESOURCES
   resource_id: loc_region_of_waterloo_community_services
   name: Region of Waterloo - Community Services (Welcome Spaces)
   short_name: Region of Waterloo Community Services
-  plain_language_summary: The Region of Waterloo is the service system manager for all seven municipalities: Ontario Works, child care subsidy, community housing and the rent-geared-to-income waiting list, energy and utility help, and the eligibility side of the Affordable Transit Program all run through it. […]
+  plain_language_summary: The Region of Waterloo is the service system manager for all seven municipalities: Ontario Works, child care subsidy, community housing and the rent-geared-to-income waiting list, energy and utility help, and the eligibility side of the Affordable Transit Program all run through it. The in-person doors are the three Welcome Spaces — 150 Main Street, Cambridge; 20 Weber Street East, Kitchener; and 99 Regina Street South, Waterloo — open Monday to Friday 8:30 a.m. to 3:30 p.m. There is no Welcome Space in any township, so a North Dumfries, Wellesley, Wilmot or Woolwich resident phones 519-883-2100 or travels.
   resource_type: program_administrator
   jurisdiction: local_on
   geography_type: cmsm
@@ -2177,7 +2177,7 @@ LOCAL RESOURCES
   resource_id: loc_kidsability
   name: KidsAbility Centre for Child Development
   short_name: KidsAbility
-  plain_language_summary: KidsAbility is the children's treatment centre for Waterloo Region and Guelph-Wellington, with sites in Waterloo, Cambridge and Guelph — speech and language, occupational therapy, physiotherapy, recreation therapy, behaviour support, seating and mobility, augmentative communication, and an autism diagnostic hub. It also runs a free lending library that is open to non-clients. […]
+  plain_language_summary: KidsAbility is the children's treatment centre for Waterloo Region and Guelph-Wellington, with sites in Waterloo, Cambridge and Guelph — speech and language, occupational therapy, physiotherapy, recreation therapy, behaviour support, seating and mobility, augmentative communication, and an autism diagnostic hub. It also runs a free lending library that is open to non-clients. If your child needs a wheelchair or specialized seating, the referral has to come from an occupational therapist. Waterloo site: 500 Hallmark Dr., Waterloo N2K 3P5, 519-886-8886 or 1-888-372-2259.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: ctc_catchment
@@ -2194,7 +2194,7 @@ LOCAL RESOURCES
   resource_id: loc_snrc_snap_waterloo
   name: Special Needs Access Point (SNAP) and the Special Needs Resourcing Collaborative of Waterloo Region
   short_name: SNAP Waterloo Region
-  plain_language_summary: SNAP is the single front door for special-needs support inside licensed child care in Waterloo Region, for children up to 12 who are attending or seeking to enrol in a licensed child care programme. A PARENT CAN REFER DIRECTLY — you do not need the child care centre to do it, though centres and community agencies can refer too. […]
+  plain_language_summary: SNAP is the single front door for special-needs support inside licensed child care in Waterloo Region, for children up to 12 who are attending or seeking to enrol in a licensed child care programme. A PARENT CAN REFER DIRECTLY — you do not need the child care centre to do it, though centres and community agencies can refer too. A SNAP coordinator meets you and your child in person to work out what they qualify for. 519-514-7627 or snap@kwhab.ca. If your child is 0-6 and NOT yet in licensed child care or kindergarten, SNAP is not your door — the Infant and Child Development Program is (icdp@kwhab.ca). The two are exact complements, and separately each one looks like a rejection.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: region
@@ -2210,7 +2210,7 @@ LOCAL RESOURCES
   resource_id: loc_earlyon_waterloo
   name: EarlyON Child and Family Centres - Waterloo Region
   short_name: EarlyON Waterloo Region
-  plain_language_summary: Free drop-in centres for children from birth to age six and the adults who care for them — play-based learning, advice from early childhood professionals, finding out about other services, and meeting other families. There are fourteen active sites and EVERY municipality in the region has one, including all four townships: Kitchener has four, Waterloo two plus a virtual programme, Cambridge one, A […]
+  plain_language_summary: Free drop-in centres for children from birth to age six and the adults who care for them — play-based learning, advice from early childhood professionals, finding out about other services, and meeting other families. There are fourteen active sites and EVERY municipality in the region has one, including all four townships: Kitchener has four, Waterloo two plus a virtual programme, Cambridge one, Ayr (North Dumfries) one, Wellesley one, Baden (Wilmot) one, and Woolwich three — Elmira, Breslau and St. Jacobs. The YMCA of Three Rivers leads delivery and Anishnabeg Outreach operates the Indigenous-led centre. 519-741-8585 ext. 3001 or earlyyearsinfo@ymcathreerivers.org.
   resource_type: community_hub
   jurisdiction: local_on
   geography_type: region
@@ -2226,7 +2226,7 @@ LOCAL RESOURCES
   resource_id: loc_eycc_navigators
   name: Early Years and Child Care (EYCC) Navigators - YMCA of Three Rivers
   short_name: EYCC Navigators
-  plain_language_summary: Free navigators who help a family find child care, apply on OneList, and connect with other services — including special needs resources, EarlyON centres and Public Health. They support families with children under six, and they will meet you in your own neighbourhood, at a community site, by phone or online. Language support is available. […]
+  plain_language_summary: Free navigators who help a family find child care, apply on OneList, and connect with other services — including special needs resources, EarlyON centres and Public Health. They support families with children under six, and they will meet you in your own neighbourhood, at a community site, by phone or online. Language support is available. Because they travel to you, this is one of the very few children's services a township family can use without driving to Kitchener. 519-741-8585 ext. 3008 or elccnavigator@ymcathreerivers.org.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: region
@@ -2242,7 +2242,7 @@ LOCAL RESOURCES
   resource_id: loc_community_support_connections
   name: Community Support Connections - Meals on Wheels and More
   short_name: Community Support Connections (CSC)
-  plain_language_summary: A community support agency for Cambridge, Kitchener, North Dumfries and the City of Waterloo — Meals on Wheels, homemaking, transportation and more, for "older adults and persons with different abilities". It also runs intake for the City of Cambridge's free snow removal programme, and sells brokered snow clearing at $22 an hour with your own equipment or $25-$30 with the contractor's. […]
+  plain_language_summary: A community support agency for Cambridge, Kitchener, North Dumfries and the City of Waterloo — Meals on Wheels, homemaking, transportation and more, for "older adults and persons with different abilities". It also runs intake for the City of Cambridge's free snow removal programme, and sells brokered snow clearing at $22 an hour with your own equipment or $25-$30 with the contractor's. Fees run on seven income levels; you do not have to disclose your income, but if you don't you pay the standard rate. 519-772-8787 or info@cscmow.org. Its office is in Breslau, which is in Woolwich — a township it does NOT serve.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2259,7 +2259,7 @@ LOCAL RESOURCES
   resource_id: loc_graac
   name: Grand River Accessibility Advisory Committee (GRAAC) and the area municipal accessibility contacts
   short_name: GRAAC
-  plain_language_summary: GRAAC is the shared cross-disability advisory committee for SIX of the seven municipalities plus the Region — Kitchener, Waterloo, Woolwich, Wellesley, Wilmot and North Dumfries. Cambridge is not in it and runs its own accessibility function (accessibility@cambridge.ca, 50 Dickson Street). […]
+  plain_language_summary: GRAAC is the shared cross-disability advisory committee for SIX of the seven municipalities plus the Region — Kitchener, Waterloo, Woolwich, Wellesley, Wilmot and North Dumfries. Cambridge is not in it and runs its own accessibility function (accessibility@cambridge.ca, 50 Dickson Street). The most useful thing here is that the committee page publishes a named staff accessibility contact and phone number for EVERY participating municipality, and four of these townships have no other published accessibility door. Contact the staff person for YOUR municipality: Region of Waterloo, Haley Gienow-McConnell, 548-398-5439 - City of Kitchener, Lolita Paroski, 519-783-8580 - City of Waterloo, Amy Ross, 519-884-6294 (TTY 1-866-786-3941) - Woolwich, Alex Kirchin, 519-669-6005 - Wilmot, Morgan Dykstra, 519-634-8519 ext 9230 - Wellesley, Amy Harron, 519-699-3968 - North Dumfries, Ashley Good, 519-632-8800 ext 122 (TTY 519-621-9595). Use them for accommodations, alternate formats and support to take part in a city meeting or programme.
   resource_type: advocacy_legal
   jurisdiction: local_on
   geography_type: custom
@@ -2275,7 +2275,7 @@ LOCAL RESOURCES
   resource_id: loc_kiwanis_transit
   name: Kiwanis Transit
   short_name: Kiwanis Transit
-  plain_language_summary: The specialized transit operator for Woolwich, Wellesley and Wilmot, based at 13 Industrial Drive, Unit C, Elmira. It runs door-to-door service for eligible riders and, separately, a fixed-route "Elmira Bus". Vehicles run Monday to Friday 6 a.m. to 6 p.m. and Saturday AND SUNDAY 7 a.m. to 5 p.m. — worth knowing because GRT's MobilityPLUS runs no Sunday service at all. […]
+  plain_language_summary: The specialized transit operator for Woolwich, Wellesley and Wilmot, based at 13 Industrial Drive, Unit C, Elmira. It runs door-to-door service for eligible riders and, separately, a fixed-route "Elmira Bus". Vehicles run Monday to Friday 6 a.m. to 6 p.m. and Saturday AND SUNDAY 7 a.m. to 5 p.m. — worth knowing because GRT's MobilityPLUS runs no Sunday service at all. Call 519-669-4533 or 1-800-461-1355, or email info@k-transit.com. Its website is k-transit.com; the kiwanistransit.ca address does not work over https and looks dead if you try it.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2293,7 +2293,7 @@ LOCAL RESOURCES
   resource_id: loc_cmha_ww
   name: Canadian Mental Health Association, Waterloo Wellington Branch
   short_name: CMHA Waterloo Wellington
-  plain_language_summary: The CMHA branch for Waterloo Region and Wellington. It has only TWO offices in the whole of Waterloo Region — Cambridge (9 Wellington St, Suite 3, N1R 3Y4) and Kitchener (55 King St W, 2nd Floor, N2G 4W1) — and NEITHER is in the City of Waterloo, whose residents are served from Kitchener. There is no township office at all. The way in for most services is Here 24/7 on 1-844-437-3247. […]
+  plain_language_summary: The CMHA branch for Waterloo Region and Wellington. It has only TWO offices in the whole of Waterloo Region — Cambridge (9 Wellington St, Suite 3, N1R 3Y4) and Kitchener (55 King St W, 2nd Floor, N2G 4W1) — and NEITHER is in the City of Waterloo, whose residents are served from Kitchener. There is no township office at all. The way in for most services is Here 24/7 on 1-844-437-3247. Check which office before you travel: the two do not offer the same services. IMPACT, Skills for Safer Living and Seniors Services (IGSW) are Kitchener-only; SOS (Specialized Medical Addictions and MH Outreach Services) is Cambridge-only. Both offer FACTT, Here 24/7, Mental Health & Justice and self-help peer support.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2312,7 +2312,7 @@ LOCAL RESOURCES
   resource_id: loc_here247
   name: Here 24/7 - coordinated access for addictions, mental health and crisis
   short_name: Here 24/7
-  plain_language_summary: One number for the whole adult addictions, mental-health and crisis system across Waterloo Region, Guelph and Wellington: 1-844-437-3247. Anyone can refer — you, a friend, a worker. Be clear about two things. "24/7" is the PHONE, not the door: walk-in is only at the Kitchener office (55 King St W, 2nd Floor) and the Cambridge office (3-9 Wellington Street), Monday to Friday 9 a.m. […]
+  plain_language_summary: One number for the whole adult addictions, mental-health and crisis system across Waterloo Region, Guelph and Wellington: 1-844-437-3247. Anyone can refer — you, a friend, a worker. Be clear about two things. "24/7" is the PHONE, not the door: walk-in is only at the Kitchener office (55 King St W, 2nd Floor) and the Cambridge office (3-9 Wellington Street), Monday to Friday 9 a.m. to 5 p.m., closed weekends — and there is no walk-in in the City of Waterloo or any township. And most services need a referral and an assessment by their team, though self-help and peer support groups "do not require any intake or registration" and have no wait, which makes them the fastest door in the region. For suicide crisis, 9-8-8 is a separate national line, not this one.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: custom
@@ -2329,7 +2329,7 @@ LOCAL RESOURCES
   resource_id: loc_wrfn
   name: Waterloo Region Family Network
   short_name: WRFN
-  plain_language_summary: A family-led organisation that describes itself as "the go-to resource and trusted voice for families with special needs" in Waterloo Region, based at 500 Hallmark Drive in Waterloo (the KidsAbility building). It runs Coffee Club, a free drop-in social group for people with disabilities aged 16 and up, in person and on Zoom; "Ask A Self-Advocate", one-to-one time with a self-advocate, open to indi […]
+  plain_language_summary: A family-led organisation that describes itself as "the go-to resource and trusted voice for families with special needs" in Waterloo Region, based at 500 Hallmark Drive in Waterloo (the KidsAbility building). It runs Coffee Club, a free drop-in social group for people with disabilities aged 16 and up, in person and on Zoom; "Ask A Self-Advocate", one-to-one time with a self-advocate, open to individuals with disabilities, their families or professional supports (Cristina Stanger, cristina.stanger@wrfn.info, 226-753-9090); and it is the family-facing door for the Waterloo Region Vulnerable Persons Registry. 519-886-9150 or info@wrfn.info.
   resource_type: advocacy_legal
   jurisdiction: local_on
   geography_type: region
@@ -2346,7 +2346,7 @@ LOCAL RESOURCES
   resource_id: loc_woolwich_counselling
   name: Woolwich Counselling Centre
   short_name: Woolwich Counselling
-  plain_language_summary: A rural counselling charity with three sites inside Woolwich Township — Elmira (65 Memorial Ave), Breslau (10 Dolman St, inside Achieve Balance) and St. Jacobs (1440 King St N, Unit 5, inside Hallow Wellness). If you live in Woolwich or Wellesley Township and have no other funding source, YOUR FIRST SESSION IS FREE. […]
+  plain_language_summary: A rural counselling charity with three sites inside Woolwich Township — Elmira (65 Memorial Ave), Breslau (10 Dolman St, inside Achieve Balance) and St. Jacobs (1440 King St N, Unit 5, inside Hallow Wellness). If you live in Woolwich or Wellesley Township and have no other funding source, YOUR FIRST SESSION IS FREE. Fees otherwise slide with family income and family size, and they will work with employee assistance plans, doctor's referrals, Ontario Works, ODSP and Victim's Services. They run a specific ADHD service: an occupational therapist for ADULTS, working on executive function skills like time management, planning and organization, and coping tools for sensory issues; and a registered social worker for the children's and family stream. Open Mon-Thu 9 a.m.-8 p.m. and Fri 9:30 a.m.-3:30 p.m. 519-669-8651.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2364,7 +2364,7 @@ LOCAL RESOURCES
   resource_id: loc_shalom_counselling
   name: Shalom Counselling Services
   short_name: Shalom Counselling
-  plain_language_summary: A non-profit counselling centre at 9 Avondale Avenue South in Waterloo, and one of the six Counselling Collaborative partners — so if you receive OW or ODSP you can use it for eight free sessions. Otherwise fees are kept reachable: Shalom says nine out of ten people it sees get a fee reduction, funded by donations. […]
+  plain_language_summary: A non-profit counselling centre at 9 Avondale Avenue South in Waterloo, and one of the six Counselling Collaborative partners — so if you receive OW or ODSP you can use it for eight free sessions. Otherwise fees are kept reachable: Shalom says nine out of ten people it sees get a fee reduction, funded by donations. One limit to know before you call for a child: Shalom counsels "individuals, couples, families, and groups from ages 16 and up", so a younger child needs somewhere else. 519-886-9690, or CCWR intake on 519-884-0000.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: region
@@ -2381,7 +2381,7 @@ LOCAL RESOURCES
   resource_id: loc_camino_wellbeing
   name: Camino Wellbeing + Mental Health
   short_name: Camino
-  plain_language_summary: Waterloo Region's largest child, youth and family mental-health charity, and the successor to Carizon and KW Counselling Services — if you are searching for either of those names, Camino is who you want. It has seven sites: four in Kitchener (480 Charles St E, 400 Queen St S, 645 Westmount Rd E by appointment, 60 Paulander Dr Unit 1), two in Waterloo (231 Herbert St, 45F Amos Ave) and ONE IN CAMBR […]
+  plain_language_summary: Waterloo Region's largest child, youth and family mental-health charity, and the successor to Carizon and KW Counselling Services — if you are searching for either of those names, Camino is who you want. It has seven sites: four in Kitchener (480 Charles St E, 400 Queen St S, 645 Westmount Rd E by appointment, 60 Paulander Dr Unit 1), two in Waterloo (231 Herbert St, 45F Amos Ave) and ONE IN CAMBRIDGE (150 Ainslie St N) — so a Cambridge family does not have to drive to Kitchener. It runs a specialized FASD classroom for high-school students, by referral only and only before the school year starts, so missing the window costs a year. For the FASD diagnostic clinic, the front door is PLEXUS (plexusfasd.ca), not Camino — Camino is one partner behind it. General intake: the Wayfinding Team, 519-743-6333 or intake@caminowellbeing.ca.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: region
@@ -2398,7 +2398,7 @@ LOCAL RESOURCES
   resource_id: loc_wcdsb_section23
   name: Waterloo Catholic District School Board - Section 23 treatment program partnerships
   short_name: WCDSB Section 23 programs
-  plain_language_summary: WCDSB provides the teacher inside four Section 23 treatment programmes — the classroom half of a treatment placement run by someone else. Read the access rule per programme, because it differs and the difference matters when you are in crisis. For the Encompass Program in St. Agatha (run by Camino, still named Carizon on the board's page), placement is at parental request or referral. […]
+  plain_language_summary: WCDSB provides the teacher inside four Section 23 treatment programmes — the classroom half of a treatment placement run by someone else. Read the access rule per programme, because it differs and the difference matters when you are in crisis. For the Encompass Program in St. Agatha (run by Camino, still named Carizon on the board's page), placement is at parental request or referral. For CAIP and YAP at Grand River Hospital, ADMISSION IS A CLINICAL DECISION — the unit psychiatrist admits to CAIP, and hospital staff decide YAP admission, length of stay and the waitlist. Hope Harbour is a 16-bed OPEN CUSTODY facility for young offenders and length of stay is determined by the courts; it is not a support a caregiver can seek. The board says plainly that "responsibility for seeking appropriate residential care facilities rests directly with the parents" — but its Student Services Collaborative team can facilitate a referral. 519-578-3660.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: school_board
@@ -2414,7 +2414,7 @@ LOCAL RESOURCES
   resource_id: loc_adults_in_motion_kw
   name: Adults in Motion - Kitchener-Waterloo
   short_name: Adults in Motion KW
-  plain_language_summary: The Kitchener-Waterloo site of Adults in Motion, a weekday day programme for adults with developmental disabilities, at 317 Franklin Street North in Kitchener. One home serves both cities, by the operator's own words. Weekdays 8:15 to 3:45, respite by arrangement, closed statutory holidays, wheelchair accessible. […]
+  plain_language_summary: The Kitchener-Waterloo site of Adults in Motion, a weekday day programme for adults with developmental disabilities, at 317 Franklin Street North in Kitchener. One home serves both cities, by the operator's own words. Weekdays 8:15 to 3:45, respite by arrangement, closed statutory holidays, wheelchair accessible. THE FIRST DAY IS FREE — you can spend a full day there and see how it feels before deciding anything. Two different routes in and they are not the same door: you can drop in any weekday and join directly (the private-pay route), or apply through Ontario Health atHome Waterloo-Wellington (the subsidised route). No fee, rate or funding route is published anywhere on the operator's site, so ask about cost and about Passport funding when you call. 519-577-3723 or kitchener@adultsinmotion.org.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -2430,7 +2430,7 @@ LOCAL RESOURCES
   resource_id: loc_adults_in_motion_cambridge
   name: Adults in Motion - Cambridge
   short_name: Adults in Motion Cambridge
-  plain_language_summary: The Cambridge site of Adults in Motion, a weekday day programme for adults with developmental disabilities, at 653 King St E, Cambridge N3H 3N7. Wheelchair accessible. As at the KW site, the first day is free — spend a full day and see how it feels before deciding. […]
+  plain_language_summary: The Cambridge site of Adults in Motion, a weekday day programme for adults with developmental disabilities, at 653 King St E, Cambridge N3H 3N7. Wheelchair accessible. As at the KW site, the first day is free — spend a full day and see how it feels before deciding. Two routes in: drop in any weekday and join directly, or apply through Ontario Health atHome Waterloo-Wellington for the subsidised route. No fee or funding route is published on the operator's site, so ask about cost and about Passport funding when you call 519-277-3723 or email cambridge@adultsinmotion.org.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -2446,7 +2446,7 @@ LOCAL RESOURCES
   resource_id: loc_new_haven_learning
   name: New Haven Learning Centre
   short_name: New Haven Learning Centre
-  plain_language_summary: A private ABA provider that delivers Ontario Autism Program caregiver-mediated programmes into Waterloo Region — in your home, in the community or virtually. Be clear about how it is paid for: this is an OAP DELIVERY, not a private purchase — "for families funded through the Ontario Autism Program (OAP), caregivers will work with a dedicated team." The Waterloo product is "Ready, Set, Thrive!", us […]
+  plain_language_summary: A private ABA provider that delivers Ontario Autism Program caregiver-mediated programmes into Waterloo Region — in your home, in the community or virtually. Be clear about how it is paid for: this is an OAP DELIVERY, not a private purchase — "for families funded through the Ontario Autism Program (OAP), caregivers will work with a dedicated team." The Waterloo product is "Ready, Set, Thrive!", using the Pivotal Response Training model for children UNDER 48 MONTHS, running 4 to 6 months at 1 to 2 hours weekly. The head office is not local — it delivers into Waterloo Region from outside. 647-465-7811 or info@newhavencentre.com.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2461,7 +2461,7 @@ LOCAL RESOURCES
   resource_id: loc_recreational_respite
   name: Recreational Respite
   short_name: Recreational Respite
-  plain_language_summary: A fee-for-service inclusion and respite company that provides one-to-one support in the home and community for children, youth, adults and older adults with disabilities — usable as respite for a caregiver, and as individual support in summer camps or general recreation programmes. No diagnosis is required and no referral is needed; some services are free and others have a set fee. […]
+  plain_language_summary: A fee-for-service inclusion and respite company that provides one-to-one support in the home and community for children, youth, adults and older adults with disabilities — usable as respite for a caregiver, and as individual support in summer camps or general recreation programmes. No diagnosis is required and no referral is needed; some services are free and others have a set fee. The company says its services are recognised by ministry and private funders for reimbursement, which matters if you hold Passport or SSAH money. It names Waterloo Region in its catchment BUT DELIVERS FROM ALLISTON, about 120 km away, with no Waterloo address, page or staff — so call 1-877-855-7070 and confirm they cover your town before you count on it.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2477,7 +2477,7 @@ LOCAL RESOURCES
   resource_id: loc_sciontario_waterloo_wellington
   name: Spinal Cord Injury Ontario - Waterloo Wellington
   short_name: SCIO Waterloo Wellington
-  plain_language_summary: SCI Ontario's free services for people with a spinal cord injury AND other physical disabilities: Service Navigation (practical help and advocacy from injury through rehabilitation into the community), Peer Support (which matches family members as well as the person who was injured, so it is a door for the caregiver too), Accessible Employment Services, and Cortree, an online learning platform. […]
+  plain_language_summary: SCI Ontario's free services for people with a spinal cord injury AND other physical disabilities: Service Navigation (practical help and advocacy from injury through rehabilitation into the community), Peer Support (which matches family members as well as the person who was injured, so it is a door for the caregiver too), Accessible Employment Services, and Cortree, an online learning platform. Reach it at kitchener-waterloo@sciontario.org or 1-877-422-1112. One thing to set your expectations: the "Waterloo Wellington regional office" has NO PHYSICAL OFFICE IN THE REGION — its published address is c/o 520 Sutherland Drive, Toronto. This is a remote service with a regional email, not a place you can walk into.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2494,7 +2494,7 @@ LOCAL RESOURCES
   resource_id: loc_biaww
   name: Brain Injury Association Waterloo Wellington
   short_name: BIAWW
-  plain_language_summary: Community-based support and rehabilitation for adults living with the effects of an acquired brain injury, from one office at 1-41 River Rd. E., Kitchener N2B 2G3. The programme set is much richer than most listings show: survivor programmes (art programmes, a DEVICE PROGRAM with tech talks and guides, FRAUD AWARENESS AND FINANCIAL LITERACY, Brain Makers), support groups including a Peer Support P […]
+  plain_language_summary: Community-based support and rehabilitation for adults living with the effects of an acquired brain injury, from one office at 1-41 River Rd. E., Kitchener N2B 2G3. The programme set is much richer than most listings show: survivor programmes (art programmes, a DEVICE PROGRAM with tech talks and guides, FRAUD AWARENESS AND FINANCIAL LITERACY, Brain Makers), support groups including a Peer Support Program and a Young Brain Circle, THREE NAMED CAREGIVER PROGRAMMES, and community programmes (Lidz on Kidz helmet safety in schools, Seniors-Brain Link, an IPV programme). Costs vary by programme. Call before you go — the association says staff work flexible hours and asks you to phone ahead. 226-747-6246. Note the split: the website is biaww.ORG but the email is info@biaww.COM.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2510,7 +2510,7 @@ LOCAL RESOURCES
   resource_id: loc_ccb_waterloo
   name: Canadian Council of the Blind - Waterloo Regional Club
   short_name: CCB Waterloo
-  plain_language_summary: The Waterloo chapter of the Canadian Council of the Blind, at 130 Weston Pl, Waterloo N2J 3W1 — a peer club for people who are visually impaired, blind or deaf-blind, offering social programmes, public education and social services. It is filed by the health directory under both vision loss AND fitness/recreation/social programmes for people with disabilities, which is what a peer club actually is […]
+  plain_language_summary: The Waterloo chapter of the Canadian Council of the Blind, at 130 Weston Pl, Waterloo N2J 3W1 — a peer club for people who are visually impaired, blind or deaf-blind, offering social programmes, public education and social services. It is filed by the health directory under both vision loss AND fitness/recreation/social programmes for people with disabilities, which is what a peer club actually is. Membership is a VOLUNTARY $10 — do not let the words "membership fees" put you off. Meeting times vary; 519-572-5435 locally or 1-877-304-0968 nationally, ccb@ccbnational.net. Wheelchair accessible.
   resource_type: community_hub
   jurisdiction: local_on
   geography_type: region
@@ -2526,7 +2526,7 @@ LOCAL RESOURCES
   resource_id: loc_special_olympics_kw
   name: Special Olympics Kitchener-Waterloo
   short_name: Special Olympics KW
-  plain_language_summary: The volunteer-run Special Olympics community for Kitchener and Waterloo, offering year-round sport training and competition for people with an intellectual disability across fifteen sports: alpine skiing, basketball, bocce, bowling, curling, floor hockey, golf, nordic skiing, pickleball, powerlifting, snowshoeing, softball, swimming, track and field. […]
+  plain_language_summary: The volunteer-run Special Olympics community for Kitchener and Waterloo, offering year-round sport training and competition for people with an intellectual disability across fifteen sports: alpine skiing, basketball, bocce, bowling, curling, floor hockey, golf, nordic skiing, pickleball, powerlifting, snowshoeing, softball, swimming, track and field. Fall and winter sport registration is held each September at the Doon Pioneer Park Community Centre, 150 Pioneer Drive, Kitchener. The site publishes no cost and no age band. To join as an athlete use the Get Involved page; the coordinator's email is kw.coordinator@specialolympicsontario.ca. Note that Wilmot is served by a separate New Hamburg community, and Cambridge by another again.
   resource_type: community_hub
   jurisdiction: local_on
   geography_type: municipal
@@ -2542,7 +2542,7 @@ LOCAL RESOURCES
   resource_id: loc_special_olympics_cambridge
   name: Special Olympics Cambridge
   short_name: Special Olympics Cambridge
-  plain_language_summary: The Cambridge Special Olympics community — a separate volunteer council from Kitchener-Waterloo, with its own sport list AND, unusually, a children's stream: Active Start for ages 2 to 4 and FUNdamentals for ages 7 to 12, which Kitchener-Waterloo does not publish. […]
+  plain_language_summary: The Cambridge Special Olympics community — a separate volunteer council from Kitchener-Waterloo, with its own sport list AND, unusually, a children's stream: Active Start for ages 2 to 4 and FUNdamentals for ages 7 to 12, which Kitchener-Waterloo does not publish. Fall and winter: 10-pin bowling, alpine skiing, basketball, figure skating, floor hockey, multi-sport, powerlifting, rhythmic gymnastics, snowshoeing, swimming, track and field. Spring and summer: bocce, multi-sport, soccer, softball, track and field. Costs are not published. The community's own contact page is an unfilled template, so get the current coordinator from the provincial office rather than the names on the page.
   resource_type: community_hub
   jurisdiction: local_on
   geography_type: municipal
@@ -2558,7 +2558,7 @@ LOCAL RESOURCES
   resource_id: loc_lisaard_innisfree
   name: Lisaard & Innisfree Hospice
   short_name: Lisaard & Innisfree
-  plain_language_summary: Two residential hospices — Lisaard House, 990 Speedsville Road, Cambridge (six private rooms) and Innisfree House, 2375 Homer Watson Boulevard, Kitchener N2P 0E9 (ten). Sixteen beds for the whole region. There is no overall charge, though some costs stay with the family: medical transport to the houses, medication not covered by the Ontario Drug Benefit or your insurance, and personal care items. […]
+  plain_language_summary: Two residential hospices — Lisaard House, 990 Speedsville Road, Cambridge (six private rooms) and Innisfree House, 2375 Homer Watson Boulevard, Kitchener N2P 0E9 (ten). Sixteen beds for the whole region. There is no overall charge, though some costs stay with the family: medical transport to the houses, medication not covered by the Ontario Drug Benefit or your insurance, and personal care items. ⚠ YOU CANNOT SIMPLY CALL AND BE ADMITTED, whatever a directory says — all referrals come through a physician, nurse practitioner or a community provider such as Ontario Health atHome. But DO call for help navigating that: 519.208.5055 x253. And the catchment follows the CAREGIVER as well as the patient — if the primary caregiver or family lives in Waterloo Region, you are eligible for a referral even if the patient does not.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2575,7 +2575,7 @@ LOCAL RESOURCES
   resource_id: loc_langs_north_dumfries_chc
   name: North Dumfries Community Health Centre (a satellite of Langs)
   short_name: North Dumfries CHC (Langs)
-  plain_language_summary: The community health centre in Ayr, at 2958 Greenfield Rd — co-located in the Ayr Farmers Mutual Community Centre, the municipal recreation building. It is a SATELLITE OF LANGS, not an independent centre, which matters if you are looking for it by name or trying to work out who runs it. It serves children and youth, adults and older adults, so it is not a seniors-only body. […]
+  plain_language_summary: The community health centre in Ayr, at 2958 Greenfield Rd — co-located in the Ayr Farmers Mutual Community Centre, the municipal recreation building. It is a SATELLITE OF LANGS, not an independent centre, which matters if you are looking for it by name or trying to work out who runs it. It serves children and youth, adults and older adults, so it is not a seniors-only body. Its published catchment reaches beyond North Dumfries into New Dundee (Wilmot) and into Oxford County. 519-632-1229.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2591,7 +2591,7 @@ LOCAL RESOURCES
   resource_id: loc_odsp_kitchener_waterloo_office
   name: ODSP - Kitchener Waterloo Local Office
   short_name: ODSP Kitchener Waterloo Office
-  plain_language_summary: The Ontario Disability Support Program office at 715 Fischer Hallman Rd., Unit 301, Kitchener N2E 4E9 — (519) 886-4700, toll-free 1-800-441-9820, ODSP.Kitchener@ontario.ca. On the ministry's own geography it covers Kitchener, the City of Waterloo and the northern and western townships. […]
+  plain_language_summary: The Ontario Disability Support Program office at 715 Fischer Hallman Rd., Unit 301, Kitchener N2E 4E9 — (519) 886-4700, toll-free 1-800-441-9820, ODSP.Kitchener@ontario.ca. On the ministry's own geography it covers Kitchener, the City of Waterloo and the northern and western townships. ⚠ THERE ARE TWO ODSP OFFICES IN WATERLOO REGION: if you live in Cambridge or North Dumfries, yours is the Cambridge office, not this one. ODSP intake is not walk-in-first — apply online at ontario.ca, or by phone. Mail goes to a central provincial address, not to the local office: PO Box 3399 Stn Main, Markham, ON L3R 6J2. The safest way to be sure which office is yours is to search your own address on the ministry's locator.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: custom
@@ -2608,7 +2608,7 @@ LOCAL RESOURCES
   resource_id: loc_odsp_cambridge_office
   name: ODSP - Cambridge Local Office
   short_name: ODSP Cambridge Office
-  plain_language_summary: The second ODSP office in Waterloo Region, at 73 Water St. N., 4th Floor, Suite 400, Cambridge N1R 7L6 — (519) 623-1230, toll-free 1-888-214-0738, ODSP.Cambridge@ontario.ca. Note it has its OWN toll-free number, different from the Kitchener office's. If you live in Cambridge or North Dumfries this is your office; going to the Kitchener one means crossing the region for nothing. […]
+  plain_language_summary: The second ODSP office in Waterloo Region, at 73 Water St. N., 4th Floor, Suite 400, Cambridge N1R 7L6 — (519) 623-1230, toll-free 1-888-214-0738, ODSP.Cambridge@ontario.ca. Note it has its OWN toll-free number, different from the Kitchener office's. If you live in Cambridge or North Dumfries this is your office; going to the Kitchener one means crossing the region for nothing. ODSP intake is not walk-in-first — apply online at ontario.ca or by phone. If you are unsure which office is yours, search your own address on the ministry's locator.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: custom
@@ -2625,7 +2625,7 @@ LOCAL RESOURCES
   resource_id: loc_wwdss
   name: Waterloo Wellington Down Syndrome Society
   short_name: WWDSS
-  plain_language_summary: A member-based family association for people with Down syndrome across Waterloo Region and Wellington County, and it runs cash bursaries you will not find anywhere else — including one that pays toward the psychological assessment a young adult needs to qualify for Passport funding. […]
+  plain_language_summary: A member-based family association for people with Down syndrome across Waterloo Region and Wellington County, and it runs cash bursaries you will not find anywhere else — including one that pays toward the psychological assessment a young adult needs to qualify for Passport funding. JOIN BEFORE YOU NEED THE MONEY: you must have been a member in good standing for at least one full calendar year, and be willing to volunteer ten hours, to apply for any of them. Applications open each autumn for the following year and close 1 November. 508 Claridge Pl, Waterloo N2T 2N4. The phone, (519) 896-4488, is voicemail only — leave a message and someone calls back.
   resource_type: advocacy_legal
   jurisdiction: local_on
   geography_type: custom
@@ -2642,7 +2642,7 @@ LOCAL RESOURCES
   resource_id: loc_food_bank_waterloo
   name: The Food Bank of Waterloo Region
   short_name: Food Bank of Waterloo Region
-  plain_language_summary: The region's central food hub, at 50 Alpine Court, Kitchener. It does NOT hand out food from its own location — it supplies the Community Food Assistance Network, which reaches every city and township in Waterloo Region. One number does everything: the Centralized Food Assistance Outreach line, 519.743.5576 extension 340, Monday to Friday 9 a.m. […]
+  plain_language_summary: The region's central food hub, at 50 Alpine Court, Kitchener. It does NOT hand out food from its own location — it supplies the Community Food Assistance Network, which reaches every city and township in Waterloo Region. One number does everything: the Centralized Food Assistance Outreach line, 519.743.5576 extension 340, Monday to Friday 9 a.m. to noon, or needfood@thefoodbank.ca, or live chat on the site. Call it to be referred to a programme near you, to arrange a hamper DELIVERY if you cannot get there, or to use the evening locker in Kitchener. Bringing ID helps but is not required, and you can stay anonymous and still receive food.
   resource_type: community_hub
   jurisdiction: local_on
   geography_type: region
@@ -2659,7 +2659,7 @@ LOCAL RESOURCES
   resource_id: loc_healing_seven_generations
   name: The Healing of the Seven Generations
   short_name: Healing of the Seven Generations
-  plain_language_summary: An Indigenous-led organisation at 300 Frederick St, Kitchener, serving the Region of Waterloo and beyond, for people carrying the intergenerational effects of the residential school system. Alongside healing circles and ceremonies it runs a practical support wrap that is exactly what this project points at: one-on-one counselling, life skills support, a location for access visits for families invo […]
+  plain_language_summary: An Indigenous-led organisation at 300 Frederick St, Kitchener, serving the Region of Waterloo and beyond, for people carrying the intergenerational effects of the residential school system. Alongside healing circles and ceremonies it runs a practical support wrap that is exactly what this project points at: one-on-one counselling, life skills support, a location for access visits for families involved with Family and Children's Services, HELP FILLING OUT STATUS CARD APPLICATIONS, and ADVOCACY WITH DIFFERENT SOCIAL SERVICE OR GOVERNMENT PROVIDERS. Programme tiers cover child and youth, men's/2S, women's/2S and seniors, and everything is free. Walk in or call 519-570-9118, Monday to Friday 9 a.m. to 4 p.m.
   resource_type: community_hub
   jurisdiction: local_on
   geography_type: region
@@ -2677,7 +2677,7 @@ LOCAL RESOURCES
   resource_id: loc_lions_dog_guides
   name: Lions Foundation of Canada Dog Guides
   short_name: Dog Guides Canada
-  plain_language_summary: Canada's largest assistance-dog school breeds, raises, trains, matches and certifies dog guides ACROSS SEVEN PROGRAMMES AND PROVIDES THEM AT NO COST — Canine Vision (14+), Hearing (16+), Service for physical or medical disability (14+), Seizure Response for intractable epilepsy (14+), Diabetes Alert for type 1 diabetes (14+), AUTISM ASSISTANCE FOR CHILDREN AGED 3-12, and Facility Support for profe […]
+  plain_language_summary: Canada's largest assistance-dog school breeds, raises, trains, matches and certifies dog guides ACROSS SEVEN PROGRAMMES AND PROVIDES THEM AT NO COST — Canine Vision (14+), Hearing (16+), Service for physical or medical disability (14+), Seizure Response for intractable epilepsy (14+), Diabetes Alert for type 1 diabetes (14+), AUTISM ASSISTANCE FOR CHILDREN AGED 3-12, and Facility Support for professional agencies. The catchment is national, so a Waterloo family qualifies. Two things people assume the opposite of, and both are stated plainly: they do NOT train dogs for PTSD, psychiatric needs or emotional support, and they do NOT train or certify your own pet dog. And free is not free of effort — the placement means up to three weeks training with instructors IN OAKVILLE. 152 Wilson Street, Oakville L6K 0G6, (905) 842-2891.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2712,7 +2712,7 @@ LOCAL RESOURCES
   resource_id: loc_porchlight_counselling
   name: Porchlight Counselling & Addiction Services
   short_name: Porchlight
-  plain_language_summary: A Cambridge counselling and addiction agency that also serves North Dumfries, with a named outreach worker for the township — Brenda Clements, BrendaC@porchlightcnd.org. It is one of the six member agencies of the Counselling Collaborative of Waterloo Region, so it can be reached through that single front door as well. […]
+  plain_language_summary: A Cambridge counselling and addiction agency that also serves North Dumfries, with a named outreach worker for the township — Brenda Clements, BrendaC@porchlightcnd.org. It is one of the six member agencies of the Counselling Collaborative of Waterloo Region, so it can be reached through that single front door as well. It also runs a weekly lunch, Young At Heart, for older adults in North Dumfries at Knox United Church. No fee is published anywhere on its site, so you cannot learn the price without phoning.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -2728,7 +2728,7 @@ LOCAL RESOURCES
   resource_id: loc_cambridge_accessibility_advisory_committee
   name: Cambridge Accessibility Advisory Committee
   short_name: CAAC
-  plain_language_summary: Cambridge runs its own accessibility advisory committee, separate from the Grand River Accessibility Advisory Committee that Kitchener and Waterloo share. It advises Council on accessibility — it does not deliver services and cannot help with an individual's benefits or supports. […]
+  plain_language_summary: Cambridge runs its own accessibility advisory committee, separate from the Grand River Accessibility Advisory Committee that Kitchener and Waterloo share. It advises Council on accessibility — it does not deliver services and cannot help with an individual's benefits or supports. Email accessibility@cambridge.ca for the committee and its Terms of Reference, or clerks@cambridge.ca for the Code of Conduct.
   resource_type: advocacy_legal
   jurisdiction: local_on
   geography_type: municipal
@@ -2744,7 +2744,7 @@ LOCAL RESOURCES
   resource_id: loc_kitchener_utilities
   name: Kitchener Utilities
   short_name: Kitchener Utilities
-  plain_language_summary: The City-owned gas, water, sewer and stormwater utility for Kitchener. Two things here are worth a family's time. If you hold a continuing power of attorney or a power of attorney for personal care, or you are a guardian of the person or of the property, you can get account information with proof of consent — which is the published answer to "can I deal with my adult child's gas bill?" and it is n […]
+  plain_language_summary: The City-owned gas, water, sewer and stormwater utility for Kitchener. Two things here are worth a family's time. If you hold a continuing power of attorney or a power of attorney for personal care, or you are a guardian of the person or of the property, you can get account information with proof of consent — which is the published answer to "can I deal with my adult child's gas bill?" and it is not somewhere a family would look. And if you meet provincial low-income criteria, defined here as Statistics Canada's Low Income Cut-Off plus 15%, they will make information available on emergency financial assistance from the Region of Waterloo's social services programs. Phone 519-741-2450; there is no form.
   resource_type: program_administrator
   jurisdiction: local_on
   geography_type: municipal
@@ -2760,7 +2760,7 @@ LOCAL RESOURCES
   resource_id: loc_row_community_services
   name: Region of Waterloo Community Services — Welcome Spaces
   short_name: Welcome Spaces
-  plain_language_summary: The Region's in-person front counters for Ontario Works, emergency assistance and housing help, at three addresses: 150 Main Street in Cambridge, 20 Weber Street East in Kitchener and 99 Regina Street South in Waterloo. Phone 519-575-4400, or Ontario Works Intake on 519-883-2100 option 1. […]
+  plain_language_summary: The Region's in-person front counters for Ontario Works, emergency assistance and housing help, at three addresses: 150 Main Street in Cambridge, 20 Weber Street East in Kitchener and 99 Regina Street South in Waterloo. Phone 519-575-4400, or Ontario Works Intake on 519-883-2100 option 1. If you are at risk of eviction, the Region publishes the words to use: ask to be assessed for emergency rent assistance. Two things a family should know before they go. There is no Welcome Space in any of the four townships, so a North Dumfries, Wellesley, Wilmot or Woolwich household uses the phone or applies online. And the Region publishes its list of Ontario Works health and other benefits without publishing any amounts or schedule anywhere.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: cmsm
@@ -2776,7 +2776,7 @@ LOCAL RESOURCES
   resource_id: loc_row_water_services
   name: Region of Waterloo Water Services (North Dumfries and Wellesley billing)
   short_name: Region of Waterloo water billing
-  plain_language_summary: If you live in North Dumfries or Wellesley, your water and wastewater bill comes from the Region of Waterloo, not from your township — the Region also operates and maintains both systems there. That matters when money is tight: there is no municipal water bill to get relief on, so every arrears or affordability question is a Region question and goes to 519-575-4400. […]
+  plain_language_summary: If you live in North Dumfries or Wellesley, your water and wastewater bill comes from the Region of Waterloo, not from your township — the Region also operates and maintains both systems there. That matters when money is tight: there is no municipal water bill to get relief on, so every arrears or affordability question is a Region question and goes to 519-575-4400. As published, the rate for both townships is $3.65 per cubic metre plus $12.00 monthly for water and $2.76 per cubic metre plus $11.00 monthly for wastewater, and the Region notes North Dumfries has a different water rate from other parts of the Region.
   resource_type: program_administrator
   jurisdiction: local_on
   geography_type: region
@@ -2792,7 +2792,7 @@ LOCAL RESOURCES
   resource_id: loc_sunnyside_home
   name: Sunnyside Home
   short_name: Sunnyside Home
-  plain_language_summary: The Region of Waterloo's own long-term care home, in Kitchener — the only Region-run LTC home there is, with no Region-run bed in Cambridge or in any township. Ontario long-term care is not age-gated, so an adult under 65 is not excluded, though the home does not publish an age rule. Admission is not arranged with the home: eligibility is determined by Ontario Health atHome, 519-748-2222. […]
+  plain_language_summary: The Region of Waterloo's own long-term care home, in Kitchener — the only Region-run LTC home there is, with no Region-run bed in Cambridge or in any township. Ontario long-term care is not age-gated, so an adult under 65 is not excluded, though the home does not publish an age rule. Admission is not arranged with the home: eligibility is determined by Ontario Health atHome, 519-748-2222. The Region's own page still calls that body by its old name, Home and Community Care Support Services, in one place and Ontario Health atHome in another — same organisation. For a tour, 519-893-8494 ext. 6360.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: region
@@ -2807,7 +2807,7 @@ LOCAL RESOURCES
   resource_id: loc_snr_collaborative_waterloo
   name: Special Needs Resourcing Collaborative of Waterloo Region
   short_name: SNR Collaborative
-  plain_language_summary: A partnership between KidsAbility and KW Habilitation that puts resource consultants and clinical therapists into licensed child care programs across Waterloo Region for children up to 12. No diagnosis is needed — both agencies say so independently. […]
+  plain_language_summary: A partnership between KidsAbility and KW Habilitation that puts resource consultants and clinical therapists into licensed child care programs across Waterloo Region for children up to 12. No diagnosis is needed — both agencies say so independently. Understand the door before you call: the service is delivered to a licensed child care programme, so a child at home or in unlicensed care has no access here, and school-board-operated before and after school programmes are expressly excluded. Everything goes through SNAP, 519-514-7627 or snap@kwhab.ca, and a parent can refer with their own written consent.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: region
@@ -2825,7 +2825,7 @@ LOCAL RESOURCES
   resource_id: loc_kw_habilitation
   name: KW Habilitation
   short_name: KW Hab
-  plain_language_summary: A Kitchener charity running two early-childhood arms that between them cover most families, and which one you need depends on where your child spends the day. If your child IS in licensed child care, the Early Learning, Child Care and Family Resources team sends resource consultants into the programme — reached through SNAP. […]
+  plain_language_summary: A Kitchener charity running two early-childhood arms that between them cover most families, and which one you need depends on where your child spends the day. If your child IS in licensed child care, the Early Learning, Child Care and Family Resources team sends resource consultants into the programme — reached through SNAP. If your child is NOT yet in licensed child care or kindergarten and is under six, the Infant and Child Development Program comes to your home instead, for suspected or confirmed developmental delay or risk of delay, with no diagnosis needed. They are complementary halves of one door: icdp@kwhab.ca for the home-based side, earlylearning@kwhab.ca for the child-care side.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: region
@@ -2843,7 +2843,7 @@ LOCAL RESOURCES
   resource_id: loc_anishnabeg_outreach
   name: Anishnabeg Outreach
   short_name: Anishnabeg Outreach
-  plain_language_summary: An Indigenous-led organisation in Kitchener running the Region's Indigenous-led EarlyON at its Centre for Healing, for children from birth to six and their families. Service is defined by community — First Nations, Métis and Inuit — rather than by which municipality you live in, and no municipal exclusion is published. […]
+  plain_language_summary: An Indigenous-led organisation in Kitchener running the Region's Indigenous-led EarlyON at its Centre for Healing, for children from birth to six and their families. Service is defined by community — First Nations, Métis and Inuit — rather than by which municipality you live in, and no municipal exclusion is published. Check the hours before you go: Friday closes early, which is exactly the sort of detail that wastes a family's afternoon.
   resource_type: community_hub
   jurisdiction: local_on
   geography_type: custom
@@ -2857,7 +2857,7 @@ LOCAL RESOURCES
   resource_id: loc_options_therapy
   name: Options Therapy
   short_name: Options Therapy
-  plain_language_summary: A private occupational therapy practice in Waterloo whose clinicians are registered Assistive Devices Program authorizers — they can do walker, wheelchair (manual and power), scooter and seating assessments and complete ADP and ODSP funding applications for mobility devices. […]
+  plain_language_summary: A private occupational therapy practice in Waterloo whose clinicians are registered Assistive Devices Program authorizers — they can do walker, wheelchair (manual and power), scooter and seating assessments and complete ADP and ODSP funding applications for mobility devices. Know the shape of the practice before you phone: its centre of gravity is medico-legal and catastrophic-injury work, including Future Care Cost Analysis reports, rather than routine community ADP authorisation. It publishes no fees and no catchment, so ask about both.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2872,7 +2872,7 @@ LOCAL RESOURCES
   resource_id: loc_hospice_waterloo_region
   name: Hospice Waterloo Region
   short_name: Hospice Waterloo
-  plain_language_summary: Free hospice palliative programs for anyone in Waterloo Region living with a life-threatening illness, their families and their care providers — "any diagnosis, with any prognosis, regardless of age." You do not need a professional to refer you for community programs: "Community members looking for help do not need to fill in a form. Please call us directly" — 519-743-4114. […]
+  plain_language_summary: Free hospice palliative programs for anyone in Waterloo Region living with a life-threatening illness, their families and their care providers — "any diagnosis, with any prognosis, regardless of age." You do not need a professional to refer you for community programs: "Community members looking for help do not need to fill in a form. Please call us directly" — 519-743-4114. A bed at the Cook Family Residence is different: that referral must come from your medical care team. The programme list is wider than people expect and includes a Day Away respite program, transportation, complementary therapies, a hair salon, vigiling, legacy activities, one-to-one bereavement support and professional counselling. Head office is at 100 Solstice Way in Waterloo, with a Cambridge office inside the Langs Community Hub.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: region
@@ -2889,7 +2889,7 @@ LOCAL RESOURCES
   resource_id: loc_woolwich_chc
   name: Woolwich Community Health Centre
   short_name: WCHC
-  plain_language_summary: A community health centre in the three western townships whose System Navigation service is open to anyone living in Woolwich, Wellesley or Wilmot — you do not have to be a registered client. A navigator will refer you to services like dietitians or mental health counsellors, help you complete forms for things such as Ontario Works or Canada Pension Plan, and connect you with transportation to med […]
+  plain_language_summary: A community health centre in the three western townships whose System Navigation service is open to anyone living in Woolwich, Wellesley or Wilmot — you do not have to be a registered client. A navigator will refer you to services like dietitians or mental health counsellors, help you complete forms for things such as Ontario Works or Canada Pension Plan, and connect you with transportation to medical appointments or recreation. It is not disability-gated, and for a township family who cannot find a disability-specific door that is exactly the point. Call 519-664-3794 ext. 237.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: custom
@@ -2904,7 +2904,7 @@ LOCAL RESOURCES
   resource_id: loc_starling_community_services
   name: Starling Community Services (formerly Lutherwood)
   short_name: Starling
-  plain_language_summary: The province's designated Lead Agency for child and youth mental health in Waterloo Region, and the front door to it is Front Door — "the first place to go in Waterloo Region when a child or youth is experiencing mental health, emotional or behavioral challenges." You refer yourself by phone, no professional needed: 519-749-2932, Monday to Friday 8:30 a.m. to 4:30 p.m. […]
+  plain_language_summary: The province's designated Lead Agency for child and youth mental health in Waterloo Region, and the front door to it is Front Door — "the first place to go in Waterloo Region when a child or youth is experiencing mental health, emotional or behavioral challenges." You refer yourself by phone, no professional needed: 519-749-2932, Monday to Friday 8:30 a.m. to 4:30 p.m. Services are free, birth up to the 18th birthday, and if you need translation say so and it will be arranged. Their own sentence for a frightened parent is the best one here: "If you're unsure what the next steps are, your job is to call us and our job is to help." Starling also runs Employment Services and Housing Services — the Housing arm is the same organisation the Region names for eviction prevention, reached by a different number.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: region
@@ -2922,7 +2922,7 @@ LOCAL RESOURCES
   resource_id: loc_community_healthcaring_kw
   name: Community Healthcaring Kitchener-Waterloo
   short_name: Community Healthcaring KW
-  plain_language_summary: A community health centre in downtown Kitchener that hosts other systems' workers on site — including a social assistance navigator, a Home and Community Care coordinator who can arrange OT, physio, PSW, social work, speech-language and nursing including wound care and IV meds, a St. […]
+  plain_language_summary: A community health centre in downtown Kitchener that hosts other systems' workers on site — including a social assistance navigator, a Home and Community Care coordinator who can arrange OT, physio, PSW, social work, speech-language and nursing including wound care and IV meds, a St. Mary's respiratory therapist, a House of Friendship outreach worker and a KW Multicultural Centre settlement worker. Read the gate first: "Community Healthcaring Kitchener-Waterloo is not a walk-in clinic" and those onsite services are for rostered clients, so you get in by rostering, not by dropping in. One thing needs no rostering at all: the 44 Francis Street South site is a warming, cooling and clean air space open to the public during business hours.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -2937,7 +2937,7 @@ LOCAL RESOURCES
   resource_id: loc_hidden_acres_camp
   name: Hidden Acres Mennonite Camp and Retreat Centre — LINC
   short_name: Hidden Acres LINC
-  plain_language_summary: LINC is Hidden Acres' year-round disability programming for young adults 18 and over — a day programme running Mondays and Tuesdays from September to May, 9:30 a.m. to 4:30 p.m., at $110 a day with only eight participants a day, plus multi-day overnight retreats "to provide a break from their regular routines", which is respite for the family as well. […]
+  plain_language_summary: LINC is Hidden Acres' year-round disability programming for young adults 18 and over — a day programme running Mondays and Tuesdays from September to May, 9:30 a.m. to 4:30 p.m., at $110 a day with only eight participants a day, plus multi-day overnight retreats "to provide a break from their regular routines", which is respite for the family as well. Sign up for as many or as few days as you like; campers bring their own snacks and lunch. Before you plan the drive: the mailing address says New Hamburg but the site is physically in Perth East, outside Waterloo Region — the camp's own contact page says to replace New Hamburg with Perth East in your GPS. Contact the LINC Coordinator, Cassie Lebold, cassie@hiddenacres.ca, or the camp at 519-625-8602.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2953,7 +2953,7 @@ LOCAL RESOURCES
   resource_id: loc_thresholds_homes_supports
   name: Thresholds Homes and Supports Inc.
   short_name: Thresholds
-  plain_language_summary: A Kitchener mental-health charity running two things at one address on Lawrence Avenue. At the rear are the Crisis Stabilization Beds — a voluntary short stay with 24-hour supportive care and same-day admission after a phone screening on 519-579-0751. At the front is the Warming Centre, open to anyone needing a warm place to spend the night, daily through the winter season from 7 p.m. […]
+  plain_language_summary: A Kitchener mental-health charity running two things at one address on Lawrence Avenue. At the rear are the Crisis Stabilization Beds — a voluntary short stay with 24-hour supportive care and same-day admission after a phone screening on 519-579-0751. At the front is the Warming Centre, open to anyone needing a warm place to spend the night, daily through the winter season from 7 p.m. to 7 a.m., with beds and showers, meals and referrals; call First Connect on 519-624-9133 or the centre on 519-579-5009 before you arrive, but walk-ins are welcome. Bus routes 204, 20, 16 and 12 stop close by. Head office is at 236 Victoria Street North.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: region
@@ -2970,7 +2970,7 @@ LOCAL RESOURCES
   resource_id: loc_extend_a_family_waterloo
   name: Extend-A-Family Waterloo Region
   short_name: EAFWR
-  plain_language_summary: A Kitchener developmental-services agency at 91 Moore Ave, 519-741-0190. Most people meet it through its free training — Sex Talks with SHORE Centre, and Looking Out For Me on abuse prevention — but that is the smallest part of what it does. Its own navigation shows it is a transfer-payment agency for Passport, Special Services at Home and Ontario Health atHome, and it runs FamilyHome, Supported I […]
+  plain_language_summary: A Kitchener developmental-services agency at 91 Moore Ave, 519-741-0190. Most people meet it through its free training — Sex Talks with SHORE Centre, and Looking Out For Me on abuse prevention — but that is the smallest part of what it does. Its own navigation shows it is a transfer-payment agency for Passport, Special Services at Home and Ontario Health atHome, and it runs FamilyHome, Supported Independent Living, SEEDS, a Teen Hangout Group, the WALES Group, a Weekend Social Club and Community Participation Day Supports. It is also the partner agency for Autism Direct Funding.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: region
@@ -2987,7 +2987,7 @@ LOCAL RESOURCES
   resource_id: loc_bitkids
   name: bitKIDS Behaviour Consulting
   short_name: bitKIDS
-  plain_language_summary: A private applied-behaviour-analysis clinic in Kitchener selling ABA, intensive behaviour intervention, direct instruction, caregiver coaching and AAC — and delivering the Ontario Autism Program's Urgent Response Service locally. Two things are worth knowing before you call. […]
+  plain_language_summary: A private applied-behaviour-analysis clinic in Kitchener selling ABA, intensive behaviour intervention, direct instruction, caregiver coaching and AAC — and delivering the Ontario Autism Program's Urgent Response Service locally. Two things are worth knowing before you call. It runs a paid service whose whole purpose is preparing a family for the OAP Determination of Needs meeting, which is exactly the sort of navigation help most families never find. And it publishes no prices anywhere: the health-line record says only "Set fees". This is the fee-for-service tier, spendable with OAP or SSAH funding, and the gap between what those cover and what a programme costs is a real one you should ask about up front. 519-742-5437, info@bitkids.ca.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -3003,7 +3003,7 @@ LOCAL RESOURCES
   resource_id: loc_monarch_house_waterloo
   name: Monarch House — Waterloo
   short_name: Monarch House Waterloo
-  plain_language_summary: A private multidisciplinary clinic in Waterloo — behaviour/ABA, speech-language and occupational therapy, plus psychotherapy, group therapy and Project ImPACT. Be clear-eyed about money before you book: it is fee-for-service, it publishes no prices on any page, and while it accepts Ontario Autism Program funding, Special Services at Home and Jordan's Principle, an OAP allocation does not usually s […]
+  plain_language_summary: A private multidisciplinary clinic in Waterloo — behaviour/ABA, speech-language and occupational therapy, plus psychotherapy, group therapy and Project ImPACT. Be clear-eyed about money before you book: it is fee-for-service, it publishes no prices on any page, and while it accepts Ontario Autism Program funding, Special Services at Home and Jordan's Principle, an OAP allocation does not usually stretch to the hours an intensive programme needs. Expect a gap, and ask what it is at the free initial consultation — funding eligibility is reviewed at the first intake meeting.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -3020,7 +3020,7 @@ LOCAL RESOURCES
   resource_id: loc_weecare_pediatric_home_health
   name: WeeCare Pediatric Home Health Care
   short_name: WeeCare
-  plain_language_summary: A private paediatric home-health agency selling nursing, personal support, behavioural support and respite for children in their home, school and community, for children and youth 21 and under — a higher ceiling than most children's services, which stop at 18. […]
+  plain_language_summary: A private paediatric home-health agency selling nursing, personal support, behavioural support and respite for children in their home, school and community, for children and youth 21 and under — a higher ceiling than most children's services, which stop at 18. There are three ways it gets paid and the distinction matters: it is an Ontario Health atHome funded agency, it works with family-managed home care, and it takes private insurance. OHIP does not cover its services. School service is conditional — "we can provide services at your child's school if you have family managed home care or private insurance." Two things nobody publishes: its staff do companion visits and support for children in hospital, and its nurses can administer medications. It has no local office and a 905 number.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -3034,7 +3034,7 @@ LOCAL RESOURCES
   resource_id: loc_aldaview_services
   name: Aldaview Services (Tri-County Mennonite Homes)
   short_name: Aldaview
-  plain_language_summary: The one developmental-services operator physically based inside a Waterloo Region township — in New Hamburg, Wilmot. Aldaview runs residential homes in New Hamburg and surrounding neighbourhoods, described as a family-like environment; supported independent living with weekly help for laundry, groceries and meal preparation; and community participation supports including workshops, service clubs, […]
+  plain_language_summary: The one developmental-services operator physically based inside a Waterloo Region township — in New Hamburg, Wilmot. Aldaview runs residential homes in New Hamburg and surrounding neighbourhoods, described as a family-like environment; supported independent living with weekly help for laundry, groceries and meal preparation; and community participation supports including workshops, service clubs, fitness, hiking and sports, employment search, volunteering, arts and crafts and social activities. One important caution: do not treat the agency's phone number as the way in. Adult developmental-services residential and community supports in Ontario are allocated through Developmental Services Ontario — for this area, DSO Central West — and the operator publishes no intake route of its own. 519-662-5174 is for information.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -3050,7 +3050,7 @@ LOCAL RESOURCES
   resource_id: loc_parkinson_society_sw_ontario
   name: Parkinson Society Southwestern Ontario — Waterloo Region groups
   short_name: PSSO Waterloo Region
-  plain_language_summary: Free Parkinson's support in Waterloo Region — counselling, a voice training programme, a newly diagnosed series, boxing and exercise listings, a music choir and, importantly for this project, a named young-onset programme, because Parkinson's services otherwise skew heavily to people over 65. […]
+  plain_language_summary: Free Parkinson's support in Waterloo Region — counselling, a voice training programme, a newly diagnosed series, boxing and exercise listings, a music choir and, importantly for this project, a named young-onset programme, because Parkinson's services otherwise skew heavily to people over 65. Four groups are published locally, and the fourth is the one families miss: Cambridge, Kitchener and Waterloo Parkinson's support groups plus a WATERLOO CAREPARTNERS SUPPORT GROUP for the people doing the caring. There is also a Carepartner Support Group run from London, virtual via Zoom and in person, reachable from anywhere. Eligibility is "People diagnosed with Parkinson's disease, their families and friends." Call 519-652-9437 or 1-888-851-7376.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -3064,7 +3064,7 @@ LOCAL RESOURCES
   resource_id: loc_crohns_colitis_waterloo
   name: Crohn's and Colitis Canada — Kitchener and Waterloo Chapter
   short_name: Crohn's and Colitis Waterloo
-  plain_language_summary: A volunteer chapter, not a local office — there is no local address, no local phone and no in-person group with a time and place. What is real and useful is a Waterloo-Region contact email that is not the national one, waterlooregion@crohnsandcolitis.ca, and a year-round calendar of virtual peer support events that includes a caregiver-specific session for people supporting someone with Crohn's, u […]
+  plain_language_summary: A volunteer chapter, not a local office — there is no local address, no local phone and no in-person group with a time and place. What is real and useful is a Waterloo-Region contact email that is not the national one, waterlooregion@crohnsandcolitis.ca, and a year-round calendar of virtual peer support events that includes a caregiver-specific session for people supporting someone with Crohn's, ulcerative colitis or other forms of IBD, and a young adult session for ages 18 to 30. Friends and family are explicitly welcome. Free; the national line is 1-800-387-1479. There are an estimated 3,600 people with Crohn's disease or ulcerative colitis in the Waterloo Region area.
   resource_type: community_hub
   jurisdiction: local_on
   geography_type: region
@@ -3080,7 +3080,7 @@ LOCAL RESOURCES
   resource_id: loc_vlrc_kitchener
   name: Vision Loss Rehabilitation Canada — Kitchener office
   short_name: VLRC Kitchener
-  plain_language_summary: Vision Loss Rehabilitation Canada is the clinical arm of vision-loss services — choosing low-vision aids and assistive devices for daily tasks, learning safe methods for meal preparation and using household appliances, and techniques for organising and identifying household items — as distinct from CNIB's community programmes. […]
+  plain_language_summary: Vision Loss Rehabilitation Canada is the clinical arm of vision-loss services — choosing low-vision aids and assistive devices for daily tasks, learning safe methods for meal preparation and using household appliances, and techniques for organising and identifying household items — as distinct from CNIB's community programmes. There is a real office at 31 Kingsbury Dr, Suite 113 in Kitchener, and it is the nearest VLRC site for all seven Waterloo Region municipalities. One correction that matters: you cannot walk in. The hours are "Services by Appointment, Monday to Friday, 8:30 - 4:30" — call 1-844-887-8572 to arrange.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -3096,7 +3096,7 @@ LOCAL RESOURCES
   resource_id: loc_national_service_dogs
   name: National Service Dogs
   short_name: NSD
-  plain_language_summary: An accredited service-dog school headquartered in Cambridge, with its Dog Education Centre at 1440 King St E in Kitchener — where Team Training week is held. It has placed 622 dogs in 28 years. The money is the part families most need explained: a Service or Facility Dog partnership is "valued at $50,000; including all ongoing support services over the eight year partnership, but provided at no ch […]
+  plain_language_summary: An accredited service-dog school headquartered in Cambridge, with its Dog Education Centre at 1440 King St E in Kitchener — where Team Training week is held. It has placed 622 dogs in 28 years. The money is the part families most need explained: a Service or Facility Dog partnership is "valued at $50,000; including all ongoing support services over the eight year partnership, but provided at no charge to clients." What you do pay is a $250 equipment fee, your travel, lodging and food for the Team Training week in Kitchener, and the dog's day-to-day costs — and "NSD retains ownership of all working service and facility dogs." Skilled Companion Dogs are valued at $30,000, with a $50 application fee at the detailed-application stage. The Skilled Companion gate is geographic: "Live within 2-hours of NSD", which every Waterloo Region municipality clears easily. 519-623-4188.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -3113,7 +3113,7 @@ LOCAL RESOURCES
   resource_id: loc_autism_dog_services
   name: Autism Dog Services
   short_name: ADS
-  plain_language_summary: A Brantford charity whose published territory names Kitchener-Waterloo and Cambridge — but it is not taking applications. As at August 2026 BOTH streams are closed: "Autism Dog Services is not currently open to accepting any requests for applications for Autism Service Dogs" and, separately, "PLEASE NOTE THAT WE ARE NOT ACCEPTING NEW APPLICANTS AT THIS TIME." A reopening date will be posted on the […]
+  plain_language_summary: A Brantford charity whose published territory names Kitchener-Waterloo and Cambridge — but it is not taking applications. As at August 2026 BOTH streams are closed: "Autism Dog Services is not currently open to accepting any requests for applications for Autism Service Dogs" and, separately, "PLEASE NOTE THAT WE ARE NOT ACCEPTING NEW APPLICANTS AT THIS TIME." A reopening date will be posted on the services page. When open, the fees are $75 to apply and $3,500 on being matched with a Skilled Companion Plus Dog, which includes eight weeks of free trial pet insurance; ADS retains ownership for the first year and after that you can adopt the dog for no charge. One barrier that excludes families before the fee does: "access to a vehicle and the ability to travel to Brantford, ON for workshops is required." While ADS is closed, its own page points to assistancedogsinternational.org for other accredited providers.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -3129,7 +3129,7 @@ LOCAL RESOURCES
   resource_id: loc_waterloo_accessibility_services
   name: City of Waterloo accessibility services (READI team)
   short_name: Waterloo accessibility services
-  plain_language_summary: The City of Waterloo's single accessibility desk — how to report a barrier, request an alternate format, and find out what assistive equipment is actually in each facility. The inventory is the useful part: hearing loops at City Hall, the Community Pavilion, the Waterloo Memorial Recreation Complex and RIM Park Manulife Sportsplex (switch your hearing device to the T or telecoil setting), plus ele […]
+  plain_language_summary: The City of Waterloo's single accessibility desk — how to report a barrier, request an alternate format, and find out what assistive equipment is actually in each facility. The inventory is the useful part: hearing loops at City Hall, the Community Pavilion, the Waterloo Memorial Recreation Complex and RIM Park Manulife Sportsplex (switch your hearing device to the T or telecoil setting), plus elevators, wheelchairs, water wheelchairs up to 250 lbs, wheelchair skates, adult change tables, universal washrooms with ceiling track lifts, sensory backpacks and mobility-scooter charging areas. Alternate formats include Braille, large print, audio, closed captioning, ASL interpretation and translation support — email access@waterloo.ca or call 519-747-8780. Report a barrier through the online Report an Issue form and "if follow-up is needed, staff will contact you within 1 to 3 business days." You can also pick up a free Hidden Disabilities Sunflower lanyard or bracelet at any city facility or any Waterloo Public Library branch.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: municipal
@@ -3144,7 +3144,7 @@ LOCAL RESOURCES
   resource_id: loc_community_care_concepts
   name: Community Care Concepts of Woolwich, Wellesley and Wilmot Townships
   short_name: Community Care Concepts
-  plain_language_summary: The community-support agency for the three western townships, based in Elmira. It serves older adults and people with disabilities who need physical, social or emotional support, and its published services are assisted transportation, congregate dining, home help and homemaking, friendly visiting, maintenance in and out of the home, Meals on Wheels, Home at Last, and adult day and Alzheimer's prog […]
+  plain_language_summary: The community-support agency for the three western townships, based in Elmira. It serves older adults and people with disabilities who need physical, social or emotional support, and its published services are assisted transportation, congregate dining, home help and homemaking, friendly visiting, maintenance in and out of the home, Meals on Wheels, Home at Last, and adult day and Alzheimer's programs. One gap inside a three-township agency is worth knowing: the adult day programs are Wilmot and Woolwich only — there is no Wellesley Adult Day Program, so a Wellesley family gets meals and transport but not day programming. Fees vary per program. Call 519-664-1900 or 1-855-664-1900; no referral is required. The Elmira office is described in its own record as partially accessible, and service is in English only.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -3161,7 +3161,7 @@ LOCAL RESOURCES
   resource_id: loc_counselling_collaborative_wr
   name: Counselling Collaborative of Waterloo Region
   short_name: CCWR
-  plain_language_summary: Six non-profit community mental health agencies working as one front door for affordable counselling — "wherever you live in the region." Fees are calculated on your income and ability to pay, and "No one is turned away based on an inability to pay for service." You can also pay with Ontario Autism Program core funding if you have been approved through OAP, which is a use for OAP money most famili […]
+  plain_language_summary: Six non-profit community mental health agencies working as one front door for affordable counselling — "wherever you live in the region." Fees are calculated on your income and ability to pay, and "No one is turned away based on an inability to pay for service." You can also pay with Ontario Autism Program core funding if you have been approved through OAP, which is a use for OAP money most families never hear about. There is a trained autism and neurodiversity stream inside it: 56 therapists across the collaborative were trained in evidence-based individual therapy for autistic children and youth, 17 in group therapy, and 21 intake and reception staff were trained to increase their knowledge of autism. Adults of any age, children and youth are all welcome. If you are unsure where to start, call 519-884-0000 and speak to an Intake Worker; otherwise use the request form or contact a member agency directly.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: region
@@ -3176,7 +3176,7 @@ LOCAL RESOURCES
   resource_id: loc_soahac_waterloo_wellington
   name: Southwestern Ontario Aboriginal Health Access Centre — Waterloo Wellington site (Cambridge)
   short_name: SOAHAC Cambridge
-  plain_language_summary: An Indigenous-governed health access centre with a Cambridge clinic at 745 Coronation Blvd, Unit #102, just past Cambridge Memorial Hospital, open Monday to Friday 8:30 to 4:30. Jordan's Principle support IS available here, confirmed on SOAHAC's own location-availability list — help filling out an application, obtaining documentation, referrals and support letters, and navigating the system; and S […]
+  plain_language_summary: An Indigenous-governed health access centre with a Cambridge clinic at 745 Coronation Blvd, Unit #102, just past Cambridge Memorial Hospital, open Monday to Friday 8:30 to 4:30. Jordan's Principle support IS available here, confirmed on SOAHAC's own location-availability list — help filling out an application, obtaining documentation, referrals and support letters, and navigating the system; and SOAHAC "has a contribution agreement with Indigenous Services Canada to be able to efficiently set up services or purchase products on behalf of your family once the application is approved." One caution: the Cambridge location page lists Fetal Alcohol Spectrum Disorder Services, but SOAHAC's own FASD page says expansion to Cambridge is planned, not live — call 226-476-3672 before relying on it. Eligibility is by lineage: you will be asked for a status card, proof of Métis registration, or a letter from your community. Some groups and events are open to any community member without registering as a client.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -3194,7 +3194,7 @@ LOCAL RESOURCES
   resource_id: loc_special_olympics_new_hamburg
   name: Special Olympics New Hamburg
   short_name: Special Olympics New Hamburg
-  plain_language_summary: A Special Olympics community based in New Hamburg, Township of Wilmot — sport for people with an intellectual disability in a rural township rather than only in the three cities, with the usual age-banded programmes including Active Start for ages 2 to 4 and FUNdamentals for 7 to 12. Two honest cautions. […]
+  plain_language_summary: A Special Olympics community based in New Hamburg, Township of Wilmot — sport for people with an intellectual disability in a rural township rather than only in the three cities, with the usual age-banded programmes including Active Start for ages 2 to 4 and FUNdamentals for 7 to 12. Two honest cautions. The local page's contact block is an unfilled template with placeholder names, so there is no working local contact to give you. And the page carries no dated evidence that the community is currently running. Register through Special Olympics Ontario's provincial athlete intake and ask for the New Hamburg community.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -3211,7 +3211,7 @@ LOCAL RESOURCES
   resource_id: loc_jhs_waterloo_wellington
   name: John Howard Society of Waterloo-Wellington
   short_name: JHS Waterloo-Wellington
-  plain_language_summary: A justice-sector charity with offices at 310 Charles St E in Kitchener and 40 Ainslie St S in Cambridge, working "regardless of social and economical background, focusing special attention on the vulnerable population (indigenous, homeless, mental health and addiction)." Its Bail Verification and Supervision Program does pre-bail interviews for the court and supervises people released on bail cond […]
+  plain_language_summary: A justice-sector charity with offices at 310 Charles St E in Kitchener and 40 Ainslie St S in Cambridge, working "regardless of social and economical background, focusing special attention on the vulnerable population (indigenous, homeless, mental health and addiction)." Its Bail Verification and Supervision Program does pre-bail interviews for the court and supervises people released on bail conditions, with practical help on the issues underneath the charge — mental health, addictions, housing, employment and interpersonal supports — while awaiting trial. That is a targeting clause, not an eligibility gate: it does not restrict the programme to disabled people and it does not guarantee accommodation. BVSP is court-initiated. General inquiries 519-743-6071; there is a staffed Courthouse Bail Line on (226) 971-1833.
   resource_type: advocacy_legal
   jurisdiction: local_on
   geography_type: custom
@@ -3228,7 +3228,7 @@ LOCAL RESOURCES
   resource_id: loc_wrcls
   name: Waterloo Region Community Legal Services
   short_name: WRCLS
-  plain_language_summary: The region's community legal clinic, and the free help most families do not know exists for the two hardest benefit fights. On CPP Disability: "Our clinic provides support with CPP-D application denials and may provide representation before the Social Security Tribunal." On ODSP: "If you have applied for ODSP benefits and have been turned down, we can assist you in appealing this decision and buil […]
+  plain_language_summary: The region's community legal clinic, and the free help most families do not know exists for the two hardest benefit fights. On CPP Disability: "Our clinic provides support with CPP-D application denials and may provide representation before the Social Security Tribunal." On ODSP: "If you have applied for ODSP benefits and have been turned down, we can assist you in appealing this decision and building your case... If you have applied for a special ODSP benefit such as a Mandatory Special Necessities benefit and have been denied we can help you dispute this decision and if necessary, appeal it to the Social Benefits Tribunal." Clinic services are free and subject to Legal Aid Ontario financial eligibility. Walk-in hours in Kitchener are Tuesday to Thursday 8:30 a.m. to 12:00 p.m. and 1:00 to 3:00 p.m.; Cambridge is Tuesday to Thursday 9:00 to 3:00, closed 12:00 to 1:00; Monday and Friday by appointment. It also runs Ahwenehaode, an Indigenous Justice Program.
   resource_type: advocacy_legal
   jurisdiction: local_on
   geography_type: region
@@ -3244,7 +3244,7 @@ LOCAL RESOURCES
   resource_id: loc_cambridge_family_early_years_centre
   name: Cambridge Family Early Years Centre
   short_name: CFEYC
-  plain_language_summary: A separately incorporated Cambridge charity that operates the EarlyON site at 105-73 Water Street N — enter at the back of the building from the upper parking lot. Free, drop-in. Its programme list is longer than the Region's own EarlyON page suggests: prenatal ME BREASTFEED, Baby Connections, Baby & Me, Infant Massage, Music & Movement, EarlyON Drop-In Playtime, Starting School, Make the Connecti […]
+  plain_language_summary: A separately incorporated Cambridge charity that operates the EarlyON site at 105-73 Water Street N — enter at the back of the building from the upper parking lot. Free, drop-in. Its programme list is longer than the Region's own EarlyON page suggests: prenatal ME BREASTFEED, Baby Connections, Baby & Me, Infant Massage, Music & Movement, EarlyON Drop-In Playtime, Starting School, Make the Connection, Sleep and Your New Baby, Young Parents Connect, a Clothing Closet, a Family Outreach Program, a Family Resource Coach and Monarch House screening. Worth knowing for a trip: 73 Water Street N is the same building as the ODSP Cambridge office, which is on the 4th floor.
   resource_type: community_hub
   jurisdiction: local_on
   geography_type: municipal
@@ -3260,7 +3260,7 @@ LOCAL RESOURCES
   resource_id: loc_victim_services_waterloo
   name: Victim Services of Waterloo Region
   short_name: VSWR
-  plain_language_summary: A volunteer-delivered crisis-response service for victims of crime and tragic circumstance, tied to Waterloo Regional Police, offering immediate crisis intervention, safety planning, a Mobile Tracking System and financial assistance through the Victim Quick Response Program. […]
+  plain_language_summary: A volunteer-delivered crisis-response service for victims of crime and tragic circumstance, tied to Waterloo Regional Police, offering immediate crisis intervention, safety planning, a Mobile Tracking System and financial assistance through the Victim Quick Response Program. Get the hours right before you rely on it: the published number is a weekday OFFICE line, (519) 585-2363, and the organisation says on every page "This is NOT an emergency response service. For emergencies please CALL 911." Crisis-response deployment is police-initiated at the scene. There are five published situations they will not attend, and two of them will matter to families here: someone in an active mental health crisis "will be directed to the appropriate service for direct care", and they "will not provide immediate on scene assistance if there is concern of substance abuse" — a follow-up comes later instead. Every page carries a Hide Your Visit escape route.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: region
@@ -3275,7 +3275,7 @@ LOCAL RESOURCES
   resource_id: loc_sdrc
   name: Sunbeam Developmental Resource Centre
   short_name: SDRC
-  plain_language_summary: The resource and intake arm of Sunbeam Community & Developmental Services, for people of all ages with a developmental disability and/or an autism spectrum disorder. Its main office is at 205 – 1120 Victoria St. N. in Kitchener, 519-741-1121, Monday to Friday 9:00 to 4:30, with the Brightside site at 65 Hanson Avenue and a Cambridge satellite at 757 King St. E., both by appointment. […]
+  plain_language_summary: The resource and intake arm of Sunbeam Community & Developmental Services, for people of all ages with a developmental disability and/or an autism spectrum disorder. Its main office is at 205 – 1120 Victoria St. N. in Kitchener, 519-741-1121, Monday to Friday 9:00 to 4:30, with the Brightside site at 65 Hanson Avenue and a Cambridge satellite at 757 King St. E., both by appointment. Two things families use it for beyond direct services: a standing calendar of free workshops open to non-clients, and Autism Direct Funding, the local grant it holds the applications for. Ask for the Information Resource Contact.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: region

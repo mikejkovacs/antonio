@@ -263,7 +263,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF DURHAM
   is_means_tested: true
   means_tested_on: care_receiver
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: Published route (b): "You are disabled and in receipt of or qualify for the Ontario Disability Support Program (ODSP)." The disability stream carries NO age floor, so it is squarely in scope for an under-65 care receiver. ⚠ THE PAGE CONTRADICTS ITSELF and both sentences must travel together: it says "in receipt of OR qualify for", but the very next sentence says "Every registered owner must be receiving the GIS/ODSP benefit or must be the spouse of the owner who is in receipt of the benefit." Do NOT tell a family the "qualify for" limb is safe — phone 905.420.4614 before relying on it. […]
+  diagnosis_gate_notes: Published route (b): "You are disabled and in receipt of or qualify for the Ontario Disability Support Program (ODSP)." The disability stream carries NO age floor, so it is squarely in scope for an under-65 care receiver. ⚠ THE PAGE CONTRADICTS ITSELF and both sentences must travel together: it says "in receipt of OR qualify for", but the very next sentence says "Every registered owner must be receiving the GIS/ODSP benefit or must be the spouse of the owner who is in receipt of the benefit." Do NOT tell a family the "qualify for" limb is safe — phone 905.420.4614 before relying on it. ⚠ CO-OWNERSHIP RULES, and they disqualify a very common arrangement: spouses co-owning, either one suffices; non-spouse co-owners, ALL must be receiving; husband + wife + an additional owner, the additional owner and one spouse must be receiving, and a non-resident additional owner must submit proof of address. An adult child on title can disqualify the household.
   typical_annual_value_low: 620
   typical_annual_value_high: 620
   typical_annual_value_notes: "The grant for 2026 is $620." The amount is restated each year. Ownership prerequisite: "Property owner(s) must have owned and occupied the property as their principal residence for at least one year at the time of submitting the application."
@@ -286,7 +286,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF DURHAM
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: physical_disability
-  diagnosis_gate_notes: Verbatim: "To qualify for this program, you must be: Over 65 with no able-bodied persons under the age of 65 residing at this address OR Unable to clear snow due to a physical disability as indicated by a doctor's note." Footnote: "a doctor's note is required annually unless you have a permanent disability that has been identified by your doctor." ⚠ Like Whitby and unlike Pickering, Ajax's test is PHYSICAL disability only — no cognitive or developmental route is published. The disability stream has no age floor. ⚠ RENTERS: the Town's own document contradicts itself — page 1 says the programme is "not to be used as a service to rental tenants", while the page-3 Release contemplates "an Owner (including a tenant)". […]
+  diagnosis_gate_notes: Verbatim: "To qualify for this program, you must be: Over 65 with no able-bodied persons under the age of 65 residing at this address OR Unable to clear snow due to a physical disability as indicated by a doctor's note." Footnote: "a doctor's note is required annually unless you have a permanent disability that has been identified by your doctor." ⚠ Like Whitby and unlike Pickering, Ajax's test is PHYSICAL disability only — no cognitive or developmental route is published. The disability stream has no age floor. ⚠ RENTERS: the Town's own document contradicts itself — page 1 says the programme is "not to be used as a service to rental tenants", while the page-3 Release contemplates "an Owner (including a tenant)". A disabled renter in Ajax cannot rely on the published wording either way; this is an open question, not something to resolve silently.
   typical_annual_value_notes: Service Level 1 (driveway area, windrow at end of driveway, municipal sidewalk, pathway to a specified door) $360.70 incl. HST. Service Level 2 (windrow + municipal sidewalk) $41.13 incl. HST. Both marked "price to change Jan 1, 2027". Ajax's cheap tier is the least expensive paid snow assistance in Durham and its full tier is by a wide margin the most expensive — "Ajax charges for snow clearing" could mean either.
   application_lifecycle: annual
   overview_url, eligibility_url, contact_url: https://ajax.ca/life-in-ajax/getting-around/accessibility-mobility-services/
@@ -544,7 +544,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF DURHAM
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: "Oshawa residents may qualify for automatic enrollment in this program if they receive: Ontario Disability Support Program (O.D.S.P.) · Canadian Pension Plan (C.P.P.) Disability Support. Or if they have a: Canadian National Institute for the Blind (C.N.I.B.) Card · Access 2 Entertainment Card · Disability Travel Card." ⭐⭐ THE SECOND DOOR, and it is the one for families with no card, verbatim: "If you do not have one of the above-mentioned verification methods, you can complete the R.A.M.P. application form providing two professional references. […]
+  diagnosis_gate_notes: "Oshawa residents may qualify for automatic enrollment in this program if they receive: Ontario Disability Support Program (O.D.S.P.) · Canadian Pension Plan (C.P.P.) Disability Support. Or if they have a: Canadian National Institute for the Blind (C.N.I.B.) Card · Access 2 Entertainment Card · Disability Travel Card." ⭐⭐ THE SECOND DOOR, and it is the one for families with no card, verbatim: "If you do not have one of the above-mentioned verification methods, you can complete the R.A.M.P. application form providing two professional references. Professional references must confirm: you have a permanent disability · the disability restricts you from performing activities within the range considered normal · the disability cannot be eliminated by the use of a technical aid." A family whose child has a severe developmental disability but who is not yet on ODSP and holds no Access 2 card IS eligible. Turnaround: "it could take up to two weeks before you hear back on the status of your application when determining eligibility via a professional reference check" — automatic enrolment is immediate, the reference route is not. ⚠ FAMILY R.A.M.P. IS DOUBLY GATED: the web page says "any spouse or child, 17 years of age and younger, living at the same address", but the application form adds "and who are listed as dependants on the O.D.S.P. receipt." Being at the address is not enough. And Family R.A.M.P. runs on ODSP specifically — it is NOT available on CPP-D or the card routes.
   typical_annual_value_notes: "A free annual Level 1 Swim, Skate and Walk Membership" · "A 35% discount on admission fees for fitness centres" · "A 35% discount on a Level 2 Fitness Centre or All Inclusive Membership" · "A 35% discount on program fees for recreation and culture programs. Certain exceptions apply." Membership fees as published effective 1 January 2026; the discounts are not themselves dated but the fee they discount is restated each January.
   application_lifecycle: annual
   overview_url, eligibility_url, contact_url: https://www.oshawa.ca/explore-play/recreation/assistance-and-support/
@@ -594,7 +594,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF DURHAM
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: physical_disability|developmental_disability|intellectual_disability|mental_health
-  diagnosis_gate_notes: Verbatim (grammar as published): "If your child has extra support needs or a health condition you MUST inform us upon registration. If your child requires 1:1 support, you must contact the Camp Coordinator PRIOR to registration at camp@brock.ca. All 1:1 requests require an interview with the Camp Coordinator to ensure we able to meet the needs of your camper. Families require 1:1 assistance can request support for up to two weeks of camp. 1:1 support may be required if: Extra support is used at school · Extra help is needed at home for basic care · A physical, medical, behavioural and/or developmental disability that could affect your child's safety or ability to participate." Age band: "Day Camp programs are open to children 4-12 years of age. […]
+  diagnosis_gate_notes: Verbatim (grammar as published): "If your child has extra support needs or a health condition you MUST inform us upon registration. If your child requires 1:1 support, you must contact the Camp Coordinator PRIOR to registration at camp@brock.ca. All 1:1 requests require an interview with the Camp Coordinator to ensure we able to meet the needs of your camper. Families require 1:1 assistance can request support for up to two weeks of camp. 1:1 support may be required if: Extra support is used at school · Extra help is needed at home for basic care · A physical, medical, behavioural and/or developmental disability that could affect your child's safety or ability to participate." Age band: "Day Camp programs are open to children 4-12 years of age. Campers MUST be 4 years old by the time they start camp and must not have reached the age of 13 during camp."
   typical_annual_value_notes: 1:1 support carries NO published surcharge, and is capped at two weeks. Base 2026 camp fees: Mites Camp (4-6) $185.00/week · Variety Camp (7-12) $185.00/week · Art / Sports / Dance / Adventure / Mini Movers / Mini Explorers / Tech & Tinker STEAM camps $205.00/week. Before Care 7:30-8:30 a.m. and After Care 4:30-5:30 p.m. "available at select camps for an additional registration fee." Cancellation by the family $25.00 per child per week ($10.00 for Extended Care) with one week's notice; the fee is NOT charged when the Township cancels.
   application_lifecycle: annual
   overview_url, amount_url, eligibility_url, apply_url, contact_url: https://www.townshipofbrock.ca/recreation-and-events/recreation/day-camp/
@@ -679,7 +679,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF DURHAM
   is_means_tested: true
   means_tested_on: family
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: ⭐ NAMED DISABILITY PRIORITY, verbatim: "Priority for the Canada-Ontario Housing Benefit will be given to applicants who are homeless or at risk of homelessness, people with disabilities, survivors of domestic violence or human trafficking, Indigenous people and seniors." ⚠⚠ THE ODSP CLAUSE, and it is the single most important sentence on the page for this population. The web page says you must "not be receiving... another portable housing benefit, a housing allowance, rent supplement or other housing benefit", which reads as excluding anyone on ODSP or OW shelter support. The July 2026 FAQ says explicitly: "Homeowners and people who are already receiving rent-geared-to-income (RGI), or another form of housing assistance or subsidy, are not eligible... […]
+  diagnosis_gate_notes: ⭐ NAMED DISABILITY PRIORITY, verbatim: "Priority for the Canada-Ontario Housing Benefit will be given to applicants who are homeless or at risk of homelessness, people with disabilities, survivors of domestic violence or human trafficking, Indigenous people and seniors." ⚠⚠ THE ODSP CLAUSE, and it is the single most important sentence on the page for this population. The web page says you must "not be receiving... another portable housing benefit, a housing allowance, rent supplement or other housing benefit", which reads as excluding anyone on ODSP or OW shelter support. The July 2026 FAQ says explicitly: "Homeowners and people who are already receiving rent-geared-to-income (RGI), or another form of housing assistance or subsidy, are not eligible... This does not include Ontario Works or ODSP shelter amounts." BEING ON ODSP DOES NOT DISQUALIFY YOU. Other criteria: be on the DASH wait list or eligible to be on it; not receiving RGI, the Durham Housing Benefit or another portable housing benefit; not be a homeowner.
   typical_annual_value_notes: "If you are NOT receiving social assistance — COHB pays you the difference between 30 per cent of your income and the average market rent in the area where you live. It does not matter how much you pay for rent." "If you are receiving Ontario Works or ODSP" — the TOTAL of your COHB and your shelter allowance "cannot be more than you pay for rent, utilities, and tenant insurance", and the COHB "will not be more than the difference between 30 per cent of your income and the average market rent." Reviewed every year, and also when you move and if your OW or ODSP ends.
   application_lifecycle: annual
   renewal_interval_years: 1
@@ -704,7 +704,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF DURHAM
   is_means_tested: true
   means_tested_on: family
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: ⭐⭐ THE DISABILITY HOOK IS THE THIRD "APPROVED ACTIVITY" AND THE REAL TEST LIVES IN A PDF A FAMILY WILL NEVER OPEN. The page shows only "Have a special or social need (parent or child)." The operative document (https://www.durham.ca/media/owbpepue/2025_09_01_fee_subsidy_page_for_website_special_or_social_need.pdf) says: "If you or your child has a special/social need, contact the office to request a Special and Social Needs Form. This can be completed by a doctor or qualified professional... The doctor or professional must describe the need as it relates to: The child's special or social need, or The parent's illness or disability that limits their ability to care for the child... Completion of this form does not guarantee eligibility. […]
+  diagnosis_gate_notes: ⭐⭐ THE DISABILITY HOOK IS THE THIRD "APPROVED ACTIVITY" AND THE REAL TEST LIVES IN A PDF A FAMILY WILL NEVER OPEN. The page shows only "Have a special or social need (parent or child)." The operative document (https://www.durham.ca/media/owbpepue/2025_09_01_fee_subsidy_page_for_website_special_or_social_need.pdf) says: "If you or your child has a special/social need, contact the office to request a Special and Social Needs Form. This can be completed by a doctor or qualified professional... The doctor or professional must describe the need as it relates to: The child's special or social need, or The parent's illness or disability that limits their ability to care for the child... Completion of this form does not guarantee eligibility. If you have paperwork that details your child's diagnosis, the form may not be required." IT IS A PARENT-DISABILITY ROUTE AS WELL AS A CHILD-DISABILITY ROUTE. The form is REQUEST-ONLY — you must phone to get it. ⚠ HALF THE GATE IS THE INCOME TEST: immediately after the four approved activities the page says "There are also financial criteria that must be met." Qualifying on special or social need does NOT bypass the income test, which is estimated only through the Region's own calculator.
   typical_annual_value_notes: The parent portion is estimated by the Region's calculator at http://apps.durham.ca/Applications/Social/SubsidyCalculator. "There is no waitlist for Child Care Fee Subsidy in the Region of Durham, however waitlists for licensed child care are growing" — the money is not the constraint; the space is.
   application_lifecycle: annual
   overview_url, eligibility_url, contact_url: https://www.durham.ca/living-here/child-care-and-early-years/child-care-fee-help-subsidy/
@@ -825,7 +825,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF DURHAM
   is_means_tested: true
   means_tested_on: family
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: ⚠⚠ THE ODSP RULE IS A CORRECTION, NOT A DETAIL, verbatim: "If you receive Ontario Works or ODSP, you will normally pay a set amount of RGI based on the size of your family" — i.e. NOT 30% of income. Any answer that says "you pay about 30 per cent of your income" is wrong for exactly the families this project serves. ⭐ THREE DISABILITY-SPECIFIC EXTRA-BEDROOM RIGHTS, verbatim: an additional bedroom may be requested if "you and your spouse are unable to share a room because of a disability or medical condition" · "you need an extension room to store medical or disability-related equipment" · "you are disabled and looking for a roommate." ⭐ THE ASSET EXCLUSION THAT RESCUES SETTLEMENT FAMILIES: assets cannot exceed $50,000 single or $75,000 family, but "Some assets are not considered. […]
+  diagnosis_gate_notes: ⚠⚠ THE ODSP RULE IS A CORRECTION, NOT A DETAIL, verbatim: "If you receive Ontario Works or ODSP, you will normally pay a set amount of RGI based on the size of your family" — i.e. NOT 30% of income. Any answer that says "you pay about 30 per cent of your income" is wrong for exactly the families this project serves. ⭐ THREE DISABILITY-SPECIFIC EXTRA-BEDROOM RIGHTS, verbatim: an additional bedroom may be requested if "you and your spouse are unable to share a room because of a disability or medical condition" · "you need an extension room to store medical or disability-related equipment" · "you are disabled and looking for a roommate." ⭐ THE ASSET EXCLUSION THAT RESCUES SETTLEMENT FAMILIES: assets cannot exceed $50,000 single or $75,000 family, but "Some assets are not considered. These include personal items, such as clothing and furniture, vehicles, RRSPs, Retirement Income Funds, Life Income Funds, life annuities, and assets as a result of pain and suffering awards." A personal-injury or accident-benefits pain-and-suffering award does NOT disqualify. Other eligibility, verbatim: "You are able to live independently with or without support services. You are over 16 years old", citizenship/PR/refugee-claimant status, not under a removal order, "You do not owe money to any social housing provider in Ontario, or you have an agreement to repay", and income and assets within limits.
   typical_annual_value_notes: INCOME LIMITS as published: $64,000 for a one-bedroom or bachelor unit · $67,000 for a two bedroom · $74,000 for a three bedroom · $83,500 for a four or five bedroom. "Your income limit applies to the largest unit that you are allowed to move into, even if you move to a smaller unit." ASSET LIMITS: $50,000 single / $75,000 family, with the exclusions above. These are set by regulation and are undated on the page — carry them as published and confirmed 22 August 2026, not as permanent.
   application_lifecycle: annual
   overview_url, amount_url, eligibility_url, apply_url, contact_url: https://www.durham.ca/living-here/housing-and-homelessness/
@@ -848,7 +848,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF DURHAM
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: ⭐ THE ENTITLEMENT LANGUAGE IS STRONGER THAN "FREE", verbatim: "All children in licensed child care have the right to access special needs resourcing services, at no cost to families." No diagnosis gate is published. ⚠ THE FOUR AGENCIES DO NOT HAVE IDENTICAL AGE SCOPES, so "what can my child get" is agency-specific: (1) CHILDREN'S DEVELOPMENTAL AND BEHAVIOURAL SUPPORTS (Region-delivered) — "caregiver mediated behaviour consultation and coaching to educators in licensed child care and to parents of children with special needs"; (2) RESOURCES FOR EXCEPTIONAL CHILDREN AND YOUTH DURHAM REGION — "offers general programs and services to support children two to 12 years of age with an identified need"; (3) GRANDVIEW KIDS — "offers general room and child specific consultation and services to suppor […]
+  diagnosis_gate_notes: ⭐ THE ENTITLEMENT LANGUAGE IS STRONGER THAN "FREE", verbatim: "All children in licensed child care have the right to access special needs resourcing services, at no cost to families." No diagnosis gate is published. ⚠ THE FOUR AGENCIES DO NOT HAVE IDENTICAL AGE SCOPES, so "what can my child get" is agency-specific: (1) CHILDREN'S DEVELOPMENTAL AND BEHAVIOURAL SUPPORTS (Region-delivered) — "caregiver mediated behaviour consultation and coaching to educators in licensed child care and to parents of children with special needs"; (2) RESOURCES FOR EXCEPTIONAL CHILDREN AND YOUTH DURHAM REGION — "offers general programs and services to support children two to 12 years of age with an identified need"; (3) GRANDVIEW KIDS — "offers general room and child specific consultation and services to support successful inclusion of children with special needs in licensed child care programs"; (4) SURREY PLACE — "the Blind-Low Vision Early Intervention Program provides early intervention and support to children birth to six years with a diagnosed visual impairment."
   typical_annual_value_notes: "at no cost to families."
   application_lifecycle: annual
   overview_url, amount_url, eligibility_url, apply_url, contact_url: https://www.durham.ca/living-here/child-care-and-early-years/children-with-special-concerns-and-needs/
@@ -920,7 +920,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF DURHAM
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: ⚠⚠ THE SERVICE IS NOT FOR THE CHILD, verbatim: "The Preschool Outreach Program (POP) provides support to early childhood educators in licensed child care programs. Our goal is to assist the child care provider to help the child fully participate... Our multi-disciplinary clinical team can provide support from physiotherapy, occupational therapy, and speech-language pathology based on issues expressed by the child care provider", and on assessment, "This information is used by the clinician to address the needs of the child care centre." A parent expecting their child to receive OT/PT/SLP through POP will not get it. […]
+  diagnosis_gate_notes: ⚠⚠ THE SERVICE IS NOT FOR THE CHILD, verbatim: "The Preschool Outreach Program (POP) provides support to early childhood educators in licensed child care programs. Our goal is to assist the child care provider to help the child fully participate... Our multi-disciplinary clinical team can provide support from physiotherapy, occupational therapy, and speech-language pathology based on issues expressed by the child care provider", and on assessment, "This information is used by the clinician to address the needs of the child care centre." A parent expecting their child to receive OT/PT/SLP through POP will not get it. GATE: "Children who have a developmental need identified by the child care provider", attending a licensed child care programme in Durham Region a minimum of two days per week. "School-aged children receiving services from a Grandview Kids physiotherapist and/or occupational therapist MAY be eligible" — note "may".
   typical_annual_value_notes: Free. Funding chain, verbatim: "Grandview Kids is a Special Needs Resourcing agency. The Preschool Outreach Program is funded through the Regional Municipality of Durham by the Ministry of Education to support licensed child care programs to provide inclusive environments for all children."
   application_lifecycle: annual
   overview_url, amount_url, eligibility_url, apply_url, contact_url: https://grandviewkids.ca/services-programs/pre-school-outreach/
@@ -1052,7 +1052,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF DURHAM
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: autism
-  diagnosis_gate_notes: OAP registration is the gate (autism diagnosis). "help parents and caregivers find new ways for their young children with Autism (12 to 48 months) to learn skills and achieve goals in social communication." ⚠ PROGRAMME-SPECIFIC PRECONDITIONS the pool row flattened: SOCIAL ABCs (Grandview Kids, 12-42 months at start) requires that "Children should be able to move (walk, crawl, reach) towards preferred items or activities and to hear others speaking" — a child with severe motor impairment or unaddressed hearing loss does not fit this one. […]
+  diagnosis_gate_notes: OAP registration is the gate (autism diagnosis). "help parents and caregivers find new ways for their young children with Autism (12 to 48 months) to learn skills and achieve goals in social communication." ⚠ PROGRAMME-SPECIFIC PRECONDITIONS the pool row flattened: SOCIAL ABCs (Grandview Kids, 12-42 months at start) requires that "Children should be able to move (walk, crawl, reach) towards preferred items or activities and to hear others speaking" — a child with severe motor impairment or unaddressed hearing loss does not fit this one. PROJECT ImPACT (Lake Ridge Community Support Services, 12-48 months) "does not include SLP/OT services or services directly targeting the reduction of interfering behaviours." THE PLAY PROJECT (Region of Durham, Children's Developmental and Behavioural Supports, in consultation with Grandview Kids, 12-48 months) — "In-home visits are offered to caregivers with a Durham Region postal code, only."
   typical_annual_value_notes: Funded through the Ontario Autism Program; families are INVITED by the Ministry via the AccessOAP portal and cannot self-register. ⚠ THE RESTRICTION IS ONE PROGRAMME PER YEAR, NOT ONE EVER: "Children may only participate in one of these programs per fiscal year (April to March)" and "You will be invited to participate in these programs once per fiscal year. For each participation, you will need to submit a new referral." A family told the harsher version would not re-apply.
   application_lifecycle: annual
   overview_url, amount_url, eligibility_url, apply_url, contact_url: https://grandviewkids.ca/caregiver-mediated-programs/
@@ -1096,7 +1096,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF DURHAM
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: No diagnosis test is published. Verbatim: 'You can apply for a free Inclusion Services membership with the Town of Whitby. Valid for two years and eligible only for Whitby residents, the membership allows you to register for program support, camp support and discounted rates for aquatics lessons.' The support described is unambiguously disability support: 'One-on-one support for children who require a high level of support to have a successful camp experience', staff who look after 'Feeding needs - Changing and dressing for activities - Toileting and changing diapers - Helping in transfers and mobility', 'sensory rooms at some camps', alternative equipment, and 'visual schedules'. Placement is by 'chronological age and developmental age', not age alone. […]
+  diagnosis_gate_notes: No diagnosis test is published. Verbatim: 'You can apply for a free Inclusion Services membership with the Town of Whitby. Valid for two years and eligible only for Whitby residents, the membership allows you to register for program support, camp support and discounted rates for aquatics lessons.' The support described is unambiguously disability support: 'One-on-one support for children who require a high level of support to have a successful camp experience', staff who look after 'Feeding needs - Changing and dressing for activities - Toileting and changing diapers - Helping in transfers and mobility', 'sensory rooms at some camps', alternative equipment, and 'visual schedules'. Placement is by 'chronological age and developmental age', not age alone. TWO REFUSAL CLAUSES: the Town 'reserves the right to refuse a participant's registration or require a participant to withdraw' where needs cannot be safely met, and removes a participant after a second injury incident.
   typical_annual_value_notes: Membership is free. Camp and program support carry no separately stated charge. Private one-to-one and semi-private (1 instructor : 3 participants) swim lessons are offered 'at a discounted rate' and the discount amount is genuinely not published — ask the coordinator.
   application_lifecycle: periodic
   renewal_interval_years: 2
@@ -1440,7 +1440,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF DURHAM
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: THREE ROUTES IN, verbatim: 'a community member with a medical condition that generates excessive waste'; 'a community member with three or more children under the age of three'; 'a community member with a disability who cannot transport a full sized bag to the curb and needs to distribute their waste between smaller bags'. ⚠ The household test on THIS programme is the stricter of Oshawa's two waste programmes: 'There must be no residents without disabilities living at the residence' — with NO under-65 qualifier, unlike the cart programme and the snow programme. The same seven proofs of disability as the snow programme apply (Access 2 card, MTO accessible parking permit, CPP-D card, CNIB card, disability travel card, doctor's note, ODSP receipt). […]
+  diagnosis_gate_notes: THREE ROUTES IN, verbatim: 'a community member with a medical condition that generates excessive waste'; 'a community member with three or more children under the age of three'; 'a community member with a disability who cannot transport a full sized bag to the curb and needs to distribute their waste between smaller bags'. ⚠ The household test on THIS programme is the stricter of Oshawa's two waste programmes: 'There must be no residents without disabilities living at the residence' — with NO under-65 qualifier, unlike the cart programme and the snow programme. The same seven proofs of disability as the snow programme apply (Access 2 card, MTO accessible parking permit, CPP-D card, CNIB card, disability travel card, doctor's note, ODSP receipt). The 'medical condition that generates excessive waste' route is the most under-modelled eligibility clause found in this sweep.
   typical_annual_value_low: 125
   typical_annual_value_high: 125
   typical_annual_value_notes: 'If approved, this City will provide participants with an annual allotment of bag tags (50).' At the published $2.50 a tag (sold in sheets of five), that is about $125 a year. The base limit is four bags per dwelling unit per bi-weekly collection. The free drop-off at the Region's Waste Management Facility is additional value that is not quantified.
@@ -1537,7 +1537,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF DURHAM
   is_means_tested: true
   means_tested_on: care_receiver
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: Program-linked, verbatim: 'You are a low-income homeowner with a disability if: You own your home and receive support under the Ontario Disability Support Program.' Policy FNCL-20-01 §6.6.2: 'Applicant must receive Ontario Disability Support Program (O.D.S.P.) – proof must be attached to application.' NO AGE REQUIREMENT on the disability arm; only §6.6.1 (seniors/GIS) is age-gated. ⚠ A DISCREPANCY THAT DECIDES CASES, both sides kept: policy §6.6.2 says the applicant 'must own the property for a minimum of 1 year prior to December 31st'; the web page says applicants 'must have been occupying the property for a minimum of one year immediately prior to December 31.' Own is not the same as occupy. […]
+  diagnosis_gate_notes: Program-linked, verbatim: 'You are a low-income homeowner with a disability if: You own your home and receive support under the Ontario Disability Support Program.' Policy FNCL-20-01 §6.6.2: 'Applicant must receive Ontario Disability Support Program (O.D.S.P.) – proof must be attached to application.' NO AGE REQUIREMENT on the disability arm; only §6.6.1 (seniors/GIS) is age-gated. ⚠ A DISCREPANCY THAT DECIDES CASES, both sides kept: policy §6.6.2 says the applicant 'must own the property for a minimum of 1 year prior to December 31st'; the web page says applicants 'must have been occupying the property for a minimum of one year immediately prior to December 31.' Own is not the same as occupy. Someone who bought eight months ago but has lived there three years reads as eligible on the page and ineligible in the policy.
   typical_annual_value_low: 535
   typical_annual_value_high: 535
   typical_annual_value_notes: $535, 'as determined by Council through FIN-17-94'. It is a rebate/grant, not a deferral: 'the grant is applied to your property tax account and reduces the amount of property taxes owing (cheques are not issued). One grant per household.' The amount is NOT indexed — the policy says 'currently' — so reconfirm each January. For scale, Pickering pays $620 and Scugog $375 for the same population.
@@ -1568,7 +1568,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF DURHAM
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: Verbatim: 'Camp Inclusion — If your child requires additional support to participate in camp, please notify the UxCamps team before registration to discuss accommodations. Requests for 1:1 support require an interview with staff to ensure we can meet your camper's needs. 1:1 support may be approved for a maximum of two (2) weeks of camp. Please note that UxCamps cannot accommodate complex needs (e.g., medical, behavioural, or physical).' ⚠ WITHDRAWAL CLAUSE, the harshest sentence in the guide: 'If a camper requires 1:1 support that hasn't been arranged in advance, continued registration will depend on staff availability, and the Recreation Department may withdraw the camper's registration if adequate support cannot be provided.' PROVIDER-SCOPE EXCLUSION: '1:1 support is only available for […]
+  diagnosis_gate_notes: Verbatim: 'Camp Inclusion — If your child requires additional support to participate in camp, please notify the UxCamps team before registration to discuss accommodations. Requests for 1:1 support require an interview with staff to ensure we can meet your camper's needs. 1:1 support may be approved for a maximum of two (2) weeks of camp. Please note that UxCamps cannot accommodate complex needs (e.g., medical, behavioural, or physical).' ⚠ WITHDRAWAL CLAUSE, the harshest sentence in the guide: 'If a camper requires 1:1 support that hasn't been arranged in advance, continued registration will depend on staff availability, and the Recreation Department may withdraw the camper's registration if adequate support cannot be provided.' PROVIDER-SCOPE EXCLUSION: '1:1 support is only available for UxCamps. Museum and Library camps cannot provide this support.' Age is measured by 31 December of the camp year.
   typical_annual_value_notes: No surcharge is attached to 1:1 support — it is presented as an accommodation, not a paid add-on, and no dollar figure for it is published. Camp fees themselves are published in the annual camp guide. Cancellation for the 2026 season carried a $25 administration fee per child per camp more than 7 days out, $50 on the in-person route, and no refund inside 7 days of the camp start.
   application_lifecycle: annual
   renewal_interval_years: 1
@@ -2033,7 +2033,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF DURHAM
   means_tested_on: family
   eligible_diagnosis_categories: any
   diagnosis_gate_notes: ⚠ NO DISABILITY STREAM AND NO DISABILITY PRIORITY is published for the Durham PHB — unlike COHB on the same page. Recorded honestly: this is an income-based benefit an ODSP household can use, with no disability gate. Eligibility: on the DASH wait list or eligible to be; resident in Durham Region; and not already receiving RGI, the Durham Housing Benefit, another portable housing benefit, a housing allowance, a rent supplement or other housing benefit.
-  typical_annual_value_notes: ⚠ NEVER SHIP AN AVERAGE MARKET RENT WITHOUT ITS YEAR. The Region re-posts Average Market Rents and maximum social-assistance shelter amounts every JULY. The AMRs read in this pass were $1,576 (1 bed) · $1,672 (2) · $1,851 (3) · $2,040 (4+); the October 2023 Guidelines' worked examples instead use a 1-bedroom AMR of $1,284 and an ODSP maximum shelter allowance of $556, which are illustrative and stale by design. ⭐ HOW IT IS CALCULATED FOR AN OW/ODSP HOUSEHOLD, verbatim: 'Where an applicant is receiving Ontario Works or ODSP, the Durham PHB will be calculated at the lesser of: Actual Monthly Shelter Costs – Maximum Social Assistance Shelter Allowance, or 112% AMR – (AFNI × 30% ÷ 12).' The Guidelines' own worked example: a single person on ODSP with AFNI $14,028, a 1-bed AMR of $1,284, 112% AMR of $1,438, ODSP maximum shelter allowance $556 and actual shelter costs $845 receives $289 a mont […]
+  typical_annual_value_notes: ⚠ NEVER SHIP AN AVERAGE MARKET RENT WITHOUT ITS YEAR. The Region re-posts Average Market Rents and maximum social-assistance shelter amounts every JULY. The AMRs read in this pass were $1,576 (1 bed) · $1,672 (2) · $1,851 (3) · $2,040 (4+); the October 2023 Guidelines' worked examples instead use a 1-bedroom AMR of $1,284 and an ODSP maximum shelter allowance of $556, which are illustrative and stale by design. ⭐ HOW IT IS CALCULATED FOR AN OW/ODSP HOUSEHOLD, verbatim: 'Where an applicant is receiving Ontario Works or ODSP, the Durham PHB will be calculated at the lesser of: Actual Monthly Shelter Costs – Maximum Social Assistance Shelter Allowance, or 112% AMR – (AFNI × 30% ÷ 12).' The Guidelines' own worked example: a single person on ODSP with AFNI $14,028, a 1-bed AMR of $1,284, 112% AMR of $1,438, ODSP maximum shelter allowance $556 and actual shelter costs $845 receives $289 a month; if her costs rise to $1,690 the benefit is capped at $1,087.30.
   application_lifecycle: annual
   renewal_interval_years: 1
   overview_url, contact_url: https://www.durham.ca/living-here/housing-and-homelessness/housing-supports/
@@ -2128,7 +2128,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF DURHAM
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: autism|intellectual_disability|developmental_disability
-  diagnosis_gate_notes: Verbatim: 'S.A.F.E. Hub Groups offers autistic individuals and those with intellectual disabilities a secure and collaborative space to learn about healthy sexuality topics amongst their peers. All our groups are facilitated by qualified clinicians... Each of our services is provided by Registered Behaviour Analysts (RBAs) qualifying in Certified Behavioural Sexology (CBS).' Adult groups: 'Participants must be 18 years and older with intellectual/developmental disabilities (ID) or a diagnosis of autism spectrum disorder (ASD).' ⚠⚠ READ THE EXCLUSION. […]
+  diagnosis_gate_notes: Verbatim: 'S.A.F.E. Hub Groups offers autistic individuals and those with intellectual disabilities a secure and collaborative space to learn about healthy sexuality topics amongst their peers. All our groups are facilitated by qualified clinicians... Each of our services is provided by Registered Behaviour Analysts (RBAs) qualifying in Certified Behavioural Sexology (CBS).' Adult groups: 'Participants must be 18 years and older with intellectual/developmental disabilities (ID) or a diagnosis of autism spectrum disorder (ASD).' ⚠⚠ READ THE EXCLUSION. The group stream publishes 'Individual Skill Requirements': 'Joint attention skills · Discrimination skills · Echoic skills · Motor imitation skills · Ability to follow common 1-step instructions · Participate in session with limited caregiver assistance · Safety concerns and challenging behaviour are low and/or caregivers are able to safely manage any challenging behaviour.' A person who needs a support worker in the room, or whose behaviour is not 'low', is excluded from the GROUPS — the 1:1 stream is their route, and it starts at $7,079.29.
   typical_annual_value_notes: ⭐ THE DSO REFERRAL IS WORTH ROUGHLY $850–$7,000 TO A DURHAM FAMILY. Groups are FREE with a DSO Central East referral for Durham residents. Without one: Dating 101 for Adults (9 weeks) $854.20; Healthy Sexuality (10 weeks) $975.83 — two different fees, do not ship one number for both. 1:1 Assessment and Treatment from $7,079.29. ⚠ The free stream is not a guarantee: 'Due to capacity limits, making a referral through the DSO does not guarantee a spot until Lake Ridge has confirmed your registration.'
   application_lifecycle: periodic
   overview_url, amount_url, eligibility_url, apply_url, contact_url: https://www.lrcss.com/safe-sexuality
@@ -2200,7 +2200,7 @@ LOCAL RESOURCES
   resource_id: loc_north_house
   name: North House
   short_name: North House
-  plain_language_summary: North House is the one door for housing, homelessness and ID help in northern Durham. It is physically in Uxbridge and serves Uxbridge, Scugog and Brock — but which number you call depends on which township you live in: 289-640-1929 for Uxbridge and Scugog, 705-432-8654 for Brock. […]
+  plain_language_summary: North House is the one door for housing, homelessness and ID help in northern Durham. It is physically in Uxbridge and serves Uxbridge, Scugog and Brock — but which number you call depends on which township you live in: 289-640-1929 for Uxbridge and Scugog, 705-432-8654 for Brock. It does birth-certificate and Ontario Photo Card replacement year-round, which is the thing the Region's travelling hubs do not bring north.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: custom
@@ -2215,7 +2215,7 @@ LOCAL RESOURCES
   resource_id: loc_durham_coordinated_access
   name: Durham Region Coordinated Access and the By-Name List
   short_name: Durham Coordinated Access
-  plain_language_summary: Durham's single door if you are homeless or at risk of it. You go to any Community Access Point, complete a vulnerability assessment, and are added to the Region's By-Name List — which is also the list that feeds referrals to housing benefits. […]
+  plain_language_summary: Durham's single door if you are homeless or at risk of it. You go to any Community Access Point, complete a vulnerability assessment, and are added to the Region's By-Name List — which is also the list that feeds referrals to housing benefits. There are access points in Ajax, Clarington, Oshawa, Pickering and Whitby, and for all three northern townships together there is one, North House in Uxbridge.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: region
@@ -2230,7 +2230,7 @@ LOCAL RESOURCES
   resource_id: loc_durham_ltc
   name: Region of Durham Long-Term Care and Adult Day Programs
   short_name: Durham LTC
-  plain_language_summary: The Region runs four long-term care homes today — Hillsdale Estates and Hillsdale Terraces in Oshawa, Fairview Lodge in Whitby, and Lakeview Manor in Beaverton — with a fifth, Seaton Village in Pickering, projected to open in late 2026 and not yet taking residents. Admission is not through the Region: you go through Ontario Health atHome Central East. […]
+  plain_language_summary: The Region runs four long-term care homes today — Hillsdale Estates and Hillsdale Terraces in Oshawa, Fairview Lodge in Whitby, and Lakeview Manor in Beaverton — with a fifth, Seaton Village in Pickering, projected to open in late 2026 and not yet taking residents. Admission is not through the Region: you go through Ontario Health atHome Central East. Lakeview Manor has the only Region-operated short-stay bed in northern Durham, and there is no Region home in Ajax, Clarington, Scugog or Uxbridge.
   resource_type: program_administrator
   jurisdiction: local_on
   geography_type: region
@@ -2245,7 +2245,7 @@ LOCAL RESOURCES
   resource_id: loc_housing_durham
   name: Housing Durham (Durham Regional Local Housing Corporation)
   short_name: Housing Durham / DRLHC
-  plain_language_summary: The Region's own housing corporation — your landlord if you live in Region-owned community housing. The most important thing on its page is what you are owed if your building is redeveloped: official notice (Form N13), possibly a year's warning, and a right of first refusal to return to your unit if the move is temporary. […]
+  plain_language_summary: The Region's own housing corporation — your landlord if you live in Region-owned community housing. The most important thing on its page is what you are owed if your building is redeveloped: official notice (Form N13), possibly a year's warning, and a right of first refusal to return to your unit if the move is temporary. That right is forfeited by silence — you must tell DRLHC in writing before you move out if you want to come back.
   resource_type: program_administrator
   jurisdiction: local_on
   geography_type: region
@@ -2262,7 +2262,7 @@ LOCAL RESOURCES
   resource_id: loc_grandview_kids
   name: Grandview Kids (Grandview Children's Centre)
   short_name: Grandview Kids
-  plain_language_summary: Grandview Kids is Durham's children's treatment centre — the single place most of the region's paediatric physiotherapy, occupational therapy, speech-language pathology, autism services and specialty clinics run from. It is in Ajax, so a family in Brock or Uxbridge travels the length of the region. […]
+  plain_language_summary: Grandview Kids is Durham's children's treatment centre — the single place most of the region's paediatric physiotherapy, occupational therapy, speech-language pathology, autism services and specialty clinics run from. It is in Ajax, so a family in Brock or Uxbridge travels the length of the region. Referrals go through grandviewkids.ca/refer, and its Adolescent Transition Program is the one part that does NOT require you to be a client.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: ctc_catchment
@@ -2279,7 +2279,7 @@ LOCAL RESOURCES
   resource_id: loc_grandview_school_authority
   name: Grandview School Authority
   short_name: Grandview School
-  plain_language_summary: One of Ontario's six school authorities: a small school co-located with Grandview Kids for children whose therapy needs mean education and treatment have to happen in the same place. In practice it is a four-classroom JK-to-Grade-1 school, not a school for teenagers — and placements are for ONE year, with a plan to return to the home board. […]
+  plain_language_summary: One of Ontario's six school authorities: a small school co-located with Grandview Kids for children whose therapy needs mean education and treatment have to happen in the same place. In practice it is a four-classroom JK-to-Grade-1 school, not a school for teenagers — and placements are for ONE year, with a plan to return to the home board. A Grandview therapist must submit the referral by 31 January for the following school year; decisions follow by 1 April.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2295,7 +2295,7 @@ LOCAL RESOURCES
   resource_id: loc_grandview_gap_clinic
   name: Grandview Anesthesia Procedure (GAP) Clinic
   short_name: GAP Clinic
-  plain_language_summary: The first clinic of its kind in Canada: children who need Botox injections for spasticity or dystonia can now have them under anesthesia at the treatment centre they already attend, instead of in a hospital operating room. It opened in May 2026 and runs once a month, except July and August. […]
+  plain_language_summary: The first clinic of its kind in Canada: children who need Botox injections for spasticity or dystonia can now have them under anesthesia at the treatment centre they already attend, instead of in a hospital operating room. It opened in May 2026 and runs once a month, except July and August. The gate is narrow — you must already be getting or be eligible for Botox through Grandview's Hypertonia Clinic, and a Lakeridge anesthesiologist must confirm you are suitable.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2312,7 +2312,7 @@ LOCAL RESOURCES
   resource_id: loc_lakeridge_fasd_clinic
   name: Fetal Alcohol Syndrome Diagnostic Clinic — Lakeridge Health
   short_name: Lakeridge FASD Clinic
-  plain_language_summary: A multidisciplinary clinic that actually produces an FASD diagnosis — paediatricians, nurses, psychologists, occupational therapists and a coordinator, for children from birth to 18. One eligibility line will stop a lot of families: assessment requires clear confirmation of prenatal alcohol exposure, which many adoptive, kinship and CAS-involved families cannot produce. […]
+  plain_language_summary: A multidisciplinary clinic that actually produces an FASD diagnosis — paediatricians, nurses, psychologists, occupational therapists and a coordinator, for children from birth to 18. One eligibility line will stop a lot of families: assessment requires clear confirmation of prenatal alcohol exposure, which many adoptive, kinship and CAS-involved families cannot produce. If that is you, ask about the FASD worker instead — that programme has no exposure-confirmation requirement.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2328,7 +2328,7 @@ LOCAL RESOURCES
   resource_id: loc_lakeridge_genetics
   name: General Genetics Assessments (Adult and Pediatric) — Lakeridge Health
   short_name: Lakeridge Genetics
-  plain_language_summary: The hospital genetics clinic — and its paediatric arm is a local front door to a developmental-disability diagnosis, which almost no family knows exists in Durham. It takes intellectual disability, global developmental delay and autism as common referral reasons. […]
+  plain_language_summary: The hospital genetics clinic — and its paediatric arm is a local front door to a developmental-disability diagnosis, which almost no family knows exists in Durham. It takes intellectual disability, global developmental delay and autism as common referral reasons. Two things to get right before the referral goes in: baseline testing (microarray and fragile X where indicated) must already be done or the referral is declined, and appointments can be virtual, which matters if you are driving from the north.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2344,7 +2344,7 @@ LOCAL RESOURCES
   resource_id: loc_lakeridge_stroke_botox
   name: Stroke Botox Clinic (adult spasticity management) — Lakeridge Health
   short_name: Lakeridge Stroke Botox Clinic
-  plain_language_summary: A botulinum-toxin clinic for post-stroke spasticity, dystonia, drooling and facial spasm — a disability-management clinic, not a stroke-prevention one. A physician's referral is required on the named Stroke Follow-up Clinic Referral form, faxed to 905-721-7797. […]
+  plain_language_summary: A botulinum-toxin clinic for post-stroke spasticity, dystonia, drooling and facial spasm — a disability-management clinic, not a stroke-prevention one. A physician's referral is required on the named Stroke Follow-up Clinic Referral form, faxed to 905-721-7797. If you use a wheelchair, ask to be dropped at the ramped entrance on Parkwood Court and follow the signs to the Stroke Prevention Clinic in G Wing.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -2360,7 +2360,7 @@ LOCAL RESOURCES
   resource_id: loc_lakeridge_cyfp
   name: Child, Youth and Family Program (CYFP) — Lakeridge Health
   short_name: Lakeridge CYFP
-  plain_language_summary: Lakeridge's outpatient mental-health service for children and youth aged 5 to 18 and their caregivers, delivered at the Oshawa hospital. A physician's referral is required, through Central Connect. Inside it there is an intensive 8-week programme for youth too unwell to attend school — but you can only get into that from within CYFP, and academics are not its priority. […]
+  plain_language_summary: Lakeridge's outpatient mental-health service for children and youth aged 5 to 18 and their caregivers, delivered at the Oshawa hospital. A physician's referral is required, through Central Connect. Inside it there is an intensive 8-week programme for youth too unwell to attend school — but you can only get into that from within CYFP, and academics are not its priority. If you live in North Durham, ask at intake: Uxbridge families may be routed to the York-region service instead.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2376,7 +2376,7 @@ LOCAL RESOURCES
   resource_id: loc_dmhs_community_support
   name: Community Support Program — Durham Mental Health Services (Lakeridge Health)
   short_name: DMHS Community Support
-  plain_language_summary: Free, confidential case management so someone 16 or over living with mental illness can stay in the community — help with housing and money, life skills, counselling, crisis support and navigating the mental-health system. There is a DUAL DIAGNOSIS stream specifically for people who have both a developmental disability and mental-health problems. Intake is through Central Connect. […]
+  plain_language_summary: Free, confidential case management so someone 16 or over living with mental illness can stay in the community — help with housing and money, life skills, counselling, crisis support and navigating the mental-health system. There is a DUAL DIAGNOSIS stream specifically for people who have both a developmental disability and mental-health problems. Intake is through Central Connect. The phone doors reach all of Durham; whether in-person or mobile support reaches the northern townships is not published, so ask.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: region
@@ -2393,7 +2393,7 @@ LOCAL RESOURCES
   resource_id: loc_dmhs_crisis
   name: Crisis Services and the Crisis C.A.L.L. Line — Durham Mental Health Services (Lakeridge Health)
   short_name: DMHS Crisis Services
-  plain_language_summary: Durham's 24/7 mental-health crisis line for anyone 16 or over, free and confidential — 905-666-0483 or 1-800-742-1890. Behind it sit a mobile crisis team (weekdays only), short-term crisis beds, and Safe Beds that offer an alternative to jail or hospital for someone in contact with the justice system. […]
+  plain_language_summary: Durham's 24/7 mental-health crisis line for anyone 16 or over, free and confidential — 905-666-0483 or 1-800-742-1890. Behind it sit a mobile crisis team (weekdays only), short-term crisis beds, and Safe Beds that offer an alternative to jail or hospital for someone in contact with the justice system. The line reaches all of Durham because it is toll-free; whether a mobile visit can reach North Durham is not published, so ask when you call.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: region
@@ -2440,7 +2440,7 @@ LOCAL RESOURCES
   resource_id: loc_dmhs_justice
   name: Justice Initiatives — Durham Mental Health Services (Lakeridge Health)
   short_name: DMHS Justice Initiatives
-  plain_language_summary: Four programmes that redirect people with mental-health problems away from the criminal justice system — Mental Health Court Support, a separate youth stream, Court Diversion, and Release from Custody. There is no fee. The part a caregiver needs to know: "Consultation, education, advocacy and linkage to other supports are also available to family members" — you can get help in your own right, not […]
+  plain_language_summary: Four programmes that redirect people with mental-health problems away from the criminal justice system — Mental Health Court Support, a separate youth stream, Court Diversion, and Release from Custody. There is no fee. The part a caregiver needs to know: "Consultation, education, advocacy and linkage to other supports are also available to family members" — you can get help in your own right, not only as the accused person's relative. Intake is by toll-free phone from anywhere in Durham.
   resource_type: advocacy_legal
   jurisdiction: local_on
   geography_type: region
@@ -2457,7 +2457,7 @@ LOCAL RESOURCES
   resource_id: loc_dasiy
   name: Durham Appraisal and Screening Initiative for Youth (DASIY) — Lakeridge Health
   short_name: DASIY
-  plain_language_summary: If your child aged 12 to 18 is in Youth Court in Oshawa, a mental-health counsellor is in the building every Tuesday and you can simply walk up. It is VOLUNTARY. What it does: screens for what is going on underneath the charge, flags cases that may suit diversion, helps defence and duty counsel understand the situation, and refers on to community supports. […]
+  plain_language_summary: If your child aged 12 to 18 is in Youth Court in Oshawa, a mental-health counsellor is in the building every Tuesday and you can simply walk up. It is VOLUNTARY. What it does: screens for what is going on underneath the charge, flags cases that may suit diversion, helps defence and duty counsel understand the situation, and refers on to community supports. No referral is needed at any stage of the court process.
   resource_type: advocacy_legal
   jurisdiction: local_on
   geography_type: municipal
@@ -2473,7 +2473,7 @@ LOCAL RESOURCES
   resource_id: loc_distress_centre_durham
   name: Distress Centre Durham
   short_name: DCD
-  plain_language_summary: A volunteer-staffed distress and help line — 905-430-2522 or toll-free 1-800-452-0688 — with no referral and no wait time. Volunteers provide emotional support, crisis management, suicide risk assessment, referral information and emergency intervention. […]
+  plain_language_summary: A volunteer-staffed distress and help line — 905-430-2522 or toll-free 1-800-452-0688 — with no referral and no wait time. Volunteers provide emotional support, crisis management, suicide risk assessment, referral information and emergency intervention. Two things to know: no age floor is published (unlike the DMHS crisis line's 16+), and the scheduled call-out programme for isolated people is NOT taking new referrals right now.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: region
@@ -2488,7 +2488,7 @@ LOCAL RESOURCES
   resource_id: loc_ontario_shores_dd_outreach
   name: Dual Diagnosis Outreach — Ontario Shores Centre for Mental Health Sciences
   short_name: Ontario Shores Dual Diagnosis Outreach
-  plain_language_summary: Assessment and psychiatric consultation for adults who have both an intellectual disability and a mental-health disorder or challenging behaviour — delivered VIRTUALLY, without admission, plus help connecting to community resources. That virtual delivery is what makes it reachable from Brock or Beaverton. […]
+  plain_language_summary: Assessment and psychiatric consultation for adults who have both an intellectual disability and a mental-health disorder or challenging behaviour — delivered VIRTUALLY, without admission, plus help connecting to community resources. That virtual delivery is what makes it reachable from Brock or Beaverton. A physician or psychiatrist has to refer, and documented proof of intellectual disability may be required.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: region
@@ -2503,7 +2503,7 @@ LOCAL RESOURCES
   resource_id: loc_lrcss
   name: Lake Ridge Community Support Services
   short_name: LRCSS
-  plain_language_summary: A Durham charity providing ABA and behaviour therapy for people with autism or an intellectual disability, and the OAP-D provider of Project ImPACT for children 12 to 48 months. Its group-programme catalogue is the rare part: puberty, healthy romantic relationships, internet safety and self-advocacy groups for autistic and intellectually disabled young people — subjects almost nothing else in Durh […]
+  plain_language_summary: A Durham charity providing ABA and behaviour therapy for people with autism or an intellectual disability, and the OAP-D provider of Project ImPACT for children 12 to 48 months. Its group-programme catalogue is the rare part: puberty, healthy romantic relationships, internet safety and self-advocacy groups for autistic and intellectually disabled young people — subjects almost nothing else in Durham addresses. Fees for the group programmes are not published, so ask.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: region
@@ -2531,7 +2531,7 @@ LOCAL RESOURCES
   resource_id: loc_durham_cdbs
   name: Children's Developmental and Behavioural Supports (Region of Durham)
   short_name: Durham CDBS
-  plain_language_summary: The Region's own children's behaviour service — caregiver-mediated behaviour consultation and coaching, both to educators in licensed child care and to parents of children with special needs. It is one of Durham's four Special Needs Resourcing agencies and it also delivers The PLAY Project stream of the Ontario Autism Program in Durham, which offers in-home visits to families with a Durham postal […]
+  plain_language_summary: The Region's own children's behaviour service — caregiver-mediated behaviour consultation and coaching, both to educators in licensed child care and to parents of children with special needs. It is one of Durham's four Special Needs Resourcing agencies and it also delivers The PLAY Project stream of the Ontario Autism Program in Durham, which offers in-home visits to families with a Durham postal code.
   resource_type: program_administrator
   jurisdiction: local_on
   geography_type: region
@@ -2547,7 +2547,7 @@ LOCAL RESOURCES
   resource_id: loc_community_care_durham
   name: Community Care Durham
   short_name: CCD
-  plain_language_summary: Durham's community support agency for people 16 and over with health-related support needs, and for their caregivers — not a seniors-only service, whatever the directories say. Its fresh food box is delivered anywhere in Durham with no delivery charge and no referral. […]
+  plain_language_summary: Durham's community support agency for people 16 and over with health-related support needs, and for their caregivers — not a seniors-only service, whatever the directories say. Its fresh food box is delivered anywhere in Durham with no delivery charge and no referral. Its offices are in Pickering/Ajax, Whitby/Oshawa, Bowmanville and Port Perry: there is no office in Brock or Uxbridge, so northern families are served from Port Perry and by delivery.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: region
@@ -2564,7 +2564,7 @@ LOCAL RESOURCES
   resource_id: loc_von_durham_hospice
   name: VON Durham Hospice Services
   short_name: VON Durham
-  plain_language_summary: Durham's community hospice organisation, serving anyone with a progressive life-limiting illness from diagnosis through bereavement — and their caregivers, in their own right. There is a named caregiver programme, C.A.R.E., a bereavement service open to anyone who has had someone die regardless of cause, a day hospice where caregivers are welcome too, and one-to-one volunteer support. […]
+  plain_language_summary: Durham's community hospice organisation, serving anyone with a progressive life-limiting illness from diagnosis through bereavement — and their caregivers, in their own right. There is a named caregiver programme, C.A.R.E., a bereavement service open to anyone who has had someone die regardless of cause, a day hospice where caregivers are welcome too, and one-to-one volunteer support. "Caregiver Support" is its own tick-box on the referral form, so you can be referred by name.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: region
@@ -2581,7 +2581,7 @@ LOCAL RESOURCES
   resource_id: loc_durham_oht
   name: Durham Ontario Health Team
   short_name: Durham OHT
-  plain_language_summary: Durham's integrated-care partnership — and, unlike most such bodies, its own site is genuinely useful to a family: doht.ca carries community resources, elder-care navigation, family supports, navigation services and a Durham Care Compass, in its own words for "a patient looking for local health services." Its 19-signatory partner list is also a validated map of who actually delivers care in Durham […]
+  plain_language_summary: Durham's integrated-care partnership — and, unlike most such bodies, its own site is genuinely useful to a family: doht.ca carries community resources, elder-care navigation, family supports, navigation services and a Durham Care Compass, in its own words for "a patient looking for local health services." Its 19-signatory partner list is also a validated map of who actually delivers care in Durham, including three northern members.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: region
@@ -2595,7 +2595,7 @@ LOCAL RESOURCES
   resource_id: loc_participation_house_durham
   name: Participation House Project (Durham Region)
   short_name: Participation House Durham
-  plain_language_summary: Group homes, supported independent living, fee-for-service community activation, employment services and family respite for adults with a physical or developmental disability. The eligibility is an unusual triple gate: disability since birth, currently receiving ODSP, and at least 18. […]
+  plain_language_summary: Group homes, supported independent living, fee-for-service community activation, employment services and family respite for adults with a physical or developmental disability. The eligibility is an unusual triple gate: disability since birth, currently receiving ODSP, and at least 18. Ask about Life Readiness — a five-day summer programme where a young adult lives away from home and rehearses directing their own care. Nothing else in this batch does that.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: region
@@ -2610,7 +2610,7 @@ LOCAL RESOURCES
   resource_id: loc_community_living_oshawa_clarington
   name: Community Living Oshawa/Clarington
   short_name: CLOC
-  plain_language_summary: The developmental-disability agency for Oshawa and Clarington — residential options, supported independent living, respite for adults and children, a Bowmanville day programme, and Foundations, a transition service for young adults 18 to 30. Two routes, and they are not interchangeable: DSO at 1-855-277-2121 is the gate for funded adult residential and respite streams; for everything else call the […]
+  plain_language_summary: The developmental-disability agency for Oshawa and Clarington — residential options, supported independent living, respite for adults and children, a Bowmanville day programme, and Foundations, a transition service for young adults 18 to 30. Two routes, and they are not interchangeable: DSO at 1-855-277-2121 is the gate for funded adult residential and respite streams; for everything else call the agency directly on 905-576-3011. Expect six to twelve months from referral for Foundations.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -2625,7 +2625,7 @@ LOCAL RESOURCES
   resource_id: loc_tanias_place
   name: Tania's Place
   short_name: Tania's Place
-  plain_language_summary: An Ajax activity centre and day programme for people with a developmental and/or physical disability — life skills, fitness, work placement, arts, community outings — plus PA-day, March-break, summer camps and evening social dances for ages 10 to 17. It is accepting new clients including high needs; the first step is an assessment, and you ask for Jayden on 905-686-9532. […]
+  plain_language_summary: An Ajax activity centre and day programme for people with a developmental and/or physical disability — life skills, fitness, work placement, arts, community outings — plus PA-day, March-break, summer camps and evening social dances for ages 10 to 17. It is accepting new clients including high needs; the first step is an assessment, and you ask for Jayden on 905-686-9532. Fees vary and are not published.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -2640,7 +2640,7 @@ LOCAL RESOURCES
   resource_id: loc_footprints_4_autism
   name: Footprints 4 Autism
   short_name: Footprints 4 Autism
-  plain_language_summary: Saturday respite and social programmes for autistic children and youth at two church venues, both wheelchair accessible. The two sites are NOT the same programme: Pickering runs 9am to 5pm for children 4 to 13, Whitby runs 9am to 1pm for children 13 and under, and the teen and youth life-skills programme for ages 14 to 21 runs at Whitby only. […]
+  plain_language_summary: Saturday respite and social programmes for autistic children and youth at two church venues, both wheelchair accessible. The two sites are NOT the same programme: Pickering runs 9am to 5pm for children 4 to 13, Whitby runs 9am to 1pm for children 13 and under, and the teen and youth life-skills programme for ages 14 to 21 runs at Whitby only. Published fee at the Pickering site is $30 per session, and the published wait is 2 to 6 months.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -2655,7 +2655,7 @@ LOCAL RESOURCES
   resource_id: loc_dwwap
   name: Durham Warm Water Aquatic Program
   short_name: DWWAP
-  plain_language_summary: Volunteer-run warm-water therapeutic exercise classes for people with arthritis or a degenerative musculoskeletal condition, on Friday afternoons at Grandview Kids in Ajax. Two warnings before you plan around it: the price is $120 for a ten-week session, not $60, and as at August 2026 the organisation's home page said it was NOT taking new registrations while its events page advertised a running s […]
+  plain_language_summary: Volunteer-run warm-water therapeutic exercise classes for people with arthritis or a degenerative musculoskeletal condition, on Friday afternoons at Grandview Kids in Ajax. Two warnings before you plan around it: the price is $120 for a ten-week session, not $60, and as at August 2026 the organisation's home page said it was NOT taking new registrations while its events page advertised a running session. Call 905-430-1665 before assuming either — and do not phone the venue.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -2670,7 +2670,7 @@ LOCAL RESOURCES
   resource_id: loc_autism_home_base
   name: Autism Home Base (Durham)
   short_name: Autism Home Base
-  plain_language_summary: A member-run social hub for autistic adults 18 and over and their families, with a drop-in space in Bowmanville open weekdays 10 to 4 and activities in Bowmanville, Newcastle and Ajax. Be clear about one thing before you join: THIS IS NOT RESPITE. […]
+  plain_language_summary: A member-run social hub for autistic adults 18 and over and their families, with a drop-in space in Bowmanville open weekdays 10 to 4 and activities in Bowmanville, Newcastle and Ajax. Be clear about one thing before you join: THIS IS NOT RESPITE. Any member who needs communication, behavioural or navigational support must be accompanied by a family caregiver who takes part, and a paid caregiver can stand in for no more than 10% of sessions. Membership is an annual per-family fee that renews each December.
   resource_type: community_hub
   jurisdiction: local_on
   geography_type: municipal
@@ -2686,7 +2686,7 @@ LOCAL RESOURCES
   resource_id: loc_novas_ark
   name: Nova's Ark
   short_name: Nova's Ark
-  plain_language_summary: A registered charity running an animal- and nature-based individualised day programme ("Out of the Box") and a summer camp on a rural property near Whitby, for people from age three with no upper age limit and no diagnosis required. It can be paid for with OAP, Passport, SSAH, Core Funding, Dual Diagnosis funding, private insurance or personal funds — which makes it a place to SPEND funding you al […]
+  plain_language_summary: A registered charity running an animal- and nature-based individualised day programme ("Out of the Box") and a summer camp on a rural property near Whitby, for people from age three with no upper age limit and no diagnosis required. It can be paid for with OAP, Passport, SSAH, Core Funding, Dual Diagnosis funding, private insurance or personal funds — which makes it a place to SPEND funding you already have. The address is deliberately unpublished; phone 905-706-1009 to get it.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -2701,7 +2701,7 @@ LOCAL RESOURCES
   resource_id: loc_ddsb_life_beyond_high_school
   name: DDSB Life Beyond High School — transition supports and Community Guide
   short_name: DDSB Life Beyond High School
-  plain_language_summary: The Durham District School Board runs an annual event connecting families to the agencies that pick up after high school, and publishes a Community Guide from it. The guide's real value is that it is organised BY PART OF DURHAM — Uxbridge/Port Perry, Whitby, Ajax/Pickering, Oshawa — so you can see who actually operates near you. […]
+  plain_language_summary: The Durham District School Board runs an annual event connecting families to the agencies that pick up after high school, and publishes a Community Guide from it. The guide's real value is that it is organised BY PART OF DURHAM — Uxbridge/Port Perry, Whitby, Ajax/Pickering, Oshawa — so you can see who actually operates near you. The most recent published edition covers the October 2024 event, so check for a newer one and re-check any partner's details before you rely on them.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: school_board
@@ -2715,7 +2715,7 @@ LOCAL RESOURCES
   resource_id: loc_clma
   name: Clarington Library, Museums & Archives
   short_name: CLMA
-  plain_language_summary: Clarington's library, museum and archive service across four branches. Beyond books it is a genuinely accessible place: hearing loops at every service point, priority computer stations with high-contrast keyboards and adaptive mice with tremor settings, rollator walkers to borrow, scooter and wheelchair charging at two branches, and a route into CELA's accessible-format collection. […]
+  plain_language_summary: Clarington's library, museum and archive service across four branches. Beyond books it is a genuinely accessible place: hearing loops at every service point, priority computer stations with high-contrast keyboards and adaptive mice with tremor settings, rollator walkers to borrow, scooter and wheelchair charging at two branches, and a route into CELA's accessible-format collection. Ask for Information Services on 905-623-7322 ext. 2712.
   resource_type: community_hub
   jurisdiction: local_on
   geography_type: municipal
@@ -2779,7 +2779,7 @@ LOCAL RESOURCES
   resource_id: loc_born_this_way_dance
   name: Born This Way Dance Inclusion Program
   short_name: Born This Way Dance
-  plain_language_summary: An inclusive dance class in Oshawa where dancers of any ability get one-to-one support from a volunteer as needed. Three age-based classes run on Sunday afternoons — Little Movers for seven and under, Beginner Movement for eight to thirteen, and an individualised class for teens and adults. Registration is open all year. […]
+  plain_language_summary: An inclusive dance class in Oshawa where dancers of any ability get one-to-one support from a volunteer as needed. Three age-based classes run on Sunday afternoons — Little Movers for seven and under, Beginner Movement for eight to thirteen, and an individualised class for teens and adults. Registration is open all year. Parents are encouraged to stay and watch through the viewing window, which is also where you meet other parents.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -2794,7 +2794,7 @@ LOCAL RESOURCES
   resource_id: loc_dc_kids_speech_clinic
   name: DC Kids Speech and Language Clinic — Durham College
   short_name: DC Kids Speech Clinic
-  plain_language_summary: A public paediatric speech-and-language clinic at Durham College for a ONE-TIME $40 registration fee — against a private-practice rate in the low hundreds per session. A registered Speech-Language Pathologist assesses your child in week one and writes the plan; Communicative Disorder Assistant students then deliver weekly 30-minute sessions under that SLP's supervision. […]
+  plain_language_summary: A public paediatric speech-and-language clinic at Durham College for a ONE-TIME $40 registration fee — against a private-practice rate in the low hundreds per session. A registered Speech-Language Pathologist assesses your child in week one and writes the plan; Communicative Disorder Assistant students then deliver weekly 30-minute sessions under that SLP's supervision. It runs in the fall and winter semesters only, and parking is free. Do not pay until they confirm your place.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -2824,7 +2824,7 @@ LOCAL RESOURCES
   resource_id: loc_kidsclinic_durham
   name: KidsClinic (Dr. Sohail Khattak)
   short_name: KidsClinic
-  plain_language_summary: A named local developmental-paediatrics practice in Ajax, running 25 years — and that is genuinely scarce in Durham, because developmental-paediatric assessment is the bottleneck standing in front of OAP, the Disability Tax Credit and a school IEP alike. […]
+  plain_language_summary: A named local developmental-paediatrics practice in Ajax, running 25 years — and that is genuinely scarce in Durham, because developmental-paediatric assessment is the bottleneck standing in front of OAP, the Disability Tax Credit and a school IEP alike. It sees children and youth with behavioural, developmental and psychiatric disorders, runs groups and workshops, offers extended hours on request, and hosts clinical trials.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -2838,7 +2838,7 @@ LOCAL RESOURCES
   resource_id: loc_mno_durham
   name: Métis Nation of Ontario — Oshawa and Durham Region office
   short_name: MNO Durham (Whitby office)
-  plain_language_summary: A physical Métis Nation of Ontario service office in Whitby, wheelchair accessible with a ramp from Green Street, open weekdays 8:30 to 4:30. It runs the Healthy Babies Healthy Children programme and family wellness work, alongside MNO's chronic-disease, independent-living and mental-wellness programming. […]
+  plain_language_summary: A physical Métis Nation of Ontario service office in Whitby, wheelchair accessible with a ramp from Green Street, open weekdays 8:30 to 4:30. It runs the Healthy Babies Healthy Children programme and family wellness work, alongside MNO's chronic-disease, independent-living and mental-wellness programming. If you are not yet an MNO citizen, start with the Registry on 1-855-798-1006 — most direct-benefit programmes run to citizens.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2916,7 +2916,7 @@ LOCAL RESOURCES
   resource_id: loc_abilities_centre
   name: Abilities Centre (Whitby)
   short_name: Abilities Centre
-  plain_language_summary: A fully accessible sport, arts, music and life-skills centre in Whitby, open to all ages and abilities, with a sensory room and a therapeutic recreation stream. Two clinical programmes run here: T.I.M.E., an exercise programme created by University Health Network for people with neuromuscular conditions such as stroke, multiple sclerosis or acquired brain injury — you must be able to walk 10 metre […]
+  plain_language_summary: A fully accessible sport, arts, music and life-skills centre in Whitby, open to all ages and abilities, with a sensory room and a therapeutic recreation stream. Two clinical programmes run here: T.I.M.E., an exercise programme created by University Health Network for people with neuromuscular conditions such as stroke, multiple sclerosis or acquired brain injury — you must be able to walk 10 metres with or without an aid, and it needs a physician referral — and Gentle Motion. Membership fees apply, but ask at the Welcome Desk about the Membership Assistance Program, which accepts an ODSP statement as proof of income. 905-665-8500.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -2932,7 +2932,7 @@ LOCAL RESOURCES
   resource_id: loc_windreach_farm
   name: WindReach Farm (Ashburn, Whitby)
   short_name: WindReach Farm
-  plain_language_summary: A working farm near Ashburn in north Whitby built for people with disabilities. Its published programmes span both ends of the age range — the Acres of Fun summer camp for children, a day visitor programme, a homespun wool programme, the Learning-4-Life adult day programme and overnight accommodations — and it runs cycling, archery, bocce and yoga as funded para-sport activities. […]
+  plain_language_summary: A working farm near Ashburn in north Whitby built for people with disabilities. Its published programmes span both ends of the age range — the Acres of Fun summer camp for children, a day visitor programme, a homespun wool programme, the Learning-4-Life adult day programme and overnight accommodations — and it runs cycling, archery, bocce and yoga as funded para-sport activities. Fees vary by programme. Phone 905-655-5827 or email information@windreachfarm.org — note it is 'information@', not 'info@' — and confirm a specific programme is running before you plan around it.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -2947,7 +2947,7 @@ LOCAL RESOURCES
   resource_id: loc_enhanced_day_program
   name: Enhanced Day Program (Enhanced Center), Pickering
   short_name: Enhanced Day Program
-  plain_language_summary: A Pickering day programme for youth and adults with disabilities and developmental challenges, running Monday to Friday 9 a.m. to 3:30 p.m. with early drop-off from 8 a.m. Two things are unusual and worth knowing: fees are on a sliding scale rather than a flat rate, and the programme is offered in English and ASL. […]
+  plain_language_summary: A Pickering day programme for youth and adults with disabilities and developmental challenges, running Monday to Friday 9 a.m. to 3:30 p.m. with early drop-off from 8 a.m. Two things are unusual and worth knowing: fees are on a sliding scale rather than a flat rate, and the programme is offered in English and ASL. It also runs a Youth Camp for ages 14 and up during summer, March break, Christmas and PA days, a Connections Work Training programme, Saturday respite and transportation. Apply through the website and book a facility tour; 905-831-3103.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -2962,7 +2962,7 @@ LOCAL RESOURCES
   resource_id: loc_rapha_rcl
   name: Rapha Residential and Community Living (RaphaRCL), Oshawa
   short_name: Rapha RCL
-  plain_language_summary: A single residence in Oshawa for vulnerable youth and young adults, offering residential and individualized care, life skills training, educational opportunities, community integration, family engagement and transition support toward independent living. One fact to check first: the directory record flags it as NOT wheelchair accessible, which rules it out for many families. […]
+  plain_language_summary: A single residence in Oshawa for vulnerable youth and young adults, offering residential and individualized care, life skills training, educational opportunities, community integration, family engagement and transition support toward independent living. One fact to check first: the directory record flags it as NOT wheelchair accessible, which rules it out for many families. Placement usually comes through a referring agency rather than being paid for by a family; no fee is published. 647-460-9908 or info@rapharcl.com.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -2977,7 +2977,7 @@ LOCAL RESOURCES
   resource_id: loc_durham_federal_community_housing
   name: Non-Region-funded (federal and community) housing providers in Durham — the parallel wait lists
   short_name: Durham federal housing providers
-  plain_language_summary: Some social housing providers in Durham are not funded by the Region. They keep their own wait lists and you apply to each of them directly — so a family already on the DASH list can be on thirteen more. Be aware of where they are: nine are in Oshawa, three in Whitby and one in Ajax. […]
+  plain_language_summary: Some social housing providers in Durham are not funded by the Region. They keep their own wait lists and you apply to each of them directly — so a family already on the DASH list can be on thirteen more. Be aware of where they are: nine are in Oshawa, three in Whitby and one in Ajax. There is not a single one in Brock, Clarington, Pickering, Scugog or Uxbridge, so this is a second route only if you live in the south of the region.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: municipal
@@ -2990,7 +2990,7 @@ LOCAL RESOURCES
   resource_id: loc_dash
   name: Durham Access to Social Housing (DASH)
   short_name: DASH
-  plain_language_summary: DASH is the single wait list for rent-geared-to-income and community housing across all eight Durham municipalities, and it is also the gate for the Region's portable housing benefits. Alongside the waitlist application there are two separate medical forms a regulated health care provider fills in: one for a modified (accessible) unit and one for an additional bedroom. […]
+  plain_language_summary: DASH is the single wait list for rent-geared-to-income and community housing across all eight Durham municipalities, and it is also the gate for the Region's portable housing benefits. Alongside the waitlist application there are two separate medical forms a regulated health care provider fills in: one for a modified (accessible) unit and one for an additional bedroom. Read the Region's own warning: there is a long wait list for RGI and for modified units, and most people need to find their own rental in the private market while they wait. If a decision goes against you, you can appeal to the Regional Review Panel.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: cmsm
@@ -3008,7 +3008,7 @@ LOCAL RESOURCES
   resource_id: loc_durham_social_services
   name: Region of Durham — Social Services (Income and Employment Supports Division)
   short_name: Durham Social Services
-  plain_language_summary: Durham Region is the Service System Manager for social assistance, child care, housing and employment services across all eight municipalities — this is the department behind Ontario Works and its additional benefits, the recreation subsidies delivered through your town, and the child care fee subsidy. […]
+  plain_language_summary: Durham Region is the Service System Manager for social assistance, child care, housing and employment services across all eight municipalities — this is the department behind Ontario Works and its additional benefits, the recreation subsidies delivered through your town, and the child care fee subsidy. If you are an Ontario Works client, your caseworker here is the person who unlocks the extra benefits, because almost none of them are published with amounts. Call 905-666-6239 (Bell Relay 905-660-6223; interpreter language line 1-800-523-1786).
   resource_type: program_administrator
   jurisdiction: local_on
   geography_type: cmsm
@@ -3025,7 +3025,7 @@ LOCAL RESOURCES
   resource_id: loc_ontario_shores_dual_diagnosis
   name: Dual Diagnosis Service (DDS) — Ontario Shores Centre for Mental Health Sciences
   short_name: Ontario Shores Dual Diagnosis Service
-  plain_language_summary: A 10-bed specialized inpatient unit in Whitby for adults with an intellectual disability who also live with a mental health disorder or challenging behaviours — the assessment service most families with a dual diagnosis are looking for. Read the three hard gates first: you must be between 18 and 65, the intellectual disability must have been identified before age 12, and the family cannot self-ref […]
+  plain_language_summary: A 10-bed specialized inpatient unit in Whitby for adults with an intellectual disability who also live with a mental health disorder or challenging behaviours — the assessment service most families with a dual diagnosis are looking for. Read the three hard gates first: you must be between 18 and 65, the intellectual disability must have been identified before age 12, and the family cannot self-refer — only a physician or psychiatrist can send the referral. If the disability was identified later than 12, ask about Dual Diagnosis Outreach instead, which publishes 18. Alongside assessment it offers behavioural assessment, medication review, individualized programming and family support, education and consultation.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -3041,7 +3041,7 @@ LOCAL RESOURCES
   resource_id: loc_ontario_shores_vocational_rehab
   name: Vocational Rehabilitation Service (IPS) — Ontario Shores
   short_name: Ontario Shores Vocational Rehabilitation
-  plain_language_summary: Employment support for adults 18 to 65 living with mental illness, using the evidence-based Individual Placement and Support approach — and, unusually for this hospital, you can refer yourself without a healthcare professional. It covers individualized assessment, career counselling, skills training, one-to-one employment counselling and pre-employment workshops, and the team will draw on Employme […]
+  plain_language_summary: Employment support for adults 18 to 65 living with mental illness, using the evidence-based Individual Placement and Support approach — and, unusually for this hospital, you can refer yourself without a healthcare professional. It covers individualized assessment, career counselling, skills training, one-to-one employment counselling and pre-employment workshops, and the team will draw on Employment Ontario financial supports to reduce barriers to work. Refer through an online OCEAN referral and pick 'Vocational Rehabilitation Service (18-65 years)'. There is a parallel stream for 17- to 21-year-olds still earning high-school credits.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: region
@@ -3057,7 +3057,7 @@ LOCAL RESOURCES
   resource_id: loc_lakeridge_feeding_swallowing_clinic
   name: Feeding and Swallowing Clinic (FUNN Clinic) — Lakeridge Health Oshawa
   short_name: FUNN Clinic
-  plain_language_summary: A Lakeridge Health clinic for children and youth in Durham from birth to 16 with feeding and swallowing problems that are physical in origin — oral motor dysfunction affecting breast, bottle or solid feeding, high risk of aspiration, poor weight gain from oral dysfunction, severe reflux, poor progress to age-appropriate textures, or moving from a tube feed to eating by mouth. […]
+  plain_language_summary: A Lakeridge Health clinic for children and youth in Durham from birth to 16 with feeding and swallowing problems that are physical in origin — oral motor dysfunction affecting breast, bottle or solid feeding, high risk of aspiration, poor weight gain from oral dysfunction, severe reflux, poor progress to age-appropriate textures, or moving from a tube feed to eating by mouth. It performs videofluoroscopic swallow studies. Read the exclusion before you ask for a referral, because it will decide whether this is your clinic: Lakeridge states it does not have the expertise for behavioural feeding issues, mental health, parent-child interaction difficulties or picky eating, and directs those children to a community dietitian or their family doctor instead. Referral must come from your child's doctor; 905-576-8711 ext. 36390.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: region
@@ -3073,7 +3073,7 @@ LOCAL RESOURCES
   resource_id: loc_durham_amaze_epi
   name: Durham Amaze — Early Psychosis Intervention (EPI), Lakeridge Health
   short_name: Durham Amaze (EPI)
-  plain_language_summary: Early psychosis intervention for people 14 to 35 across Durham, and it says something almost no other mental-health programme says out loud: there are no exclusions based on prior psychiatric treatment, substance use, autism or developmental disability, as long as the person can meaningfully engage. Anyone can refer, including the person themselves or a family member. […]
+  plain_language_summary: Early psychosis intervention for people 14 to 35 across Durham, and it says something almost no other mental-health programme says out loud: there are no exclusions based on prior psychiatric treatment, substance use, autism or developmental disability, as long as the person can meaningfully engage. Anyone can refer, including the person themselves or a family member. But there are three gates beside that open door — a diagnosis of a psychotic disorder, being within five years of that diagnosis, and taking part voluntarily — and two disqualifiers: psychosis caused by a medical condition, and having already had three cumulative years of EPI service. Services run up to three years and are delivered in-office, at home, at school or in the community. Call 905-440-7534 or 1-833-392-7363.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: region
@@ -3089,7 +3089,7 @@ LOCAL RESOURCES
   resource_id: loc_lakeridge_amputee_clinic
   name: Amputee Clinic — Lakeridge Health (Oshawa offsite)
   short_name: Lakeridge Amputee Clinic
-  plain_language_summary: Lakeridge Health's amputee clinic fits artificial limbs and helps you use one — deciding whether you are ready for a limb, fitting it, resolving pain or phantom pain in the residual limb, answering your questions, and ongoing help with your ability to use it. Bring your prosthesis if you have one and clothing and footwear you can exercise in. […]
+  plain_language_summary: Lakeridge Health's amputee clinic fits artificial limbs and helps you use one — deciding whether you are ready for a limb, fitting it, resolving pain or phantom pain in the residual limb, answering your questions, and ongoing help with your ability to use it. Bring your prosthesis if you have one and clothing and footwear you can exercise in. It is at an offsite location, not the hospital: 58 Rossland Road West, Oshawa, main floor — check in at the reception desk in Gym 1, with limited free parking on the west side. Your doctor has to refer you. 905-576-8711 ext. 34355 or lhoarc@lh.ca.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -3105,7 +3105,7 @@ LOCAL RESOURCES
   resource_id: loc_sawubona
   name: Sawubona Africentric Circle of Support
   short_name: Sawubona
-  plain_language_summary: A Durham parent-led organisation for families of African descent raising a child or adult with a disability, or supporting a sibling of any age. It was founded in November 2020 as the Black Parents of Children and Adults with a Disability Support Group by Clovis and Sherron Grant, parents of two adult children one of whom has special needs. […]
+  plain_language_summary: A Durham parent-led organisation for families of African descent raising a child or adult with a disability, or supporting a sibling of any age. It was founded in November 2020 as the Black Parents of Children and Adults with a Disability Support Group by Clovis and Sherron Grant, parents of two adult children one of whom has special needs. It is free — the school board's own by-law requires its seated associations to charge no fee. Sawubona is a Zulu greeting meaning 'I see you'. Email info@sawubonaacs.org; they publish a Resource Directory and a Handbook and Toolkit.
   resource_type: community_hub
   jurisdiction: local_on
   geography_type: region
@@ -3118,7 +3118,7 @@ LOCAL RESOURCES
   resource_id: loc_sarahs_place
   name: Sarah's Place (Whitby)
   short_name: Sarah's Place
-  plain_language_summary: A Whitby day programme and learning centre for adults, with life-skills lessons built around daily living, community events and a family advocacy arm. The Durham Catholic and public boards list it under community supports for young people leaving high school. Two things are not published and both matter: it does not publish a fee, and it does not publish a service area — ask both when you call. […]
+  plain_language_summary: A Whitby day programme and learning centre for adults, with life-skills lessons built around daily living, community events and a family advocacy arm. The Durham Catholic and public boards list it under community supports for young people leaving high school. Two things are not published and both matter: it does not publish a fee, and it does not publish a service area — ask both when you call. 905-556-1632 or info@sarahsplace.ca.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -3133,7 +3133,7 @@ LOCAL RESOURCES
   resource_id: loc_ddsb_transition_coordinators
   name: DDSB Transition Coordinators — Inclusive Student Services (Durham District School Board)
   short_name: DDSB Transition Coordinators
-  plain_language_summary: The public board has three Transition Coordinators whose whole job is the questions families ask as school ends — what government help is available, will my child be able to work, is my child ready for college, and how do I prepare financially for their needs after high school. […]
+  plain_language_summary: The public board has three Transition Coordinators whose whole job is the questions families ask as school ends — what government help is available, will my child be able to work, is my child ready for college, and how do I prepare financially for their needs after high school. They support school teams building Individual Education Plans and Integrated Transition Planning that links school, family and community partners into a long-term plan, and their page is also a structured community guide organised into seven resource sections. Reach them directly: Sade Gbalajobi 905-706-5210, Ashley Romano 905-391-0153, Braden Sherwood 905-391-0702. These conversations should begin early.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: school_board
@@ -3148,7 +3148,7 @@ LOCAL RESOURCES
   resource_id: loc_dcdsb_pathways
   name: DCDSB Pathways to Student Success — community resources index (Durham Catholic District School Board)
   short_name: DCDSB Pathways resources
-  plain_language_summary: The Catholic board publishes a curated list of Durham agencies for students leaving high school, grouped by what you need: autism, community living, day programs, networking, recreation, respite and health care. It is a good map of who exists, and it names things that are hard to find otherwise — Brodie Community and Respite Services, Recreational Respite, Respite Services Durham, Canopy Services, […]
+  plain_language_summary: The Catholic board publishes a curated list of Durham agencies for students leaving high school, grouped by what you need: autism, community living, day programs, networking, recreation, respite and health care. It is a good map of who exists, and it names things that are hard to find otherwise — Brodie Community and Respite Services, Recreational Respite, Respite Services Durham, Canopy Services, the Durham Family Court Clinic. Treat it as a lead list, not as current fact: it is undated and it still lists Local Health Integration Networks, which no longer exist.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: school_board
@@ -3163,7 +3163,7 @@ LOCAL RESOURCES
   resource_id: loc_pinewood_centre
   name: Pinewood Centre — parent and family member services (Lakeridge Health)
   short_name: Pinewood Centre
-  plain_language_summary: Pinewood Centre supports the family around someone's substance use, not only the person using. Three streams: an eight-session Adult Family Members Group for partners and adult family members, an eight-session Parents Group, and individual short-term support for a child aged 12 to 18 of a substance-using adult. […]
+  plain_language_summary: Pinewood Centre supports the family around someone's substance use, not only the person using. Three streams: an eight-session Adult Family Members Group for partners and adult family members, an eight-session Parents Group, and individual short-term support for a child aged 12 to 18 of a substance-using adult. Services are covered by OHIP and confidential — with one exception, the Back on Track impaired-driving remedial programme, which is not. One rule catches families out: two people may attend together only if they are coming for the same loved one and have the same relationship to them, so a parent and a sibling cannot pair up. Intake is Central Connect, 905-440-7534 or 1-833-392-7363.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: region
@@ -3178,7 +3178,7 @@ LOCAL RESOURCES
   resource_id: loc_sunshine_learning_centre
   name: Sunshine Learning Centre Inc. (Ajax and Whitby)
   short_name: Sunshine Learning Centre
-  plain_language_summary: A private clinic with two Durham sites offering ABA and IBI therapy, group programs for children with autism aged 7 to 17, speech therapy, occupational therapy, behaviour consultation for parents and professionals, psychoeducational assessments in collaboration with The PsychoEd Clinic, psychotherapy, and a life-skills stream for teens and young adults covering bus riding, shopping, cooking, manag […]
+  plain_language_summary: A private clinic with two Durham sites offering ABA and IBI therapy, group programs for children with autism aged 7 to 17, speech therapy, occupational therapy, behaviour consultation for parents and professionals, psychoeducational assessments in collaboration with The PsychoEd Clinic, psychotherapy, and a life-skills stream for teens and young adults covering bus riding, shopping, cooking, managing schedules, self-advocacy, resumes and applying to school and jobs. It also sells online training videos so you can use ABA strategies at home without travelling. Two honest cautions: no fee schedule is published anywhere and there is no statement that it bills OAP, Passport or SSAH; and no BCBA or supervision credential is published on the site. Join the waitlist through the form on their site.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -3193,7 +3193,7 @@ LOCAL RESOURCES
   resource_id: loc_oak_ridges_hospice
   name: Oak Ridges Hospice of Durham (Port Perry)
   short_name: Oak Ridges Hospice
-  plain_language_summary: The only residential hospice actually open in Durham, in Port Perry — which makes it a rare northern asset. All hospice services are free: 24/7 nursing, pain and symptom management, emotional and spiritual support, meals and accommodation. There is one exception and it is the one that stands between a person and the bed — the stretcher transfer to get there is not covered and the family arranges a […]
+  plain_language_summary: The only residential hospice actually open in Durham, in Port Perry — which makes it a rare northern asset. All hospice services are free: 24/7 nursing, pain and symptom management, emotional and spiritual support, meals and accommodation. There is one exception and it is the one that stands between a person and the bed — the stretcher transfer to get there is not covered and the family arranges and pays for it privately. There is no age criterion; the gate is diagnosis, prognosis and safety. Referral must come from a healthcare provider with your Most Responsible Physician involved, doctor to doctor; the intake coordinator then calls you or your substitute decision-maker within one to three business days. Urgent line 289-225-0215.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -3209,7 +3209,7 @@ LOCAL RESOURCES
   resource_id: loc_clapw
   name: Community Living Ajax-Pickering and Whitby (CLAPW)
   short_name: CLAPW
-  plain_language_summary: Community Living Ajax-Pickering and Whitby supports people with developmental disabilities across the three towns in its name — supported group living and supported independent living, employment, community participation, case management, individualized funding and Passport funding, plus intensive support, a treatment home, urgent response, host family and individual transition planning. […]
+  plain_language_summary: Community Living Ajax-Pickering and Whitby supports people with developmental disabilities across the three towns in its name — supported group living and supported independent living, employment, community participation, case management, individualized funding and Passport funding, plus intensive support, a treatment home, urgent response, host family and individual transition planning. For adults, service support is gated through Developmental Services Ontario on 1-855-277-2121. But do not let that number close a door for a teenager: its Youth Break Program runs for ages 15 to 25 during March Break, PA days and summer, booked directly with the agency on 905-999-6718 or spiritofsummer@clapw.org.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -3224,7 +3224,7 @@ LOCAL RESOURCES
   resource_id: loc_dafrs
   name: Durham Association for Family Resources and Support (Durham Family Resources)
   short_name: Durham Family Resources (DAFRS)
-  plain_language_summary: A family-founded Durham agency, running since 1978, that works in partnership with families who have a member with an intellectual disability or a child with a physical disability, and provides short-term family respite. It supports about 500 families a year and there are no fees. […]
+  plain_language_summary: A family-founded Durham agency, running since 1978, that works in partnership with families who have a member with an intellectual disability or a child with a physical disability, and provides short-term family respite. It supports about 500 families a year and there are no fees. The navigational fact worth knowing: the CHILDREN's stream has no wait list — but for an adult there is no direct door at all, because vacancies are assigned by Developmental Services Ontario. Services are delivered by telephone and email, which is what actually makes this reach Brock, Scugog and Uxbridge. 905-436-2500 or toll-free 1-800-500-2850.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: region
@@ -3239,7 +3239,7 @@ LOCAL RESOURCES
   resource_id: loc_durham_community_foundation
   name: Durham Community Foundation
   short_name: Durham Community Foundation
-  plain_language_summary: The community foundation that administers Durham's parasport grants with the Region — an organisation-facing funder, so a family cannot apply. It is worth knowing about for one reason: if the adapted-sport programme your child uses needs equipment or wants to add a stream, this is where the programme goes for money. […]
+  plain_language_summary: The community foundation that administers Durham's parasport grants with the Region — an organisation-facing funder, so a family cannot apply. It is worth knowing about for one reason: if the adapted-sport programme your child uses needs equipment or wants to add a stream, this is where the programme goes for money. Its published grantee list is also a useful map of where adapted sport actually exists in Durham. 905-430-6507.
   resource_type: program_administrator
   jurisdiction: local_on
   geography_type: region
@@ -3256,7 +3256,7 @@ LOCAL RESOURCES
   resource_id: loc_lakeridge_hospital_to_home
   name: Hospital to Home (H2H) — Lakeridge Health Oshawa and Ajax Pickering
   short_name: Hospital to Home (H2H)
-  plain_language_summary: A peer-support and transition team that works on inpatient units and in the emergency department at two Lakeridge hospitals, linking someone to community mental health supports before they are discharged. It is free, and it only exists where the team is: Lakeridge Health Oshawa and Lakeridge Health Ajax Pickering. […]
+  plain_language_summary: A peer-support and transition team that works on inpatient units and in the emergency department at two Lakeridge hospitals, linking someone to community mental health supports before they are discharged. It is free, and it only exists where the team is: Lakeridge Health Oshawa and Lakeridge Health Ajax Pickering. Most referrals are made by hospital staff through the hospital's own record system, so the usable route for a family is to email Chris Cull at chcull@lh.ca, call ext. 36154, or ask for him in the emergency department.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -3271,7 +3271,7 @@ LOCAL RESOURCES
   resource_id: loc_toronto_mfrc
   name: Toronto Military Family Resource Centre
   short_name: Toronto MFRC
-  plain_language_summary: If your family is part of the Canadian Armed Forces or veteran community, the Toronto MFRC's area of responsibility includes all of Durham Region, and it runs supports specifically for families with children and youth with disabilities. The money-to-the-family pieces are location-neutral wherever you live: the Support Our Troops National Tutoring Reimbursement Program, the Child and Youth Disabili […]
+  plain_language_summary: If your family is part of the Canadian Armed Forces or veteran community, the Toronto MFRC's area of responsibility includes all of Durham Region, and it runs supports specifically for families with children and youth with disabilities. The money-to-the-family pieces are location-neutral wherever you live: the Support Our Troops National Tutoring Reimbursement Program, the Child and Youth Disability Reimbursement Program, and the National Camps Reimbursement Program. It also points to the Family Information Line and a youth crisis texting service. The eligibility gate is the first thing to know — this is for the CAF community, not for any Durham family. 5 Yukon Lane, Toronto; info@torontomfrc.ca; 416-633-6200 ext. 4311.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -3288,7 +3288,7 @@ LOCAL RESOURCES
   resource_id: loc_cfsd
   name: Catholic Family Services of Durham / Services à la famille catholiques de Durham
   short_name: CFSD / SFCD
-  plain_language_summary: A low-cost counselling agency with offices in Oshawa and Ajax that offers services in both English and French, has fully accessible and scent-free offices, and sets its fee with you between $0 and $80 a session — with nobody turned away because of the fee. You can refer yourself. […]
+  plain_language_summary: A low-cost counselling agency with offices in Oshawa and Ajax that offers services in both English and French, has fully accessible and scent-free offices, and sets its fee with you between $0 and $80 a session — with nobody turned away because of the fee. You can refer yourself. It runs three divisions: Renewal Psychotherapy Durham for individuals, couples and families; Rose of Durham for young parents; and Safety Network Durham for survivors of gender-based violence. If you want service in French, ask for it by phone rather than relying on the website, whose French pages are unfinished. Oshawa 905-725-3513, Ajax 905-428-1984.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -3305,7 +3305,7 @@ LOCAL RESOURCES
   resource_id: loc_jouer_pour_apprendre
   name: Jouer pour apprendre — French-language EarlyON drop-in, École élémentaire Viola-Léger (Bowmanville)
   short_name: Jouer pour apprendre
-  plain_language_summary: A free weekly French-language EarlyON drop-in for any adult with a child from birth to six, at École élémentaire Viola-Léger in Bowmanville. No registration, no fee, drop in — sessions run about two and a half hours with room for 30. Until now the nearest French early-years door for a Durham family was an hour away. […]
+  plain_language_summary: A free weekly French-language EarlyON drop-in for any adult with a child from birth to six, at École élémentaire Viola-Léger in Bowmanville. No registration, no fee, drop in — sessions run about two and a half hours with room for 30. Until now the nearest French early-years door for a Durham family was an hour away. The summer 2026 sessions have finished and the autumn schedule had not been posted yet — check keyon.ca or call Bowmanville EarlyON on 365-885-6317.
   resource_type: community_hub
   jurisdiction: local_on
   geography_type: municipal
@@ -3321,7 +3321,7 @@ LOCAL RESOURCES
   resource_id: loc_jhs_durham
   name: John Howard Society of Durham Region
   short_name: JHS Durham
-  plain_language_summary: If someone you care for is facing a minor criminal charge, this is the agency behind Durham's diversion routes — Direct Accountability, which Durham Regional Police can refer to before a charge is even laid and the Crown can refer to after, and Community Service Orders for people 18 and over on non-violent charges. […]
+  plain_language_summary: If someone you care for is facing a minor criminal charge, this is the agency behind Durham's diversion routes — Direct Accountability, which Durham Regional Police can refer to before a charge is even laid and the Crown can refer to after, and Community Service Orders for people 18 and over on non-violent charges. Those diversion programmes are free; its counselling programmes are not, and record suspension assistance is priced at intake. It also hosts free birth-certificate ID clinics for Whitby, Oshawa and Clarington residents, 8:30 to 11 a.m. on the last Monday of every month. Main office 75 Richmond St. West, Oshawa, 905-579-8482, jhsd@jhsd.ca.
   resource_type: advocacy_legal
   jurisdiction: local_on
   geography_type: municipal
@@ -3338,7 +3338,7 @@ LOCAL RESOURCES
   resource_id: loc_lakeridge_complex_continuing_care
   name: Complex Continuing Care — Lakeridge Health (Bowmanville and Whitby)
   short_name: Lakeridge Complex Continuing Care
-  plain_language_summary: A temporary hospital care setting for people with complex, non-urgent medical needs who are moving between stages of care, staffed by nurses, personal support workers, physiotherapists, occupational therapists, social workers, dietitians, a physician, pharmacists, recreation therapists and spiritual health practitioners. […]
+  plain_language_summary: A temporary hospital care setting for people with complex, non-urgent medical needs who are moving between stages of care, staffed by nurses, personal support workers, physiotherapists, occupational therapists, social workers, dietitians, a physician, pharmacists, recreation therapists and spiritual health practitioners. It runs on two units in Bowmanville (1 South and 2 South) and two in Whitby (4 East and 4 West). Two things to be clear about: you cannot refer yourself — entry is by hospital transfer — and a provincially-set co-payment applies to every patient, though the rate is not published on the page. Bowmanville 905-623-3331, Whitby 905-668-6831.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -3354,7 +3354,7 @@ LOCAL RESOURCES
   resource_id: loc_durham_outreach_teams
   name: Region of Durham street and mental-health outreach teams (Street Outreach, MHOP, PCOP)
   short_name: Durham outreach teams
-  plain_language_summary: The Region runs three outreach teams, not two. The Regional Street Outreach Team works 24/7 on encampment wellness and relocation support, referrals, transportation support and wellness checks. The Mental Health Outreach Program (MHOP) is two social workers. The Police and Community Outreach Program (PCOP) is an advanced care paramedic and a social worker. […]
+  plain_language_summary: The Region runs three outreach teams, not two. The Regional Street Outreach Team works 24/7 on encampment wellness and relocation support, referrals, transportation support and wellness checks. The Mental Health Outreach Program (MHOP) is two social workers. The Police and Community Outreach Program (PCOP) is an advanced care paramedic and a social worker. Knowing the size is the point — these are small teams for a region of about 730,000, so set expectations accordingly. Reach them at Homelesshelp@durham.ca or 905-668-4113 ext. 5510. This is not a crisis line: the Region's own instruction is that if you see a vulnerable resident in crisis you dial 9-1-1.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: region

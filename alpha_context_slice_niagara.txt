@@ -1723,7 +1723,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF NIAGARA
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: Verbatim from the governing application form: "Have a disability that, in the opinion of your physician, makes you incapable of carrying out snow removal" AND "Have no person who is physically capable of carrying out snow removal living in your home." A physician's statement is mandatory. ⚠ THERE IS NO SENIORS STREAM: the City publishes the identical programme under /senior-assistance-programs/ and even there the test is the disability test. The "seniors or individuals with physical disabilities" wording on the sidewalk-operations page is loose copy, not a second route — do not tell a senior without a disability they qualify. […]
+  diagnosis_gate_notes: Verbatim from the governing application form: "Have a disability that, in the opinion of your physician, makes you incapable of carrying out snow removal" AND "Have no person who is physically capable of carrying out snow removal living in your home." A physician's statement is mandatory. ⚠ THERE IS NO SENIORS STREAM: the City publishes the identical programme under /senior-assistance-programs/ and even there the test is the disability test. The "seniors or individuals with physical disabilities" wording on the sidewalk-operations page is loose copy, not a second route — do not tell a senior without a disability they qualify. ⚠ TWO PROPERTY EXCLUSIONS: "Reside in a single family, semi-detached or duplex dwelling in the city's urban area, and be the owner of such residence" — renters are out, and the RURAL area of St. Catharines is out.
   typical_annual_value_notes: No fee published. Applicants must also "Agree to a waiver of claims against the Corporation of the City of St. Catharines for any property damage or other damage that may arise from the service provided."
   application_lifecycle: annual
   renewal_interval_years: 1
@@ -2266,7 +2266,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF NIAGARA
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: ⭐ DISABILITY IS AN ALTERNATIVE TO THE AGE TEST, NOT A SUBSET OF IT — verbatim: "Our Transportation program is a fee-based service that allows our team to prioritize rides to medical appointments for older adults (65+) or adults living with a disability living within the Niagara Region, that may no longer drive or cannot navigate the public transit system." And, as a direct question: "Are you an older adult (65+), or an adult living with a disability, that requires transportation to medical or non-medical appointments?" ⚠ AGE CONFLICT, both sides quoted: CSSN's own page says 65+; the Town of Grimsby's page says "seniors 60 years of age or older, or adults with disabilities". […]
+  diagnosis_gate_notes: ⭐ DISABILITY IS AN ALTERNATIVE TO THE AGE TEST, NOT A SUBSET OF IT — verbatim: "Our Transportation program is a fee-based service that allows our team to prioritize rides to medical appointments for older adults (65+) or adults living with a disability living within the Niagara Region, that may no longer drive or cannot navigate the public transit system." And, as a direct question: "Are you an older adult (65+), or an adult living with a disability, that requires transportation to medical or non-medical appointments?" ⚠ AGE CONFLICT, both sides quoted: CSSN's own page says 65+; the Town of Grimsby's page says "seniors 60 years of age or older, or adults with disabilities". The agency's own number governs — carry 65+ — but the disability route is unaffected either way, and that is the route this project uses. No published route for a child.
   typical_annual_value_notes: "Transportation fees vary based on distance; please contact us for details" · "you are responsible for any parking fees or tolls" · "billed monthly via Direct Debit; other payment plans may be available, please inquire." ⚠ No dollar figure is published anywhere. The Town of Grimsby's page claims "A flat rate fee is charged for local rides. Rates for rides outside local area are based on actual mileage" and "CSSN requires five days' notice" — those are the TOWN'S claims and are not on CSSN's own page; carry them as Grimsby's, not as CSSN's terms.
   application_lifecycle: ongoing_reimbursement
   overview_url, amount_url, eligibility_url, apply_url, contact_url: https://happyinmyhome.ca/services/transportation/
@@ -2309,7 +2309,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF NIAGARA
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: intellectual_disability|developmental_disability|autism|mental_health|any
-  diagnosis_gate_notes: Verbatim: "combines radio technology with a coordinated police response to locate wandering and disoriented loved ones due to Alzheimer's, autism or other conditions or disorders." ⛔ AN EXCLUSION THE POOL DID NOT CARRY: "This program applies to those who have a history of wandering or who a physician has indicated may wander because of a cognitive disability or impairment (and not related to interpersonal, parental, familial, child care or caregiver issues)." A child who leaves home because of family conflict is expressly out. ⛔ NIAGARA REQUIRES A PHYSICIAN — "a physician has indicated may wander" — which differs from prog_project_lifesaver_caledon, where the operator's own correction records that a HEALTH CARE PROVIDER (NP, OT or nurse) suffices. […]
+  diagnosis_gate_notes: Verbatim: "combines radio technology with a coordinated police response to locate wandering and disoriented loved ones due to Alzheimer's, autism or other conditions or disorders." ⛔ AN EXCLUSION THE POOL DID NOT CARRY: "This program applies to those who have a history of wandering or who a physician has indicated may wander because of a cognitive disability or impairment (and not related to interpersonal, parental, familial, child care or caregiver issues)." A child who leaves home because of family conflict is expressly out. ⛔ NIAGARA REQUIRES A PHYSICIAN — "a physician has indicated may wander" — which differs from prog_project_lifesaver_caledon, where the operator's own correction records that a HEALTH CARE PROVIDER (NP, OT or nurse) suffices. Same programme name, materially different door; carry the difference rather than copying another area's shape.
   typical_annual_value_notes: ⚠ COST IS A VERIFIED ABSENCE at the grain of the NRPS page — the whole page was read and there is no fee, deposit or subsidy statement anywhere. For contrast, prog_project_lifesaver_caledon publishes $400 plus about $10 a month. Phone ledger: call 905-734-5614 and ask what the transmitter and batteries cost in Niagara and whether any subsidy exists. This is the single open item that most affects whether a family can use it.
   application_lifecycle: ongoing_reimbursement
   overview_url, eligibility_url, apply_url, contact_url: https://www.niagarapolice.ca/community/project-lifesaver/
@@ -2538,7 +2538,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF NIAGARA
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: mental_health|any
-  diagnosis_gate_notes: Verbatim: "Le programme offre une gamme de services éducatifs et thérapeutiques aux enfants qui ont des troubles de comportement graves, affectifs ou sociaux en milieu scolaire tels qu'ils ne peuvent fonctionner en classe régulière… offert aux enfants qui : démontrent des comportements chroniques tels que : repli sur soi-même ou agressivité grave; réaction négative à l'autorité; problèmes avec les pairs; comportement perturbateur; démontrent une inaptitude à satisfaire aux besoins affectifs/sociaux de base dans les domaines des relations familiales, avec les pairs et du concept de soi; ne réagissent pas de manière adéquate aux ressources de l'école; sont recommandés, référés par une agence communautaire; habitent dans la zone géographique desservie par le programme; sont âgés entre 6 et 12 […]
+  diagnosis_gate_notes: Verbatim: "Le programme offre une gamme de services éducatifs et thérapeutiques aux enfants qui ont des troubles de comportement graves, affectifs ou sociaux en milieu scolaire tels qu'ils ne peuvent fonctionner en classe régulière… offert aux enfants qui : démontrent des comportements chroniques tels que : repli sur soi-même ou agressivité grave; réaction négative à l'autorité; problèmes avec les pairs; comportement perturbateur; démontrent une inaptitude à satisfaire aux besoins affectifs/sociaux de base dans les domaines des relations familiales, avec les pairs et du concept de soi; ne réagissent pas de manière adéquate aux ressources de l'école; sont recommandés, référés par une agence communautaire; habitent dans la zone géographique desservie par le programme; sont âgés entre 6 et 12 ans et dont les parents ont accepté l'aide." ⚠ THREE GATES, READ FOR EXCLUSIONS: (1) a community agency must refer — a parent cannot self-refer; (2) an unpublished geographic zone; (3) parental consent is an eligibility criterion, not a formality.
   typical_annual_value_notes: Not stated. A publicly funded school programme — confirm with the board that there is no fee.
   application_lifecycle: annual
   overview_url, contact_url: https://csviamonde.ca/services/enfance-en-difficulte
@@ -2673,7 +2673,7 @@ LOCAL PROGRAMS — REGIONAL MUNICIPALITY OF NIAGARA
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: sensory|physical_disability|autism|any
-  diagnosis_gate_notes: ⚠ SEVEN STREAMS, SEVEN GATES, verbatim — and two carry diagnostic gates that are easy to miss: Canine Vision "Canadians (14+ years) who are blind or visually impaired" · Hearing "Canadians (16+ years) who are deaf or hard of hearing and are unable to detect important sounds" · Service "Canadians (14+ years) who have a physical or medical disability" (retrieve objects, open and close doors and appliances, get help by barking or activating an alert system) · Seizure Response "Canadians (14 years or older) diagnosed with INTRACTABLE epilepsy" — intractable is a hard gate, not simply epilepsy · Autism Assistance "children (ages 3-12) on the autism spectrum" — UPPER BOUND 12, so a 13-year-old cannot apply to this stream · Diabetes Alert "Canadians (14+ years) who have TYPE 1 diabetes" — type 2 […]
+  diagnosis_gate_notes: ⚠ SEVEN STREAMS, SEVEN GATES, verbatim — and two carry diagnostic gates that are easy to miss: Canine Vision "Canadians (14+ years) who are blind or visually impaired" · Hearing "Canadians (16+ years) who are deaf or hard of hearing and are unable to detect important sounds" · Service "Canadians (14+ years) who have a physical or medical disability" (retrieve objects, open and close doors and appliances, get help by barking or activating an alert system) · Seizure Response "Canadians (14 years or older) diagnosed with INTRACTABLE epilepsy" — intractable is a hard gate, not simply epilepsy · Autism Assistance "children (ages 3-12) on the autism spectrum" — UPPER BOUND 12, so a 13-year-old cannot apply to this stream · Diabetes Alert "Canadians (14+ years) who have TYPE 1 diabetes" — type 2 is excluded · Facility Support "for professional agencies", not a family route.
   typical_annual_value_notes: Free to the recipient — "Your support will empower a Canadian living with a disability with a Dog Guide at no cost to them." ⚠ That sentence is donor-facing copy on the home page, not a programme fee statement; it is unambiguous but should be cited to the home page. The practical cost is the residential training requirement in Oakville, described per stream on the programme pages — a travel-and-time cost the row should mention.
   application_lifecycle: one_time
   overview_url, eligibility_url, apply_url: https://www.dogguides.com/get-a-dog-guide/
@@ -3498,7 +3498,7 @@ LOCAL RESOURCES
   resource_id: loc_niagara_jaac
   name: Joint Accessibility Advisory Committee (JAAC)
   short_name: JAAC
-  plain_language_summary: The AODA-mandated accessibility advisory committee that six Niagara municipalities run jointly instead of each having their own — Grimsby, Lincoln, Niagara-on-the-Lake, Pelham, Thorold and West Lincoln. It is not somewhere you apply; it is where you raise an accessibility barrier in one of those six towns. Contact the Office of the Clerk on 905-945-9634. […]
+  plain_language_summary: The AODA-mandated accessibility advisory committee that six Niagara municipalities run jointly instead of each having their own — Grimsby, Lincoln, Niagara-on-the-Lake, Pelham, Thorold and West Lincoln. It is not somewhere you apply; it is where you raise an accessibility barrier in one of those six towns. Contact the Office of the Clerk on 905-945-9634. ⚠ If you live in Fort Erie, Niagara Falls, Port Colborne, St. Catharines, Wainfleet or Welland, JAAC is not yours — use your own municipality's accessibility committee.
   resource_type: advocacy_legal
   jurisdiction: local_on
   geography_type: custom
@@ -3512,7 +3512,7 @@ LOCAL RESOURCES
   resource_id: loc_young_caregivers
   name: Young Caregivers Association
   short_name: Young Caregivers
-  plain_language_summary: Support, counselling and — unusually — WEEKLY RESPITE for young carers aged 5 to 25: children and teenagers looking after a family member with an illness or disability. Its Powerhouse programme covers summer camp, weekly respite, life skills, group and individual counselling, teen and young-adult programmes, and Powerhouse in Schools, delivered with Niagara school boards since 2014. […]
+  plain_language_summary: Support, counselling and — unusually — WEEKLY RESPITE for young carers aged 5 to 25: children and teenagers looking after a family member with an illness or disability. Its Powerhouse programme covers summer camp, weekly respite, life skills, group and individual counselling, teen and young-adult programmes, and Powerhouse in Schools, delivered with Niagara school boards since 2014. Route by the young carer's age: ages 5-12 in Niagara, 905-932-4708; ages 12-25 in Niagara and virtual, 289-241-2701; counselling in Niagara and virtual, 905-708-4351. In person the service runs from one office in St. Catharines, so for a family in Wainfleet, West Lincoln, Pelham, Lincoln or Niagara-on-the-Lake the honest answer is virtual, or a drive.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -3544,7 +3544,7 @@ LOCAL RESOURCES
   resource_id: loc_tanguay_place
   name: Tanguay Place
   short_name: Tanguay Place
-  plain_language_summary: A supportive-housing building in Welland for adults with physical disabilities, with non-medical attendant assistance for the activities of daily living — scheduled visits and on-call help. It was started by a group of parents worried about what would happen to their children when they could no longer care for them. […]
+  plain_language_summary: A supportive-housing building in Welland for adults with physical disabilities, with non-medical attendant assistance for the activities of daily living — scheduled visits and on-call help. It was started by a group of parents worried about what would happen to their children when they could no longer care for them. ⚠ There is a real eligibility gate that the name does not suggest: you must be able to direct and take part in your own care. The published terms are that support services are free and rent is geared to income; both of those, and the phone number, come from a single directory record, so confirm them on 905-788-1455 before planning around them.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -3559,7 +3559,7 @@ LOCAL RESOURCES
   resource_id: loc_cl_st_catharines
   name: Community Living St. Catharines
   short_name: CL St. Catharines
-  plain_language_summary: The developmental-services agency for St. Catharines, 70 years old. ⚠ Do not call them for intake — the referral routes are Contact Niagara on 905-684-3407 for anyone under 18, and DSOHNR on 1-877-376-4674 for 18 and over. A family phoning the agency directly will be redirected. […]
+  plain_language_summary: The developmental-services agency for St. Catharines, 70 years old. ⚠ Do not call them for intake — the referral routes are Contact Niagara on 905-684-3407 for anyone under 18, and DSOHNR on 1-877-376-4674 for 18 and over. A family phoning the agency directly will be redirected. The agency itself publishes a campaign called "End the Wait for Supports & Services", so expect a wait rather than prompt service.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -3574,7 +3574,7 @@ LOCAL RESOURCES
   resource_id: loc_down_syndrome_niagara
   name: Down Syndrome Niagara
   short_name: Down Syndrome Niagara
-  plain_language_summary: A volunteer parent network across Niagara, and the fastest thing to reach when a family gets a prenatal or birth diagnosis of Down syndrome: a New Parent Liaison who is herself a parent of two children with Down syndrome will talk to you "whether it is in the hospital, at your home or over the phone", and has an information package ready. Call 905-928-7728 or email downsyndromeniagara@gmail.com. […]
+  plain_language_summary: A volunteer parent network across Niagara, and the fastest thing to reach when a family gets a prenatal or birth diagnosis of Down syndrome: a New Parent Liaison who is herself a parent of two children with Down syndrome will talk to you "whether it is in the hospital, at your home or over the phone", and has an information package ready. Call 905-928-7728 or email downsyndromeniagara@gmail.com. Meetings and Parent Coffee Nights are open to everyone — "Simply email us to let us know if you would like to join us" — and membership ($25 a year, free for the first year) is not the gate for showing up. For a family in Wainfleet or West Lincoln the phone call IS the service, which is why this is worth knowing about.
   resource_type: community_hub
   jurisdiction: local_on
   geography_type: municipal
@@ -3590,7 +3590,7 @@ LOCAL RESOURCES
   resource_id: loc_horse_sense_for_kids
   name: Horse Sense for Kids (legal name Horse Cents for Kids Inc.)
   short_name: Horse Sense for Kids (HSFK)
-  plain_language_summary: A riding and horsemanship centre in Fenwick, Pelham, running programmes for children aged 5 and up including at-risk youth and children with disabilities — riding lessons, horsemanship, Ride 'n Play, an after-school programme, summer programmes and equine-assisted therapy. […]
+  plain_language_summary: A riding and horsemanship centre in Fenwick, Pelham, running programmes for children aged 5 and up including at-risk youth and children with disabilities — riding lessons, horsemanship, Ride 'n Play, an after-school programme, summer programmes and equine-assisted therapy. If cost is the obstacle, ask about the Horse Sense Subsidy Program: "Families may apply for subsidy support if the cost of programs makes it difficult for their child to participate." 905-892-7433 or horsesenseforkids@gmail.com.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -3606,7 +3606,7 @@ LOCAL RESOURCES
   resource_id: loc_bian
   name: Brain Injury Association of Niagara (BIAN)
   short_name: BIAN
-  plain_language_summary: Niagara's acquired-brain-injury membership association: the Oasis Clubhouse in St. Catharines, open Monday to Thursday, and four monthly peer support groups. ⚠ Two rules to know before you send someone: "we are unable to offer one-on-one support to members and visitors. All members and visitors must be fully independent in their own care to attend independently. […]
+  plain_language_summary: Niagara's acquired-brain-injury membership association: the Oasis Clubhouse in St. Catharines, open Monday to Thursday, and four monthly peer support groups. ⚠ Two rules to know before you send someone: "we are unable to offer one-on-one support to members and visitors. All members and visitors must be fully independent in their own care to attend independently. Should additional support be required, it must be arranged in advance" — so a relative who needs personal support must bring or arrange a worker. And do not drop in: book a tour or intake with the Program Coordinator on 905-646-2426 ext. 1. Groups: Welland Friends Helping Friends, first Friday of the month 1-2pm at Welland Public Library; West Niagara Peer Support, third Wednesday 6-7pm at Grimsby Public Library; a Men's group second Thursday 1-2pm and a Women's group last Thursday 1-2pm, both without a published venue — ask.
   resource_type: community_hub
   jurisdiction: local_on
   geography_type: municipal
@@ -3622,7 +3622,7 @@ LOCAL RESOURCES
   resource_id: loc_oak_centre
   name: Oak Centre
   short_name: Oak Centre
-  plain_language_summary: A mental-health clubhouse for people 16 and over — the main clubhouse at 24 Dorothy St in Welland and the Lake House satellite at 168 Catharine St in Port Colborne. Two of its hours are the point: Wednesdays it stays open to 8 p.m. and it opens on the third Saturday of the month from 11 a.m. to 3 p.m., which is exactly when isolation peaks. […]
+  plain_language_summary: A mental-health clubhouse for people 16 and over — the main clubhouse at 24 Dorothy St in Welland and the Lake House satellite at 168 Catharine St in Port Colborne. Two of its hours are the point: Wednesdays it stays open to 8 p.m. and it opens on the third Saturday of the month from 11 a.m. to 3 p.m., which is exactly when isolation peaks. Before you come, the right first call is the Mental Health and Addictions Access Line, 1-866-550-5205 press 2 — it is the front door for anyone 16 and older, works with 16 local providers, and follows up with the agency after each transfer to make sure you actually got connected.
   resource_type: community_hub
   jurisdiction: local_on
   geography_type: municipal
@@ -3636,7 +3636,7 @@ LOCAL RESOURCES
   resource_id: loc_bicr_niagara
   name: Brain Injury Community Re-Entry (Niagara) Inc.
   short_name: BICR Niagara
-  plain_language_summary: The rehabilitation and service provider for adults with an acquired brain injury across Niagara, based in Thorold. ⭐ Anyone can refer — you, or someone on your behalf — and a doctor's referral is NOT required. Services are funded by the Ministry of Health unless money is available from an insurer (auto insurance, WSIB), in which case BICR bills them. […]
+  plain_language_summary: The rehabilitation and service provider for adults with an acquired brain injury across Niagara, based in Thorold. ⭐ Anyone can refer — you, or someone on your behalf — and a doctor's referral is NOT required. Services are funded by the Ministry of Health unless money is available from an insurer (auto insurance, WSIB), in which case BICR bills them. Two honest cautions from BICR itself: there is often a waiting list, so contact them early, and "none of its existing supports are long term in nature" once medical, physical or specialized care needs go beyond the agency's scope. A French referral route is offered.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -3652,7 +3652,7 @@ LOCAL RESOURCES
   resource_id: loc_mow_niagara_falls
   name: Meals on Wheels Niagara
   short_name: MOW Niagara Falls / NOTL
-  plain_language_summary: Hot and frozen meals delivered to the door in Niagara Falls and Niagara-on-the-Lake, with a security check on every visit. It is explicitly NOT seniors-only — "Anyone who has difficulty preparing a nutritionally balanced meal should contact the office", including "the elderly, the disabled, homebound people, convalescents or those recently discharged from hospital", and "younger people who may be […]
+  plain_language_summary: Hot and frozen meals delivered to the door in Niagara Falls and Niagara-on-the-Lake, with a security check on every visit. It is explicitly NOT seniors-only — "Anyone who has difficulty preparing a nutritionally balanced meal should contact the office", including "the elderly, the disabled, homebound people, convalescents or those recently discharged from hospital", and "younger people who may be dealing with injuries or other issues." Hot meals are delivered Monday to Friday between 11 a.m. and 1 p.m., minimum two days a week on the same days; frozen orders have a minimum of two entrées. Call 905-356-7548. ⚠ Post goes somewhere different from the office: mail to c/o Niagara Health System – G.N.G.H. Site, PO Box 1018, Niagara Falls, ON L2E 6X2, not to the street address.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -3670,7 +3670,7 @@ LOCAL RESOURCES
   resource_id: loc_mow_fort_erie
   name: Meals on Wheels Fort Erie
   short_name: MOW Fort Erie
-  plain_language_summary: Hot and frozen meals across greater Fort Erie — including Ridgeway, Crystal Beach and Stevensville — for over 50 years. ⭐ The reason to know about it beyond the meal: "Special diets such a diabetic, low sodium, low fat, etc. can be accommodated as well as special textures; chopped, minced and pureed" — texture-modified meals for someone with swallowing difficulty, which no other Niagara operator p […]
+  plain_language_summary: Hot and frozen meals across greater Fort Erie — including Ridgeway, Crystal Beach and Stevensville — for over 50 years. ⭐ The reason to know about it beyond the meal: "Special diets such a diabetic, low sodium, low fat, etc. can be accommodated as well as special textures; chopped, minced and pureed" — texture-modified meals for someone with swallowing difficulty, which no other Niagara operator publishes. Hot meals are $10.50 (13 Carrots Catering, Ridgeway), on a five-week rotating menu, with soup, an entrée, two vegetables and a dessert; if the day's meal does not work for you an alternate is provided. Frozen meals from Ina Grafton Gage Village: $10.25 for an entrée plus soup or dessert, $8 for an entrée alone, $13.25 for all three — order on a Wednesday for delivery the following Wednesday. Minimum two meals a week either way. 905-871-9366, Monday to Friday 8:30 a.m. to 3 p.m.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -3686,7 +3686,7 @@ LOCAL RESOURCES
   resource_id: loc_hospice_niagara
   name: Hospice Niagara
   short_name: Hospice Niagara
-  plain_language_summary: Niagara's main hospice-palliative organisation. ⭐ You do not have to wait to be offered it: "you do not need to wait for a nurse, doctor or someone on a healthcare team to suggest hospice care. You can start the conversation and request a referral." Two 10-bed residences are open — the Stabler Centre in St. […]
+  plain_language_summary: Niagara's main hospice-palliative organisation. ⭐ You do not have to wait to be offered it: "you do not need to wait for a nurse, doctor or someone on a healthcare team to suggest hospice care. You can start the conversation and request a referral." Two 10-bed residences are open — the Stabler Centre in St. Catharines (opened 2007) and Walker House / Maison Walker in Welland (opened 2025, inside the bilingual Foyer Richelieu long-term care home, each room with its own fireplace and patio). A third, Willson House, is PLANNED for Fort Erie in early 2027 and is fundraising; there is no Fort Erie hospice residence today. ⭐ Day Hospice is VIRTUAL with several sessions a week, so it reaches every Niagara municipality without a drive. Programmes are free — but the residence admission list asks for "a $250 deposit for medication not covered by the Ontario Drug Benefit program and lab fees if required (it will be returned if not used)". Referral form at /program-referral, or 905-984-8766 / info@hospiceniagara.ca.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -3703,7 +3703,7 @@ LOCAL RESOURCES
   resource_id: loc_community_care_west_niagara
   name: Community Care of West Niagara
   short_name: CCWN
-  plain_language_summary: A local charity in Lincoln providing food, emergency assistance and homelessness-prevention help, from 4309 Central Avenue in Beamsville and 3831 Victoria Avenue in Vineland. 905-563-5822. ⚠ It is not a disability service — carry it as routing knowledge for a caregiver in Lincoln who needs food or help keeping housing. […]
+  plain_language_summary: A local charity in Lincoln providing food, emergency assistance and homelessness-prevention help, from 4309 Central Avenue in Beamsville and 3831 Victoria Avenue in Vineland. 905-563-5822. ⚠ It is not a disability service — carry it as routing knowledge for a caregiver in Lincoln who needs food or help keeping housing. For the Region's own social service programmes, emergency shelters and homelessness prevention, the Town of Lincoln routes residents to Niagara Region on 1-800-263-7215, and names the Niagara Assertive Street Outreach team; those doors cover all twelve municipalities.
   resource_type: community_hub
   jurisdiction: local_on
   geography_type: municipal
@@ -3718,7 +3718,7 @@ LOCAL RESOURCES
   resource_id: loc_west_lincoln_community_care
   name: West Lincoln Community Care
   short_name: WLCC
-  plain_language_summary: ⚠ NOT RENT: the Township of West Lincoln's own page says WLCC provides "housing assistance (rent subsidy)" — it does not. Its Emergency Assistance is utility help (LEAP, OESP, the Niagara Emergency Energy Fund) for people facing disconnection or eviction; rent-geared-to-income and housing benefits are Niagara Region's. A family sent here for rent help will be turned away. […]
+  plain_language_summary: ⚠ NOT RENT: the Township of West Lincoln's own page says WLCC provides "housing assistance (rent subsidy)" — it does not. Its Emergency Assistance is utility help (LEAP, OESP, the Niagara Emergency Energy Fund) for people facing disconnection or eviction; rent-geared-to-income and housing benefits are Niagara Region's. A family sent here for rent help will be turned away. ⭐ One of the very few services that exists INSIDE one of Niagara's small municipalities rather than being offered to it from St. Catharines — a charity in Smithville serving West Lincoln residents since 1986. Beyond the food bank and holiday hampers it runs three things a caregiver should know about: Medical and Dental Assistance (vision, foot care, dental, medications), Care For A Ride (medical-appointment transport, one week's notice, no ramp on the vehicle), and free Mental Health Counselling with a partnered counsellor in a private office on site. Also Step Up for children's recreation costs, a Backpack Program, financial counselling, free income-tax filing by trained volunteers, a coat drive and a thrift store. "You may call to make an appointment, but one is not required." 905-957-5882.
   resource_type: community_hub
   jurisdiction: local_on
   geography_type: municipal
@@ -3734,7 +3734,7 @@ LOCAL RESOURCES
   resource_id: loc_hart_hub_niagara
   name: HART Hub Niagara (Homelessness and Addiction Recovery Treatment Hub)
   short_name: HART Hub Niagara
-  plain_language_summary: One of 28 provincial HART Hub demonstration projects, led by Gateway Residential and Community Support Services of Niagara and funded to 31 March 2028. ⚠ Read the eligibility before routing anyone here — all four criteria appear together: an ADULT, EXPERIENCING CHRONIC HOMELESSNESS, with ADDICTIONS, and "unique needs often not met through existing services". […]
+  plain_language_summary: One of 28 provincial HART Hub demonstration projects, led by Gateway Residential and Community Support Services of Niagara and funded to 31 March 2028. ⚠ Read the eligibility before routing anyone here — all four criteria appear together: an ADULT, EXPERIENCING CHRONIC HOMELESSNESS, with ADDICTIONS, and "unique needs often not met through existing services". A housed adult with an addiction is not eligible, and this is not a general mental-health service. There is only one published way in: Coordinated Access through Niagara Region Homelessness Services.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -3748,7 +3748,7 @@ LOCAL RESOURCES
   resource_id: loc_ldanr
   name: Learning Disabilities Association of Niagara Region (LDANR)
   short_name: LDANR
-  plain_language_summary: ⭐ LDANR hosts HOPE, a free parent/professional-led support group for parents and caregivers of children and teens with ADHD that has been running for over 30 years: "At HOPE meetings, you can receive education, share concerns and suggestions, and learn advocacy skills, in a nonjudgmental setting with others who are living daily with similar ADHD challenges. […]
+  plain_language_summary: ⭐ LDANR hosts HOPE, a free parent/professional-led support group for parents and caregivers of children and teens with ADHD that has been running for over 30 years: "At HOPE meetings, you can receive education, share concerns and suggestions, and learn advocacy skills, in a nonjudgmental setting with others who are living daily with similar ADHD challenges. Meetings are FREE and no registration is required. All parents, relatives, and friends of a child or teen with ADHD are welcome." The resources page carries a "HOPE Meeting Link", so meetings are at least partly online — but no date, time or venue is published anywhere, so call (905) 641-1021 to find out when the next one is. LDANR also runs Reading Rocks, JUMP Math, an LD Student Social, Let's R.E.A.D., S.L.A.M. and a summer camp.
   resource_type: community_hub
   jurisdiction: local_on
   geography_type: municipal
@@ -3764,7 +3764,7 @@ LOCAL RESOURCES
   resource_id: loc_family_support_niagara
   name: Family Mental Health Support Network of Niagara
   short_name: FSN
-  plain_language_summary: A small Niagara charity running FREE workshops and support groups for the FAMILY of someone with a serious mental illness — "we provide free workshops to help caregivers understand mental illness, treatments, and available mental health services in Niagara." The multi-week coping-skills workshop covers anxiety, depression, bipolar disorder and schizophrenia, an introduction to CBT and DBT techniqu […]
+  plain_language_summary: A small Niagara charity running FREE workshops and support groups for the FAMILY of someone with a serious mental illness — "we provide free workshops to help caregivers understand mental illness, treatments, and available mental health services in Niagara." The multi-week coping-skills workshop covers anxiety, depression, bipolar disorder and schizophrenia, an introduction to CBT and DBT techniques, suicide awareness and communication skills. It also runs a Mindfulness and Meditation practice group on Zoom on Monday evenings and a weekly nature walking group on Saturday mornings at rotating Niagara Region trail locations. ⭐ Because most of it is on Zoom, this is one of the very few services in Niagara that reaches Wainfleet, West Lincoln and Pelham without a drive. ⚠ The session dates published on its website are stale — call 905-894-6808 for the current schedule.
   resource_type: community_hub
   jurisdiction: local_on
   geography_type: municipal
@@ -3778,7 +3778,7 @@ LOCAL RESOURCES
   resource_id: loc_distress_centre_niagara
   name: Distress Centre Niagara
   short_name: Distress Centre Niagara
-  plain_language_summary: Free, confidential crisis and distress support, 24 hours a day, answered by trained volunteers. ⭐ You can CALL, TEXT or CHAT — and for a Deaf, hard-of-hearing, non-verbal or autistic person in crisis, the text line is the difference between reachable and not, because you cannot text 9-1-1. There are four phone lines by area: St. […]
+  plain_language_summary: Free, confidential crisis and distress support, 24 hours a day, answered by trained volunteers. ⭐ You can CALL, TEXT or CHAT — and for a Deaf, hard-of-hearing, non-verbal or autistic person in crisis, the text line is the difference between reachable and not, because you cannot text 9-1-1. There are four phone lines by area: St. Catharines 905.688.3711 · Port Colborne and Wainfleet 905.734.1212 · Fort Erie and area 905.382.0689 · Grimsby and West Lincoln 905.563.6674. If your town is not named, call the nearest — Thorold, Lincoln, Pelham, Niagara-on-the-Lake and Welland all fall into somebody's "and area" and the sources disagree about which.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: municipal
@@ -3792,7 +3792,7 @@ LOCAL RESOURCES
   resource_id: loc_bridges_chc
   name: Bridges Community Health Centre
   short_name: Bridges CHC
-  plain_language_summary: A community health centre serving Fort Erie, Port Colborne and Wainfleet, with clinics at 1485 Garrison Road in Fort Erie (905-871-7621) and 380 Elm Street in Port Colborne (289-479-5017). ⭐ Its free physiotherapy programme takes SELF-REFERRALS — you do not need a doctor — but the gate is unusual: it is for "residents who do not have third-party health insurance", so a workplace benefits plan disq […]
+  plain_language_summary: A community health centre serving Fort Erie, Port Colborne and Wainfleet, with clinics at 1485 Garrison Road in Fort Erie (905-871-7621) and 380 Elm Street in Port Colborne (289-479-5017). ⭐ Its free physiotherapy programme takes SELF-REFERRALS — you do not need a doctor — but the gate is unusual: it is for "residents who do not have third-party health insurance", so a workplace benefits plan disqualifies you from the free physio. The exercise classes are different and are "open to the entire community" with no insurance test. ⚠ A Wainfleet family is inside the catchment and drives: there is no Wainfleet site, so it is roughly 15 to 25 minutes to Port Colborne.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -3809,7 +3809,7 @@ LOCAL RESOURCES
   resource_id: loc_csi_niagara
   name: Consumer/Survivor Initiative of Niagara (CSI Niagara)
   short_name: CSI Niagara
-  plain_language_summary: A peer-run mental-health self-help organisation — run by and for people with lived experience — based at 60 King Street, Suite 103 in Welland, 905-732-4498. Its work is built around WRAP (Wellness Recovery Action Plan), developed in groups of six to twelve people, and the Ontario Common Assessment of Need. […]
+  plain_language_summary: A peer-run mental-health self-help organisation — run by and for people with lived experience — based at 60 King Street, Suite 103 in Welland, 905-732-4498. Its work is built around WRAP (Wellness Recovery Action Plan), developed in groups of six to twelve people, and the Ontario Common Assessment of Need. It scopes its own resource directory, The Help Book, to programmes and services in Niagara Falls, Port Colborne, St. Catharines and Welland. Intake by phone or email, or through the Mental Health and Addictions Access Line on 1-866-550-5205 (press 2 for referrals; press 1 for the COAST crisis team). The site is bilingual throughout.
   resource_type: community_hub
   jurisdiction: local_on
   geography_type: municipal
@@ -3824,7 +3824,7 @@ LOCAL RESOURCES
   resource_id: loc_snsc
   name: Southern Network of Specialized Care (SNSC), hosted by Bethesda
   short_name: SNSC
-  plain_language_summary: One of Ontario's Community Networks of Specialized Care, hosted by Bethesda in Thorold and serving Hamilton, Niagara, Brant/Brantford, Haldimand and Norfolk. It supports adults with developmental disabilities who have high support and complex needs — complex support coordination, health care facilitation, urgent response and case resolution, and capacity-building for other agencies. […]
+  plain_language_summary: One of Ontario's Community Networks of Specialized Care, hosted by Bethesda in Thorold and serving Hamilton, Niagara, Brant/Brantford, Haldimand and Norfolk. It supports adults with developmental disabilities who have high support and complex needs — complex support coordination, health care facilitation, urgent response and case resolution, and capacity-building for other agencies. ⚠ Access is normally through Developmental Services Ontario (1-877-376-4674) — "To access these services, contact Developmental Services Ontario" — with ONE exception that matters: the Dual Diagnosis Justice Case Management programme can be reached DIRECTLY on 1-800-789-1773 without going through DSO first.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -3841,7 +3841,7 @@ LOCAL RESOURCES
   resource_id: loc_victim_services_niagara
   name: Victim Services Niagara
   short_name: Victim Services Niagara
-  plain_language_summary: Ontario's Victim Crisis Assistance (VCAO) response for Niagara — immediate on-scene and short-term crisis support after a crime or a sudden tragedy, free, from more than 100 trained volunteer crisis responders. It is co-located at Niagara Regional Police headquarters in Niagara Falls and serves the whole region. The 24/7 response line is 905-682-2626. […]
+  plain_language_summary: Ontario's Victim Crisis Assistance (VCAO) response for Niagara — immediate on-scene and short-term crisis support after a crime or a sudden tragedy, free, from more than 100 trained volunteer crisis responders. It is co-located at Niagara Regional Police headquarters in Niagara Falls and serves the whole region. The 24/7 response line is 905-682-2626. ⚠ The route is narrower than it looks: "Victim Services can be accessed by all agencies and emergency service providers, on behalf of victims", and "crisis responders assist upon referral from emergency services and with the consent of the victim." You can call, but expect to be routed rather than dispatched.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -3856,7 +3856,7 @@ LOCAL RESOURCES
   resource_id: loc_vlrc_st_catharines
   name: Vision Loss Rehabilitation Canada — St. Catharines
   short_name: VLRC St. Catharines
-  plain_language_summary: Vision Loss Rehabilitation Canada's Niagara-side clinic — orientation and mobility, independent living skills and low-vision rehabilitation — at 245 Pelham Rd, Unit 204C, St. Catharines, by appointment Monday to Friday 8:30 to 4:30. Referrals go through the national contact centre on 1-844-887-8572, and self-referral is accepted. […]
+  plain_language_summary: Vision Loss Rehabilitation Canada's Niagara-side clinic — orientation and mobility, independent living skills and low-vision rehabilitation — at 245 Pelham Rd, Unit 204C, St. Catharines, by appointment Monday to Friday 8:30 to 4:30. Referrals go through the national contact centre on 1-844-887-8572, and self-referral is accepted. ⚠ VLRC does not publish which municipalities this clinic serves, and it does not publish whether there is a fee or what ages it takes — ask on 1-844-887-8572 before planning around it.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal

@@ -1371,7 +1371,7 @@ LOCAL RESOURCES
   resource_id: loc_karis
   name: Karis Disability Services
   short_name: Karis (formerly Christian Horizons)
-  plain_language_summary: Karis Disability Services (formerly Christian Horizons) supports adults 18 and over with a developmental disability — supportive living, community participation and employment supports — across most of southern Ontario, including Toronto, York, Simcoe, Halton, Peel and Hamilton. […]
+  plain_language_summary: Karis Disability Services (formerly Christian Horizons) supports adults 18 and over with a developmental disability — supportive living, community participation and employment supports — across most of southern Ontario, including Toronto, York, Simcoe, Halton, Peel and Hamilton. Funded supports are arranged through Developmental Services Ontario; community day and recreation activities are booked and paid for directly through MyCommunityHub, and Passport funding can be used.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -1561,7 +1561,7 @@ LOCAL RESOURCES
   resource_id: loc_coast_halton
   name: COAST Halton (Crisis Outreach and Support Team)
   short_name: COAST Halton
-  plain_language_summary: The crisis line a Halton family can actually reach at 2am: 1-877-825-9011, answered around the clock by a trained mental health crisis worker, for people 16 and over. What it does immediately is triage by phone. The in-person Mobile Team is a separate thing and is explicitly not an emergency response — it aims to attend within 24 hours. […]
+  plain_language_summary: The crisis line a Halton family can actually reach at 2am: 1-877-825-9011, answered around the clock by a trained mental health crisis worker, for people 16 and over. What it does immediately is triage by phone. The in-person Mobile Team is a separate thing and is explicitly not an emergency response — it aims to attend within 24 hours. If someone is in danger right now, the answer is 911 or the emergency department, not COAST.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: region
@@ -1577,7 +1577,7 @@ LOCAL RESOURCES
   resource_id: loc_cmha_halton
   name: Canadian Mental Health Association — Halton Region Branch
   short_name: CMHA Halton
-  plain_language_summary: Runs Halton's Dual Diagnosis Case Management Program for people who have both a developmental disability and mental health concerns — a six-to-nine month engagement that includes the family where appropriate and helps navigate Developmental Services Ontario. Self-referral is accepted. As of 5 August 2026 the programme posted a wait of about three months. […]
+  plain_language_summary: Runs Halton's Dual Diagnosis Case Management Program for people who have both a developmental disability and mental health concerns — a six-to-nine month engagement that includes the family where appropriate and helps navigate Developmental Services Ontario. Self-referral is accepted. As of 5 August 2026 the programme posted a wait of about three months. CMHA also operates Halton Safe Beds, the 24/7 crisis residence.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: region
@@ -1607,7 +1607,7 @@ LOCAL RESOURCES
   resource_id: loc_north_halton_mental_health
   name: North Halton Mental Health Clinic
   short_name: North Halton MH Clinic
-  plain_language_summary: A free community mental health clinic in Milton, Georgetown and Acton for people of all ages — psychiatric assessment and treatment, counselling, case management, medication management, concurrent-disorder groups, first-episode psychosis, and psychiatric consultation to family doctors for children and youth. […]
+  plain_language_summary: A free community mental health clinic in Milton, Georgetown and Acton for people of all ages — psychiatric assessment and treatment, counselling, case management, medication management, concurrent-disorder groups, first-episode psychosis, and psychiatric consultation to family doctors for children and youth. A family doctor refers through the One-Link platform; if you do not have one, the clinic will help you find one. It serves North Halton only — Burlington and Oakville families need a different service.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -1888,7 +1888,7 @@ LOCAL RESOURCES
   resource_id: loc_monarch_house_oakville
   name: Monarch House — Oakville
   short_name: Monarch House Oakville
-  plain_language_summary: A private autism clinic in Oakville offering speech-language, occupational therapy, ABA and assessment across the lifespan. Be clear-eyed about the money before you book: this is fee-for-service, it publishes no prices anywhere, and while it accepts Ontario Autism Program funding, Special Services at Home and insurance, an OAP allocation does not usually stretch to the hours an intensive programme […]
+  plain_language_summary: A private autism clinic in Oakville offering speech-language, occupational therapy, ABA and assessment across the lifespan. Be clear-eyed about the money before you book: this is fee-for-service, it publishes no prices anywhere, and while it accepts Ontario Autism Program funding, Special Services at Home and insurance, an OAP allocation does not usually stretch to the hours an intensive programme needs. Expect a gap, and ask what it is at the free initial consultation.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -1919,7 +1919,7 @@ LOCAL RESOURCES
   resource_id: loc_oh_athome_peel_halton
   name: Ontario Health atHome — the two branches serving Peel and Halton
   short_name: OH atHome (Mississauga Halton · Central West)
-  plain_language_summary: Government-funded home care — nursing, personal support, therapy at home, school health support and long-term-care placement. Peel is SPLIT: Brampton and Caledon are Central West, most of Mississauga is Mississauga Halton, and Malton is Central West even though it is in Mississauga. […]
+  plain_language_summary: Government-funded home care — nursing, personal support, therapy at home, school health support and long-term-care placement. Peel is SPLIT: Brampton and Caledon are Central West, most of Mississauga is Mississauga Halton, and Malton is Central West even though it is in Mississauga. You never need to work this out — call 1-833-515-1234 and the line routes you to the nearest office, any day of the year.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: oh_athome_region

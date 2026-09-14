@@ -95,7 +95,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: No diagnosis gate. Eligibility is functional — decided case by case on whether a disability prevents you from using conventional transit (MiWay, Brampton Transit, Caledon transit) some or all of the time. A registered health professional completes part of the application; an in-person or virtual assessment may be requested. Three eligibility categories: unconditional, conditional, temporary. ⚠ THE SENTENCE THE ROW WAS MISSING, and it is the most important one on the page for a caregiver's expectations, verbatim: 'Having a disability doesn't automatically qualify you for TransHelp. We decide who's eligible for TransHelp on a case-by-case basis. This means we'll look at your disability plus other factors to see if you qualify. We do not base eligibility on: Your age. […]
+  diagnosis_gate_notes: No diagnosis gate. Eligibility is functional — decided case by case on whether a disability prevents you from using conventional transit (MiWay, Brampton Transit, Caledon transit) some or all of the time. A registered health professional completes part of the application; an in-person or virtual assessment may be requested. Three eligibility categories: unconditional, conditional, temporary. ⚠ THE SENTENCE THE ROW WAS MISSING, and it is the most important one on the page for a caregiver's expectations, verbatim: 'Having a disability doesn't automatically qualify you for TransHelp. We decide who's eligible for TransHelp on a case-by-case basis. This means we'll look at your disability plus other factors to see if you qualify. We do not base eligibility on: Your age. How much money you earn. How familiar you are with conventional transit. The availability of public transit where you live.'
   typical_annual_value_notes: Flat fare $3.75 one way / $7.50 return; monthly pass $124; $37.50 prepayment opens an account. Discounted taxi vouchers available to registered riders.
   application_lifecycle: one_time
   overview_url, contact_url: https://peelregion.ca/transhelp
@@ -365,7 +365,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   is_means_tested: true
   means_tested_on: income
   eligible_diagnosis_categories: mental_health|physical_disability
-  diagnosis_gate_notes: Region of Peel, verbatim: 'Offers permanent housing, room and board, personal support, and assistance with activities of daily living for vulnerable adults with limited financial resources' and 'Specifically designed for those who do not qualify for long-term care… individuals with serious mental illness… those in need of 24-hour supportive care'. The two streams' own target sentences (healthline record 60280): HWS 'is for adults who need supportive housing with daily living assistance in a home-like setting'; CHO 'is for adults living with mental health challenges who want stable, safe, and affordable housing with person-centred, goal-focused supports in their own community'. Index age band 18-70. […]
+  diagnosis_gate_notes: Region of Peel, verbatim: 'Offers permanent housing, room and board, personal support, and assistance with activities of daily living for vulnerable adults with limited financial resources' and 'Specifically designed for those who do not qualify for long-term care… individuals with serious mental illness… those in need of 24-hour supportive care'. The two streams' own target sentences (healthline record 60280): HWS 'is for adults who need supportive housing with daily living assistance in a home-like setting'; CHO 'is for adults living with mental health challenges who want stable, safe, and affordable housing with person-centred, goal-focused supports in their own community'. Index age band 18-70. ⚠ ACCESSIBILITY: the healthline records 'Not Wheelchair Accessible' and peel.cioc.ca CAL1229 records 'Not Accessible' — a supportive home for people needing help with daily living that cannot house a wheelchair user. Say this before anyone applies.
   typical_annual_value_notes: PHONE — the resident charge is NOT PUBLISHED anywhere. All five surfaces searched 2026-08-20 (Region page, healthline, shipshey.ca, peel.cioc.ca, centralwesthealthline): 'per diem' returns zero. The only fee statement is 'Fees: Rent-geared-to-income', and cioc adds a rule with no number — 'The tenants in the program pay their rent based on their income. The homeowner provides meals, snacks, and boarding… Fee assistance available.' Ask Oliver House 519-927-5285 (Mon-Fri 8:30-4:30): what does an HWS resident pay per month, is it a per-diem or a share of income, is there a maximum, what happens on ODSP (is it taken from the board-and-lodge rate, does the resident keep a comfort allowance), and what is the current HWS wait?
   application_lifecycle: one_time
   overview_url, eligibility_url, apply_url, contact_url: https://www.peelregion.ca/housing-social-support/homeless-support/transitional-housing
@@ -557,7 +557,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: intellectual_disability|autism|any
-  diagnosis_gate_notes: Operator's own site, verbatim: 'Project Lifesaver Caledon and Dufferin County helps families to locate individuals who may wander as a result of a cognitive impairment. This service is suitable for individuals living with Alzheimer's disease, Autism, Down Syndrome, acquired brain injury or other kinds of cognitive disability.' And the route in, verbatim: 'This program applies to people with a history of wandering or who have been deemed by a health care provider as someone that may wander due to cognitive disability or impairment.' ⚠ CORRECTION: the healthline record says 'physician'; the operator says HEALTH CARE PROVIDER — an NP, OT or nurse counts, which is the difference between a six-week wait for a doctor's appointment and a same-week letter. […]
+  diagnosis_gate_notes: Operator's own site, verbatim: 'Project Lifesaver Caledon and Dufferin County helps families to locate individuals who may wander as a result of a cognitive impairment. This service is suitable for individuals living with Alzheimer's disease, Autism, Down Syndrome, acquired brain injury or other kinds of cognitive disability.' And the route in, verbatim: 'This program applies to people with a history of wandering or who have been deemed by a health care provider as someone that may wander due to cognitive disability or impairment.' ⚠ CORRECTION: the healthline record says 'physician'; the operator says HEALTH CARE PROVIDER — an NP, OT or nurse counts, which is the difference between a six-week wait for a doctor's appointment and a same-week letter. CATCHMENT, settled first-party and it is an OR: 'Participants must live in Caledon or Dufferin County. Participants who move from this area will have to withdraw from the program.'
   typical_annual_value_notes: ⚠ COSTS THE FAMILY MONEY. $400 initial charge to PURCHASE the transmitter (the healthline says 'to lease' — the operator's own page says purchase, and that changes whether it is recoverable, whether a funder could cover it as a capital cost, and what happens if you withdraw), plus roughly $10 a month for batteries. 'A subsidy may be available for low income participants' — unquantified on the operator's own page. PHONE 905-857-7651 and ask what the subsidy actually is before assuming the $400 is a barrier.
   application_lifecycle: one_time
   overview_url, amount_url, eligibility_url, apply_url, contact_url: https://cmow.org/project-lifesaver/
@@ -671,7 +671,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: developmental_disability|autism|intellectual_disability
-  diagnosis_gate_notes: Verbatim: 'Our clients are individuals with developmental disabilities (including Autism Spectrum Disorder and individuals with a Dual Diagnosis) experiencing behavioural difficulties. They must be over the age of two and live in the Region of Peel.' ⚠ THE NUMERIC GATE, verbatim: 'Children under the age of 18 years of age must have either a developmental disability (IQ of 70 or lower based on psychological assessment) or an autism spectrum disorder with or without a developmental disability.' ⚠ ADULTS, verbatim: '18 years & older and must be eligible by the Developmental Services Ontario (DSO). […]
+  diagnosis_gate_notes: Verbatim: 'Our clients are individuals with developmental disabilities (including Autism Spectrum Disorder and individuals with a Dual Diagnosis) experiencing behavioural difficulties. They must be over the age of two and live in the Region of Peel.' ⚠ THE NUMERIC GATE, verbatim: 'Children under the age of 18 years of age must have either a developmental disability (IQ of 70 or lower based on psychological assessment) or an autism spectrum disorder with or without a developmental disability.' ⚠ ADULTS, verbatim: '18 years & older and must be eligible by the Developmental Services Ontario (DSO). Referrals must come in through the DSO' and 'All of our adult clients must be 18 or over and reside within the Region of Peel.' ⚠ A CLOSED DOOR NOBODY CARRIED, verbatim from /about-us: 'Individuals living in Supported Living environments are not eligible for services through PBS.'
   typical_annual_value_notes: Free — 'Fees: None' (peel.cioc.ca CDR0049, last full update 2026-06-10).
   application_lifecycle: one_time
   overview_url, eligibility_url: https://www.peelbehaviouralservices.ca/services
@@ -697,7 +697,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: developmental_disability|intellectual_disability|autism
-  diagnosis_gate_notes: Verbatim: 'All adult clients must reside in the Peel region and been deemed eligible for services through Developmental Services Ontario (DSO).' · 'Our clients are adults 18 years of age and up who would benefit from learning preventative sexual health education.' · 'Referral for this program must be completed by DSO directly.' A family cannot self-refer: DSO Central West eligibility first, then a DSO referral. ⚠ THE SEVEN-CATEGORY EXCLUSION LIST, verbatim, and it is a routing fact of the first order because it is invisible in every index: the programme 'does not provide services to individuals that are engaging in or have been diagnosed as having the following concerns: • People who are currently supervised by probation or parole for a sexual offence • Have pending charges or are awaiting […]
+  diagnosis_gate_notes: Verbatim: 'All adult clients must reside in the Peel region and been deemed eligible for services through Developmental Services Ontario (DSO).' · 'Our clients are adults 18 years of age and up who would benefit from learning preventative sexual health education.' · 'Referral for this program must be completed by DSO directly.' A family cannot self-refer: DSO Central West eligibility first, then a DSO referral. ⚠ THE SEVEN-CATEGORY EXCLUSION LIST, verbatim, and it is a routing fact of the first order because it is invisible in every index: the programme 'does not provide services to individuals that are engaging in or have been diagnosed as having the following concerns: • People who are currently supervised by probation or parole for a sexual offence • Have pending charges or are awaiting sentencing for a sexual/sexually motivated offence • People concerned about a sexual interest or behaviour that could result in legal action/consequences • Are appealing a sexual/sexually motivated offence • Are seeking a risk assessment • Are experiencing hypersexuality or "sex addiction" • People who are concerned about any of the following sexual interests: Pedophilia, Bestiality, Exhibitionism, Voyeurism, Frotteurism, Coercive /violence'. This intersects directly with the mental-health-and-justice layer: a DD adult in Peel with a sexual-offence history is excluded from the one DD-specific sexual-health programme in the region.
   typical_annual_value_notes: PHONE — cost is NOT PUBLISHED anywhere on the provider's site. Do NOT infer it is free even though the agency's cioc record says 'Fees: None' at organisation level. Ask 905-712-4124 ext 2201: is there any cost to the family or against Passport/OAP funding; with referrals paused, can DSO still submit to hold a wait-list place; and is it delivered one-to-one or in a group.
   application_lifecycle: one_time
   overview_url, eligibility_url: https://www.peelbehaviouralservices.ca/services
@@ -1371,7 +1371,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   is_means_tested: true
   means_tested_on: gis_odsp_or_city_program_enrolment
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: Three parallel routes, verbatim: 'Be 65 years of age or older by the date of the application and receiving the Guaranteed Income Supplement (GIS); OR be a low-income person with a disability (under 65) and receiving support from the Ontario Disability Support Program (ODSP), OR be 75 years or older by the date of application (with proof of age and residency).' TWO EXCLUSIONS, verbatim: 'You must be responsible for property maintenance, and the property cannot be a condominium, apartment, or similar dwelling where outdoor maintenance is managed by a property management company or condominium corporation' and 'Confirm that no abled-bodied persons under the age of 65 capable of maintaining the property reside at the address of the application' ('abled-bodied' is the Town's own typo, reproduce […]
+  diagnosis_gate_notes: Three parallel routes, verbatim: 'Be 65 years of age or older by the date of the application and receiving the Guaranteed Income Supplement (GIS); OR be a low-income person with a disability (under 65) and receiving support from the Ontario Disability Support Program (ODSP), OR be 75 years or older by the date of application (with proof of age and residency).' TWO EXCLUSIONS, verbatim: 'You must be responsible for property maintenance, and the property cannot be a condominium, apartment, or similar dwelling where outdoor maintenance is managed by a property management company or condominium corporation' and 'Confirm that no abled-bodied persons under the age of 65 capable of maintaining the property reside at the address of the application' ('abled-bodied' is the Town's own typo, reproduced not corrected).
   typical_annual_value_low: 500
   typical_annual_value_high: 500
   typical_annual_value_notes: Verbatim: 'Qualified residents will receive a maximum grant of $500 per calendar year (January to December).'
@@ -1542,7 +1542,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: All seven hooks, verbatim: adult multi-sport 'for adults with a learning, intellectual or physical disability' (and 'participants must be older than 18 years old', which is narrower than 18+) · adapted ice skating 'designed for individuals with disabilities' · Adapted Swim for Life 'an adapted swimming program for swimmers with disabilities' · Adapted Fine Arts 'for participants from ages 13 to 18 with a learning, intellectual or physical disability' (⚠ the live catalogue says 13-17: 'Age at least 13 yrs but less than 18 yrs' — a 17-year-old turning 18 mid-session is out; take the catalogue, it is the system you register in) · Children in Motion 'an adapted program for participants with a learning, intellectual or physical disability' · Snoezelen Pool 'perfect for individuals with disabili […]
+  diagnosis_gate_notes: All seven hooks, verbatim: adult multi-sport 'for adults with a learning, intellectual or physical disability' (and 'participants must be older than 18 years old', which is narrower than 18+) · adapted ice skating 'designed for individuals with disabilities' · Adapted Swim for Life 'an adapted swimming program for swimmers with disabilities' · Adapted Fine Arts 'for participants from ages 13 to 18 with a learning, intellectual or physical disability' (⚠ the live catalogue says 13-17: 'Age at least 13 yrs but less than 18 yrs' — a 17-year-old turning 18 mid-session is out; take the catalogue, it is the system you register in) · Children in Motion 'an adapted program for participants with a learning, intellectual or physical disability' · Snoezelen Pool 'perfect for individuals with disabilities, ASD, dementia, or acquired brain injuries — no diagnosis required' · Sensory Friendly Swim 'designed to support individuals with Autism Spectrum Disorder, Sensory Processing Disorder, or medical needs. No diagnosis required.'
   typical_annual_value_notes: Session fees are NOT published — the City's catalogue shows a 'View fee details' link rather than a value. Payment term published as 'Fall 50% now+50% Oct 5'. ActiveAssist credit can be applied. Ask Recreation Support, 905-615-3200 ext. 8147.
   application_lifecycle: periodic
   overview_url, eligibility_url, apply_url, contact_url: https://www.mississauga.ca/recreation-and-sports/home/adapted-programs/
@@ -1609,7 +1609,7 @@ LOCAL PROGRAMS — REGION OF PEEL
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: Verbatim, with the City's own missing spaces reproduced: 'Individuals with a permanent, temporary episodic disability or medical condition lasting 12 months or longermay qualify for the City of BramptonAccessibility Support Discount. Those who have disabilities or medical conditions that are not fully corrected by technical/ assistive aids (e.g. glasses, hearing devices. etc.), and significantly affect daily activities (e.g. mobility, communication, learning, self-care, etc.) may be eligible for the discount.' DOCUMENTATION, verbatim: 'Applicants with a permanent disability or medical condition must provide: … one approved government-issued document (i.e. […]
+  diagnosis_gate_notes: Verbatim, with the City's own missing spaces reproduced: 'Individuals with a permanent, temporary episodic disability or medical condition lasting 12 months or longermay qualify for the City of BramptonAccessibility Support Discount. Those who have disabilities or medical conditions that are not fully corrected by technical/ assistive aids (e.g. glasses, hearing devices. etc.), and significantly affect daily activities (e.g. mobility, communication, learning, self-care, etc.) may be eligible for the discount.' DOCUMENTATION, verbatim: 'Applicants with a permanent disability or medical condition must provide: … one approved government-issued document (i.e. Disability Tax Credit certificate, Ontario Disability Support Program (ODSP) documentation, or Passport Program documentation).' NO INCOME TEST IS PUBLISHED.
   typical_annual_value_notes: Verbatim: 'a Accessibility Support Discount (20% discount off the current rates) for an annual City of Brampton Fitness or Swim/Skate Membership.'
   application_lifecycle: annual
   renewal_interval_years: 1
@@ -2112,7 +2112,7 @@ LOCAL RESOURCES
   resource_id: loc_karis
   name: Karis Disability Services
   short_name: Karis (formerly Christian Horizons)
-  plain_language_summary: Karis Disability Services (formerly Christian Horizons) supports adults 18 and over with a developmental disability — supportive living, community participation and employment supports — across most of southern Ontario, including Toronto, York, Simcoe, Halton, Peel and Hamilton. […]
+  plain_language_summary: Karis Disability Services (formerly Christian Horizons) supports adults 18 and over with a developmental disability — supportive living, community participation and employment supports — across most of southern Ontario, including Toronto, York, Simcoe, Halton, Peel and Hamilton. Funded supports are arranged through Developmental Services Ontario; community day and recreation activities are booked and paid for directly through MyCommunityHub, and Passport funding can be used.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2210,7 +2210,7 @@ LOCAL RESOURCES
   resource_id: loc_family_services_peel
   name: Family Services of Peel — Developmental Services
   short_name: Family Services of Peel
-  plain_language_summary: Family Services of Peel runs two developmental-services supports for adults 18+ with a developmental disability and/or mental-health diagnosis who live, or want to live, independently in Peel: Adult Protective Services (a worker who helps you navigate benefits, life skills, and day-to-day problems) and Supported Independent Living (ongoing help to live on your own, including 24-hour crisis support […]
+  plain_language_summary: Family Services of Peel runs two developmental-services supports for adults 18+ with a developmental disability and/or mental-health diagnosis who live, or want to live, independently in Peel: Adult Protective Services (a worker who helps you navigate benefits, life skills, and day-to-day problems) and Supported Independent Living (ongoing help to live on your own, including 24-hour crisis support).
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -2303,7 +2303,7 @@ LOCAL RESOURCES
   resource_id: loc_findhelp_211_central
   name: Findhelp Information Services / 211 Central Region
   short_name: 211 Central (Findhelp)
-  plain_language_summary: 211 Central is the free, confidential information and referral line for Toronto AND for Peel — 24 hours a day, in more than 180 languages. Findhelp runs the contact centre: when you dial 2-1-1 from Mississauga, Brampton, Caledon or Toronto, this is who answers. Two things to know before you rely on it in Peel. […]
+  plain_language_summary: 211 Central is the free, confidential information and referral line for Toronto AND for Peel — 24 hours a day, in more than 180 languages. Findhelp runs the contact centre: when you dial 2-1-1 from Mississauga, Brampton, Caledon or Toronto, this is who answers. Two things to know before you rely on it in Peel. Peel's own directory records its service here as 'Some services provided for residents of Peel', so its Peel coverage is not identical to its Toronto coverage — and for a DISABILITY question in Peel, Special Needs Information Peel (905-890-9432, snipeel.ca) is the deeper door. Its role as the dispatch line for the Toronto Community Crisis Service is TORONTO ONLY.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: custom
@@ -2319,7 +2319,7 @@ LOCAL RESOURCES
   resource_id: loc_cdrcp
   name: Child Development Resource Connection Peel (CDRCP)
   short_name: CDRCP (SNIP · InfoPeel · Kids Pathways Peel)
-  plain_language_summary: CDRCP is the charity behind Peel's disability information system, and one address and one phone number — 75 Watline Avenue, 905-890-9432 — is the front door to most of it: Special Needs Information Peel, Kids Pathways Peel service coordination, and the Peel Respite Services worker registry. It also maintains all four of Peel's public directories. […]
+  plain_language_summary: CDRCP is the charity behind Peel's disability information system, and one address and one phone number — 75 Watline Avenue, 905-890-9432 — is the front door to most of it: Special Needs Information Peel, Kids Pathways Peel service coordination, and the Peel Respite Services worker registry. It also maintains all four of Peel's public directories. If you only remember one Peel number for a child with a disability, this is it.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: region
@@ -2336,7 +2336,7 @@ LOCAL RESOURCES
   resource_id: loc_peel_behavioural_services
   name: Peel Behavioural Services
   short_name: Peel Behavioural Services (PBS)
-  plain_language_summary: Peel's specialist behaviour service for people with a developmental disability, autism or a dual diagnosis who are experiencing behavioural difficulties — a service of Trillium Health Partners, based in Mississauga, serving all of Peel from age two. It runs five programmes and, unusually, publishes a French-language service line. […]
+  plain_language_summary: Peel's specialist behaviour service for people with a developmental disability, autism or a dual diagnosis who are experiencing behavioural difficulties — a service of Trillium Health Partners, based in Mississauga, serving all of Peel from age two. It runs five programmes and, unusually, publishes a French-language service line. As of August 2026 it has paused new referrals to its core services and its adult sexual-health programme because it is at capacity, but three of its five programmes are still taking referrals — so 'PBS is closed' is the wrong thing to tell a family.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: region
@@ -2355,7 +2355,7 @@ LOCAL RESOURCES
   resource_id: loc_oliver_house
   name: Oliver House (Housing With Supports / Community Homes for Opportunity)
   short_name: Oliver House
-  plain_language_summary: A supportive home in rural north-west Caledon for adults with serious mental illness who need 24-hour supportive care and do not qualify for long-term care, run with the Region of Peel and SHIP. It has no website of its own — the only published contact is a Gmail address and a 519 phone number, both correct. […]
+  plain_language_summary: A supportive home in rural north-west Caledon for adults with serious mental illness who need 24-hour supportive care and do not qualify for long-term care, run with the Region of Peel and SHIP. It has no website of its own — the only published contact is a Gmail address and a 519 phone number, both correct. Before applying, know that the home is recorded as not wheelchair accessible, and that which application route you use depends on which of its two bed streams you want.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -2404,7 +2404,7 @@ LOCAL RESOURCES
   resource_id: loc_chs_mississauga
   name: Canadian Hearing Services — Mississauga (Peel) service point
   short_name: CHS Mississauga
-  plain_language_summary: Canadian Hearing Services has an open service point in Mississauga at 2227 South Millway, Suite 104, Monday to Friday 9 to 5. What it publishes today is hearing care — tests, hearing-aid consultations and follow-up, no referral needed, with a 90-day trial. […]
+  plain_language_summary: Canadian Hearing Services has an open service point in Mississauga at 2227 South Millway, Suite 104, Monday to Friday 9 to 5. What it publishes today is hearing care — tests, hearing-aid consultations and follow-up, no referral needed, with a 90-day trial. ⚠ TWO CORRECTIONS THAT MATTER FOR OUR FAMILIES: a hearing test is FREE only at 55 and over — under 55 it is $80, which is most of the people we serve — and tests start at age 5, not at any age. CHS's other services (counselling, ASL classes, interpreting, employment, Deafblind) exist provincially but CHS has taken its own service directory offline, so which office delivers what cannot be quoted.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2421,7 +2421,7 @@ LOCAL RESOURCES
   resource_id: loc_oh_athome_peel_halton
   name: Ontario Health atHome — the two branches serving Peel and Halton
   short_name: OH atHome (Mississauga Halton · Central West)
-  plain_language_summary: Government-funded home care — nursing, personal support, therapy at home, school health support and long-term-care placement. Peel is SPLIT: Brampton and Caledon are Central West, most of Mississauga is Mississauga Halton, and Malton is Central West even though it is in Mississauga. […]
+  plain_language_summary: Government-funded home care — nursing, personal support, therapy at home, school health support and long-term-care placement. Peel is SPLIT: Brampton and Caledon are Central West, most of Mississauga is Mississauga Halton, and Malton is Central West even though it is in Mississauga. You never need to work this out — call 1-833-515-1234 and the line routes you to the nearest office, any day of the year.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: oh_athome_region

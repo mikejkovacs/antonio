@@ -674,7 +674,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: Verbatim 2026-08-20: 'The City is dedicated to providing meaningful recreation opportunities for participants experiencing disability through both adapted and integrated program options.' The published support-need test, verbatim: 'A participant usually benefits from one-to-one support in a recreation program if they: Need or currently have additional support in a school setting · Have a safety plan in place at their school setting · Engage in behaviours often that could affect their safety or the safety of others · Need extra support at home for personal care such as feeding or toileting · Are currently using services from a disability or mental health agency.' Age scope verbatim: 'Inclusive camp experiences are provided for kinder-age, school-age and youth campers (i.e. […]
+  diagnosis_gate_notes: Verbatim 2026-08-20: 'The City is dedicated to providing meaningful recreation opportunities for participants experiencing disability through both adapted and integrated program options.' The published support-need test, verbatim: 'A participant usually benefits from one-to-one support in a recreation program if they: Need or currently have additional support in a school setting · Have a safety plan in place at their school setting · Engage in behaviours often that could affect their safety or the safety of others · Need extra support at home for personal care such as feeding or toileting · Are currently using services from a disability or mental health agency.' Age scope verbatim: 'Inclusive camp experiences are provided for kinder-age, school-age and youth campers (i.e. campers 4-21 years old). Adult camp programming is offered in the summer.'
   typical_annual_value_notes: The 1:1 support is a PAID ADD-ON: 'There is an additional cost and separate registration required for inclusion one-to-one support staff.' The amount is not published. A 'Summer camp one-to-one support subsidy' is named on the page but not priced — on the phone ledger (705-739-4220 ext. 4773), not guessed.
   application_lifecycle: periodic
   overview_url, eligibility_url, apply_url, contact_url: https://www.barrie.ca/community-recreation-environment/recreation-programs/inclusion-programs-services
@@ -722,7 +722,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: physical_disability
-  diagnosis_gate_notes: Nine clauses, verbatim from ILS's own page 2026-08-20: 'Be 16 years of age or older. Be insured under the Health Insurance Act of Ontario. Have a permanent physical disability. Require assistance with activities of daily living, such as bathing, dressing, toileting and transferring. Be able to direct your own care. Be able to live safely unattended and manage their own affairs to living independently. Have your medical needs met by an existing community health networks. The home has the physical features necessary to enable services to be provided safely.' TWO EXCLUSIONS THAT DECIDE CASES: 'We do not provide support in long-term care, hospitals or other care settings', and 'If you are receiving insurance benefits for Attendant Care Services that meet your assessed care needs you will not b […]
+  diagnosis_gate_notes: Nine clauses, verbatim from ILS's own page 2026-08-20: 'Be 16 years of age or older. Be insured under the Health Insurance Act of Ontario. Have a permanent physical disability. Require assistance with activities of daily living, such as bathing, dressing, toileting and transferring. Be able to direct your own care. Be able to live safely unattended and manage their own affairs to living independently. Have your medical needs met by an existing community health networks. The home has the physical features necessary to enable services to be provided safely.' TWO EXCLUSIONS THAT DECIDE CASES: 'We do not provide support in long-term care, hospitals or other care settings', and 'If you are receiving insurance benefits for Attendant Care Services that meet your assessed care needs you will not be eligible for ILS personal support services.'
   typical_annual_value_notes: Cost is NOT published on ILS's own page. The 'None' in the 211 record is directory-only and is not carried. Say the cost is not published and give the number.
   application_lifecycle: ongoing_reimbursement
   overview_url, eligibility_url: https://ilssimcoe.ca/programs/personal-support-services/
@@ -769,7 +769,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: The developmental hook, verbatim 2026-08-20: 'The HBHC Program may be for you if you are pregnant, have an infant or a pre-school child, and • have concerns about your child's growth and development and need support with how you help your child reach their milestones • would like support with building and maintaining a strong bond and connection with your child • are interested in support with adjusting to postpartum changes and parenthood • need support with understanding your new baby and how to respond to them • would like support meeting your parenting goals • have other needs that make pregnancy and parenting challenging like housing, finances, your own health, being new to Canada.' No diagnosis is required. […]
+  diagnosis_gate_notes: The developmental hook, verbatim 2026-08-20: 'The HBHC Program may be for you if you are pregnant, have an infant or a pre-school child, and • have concerns about your child's growth and development and need support with how you help your child reach their milestones • would like support with building and maintaining a strong bond and connection with your child • are interested in support with adjusting to postpartum changes and parenthood • need support with understanding your new baby and how to respond to them • would like support meeting your parenting goals • have other needs that make pregnancy and parenting challenging like housing, finances, your own health, being new to Canada.' No diagnosis is required. Scope: 'a voluntary program for families who may benefit from additional support during pregnancy or any time up until children begin school'.
   typical_annual_value_notes: Free: 'provides free home visiting services.'
   application_lifecycle: one_time
   overview_url, eligibility_url, apply_url, contact_url: https://www.simcoemuskokahealth.org/HealthUnit/Services/HealthyBabiesHealthyChildren.aspx
@@ -953,7 +953,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: physical_disability|mental_health
-  diagnosis_gate_notes: FOUR criteria, verbatim 2026-08-20: 'Mild-Moderate dementia or cognitive impairment (open to those with Parkinson's Disease, Stroke, etc. with cognitive changes) · Requires assistance with Instrumental Activities of Daily Living (IADLs), cueing for ADLs · Requires no more than one person assistance for transfers and mobility · Responsive behaviours need to have a management plan.' NO AGE GATE IS PUBLISHED — confirmed by reading the whole page; the four bullets contain no age term. ⚠ THE FOURTH BULLET IS A REAL GATE: a family whose relative has unmanaged responsive behaviours is not yet eligible, and should be told that rather than turned away at the door. […]
+  diagnosis_gate_notes: FOUR criteria, verbatim 2026-08-20: 'Mild-Moderate dementia or cognitive impairment (open to those with Parkinson's Disease, Stroke, etc. with cognitive changes) · Requires assistance with Instrumental Activities of Daily Living (IADLs), cueing for ADLs · Requires no more than one person assistance for transfers and mobility · Responsive behaviours need to have a management plan.' NO AGE GATE IS PUBLISHED — confirmed by reading the whole page; the four bullets contain no age term. ⚠ THE FOURTH BULLET IS A REAL GATE: a family whose relative has unmanaged responsive behaviours is not yet eligible, and should be told that rather than turned away at the door. This programme enters Layer 1 through its DAY-PROGRAM door, not its hospice door: it names a disability-shaped population (Parkinson's, stroke) and states a functional-impairment requirement. An under-65 stroke or Parkinson's family in South Simcoe otherwise gets silence from us.
   typical_annual_value_notes: Verbatim: 'Monday to Friday, 9:30am to 3pm, $30 per day · Lunch & snacks are provided · Facilitated by a Recreational Therapist, PSW, and trained volunteers.'
   application_lifecycle: ongoing_reimbursement
   overview_url, amount_url, eligibility_url, apply_url: https://www.matthews.house/memory-care-dementia-day-program
@@ -975,7 +975,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   is_gateway: true
   is_means_tested: false
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: ⚠ THE GATE IS FUNCTIONAL AND LINGUISTIC, NOT DIAGNOSTIC — flagged rather than dressed up. Verbatim 2026-08-20: 'Si vous éprouvez des difficultés dans les domaines de la santé, de l'alimentation, des finances, du logement, de l'éducation, de l'emploi, de la santé mentale et plus, et que vous êtes à la recherche d'autres personnes qui parlent le français, veuillez communiquer avec la navigatrice du système en français.' The words handicap / incapacité / besoins particuliers do NOT appear. The referral form's own reason-for-referral checklist is broader still and names 'Mental Health (coping skills, psychological assessments)', 'Income and Social Status', 'Housing', 'Justice or Legal', 'Healthy Child Development' and 'Services via OTN'. […]
+  diagnosis_gate_notes: ⚠ THE GATE IS FUNCTIONAL AND LINGUISTIC, NOT DIAGNOSTIC — flagged rather than dressed up. Verbatim 2026-08-20: 'Si vous éprouvez des difficultés dans les domaines de la santé, de l'alimentation, des finances, du logement, de l'éducation, de l'emploi, de la santé mentale et plus, et que vous êtes à la recherche d'autres personnes qui parlent le français, veuillez communiquer avec la navigatrice du système en français.' The words handicap / incapacité / besoins particuliers do NOT appear. The referral form's own reason-for-referral checklist is broader still and names 'Mental Health (coping skills, psychological assessments)', 'Income and Social Status', 'Housing', 'Justice or Legal', 'Healthy Child Development' and 'Services via OTN'. This ships on the same class rule as the carried 211 bodies: navigation is the designated service, and the disability hook is the population navigated FOR.
   typical_annual_value_notes: Free; no fee published.
   application_lifecycle: one_time
   overview_url, eligibility_url, apply_url: https://www.chigamik.ca/fr/services/allied-health/navigation-du-systeme-en-francais
@@ -1228,7 +1228,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   is_gateway: true
   is_means_tested: false
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: NO DIAGNOSIS IS REQUIRED TO ENROL — the registration is descriptive, not diagnostic. Verbatim 2026-08-20: 'A Vulnerable Person is defined as a person who due to a medical, mental health or physical condition may exhibit patterns of behaviour that may pose a danger to that person', with named examples "Alzheimer's Disease · Autism Spectrum Disorder · an Acquired Brain Injury · a Mental Health condition that causes a person to exhibit the behaviours above". The form asks for name, date of birth, physical descriptors, contact information, 'Special needs, Methods of approach, Objects of attraction' and a JPEG photo. No documentation, no assessment, no fee. CATCHMENT IS POLICE-JURISDICTION-SCOPED and the source says so: 'To use the registry the vulnerable person must live in Barrie. […]
+  diagnosis_gate_notes: NO DIAGNOSIS IS REQUIRED TO ENROL — the registration is descriptive, not diagnostic. Verbatim 2026-08-20: 'A Vulnerable Person is defined as a person who due to a medical, mental health or physical condition may exhibit patterns of behaviour that may pose a danger to that person', with named examples "Alzheimer's Disease · Autism Spectrum Disorder · an Acquired Brain Injury · a Mental Health condition that causes a person to exhibit the behaviours above". The form asks for name, date of birth, physical descriptors, contact information, 'Special needs, Methods of approach, Objects of attraction' and a JPEG photo. No documentation, no assessment, no fee. CATCHMENT IS POLICE-JURISDICTION-SCOPED and the source says so: 'To use the registry the vulnerable person must live in Barrie. If they do not live within Barrie, check with other surrounding police services to see if they have a similar registry.'
   typical_annual_value_notes: Free.
   application_lifecycle: annual
   renewal_interval_years: 1
@@ -1251,7 +1251,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: any
-  diagnosis_gate_notes: NOT DEMENTIA-ONLY. Alzheimer Society of Simcoe County, verbatim 2026-08-20: 'Individuals with conditions such as Alzheimer's Disease, Dementia, Autism Spectrum Disorder, acquired Brain Injuries, or Mental Health challenges', available 'to vulnerable residents of Simcoe County of all ages'. Barrie Police's own eligibility list, verbatim: 'Be living with a cognitive impairment such as Alzheimer's, dementia, autism, or another condition that may place them at risk of wandering · Reside with a caregiver or in the non-secure section of a facility · Be registered with the Barrie Police Vulnerable Persons Registry' · 'Reside in the city of Barrie'. […]
+  diagnosis_gate_notes: NOT DEMENTIA-ONLY. Alzheimer Society of Simcoe County, verbatim 2026-08-20: 'Individuals with conditions such as Alzheimer's Disease, Dementia, Autism Spectrum Disorder, acquired Brain Injuries, or Mental Health challenges', available 'to vulnerable residents of Simcoe County of all ages'. Barrie Police's own eligibility list, verbatim: 'Be living with a cognitive impairment such as Alzheimer's, dementia, autism, or another condition that may place them at risk of wandering · Reside with a caregiver or in the non-secure section of a facility · Be registered with the Barrie Police Vulnerable Persons Registry' · 'Reside in the city of Barrie'. CATCHMENT IS POLICE-JURISDICTION-SCOPED, NOT A MUNICIPALITY LIST: 'Currently, it is available through the Barrie Police, South Simcoe Police, and the Collingwood and Blue Mountains O.P.P.' Each detachment applies its own residency gate.
   typical_annual_value_notes: $500 to enrol, covering the transmitter, bracelet and batteries — that figure is agreed by both live sources. ⚠ THE ONGOING COST IS CONTESTED BETWEEN TWO LIVE SOURCES AND IS DELIBERATELY OMITTED RATHER THAN HEDGED: the Alzheimer Society says '$500, with no additional fees at this time' plus a yearly mailed supply 'annually for as long as you registered'; Barrie Police says '$500 for one year. After the first year, batteries, bracelets and administration fees are $120 annually or $10 per month.' Ask before you commit — the question is on the phone ledger (ASSC 705-722-1066 ext. 234, cross-check Barrie Police 705-725-7025).
   application_lifecycle: periodic
   overview_url, amount_url, apply_url, contact_url: https://alzheimer.ca/simcoecounty/en/node/3783
@@ -2526,7 +2526,7 @@ LOCAL PROGRAMS — COUNTY OF SIMCOE
   is_gateway: false
   is_means_tested: false
   eligible_diagnosis_categories: physical_disability
-  diagnosis_gate_notes: ⚠ THIS IS A MOBILITY GATE, NOT A DISABILITY GATE, and the difference decides most applications. Verbatim: 'eligible low-income older adults (65+ years of age) OR a person who have been permanently confined to a wheelchair, restricted to the permanent use of crutches or braces, or otherwise be permanently disabled in such a way as to restrict physical mobility'. Developmental disability, autism, mental-health disability and episodic conditions are OUTSIDE it — the same trap already carried on prog_brampton_snow_removal_assistance. NO AGE FLOOR on the disability route. […]
+  diagnosis_gate_notes: ⚠ THIS IS A MOBILITY GATE, NOT A DISABILITY GATE, and the difference decides most applications. Verbatim: 'eligible low-income older adults (65+ years of age) OR a person who have been permanently confined to a wheelchair, restricted to the permanent use of crutches or braces, or otherwise be permanently disabled in such a way as to restrict physical mobility'. Developmental disability, autism, mental-health disability and episodic conditions are OUTSIDE it — the same trap already carried on prog_brampton_snow_removal_assistance. NO AGE FLOOR on the disability route. The other conditions, verbatim: 'Own and occupy the property on which the application is made, with direct driveway access to a municipally assumed road · Not have claimed a credit on any other property for the same winter season · Not live in a condominium dwelling whereby all snow removal is the direct responsibility of the condominium corporation · Not have an able-bodied person capable of removing snow from the property residing at the address'. The separate 65+ route requires being 'in receipt of the monthly qualified Guaranteed Income Supplement (GIS)'.
   typical_annual_value_high: 400
   typical_annual_value_notes: Verbatim: 'Qualifying applicants will receive a grant of up to $400.'
   application_lifecycle: annual
@@ -2694,7 +2694,7 @@ LOCAL RESOURCES
   resource_id: loc_karis
   name: Karis Disability Services
   short_name: Karis (formerly Christian Horizons)
-  plain_language_summary: Karis Disability Services (formerly Christian Horizons) supports adults 18 and over with a developmental disability — supportive living, community participation and employment supports — across most of southern Ontario, including Toronto, York, Simcoe, Halton, Peel and Hamilton. […]
+  plain_language_summary: Karis Disability Services (formerly Christian Horizons) supports adults 18 and over with a developmental disability — supportive living, community participation and employment supports — across most of southern Ontario, including Toronto, York, Simcoe, Halton, Peel and Hamilton. Funded supports are arranged through Developmental Services Ontario; community day and recreation activities are booked and paid for directly through MyCommunityHub, and Passport funding can be used.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
@@ -2740,7 +2740,7 @@ LOCAL RESOURCES
   resource_id: loc_ctn_simcoe_york
   name: Children's Treatment Network of Simcoe York (CTNSY)
   short_name: CTN Simcoe York
-  plain_language_summary: CTN is the children's treatment network for York Region and Simcoe County — rehab, diagnostic and autism-diagnosis services for kids and youth. Its SmartStart Hub is a single front door, and its Coordinated Service Planning builds one 'Single Plan of Care' for a child with complex needs — this is the children's service-navigation a York family is most likely pointed to. […]
+  plain_language_summary: CTN is the children's treatment network for York Region and Simcoe County — rehab, diagnostic and autism-diagnosis services for kids and youth. Its SmartStart Hub is a single front door, and its Coordinated Service Planning builds one 'Single Plan of Care' for a child with complex needs — this is the children's service-navigation a York family is most likely pointed to. It also leads autism intake for the York Simcoe Autism Network.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: ctc_region
@@ -2771,7 +2771,7 @@ LOCAL RESOURCES
   resource_id: loc_catulpa_passport
   name: Catulpa Community Support Services — Passport Program (Simcoe County)
   short_name: Catulpa (Simcoe Passport)
-  plain_language_summary: Catulpa is the agency that runs the Passport program for Simcoe County — once DSO Central East confirms your adult family member with a developmental disability is eligible, Catulpa manages their Passport funding (community participation, respite, caregiver relief, skills support). Receipts are processed through PassportONE for reimbursement. […]
+  plain_language_summary: Catulpa is the agency that runs the Passport program for Simcoe County — once DSO Central East confirms your adult family member with a developmental disability is eligible, Catulpa manages their Passport funding (community participation, respite, caregiver relief, skills support). Receipts are processed through PassportONE for reimbursement. Catulpa also supports children, youth and families with respite, autism case management and early intervention across the county.
   resource_type: program_administrator
   jurisdiction: local_on
   geography_type: dso_region
@@ -2821,7 +2821,7 @@ LOCAL RESOURCES
   resource_id: loc_clh_dss
   name: CLH Developmental Support Services
   short_name: CLH DSS
-  plain_language_summary: CLH Developmental Support Services (formerly Community Living Huronia/Midland) is a 60-year-old agency serving North Simcoe — adult residential and supported living, supported employment, community participation, plus children's services (Ontario Autism Program, resource consultation) and transitional-age-youth supports. […]
+  plain_language_summary: CLH Developmental Support Services (formerly Community Living Huronia/Midland) is a 60-year-old agency serving North Simcoe — adult residential and supported living, supported employment, community participation, plus children's services (Ontario Autism Program, resource consultation) and transitional-age-youth supports. It also hosts the Central East Networks of Specialized Care for complex-needs coordination.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: municipal
@@ -2969,7 +2969,7 @@ LOCAL RESOURCES
   resource_id: loc_oh_athome_york
   name: Ontario Health atHome — Central (the branch serving York Region and south Simcoe)
   short_name: OH atHome Central (York + south Simcoe)
-  plain_language_summary: Government-funded home care — nursing, personal support, therapy at home, and school health support services. One branch, Central, covers all of York Region AND the south-Simcoe municipalities of Bradford West Gwillimbury, New Tecumseth and Adjala-Tosorontio; its offices are in Markham, Newmarket and North York, and Newmarket is the closest one to the south-Simcoe towns. […]
+  plain_language_summary: Government-funded home care — nursing, personal support, therapy at home, and school health support services. One branch, Central, covers all of York Region AND the south-Simcoe municipalities of Bradford West Gwillimbury, New Tecumseth and Adjala-Tosorontio; its offices are in Markham, Newmarket and North York, and Newmarket is the closest one to the south-Simcoe towns. You never need to work out which office is yours; call 1-833-515-1234 and the line routes you to the nearest one. Anyone can make a referral with your consent, including you. This is also the body a francophone family can ask for French service from — it is designated under the French Language Services Act with no limit on which of its services that covers.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: oh_athome_region
@@ -3003,7 +3003,7 @@ LOCAL RESOURCES
   resource_id: loc_midland_library
   name: Midland Public Library
   short_name: Midland Public Library
-  plain_language_summary: The richest library in the Simcoe service area for a family with a disabled child: KultureCity sensory bags handed out at either service desk, a Social Story you can read before you visit, home delivery, reader pens, nine cognitive care kits and accessible-format borrowing through CELA. […]
+  plain_language_summary: The richest library in the Simcoe service area for a family with a disabled child: KultureCity sensory bags handed out at either service desk, a Social Story you can read before you visit, home delivery, reader pens, nine cognitive care kits and accessible-format borrowing through CELA. Free to Midland residents, to people living on Christian Island and in Oro-Medonte, and paid for by the Township for Tiny residents.
   resource_type: community_hub
   jurisdiction: local_on
   geography_type: municipal

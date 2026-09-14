@@ -221,7 +221,16 @@ SIZE_WARN_CORE_TOKENS = 280_000
 # niagara has ~18K of prefix headroom left, and THAT is the number the next depth pass must
 # watch — the day core + deepest slice cannot fit under 400K is when per-query retrieval on the
 # requirements/evidence/joins block (retrieval_design.md §11.4) is due, not before.
-SIZE_FAIL_SLICE_TOKENS = 145_000  # reopens per-query retrieval inside an area
+#
+# ── 145K → 155K, same day (owner decision 2026-09-14, second): the renderer's 400-char cap on
+# local summaries was cutting 293 W1 rows mid-sentence (notes/w1_decision_local_summary_cap.md).
+# Lifting it puts ~41K verified tokens back into the slices (and ~1.7K into core, which carried
+# eight cut rows of its own); london lands at 154,447. The prefix line is STILL untouched —
+# london's served prefix is 396,694, 3.3K under 400K — and that 3.3K is now the number every
+# future depth pass on london must clear first. It will not clear one. The next London depth
+# pass is where the trim proposal or per-query retrieval on the requirements/evidence block
+# stops being theoretical.
+SIZE_FAIL_SLICE_TOKENS = 155_000  # reopens per-query retrieval inside an area
 SIZE_WARN_SLICE_TOKENS = 120_000
 
 # ── THE CHECK THAT WAS MISSING: what a real turn actually costs ────────────────────────────
