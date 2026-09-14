@@ -2920,7 +2920,7 @@ LOCAL MULTI-PROGRAM INTERACTION RULES
 LOCAL RESOURCES
 ==============================================================================
 
-# local_resources (58 rows)
+# local_resources (59 rows)
 
 --- loc_contact_hamilton (Contact Hamilton for Children's and Developmental Services)
   resource_id: loc_contact_hamilton
@@ -3833,4 +3833,21 @@ LOCAL RESOURCES
   phone: 905-684-6918
   overview_url, intake_url, contact_url: https://www.bethesdaservices.com/en/adult/southern-network-of-specialized-care
   last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_hamilton_ontario_works (City of Hamilton — Ontario Works (Healthy and Safe Communities: financial & employment supports, child-care fee subsidy, housing services))
+  resource_id: loc_hamilton_ontario_works
+  name: City of Hamilton — Ontario Works (Healthy and Safe Communities: financial & employment supports, child-care fee subsidy, housing services)
+  short_name: Hamilton Ontario Works
+  plain_language_summary: The City of Hamilton is its own Consolidated Municipal Service Manager, so this is the body that runs Ontario Works, the child-care fee subsidy and social housing for everyone in Hamilton — Ancaster, Dundas, Flamborough, Glanbrook and Stoney Creek included. Two Ontario Works offices: the Central Office at 250 Main Street East (L8N 1H6) and the Mountain Office at 1550 Upper James Street, Unit 14A (L9B 2L6); one number, 905-546-4800, Monday to Friday 8:30 am to 4:30 pm, with French service on the same line. To APPLY you do not start with the City: apply online at Ontario.ca/SocialAssistance or call the provincial intake line 1-888-999-1142 (8:30 am to 5 pm), and your call is transferred to City staff only if you are under 18, providing temporary care for a child who is not your dependant, or in emergency need (eviction within seven days, abuse, disaster). Once on OW, the City is your caseworker's office and the door to its discretionary supports (the Special Supports Program, dental, dentures, funerals). Housing Services is separate: 350 King Street East, Unit 110 (First Place), L8N 3Y3.
+  resource_type: program_administrator
+  jurisdiction: local_on
+  geography_type: cmsm
+  serves_municipalities: Hamilton
+  administers_programs: prog_ow
+  address: Ontario Works Central Office, 250 Main Street East, Hamilton, ON L8N 1H6; Mountain Office, 1550 Upper James Street, Unit 14A, Hamilton, ON L9B 2L6
+  phone: 905-546-4800 (Ontario Works, Mon-Fri 8:30-4:30, French on the same line); 1-888-999-1142 (provincial intake to apply)
+  overview_url, contact_url: https://www.hamilton.ca/people-programs/financial-stability-supports/ontario-works
+  intake_url: https://www.hamilton.ca/people-programs/financial-stability-supports/ontario-works/apply-ontario-works
+  last_verified_date: 2026-09-14
   confidence: high

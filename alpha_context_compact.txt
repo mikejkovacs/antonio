@@ -31041,7 +31041,7 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
 LOCAL RESOURCES (LOCAL TIER)
 ==============================================================================
 
-# local_resources (599 rows)
+# local_resources (601 rows)
 
 --- loc_contact_hamilton (Contact Hamilton for Children's and Developmental Services)
   resource_id: loc_contact_hamilton
@@ -36325,7 +36325,7 @@ LOCAL RESOURCES (LOCAL TIER)
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: dso_region
-  serves_municipalities: London|Adelaide-Metcalfe|Lucan Biddulph|Middlesex Centre|Newbury|North Middlesex|Southwest Middlesex|Strathroy-Caradoc|Thames Centre
+  serves_municipalities: London|Adelaide-Metcalfe|Lucan Biddulph|Middlesex Centre|Newbury|North Middlesex|Southwest Middlesex|Strathroy-Caradoc|Thames Centre|Chippewas of the Thames First Nation|Munsee-Delaware Nation|Oneida Nation of the Thames
   administers_programs: prog_dso|prog_passport_baseline|prog_passport_full
   address: 171 Queens Avenue, Suite 750, London ON
   phone: 1-855-437-6797
@@ -36421,7 +36421,7 @@ LOCAL RESOURCES (LOCAL TIER)
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: ctc_catchment
-  serves_municipalities: London|Adelaide-Metcalfe|Lucan Biddulph|Middlesex Centre|Newbury|North Middlesex|Southwest Middlesex|Strathroy-Caradoc|Thames Centre
+  serves_municipalities: London|Adelaide-Metcalfe|Lucan Biddulph|Middlesex Centre|Newbury|North Middlesex|Southwest Middlesex|Strathroy-Caradoc|Thames Centre|Chippewas of the Thames First Nation|Oneida Nation of the Thames
   administers_programs: prog_london_tvcc_ats|prog_london_blind_low_vision|prog_london_tyketalk|prog_london_tvcc_school_therapy|prog_london_tvcc_entry_to_school|prog_london_tvcc_dental_funding|prog_infant_hearing|prog_preschool_speech_language
   address: 779 Base Line Road East, London ON N6C 5Y6
   phone: 519-685-8700
@@ -40585,5 +40585,39 @@ LOCAL RESOURCES (LOCAL TIER)
   overview_url, contact_url: https://www.sdrc.ca/
   intake_url: https://www.sdrc.ca/workshops-and-training/
   last_verified_date: 2026-08-22
+  confidence: high
+
+--- loc_hamilton_ontario_works (City of Hamilton — Ontario Works (Healthy and Safe Communities: financial & employment supports, child-care fee subsidy, housing services))
+  resource_id: loc_hamilton_ontario_works
+  name: City of Hamilton — Ontario Works (Healthy and Safe Communities: financial & employment supports, child-care fee subsidy, housing services)
+  short_name: Hamilton Ontario Works
+  plain_language_summary: The City of Hamilton is its own Consolidated Municipal Service Manager, so this is the body that runs Ontario Works, the child-care fee subsidy and social housing for everyone in Hamilton — Ancaster, Dundas, Flamborough, Glanbrook and Stoney Creek included. Two Ontario Works offices: the Central Office at 250 Main Street East (L8N 1H6) and the Mountain Office at 1550 Upper James Street, Unit 14A (L9B 2L6); one number, 905-546-4800, Monday to Friday 8:30 am to 4:30 pm, with French service on the same line. To APPLY you do not start with the City: apply online at Ontario.ca/SocialAssistance or call the provincial intake line 1-888-999-1142 (8:30 am to 5 pm), and your call is transferred to City staff only if you are under 18, providing temporary care for a child who is not your dependant, or in emergency need (eviction within seven days, abuse, disaster). Once on OW, the City is your caseworker's office and the door to its discretionary supports (the Special Supports Program, dental, dentures, funerals). Housing Services is separate: 350 King Street East, Unit 110 (First Place), L8N 3Y3.
+  resource_type: program_administrator
+  jurisdiction: local_on
+  geography_type: cmsm
+  serves_municipalities: Hamilton
+  administers_programs: prog_ow
+  address: Ontario Works Central Office, 250 Main Street East, Hamilton, ON L8N 1H6; Mountain Office, 1550 Upper James Street, Unit 14A, Hamilton, ON L9B 2L6
+  phone: 905-546-4800 (Ontario Works, Mon-Fri 8:30-4:30, French on the same line); 1-888-999-1142 (provincial intake to apply)
+  overview_url, contact_url: https://www.hamilton.ca/people-programs/financial-stability-supports/ontario-works
+  intake_url: https://www.hamilton.ca/people-programs/financial-stability-supports/ontario-works/apply-ontario-works
+  last_verified_date: 2026-09-14
+  confidence: high
+
+--- loc_london_social_services (City of London — Social Services / Life Stabilization (Ontario Works; designated service manager for London and Middlesex County))
+  resource_id: loc_london_social_services
+  name: City of London — Social Services / Life Stabilization (Ontario Works; designated service manager for London and Middlesex County)
+  short_name: London Social Services (Ontario Works)
+  plain_language_summary: The City of London is the province's designated service manager for London AND the eight Middlesex County municipalities — but WHERE YOU WALK IN DEPENDS ON WHERE YOU LIVE. In the City of London this is your Ontario Works office: the Life Stabilization team at 519-661-4520 (toll-free 1-833-932-2297, socialservices@london.ca), with five front counters open Monday to Friday 8:30 am to 4:30 pm — Citi Plaza (355 Wellington St, Suite 248), East London (1-1835 Dundas St), South London Community Centre (1119 Jalna Blvd), Northland Mall (107-1275 Highbury Ave) and Westmount Shopping Centre (785 Wonderland Rd S) — and an Application Support Drop-In at each (9-12 and 1-4, three days a week per site, no appointment) for help completing an application, uploading documents or an Emergency Assistance request. If you live in Adelaide-Metcalfe, Lucan Biddulph, Middlesex Centre, Newbury, North Middlesex, Southwest Middlesex, Strathroy-Caradoc or Thames Centre, the County of Middlesex runs your Ontario Works counter as the City's agent — go to Middlesex Human Services, not to a London office. Either way, NEW applications start with the province: online at Ontario.ca/SocialAssistance or by phone at 1-888-999-1142 (Mon-Fri 8:30-5; TTY 1-800-5559); the Ministry makes the initial eligibility decision and the local office issues payment. File status: 1-800-808-2268 with your member ID, or ontario.ca/MyBenefits.
+  resource_type: program_administrator
+  jurisdiction: local_on
+  geography_type: cmsm
+  serves_municipalities: London|Adelaide-Metcalfe|Lucan Biddulph|Middlesex Centre|Newbury|North Middlesex|Southwest Middlesex|Strathroy-Caradoc|Thames Centre
+  administers_programs: prog_ow
+  address: Citi Plaza, 355 Wellington Street, Suite 248, London, ON (plus East London 1-1835 Dundas St; South London Community Centre 1119 Jalna Blvd; Northland Mall 107-1275 Highbury Ave; Westmount Shopping Centre 785 Wonderland Rd S)
+  phone: 519-661-4520 (Life Stabilization); 1-833-932-2297 (toll-free); 1-888-999-1142 (provincial intake to apply; TTY 1-800-5559); 1-800-808-2268 (file status IVR)
+  overview_url, contact_url: https://london.ca/living-london/community-services/ontario-works
+  intake_url: https://london.ca/living-london/community-services/ontario-works-application-support-drop
+  last_verified_date: 2026-09-14
   confidence: high
 

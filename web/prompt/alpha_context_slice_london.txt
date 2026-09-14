@@ -2236,7 +2236,7 @@ LOCAL MULTI-PROGRAM INTERACTION RULES
 LOCAL RESOURCES
 ==============================================================================
 
-# local_resources (75 rows)
+# local_resources (76 rows)
 
 --- loc_london_accessibility (City of London — Accessibility (Accessibility Specialist))
   resource_id: loc_london_accessibility
@@ -2448,7 +2448,7 @@ LOCAL RESOURCES
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: dso_region
-  serves_municipalities: London|Adelaide-Metcalfe|Lucan Biddulph|Middlesex Centre|Newbury|North Middlesex|Southwest Middlesex|Strathroy-Caradoc|Thames Centre
+  serves_municipalities: London|Adelaide-Metcalfe|Lucan Biddulph|Middlesex Centre|Newbury|North Middlesex|Southwest Middlesex|Strathroy-Caradoc|Thames Centre|Chippewas of the Thames First Nation|Munsee-Delaware Nation|Oneida Nation of the Thames
   administers_programs: prog_dso|prog_passport_baseline|prog_passport_full
   address: 171 Queens Avenue, Suite 750, London ON
   phone: 1-855-437-6797
@@ -2531,7 +2531,7 @@ LOCAL RESOURCES
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: ctc_catchment
-  serves_municipalities: London|Adelaide-Metcalfe|Lucan Biddulph|Middlesex Centre|Newbury|North Middlesex|Southwest Middlesex|Strathroy-Caradoc|Thames Centre
+  serves_municipalities: London|Adelaide-Metcalfe|Lucan Biddulph|Middlesex Centre|Newbury|North Middlesex|Southwest Middlesex|Strathroy-Caradoc|Thames Centre|Chippewas of the Thames First Nation|Oneida Nation of the Thames
   administers_programs: prog_london_tvcc_ats|prog_london_blind_low_vision|prog_london_tyketalk|prog_london_tvcc_school_therapy|prog_london_tvcc_entry_to_school|prog_london_tvcc_dental_funding|prog_infant_hearing|prog_preschool_speech_language
   address: 779 Base Line Road East, London ON N6C 5Y6
   phone: 519-685-8700
@@ -3440,3 +3440,20 @@ LOCAL RESOURCES
   overview_url, contact_url: https://www.middlesex.ca/departments/social-services/middlesex-childrens-services-network
   last_verified_date: 2026-08-22
   confidence: medium
+
+--- loc_london_social_services (City of London — Social Services / Life Stabilization (Ontario Works; designated service manager for London and Middlesex County))
+  resource_id: loc_london_social_services
+  name: City of London — Social Services / Life Stabilization (Ontario Works; designated service manager for London and Middlesex County)
+  short_name: London Social Services (Ontario Works)
+  plain_language_summary: The City of London is the province's designated service manager for London AND the eight Middlesex County municipalities — but WHERE YOU WALK IN DEPENDS ON WHERE YOU LIVE. In the City of London this is your Ontario Works office: the Life Stabilization team at 519-661-4520 (toll-free 1-833-932-2297, socialservices@london.ca), with five front counters open Monday to Friday 8:30 am to 4:30 pm — Citi Plaza (355 Wellington St, Suite 248), East London (1-1835 Dundas St), South London Community Centre (1119 Jalna Blvd), Northland Mall (107-1275 Highbury Ave) and Westmount Shopping Centre (785 Wonderland Rd S) — and an Application Support Drop-In at each (9-12 and 1-4, three days a week per site, no appointment) for help completing an application, uploading documents or an Emergency Assistance request. If you live in Adelaide-Metcalfe, Lucan Biddulph, Middlesex Centre, Newbury, North Middlesex, Southwest Middlesex, Strathroy-Caradoc or Thames Centre, the County of Middlesex runs your Ontario Works counter as the City's agent — go to Middlesex Human Services, not to a London office. Either way, NEW applications start with the province: online at Ontario.ca/SocialAssistance or by phone at 1-888-999-1142 (Mon-Fri 8:30-5; TTY 1-800-5559); the Ministry makes the initial eligibility decision and the local office issues payment. File status: 1-800-808-2268 with your member ID, or ontario.ca/MyBenefits.
+  resource_type: program_administrator
+  jurisdiction: local_on
+  geography_type: cmsm
+  serves_municipalities: London|Adelaide-Metcalfe|Lucan Biddulph|Middlesex Centre|Newbury|North Middlesex|Southwest Middlesex|Strathroy-Caradoc|Thames Centre
+  administers_programs: prog_ow
+  address: Citi Plaza, 355 Wellington Street, Suite 248, London, ON (plus East London 1-1835 Dundas St; South London Community Centre 1119 Jalna Blvd; Northland Mall 107-1275 Highbury Ave; Westmount Shopping Centre 785 Wonderland Rd S)
+  phone: 519-661-4520 (Life Stabilization); 1-833-932-2297 (toll-free); 1-888-999-1142 (provincial intake to apply; TTY 1-800-5559); 1-800-808-2268 (file status IVR)
+  overview_url, contact_url: https://london.ca/living-london/community-services/ontario-works
+  intake_url: https://london.ca/living-london/community-services/ontario-works-application-support-drop
+  last_verified_date: 2026-09-14
+  confidence: high
