@@ -605,6 +605,72 @@
    "expect": [
     "london"
    ]
+  },
+  {
+   "name": "windsor — bare municipality name",
+   "text": "We live in Windsor.",
+   "expect": [
+    "windsor"
+   ]
+  },
+  {
+   "name": "windsor — Amherstburg reaches the Windsor service area (Essex County lower tier)",
+   "text": "We're in Amherstburg.",
+   "expect": [
+    "windsor"
+   ]
+  },
+  {
+   "name": "windsor — Belle River (Lakeshore everyday name)",
+   "text": "We live in Belle River.",
+   "expect": [
+    "windsor"
+   ]
+  },
+  {
+   "name": "windsor — Pelee Island",
+   "text": "My mother lives on Pelee Island.",
+   "expect": [
+    "windsor"
+   ]
+  },
+  {
+   "name": "windsor — 'Essex' the area-name alias",
+   "text": "We're in Essex County.",
+   "expect": [
+    "windsor"
+   ]
+  },
+  {
+   "name": "windsor — Walkerville, a former municipality",
+   "text": "We're in Walkerville.",
+   "expect": [
+    "windsor"
+   ]
+  },
+  {
+   "name": "windsor — Tilbury is Chatham-Kent, not Lakeshore (deliberately not carried)",
+   "text": "We live in Tilbury.",
+   "expect": []
+  },
+  {
+   "name": "windsor — Wheatley is Chatham-Kent (deliberately not carried)",
+   "text": "We're in Wheatley.",
+   "expect": []
+  },
+  {
+   "name": "windsor — riverside dropped as ambiguous with Ajax; the qualified form still routes",
+   "text": "We live in Olde Riverside.",
+   "expect": [
+    "windsor"
+   ]
+  },
+  {
+   "name": "windsor — Leamington",
+   "text": "We're in Leamington.",
+   "expect": [
+    "windsor"
+   ]
   }
  ],
  "conversation_cases": [
@@ -796,15 +862,15 @@
    "expect_signal": "Kingston"
   },
   {
-   "name": "recognised but unserved — a lower-tier town names its county",
+   "name": "recognised but unserved — a lower-tier town names its county (was Amherstburg until W2 onboarded Windsor/Essex, 2026-09-14)",
    "turns": [
     {
      "role": "user",
-     "content": "We're in Amherstburg."
+     "content": "We're in Petrolia."
     }
    ],
    "expect_areas": [],
-   "expect_signal": "in the County of Essex"
+   "expect_signal": "in the County of Lambton"
   },
   {
    "name": "recognised but unserved — the township that loses the token still gets named by its own form",

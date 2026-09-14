@@ -1,0 +1,171 @@
+# ALPHA RUNTIME CONTEXT — LOCAL SLICE: City of Windsor
+# Municipalities: Amherstburg, Essex, Kingsville, LaSalle, Lakeshore, Leamington, Pelee, Tecumseh, Windsor
+# Appended after alpha_context_core.txt for a family in this service area.
+# The federal/provincial layer, all reasoning tables and the province-wide rules
+# are in the core block — this file is the municipal layer only, and it is complete
+# for this area.
+
+
+==============================================================================
+LOCAL ROUTING — CITY OF WINDSOR
+==============================================================================
+
+CITY OF WINDSOR is ONE service area holding municipalities of TWO DIFFERENT TIERS. Windsor itself is a single-tier city: it delivers both the upper-tier services (Ontario Works, child care, social housing) and the lower-tier ones (transit, recreation) for its own residents. It is ALSO the Service System Manager for Amherstburg, Essex, Kingsville, LaSalle, Lakeshore, Leamington, Pelee, and Tecumseh — the lower-tier municipalities of the County of Essex. ⚠ DO NOT tell a family in Amherstburg they are "part of Windsor" — they are not, and it is the kind of wrong that makes someone stop trusting the rest of the answer. They live in the County of Essex. Their social-services SYSTEM is managed by the City of Windsor; that is a fact about who holds the designation, NOT about which counter they walk into — read the routing note below for who actually delivers each service here. Their transit, recreation, property-tax and snow programs come from their own municipality or their county and differ town by town. Bridge it as "the City of Windsor, which is the service manager for the County of Essex" — never as "the City of Windsor, which they are part of".
+
+
+==============================================================================
+GEOGRAPHY CROSSWALK — CITY OF WINDSOR
+==============================================================================
+
+# geography_crosswalk (9 rows)
+
+--- Amherstburg
+  municipality: Amherstburg
+  municipality_type: lower_tier
+  upper_tier: County of Essex
+  former_municipalities: Amherstburg|Anderdon|Malden
+  everyday_names: McGregor|Malden Centre|River Canard|Boblo Island|Bois Blanc Island|Amherst Point|Bar Point|Lakewood Beach
+  cmsm: City of Windsor (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: South West Region (DSO SWR, operated by CSCN)
+  oh_athome_region: Erie St. Clair
+  ctc_name: John McGivney Children's Centre (JMCC)
+  school_boards: Greater Essex County DSB|Windsor-Essex Catholic DSB|CS Viamonde|CSC Providence
+  last_verified_date: 2026-09-14
+  confidence: high
+
+--- Essex
+  municipality: Essex
+  municipality_type: lower_tier
+  upper_tier: County of Essex
+  former_municipalities: Essex|Harrow|Colchester North|Colchester South
+  everyday_names: Essex Centre|Harrow|Colchester|McGregor|Gesto
+  cmsm: City of Windsor (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: South West Region (DSO SWR, operated by CSCN)
+  oh_athome_region: Erie St. Clair
+  ctc_name: John McGivney Children's Centre (JMCC)
+  school_boards: Greater Essex County DSB|Windsor-Essex Catholic DSB|CS Viamonde|CSC Providence
+  last_verified_date: 2026-09-14
+  confidence: high
+
+--- Kingsville
+  municipality: Kingsville
+  municipality_type: lower_tier
+  upper_tier: County of Essex
+  former_municipalities: Kingsville|Gosfield North|Gosfield South
+  everyday_names: Cottam|Ruthven|Country Village|North Ridge|Olinda|Arner|Albertville
+  cmsm: City of Windsor (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: South West Region (DSO SWR, operated by CSCN)
+  oh_athome_region: Erie St. Clair
+  ctc_name: John McGivney Children's Centre (JMCC)
+  school_boards: Greater Essex County DSB|Windsor-Essex Catholic DSB|CS Viamonde|CSC Providence
+  last_verified_date: 2026-09-14
+  confidence: high
+
+--- LaSalle
+  municipality: LaSalle
+  municipality_type: lower_tier
+  upper_tier: County of Essex
+  former_municipalities: Sandwich West|LaSalle
+  everyday_names: Turkey Creek|Petite Côte|River Canard
+  cmsm: City of Windsor (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: South West Region (DSO SWR, operated by CSCN)
+  oh_athome_region: Erie St. Clair
+  ctc_name: John McGivney Children's Centre (JMCC)
+  school_boards: Greater Essex County DSB|Windsor-Essex Catholic DSB|CS Viamonde|CSC Providence
+  last_verified_date: 2026-09-14
+  confidence: high
+
+--- Lakeshore
+  municipality: Lakeshore
+  municipality_type: lower_tier
+  upper_tier: County of Essex
+  former_municipalities: Belle River|Maidstone|Rochester|Tilbury North|Tilbury West
+  everyday_names: Belle River|Comber|Deerbrook|Deerbrooke|Rochester Place|Emeryville|Lighthouse Cove|Puce|Ruscom|Ruscom Station|Staples|St. Joachim|Stoney Point|Pointe-aux-Roches|Woodslee|North Woodslee|South Woodslee|Wallace Woods
+  cmsm: City of Windsor (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: South West Region (DSO SWR, operated by CSCN)
+  oh_athome_region: Erie St. Clair
+  ctc_name: John McGivney Children's Centre (JMCC)
+  school_boards: Greater Essex County DSB|Windsor-Essex Catholic DSB|CS Viamonde|CSC Providence
+  last_verified_date: 2026-09-14
+  confidence: high
+
+--- Leamington
+  municipality: Leamington
+  municipality_type: lower_tier
+  upper_tier: County of Essex
+  former_municipalities: Leamington|Mersea
+  everyday_names: Mersea|Blytheswood|Staples|Seacliff|Seacliffe|Point Pelee|Marentette Beach|Mount Carmel
+  cmsm: City of Windsor (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: South West Region (DSO SWR, operated by CSCN)
+  oh_athome_region: Erie St. Clair
+  ctc_name: John McGivney Children's Centre (JMCC)
+  school_boards: Greater Essex County DSB|Windsor-Essex Catholic DSB|CS Viamonde|CSC Providence
+  last_verified_date: 2026-09-14
+  confidence: high
+
+--- Pelee
+  municipality: Pelee
+  municipality_type: single_tier
+  everyday_names: Pelee Island|West Dock|Scudder|Middle Island
+  cmsm: City of Windsor (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: South West Region (DSO SWR, operated by CSCN)
+  oh_athome_region: Erie St. Clair
+  ctc_name: John McGivney Children's Centre (JMCC)
+  school_boards: Greater Essex County DSB|Windsor-Essex Catholic DSB|CS Viamonde|CSC Providence
+  last_verified_date: 2026-09-14
+  confidence: high
+
+--- Tecumseh
+  municipality: Tecumseh
+  municipality_type: lower_tier
+  upper_tier: County of Essex
+  former_municipalities: Tecumseh|St. Clair Beach|Sandwich South
+  everyday_names: St. Clair Beach|Oldcastle|Maidstone|Tecumseh Hamlet
+  cmsm: City of Windsor (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: South West Region (DSO SWR, operated by CSCN)
+  oh_athome_region: Erie St. Clair
+  ctc_name: John McGivney Children's Centre (JMCC)
+  school_boards: Greater Essex County DSB|Windsor-Essex Catholic DSB|CS Viamonde|CSC Providence
+  last_verified_date: 2026-09-14
+  confidence: high
+
+--- Windsor
+  municipality: Windsor
+  municipality_type: single_tier
+  former_municipalities: Sandwich|Walkerville|Ford City|East Windsor|Riverside|Ojibway|Sandwich East
+  everyday_names: Olde Sandwich Towne|Olde Walkerville|South Walkerville|Olde Riverside|East Riverside|South Windsor|Forest Glade|Devonshire|Fontainebleau|Remington Park|Roseland|South Cameron|Walker Farm|RiverWest|Pillette Village
+  cmsm: City of Windsor (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: South West Region (DSO SWR, operated by CSCN)
+  oh_athome_region: Erie St. Clair
+  ctc_name: John McGivney Children's Centre (JMCC)
+  school_boards: Greater Essex County DSB|Windsor-Essex Catholic DSB|CS Viamonde|CSC Providence
+  last_verified_date: 2026-09-14
+  confidence: high
+
+
+==============================================================================
+LOCAL PROGRAMS — CITY OF WINDSOR
+==============================================================================
+
+# programs (0 rows)
+
+
+==============================================================================
+LOCAL PROGRAM × REQUIREMENT × EVIDENCE JOINS (PRIMARY + MANDATORY ONLY)
+==============================================================================
+
+# joins (0 rows)
+
+
+==============================================================================
+LOCAL MULTI-PROGRAM INTERACTION RULES
+==============================================================================
+
+# interactions (0 rows)
+
+
+==============================================================================
+LOCAL RESOURCES
+==============================================================================
+
+# local_resources (0 rows)

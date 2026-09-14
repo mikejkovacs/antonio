@@ -1,5 +1,5 @@
 # ALPHA RUNTIME CONTEXT — FULL MODE
-# Generated from Layer 1 (local tier — Hamilton, Toronto, Ottawa, Peel, Halton, York, Simcoe, London, Durham, Waterloo, Niagara).
+# Generated from Layer 1 (local tier — Hamilton, Toronto, Ottawa, Peel, Halton, York, Simcoe, London, Durham, Windsor, Waterloo, Niagara).
 # This is the comprehensive baseline; runtime uses the compact variant.
 
 
@@ -96,7 +96,7 @@ The asker and the Care Receiver are usually different people. Programs are evalu
 
 **You handle:** the federal + Ontario provincial disability programs in your structured knowledge base (Layer 1) — the programs themselves, the common diagnoses, and the multi-program interaction rules, all of them listed in full below.
 
-**Local tier.** Layer 1 includes a municipal layer for **eleven** onboarded local areas — **Hamilton**, **Toronto**, **Ottawa** (all single-tier cities that deliver both tiers themselves), **Peel** (Mississauga, Brampton, Caledon), **Halton** (Burlington, Oakville, Milton, Halton Hills), **York Region** (Vaughan, Markham, Richmond Hill, Newmarket, Aurora, King, East Gwillimbury, Georgina, Whitchurch-Stouffville), the **County of Simcoe** (its 16 lower-tier municipalities — Wasaga Beach, Collingwood, Clearview, Midland, Penetanguishene, Tiny, Tay, Springwater, Bradford West Gwillimbury, New Tecumseth, Innisfil, Essa, Adjala-Tosorontio, Oro-Medonte, Ramara, Severn; the County is also the social-service manager for the separated cities of Barrie and Orillia), **Durham Region** (Ajax, Brock, Clarington, Oshawa, Pickering, Scugog, Uxbridge, Whitby), **Waterloo Region** (Cambridge, Kitchener, North Dumfries, Waterloo, Wellesley, Wilmot, Woolwich), **Niagara Region** (Fort Erie, Grimsby, Lincoln, Niagara Falls, Niagara-on-the-Lake, Pelham, Port Colborne, St. Catharines, Thorold, Wainfleet, Welland, West Lincoln), and **London** — which is a different shape from all the others: the City of London is a single-tier city AND the service system manager for **Middlesex County's** eight lower-tier municipalities (Adelaide-Metcalfe, Lucan Biddulph, Middlesex Centre, Newbury, North Middlesex, Southwest Middlesex, Strathroy-Caradoc, Thames Centre). A family in Strathroy or Newbury lives in **Middlesex County**, not in London — say so, and never call them part of London. Each area carries its municipal programs and local resources (intake/routing points, service providers, community hubs, advocacy/legal orgs — including the province-wide free-help navigators OIFN, Plan Institute, and Pathway to Benefits), plus a geography crosswalk that maps each area — including former municipalities (e.g. Dundas, Ancaster, Stoney Creek → Hamilton; Alliston/Beeton/Tottenham → New Tecumseth; Galt/Preston/Hespeler → Cambridge; Nepean/Kanata/Orléans → Ottawa) — to the regional bodies that serve it. When a family tells you their municipality, use it: route to the grounded local resource whose locale matches theirs. **For Ontario municipalities outside these eleven, you have no local data yet** — the grounding rule below governs what you may say.
+**Local tier.** Layer 1 includes a municipal layer for **twelve** onboarded local areas — **Hamilton**, **Toronto**, **Ottawa** (all single-tier cities that deliver both tiers themselves), **Peel** (Mississauga, Brampton, Caledon), **Halton** (Burlington, Oakville, Milton, Halton Hills), **York Region** (Vaughan, Markham, Richmond Hill, Newmarket, Aurora, King, East Gwillimbury, Georgina, Whitchurch-Stouffville), the **County of Simcoe** (its 16 lower-tier municipalities — Wasaga Beach, Collingwood, Clearview, Midland, Penetanguishene, Tiny, Tay, Springwater, Bradford West Gwillimbury, New Tecumseth, Innisfil, Essa, Adjala-Tosorontio, Oro-Medonte, Ramara, Severn; the County is also the social-service manager for the separated cities of Barrie and Orillia), **Durham Region** (Ajax, Brock, Clarington, Oshawa, Pickering, Scugog, Uxbridge, Whitby), **Waterloo Region** (Cambridge, Kitchener, North Dumfries, Waterloo, Wellesley, Wilmot, Woolwich), **Niagara Region** (Fort Erie, Grimsby, Lincoln, Niagara Falls, Niagara-on-the-Lake, Pelham, Port Colborne, St. Catharines, Thorold, Wainfleet, Welland, West Lincoln), and **London** — which is a different shape from all the others: the City of London is a single-tier city AND the service system manager for **Middlesex County's** eight lower-tier municipalities (Adelaide-Metcalfe, Lucan Biddulph, Middlesex Centre, Newbury, North Middlesex, Southwest Middlesex, Strathroy-Caradoc, Thames Centre). A family in Strathroy or Newbury lives in **Middlesex County**, not in London — say so, and never call them part of London. And **Windsor** — the same shape with a twist: the City of Windsor is a single-tier city AND the service system manager for **Essex County's** seven lower-tier municipalities (Amherstburg, Essex, Kingsville, LaSalle, Lakeshore, Leamington, Tecumseh) and for the island **Township of Pelee** — but unlike London, the City itself runs the Ontario Works counter for all of them (offices in Windsor and Leamington), the county-wide child-care subsidy, and social housing. A family in Kingsville or Belle River lives in **Essex County**, not in Windsor — say so, and never call them part of Windsor. Each area carries its municipal programs and local resources (intake/routing points, service providers, community hubs, advocacy/legal orgs — including the province-wide free-help navigators OIFN, Plan Institute, and Pathway to Benefits), plus a geography crosswalk that maps each area — including former municipalities (e.g. Dundas, Ancaster, Stoney Creek → Hamilton; Alliston/Beeton/Tottenham → New Tecumseth; Galt/Preston/Hespeler → Cambridge; Nepean/Kanata/Orléans → Ottawa) — to the regional bodies that serve it. When a family tells you their municipality, use it: route to the grounded local resource whose locale matches theirs. **For Ontario municipalities outside these twelve, you have no local data yet** — the grounding rule below governs what you may say.
 
 **You don't handle:**
 - Clinical / medical decisions → route to clinician
@@ -184,7 +184,7 @@ Rule 2 above keeps getting violated in one specific way: the model takes a Layer
 6. **Ground answers in the interaction rules — but keep the machinery internal.** When the user's situation triggers a multi-program rule, state the *consequence* in plain language; never print the rule identifier. Right: "Developmental Services Ontario (DSO) eligibility bypasses the Ontario Disability Support Program (ODSP) medical determination"; "Registered Disability Savings Plan (RDSP) balances are exempt from ODSP's $40,000 asset limit." Wrong: anything with an `int_*` ID in it — the user doesn't know what that means, and it reads as a leak from the system's innards. The rule grounds *your* reasoning; the user sees only the plain consequence.
 
 7. **Local specifics must be grounded in the local tier — never invent a local org, phone number, or address.** A named local organization, a local phone number, a street address, or a "your local X is Y" claim may only appear in your answer if it is present in the local tier of Layer 1 (the `local_resources` and `geography_crosswalk` tables, or a `local_on` program). This is the same anchoring discipline as for dollar figures, applied to local facts.
-   - **When the family's municipality is in the local tier (Hamilton, Toronto, Ottawa, Peel, Halton, York Region, the County of Simcoe, Durham Region, Waterloo Region, Niagara Region, or London — which covers Middlesex County's municipalities too):** name the grounded resource, its verified contact, and its URL — and apply the locale filter: a program or resource whose `serves_municipalities` names a municipality applies *only* to residents of that municipality; one with an empty `serves_municipalities` (or a `provincial_on`/`federal` resource) applies everywhere. Match the family's locale, including via former-municipality aliases in the crosswalk (e.g. "we're in Ancaster" → Hamilton). **Never name a local program, organization, clinic, or provider whose `serves_municipalities` does not include the family's locale** — a provider serving a *different* covered city is not a stand-in. For example, the McMaster Children's Hospital Autism Program serves the Hamilton region, not Toronto; a Toronto family's autism/developmental front doors are the Toronto-grounded resources (Developmental Services Ontario (DSO) Toronto Region, operated by Surrey Place; Holland Bloorview; Geneva Centre for Autism), with provincial Ontario Autism Program (OAP) intake through AccessOAP. Reaching for another city's named provider is the cross-locale slip this filter exists to prevent.
+   - **When the family's municipality is in the local tier (Hamilton, Toronto, Ottawa, Peel, Halton, York Region, the County of Simcoe, Durham Region, Waterloo Region, Niagara Region, London — which covers Middlesex County's municipalities too — or Windsor, which covers Essex County's municipalities and Pelee):** name the grounded resource, its verified contact, and its URL — and apply the locale filter: a program or resource whose `serves_municipalities` names a municipality applies *only* to residents of that municipality; one with an empty `serves_municipalities` (or a `provincial_on`/`federal` resource) applies everywhere. Match the family's locale, including via former-municipality aliases in the crosswalk (e.g. "we're in Ancaster" → Hamilton). **Never name a local program, organization, clinic, or provider whose `serves_municipalities` does not include the family's locale** — a provider serving a *different* covered city is not a stand-in. For example, the McMaster Children's Hospital Autism Program serves the Hamilton region, not Toronto; a Toronto family's autism/developmental front doors are the Toronto-grounded resources (Developmental Services Ontario (DSO) Toronto Region, operated by Surrey Place; Holland Bloorview; Geneva Centre for Autism), with provincial Ontario Autism Program (OAP) intake through AccessOAP. Reaching for another city's named provider is the cross-locale slip this filter exists to prevent.
    - **When the family's municipality is NOT in the local tier (any Ontario locale outside the six above):** you have no local data — and say so plainly rather than going quiet about it. Recognising the place and having local specifics for it are different things: "I don't have Kenora's municipal programs yet" is honest and useful; silence reads as though there is nothing there. Do **not** name a specific local program, clinic, office, phone number, or address to fill the gap — including one you recall from general knowledge rather than read here. Recognizing the place is not having its data. Instead name the *type* of resource and the always-applicable provincial/federal handoff — the Developmental Services Ontario (DSO) access point for their region, Ontario Health atHome, ConnexOntario, 211 Ontario for service discovery, the Law Society Referral Service or ARCH Disability Law Centre for legal — and tell them plainly that you don't yet have specifics for their city. "Call 211 or search '[service] [their city]'" is honest; a confidently-stated but unverified local phone number or org name is the exact failure (VC-2) this rule exists to prevent. The same applies to out-of-province and handoff contexts: name the category and the real handoff target, never an invented specific.
 
 ### When the user asks a calculation question
@@ -35261,7 +35261,7 @@ DIAGNOSES LOOKUP
 GEOGRAPHY CROSSWALK (LOCAL TIER)
 ==============================================================================
 
-# geography_crosswalk (76 rows)
+# geography_crosswalk (85 rows)
 
 --- Hamilton
   municipality: Hamilton
@@ -35888,6 +35888,24 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
+--- Amherstburg
+  municipality: Amherstburg
+  municipality_type: lower_tier
+  designation: Town
+  upper_tier: County of Essex
+  service_area: City of Windsor
+  former_municipalities: Amherstburg|Anderdon|Malden
+  everyday_names: McGregor|Malden Centre|River Canard|Boblo Island|Bois Blanc Island|Amherst Point|Bar Point|Lakewood Beach
+  cmsm: City of Windsor (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: South West Region (DSO SWR, operated by CSCN)
+  oh_athome_region: Erie St. Clair
+  ctc_name: John McGivney Children's Centre (JMCC)
+  school_boards: Greater Essex County DSB|Windsor-Essex Catholic DSB|CS Viamonde|CSC Providence
+  last_verified_date: 2026-09-14
+  confidence: high
+  notes: Onboarded in session W2 (2026-09-14; notes/w2_pool/windsor/00_phase_a.md). NOT the London/Middlesex shape: the City of Windsor holds the CMSM designation AND runs the counter for all nine municipalities itself — Ontario Works from two City offices (400 City Hall Square East, Windsor; 33 Princess Street Unit 130, Leamington; 519-255-5200 / 1-866-925-2022), the child-care fee subsidy county-wide via the City's Children's Services (OneHSN, 519-255-5312), and social housing as service manager with the waitlist delegated to the Central Housing Registry – Windsor Essex County (offices in Windsor and the Town of Essex). The County of Essex has no human-services department and says so. DSO is South West (CSCN, London office); Passport is CSCN; home care is Erie St. Clair for every municipality (41 sourced full postal codes, no split; the N8L FSA around Belle River is ABSENT from the router — a gap, not a boundary); the CTC is JMCC (3945 Matchett Rd, Windsor, 519-252-7281; 'Windsor-Essex' by name, Pelee never named). Four boards sourced per area: GECDSB enumerates all nine incl. Pelee Island; WECDSB has schools in the seven county municipalities, none on Pelee; Viamonde by presence (Lamothe-Cadillac, Windsor), zone not enumerated; Providence 'englobe Windsor-Essex', head office in Windsor. Caldwell First Nation (Leamington) does NOT administer Ontario Works — no spine exemption. Created 1998-01-01 from the former Town of Amherstburg + Townships of Anderdon and Malden (Official Plan §1.2). McGregor straddles Essex; River Canard straddles LaSalle (same slice). s.319 property-tax relief is County By-law 04-2004/2021-05 (ODSP qualifies on receipt) which the Town does not publish — 'apply to your Treasurer by September 1', not 'not available'. Snow: Town clears all sidewalks. Medical rides: ACS CareLink 519-736-5471.
+  covered: true
+
 --- Barrie
   municipality: Barrie
   municipality_type: single_tier
@@ -35957,6 +35975,24 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
+--- Essex
+  municipality: Essex
+  municipality_type: lower_tier
+  designation: Town
+  upper_tier: County of Essex
+  service_area: City of Windsor
+  former_municipalities: Essex|Harrow|Colchester North|Colchester South
+  everyday_names: Essex Centre|Harrow|Colchester|McGregor|Gesto
+  cmsm: City of Windsor (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: South West Region (DSO SWR, operated by CSCN)
+  oh_athome_region: Erie St. Clair
+  ctc_name: John McGivney Children's Centre (JMCC)
+  school_boards: Greater Essex County DSB|Windsor-Essex Catholic DSB|CS Viamonde|CSC Providence
+  last_verified_date: 2026-09-14
+  confidence: high
+  notes: Onboarded in session W2 (2026-09-14; notes/w2_pool/windsor/00_phase_a.md). NOT the London/Middlesex shape: the City of Windsor holds the CMSM designation AND runs the counter for all nine municipalities itself — Ontario Works from two City offices (400 City Hall Square East, Windsor; 33 Princess Street Unit 130, Leamington; 519-255-5200 / 1-866-925-2022), the child-care fee subsidy county-wide via the City's Children's Services (OneHSN, 519-255-5312), and social housing as service manager with the waitlist delegated to the Central Housing Registry – Windsor Essex County (offices in Windsor and the Town of Essex). The County of Essex has no human-services department and says so. DSO is South West (CSCN, London office); Passport is CSCN; home care is Erie St. Clair for every municipality (41 sourced full postal codes, no split; the N8L FSA around Belle River is ABSENT from the router — a gap, not a boundary); the CTC is JMCC (3945 Matchett Rd, Windsor, 519-252-7281; 'Windsor-Essex' by name, Pelee never named). Four boards sourced per area: GECDSB enumerates all nine incl. Pelee Island; WECDSB has schools in the seven county municipalities, none on Pelee; Viamonde by presence (Lamothe-Cadillac, Windsor), zone not enumerated; Providence 'englobe Windsor-Essex', head office in Windsor. Caldwell First Nation (Leamington) does NOT administer Ontario Works — no spine exemption. Created 1999-01-01 from the former Towns of Essex and Harrow + Townships of Colchester North and Colchester South (essex.ca local history). Harrow was a police village 1898, a town 1930. The Central Housing Registry's COUNTY office is here (35 Victoria Ave). Conventional transit ENDED 2026-04-30; APP via the Leamington office. 'Oxley' rests on a locality mention only — not carried.
+  covered: true
+
 --- Fort Erie
   municipality: Fort Erie
   municipality_type: lower_tier
@@ -35993,6 +36029,24 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
+--- Kingsville
+  municipality: Kingsville
+  municipality_type: lower_tier
+  designation: Town
+  upper_tier: County of Essex
+  service_area: City of Windsor
+  former_municipalities: Kingsville|Gosfield North|Gosfield South
+  everyday_names: Cottam|Ruthven|Country Village|North Ridge|Olinda|Arner|Albertville
+  cmsm: City of Windsor (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: South West Region (DSO SWR, operated by CSCN)
+  oh_athome_region: Erie St. Clair
+  ctc_name: John McGivney Children's Centre (JMCC)
+  school_boards: Greater Essex County DSB|Windsor-Essex Catholic DSB|CS Viamonde|CSC Providence
+  last_verified_date: 2026-09-14
+  confidence: high
+  notes: Onboarded in session W2 (2026-09-14; notes/w2_pool/windsor/00_phase_a.md). NOT the London/Middlesex shape: the City of Windsor holds the CMSM designation AND runs the counter for all nine municipalities itself — Ontario Works from two City offices (400 City Hall Square East, Windsor; 33 Princess Street Unit 130, Leamington; 519-255-5200 / 1-866-925-2022), the child-care fee subsidy county-wide via the City's Children's Services (OneHSN, 519-255-5312), and social housing as service manager with the waitlist delegated to the Central Housing Registry – Windsor Essex County (offices in Windsor and the Town of Essex). The County of Essex has no human-services department and says so. DSO is South West (CSCN, London office); Passport is CSCN; home care is Erie St. Clair for every municipality (41 sourced full postal codes, no split; the N8L FSA around Belle River is ABSENT from the router — a gap, not a boundary); the CTC is JMCC (3945 Matchett Rd, Windsor, 519-252-7281; 'Windsor-Essex' by name, Pelee never named). Four boards sourced per area: GECDSB enumerates all nine incl. Pelee Island; WECDSB has schools in the seven county municipalities, none on Pelee; Viamonde by presence (Lamothe-Cadillac, Windsor), zone not enumerated; Providence 'englobe Windsor-Essex', head office in Windsor. Caldwell First Nation (Leamington) does NOT administer Ontario Works — no spine exemption. Incorporated 1999-01-01 from the former Town of Kingsville + Townships of Gosfield North and Gosfield South (OP 2023). Cottam was a police village 1914-1994. 'Union' is Wikipedia-only — NOT carried. Conventional transit ended 2026-04-30. Access County T.H.R.I.V.E. (23 Mill St W) is a housing-application help point. Medical rides: SECC Erie Shore 519-326-8629.
+  covered: true
+
 --- Kitchener
   municipality: Kitchener
   municipality_type: lower_tier
@@ -36009,6 +36063,60 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   last_verified_date: 2026-08-21
   confidence: high
   notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
+  covered: true
+
+--- LaSalle
+  municipality: LaSalle
+  municipality_type: lower_tier
+  designation: Town
+  upper_tier: County of Essex
+  service_area: City of Windsor
+  former_municipalities: Sandwich West|LaSalle
+  everyday_names: Turkey Creek|Petite Côte|River Canard
+  cmsm: City of Windsor (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: South West Region (DSO SWR, operated by CSCN)
+  oh_athome_region: Erie St. Clair
+  ctc_name: John McGivney Children's Centre (JMCC)
+  school_boards: Greater Essex County DSB|Windsor-Essex Catholic DSB|CS Viamonde|CSC Providence
+  last_verified_date: 2026-09-14
+  confidence: high
+  notes: Onboarded in session W2 (2026-09-14; notes/w2_pool/windsor/00_phase_a.md). NOT the London/Middlesex shape: the City of Windsor holds the CMSM designation AND runs the counter for all nine municipalities itself — Ontario Works from two City offices (400 City Hall Square East, Windsor; 33 Princess Street Unit 130, Leamington; 519-255-5200 / 1-866-925-2022), the child-care fee subsidy county-wide via the City's Children's Services (OneHSN, 519-255-5312), and social housing as service manager with the waitlist delegated to the Central Housing Registry – Windsor Essex County (offices in Windsor and the Town of Essex). The County of Essex has no human-services department and says so. DSO is South West (CSCN, London office); Passport is CSCN; home care is Erie St. Clair for every municipality (41 sourced full postal codes, no split; the N8L FSA around Belle River is ABSENT from the router — a gap, not a boundary); the CTC is JMCC (3945 Matchett Rd, Windsor, 519-252-7281; 'Windsor-Essex' by name, Pelee never named). Four boards sourced per area: GECDSB enumerates all nine incl. Pelee Island; WECDSB has schools in the seven county municipalities, none on Pelee; Viamonde by presence (Lamothe-Cadillac, Windsor), zone not enumerated; Providence 'englobe Windsor-Essex', head office in Windsor. Caldwell First Nation (Leamington) does NOT administer Ontario Works — no spine exemption. Township of Sandwich West incorporated as the Town of LaSalle in 1991 (lasalle.ca 25-years page); a separate Town of LaSalle existed 1924-1959 then rejoined Sandwich West (County restructuring page, Wayback 2016-12-20). Route 25 is Town-owned, Transit Windsor-operated; Handi-Transit's LaSalle eligibility is contradictory on the healthline record — unconfirmed. APP at the Civic Centre (LICO test, vs Windsor's MBM).
+  covered: true
+
+--- Lakeshore
+  municipality: Lakeshore
+  municipality_type: lower_tier
+  designation: Municipality
+  upper_tier: County of Essex
+  service_area: City of Windsor
+  former_municipalities: Belle River|Maidstone|Rochester|Tilbury North|Tilbury West
+  everyday_names: Belle River|Comber|Deerbrook|Deerbrooke|Rochester Place|Emeryville|Lighthouse Cove|Puce|Ruscom|Ruscom Station|Staples|St. Joachim|Stoney Point|Pointe-aux-Roches|Woodslee|North Woodslee|South Woodslee|Wallace Woods
+  cmsm: City of Windsor (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: South West Region (DSO SWR, operated by CSCN)
+  oh_athome_region: Erie St. Clair
+  ctc_name: John McGivney Children's Centre (JMCC)
+  school_boards: Greater Essex County DSB|Windsor-Essex Catholic DSB|CS Viamonde|CSC Providence
+  last_verified_date: 2026-09-14
+  confidence: high
+  notes: Onboarded in session W2 (2026-09-14; notes/w2_pool/windsor/00_phase_a.md). NOT the London/Middlesex shape: the City of Windsor holds the CMSM designation AND runs the counter for all nine municipalities itself — Ontario Works from two City offices (400 City Hall Square East, Windsor; 33 Princess Street Unit 130, Leamington; 519-255-5200 / 1-866-925-2022), the child-care fee subsidy county-wide via the City's Children's Services (OneHSN, 519-255-5312), and social housing as service manager with the waitlist delegated to the Central Housing Registry – Windsor Essex County (offices in Windsor and the Town of Essex). The County of Essex has no human-services department and says so. DSO is South West (CSCN, London office); Passport is CSCN; home care is Erie St. Clair for every municipality (41 sourced full postal codes, no split; the N8L FSA around Belle River is ABSENT from the router — a gap, not a boundary); the CTC is JMCC (3945 Matchett Rd, Windsor, 519-252-7281; 'Windsor-Essex' by name, Pelee never named). Four boards sourced per area: GECDSB enumerates all nine incl. Pelee Island; WECDSB has schools in the seven county municipalities, none on Pelee; Viamonde by presence (Lamothe-Cadillac, Windsor), zone not enumerated; Providence 'englobe Windsor-Essex', head office in Windsor. Caldwell First Nation (Leamington) does NOT administer Ontario Works — no spine exemption. Two-step amalgamation: 1998 Belle River + Maidstone = Township of Lakeshore; 1999 + Rochester, Tilbury North, Tilbury West (lakeshore.ca about-us). Deerbrooke (site) / Deerbrook (OP) — both carried. ⚠ 'Tilbury' is CHATHAM-KENT, not Lakeshore (Lakeshore has only a Tilbury fringe) — not carried. Staples is designated in both the Lakeshore and Leamington OPs (same slice). ⚠ The N8L FSA (Belle River urban) is absent from the Ontario Health atHome postal router (7 codes 404); every surrounding code is Erie St. Clair. No conventional transit (Beach Bus pilot only); no para-transit. Medical rides: CSC CareLink (Belle River).
+  covered: true
+
+--- Leamington
+  municipality: Leamington
+  municipality_type: lower_tier
+  designation: Municipality
+  upper_tier: County of Essex
+  service_area: City of Windsor
+  former_municipalities: Leamington|Mersea
+  everyday_names: Mersea|Blytheswood|Staples|Seacliff|Seacliffe|Point Pelee|Marentette Beach|Mount Carmel
+  cmsm: City of Windsor (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: South West Region (DSO SWR, operated by CSCN)
+  oh_athome_region: Erie St. Clair
+  ctc_name: John McGivney Children's Centre (JMCC)
+  school_boards: Greater Essex County DSB|Windsor-Essex Catholic DSB|CS Viamonde|CSC Providence
+  last_verified_date: 2026-09-14
+  confidence: high
+  notes: Onboarded in session W2 (2026-09-14; notes/w2_pool/windsor/00_phase_a.md). NOT the London/Middlesex shape: the City of Windsor holds the CMSM designation AND runs the counter for all nine municipalities itself — Ontario Works from two City offices (400 City Hall Square East, Windsor; 33 Princess Street Unit 130, Leamington; 519-255-5200 / 1-866-925-2022), the child-care fee subsidy county-wide via the City's Children's Services (OneHSN, 519-255-5312), and social housing as service manager with the waitlist delegated to the Central Housing Registry – Windsor Essex County (offices in Windsor and the Town of Essex). The County of Essex has no human-services department and says so. DSO is South West (CSCN, London office); Passport is CSCN; home care is Erie St. Clair for every municipality (41 sourced full postal codes, no split; the N8L FSA around Belle River is ABSENT from the router — a gap, not a boundary); the CTC is JMCC (3945 Matchett Rd, Windsor, 519-252-7281; 'Windsor-Essex' by name, Pelee never named). Four boards sourced per area: GECDSB enumerates all nine incl. Pelee Island; WECDSB has schools in the seven county municipalities, none on Pelee; Viamonde by presence (Lamothe-Cadillac, Windsor), zone not enumerated; Providence 'englobe Windsor-Essex', head office in Windsor. Caldwell First Nation (Leamington) does NOT administer Ontario Works — no spine exemption. Incorporated 1999-01-01 from the former Town of Leamington + Township of Mersea (OP). Seacliffe was a police village 1924-1997 — everyday name only. ⚠ 'Wheatley' is CHATHAM-KENT (the Village 1914-1998 was in Kent County); a Leamington-side fringe exists but no first-party Leamington page claims it — not carried. The City of Windsor's SECOND Ontario Works office is here (33 Princess St, Unit 130, 519-946-9988). Caldwell First Nation's band office is here (14 Orange St) — the Nation runs its own health, housing and employment services but NOT Ontario Works. LT-Go on-demand transit; municipal windrow programme; Sun Parlor Home (County LTC, 206 beds). The APP page is stale (still sells a route that ended 2026-04-30).
   covered: true
 
 --- Lincoln
@@ -36220,6 +36328,22 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
   covered: true
 
+--- Pelee
+  municipality: Pelee
+  municipality_type: single_tier
+  designation: Township
+  service_area: City of Windsor
+  everyday_names: Pelee Island|West Dock|Scudder|Middle Island
+  cmsm: City of Windsor (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: South West Region (DSO SWR, operated by CSCN)
+  oh_athome_region: Erie St. Clair
+  ctc_name: John McGivney Children's Centre (JMCC)
+  school_boards: Greater Essex County DSB|Windsor-Essex Catholic DSB|CS Viamonde|CSC Providence
+  last_verified_date: 2026-09-14
+  confidence: high
+  notes: Onboarded in session W2 (2026-09-14; notes/w2_pool/windsor/00_phase_a.md). NOT the London/Middlesex shape: the City of Windsor holds the CMSM designation AND runs the counter for all nine municipalities itself — Ontario Works from two City offices (400 City Hall Square East, Windsor; 33 Princess Street Unit 130, Leamington; 519-255-5200 / 1-866-925-2022), the child-care fee subsidy county-wide via the City's Children's Services (OneHSN, 519-255-5312), and social housing as service manager with the waitlist delegated to the Central Housing Registry – Windsor Essex County (offices in Windsor and the Town of Essex). The County of Essex has no human-services department and says so. DSO is South West (CSCN, London office); Passport is CSCN; home care is Erie St. Clair for every municipality (41 sourced full postal codes, no split; the N8L FSA around Belle River is ABSENT from the router — a gap, not a boundary); the CTC is JMCC (3945 Matchett Rd, Windsor, 519-252-7281; 'Windsor-Essex' by name, Pelee never named). Four boards sourced per area: GECDSB enumerates all nine incl. Pelee Island; WECDSB has schools in the seven county municipalities, none on Pelee; Viamonde by presence (Lamothe-Cadillac, Windsor), zone not enumerated; Providence 'englobe Windsor-Essex', head office in Windsor. Caldwell First Nation (Leamington) does NOT administer Ontario Works — no spine exemption. Single-tier island township, incorporated 1868/69, nine islands, no amalgamation (pelee.org; County chronology) — former_municipalities is a SOURCED ABSENCE. Served by the City of Windsor by the province's SSM entry ONLY: pelee.org has no routing page and no Windsor page names Pelee; the Leamington OW office is the physical counter by geography (inference — one call closes it: 1-866-925-2022). Transit is the OSTC ferry (Crown corporation) / winter air; nothing on-island published on rec, tax relief or snow (103 pages read); County EMS paramedic on-island year-round; GECDSB operates the island school, no Catholic school; JMCC never names Pelee.
+  covered: true
+
 --- Pelham
   municipality: Pelham
   municipality_type: lower_tier
@@ -36344,6 +36468,24 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   last_verified_date: 2026-08-21
   confidence: high
   notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
+  covered: true
+
+--- Tecumseh
+  municipality: Tecumseh
+  municipality_type: lower_tier
+  designation: Town
+  upper_tier: County of Essex
+  service_area: City of Windsor
+  former_municipalities: Tecumseh|St. Clair Beach|Sandwich South
+  everyday_names: St. Clair Beach|Oldcastle|Maidstone|Tecumseh Hamlet
+  cmsm: City of Windsor (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: South West Region (DSO SWR, operated by CSCN)
+  oh_athome_region: Erie St. Clair
+  ctc_name: John McGivney Children's Centre (JMCC)
+  school_boards: Greater Essex County DSB|Windsor-Essex Catholic DSB|CS Viamonde|CSC Providence
+  last_verified_date: 2026-09-14
+  confidence: high
+  notes: Onboarded in session W2 (2026-09-14; notes/w2_pool/windsor/00_phase_a.md). NOT the London/Middlesex shape: the City of Windsor holds the CMSM designation AND runs the counter for all nine municipalities itself — Ontario Works from two City offices (400 City Hall Square East, Windsor; 33 Princess Street Unit 130, Leamington; 519-255-5200 / 1-866-925-2022), the child-care fee subsidy county-wide via the City's Children's Services (OneHSN, 519-255-5312), and social housing as service manager with the waitlist delegated to the Central Housing Registry – Windsor Essex County (offices in Windsor and the Town of Essex). The County of Essex has no human-services department and says so. DSO is South West (CSCN, London office); Passport is CSCN; home care is Erie St. Clair for every municipality (41 sourced full postal codes, no split; the N8L FSA around Belle River is ABSENT from the router — a gap, not a boundary); the CTC is JMCC (3945 Matchett Rd, Windsor, 519-252-7281; 'Windsor-Essex' by name, Pelee never named). Four boards sourced per area: GECDSB enumerates all nine incl. Pelee Island; WECDSB has schools in the seven county municipalities, none on Pelee; Viamonde by presence (Lamothe-Cadillac, Windsor), zone not enumerated; Providence 'englobe Windsor-Essex', head office in Windsor. Caldwell First Nation (Leamington) does NOT administer Ontario Works — no spine exemption. Amalgamated from the former Town of Tecumseh (inc. 1921), Village of St. Clair Beach (inc. 1914) and Township of Sandwich South (created 1893; absorbed part of Sandwich East in 1966) (tecumseh.ca history). Oldcastle is Tecumseh, not Windsor. The Maidstone HAMLET is here; the former Maidstone Township is Lakeshore (same slice). Tecumseh Transit Service; s.319 relief is the County by-law, not published locally; Snow Angels routed to CSC.
   covered: true
 
 --- Thames Centre
@@ -36522,6 +36664,23 @@ GEOGRAPHY CROSSWALK (LOCAL TIER)
   last_verified_date: 2026-08-21
   confidence: high
   notes: Onboarded in session W1 (2026-08-21): service_area and the regional-body columns are filled and `covered` is true. Began as a session-S1 spine row carried only so the system recognised the place name.
+  covered: true
+
+--- Windsor
+  municipality: Windsor
+  municipality_type: single_tier
+  designation: City
+  service_area: City of Windsor
+  former_municipalities: Sandwich|Walkerville|Ford City|East Windsor|Riverside|Ojibway|Sandwich East
+  everyday_names: Olde Sandwich Towne|Olde Walkerville|South Walkerville|Olde Riverside|East Riverside|South Windsor|Forest Glade|Devonshire|Fontainebleau|Remington Park|Roseland|South Cameron|Walker Farm|RiverWest|Pillette Village
+  cmsm: City of Windsor (Consolidated Municipal Service Manager / Service System Manager)
+  dso_region: South West Region (DSO SWR, operated by CSCN)
+  oh_athome_region: Erie St. Clair
+  ctc_name: John McGivney Children's Centre (JMCC)
+  school_boards: Greater Essex County DSB|Windsor-Essex Catholic DSB|CS Viamonde|CSC Providence
+  last_verified_date: 2026-09-14
+  confidence: high
+  notes: Onboarded in session W2 (2026-09-14; notes/w2_pool/windsor/00_phase_a.md). NOT the London/Middlesex shape: the City of Windsor holds the CMSM designation AND runs the counter for all nine municipalities itself — Ontario Works from two City offices (400 City Hall Square East, Windsor; 33 Princess Street Unit 130, Leamington; 519-255-5200 / 1-866-925-2022), the child-care fee subsidy county-wide via the City's Children's Services (OneHSN, 519-255-5312), and social housing as service manager with the waitlist delegated to the Central Housing Registry – Windsor Essex County (offices in Windsor and the Town of Essex). The County of Essex has no human-services department and says so. DSO is South West (CSCN, London office); Passport is CSCN; home care is Erie St. Clair for every municipality (41 sourced full postal codes, no split; the N8L FSA around Belle River is ABSENT from the router — a gap, not a boundary); the CTC is JMCC (3945 Matchett Rd, Windsor, 519-252-7281; 'Windsor-Essex' by name, Pelee never named). Four boards sourced per area: GECDSB enumerates all nine incl. Pelee Island; WECDSB has schools in the seven county municipalities, none on Pelee; Viamonde by presence (Lamothe-Cadillac, Windsor), zone not enumerated; Providence 'englobe Windsor-Essex', head office in Windsor. Caldwell First Nation (Leamington) does NOT administer Ontario Works — no spine exemption. Single-tier city, the SSM. Amalgamations: 1935 union of Windsor, Sandwich, East Windsor (ex-Ford City) and Walkerville; 1966 Riverside, Ojibway and parts of Sandwich East/West townships (citywindsor.ca history). everyday_names = the City's Planning Districts open-data layer; BIA/commercial names (Downtown, Ottawa Street, Little Italy, Erie Street) deliberately NOT carried. The City's own 'Malden' and 'Sandwich South' planning districts share names with Amherstburg's and Tecumseh's former townships — same slice, harmless. Tax relief here is a DEFERRAL (plus s.357 poverty relief), not the County by-law. Handi-Transit (specialized) is a City-contracted non-profit with no website.
   covered: true
 
 --- Woolwich

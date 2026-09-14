@@ -12,6 +12,7 @@
     "simcoe",
     "london",
     "durham",
+    "windsor",
     "waterloo",
     "niagara"
   ],
@@ -29,6 +30,7 @@
     "ailsa craig": "london",
     "airport": "london",
     "ajax": "durham",
+    "albertville": "windsor",
     "alcona": "simcoe",
     "aldershot": "halton",
     "aldreds beach": "durham",
@@ -43,7 +45,10 @@
     "alton village": "halton",
     "altona": "durham",
     "amberlea": "durham",
+    "amherst point": "windsor",
+    "amherstburg": "windsor",
     "ancaster": "hamilton",
+    "anderdon": "windsor",
     "angus": "simcoe",
     "ansnorveldt": "york",
     "anten mills": "simcoe",
@@ -51,6 +56,7 @@
     "applecroft": "durham",
     "ardtrea": "simcoe",
     "argyle": "london",
+    "arner": "windsor",
     "arva": "london",
     "ashburn": "durham",
     "ashton": "ottawa",
@@ -69,6 +75,7 @@
     "balm beach": "simcoe",
     "balsam": "durham",
     "bamberg": "waterloo",
+    "bar point": "windsor",
     "barrhaven": "ottawa",
     "barrie": "simcoe",
     "bartlett": "niagara",
@@ -88,6 +95,7 @@
     "beeton": "simcoe",
     "belhaven": "york",
     "belle ewart": "simcoe",
+    "belle river": "windsor",
     "bells corners": "ottawa",
     "berczy village": "york",
     "berlin": "waterloo",
@@ -104,6 +112,9 @@
     "blair": "waterloo",
     "blair road": "waterloo",
     "bloomingdale": "waterloo",
+    "blytheswood": "windsor",
+    "boblo island": "windsor",
+    "bois blanc island": "windsor",
     "bolton": "peel",
     "bond head": "simcoe",
     "bostwick": "london",
@@ -222,6 +233,7 @@
     "city of vaughan": "york",
     "city of waterloo": "waterloo",
     "city of welland": "niagara",
+    "city of windsor": "windsor",
     "clair hills": "waterloo",
     "clandeboye": "london",
     "claremont": "durham",
@@ -236,12 +248,16 @@
     "clover ridge": "durham",
     "clyde": "waterloo",
     "coates": "halton",
+    "colchester": "windsor",
+    "colchester north": "windsor",
+    "colchester south": "windsor",
     "coldstream": "london",
     "coldwater": "simcoe",
     "colgan": "simcoe",
     "collingwood": "simcoe",
     "colonial acres": "waterloo",
     "columbus": "durham",
+    "comber": "windsor",
     "concord": "york",
     "conestogo": "waterloo",
     "conservation meadows": "waterloo",
@@ -253,9 +269,11 @@
     "corbett": "london",
     "cornell": "york",
     "coronation gardens": "durham",
+    "cottam": "windsor",
     "cottfn": "london",
     "coulsons hill": "simcoe",
     "country hills": "waterloo",
+    "country village": "windsor",
     "county of durham": "durham",
     "county of halton": "halton",
     "county of middlesex": "london",
@@ -286,6 +304,8 @@
     "decew falls": "niagara",
     "deckers hill": "durham",
     "deer creek": "durham",
+    "deerbrook": "windsor",
+    "deerbrooke": "windsor",
     "deerhurst": "simcoe",
     "delaware": "london",
     "delaware west": "london",
@@ -293,6 +313,7 @@
     "denfield": "london",
     "derryville": "durham",
     "deshkan ziibiing": "london",
+    "devonshire": "windsor",
     "dickson hill": "waterloo",
     "discovery bay": "durham",
     "dixie": "peel",
@@ -317,8 +338,10 @@
     "durham region": "durham",
     "east gwillimbury": "york",
     "east london": "london",
+    "east riverside": "windsor",
     "east whitby": "durham",
     "east williams": "london",
+    "east windsor": "windsor",
     "east york": "toronto",
     "eastbridge": "waterloo",
     "eastdale": "durham",
@@ -333,10 +356,13 @@
     "elmira": "waterloo",
     "elmvale": "simcoe",
     "elmvale acres": "ottawa",
+    "emeryville": "windsor",
     "enfield": "durham",
     "epsom": "durham",
     "erindale": "peel",
     "essa township": "simcoe",
+    "essex": "windsor",
+    "essex centre": "windsor",
     "ethel park": "durham",
     "etobicoke": "toronto",
     "everett": "simcoe",
@@ -352,7 +378,10 @@
     "fitzroy harbour": "ottawa",
     "flamborough": "hamilton",
     "floradale": "waterloo",
+    "fontainebleau": "windsor",
     "fonthill": "niagara",
+    "ford city": "windsor",
+    "forest glade": "windsor",
     "forest heights": "waterloo",
     "fort erie": "niagara",
     "fort erie (old town)": "niagara",
@@ -367,6 +396,7 @@
     "gasline": "niagara",
     "georgetown": "halton",
     "georgina": "york",
+    "gesto": "windsor",
     "gilford": "simcoe",
     "gilmore": "niagara",
     "gladstone": "london",
@@ -385,6 +415,8 @@
     "gloucester": "ottawa",
     "goodwood": "durham",
     "gormley": "york",
+    "gosfield north": "windsor",
+    "gosfield south": "windsor",
     "goulbourn": "ottawa",
     "grantham": "niagara",
     "grantham township": "niagara",
@@ -413,6 +445,7 @@
     "harrietsville": "london",
     "harrietville": "london",
     "harrison": "halton",
+    "harrow": "windsor",
     "hawkestone": "simcoe",
     "hawkesville": "waterloo",
     "haydon": "durham",
@@ -473,6 +506,7 @@
     "king city": "york",
     "king township": "york",
     "kingsdale": "waterloo",
+    "kingsville": "windsor",
     "kingwood": "waterloo",
     "kinsale": "durham",
     "kirby": "durham",
@@ -486,23 +520,28 @@
     "lagoon city": "simcoe",
     "lake vista": "durham",
     "lakeport": "niagara",
+    "lakeshore": "windsor",
     "lakeshore north": "waterloo",
     "lakeshore south": "waterloo",
     "lakeside": "durham",
     "lakeside beach": "durham",
     "lakeview": "peel",
+    "lakewood beach": "windsor",
     "lambeth": "london",
     "lamoreaux": "durham",
     "langs farm": "waterloo",
+    "lasalle": "windsor",
     "laskay": "york",
     "laurelwood": "waterloo",
     "laurentian": "waterloo",
     "layton": "durham",
+    "leamington": "windsor",
     "leaside": "toronto",
     "leaskdale": "durham",
     "lefroy": "simcoe",
     "leskard": "durham",
     "lieury": "london",
+    "lighthouse cove": "windsor",
     "limehouse": "halton",
     "lincoln": "niagara",
     "lincoln heights": "waterloo",
@@ -535,7 +574,10 @@
     "macedonian village": "durham",
     "macgregor albert": "waterloo",
     "macton": "waterloo",
+    "maidstone": "windsor",
     "main street": "waterloo",
+    "malden": "windsor",
+    "malden centre": "windsor",
     "malton": "peel",
     "malvern": "toronto",
     "manchester": "durham",
@@ -548,6 +590,7 @@
     "maple valley": "simcoe",
     "march": "ottawa",
     "marchmont": "simcoe",
+    "marentette beach": "windsor",
     "marionville": "ottawa",
     "markham": "york",
     "markham village": "york",
@@ -561,6 +604,7 @@
     "masonville": "london",
     "mayfield west": "peel",
     "mcgillivray": "london",
+    "mcgregor": "windsor",
     "mclaughlin": "durham",
     "mcnab": "niagara",
     "meadow ridge": "durham",
@@ -572,7 +616,9 @@
     "memorial village": "durham",
     "merivale": "ottawa",
     "merritton": "niagara",
+    "mersea": "windsor",
     "metcalfe": "ottawa",
+    "middle island": "windsor",
     "middlemiss": "london",
     "middlesex": "london",
     "middlesex centre": "london",
@@ -598,13 +644,14 @@
     "mossley": "london",
     "mount albert": "york",
     "mount brydges": "london",
-    "mount carmel": "london",
     "mount dennis": "toronto",
     "mount pleasant": "peel",
     "mount zion": "durham",
     "muncey": "london",
     "mundil": "waterloo",
     "municipality of clarington": "durham",
+    "municipality of lakeshore": "windsor",
+    "municipality of leamington": "windsor",
     "municipality of middlesex centre": "london",
     "municipality of north middlesex": "london",
     "municipality of southwest middlesex": "london",
@@ -652,6 +699,8 @@
     "north middlesex": "london",
     "north oshawa": "durham",
     "north pelham": "niagara",
+    "north ridge": "windsor",
+    "north woodslee": "windsor",
     "north york": "toronto",
     "north york centre": "toronto",
     "northdale": "waterloo",
@@ -664,13 +713,19 @@
     "oak ridges": "york",
     "oakridge": "london",
     "oakville": "halton",
+    "ojibway": "windsor",
     "old milton": "halton",
     "old ottawa east": "ottawa",
     "old ottawa south": "ottawa",
     "old toronto": "toronto",
     "old town (niagara)": "niagara",
     "old victoria": "london",
+    "oldcastle": "windsor",
     "olde berlin towne": "waterloo",
+    "olde riverside": "windsor",
+    "olde sandwich towne": "windsor",
+    "olde walkerville": "windsor",
+    "olinda": "windsor",
     "oneida": "london",
     "oneida nation of the thames": "london",
     "oneida of the thames": "london",
@@ -699,6 +754,9 @@
     "peel county": "peel",
     "peel region": "peel",
     "pefferlaw": "york",
+    "pelee": "windsor",
+    "pelee island": "windsor",
+    "pelee township": "windsor",
     "pelham": "niagara",
     "pelham centre": "niagara",
     "pelham corners": "niagara",
@@ -707,18 +765,22 @@
     "perkinsfield": "simcoe",
     "petersburg": "waterloo",
     "petersville": "london",
+    "petite côte": "windsor",
     "phelpston": "simcoe",
     "philipsburg": "waterloo",
     "pickering": "durham",
     "pickering beach": "durham",
     "pickering innovation corridor": "durham",
     "pickering village": "durham",
+    "pillette village": "windsor",
     "pine point": "durham",
     "pinecrest": "durham",
     "pinedale": "durham",
     "pinehill": "waterloo",
     "pioneer park": "waterloo",
     "point abino": "niagara",
+    "point pelee": "windsor",
+    "pointe aux roches": "windsor",
     "pond mills": "london",
     "poplar hill": "london",
     "port bolster": "york",
@@ -770,6 +832,7 @@
     "regional municipality of waterloo": "waterloo",
     "regional municipality of york": "york",
     "reidsville": "waterloo",
+    "remington park": "windsor",
     "rexdale": "toronto",
     "riceville": "niagara",
     "richmond": "ottawa",
@@ -778,25 +841,34 @@
     "ridgeville": "niagara",
     "ridgeway": "niagara",
     "river bend": "london",
+    "river canard": "windsor",
     "river drive park": "york",
     "riverdale": "toronto",
-    "riverside": "durham",
     "riverside park": "ottawa",
     "riverside south": "ottawa",
+    "riverwest": "windsor",
+    "rochester": "windsor",
+    "rochester place": "windsor",
     "rockcliffe park": "ottawa",
     "rockway": "waterloo",
     "rosebank": "durham",
-    "roseland": "halton",
     "rosemont": "simcoe",
     "roseville": "waterloo",
     "rouge park": "durham",
     "rougemount": "durham",
     "rugby": "simcoe",
+    "ruscom": "windsor",
+    "ruscom station": "windsor",
+    "ruthven": "windsor",
     "saginaw": "durham",
     "saintfield": "durham",
     "salem heights": "durham",
     "samac": "durham",
     "sandford": "durham",
+    "sandwich": "windsor",
+    "sandwich east": "windsor",
+    "sandwich south": "windsor",
+    "sandwich west": "windsor",
     "sandy cove": "simcoe",
     "sandy hill": "ottawa",
     "sandy hook": "durham",
@@ -805,10 +877,13 @@
     "scarborough town centre": "toronto",
     "schomberg": "york",
     "scott": "halton",
+    "scudder": "windsor",
     "scugog": "durham",
     "scugog island": "durham",
     "scugog point": "durham",
     "scugog township": "durham",
+    "seacliff": "windsor",
+    "seacliffe": "windsor",
     "seagrave": "durham",
     "seaton": "durham",
     "sebright": "simcoe",
@@ -837,10 +912,14 @@
     "solina": "durham",
     "somerset": "ottawa",
     "sonya": "durham",
+    "south cameron": "windsor",
     "south greenwood": "durham",
     "south grimsby": "niagara",
     "south london": "london",
     "south pelham": "niagara",
+    "south walkerville": "windsor",
+    "south windsor": "windsor",
+    "south woodslee": "windsor",
     "southcrest": "london",
     "southwest middlesex": "london",
     "springdale": "peel",
@@ -853,14 +932,17 @@
     "st. andrews": "niagara",
     "st. anns": "niagara",
     "st. catharines": "niagara",
+    "st. clair beach": "windsor",
     "st. clements": "waterloo",
     "st. davids": "niagara",
     "st. georges": "niagara",
     "st. jacobs": "waterloo",
+    "st. joachim": "windsor",
     "st. johns": "niagara",
     "st. patricks": "niagara",
     "stamford": "niagara",
     "stanley park": "waterloo",
+    "staples": "windsor",
     "starkville": "durham",
     "stayner": "simcoe",
     "stevenson": "durham",
@@ -869,6 +951,7 @@
     "stittsville": "ottawa",
     "stockyards": "waterloo",
     "stoney creek": "hamilton",
+    "stoney point": "windsor",
     "stoneybrook": "london",
     "stouffville": "york",
     "strathroy": "london",
@@ -891,6 +974,8 @@
     "taunton": "durham",
     "taunton north": "durham",
     "tay township": "simcoe",
+    "tecumseh": "windsor",
+    "tecumseh hamlet": "windsor",
     "tecumseth": "simcoe",
     "tempo": "london",
     "thames centre": "london",
@@ -906,6 +991,8 @@
     "thorold": "niagara",
     "thorold proper": "niagara",
     "thorold south": "niagara",
+    "tilbury north": "windsor",
+    "tilbury west": "windsor",
     "tintern": "niagara",
     "tiny township": "simcoe",
     "tioga": "simcoe",
@@ -913,6 +1000,7 @@
     "toronto": "toronto",
     "tottenham": "simcoe",
     "town of ajax": "durham",
+    "town of amherstburg": "windsor",
     "town of aurora": "york",
     "town of beamsville": "niagara",
     "town of bowmanville": "durham",
@@ -920,12 +1008,15 @@
     "town of caledon": "peel",
     "town of collingwood": "simcoe",
     "town of east gwillimbury": "york",
+    "town of essex": "windsor",
     "town of fort erie": "niagara",
     "town of georgina": "york",
     "town of grimsby": "niagara",
     "town of halton hills": "halton",
     "town of hespeler": "waterloo",
     "town of innisfil": "simcoe",
+    "town of kingsville": "windsor",
+    "town of lasalle": "windsor",
     "town of lincoln": "niagara",
     "town of merritton": "niagara",
     "town of midland": "simcoe",
@@ -939,6 +1030,7 @@
     "town of penetanguishene": "simcoe",
     "town of port colborne": "niagara",
     "town of preston": "waterloo",
+    "town of tecumseh": "windsor",
     "town of thorold": "niagara",
     "town of uxbridge": "durham",
     "town of wasaga beach": "simcoe",
@@ -967,6 +1059,7 @@
     "township of north dumfries": "waterloo",
     "township of north grimsby": "niagara",
     "township of oro medonte": "simcoe",
+    "township of pelee": "windsor",
     "township of pelham": "niagara",
     "township of pickering": "durham",
     "township of ramara": "simcoe",
@@ -989,6 +1082,7 @@
     "township of willoughby": "niagara",
     "township of wilmot": "waterloo",
     "township of woolwich": "waterloo",
+    "turkey creek": "windsor",
     "tyandaga": "halton",
     "tyrone": "durham",
     "udney": "simcoe",
@@ -1039,7 +1133,10 @@
     "wainfleet": "niagara",
     "wainfleet township": "niagara",
     "waldau": "waterloo",
+    "walker farm": "windsor",
     "walkers": "london",
+    "walkerville": "windsor",
+    "wallace woods": "windsor",
     "wallenstein": "waterloo",
     "wardsville": "london",
     "warminster": "simcoe",
@@ -1061,6 +1158,7 @@
     "wellesley": "waterloo",
     "wellesley township": "waterloo",
     "west carleton": "ottawa",
+    "west dock": "windsor",
     "west lincoln": "niagara",
     "west lincoln township": "niagara",
     "west london": "london",
@@ -1098,12 +1196,14 @@
     "wilmot township": "waterloo",
     "wilson meadows": "durham",
     "windfields": "durham",
+    "windsor": "windsor",
     "winger": "niagara",
     "winslow": "niagara",
     "winterbourne": "waterloo",
     "woodbridge": "york",
     "woodhull": "london",
     "woodlands": "durham",
+    "woodslee": "windsor",
     "woolwich": "waterloo",
     "woolwich township": "waterloo",
     "wortley village": "london",
@@ -1142,9 +1242,7 @@
     "amaranth township",
     "ameliasburgh",
     "amherst island",
-    "amherstburg",
     "and ernestown",
-    "anderdon",
     "anson, hindon and minden",
     "arkona",
     "armour",
@@ -1191,7 +1289,6 @@
     "beckwith",
     "beckwith township",
     "bedford",
-    "belle river",
     "belleville",
     "belmont",
     "belmont and methuen",
@@ -1314,7 +1411,6 @@
     "city of temiskaming shores",
     "city of thunder bay",
     "city of timmins",
-    "city of windsor",
     "city of woodstock",
     "clarence",
     "clarence rockland",
@@ -1326,8 +1422,6 @@
     "cockburn island",
     "cockburn island township",
     "colborne",
-    "colchester north",
-    "colchester south",
     "coleman",
     "coleman township",
     "conmee",
@@ -1406,7 +1500,6 @@
     "enniskillen township",
     "ennismore",
     "espanola",
-    "essex",
     "euphemia",
     "euphrasia",
     "evanturel",
@@ -1450,8 +1543,6 @@
     "gordon",
     "gordon barrie island",
     "gore bay",
-    "gosfield north",
-    "gosfield south",
     "grand bend",
     "grand valley",
     "grattan",
@@ -1480,7 +1571,6 @@
     "harris",
     "harris township",
     "harriston",
-    "harrow",
     "harvey",
     "hastings highlands",
     "havelock",
@@ -1554,7 +1644,6 @@
     "killarney",
     "kincardine",
     "kingston",
-    "kingsville",
     "kinloss",
     "kirkland lake",
     "kitley",
@@ -1566,7 +1655,6 @@
     "lake of bays township",
     "lake of the woods",
     "lake of the woods township",
-    "lakeshore",
     "lamarche",
     "lambton shores",
     "lanark highlands",
@@ -1574,14 +1662,12 @@
     "lancaster",
     "larder lake",
     "larder lake township",
-    "lasalle",
     "latchford",
     "laurentian hills",
     "laurentian valley",
     "laurentian valley township",
     "lavant, dalhousie and north sherbrooke",
     "laxton, digby and longford twp, manvers",
-    "leamington",
     "leeds and the thousand islands",
     "leeds and the thousand islands township",
     "limerick",
@@ -1610,10 +1696,8 @@
     "madoc",
     "madoc township",
     "magnetawan",
-    "maidstone",
     "malahide",
     "malahide township",
-    "malden",
     "manitouwadge",
     "manitouwadge township",
     "mapleton",
@@ -1649,7 +1733,6 @@
     "melancthon township",
     "merrickville",
     "merrickville wolford",
-    "mersea",
     "mildmay",
     "mildmay carrick",
     "millbrook",
@@ -1706,9 +1789,7 @@
     "municipality of huron shores",
     "municipality of killarney",
     "municipality of kincardine",
-    "municipality of lakeshore",
     "municipality of lambton shores",
-    "municipality of leamington",
     "municipality of magnetawan",
     "municipality of markstay warren",
     "municipality of marmora and lake",
@@ -1818,8 +1899,6 @@
     "papineau cameron township",
     "paris",
     "parry sound",
-    "pelee",
-    "pelee township",
     "pembroke",
     "percy",
     "perry",
@@ -1876,7 +1955,6 @@
     "renfrew",
     "rideau lakes",
     "rideau lakes township",
-    "rochester",
     "rockland",
     "rolph, buchanan, wylie and mckay",
     "roxborough",
@@ -1886,7 +1964,6 @@
     "ryerson township",
     "sables spanish rivers",
     "sables spanish rivers township",
-    "sandwich south",
     "sarawak",
     "sarnia",
     "saugeen",
@@ -1954,7 +2031,6 @@
     "springfield",
     "st. charles",
     "st. clair",
-    "st. clair beach",
     "st. clair township",
     "st. edmunds",
     "st. isidore",
@@ -1986,7 +2062,6 @@
     "tarbutt township",
     "tay valley",
     "tay valley township",
-    "tecumseh",
     "teeswater",
     "teeswater culross",
     "tehkummah",
@@ -2009,11 +2084,8 @@
     "thornloe",
     "thunder bay",
     "thurlow",
-    "tilbury north",
-    "tilbury west",
     "tillsonburg",
     "timmins",
-    "town of amherstburg",
     "town of arnprior",
     "town of atikokan",
     "town of aylmer",
@@ -2030,7 +2102,6 @@
     "town of englehart",
     "town of erin",
     "town of espanola",
-    "town of essex",
     "town of fort frances",
     "town of gananoque",
     "town of goderich",
@@ -2046,9 +2117,7 @@
     "town of iroquois falls",
     "town of kapuskasing",
     "town of kearney",
-    "town of kingsville",
     "town of kirkland lake",
-    "town of lasalle",
     "town of latchford",
     "town of laurentian hills",
     "town of marathon",
@@ -2073,7 +2142,6 @@
     "town of south bruce peninsula",
     "town of spanish",
     "town of st. marys",
-    "town of tecumseh",
     "town of the blue mountains",
     "town of thessalon",
     "town of tillsonburg",
@@ -2208,7 +2276,6 @@
     "township of opasatika",
     "township of otonabee south monaghan",
     "township of papineau cameron",
-    "township of pelee",
     "township of perry",
     "township of perth east",
     "township of perth south",
@@ -2307,7 +2374,6 @@
     "wiarton",
     "wilberforce",
     "winchester",
-    "windsor",
     "wingham",
     "wolfe island",
     "wolford",
@@ -2322,7 +2388,20 @@
     "zorra township",
     "zurich"
   ],
-  "excluded_ambiguous": {},
+  "excluded_ambiguous": {
+    "mount carmel": [
+      "london",
+      "windsor"
+    ],
+    "riverside": [
+      "durham",
+      "windsor"
+    ],
+    "roseland": [
+      "halton",
+      "windsor"
+    ]
+  },
   "places": {
     "a portion of beverly township": [
       "a portion of Beverly Township, a former municipality of the Township of North Dumfries, in the Regional Municipality of Waterloo"
@@ -2389,6 +2468,9 @@
     ],
     "alberton township": [
       "the Township of Alberton"
+    ],
+    "albertville": [
+      "Albertville, a former municipality of the Town of Kingsville, in the County of Essex"
     ],
     "alcona": [
       "Alcona, a former municipality of the Town of Innisfil, in the County of Simcoe"
@@ -2486,8 +2568,12 @@
     "amherst island": [
       "Amherst Island, a former municipality of the Township of Loyalist, in the County of Lennox and Addington"
     ],
+    "amherst point": [
+      "Amherst Point, a former municipality of the Town of Amherstburg, in the County of Essex"
+    ],
     "amherstburg": [
-      "the Town of Amherstburg, in the County of Essex"
+      "the Town of Amherstburg, in the County of Essex",
+      "Amherstburg, a former municipality of the Town of Amherstburg, in the County of Essex"
     ],
     "ancaster": [
       "Ancaster, a former municipality of the City of Hamilton"
@@ -2536,6 +2622,9 @@
     ],
     "armstrong township": [
       "the Township of Armstrong"
+    ],
+    "arner": [
+      "Arner, a former municipality of the Town of Kingsville, in the County of Essex"
     ],
     "arnprior": [
       "the Town of Arnprior, in the County of Renfrew"
@@ -2671,6 +2760,9 @@
     ],
     "bangor, wicklow and mcclure": [
       "Bangor, Wicklow and McClure, a former municipality of the Municipality of Hastings Highlands, in the County of Hastings"
+    ],
+    "bar point": [
+      "Bar Point, a former municipality of the Town of Amherstburg, in the County of Essex"
     ],
     "barclay": [
       "Barclay, a former municipality of the City of Dryden"
@@ -2870,11 +2962,20 @@
     "blyth": [
       "Blyth, a former municipality of the Township of North Huron, in the County of Huron"
     ],
+    "blytheswood": [
+      "Blytheswood, a former municipality of the Municipality of Leamington, in the County of Essex"
+    ],
     "bobcaygeon": [
       "Bobcaygeon, a former municipality of the City of Kawartha Lakes"
     ],
     "bobcaygeon verulam": [
       "Bobcaygeon/Verulam, a former municipality of the City of Kawartha Lakes"
+    ],
+    "boblo island": [
+      "Boblo Island, a former municipality of the Town of Amherstburg, in the County of Essex"
+    ],
+    "bois blanc island": [
+      "Bois Blanc Island, a former municipality of the Town of Amherstburg, in the County of Essex"
     ],
     "bolton": [
       "Bolton, a former municipality of the Town of Caledon, in the Region of Peel"
@@ -3626,6 +3727,9 @@
     "colborne": [
       "Colborne, a former municipality of the Township of Cramahe, in the County of Northumberland"
     ],
+    "colchester": [
+      "Colchester, a former municipality of the Town of Essex, in the County of Essex"
+    ],
     "colchester north": [
       "Colchester North, a former municipality of the Town of Essex, in the County of Essex"
     ],
@@ -3655,6 +3759,9 @@
     ],
     "columbus": [
       "Columbus, a former municipality of the City of Oshawa, in the Regional Municipality of Durham"
+    ],
+    "comber": [
+      "Comber, a former municipality of the Municipality of Lakeshore, in the County of Essex"
     ],
     "concord": [
       "Concord, a former municipality of the City of Vaughan, in the Regional Municipality of York"
@@ -3698,6 +3805,9 @@
     "coronation gardens": [
       "Coronation Gardens, a former municipality of the Town of Whitby, in the Regional Municipality of Durham"
     ],
+    "cottam": [
+      "Cottam, a former municipality of the Town of Kingsville, in the County of Essex"
+    ],
     "cottfn": [
       "COTTFN, a former municipality of the Chippewas of the Thames First Nation"
     ],
@@ -3706,6 +3816,9 @@
     ],
     "country hills": [
       "Country Hills, a former municipality of the City of Kitchener, in the Regional Municipality of Waterloo"
+    ],
+    "country village": [
+      "Country Village, a former municipality of the Town of Kingsville, in the County of Essex"
     ],
     "county of brant": [
       "the County of Brant"
@@ -3837,6 +3950,12 @@
     "deer creek": [
       "Deer Creek, a former municipality of the Town of Ajax, in the Regional Municipality of Durham"
     ],
+    "deerbrook": [
+      "Deerbrook, a former municipality of the Municipality of Lakeshore, in the County of Essex"
+    ],
+    "deerbrooke": [
+      "Deerbrooke, a former municipality of the Municipality of Lakeshore, in the County of Essex"
+    ],
     "deerhurst": [
       "Deerhurst, a former municipality of the Town of Bradford West Gwillimbury, in the County of Simcoe"
     ],
@@ -3872,6 +3991,9 @@
     ],
     "deshkan ziibiing": [
       "Deshkan Ziibiing, a former municipality of the Chippewas of the Thames First Nation"
+    ],
+    "devonshire": [
+      "Devonshire, a former municipality of the City of Windsor"
     ],
     "dickson hill": [
       "Dickson Hill, a former municipality of the City of Cambridge, in the Regional Municipality of Waterloo"
@@ -4035,6 +4157,9 @@
     "east london": [
       "East London, a former municipality of the City of London"
     ],
+    "east riverside": [
+      "East Riverside, a former municipality of the City of Windsor"
+    ],
     "east wawanosh": [
       "East Wawanosh, a former municipality of the Township of North Huron, in the County of Huron"
     ],
@@ -4043,6 +4168,9 @@
     ],
     "east williams": [
       "East Williams, a former municipality of the Municipality of North Middlesex, in the County of Middlesex"
+    ],
+    "east windsor": [
+      "East Windsor, a former municipality of the City of Windsor"
     ],
     "east york": [
       "East York, a former municipality of the City of Toronto"
@@ -4137,6 +4265,9 @@
     "elzevir and grimsthorpe": [
       "Elzevir and Grimsthorpe, a former municipality of the Municipality of Tweed, in the County of Hastings"
     ],
+    "emeryville": [
+      "Emeryville, a former municipality of the Municipality of Lakeshore, in the County of Essex"
+    ],
     "emily": [
       "Emily, a former municipality of the City of Kawartha Lakes"
     ],
@@ -4171,7 +4302,11 @@
       "the Township of Essa, in the County of Simcoe"
     ],
     "essex": [
-      "the Town of Essex, in the County of Essex"
+      "the Town of Essex, in the County of Essex",
+      "Essex, a former municipality of the Town of Essex, in the County of Essex"
+    ],
+    "essex centre": [
+      "Essex Centre, a former municipality of the Town of Essex, in the County of Essex"
     ],
     "ethel park": [
       "Ethel Park, a former municipality of the Township of Brock, in the Regional Municipality of Durham"
@@ -4260,11 +4395,20 @@
     "floradale": [
       "Floradale, a former municipality of the Township of Woolwich, in the Regional Municipality of Waterloo"
     ],
+    "fontainebleau": [
+      "Fontainebleau, a former municipality of the City of Windsor"
+    ],
     "fonthill": [
       "Fonthill, a former municipality of the Town of Pelham, in the Regional Municipality of Niagara"
     ],
+    "ford city": [
+      "Ford City, a former municipality of the City of Windsor"
+    ],
     "forest": [
       "Forest, a former municipality of the Municipality of Lambton Shores, in the County of Lambton"
+    ],
+    "forest glade": [
+      "Forest Glade, a former municipality of the City of Windsor"
     ],
     "forest heights": [
       "Forest Heights, a former municipality of the City of Kitchener, in the Regional Municipality of Waterloo"
@@ -4364,6 +4508,9 @@
     ],
     "geraldton": [
       "Geraldton, a former municipality of the Municipality of Greenstone"
+    ],
+    "gesto": [
+      "Gesto, a former municipality of the Town of Essex, in the County of Essex"
     ],
     "gilford": [
       "Gilford, a former municipality of the Town of Innisfil, in the County of Simcoe"
@@ -5028,7 +5175,8 @@
       "the City of Kingston"
     ],
     "kingsville": [
-      "the Town of Kingsville, in the County of Essex"
+      "the Town of Kingsville, in the County of Essex",
+      "Kingsville, a former municipality of the Town of Kingsville, in the County of Essex"
     ],
     "kingwood": [
       "Kingwood, a former municipality of the Township of Wellesley, in the Regional Municipality of Waterloo"
@@ -5120,6 +5268,9 @@
     "lakeview": [
       "Lakeview, a former municipality of the City of Mississauga, in the Region of Peel"
     ],
+    "lakewood beach": [
+      "Lakewood Beach, a former municipality of the Town of Amherstburg, in the County of Essex"
+    ],
     "lamarche": [
       "Lamarche, a former municipality of the Town of Cochrane"
     ],
@@ -5151,7 +5302,8 @@
       "the Township of Larder Lake"
     ],
     "lasalle": [
-      "the Town of LaSalle, in the County of Essex"
+      "the Town of LaSalle, in the County of Essex",
+      "LaSalle, a former municipality of the Town of LaSalle, in the County of Essex"
     ],
     "laskay": [
       "Laskay, a former municipality of the Township of King, in the Regional Municipality of York"
@@ -5184,7 +5336,8 @@
       "Layton, a former municipality of the Township of Brock, in the Regional Municipality of Durham"
     ],
     "leamington": [
-      "the Municipality of Leamington, in the County of Essex"
+      "the Municipality of Leamington, in the County of Essex",
+      "Leamington, a former municipality of the Municipality of Leamington, in the County of Essex"
     ],
     "leaside": [
       "Leaside, a former municipality of the City of Toronto"
@@ -5206,6 +5359,9 @@
     ],
     "lieury": [
       "Lieury, a former municipality of the Municipality of North Middlesex, in the County of Middlesex"
+    ],
+    "lighthouse cove": [
+      "Lighthouse Cove, a former municipality of the Municipality of Lakeshore, in the County of Essex"
     ],
     "limehouse": [
       "Limehouse, a former municipality of the Town of Halton Hills, in the Region of Halton"
@@ -5383,7 +5539,8 @@
       "the Municipality of Magnetawan"
     ],
     "maidstone": [
-      "Maidstone, a former municipality of the Municipality of Lakeshore, in the County of Essex"
+      "Maidstone, a former municipality of the Municipality of Lakeshore, in the County of Essex",
+      "Maidstone, a former municipality of the Town of Tecumseh, in the County of Essex"
     ],
     "main street": [
       "Main Street, a former municipality of the City of Cambridge, in the Regional Municipality of Waterloo"
@@ -5396,6 +5553,9 @@
     ],
     "malden": [
       "Malden, a former municipality of the Town of Amherstburg, in the County of Essex"
+    ],
+    "malden centre": [
+      "Malden Centre, a former municipality of the Town of Amherstburg, in the County of Essex"
     ],
     "malton": [
       "Malton, a former municipality of the City of Mississauga, in the Region of Peel"
@@ -5447,6 +5607,9 @@
     ],
     "marchmont": [
       "Marchmont, a former municipality of the Township of Severn, in the County of Simcoe"
+    ],
+    "marentette beach": [
+      "Marentette Beach, a former municipality of the Municipality of Leamington, in the County of Essex"
     ],
     "marionville": [
       "Marionville, a former municipality of the City of Ottawa"
@@ -5541,6 +5704,10 @@
     "mcgillivray": [
       "McGillivray, a former municipality of the Municipality of North Middlesex, in the County of Middlesex"
     ],
+    "mcgregor": [
+      "McGregor, a former municipality of the Town of Amherstburg, in the County of Essex",
+      "McGregor, a former municipality of the Town of Essex, in the County of Essex"
+    ],
     "mckellar": [
       "the Township of McKellar"
     ],
@@ -5614,6 +5781,9 @@
     ],
     "mersea": [
       "Mersea, a former municipality of the Municipality of Leamington, in the County of Essex"
+    ],
+    "middle island": [
+      "Middle Island, a former municipality of the Township of Pelee"
     ],
     "middlemiss": [
       "Middlemiss, a former municipality of the Municipality of Southwest Middlesex, in the County of Middlesex"
@@ -5763,6 +5933,7 @@
       "Mount Brydges, a former municipality of the Municipality of Strathroy-Caradoc, in the County of Middlesex"
     ],
     "mount carmel": [
+      "Mount Carmel, a former municipality of the Municipality of Leamington, in the County of Essex",
       "Mount Carmel, a former municipality of the Municipality of North Middlesex, in the County of Middlesex"
     ],
     "mount dennis": [
@@ -6246,6 +6417,9 @@
     "north plantagenet": [
       "North Plantagenet, a former municipality of the Township of Alfred and Plantagenet, in the United Counties of Prescott and Russell"
     ],
+    "north ridge": [
+      "North Ridge, a former municipality of the Town of Kingsville, in the County of Essex"
+    ],
     "north stormont": [
       "the Township of North Stormont, in the United Counties of Stormont, Dundas and Glengarry"
     ],
@@ -6254,6 +6428,9 @@
     ],
     "north west lanark": [
       "North West Lanark, a former municipality of the Township of Lanark Highlands, in the County of Lanark"
+    ],
+    "north woodslee": [
+      "North Woodslee, a former municipality of the Municipality of Lakeshore, in the County of Essex"
     ],
     "north york": [
       "North York, a former municipality of the City of Toronto"
@@ -6318,6 +6495,9 @@
     "oil springs": [
       "the Village of Oil Springs, in the County of Lambton"
     ],
+    "ojibway": [
+      "Ojibway, a former municipality of the City of Windsor"
+    ],
     "old milton": [
       "Old Milton, a former municipality of the Town of Milton, in the Region of Halton"
     ],
@@ -6336,11 +6516,26 @@
     "old victoria": [
       "Old Victoria, a former municipality of the City of London"
     ],
+    "oldcastle": [
+      "Oldcastle, a former municipality of the Town of Tecumseh, in the County of Essex"
+    ],
     "olde berlin towne": [
       "Olde Berlin Towne, a former municipality of the City of Kitchener, in the Regional Municipality of Waterloo"
     ],
+    "olde riverside": [
+      "Olde Riverside, a former municipality of the City of Windsor"
+    ],
+    "olde sandwich towne": [
+      "Olde Sandwich Towne, a former municipality of the City of Windsor"
+    ],
+    "olde walkerville": [
+      "Olde Walkerville, a former municipality of the City of Windsor"
+    ],
     "olden": [
       "Olden, a former municipality of the Township of Central Frontenac, in the County of Frontenac"
+    ],
+    "olinda": [
+      "Olinda, a former municipality of the Town of Kingsville, in the County of Essex"
     ],
     "oliver": [
       "Oliver, a former municipality of the Municipality of Oliver Paipoonge"
@@ -6503,6 +6698,9 @@
     "pelee": [
       "the Township of Pelee"
     ],
+    "pelee island": [
+      "Pelee Island, a former municipality of the Township of Pelee"
+    ],
     "pelee township": [
       "the Township of Pelee"
     ],
@@ -6563,6 +6761,9 @@
     "petersville": [
       "Petersville, a former municipality of the City of London"
     ],
+    "petite côte": [
+      "Petite Côte, a former municipality of the Town of LaSalle, in the County of Essex"
+    ],
     "petrolia": [
       "the Town of Petrolia, in the County of Lambton"
     ],
@@ -6593,6 +6794,9 @@
     ],
     "picton": [
       "Picton, a former municipality of the County of Prince Edward"
+    ],
+    "pillette village": [
+      "Pillette Village, a former municipality of the City of Windsor"
     ],
     "pine point": [
       "Pine Point, a former municipality of the Township of Scugog, in the Regional Municipality of Durham"
@@ -6632,6 +6836,12 @@
     ],
     "point edward": [
       "the Village of Point Edward, in the County of Lambton"
+    ],
+    "point pelee": [
+      "Point Pelee, a former municipality of the Municipality of Leamington, in the County of Essex"
+    ],
+    "pointe aux roches": [
+      "Pointe-aux-Roches, a former municipality of the Municipality of Lakeshore, in the County of Essex"
     ],
     "pond mills": [
       "Pond Mills, a former municipality of the City of London"
@@ -6880,6 +7090,9 @@
     "reidsville": [
       "Reidsville, a former municipality of the Township of North Dumfries, in the Regional Municipality of Waterloo"
     ],
+    "remington park": [
+      "Remington Park, a former municipality of the City of Windsor"
+    ],
     "renfrew": [
       "the Town of Renfrew, in the County of Renfrew"
     ],
@@ -6914,6 +7127,10 @@
     "river bend": [
       "River Bend, a former municipality of the City of London"
     ],
+    "river canard": [
+      "River Canard, a former municipality of the Town of Amherstburg, in the County of Essex",
+      "River Canard, a former municipality of the Town of LaSalle, in the County of Essex"
+    ],
     "river drive park": [
       "River Drive Park, a former municipality of the Town of East Gwillimbury, in the Regional Municipality of York"
     ],
@@ -6921,7 +7138,8 @@
       "Riverdale, a former municipality of the City of Toronto"
     ],
     "riverside": [
-      "Riverside, a former municipality of the Town of Ajax, in the Regional Municipality of Durham"
+      "Riverside, a former municipality of the Town of Ajax, in the Regional Municipality of Durham",
+      "Riverside, a former municipality of the City of Windsor"
     ],
     "riverside park": [
       "Riverside Park, a former municipality of the City of Ottawa"
@@ -6929,8 +7147,14 @@
     "riverside south": [
       "Riverside South, a former municipality of the City of Ottawa"
     ],
+    "riverwest": [
+      "RiverWest, a former municipality of the City of Windsor"
+    ],
     "rochester": [
       "Rochester, a former municipality of the Municipality of Lakeshore, in the County of Essex"
+    ],
+    "rochester place": [
+      "Rochester Place, a former municipality of the Municipality of Lakeshore, in the County of Essex"
     ],
     "rockcliffe park": [
       "Rockcliffe Park, a former municipality of the City of Ottawa"
@@ -6942,7 +7166,8 @@
       "Rolph, Buchanan, Wylie and McKay, a former municipality of the Town of Laurentian Hills, in the County of Renfrew"
     ],
     "roseland": [
-      "Roseland, a former municipality of the City of Burlington, in the Region of Halton"
+      "Roseland, a former municipality of the City of Burlington, in the Region of Halton",
+      "Roseland, a former municipality of the City of Windsor"
     ],
     "rosemont": [
       "Rosemont, a former municipality of the Township of Adjala-Tosorontio, in the County of Simcoe"
@@ -6959,11 +7184,20 @@
     "rugby": [
       "Rugby, a former municipality of the Township of Oro-Medonte, in the County of Simcoe"
     ],
+    "ruscom": [
+      "Ruscom, a former municipality of the Municipality of Lakeshore, in the County of Essex"
+    ],
+    "ruscom station": [
+      "Ruscom Station, a former municipality of the Municipality of Lakeshore, in the County of Essex"
+    ],
     "russell": [
       "the Township of Russell, in the United Counties of Prescott and Russell"
     ],
     "russell township": [
       "the Township of Russell, in the United Counties of Prescott and Russell"
+    ],
+    "ruthven": [
+      "Ruthven, a former municipality of the Town of Kingsville, in the County of Essex"
     ],
     "ryerson": [
       "the Township of Ryerson"
@@ -6992,8 +7226,17 @@
     "sandford": [
       "Sandford, a former municipality of the Township of Uxbridge, in the Regional Municipality of Durham"
     ],
+    "sandwich": [
+      "Sandwich, a former municipality of the City of Windsor"
+    ],
+    "sandwich east": [
+      "Sandwich East, a former municipality of the City of Windsor"
+    ],
     "sandwich south": [
       "Sandwich South, a former municipality of the Town of Tecumseh, in the County of Essex"
+    ],
+    "sandwich west": [
+      "Sandwich West, a former municipality of the Town of LaSalle, in the County of Essex"
     ],
     "sandy cove": [
       "Sandy Cove, a former municipality of the Town of Innisfil, in the County of Simcoe"
@@ -7040,6 +7283,9 @@
     "scott": [
       "Scott, a former municipality of the Town of Milton, in the Region of Halton"
     ],
+    "scudder": [
+      "Scudder, a former municipality of the Township of Pelee"
+    ],
     "scugog": [
       "the Township of Scugog, in the Regional Municipality of Durham"
     ],
@@ -7051,6 +7297,12 @@
     ],
     "scugog township": [
       "the Township of Scugog, in the Regional Municipality of Durham"
+    ],
+    "seacliff": [
+      "Seacliff, a former municipality of the Municipality of Leamington, in the County of Essex"
+    ],
+    "seacliffe": [
+      "Seacliffe, a former municipality of the Municipality of Leamington, in the County of Essex"
     ],
     "seaforth": [
       "Seaforth, a former municipality of the Municipality of Huron East, in the County of Huron"
@@ -7226,6 +7478,9 @@
     "south bruce peninsula": [
       "the Town of South Bruce Peninsula, in the County of Bruce"
     ],
+    "south cameron": [
+      "South Cameron, a former municipality of the City of Windsor"
+    ],
     "south dorchester": [
       "South Dorchester, a former municipality of the Township of Malahide, in the County of Elgin"
     ],
@@ -7295,11 +7550,20 @@
     "south stormont township": [
       "the Township of South Stormont, in the United Counties of Stormont, Dundas and Glengarry"
     ],
+    "south walkerville": [
+      "South Walkerville, a former municipality of the City of Windsor"
+    ],
     "south west oxford": [
       "the Township of South-West Oxford, in the County of Oxford"
     ],
     "south west oxford township": [
       "the Township of South-West Oxford, in the County of Oxford"
+    ],
+    "south windsor": [
+      "South Windsor, a former municipality of the City of Windsor"
+    ],
+    "south woodslee": [
+      "South Woodslee, a former municipality of the Municipality of Lakeshore, in the County of Essex"
     ],
     "southampton": [
       "Southampton, a former municipality of the Town of Saugeen Shores, in the County of Bruce"
@@ -7388,6 +7652,9 @@
     "st. jacobs": [
       "St. Jacobs, a former municipality of the Township of Woolwich, in the Regional Municipality of Waterloo"
     ],
+    "st. joachim": [
+      "St. Joachim, a former municipality of the Municipality of Lakeshore, in the County of Essex"
+    ],
     "st. johns": [
       "St. Johns, a former municipality of the Town of Pelham, in the Regional Municipality of Niagara"
     ],
@@ -7426,6 +7693,10 @@
     ],
     "stanley park": [
       "Stanley Park, a former municipality of the City of Kitchener, in the Regional Municipality of Waterloo"
+    ],
+    "staples": [
+      "Staples, a former municipality of the Municipality of Lakeshore, in the County of Essex",
+      "Staples, a former municipality of the Municipality of Leamington, in the County of Essex"
     ],
     "starkville": [
       "Starkville, a former municipality of the Municipality of Clarington, in the Regional Municipality of Durham"
@@ -7468,6 +7739,9 @@
     ],
     "stoney creek": [
       "Stoney Creek, a former municipality of the City of Hamilton"
+    ],
+    "stoney point": [
+      "Stoney Point, a former municipality of the Municipality of Lakeshore, in the County of Essex"
     ],
     "stoneybrook": [
       "Stoneybrook, a former municipality of the City of London"
@@ -7575,7 +7849,11 @@
       "the Township of Tay Valley, in the County of Lanark"
     ],
     "tecumseh": [
-      "the Town of Tecumseh, in the County of Essex"
+      "the Town of Tecumseh, in the County of Essex",
+      "Tecumseh, a former municipality of the Town of Tecumseh, in the County of Essex"
+    ],
+    "tecumseh hamlet": [
+      "Tecumseh Hamlet, a former municipality of the Town of Tecumseh, in the County of Essex"
     ],
     "tecumseth": [
       "Tecumseth, a former municipality of the Town of New Tecumseth, in the County of Simcoe"
@@ -8695,6 +8973,9 @@
     "tudor and cashel township": [
       "the Township of Tudor and Cashel, in the County of Hastings"
     ],
+    "turkey creek": [
+      "Turkey Creek, a former municipality of the Town of LaSalle, in the County of Essex"
+    ],
     "turnberry": [
       "Turnberry, a former municipality of the Municipality of Morris-Turnberry, in the County of Huron"
     ],
@@ -8911,14 +9192,23 @@
     "walden": [
       "Walden, a former municipality of the City of Greater Sudbury"
     ],
+    "walker farm": [
+      "Walker Farm, a former municipality of the City of Windsor"
+    ],
     "walkers": [
       "Walkers, a former municipality of the Township of Adelaide-Metcalfe, in the County of Middlesex"
     ],
     "walkerton": [
       "Walkerton, a former municipality of the Municipality of Brockton, in the County of Bruce"
     ],
+    "walkerville": [
+      "Walkerville, a former municipality of the City of Windsor"
+    ],
     "wallace": [
       "Wallace, a former municipality of the Municipality of North Perth, in the County of Perth"
+    ],
+    "wallace woods": [
+      "Wallace Woods, a former municipality of the Municipality of Lakeshore, in the County of Essex"
     ],
     "wallenstein": [
       "Wallenstein, a former municipality of the Township of Wellesley, in the Regional Municipality of Waterloo"
@@ -9002,6 +9292,9 @@
     ],
     "west carleton": [
       "West Carleton, a former municipality of the City of Ottawa"
+    ],
+    "west dock": [
+      "West Dock, a former municipality of the Township of Pelee"
     ],
     "west elgin": [
       "the Municipality of West Elgin, in the County of Elgin"
@@ -9199,6 +9492,9 @@
     "woodlands": [
       "Woodlands, a former municipality of the City of Pickering, in the Regional Municipality of Durham"
     ],
+    "woodslee": [
+      "Woodslee, a former municipality of the Municipality of Lakeshore, in the County of Essex"
+    ],
     "woodstock": [
       "the City of Woodstock, in the County of Oxford"
     ],
@@ -9380,6 +9676,7 @@
     "ops": "bare alias shorter than 5 characters",
     "oro": "bare alias shorter than 5 characters",
     "oso": "bare alias shorter than 5 characters",
+    "puce": "bare alias shorter than 5 characters",
     "ross": "bare alias shorter than 5 characters",
     "tara": "bare alias shorter than 5 characters",
     "tay": "bare alias shorter than 5 characters",
