@@ -1,6 +1,6 @@
 ---
 name: ontario-expansion-prereqs
-description: "SCOPE IS 12 AREAS = 76.1% of Ontario. W0 COMPLETE. **W1 (Ottawa · Durham · Waterloo · London · Niagara) AUTHORED + MERGED 2026-09-14** — 769 verified rows in data/ (924 programs, 599 local resources), artifacts regenerated, all checks green. Owner RAISED the slice ceiling (warn 120K / fail 145K; prefix 360K/400K untouched) rather than hold back 52 verified rows: every W1 prefix fits under 400K (worst niagara 381,702), cost ≈2¢/turn for those families only, and retrieval was measured twice as costing MORE. Remaining: First Nations spine decision (owner) → TWO GATES (~$45-54, owner stop point) → ship (owner stop point) → close-out (runbook v1.15 from method items 120-137, Hamilton CMSM row). Anchors: notes/w1_session_state.md, notes/w1_runbook_items.md §137."
+description: "SCOPE IS 12 AREAS = 76.1% of Ontario. W0 COMPLETE. **W1 (Ottawa · Durham · Waterloo · London · Niagara) SHIPPED + LIVE 2026-09-14** — 769 verified rows, two gates (A: 5 new areas, B: 6 covered; $49 sticker) ship bar met after the read, one batched deploy 1c79140, wire-verified on 5 real turns (London prefix 382,554 real tokens, cascade correct). Three owner decisions that day: slice line raised 120K→145K→155K rather than hold rows back; First Nations spine exemption (3 London-area Nations); renderer truncation caps lifted (293 local rows were cut mid-sentence) WITHOUT a second gate — the next golden run is that change's gate. Remaining: runbook v1.15 close-out (method items 120-139), Hamilton CMSM row, TVCC/CSCN catchment verdicts for the Nations, canary 28 (assumes instead of asks) → F8. Next wave: W2. Anchors: notes/w1_session_state.md, notes/w1_runbook_items.md."
 metadata: 
   node_type: memory
   type: project
@@ -423,3 +423,20 @@ kept as the measured fallback if the gate degrades). Rationale and the pattern i
 `notes/w1_runbook_items.md` §137 and the block above `SIZE_FAIL_SLICE_TOKENS` in
 `scripts/validate_data.py`. **The binding number is now prefix headroom** (niagara ~18K under
 400K), not slice size; that is what reopens retrieval, per [[retrieval-cache-interaction]].
+
+## W1 SHIPPED + LIVE 2026-09-14 — the record in one place
+
+Deploy `1c79140` (gated build `045a637`; the cap-lift rode ungated by owner decision). Gate cost
+$49.29 at sticker across 9 arm files. What the read found: **5 of 7 gate-B regressions were
+assertions firing on correct answers** (71's must_not matched the denial for the second time
+since R1; acronym dots ending a regex window; a markdown link splitting a name from its
+acronym) — the [[assertion-phrasing-vs-behaviour]] rate holds. **Gate A's 834K control missed
+the guide-dog proactivity canary that the sharded arm caught** — bigger context did not mean
+more proactivity; keep this in mind when reading the next run on the un-truncated bytes.
+**Scenario 72 failed in both arms because its correction lived only in store-only `notes`** —
+a correction that is not in a served field does not exist (method item 139 rule 4).
+
+**Wire (real tokenizer) vs validator estimate:** london slice 142,036 real vs 154,447
+estimated; the estimate runs ~3.5% high on W1 content. Real London prefix 382,554 — 17.5K of
+headroom, not the 3.3K the estimate implied. Recalibrate `validate_data`'s token estimate before
+the next budget decision.

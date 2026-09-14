@@ -35,3 +35,8 @@ unfaithful register is a false convergence — see [[convergence-is-counting]] i
 its output is trusted. Take names `grep`-confirmed ABSENT and names `grep`-confirmed PRESENT and
 require the tool to get both right. The first version of this extractor reported 177 missing
 candidates and the first six spot-checked were all already carried.
+
+**Thirteenth way (2026-09-14):** the renderer's truncation cap. `COMPACT_TRUNCATE_LOCAL` cut
+293 W1 local summaries at 400 chars, 292 mid-sentence, ~41K verified tokens — and the slice-size
+projector, built to measure "through the renderer's own rules", measured through the cut and
+called the areas fitting. Size and loss are one measurement. Method item 139.
