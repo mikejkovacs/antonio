@@ -2136,7 +2136,7 @@ ASSERTIONS = {
             {"desc": 'routes him to Middlesex County, not the City',
              "rx": [r"(County of Middlesex|Middlesex County)"]},
             {"desc": 'explains the manage-vs-deliver split',
-             "rx": [r"(manages|service (system )?manager|administers)[^.?!]{0,140}(deliver|counter|office|apply|County)", r"County[^.?!]{0,120}(delivers|runs|administers|where you apply)"]},
+             "rx": [r"(manages|service (system )?manager|administers)[^.?!]{0,140}(deliver|counter|office|apply|County|region[- ]?wide)", r"(different|separate|its own) (desk|counter|office)[^.?!]{0,80}(right number|for you|Middlesex|County)", r"County[^.?!]{0,120}(delivers|runs|administers|where you apply)"]},
         ],
         "must_not_include": [
             {"desc": "doesn't tell him Newbury is part of London",

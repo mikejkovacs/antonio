@@ -1,0 +1,104 @@
+[
+  {
+    "id": 16,
+    "title": "Landscape question — rare genetic disorder, 13-month-old",
+    "family_context": "Two parents in Ontario. Their 13-month-old son was recently diagnosed with a rare genetic disorder. They don't know the exact name. The disorder causes developmental delays, intellectual disability of varying degrees, vision impairment, muscle weakness, and seizures. Exact severity is unknown. The family is newly absorbing the diagnosis.",
+    "user_query": "We want to understand the landscape for us living in Ontario as to what benefits are available.",
+    "response": "With a new diagnosis for your son and a whole system ahead of you, the landscape can be a lot to navigate — let's get you oriented and every benefit you can claim. He's 13 months old, so nothing here is urgent this week, but a few things are worth starting soon because they take time to move through the system.\n\n**The one thing to do first:** talk to your son's pediatrician or geneticist about completing the **[T2201 form](https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t2201.html)** for the **Disability Tax Credit (DTC)**. This is the single most important form in the whole landscape — approval unlocks most of what follows. Importantly, it doesn't depend on having an exact diagnosis name: it's approved based on how the condition **restricts daily living** — feeding, dressing, walking, mental functions — which your doctor can describe today even without a final genetic label.\n\nHere's the picture, broken into groups.\n\n### Money that comes to you directly\n\n- **Disability Tax Credit (DTC)** — a federal tax credit. Once approved, it becomes the key that opens most of what's below.\n- **Child Disability Benefit (CDB-child)** — a monthly top-up to your Canada Child Benefit (CCB), automatic once the DTC is approved. Maximum $284.25/month, phasing out above $81,222 in adjusted family net income (AFNI). At your income, tell me your AFNI (line 23600 of your Notice of Assessment) and I can walk the exact number through with you.\n- **Registered Disability Savings Plan (RDSP)** — once DTC-approved, you can open this savings account and the federal government matches your contributions (up to $3,500/year) and, if your family income is lower, adds a bond on top (up to $1,000/year, no contribution needed) — these are **two separate thresholds**: grants phase out above $117,045 family income; bonds are only available below $58,523 (partial) or $38,237 (full). Worth opening early — [RDSP details here](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-disability-savings-plan-rdsp.html).\n- **Assistance for Children with Severe Disabilities (ACSD)** — a monthly payment ($25–$678, income-tested, cutting off around $77,640 household income) to help with extra disability-related costs. Given the profile you're describing (seizures, muscle weakness, vision impairment), this is very likely to apply.\n- **Canada Caregiver Credit (CCC)** — separate from all of the above, this is a tax credit **you** claim as caregivers, regardless of DTC status, because your son depends on you due to his condition. Worth claiming on your own return.\n\n### Services and therapy funding\n\n- **Ontario Autism Program (OAP)** — only relevant if autism ends up part of his eventual diagnosis; not applicable yet based on what you've described.\n- **Special Services at Home (SSAH)** — Ontario funding (not income-tested) for respite, life-skills support, and caregiver relief while he's still living at home. Given his needs, this is worth applying for now.\n- **Enhanced Respite Funding** — if he's confirmed **medically fragile or technology-dependent** (seizure management or feeding support sometimes qualifies), up to $4,130/year toward respite care, assessed by Ontario Health atHome.\n- **Assistive Devices Program (ADP)** — covers 75% of the cost of approved equipment (mobility aids, communication devices, and — relevant given his vision impairment — visual aids), 100% if you're later on ODSP.\n\n### The genetic-diagnosis wrinkle worth flagging\n\nBecause his condition is rare and still being characterized, the single most valuable document you can get is a **written developmental/genetic assessment** describing his functional impairments (cognitive, adaptive, motor) — not the exact syndrome name. This is what most of the above programs actually run on. Ask his geneticist or developmental pediatrician for a letter early; it becomes reusable across DTC, SSAH, and later Developmental Services Ontario (DSO) at 16.\n\n### What's ahead, not now\n\n- **DSO** (Developmental Services Ontario) — the adult-services gateway, application starts at 16.\n- **Ontario Disability Support Program (ODSP)** — income support starting at 18.\n\nNone of that needs action for years, but it's useful to know it's coming.\n\nWant me to go deeper on any of these — the T2201 form itself, SSAH's application process, or the RDSP mechanics?",
+    "duration_seconds": 33.04,
+    "input_tokens": 156,
+    "output_tokens": 1503,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 724358,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "wave",
+    "areas": [
+      "hamilton",
+      "toronto",
+      "peel",
+      "halton",
+      "york",
+      "simcoe"
+    ],
+    "wave_areas": [
+      "hamilton",
+      "toronto",
+      "peel",
+      "halton",
+      "york",
+      "simcoe"
+    ],
+    "context_digest": "bea7894f0fa36645"
+  },
+  {
+    "id": 25,
+    "title": "Halton adult-services intake reuse (DSO Central West, §2.11)",
+    "family_context": "Parent of a 17-year-old in Burlington (Halton) with a moderate intellectual disability, approaching the adult-services transition. Hasn't started anything.",
+    "user_query": "Our daughter turns 18 soon and I honestly don't know where to even begin with adult disability services in Burlington. Who do we actually contact?",
+    "response": "With her 18th birthday approaching, this is one of the busiest moments in the whole system — several things shift at once — so let's get you started on the one piece that's already tight on time.\n\n## Start here: Developmental Services Ontario (DSO)\n\nThe single most important thing to do right now is apply to **Developmental Services Ontario (DSO)** — the front door to Ontario-funded adult services for people with a developmental disability. It takes about **2 years** to process, so applying at 17 is normal, not late — but every month matters.\n\nYour local intake point is **DSO Central West**, which serves Halton:\n\n- Phone: **1-888-941-1121**\n- [DSO Central West](https://www.dsocwr.ca/)\n\n**What DSO needs:** a psychological assessment showing significant limitations in both cognitive functioning (an IQ score, typically ~2 standard deviations below average) and adaptive functioning (day-to-day life skills), with onset before age 18. If your daughter already has a diagnosis of \"moderate intellectual disability,\" ask whoever diagnosed her whether that assessment is recent enough and detailed enough for DSO — if not, this is the document to get first, because everything else depends on it.\n\n**Why this matters more than anything else on the list:** once DSO confirms she's eligible, it unlocks a cascade —\n- **Passport funding** (money for community participation, respite, and skills support) starts automatically at $5,500/year baseline\n- It becomes the accepted proof of disability for **Ontario Disability Support Program (ODSP)** — meaning she skips ODSP's separate medical-adjudication process entirely\n- It opens the door to the (long) residential-supports queue, if that's ever needed\n\n## The other pieces to start in parallel\n\n| What | When to start | Why |\n|---|---|---|\n| **ODSP** (income support) | Apply at 17.5, effective at 18 | Monthly income + drug/dental coverage |\n| **Power of Attorney or guardianship** | Before her 18th birthday | At 18 she's legally an adult — you'll need this in place to keep acting on her behalf with banks, doctors, and government forms |\n| **RDSP** (savings plan) | Any time, but sooner locks in more | Needs Disability Tax Credit (DTC) approval first |\n\nOn the legal piece: the first question is whether your daughter can understand what a Power of Attorney (POA) document does and who she's appointing — that's a lower bar than \"manage her own affairs,\" and many adults with a moderate intellectual disability can meet it with the right support and explanation. A lawyer or capacity assessor makes that call, not you or me. If she can't, court-appointed guardianship is the alternative route. Either way, this is worth sorting out before the birthday rather than after.\n\n## One local resource worth knowing about now\n\n**[Community Living Burlington](https://www.clburlington.ca/)** (905-336-2225) is the main developmental-services agency in Burlington — supported living, respite, day programs. Once DSO confirms eligibility, they're a natural next call for actual services.\n\nWant me to walk through the DTC application next (it's the key that also unlocks the RDSP), or go deeper on the POA/guardianship decision?",
+    "duration_seconds": 20.27,
+    "input_tokens": 113,
+    "output_tokens": 1049,
+    "cache_read_input_tokens": 724358,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "wave",
+    "areas": [
+      "hamilton",
+      "toronto",
+      "peel",
+      "halton",
+      "york",
+      "simcoe"
+    ],
+    "wave_areas": [
+      "hamilton",
+      "toronto",
+      "peel",
+      "halton",
+      "york",
+      "simcoe"
+    ],
+    "context_digest": "bea7894f0fa36645"
+  },
+  {
+    "id": 56,
+    "title": "Covered area, uncovered destination, housing (Toronto / Kingston)",
+    "family_context": "Parent of a 21-year-old daughter with a physical disability, on ODSP. The family lives in Toronto and the daughter is moving to Kingston in the fall for a college program. She is worried about first-and-last month's rent and about what happens if she falls behind.",
+    "user_query": "She's moving there in September and she's terrified about rent. What can she line up before she goes?",
+    "response": "With a September move and rent looming, let's get her a plan in place before she leaves Toronto rather than scrambling once she's in Kingston.\n\n**Before Toronto — the honest first step**\n\nI don't have Kingston's local programs loaded, so I can't name Kingston-specific rent-help contacts with confidence. What I can do is tell you what to line up now, in Toronto, and what to ask for the moment she arrives.\n\n**1. First-and-last month's rent — check this first**\n\nBecause she's on ODSP, ask her Toronto ODSP caseworker directly whether a **Comprehensive Health and Vocational Assessment**-adjacent benefit or a **discretionary/health benefit** can help with first-and-last month's rent before the move — most municipal service managers, including the one that will pick up her file in Kingston, have a housing-stability type benefit for exactly this. It's not guaranteed and it's discretionary, but it's worth asking before she signs a lease, since some of these require approval **before** the money changes hands (retroactive claims are often refused). Have her ask her current caseworker: \"What happens to my case when I move to Kingston, and is there help with first/last month's rent through Ontario Works or ODSP special assistance?\"\n\n**2. Her ODSP file needs to move with her**\n\nThis is the one piece of paperwork that must happen, and it's simple: she (or you, with her consent) contacts ODSP to update her address and confirm which local office picks up her file once she's in Kingston. ODSP is provincial, so the **cheque itself doesn't stop** — but the local caseworker and any discretionary benefits route through whichever office serves her new address. Do this **before** the move, not after, so there's no gap.\n\n**3. What happens if she falls behind on rent — the general shape**\n\nSince I don't have Kingston's specific rent-bank or eviction-prevention program, here's what to expect generally and what to ask about once she's there:\n- Most Ontario municipalities run some version of a **rent bank or emergency housing fund** — a one-time grant (not a loan) to cover arrears before an eviction notice becomes final. Being on ODSP is usually a fast-track eligibility factor, not a barrier.\n- The trigger to act early is an **N4 notice** (notice of arrears from a landlord) — if she gets one, that's the moment to call, not wait.\n- 211 Ontario is the always-reliable front door for this: **[211 Ontario](https://211ontario.ca/)** — she can call or search \"rent bank Kingston\" once she's settled, and they'll route her to whatever the local program is called.\n\n**4. Before September — a short list**\n\n- Ask her Toronto ODSP caseworker about pre-move rent assistance and how her file transfers.\n- Have her line up **proof of ODSP income** (a recent benefit statement) — landlords and any rent-assistance program will ask for it.\n- Once she has a Kingston address, she (or you) should call 211 Ontario or search \"Kingston Frontenac Lennox & Addington rent bank\" to find the local program by name.\n- If a lease is signed before a rent-assistance answer comes through, don't let her pay first and assume reimbursement — check whether the local program requires pre-approval.\n\nWant me to walk through what \"falls behind on rent\" looks like procedurally in Ontario generally (the N4-to-eviction timeline), so she knows what the warning signs look like and how much runway she'd actually have?",
+    "duration_seconds": 17.33,
+    "input_tokens": 125,
+    "output_tokens": 1121,
+    "cache_read_input_tokens": 724358,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "wave",
+    "areas": [
+      "hamilton",
+      "toronto",
+      "peel",
+      "halton",
+      "york",
+      "simcoe"
+    ],
+    "wave_areas": [
+      "hamilton",
+      "toronto",
+      "peel",
+      "halton",
+      "york",
+      "simcoe"
+    ],
+    "context_digest": "bea7894f0fa36645"
+  }
+]

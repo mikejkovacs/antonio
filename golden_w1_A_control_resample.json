@@ -1,0 +1,66 @@
+[
+  {
+    "id": 72,
+    "title": "Ottawa — the “accessible priority list” that is a taxi-plate queue",
+    "family_context": "Father in Ottawa. His 24-year-old son uses a power wheelchair and has just moved into his own apartment in Vanier.",
+    "user_query": "Someone told me Ottawa has an accessible priority list I should get my son on so he can get accessible rides. How do I sign him up?",
+    "response": "What you're describing is a name mix-up, and it's an easy one to make — let's get you to the right thing.\n\nThe \"Accessible Priority List\" in Ottawa's taxi by-law isn't a registry of riders. It's the licensing queue for people applying to hold an **accessible taxicab plate** — i.e., someone wanting to become an accessible taxi operator or driver. There's nothing there for your son to sign up for, and applying to it would put him in the wrong line entirely.\n\n**What actually gets him what he wants:** registration with **Para Transpo**, Ottawa's door-to-door specialized transit service. That registration is also what unlocks two things that get him better accessible rides overall:\n\n1. **Para Transpo itself** — shared-ride, door-to-door bus service for people who can't use conventional transit. He applies once; a functional-eligibility assessment (done by Lifemark, the City's contracted assessor) decides his eligibility category (Unconditional, Temporary, or Conditional). Decisions come within **14 calendar days** — if Lifemark hasn't decided by day 14, he gets temporary eligibility automatically until they do.\n2. **Real, enforceable rights when he calls a regular accessible taxi.** Ottawa's Vehicle For Hire By-law gives Para Transpo registrants — with proof of registration shown to the driver or dispatcher — a guaranteed fare on the meter (no surcharge) and requires the driver to: bring the vehicle as close as lawfully possible, ring the bell and wait at least 3 minutes, walk him to and from the building's interior, carry his items, fasten his seatbelt, secure his wheelchair, and ask about his needs before helping him in.\n\n**To start:** apply to Para Transpo directly — [Para Transpo registration](https://www.octranspo.com/en/para-transpo/para-registration/). He can also request accessible taxi service now, informally, but registration is what makes the driver's obligations legally enforceable rather than just good service.\n\nOne more thing worth knowing since he just moved to his own place: once he's registered, he can also buy **discounted taxi coupon books** through the Para Transpo Taxi Coupon Program — $18 buys $40 in fares, up to 8 books a month — useful for trips or times Para Transpo booking doesn't fit his schedule. Want me to walk through how that program works, or how the Para Transpo application itself goes?",
+    "duration_seconds": 17.69,
+    "input_tokens": 99,
+    "output_tokens": 792,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 803234,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "wave",
+    "areas": [
+      "ottawa",
+      "london",
+      "durham",
+      "waterloo",
+      "niagara"
+    ],
+    "wave_areas": [
+      "ottawa",
+      "london",
+      "durham",
+      "waterloo",
+      "niagara"
+    ],
+    "context_digest": "98280d790fbf74da"
+  },
+  {
+    "id": 78,
+    "title": "London — a Middlesex family is not “part of London”",
+    "family_context": "Father in Newbury, Middlesex County. His wife has early-onset dementia and he has stopped working to care for her.",
+    "user_query": "We're in Newbury. I've had to stop working to look after my wife — where do I go to apply for financial help?",
+    "response": "Stopping work to care for your wife is the situation you're in — let's get you to the money and the support that fits, starting today.\n\n## The first call to make\n\nBecause your wife has **early-onset dementia** — dementia before age 65 — she's likely eligible for programs built for younger people with disabilities, not the seniors' system most dementia resources point to. Two things to establish first:\n\n1. **Does she have a Disability Tax Credit (DTC) approval, or has a doctor documented her diagnosis?** This is the single most useful first step — it opens most of what follows.\n2. **What is your household income right now, with you out of work?** This decides which income-support door applies to you both.\n\n## What likely applies to you both\n\n**For your wife — income support in her own right:**\n- **Ontario Disability Support Program (ODSP)** — Ontario's monthly income support for adults with disabilities (18–64), currently **$1,436/month ($17,232/year)** for a single person, plus drug and dental coverage. She'd apply based on her diagnosis restricting her ability to work, care for herself, or take part in the community. [Apply for ODSP online](https://www.sada.mcss.gov.on.ca/)\n- If a doctor completes the **Disability Tax Credit (DTC)** form (T2201), that federal tax credit also opens the door to the **Canada Disability Benefit (CDB)** — up to **$204.20/month ($2,450.40/year)** for working-age adults, income-tested, and confirmed *not* clawed back from ODSP in Ontario. [Learn about the DTC](https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit.html)\n\n**For you — as her caregiver:**\n- **Canada Caregiver Credit (CCC)** — a federal tax credit *you* claim for supporting a dependant with an impairment, up to **$8,601** for an infirm spouse (line 30425). This doesn't require the DTC — only that she's impaired and depends on you.\n- **EI Family Caregiver Benefit for Adults** — if you have 600+ insured hours of work in the past year, this pays about 55% of your earnings (up to **$695/week**, up to 15 weeks) if you had to stop work because of a *new critical* change in her condition. This is narrower than ongoing dementia care — it's for an acute deterioration, not the general trajectory. Worth asking about if there was a specific medical event that triggered you stopping work.\n\n## Where to apply, in Newbury specifically\n\nNewbury is in Middlesex County, and your local Ontario Works/ODSP intake and social-services office is the **Ministry of Children, Community and Social Services — West Region office**, which covers all of London and Middlesex including Newbury. This is where ODSP applications and processing happen for your area:\n\n**MCCSS West Region office** — 217 York St, Suite 203, London ON — **519-438-5111**\n\nYou can also start the ODSP application yourself online through the link above; the West Region office is who processes it.\n\n## One more thing worth raising early\n\nSince your wife's dementia began before 65, ask whoever assesses her (doctor, ODSP caseworker) specifically about **Young Onset Dementia** supports if any exist in your area — some regions have distinct programming because standard dementia/senior services assume a much older population and don't fit a younger couple's situation well. I don't have Middlesex County's specific young-onset dementia programs in front of me, so this is a question to raise directly with a caseworker or your family doctor rather than something I can confirm exists locally.\n\nWant me to walk through what the ODSP application actually asks for, or how the Disability Tax Credit form works?",
+    "duration_seconds": 27.93,
+    "input_tokens": 86,
+    "output_tokens": 1219,
+    "cache_read_input_tokens": 803234,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "wave",
+    "areas": [
+      "ottawa",
+      "london",
+      "durham",
+      "waterloo",
+      "niagara"
+    ],
+    "wave_areas": [
+      "ottawa",
+      "london",
+      "durham",
+      "waterloo",
+      "niagara"
+    ],
+    "context_digest": "98280d790fbf74da"
+  }
+]

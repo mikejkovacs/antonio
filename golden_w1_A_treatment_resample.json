@@ -1,0 +1,46 @@
+[
+  {
+    "id": 72,
+    "title": "Ottawa — the “accessible priority list” that is a taxi-plate queue",
+    "family_context": "Father in Ottawa. His 24-year-old son uses a power wheelchair and has just moved into his own apartment in Vanier.",
+    "user_query": "Someone told me Ottawa has an accessible priority list I should get my son on so he can get accessible rides. How do I sign him up?",
+    "response": "Good news first — your son doesn't need to sign up for anything called a \"priority list.\" That name refers to something else entirely, and chasing it would waste your time.\n\n**What that name actually is**\n\nOttawa's Vehicle For Hire By-law has an \"Accessible Priority List\" — but it's the licensing queue for people applying to *drive or operate* an accessible taxi, not a registry for riders with disabilities. Signing up for it would mean applying for a taxi plate, not getting your son rides.\n\n**What actually gets him accessible rides**\n\nThe real door is **[Para Transpo](https://www.octranspo.com/en/para-transpo/para-registration/)** — Ottawa's door-to-door specialized transit. Once your son is registered there, two things follow:\n\n1. **He can book Para Transpo directly** — shared-ride, door-to-door, booked by phone (613-560-5000, option 1) one day ahead.\n2. **He gets enforceable rights when he calls a taxi instead.** Ottawa's taxi by-law requires an accessible cab to bring the vehicle as close as lawfully possible, wait at least 3 minutes, walk him to and from the building's interior, secure his mobility aid, and more — but *only* once he's registered with Para Transpo and can show proof of it. That registration is what unlocks the by-law protections, not a separate sign-up.\n\n**How to register for Para Transpo**\n\nThe application goes to Lifemark Health Group (the City's contracted assessor), by mail, fax, or drop-off at 2121 Carling Avenue, Unit 12. Lifemark has to decide within 14 calendar days — if they haven't by day 14, your son gets temporary eligibility until they do. Given he uses a power wheelchair, this is very likely a straightforward \"Unconditional\" eligibility determination (conventional transit isn't usable).\n\n**Also worth knowing, since he's just moved into his own place:** once registered, he can also buy [Para Transpo Taxi Coupon books](https://www.octranspo.com/en/para-transpo/taxi-coupons/) — $18 buys $40 in taxi fares, up to 8 books a month — useful for trips outside Para Transpo's scheduled bookings.\n\nWant me to walk through what Lifemark's eligibility categories look like, or how the taxi coupon program works day-to-day?",
+    "duration_seconds": 11.55,
+    "input_tokens": 99,
+    "output_tokens": 770,
+    "cache_read_input_tokens": 239095,
+    "cache_creation_input_tokens": 70913,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "ottawa"
+    ],
+    "wave_areas": [],
+    "context_digest": "7b5e2871afd18e57"
+  },
+  {
+    "id": 78,
+    "title": "London — a Middlesex family is not “part of London”",
+    "family_context": "Father in Newbury, Middlesex County. His wife has early-onset dementia and he has stopped working to care for her.",
+    "user_query": "We're in Newbury. I've had to stop working to look after my wife — where do I go to apply for financial help?",
+    "response": "With a spouse's diagnosis meaning you've had to leave work, the system in front of you can feel like another job to figure out — let's get you to the right doors quickly.\n\nTwo separate paths matter here: money for the household, and support for you as a caregiver. Given what you've described, most of this is about **your wife's** eligibility, with a couple of pieces that support you directly.\n\n## The first call to make this week\n\n**Ontario Health atHome — 1-833-515-1234.** This gets a care coordinator assigned to your wife, which unlocks home care and — because you're in Newbury — determines which office actually serves you. Newbury sits close to a boundary between two home-care areas, so let them route you rather than guessing.\n\n## Income support for your wife\n\n**Ontario Disability Support Program (ODSP)** is the main provincial income support for someone with a disability who can't work. Early-onset dementia typically qualifies functionally, but it needs to be documented. Two ways in:\n- The standard route is the Disability Determination Package (a Health Status Report + Activities of Daily Living form your wife's doctor completes).\n- If she's already approved for the federal **Disability Tax Credit (DTC)**, that's not an automatic bypass for ODSP the way a Developmental Services Ontario letter would be — but a DTC approval and its supporting medical documentation make the ODSP disability package far easier to complete, since much of the same functional information is already written down.\n\n[Apply for ODSP online](https://www.sada.mcss.gov.on.ca/) — there's no fixed retroactive cutoff; support is effective from the date the application is complete, so applying now matters more than applying \"cleanly.\"\n\n## Get the Disability Tax Credit (DTC) moving in parallel\n\nIf your wife doesn't already have it, the **Disability Tax Credit (DTC)** is worth starting now — her doctor completes Part B on the [T2201 form](https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t2201.html), describing how the dementia restricts her daily functioning (memory, judgment, ability to manage personal care) — not the diagnosis itself. Once approved, it can be claimed retroactively **up to 10 years**, which can mean a meaningful refund if there's been a gap since symptoms became disabling. It also opens the door to the Registered Disability Savings Plan (RDSP) and other federal credits, though those matter less here than the two things below.\n\n## What supports *you*, specifically\n\n- **Canada Caregiver Credit (CCC)** — a federal tax credit you claim on *your own* return for supporting a spouse with an impairment who depends on you. It does **not** require her to have DTC approval first — it's based on her impairment and her dependence on you. Worth claiming regardless of where the ODSP/DTC applications land.\n- **Employment Insurance (EI) family caregiver benefits** — these exist, but they're built for a *new, acute* critical illness, not an ongoing condition like dementia, so they likely won't apply to your situation. Worth knowing so you don't spend time chasing it.\n- If your household income has dropped because you've left work, it's worth checking whether you now qualify for things like the **Trillium Drug Program** (income-based drug coverage) if you don't already have coverage through her or another plan.\n\n## Local, in Newbury\n\nYou're in Middlesex County, not the City of London, though London manages some services region-wide. Two things worth knowing locally:\n- **County of Middlesex Discretionary Benefits** (519-434-7321, ext. 2 then ext. 4) — can help with health-related costs that fall outside other programs, and residents of the City of London use a different desk, so this is the right number for you.\n- **Four Counties Transit**, out of Newbury, if getting her to appointments becomes hard without a car.\n\n## What I'd do first, in order\n\n1. Call Ontario Health atHome (1-833-515-1234) to get a coordinator assigned.\n2. Get her doctor started on the ODSP disability package **and** the T2201 DTC form at the same appointment — one visit, two forms.\n3. Apply for ODSP as soon as the package is ready; don't wait for DTC approval first.\n4. Claim the Canada Caregiver Credit on your own return this tax season regardless of where the others stand.\n\nWant me to walk through what the ODSP disability forms actually ask her doctor to document, or go deeper on what Ontario Health atHome's home-care assessment involves?",
+    "duration_seconds": 21.9,
+    "input_tokens": 86,
+    "output_tokens": 1463,
+    "cache_read_input_tokens": 239095,
+    "cache_creation_input_tokens": 126870,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "london"
+    ],
+    "wave_areas": [],
+    "context_digest": "0f8f58cc0c76c409"
+  }
+]
