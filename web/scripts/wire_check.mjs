@@ -45,8 +45,8 @@ const limit = Number(process.argv[2] ?? 6);
 // from 235,650 and every slice grew a little. Do not re-derive core from a share of the compact
 // prefix: since E0 the two move in opposite directions as areas are added, which is the whole
 // point of the change (notes/retrieval_design.md §10.7).
-const PREFIX_TOKENS = 737032;  // unserved compact, measured 2026-08-20 (R1)   // the unserved compact artifact, for reference only
-const CORE_TOKENS = 236197;   // measured 2026-08-20 (R1)
+const PREFIX_TOKENS = 1314612; // unserved compact, measured 2026-09-14 (W1) — past the window; reference only   // the unserved compact artifact, for reference only
+const CORE_TOKENS = 240488;   // measured 2026-09-14 (W1 ship, caps lifted)
 const near = (a, b, tol = 0.12) => b > 0 && Math.abs(a - b) / b < tol;
 
 const rows = await sql`
