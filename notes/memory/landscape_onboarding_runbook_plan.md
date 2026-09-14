@@ -1,6 +1,6 @@
 ---
 name: landscape-onboarding-runbook-plan
-description: "landscape_onboarding_runbook.md = the repeatable add method. NOW v1.14 (2026-08-20): the W0 Part 2 wave's ~45 measured items consolidated — the ABSENCE BAR block (grain·universal-service·own-site-leg·registry-currency·37% measurement), the blocked-200 body-not-status class, the critic now AUDITS ITS OWN LOOP and carries a STANDING 17-AXIS accumulating checklist across areas, quote-both-sides + timestamp-the-diff candidate handling, and two new DoD checkboxes (already-carried-elsewhere check; per-row catchment verdicts). v1.9 recovery/convergence history still holds. §4A holds the gate-scope rule."
+description: "`landscape_onboarding_runbook.md` = the repeatable add method. **✅ v1.15 (2026-09-14): W1's 139 method items folded in** — verification-is-editing as the second quality constant, the served-shape/truncation rule, the 211 stop with its replacements, client-fingerprint rotation, the grain rule for absences, First Nations spine exemption, two-gate split, paired probes. v1.9 measured 100% row recovery on a blind Halton re-run; §4A holds the gate-scope rule."
 metadata: 
   node_type: memory
   type: project
@@ -93,3 +93,15 @@ The user wanted a runbook / operating document that makes explicit every step, w
 2. **Quarantine storage mechanics into one isolated section.** The method is storage-agnostic; only a thin layer is CSV-coupled (authoring mechanics like CRLF/csv-module/round-trip, integrity *enforcement* via grep-script vs DB constraints, and "rebuild context" = run build script vs ingest/index). When we migrate CSV→DB (a format migration, not a model migration — schema.md's logical model is the durable contract), only that one section + the validation tail change. Goal: never redo the 80% that is hard-won domain judgment.
 
 Open question for draft time: one document, or portable runbook + short per-jurisdiction profile template. Refresh mode (re-verifying an existing area on cadence) ties into the deferred per-field update-cadence/runbook item already in notes/mvp_build_plan.md Phase 3 and [[layer-one-freshness-commitment]].
+
+## v1.15 (2026-09-14) — W1 close-out
+
+139 items from `notes/w1_runbook_items.md` consolidated into one changelog entry (a)–(t) plus inline
+`(v1.15)` edits in §2 (principles 13–14), §4A (budgets 120K/155K and 360K/400K; the split-by-area gate
+rule), Phase A (designation ≠ counter; regions not derivable; the postal router; aliases vs the spine; First
+Nations), Phase B (211 replaced by healthline family / three provincial registers / eSCRIBE / by-law-and-form
+leg / OHT directories; the absence bar's grain rule; fifteen-plus blocked-200 variants; client rotation;
+HTML comments; `tel:`; legal version segment; corroboration by backend; convergence as a counting claim),
+Phase C (row-level rules; verification as editing; exclusions), C2 (30 cells; grain before cell), **new
+Phase D2 — authoring to the served shape**, F (budgets, headroom), G (W1's gate read; paired probes;
+canaries; ungated changes declared), and thirteen Definition-of-Done lines.
