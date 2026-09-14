@@ -83,7 +83,13 @@ def main():
                     help="skip the API; use the calibrated chars→token factors")
     ap.add_argument("--built", action="store_true",
                     help="measure the committed artifacts on disk rather than rebuilding")
+    ap.add_argument("--write-calibration", action="store_true",
+                    help="write the exact per-artifact tok/char factors to "
+                         "scripts/fixtures/token_calibration.json for the offline estimator")
     args = ap.parse_args()
+    if args.write_calibration and args.estimate:
+        sys.stderr.write("--write-calibration needs the API (drop --estimate).\n")
+        return 2
 
     count = None if args.estimate else exact_counter()
     if count is None and not args.estimate:
@@ -103,6 +109,7 @@ def main():
     print(f"{'artifact':<22}{'chars':>10}{'tokens':>10}{'tok/char':>10}  budget")
     core_tokens = None
     slice_tokens = {}
+    calibration = {}
     # Budgets are IMPORTED from validate_data.py (canonical) rather than mirrored. They used to
     # be restated here with a "keep in sync" comment, and that comment is the whole failure mode:
     # R1 raised the slice and prefix bands and this file would have gone on reporting the old
@@ -116,6 +123,10 @@ def main():
             core_tokens = n
         elif kind == "slice":
             slice_tokens[label.removeprefix("slice ")] = n
+        if count:
+            key = label.removeprefix("slice ")
+            calibration[key] = {"tok_per_char": round(n / len(text), 5), "chars": len(text),
+                                "tokens": n}
         print(f"{label:<22}{len(text):>10,}{n:>10,}{n / len(text):>10.5f}  {verdict_for(n, warn, fail)}")
 
     # The served prefix (core + that area's slice) is what a family is actually served; nothing
@@ -127,6 +138,15 @@ def main():
             total = core_tokens + n
             print(f"{'prefix ' + slug:<22}{'':>10}{total:>10,}{'':>10}  "
                   f"{verdict_for(total, vd.SIZE_WARN_PREFIX_TOKENS, vd.SIZE_FAIL_PREFIX_TOKENS)}")
+    if args.write_calibration and calibration:
+        import datetime
+        import json
+        out = {"_measured": datetime.date.today().isoformat(),
+               "_source": "claude-sonnet-5 count_tokens via scripts/measure_context_tokens.py "
+                          "--write-calibration; read by build_alpha_context.real_tokens",
+               "factors": calibration}
+        bac.TOKEN_CALIBRATION.write_text(json.dumps(out, indent=1) + "\n", encoding="utf-8")
+        print(f"\nwrote {bac.TOKEN_CALIBRATION.relative_to(bac.ROOT)} — {len(calibration)} artifacts")
     return 0
 
 

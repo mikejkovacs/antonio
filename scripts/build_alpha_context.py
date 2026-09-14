@@ -195,13 +195,36 @@ COMPACT_TRUNCATE_LOCAL = {
 # than prose) so a new area's estimate errs high, never low.
 TOKENS_PER_CHAR = {"core": 0.3763, "slice": 0.4078, "compact": 0.3843}
 
+# ── PER-ARTIFACT CALIBRATION (2026-09-14, W1 close-out) ─────────────────────────────
+# The single "densest slice" factor above was measured on six slices in 2026-08-11 and erred
+# high by design. With eleven slices measured it over-estimates every W1 slice by 6–8%
+# (london: 152,758 estimated vs 142,041 exact), which under-reports the prefix HEADROOM — the
+# one number the budget conversation now turns on (validate_data.py, SIZE_FAIL_SLICE_TOKENS).
+# So the estimator now reads a per-artifact factor from a fixture that
+# `scripts/measure_context_tokens.py --write-calibration` refreshes from the API, and falls
+# back to the conservative factor for an artifact it has never measured (a NEW area's slice
+# still errs high, never low, until its first measurement). Re-run the calibration after any
+# served-bytes change; the fixture records when each factor was measured.
+TOKEN_CALIBRATION = ROOT / "scripts" / "fixtures" / "token_calibration.json"
 
-def real_tokens(text: str, kind: str = "slice") -> int:
+
+def _calibration() -> dict:
+    try:
+        import json
+        return json.loads(TOKEN_CALIBRATION.read_text(encoding="utf-8")).get("factors", {})
+    except (OSError, ValueError):
+        return {}
+
+
+def real_tokens(text: str, kind: str = "slice", slug: str = None) -> int:
     """Estimated REAL tokens for a rendered artifact — measured factor, not chars/4.
-    `kind` is 'core', 'slice' or 'compact'. Accurate to about +0/+6% against the exact
-    count (see TOKENS_PER_CHAR); `scripts/measure_context_tokens.py` gets the exact number
-    from the API when a run needs one."""
-    return int(round(len(text) * TOKENS_PER_CHAR[kind]))
+    `kind` is 'core', 'slice' or 'compact'; `slug` names the artifact ('core', 'compact' or an
+    area slug) so a per-artifact measured factor is used when one exists. Falls back to the
+    conservative per-kind factor (errs high, never low). `scripts/measure_context_tokens.py`
+    gets the exact number from the API when a run needs one."""
+    key = slug or (kind if kind in ("core", "compact") else None)
+    factor = _calibration().get(key, {}).get("tok_per_char") if key else None
+    return int(round(len(text) * (factor or TOKENS_PER_CHAR[kind])))
 
 
 def header(title: str) -> str:
@@ -1200,7 +1223,7 @@ def write_slices(outdir: Path) -> list:
         text = build_slice(slug)
         path = outdir / SLICE_FILENAME.format(slug=slug)
         path.write_text(text, encoding="utf-8")
-        written.append((slug, path, len(text), real_tokens(text, "slice")))
+        written.append((slug, path, len(text), real_tokens(text, "slice", slug)))
     return written
 
 

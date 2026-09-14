@@ -225,11 +225,13 @@ SIZE_WARN_CORE_TOKENS = 280_000
 # ── 145K → 155K, same day (owner decision 2026-09-14, second): the renderer's 400-char cap on
 # local summaries was cutting 293 W1 rows mid-sentence (notes/w1_decision_local_summary_cap.md).
 # Lifting it puts ~41K verified tokens back into the slices (and ~1.7K into core, which carried
-# eight cut rows of its own); london lands at 154,447. The prefix line is STILL untouched —
-# london's served prefix is 396,694, 3.3K under 400K — and that 3.3K is now the number every
-# future depth pass on london must clear first. It will not clear one. The next London depth
-# pass is where the trim proposal or per-query retrieval on the requirements/evidence block
-# stops being theoretical.
+# eight cut rows of its own). Measured EXACT after the lift (count_tokens, and 382,554 on the
+# wire): london 142,041, served prefix 382,529 — 17.5K under 400K. (This comment first carried
+# 154,447 / 396,694: the old single-factor estimate, which erred 7.5% high; the estimator now
+# reads per-artifact factors from scripts/fixtures/token_calibration.json.) That 17.5K is the
+# number every future depth pass on london must clear first — roughly one small pass. After
+# that, the trim proposal or per-query retrieval on the requirements/evidence block stops being
+# theoretical.
 SIZE_FAIL_SLICE_TOKENS = 155_000  # reopens per-query retrieval inside an area
 SIZE_WARN_SLICE_TOKENS = 120_000
 
@@ -741,7 +743,7 @@ def check_shard_classification():
     # which the COVERAGE INDEX stopped serving on 2026-08-11 (see coverage_index's docstring)
     # and which the wave tracker still wants. Reported here, not in the prompt.
     core_text = bac.build_core()
-    core_tok = bac.real_tokens(core_text, "core")
+    core_tok = bac.real_tokens(core_text, "core", "core")
     area_counts = bac.area_row_counts()
     lines = [f"SHARDING — core {core_tok:,} real tokens "
              f"({100.0 * core_tok / SIZE_FAIL_CORE_TOKENS:.0f}% of the {SIZE_FAIL_CORE_TOKENS:,} "
@@ -755,7 +757,7 @@ def check_shard_classification():
                         f">{SIZE_FAIL_CORE_TOKENS:,}) — core is flat in geography by construction, so "
                         f"this is federal/provincial depth growing. Budget it deliberately.")
     for slug in shard_classify.area_slugs():
-        n = bac.real_tokens(bac.build_slice(slug), "slice")
+        n = bac.real_tokens(bac.build_slice(slug), "slice", slug)
         c = area_counts[slug]
         lines.append(f"SHARDING — slice {slug}: {n:,} real tokens "
                      f"({100.0 * n / SIZE_FAIL_SLICE_TOKENS:.0f}% of the {SIZE_FAIL_SLICE_TOKENS:,} "

@@ -1,0 +1,71 @@
+{
+ "_measured": "2026-09-14",
+ "_source": "claude-sonnet-5 count_tokens via scripts/measure_context_tokens.py --write-calibration; read by build_alpha_context.real_tokens",
+ "factors": {
+  "core": {
+   "tok_per_char": 0.37357,
+   "chars": 643761,
+   "tokens": 240488
+  },
+  "hamilton": {
+   "tok_per_char": 0.39343,
+   "chars": 277684,
+   "tokens": 109249
+  },
+  "toronto": {
+   "tok_per_char": 0.3847,
+   "chars": 124880,
+   "tokens": 48041
+  },
+  "ottawa": {
+   "tok_per_char": 0.3881,
+   "chars": 205476,
+   "tokens": 79745
+  },
+  "peel": {
+   "tok_per_char": 0.38044,
+   "chars": 211214,
+   "tokens": 80355
+  },
+  "halton": {
+   "tok_per_char": 0.38518,
+   "chars": 124931,
+   "tokens": 48121
+  },
+  "york": {
+   "tok_per_char": 0.37755,
+   "chars": 248597,
+   "tokens": 93859
+  },
+  "simcoe": {
+   "tok_per_char": 0.40333,
+   "chars": 281379,
+   "tokens": 113489
+  },
+  "london": {
+   "tok_per_char": 0.37504,
+   "chars": 378731,
+   "tokens": 142041
+  },
+  "durham": {
+   "tok_per_char": 0.38066,
+   "chars": 312848,
+   "tokens": 119090
+  },
+  "waterloo": {
+   "tok_per_char": 0.38299,
+   "chars": 329566,
+   "tokens": 126222
+  },
+  "niagara": {
+   "tok_per_char": 0.392,
+   "chars": 354934,
+   "tokens": 139135
+  },
+  "compact": {
+   "tok_per_char": 0.38358,
+   "chars": 3427252,
+   "tokens": 1314612
+  }
+ }
+}
