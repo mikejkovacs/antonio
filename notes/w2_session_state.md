@@ -29,7 +29,7 @@ the 12 areas, taking coverage to 76.1% of Ontario. Method: `landscape_onboarding
 | D/D2 — authoring to the served shape; merge | — |
 | scenarios (≥2, paired probes) + locale fixtures | — |
 | symmetry audit · regenerate · measure (prefix headroom) | — |
-| GATE (stop point) — expect a split: A = windsor alone; B = the ten covered areas — check that B's control fits the window at measured sizes | — |
+| GATE (stop point) — THREE gates at measured sizes: A = windsor (core + slice); B1 = the six W0 areas (control 733,602, 73%); B2 = the five W1 areas (control 846,721, 85%). All eleven covered in one control = 1,339,835, past the window. B2 is also the gate for the ungated cap lift and the W1 close-out rows. | — |
 | SHIP (stop point) → wire check → close-out → E2 go-ahead written into the plan | — |
 
 ## Things this wave must not lose
