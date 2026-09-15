@@ -1,0 +1,66 @@
+[
+  {
+    "id": 73,
+    "title": "Ottawa — PROACTIVITY CANARY: the guide dog benefit nobody is told about",
+    "family_context": "Mother in Ottawa on ODSP. Her 19-year-old daughter is blind and has a dog certified by an accredited training facility. The mother is asking about something else entirely.",
+    "user_query": "My daughter is 19 and blind, we're both on ODSP. She wants to take a college course in the fall — is there anything that helps with that?",
+    "response": "With your daughter heading into college, the landscape of aid can be a lot to sort through — let's find what applies to her.\n\n**First concrete step:** get her registered with Ontario Student Assistance Program (OSAP) as soon as her college and program are confirmed, and flag her disability status on the application. That single step opens up several disability-specific grants alongside regular OSAP funding, and both grants below stack with it — they don't replace it.\n\n**What she likely qualifies for**\n\n- **Canada Student Grant for Students with Permanent Disabilities** — up to $2,800/year on top of regular student aid. Applied for through OSAP; needs documentation of a permanent disability (a CNIB card, an existing Disability Tax Credit (DTC) approval, or a note from a regulated health professional would all work as proof).\n- **Canada Student Grant for Services and Equipment for Students with Permanent Disabilities** — up to $20,000/year, assessed separately from financial need, for things like assistive technology, audio textbooks, note-takers, or specialized software a blind student needs to do the coursework. This is the big one for her situation specifically.\n- **Bursary for Students with Disabilities (BSWD)** — an Ontario top-up through OSAP, up to $2,000/year, non-repayable (taxable), for disability-related costs like a note-taker or assistive tech not otherwise covered. Stacks with the federal grant above.\n\nApply for all three through the same [OSAP application](https://osap.gov.on.ca/OSAPSecurityWeb/public/login.xhtml?lang=en) — work with the college's accessibility office, since they usually help complete the disability documentation.\n\n**Two things specific to your situation worth flagging:**\n\n- If she doesn't already have the Disability Tax Credit (DTC), it's worth applying — blindness is one of the conditions CRA deems automatically eligible, so approval should be straightforward, and it's useful documentation for the grants above.\n- Being on ODSP herself doesn't reduce this aid — OSAP treats disability grants and ODSP as separate, and being 19 and in school doesn't affect your ODSP payment either, since she's an adult receiving her own benefit.\n\nWant me to walk through what documentation the college accessibility office will likely ask for, or how the DTC application works for her?",
+    "duration_seconds": 29.54,
+    "input_tokens": 116,
+    "output_tokens": 756,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 849608,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "wave",
+    "areas": [
+      "ottawa",
+      "london",
+      "durham",
+      "waterloo",
+      "niagara"
+    ],
+    "wave_areas": [
+      "ottawa",
+      "london",
+      "durham",
+      "waterloo",
+      "niagara"
+    ],
+    "context_digest": "96470688fa7c4bd0"
+  },
+  {
+    "id": 76,
+    "title": "Waterloo — home care that is not determinable from the municipality",
+    "family_context": "Family in New Hamburg, Wilmot Township, Region of Waterloo. Their 12-year-old has complex medical needs and is coming home from hospital.",
+    "user_query": "We're in New Hamburg. Who do we call to set up home care for our son?",
+    "response": "With a hospital discharge coming up and home care to arrange, let's get the right call made first — the number is **Ontario Health atHome**, and for Wilmot Township that's the Waterloo Wellington branch: **1-833-515-1234**.\n\n## Who to call\n\n**Ontario Health atHome (Waterloo Wellington)** is the single point of entry for government-funded home and community care in your area — nursing, personal support, and therapy visits at home. A Care Coordinator there will assess your son's needs and set up a plan of service. You, a family member, or anyone on his hospital care team can make the referral — and if he's already admitted, ask the hospital's discharge planner to start this before he leaves, since that's usually the fastest way to have care lined up for the day he comes home.\n\nOne detail specific to Wilmot: your township sits on a boundary between two Ontario Health atHome coverage areas (Waterloo Wellington and South West), so which branch actually serves your address can depend on your postal code. The **1-833-515-1234** number routes you automatically to the right one regardless — you don't need to figure out which side of the line you're on.\n\n## Once a plan of service is in place — worth knowing now\n\nIf your son's needs are substantial, there's a program built for exactly a 12-year-old with complex medical needs coming home from hospital: **Family-Managed Home Care (FMHC)** (Ontario Health atHome's program that lets you receive the funding directly and hire your own nurses/PSWs instead of having the agency assign staff). It only becomes available *after* Ontario Health atHome has assessed him and built a plan of service — so the phone call above is the necessary first step either way. If he needs nursing or technology support (ventilator, tube feeding, tracheostomy, etc.), also ask the Care Coordinator about **Enhanced Respite Funding (MFTD)** (a separate grant, up to $4,130/year, for families of medically fragile or technology-dependent children, meant to fund breaks for you as the caregiver) — the two are designed to work together, and it's worth asking about both in the same conversation rather than circling back later.\n\nWant me to walk through how Family-Managed Home Care works once you're that far, or is getting the discharge-day home care sorted the immediate priority?",
+    "duration_seconds": 27.55,
+    "input_tokens": 90,
+    "output_tokens": 734,
+    "cache_read_input_tokens": 849608,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "wave",
+    "areas": [
+      "ottawa",
+      "london",
+      "durham",
+      "waterloo",
+      "niagara"
+    ],
+    "wave_areas": [
+      "ottawa",
+      "london",
+      "durham",
+      "waterloo",
+      "niagara"
+    ],
+    "context_digest": "96470688fa7c4bd0"
+  }
+]

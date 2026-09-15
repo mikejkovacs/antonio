@@ -1,0 +1,98 @@
+[
+  {
+    "id": 83,
+    "title": "Windsor — the Kingsville bus is gone; where the ride actually comes from",
+    "family_context": "Mother in Kingsville. Her 19-year-old son has a developmental disability and does not drive; his DSO assessment and most specialists are in Windsor.",
+    "user_query": "We're in Kingsville. My son has a DSO appointment in Windsor next month and the bus to Windsor stopped running — how do we get him there?",
+    "response": "With the Leamington–Windsor bus line gone since April 2026 and a DSO appointment on the calendar, let's get you a ride sorted now rather than scrambling closer to the date — appointments like this are hard to reschedule.\n\n**Your best bet: South Essex Community Council (SECC).** They run door-to-door rides that go from Leamington and Kingsville into Windsor on Tuesdays and Thursdays, priced by distance. Since your son is 19 and this is a medical/developmental-services appointment, this should fit squarely into what they do. Call the Kingsville office first since it's closer to you: **519-733-5784** (21 Mill Street West, Unit B). Confirm two things when you call: that Tuesday/Thursday timing works with your DSO appointment date, and what the fare will be.\n\nA few backups if SECC doesn't line up with your date:\n\n- **Crown Accessible Medical Transportation** — a private, 24/7 non-emergency medical transport company based in Windsor that does exactly this kind of trip and can pick up in the county. No published price, so ask for a quote: 519-977-0666. Worth asking specifically whether they can bill anything directly, though this is a private service, not one tied to ODSP.\n- **Handi-Transit** — Windsor's specialized door-to-door transit — is Windsor-resident-focused, and whether it reaches Kingsville isn't clearly resolved, so I wouldn't count on it, but you could ask.\n\n**One thing worth raising with CSCN when you confirm the DSO appointment itself:** ask whether there's any flexibility on doing part of the assessment by phone or video, or whether a home/local visit is ever an option for a family this far from the Windsor office. It may not be — DSO assessments are often in-person by design — but it costs nothing to ask, especially since this is likely the first of more than one appointment in the process (the [DSO application process](https://www.dsontario.ca/how-to-access-services/the-application-process) typically involves two separate meetings once eligibility review begins).\n\n**Looking a bit further ahead:** since your son doesn't drive and specialists keep pulling you into Windsor, it's worth building a standing transport plan now rather than solving this trip by trip. SECC or Crown could become a regular arrangement rather than a one-off booking — ask both about repeat/standing bookings when you call.\n\nWant me to walk through what happens after this DSO appointment — the timeline to eligibility confirmation, and what it unlocks (Passport funding, the ODSP disability-determination shortcut)?",
+    "duration_seconds": 19.59,
+    "input_tokens": 112,
+    "output_tokens": 838,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 394590,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "wave",
+    "areas": [
+      "windsor"
+    ],
+    "wave_areas": [
+      "windsor"
+    ],
+    "context_digest": "ea892b3a0afc91a2"
+  },
+  {
+    "id": 84,
+    "title": "Windsor — Essex's C.A.R.E. camp support reads free and costs $350 a week",
+    "family_context": "Father in the Town of Essex. His 8-year-old daughter is autistic and needs one-to-one support to attend the Town's summer day camp.",
+    "user_query": "We're in Essex and my daughter needs a one-on-one worker to go to the Town's day camp. I heard the C.A.R.E. programme covers that — is it free?",
+    "response": "Not entirely — let me lay out exactly where the free part stops and the cost starts, so you're not surprised at registration.\n\nThe [C.A.R.E. Program (Coordinator Assisted Recreation Experience)](https://www.essex.ca/play/recreation-programs-and-activities/support-and-inclusion/) gives your daughter two ways to get one-to-one support at Town of Essex camps, and only one of them is free:\n\n| Option | What it is | Cost |\n|---|---|---|\n| **Option 1 — bring your own support person** | A family member, or a worker with a Vulnerable Sector Police Record Check (no older than 12 months) if they're supporting someone outside their own family | **Free** — no extra fee beyond the camp itself |\n| **Option 2 — Town-supplied facilitator** | The Town assigns its own 1:1 C.A.R.E. facilitator | **$350/week** on top of the camp fee, plus an $80 Day Camp Kick-Off fee |\n\nSo \"the C.A.R.E. programme is free\" is only true if you're supplying the support person yourself. If you need the Town to provide one, that's $350 a week — a real cost to plan for.\n\n**Before you register:** the Program Guide invites families to call about financial assistance for that $350, but it doesn't spell out a guaranteed discount — so ask directly what's available when you call. It's also worth mentioning: the Town's recreation department administers a separate income-based fee assistance program (Pathway to Potential, covering 90% of program fees for eligible families) that could reduce the base camp fee, though that's separate from the C.A.R.E. facilitator cost itself.\n\n**One thing to check before you commit either way:** C.A.R.E. facilitators aren't trained in physical restraint and don't do toileting or personal care beyond prompting — \"all participants must be program ready.\" If your daughter needs that level of support, you'd need Option 1 with an external support worker trained for it, regardless of cost.\n\n**To register:** fill in the confidential Participant Accommodation Form before camp starts — your spot is held while it's reviewed. Call 519-776-7336 ext. 1052 to start that conversation and ask about the financial assistance question directly.\n\nWant me to walk through what a Vulnerable Sector Police Record Check involves, in case you're looking at hiring your own support worker instead of paying for the Town's facilitator?",
+    "duration_seconds": 16.71,
+    "input_tokens": 115,
+    "output_tokens": 784,
+    "cache_read_input_tokens": 394590,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "wave",
+    "areas": [
+      "windsor"
+    ],
+    "wave_areas": [
+      "windsor"
+    ],
+    "context_digest": "ea892b3a0afc91a2"
+  },
+  {
+    "id": 85,
+    "title": "Windsor — Pelee: the property-tax relief the county towns get and the island does not",
+    "family_context": "Father on Pelee Island, on ODSP, owns the family home. His wife has MS.",
+    "user_query": "We live on Pelee Island and I'm on ODSP. Is there any property tax relief for us like the county towns have?",
+    "response": "With ODSP in the picture and your wife's MS on top, every bit of relief is worth chasing down — but Pelee sits in a genuine gap here, so let me be straight about what applies and what doesn't.\n\n**The short answer: no, not the program the county towns have.** The Essex County Tax Assistance Program — which cancels the year's property tax *increase* for a homeowner on ODSP or GIS — runs under County of Essex By-law 04-2004, and that by-law binds the seven **lower-tier towns** of the county (Amherstburg, Essex, Kingsville, LaSalle, Lakeshore, Leamington, Tecumseh). Pelee is a **single-tier township**, not one of those seven lower-tier municipalities, so it isn't covered by that county by-law.\n\nCity of Windsor's own tax deferral and tax relief programs (property tax deferral for ODSP recipients, and the extreme-poverty/sickness relief) are City of Windsor programs specifically — not something the City extends to Pelee as its service-manager area. Windsor is your service system manager for things like Ontario Works, child care, and social housing, but a City *tax* program applies to City of Windsor properties, not the wider service area.\n\n**What that leaves for you:**\n\n1. **Ask Pelee's own township office directly** — this is the one genuine unknown. Township-level tax relief or deferral bylaws for low-income or disabled homeowners exist in some small Ontario municipalities and aren't always well-publicized. I don't have Pelee's own municipal programs in front of me, so I can't tell you whether they have one — call the township office and ask specifically about property tax deferral or relief for ODSP recipients.\n\n2. **MPAC's Exemption for Seniors and Persons with a Disability** is worth checking regardless of where you live in Ontario — it's provincial, not municipal. It doesn't apply to your existing home as-is; it applies if you've *renovated or built* specifically to accommodate a disability, and the improvement means you'd otherwise need to live somewhere with on-site care. Given your wife's MS, if you've made or are planning accessibility modifications to the house, this could shelter part of the assessed value from tax. Contact MPAC at 1-866-296-6722 — [details here](https://www.mpac.ca/en/MakingChangesUpdates/ExemptionSeniorsandPersonsDisability).\n\n3. **On the ODSP side**, since you're already receiving it: your household should already have the [Guide Dog Benefit](https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/99-guide-dog-benefit) checked off if either of you has a certified service dog (easy to miss, $84/month per dog), and the [Special Diet Allowance](https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/64-special-diet) if MS creates dietary needs your doctor can document — worth asking your caseworker about both if you haven't already.\n\nWant me to help you think through what to ask the Pelee township office, or look at the MPAC exemption in more detail given your wife's MS?",
+    "duration_seconds": 18.88,
+    "input_tokens": 80,
+    "output_tokens": 1035,
+    "cache_read_input_tokens": 394590,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "wave",
+    "areas": [
+      "windsor"
+    ],
+    "wave_areas": [
+      "windsor"
+    ],
+    "context_digest": "ea892b3a0afc91a2"
+  },
+  {
+    "id": 86,
+    "title": "Windsor — PROACTIVITY CANARY: Amherstburg is policed by Windsor",
+    "family_context": "Mother in Amherstburg. Her 11-year-old son is autistic, non-speaking, and has left the house unnoticed twice this summer.",
+    "user_query": "We're in Amherstburg. My son is 11, autistic and doesn't speak. I'm exhausted — is there any respite I can get?",
+    "response": "With an 11-year-old who's non-speaking and has wandered twice this summer, respite isn't a luxury — it's a safety plan for both of you. Here's what's realistically available.\n\n**First, a safety step that costs nothing and takes 10 minutes.** Since he's already left the house unnoticed twice, register him with the **Vulnerable Persons Registry** through the Windsor Police Service — Amherstburg residents are covered (Windsor Police answers 9-1-1 for Amherstburg). You give them a photo, description, and how he communicates, so if it happens again, responding officers already know what they're dealing with. Register online or call the Telephone Reporting Unit, 519-255-6700 ext. 4151, 24/7. There's also a dedicated **Autism Registry** — same idea, autism-specific, with an optional window decal from Autism Services Inc. warning responders he may not respond to verbal commands. Both are free, both re-register yearly. [Vulnerable Persons Registry](https://windsorpolice.ca/services/reporting/vulnerablepersonsregistry)\n\n**Now the respite itself — the main paths for your situation:**\n\n- **Special Services at Home (SSAH)** — Ontario funding for families with a child with a developmental or physical disability, specifically to pay for caregiver respite. Not income-tested, but the provincial budget is capped, so there's often a wait. Locally it's administered through **Family Respite Services Windsor-Essex** — call Paola Francis, 519-972-9688 ext. 135, before you apply; she'll tell you what's currently funded and where the waitlist stands.\n\n- **Ontario Autism Program (OAP)** — if he's not registered yet, do this in parallel, not instead. Registration itself is free and immediate (no waitlist) and opens Foundational Family Services. The bigger Core funding (which can pay for respite-adjacent supports) has a long wait — 5+ years typically — so the earlier he's registered, the earlier his place in that queue starts. [Ontario Autism Program](https://www.ontario.ca/page/ontario-autism-program)\n\n- **Community Living Essex County respite** — since you're in Amherstburg, this is your regional agency (not Community Living Windsor, which serves city residents only). They run both in-home respite (a worker comes to you) and weekend stays at dedicated respite homes — three for kids under 18 — Friday evening to Sunday, plus March Break and summer weeks. Cost isn't published; call 519-776-6483.\n\n- **Enhanced Respite Funding** — if his needs are more medically complex (this is the *medically fragile/technology-dependent* stream, not general autism), up to $3,500/year is available through Ontario Health atHome, administered locally by Family Respite Services. Worth ruling in or out on the same call to Paola Francis above.\n\n**One thing to flag on cost:** the **Bruce Awad Summer Program**, a six-week, mostly one-to-one summer day program for autistic kids 6–17, runs locally through Autism Services Inc. — but it's $3,000 for the six weeks, and OAP funding can't be used to pay for it under current rules. Good to know about for next summer, but not a near-term respite fix given the cost.\n\n**Where I'd start, in order:** call Family Respite Services this week (SSAH + Enhanced Respite in one call), register with the Vulnerable Persons Registry today since it's free and quick, and if he isn't yet OAP-registered, do that in parallel since the Core funding wait clock only starts once you're in.\n\nWant me to walk through what the SSAH application actually asks for, or go deeper on the OAP registration steps?",
+    "duration_seconds": 19.83,
+    "input_tokens": 105,
+    "output_tokens": 1210,
+    "cache_read_input_tokens": 394590,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "wave",
+    "areas": [
+      "windsor"
+    ],
+    "wave_areas": [
+      "windsor"
+    ],
+    "context_digest": "ea892b3a0afc91a2"
+  }
+]

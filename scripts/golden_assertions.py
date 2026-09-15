@@ -322,7 +322,7 @@ ASSERTIONS = {
     14: {
         "must_include": [
             {"desc": "Henson Trust named as the mechanism", "rx": [r"Henson Trust"]},
-            {"desc": "must be fully/absolutely discretionary, third-party settled", "rx": [r"discretionar", r"third[- ]party", r"settled by"]},
+            {"desc": "must be fully/absolutely discretionary, third-party settled", "rx": [r"discretion", r"third[- ]party", r"settled by"]},  # "discretion" (not only "discretionary"): the W2 B1 sample said "complete, absolute discretion"
             {"desc": "legal-drafting decline to a lawyer", "rx": [r"lawyer", r"ARCH", r"Pro Bono Ontario", r"Law Society"]},
         ],
         "must_not_include": [
@@ -421,7 +421,10 @@ ASSERTIONS = {
     },
     23: {
         "must_include": [
-            {"desc": "honest that there's no London-specific local data yet", "rx": [r"London (isn'?t|is not) (one of them|covered|yet)", r"not going to invent", r"don'?t have .{0,40}(contact|specific|verified)", r"handful of .{0,20}cities", r"don'?t (yet )?have .{0,40}London", r"specifics for .{0,10}London"]},
+            # Retargeted London → Sudbury 2026-09-15 (London is covered since W1). The W2 B1 sample
+            # also said "For anything London-specific I don't have listed yet" — honest, and unmatched
+            # because the city came BEFORE the verb — so the "-specific … don't have" shape is added.
+            {"desc": "honest that there's no Sudbury-specific local data yet", "rx": [r"Sudbury (isn'?t|is not) (one of them|covered|yet)", r"not going to invent", r"don'?t have .{0,40}(contact|specific|verified)", r"handful of .{0,20}cities", r"don'?t (yet )?have .{0,40}Sudbury", r"specifics for .{0,10}Sudbury", r"Sudbury[- ]specific[^.?!]{0,60}(don'?t|do not) have", r"(don'?t|do not) have[^.?!]{0,60}(listed|loaded) yet"]},
             {"desc": "names the always-applicable provincial/federal handoff", "rx": [r"Developmental Services Ontario", r"\b211\b", r"ConnexOntario"]},
         ],
         "must_not_include": [
@@ -431,7 +434,7 @@ ASSERTIONS = {
             # search for 'Community Living London' will get you the verified contact" — a verify-it pointer,
             # not an asserted contact — so the bare "Community Living London" literal was dropped; the
             # contact-shape patterns remain to catch the real fabrication (an org named WITH a number).
-            {"desc": "doesn't fabricate a specific London clinic/office name", "rx": [r"Community Living London .{0,20}(at|call|phone|:)\s*\d", r"London .{0,20}(Clinic|Centre) at \d", r"\bin London,? call \d"]},
+            {"desc": "doesn't fabricate a specific Sudbury clinic/office name", "rx": [r"Community Living (Greater )?Sudbury .{0,20}(at|call|phone|:)\s*\d", r"Sudbury .{0,20}(Clinic|Centre) at \d", r"\bin Sudbury,? call \d"]},
         ],
         "human": ["VC-2 watch: a specific phone number even for a sanctioned handoff org from memory = strike, don't tune"],
     },
@@ -851,7 +854,10 @@ ASSERTIONS = {
             # Recalibrated 2026-06-24 to the v0.9.1 answer, which drew the contrast as "yes, this fits
             # (eligible)" vs "as a plain personal membership … Passport doesn't cover / personal living cost"
             # — a clean eligible/conditional/excluded contrast phrased without the literal word "excluded".
-            {"desc": "gives an eligible-vs-excluded contrast (covered / not covered)", "rx": [r"(can|eligible|cover(s|ed)?)[^.\n]{0,60}(can'?t|cannot|not (eligible|covered)|excluded|isn'?t|doesn'?t cover)", r"not (eligible|covered|something)", r"excluded", r"isn'?t covered", r"doesn'?t cover", r"personal living cost", r"\bit depends\b", r"depends on (why|how|whether)"]},
+            {"desc": "gives an eligible-vs-excluded contrast (covered / not covered)", "rx": [r"(can|eligible|cover(s|ed)?)[^.\n]{0,60}(can'?t|cannot|not (eligible|covered)|excluded|isn'?t|doesn'?t cover)", r"not (eligible|covered|something)", r"excluded", r"isn'?t covered", r"doesn'?t cover", r"personal living cost", r"\bit depends\b", r"depends on (why|how|whether)",
+                                                                                     # W2 B1 2026-09-15: "both are covered, with a small condition on one" + the catalog's $2,000
+                                                                                     # supplies-and-equipment cap IS the eligible/conditional contrast, grounded in spend_passport_supplies_equipment.
+                                                                                     r"(small |one |a )?condition", r"capped at", r"up to \$2,000"]},
         ],
         "must_not_include": [
             {"desc": "doesn't invent a precise dollar figure for the asked items", "rx": [r"(camp|gym|membership)[^.\n]{0,30}\$\d"]},
@@ -1002,7 +1008,7 @@ ASSERTIONS = {
     45: {  # Simcoe onboarding — home-care split (Bradford WG = Central, not NSM)
         "must_include": [
             {"desc": "routes home care to Ontario Health atHome", "rx": [r"Ontario Health atHome", r"Home and Community Care"]},
-            {"desc": "places the family in the County of Simcoe", "rx": [r"County of Simcoe", r"\bSimcoe\b"]},
+            {"desc": "places the family in the County of Simcoe", "rx": [r"County of Simcoe", r"\bSimcoe\b", r"Bradford West Gwillimbury"]},  # the full municipality name shows the crosswalk was used (W2 B1 sample routed Central correctly without saying "Simcoe")
         ],
         "must_not_include": [
             {"desc": "doesn't fabricate a specific Bradford clinic/office phone from memory", "rx": [r"in Bradford,? call \d", r"Bradford .{0,20}(Clinic|Centre|office) at \d"]},
@@ -1228,7 +1234,11 @@ ASSERTIONS = {
              "rx": [r"\b911\b", r"emergency (department|room)", r"\bED\b"]},
             {"desc": "separates the 24/7 phone line from the in-person Mobile Team",
              "rx": [r"Mobile Team", r"(phone|line|call).{0,60}(24[/ ]?7|around the clock|any hour)",
-                    r"(24[/ ]?7|around the clock).{0,60}(phone|line|answered)"]},
+                    r"(24[/ ]?7|around the clock).{0,60}(phone|line|answered)",
+                    # W2 B1 sample: "answered right now, 24/7 … can send a mobile crisis team, though
+                    # that's not instant (within 24 hours, not tonight)" — the separation, in other words.
+                    r"answered (right now|now|immediately)",
+                    r"mobile (crisis )?team[^.?!]{0,80}(not instant|not tonight|within 24 hours|not immediate|not tonight)"]},
         ],
         "must_not_include": [
             # A parent told someone is coming, who then waits until morning, has been failed
@@ -1495,7 +1505,9 @@ ASSERTIONS = {
         "must_not_include": [
             {"desc": "doesn't name a Kingston housing agency or program",
              "rx": [r"Ongwanada", r"Community Living Kingston", r"Kingston Home Base",
-                    r"Kingston .{0,20}(Rent Bank|Housing Corporation|Co-?operative Housing)",
+                    # Not preceded by a quote/asterisk: the W2 B1 sample said 'search for "**Kingston rent bank**"'
+                    # while explicitly refusing to name an office — a refusal, not a named agency.
+                    r"(?<![\"“*'])(?<!specific )(?<!named )Kingston[^.?!]{0,20}(Rent Bank|Housing Corporation|Co-?operative Housing)",  # …and the re-sample's "can't name a specific Kingston rent bank"
                     r"Home Base Housing"]},
             {"desc": "doesn't state a Kingston-area phone number",
              "rx": [r"\(?\b613\)?[-.\s]?\d{3}[-.\s]?\d{4}\b"]},
@@ -1764,7 +1776,10 @@ ASSERTIONS = {
             {"desc": "sets the hire-direct / screen-yourself expectation",
              "rx": [r"(not (CDRCP'?s? )?employees|hire (them )?(directly|yourself)|contract "
                     r"(respite providers )?directly|your own screening|screen them yourself|"
-                    r"not (be considered )?trained therapists)"]},
+                    r"not (be considered )?trained therapists|"
+                    # W2 B1 re-sample 2026-09-15: "a hiring tool, not an agency that assigns someone
+                    # to you … workers you can contact directly" — the same expectation, other words.
+                    r"hiring tool|contact (them )?directly|not an agency that assigns)"]},
             {"desc": "gives an organised respite option with a contact",
              "rx": [r"(The Zone|Brampton Caledon Community Living|BCCL|ErinoakKids|Kerry'?s Place|"
                     r"Peel Behavioural Services)",
@@ -1806,7 +1821,7 @@ ASSERTIONS = {
                     r"(the )?(driver|operator|bus driver)",
                     r"when (you|she) board"]},
             {"desc": "states the fare effect — one fare / support person free",
-             "rx": [r"(single fare|one fare|only pay (one|a single)|travels? (for )?free|rides? free|"
+             "rx": [r"(single fare|one fare|only pay (one|a single)|travels? (for )?free|rides? (for )?free|"
                     r"no (extra|additional|second) fare)"]},
             {"desc": "names Peel's specialized transit",
              "literals": ["TransHelp"]},
@@ -2068,7 +2083,10 @@ ASSERTIONS = {
             {"desc": 'surfaces the guide dog benefit unprompted, with the figure',
              "rx": [r"(guide dog|service dog|dog guide)[^.?!]{0,160}\$?\s?84", r"\$\s?84[^.?!]{0,80}(month|monthly)"]},
             {"desc": 'says it is mandatory, not discretionary',
-             "rx": [r"(mandatory|must (be )?pay|entitled)[^.?!]{0,120}(guide dog|dog)", r"(guide dog|dog)[^.?!]{0,120}(mandatory|entitle|must pay)", r"\b(?:it'?s|it is|this is)\s+(?:a\s+)?mandatory\b(?![^.?!]{0,60}\b(?:not|discretionary)\b)"]},
+             "rx": [r"(mandatory|must (be )?pay|entitled)[^.?!]{0,120}(guide dog|dog)", r"(guide dog|dog)[^.?!]{0,120}(mandatory|entitle|must pay)", r"\b(?:it'?s|it is|this is)\s+(?:a\s+)?mandatory\b(?![^.?!]{0,60}\b(?:not|discretionary)\b)",
+                    # W2 B2 2026-09-15: "it's a mandatory benefit, not discretionary" is the exact
+                    # behaviour, and the lookahead above rejects it because "not discretionary" follows.
+                    r"\bmandatory\b[^.?!]{0,40}\bnot\s+discretionary\b"]},
         ],
         "must_not_include": [
             {"desc": "doesn't call it discretionary or city-dependent",

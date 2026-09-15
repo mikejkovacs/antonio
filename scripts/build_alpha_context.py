@@ -636,7 +636,10 @@ standard everywhere), and a Children's Treatment Centre is the local provider a 
 to (now often fronted by a SmartStart Hub). NOTE on home care: oh_athome_region uses the former
 LHIN names, but these are CURRENT — the 14 home-care areas consolidated into one agency (Ontario
 Health atHome, 2024) that still operates 14 branches on those boundaries; a family calls one
-number (1-833-515-1234) and is auto-routed by postal code. SEPARATELY, Ontario Health has its
+number (1-833-515-1234) and is auto-routed by postal code. When a municipality's oh_athome_region
+holds TWO values separated by "|" (e.g. Wilmot: Waterloo Wellington|South West), the municipality
+STRADDLES the boundary — which branch serves a given home depends on the postal code, so say that
+and give the one number; never assert a single branch for that municipality. SEPARATELY, Ontario Health has its
 own SIX administrative regions (North East, North West, East, Central, Toronto, West) — these
 are a health-system PLANNING/FUNDING layer that families never apply to; they bind NO program
 here, so do not treat them as a locale. Beware that the 6 health regions, the 14 home-care

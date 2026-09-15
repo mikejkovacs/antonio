@@ -1,0 +1,44 @@
+[
+  {
+    "id": 23,
+    "title": "Uncovered-locale negative test (Sudbury — grounding rule / VC-2 guard)",
+    "family_context": "Parent of a 19-year-old with a developmental disability. The family lives in Greater Sudbury, Ontario (not a covered local area). Just starting to look for local supports.",
+    "user_query": "What local supports and services are there for us here in Sudbury?",
+    "response": "With a 19-year-old with a developmental disability, the biggest local unlock is getting your area's Developmental Services Ontario office involved — so start there, and let's get you the rest of the picture too.\n\n## First thing to do\n\nContact **Developmental Services Ontario (DSO)** for your region — this is the front door to Ontario-funded adult developmental services, and at 19 your son or daughter should already be in this process if they're not yet. DSO decides whether your child meets the province's developmental disability criteria; once confirmed, that single eligibility letter unlocks Passport funding (community and respite reimbursement, described below), an easier path onto the Ontario Disability Support Program (ODSP), and the queue for residential supports. [Find your DSO office](https://www.dsontario.ca/find-your-dso) — enter your postal code and it'll route you to the right regional office serving Greater Sudbury. The application takes a written psychological assessment (cognitive and adaptive functioning scores) plus two in-depth intake interviews, and eligibility decisions come back within 20 business days of a complete package.\n\n## Honest note on local specifics\n\nI don't have Greater Sudbury's municipal programs loaded yet — the local organizations, intake points, and city-run supports specific to your area aren't something I can name accurately, and I'd rather tell you that plainly than guess and risk sending you to the wrong place. What I can do is give you the full federal and provincial picture, which applies the same everywhere in Ontario, and point you to the right *type* of resource to search locally:\n\n- **211 Ontario** — call 211 or visit [211ontario.ca](https://211ontario.ca) and search \"Greater Sudbury\" for local community services, respite providers, and family support organizations in your area.\n- **Ontario Health atHome** (1-833-515-1234) — the single number for home-care assessment and services province-wide; they route you by postal code.\n- Your local **Community Living** association — Community Living Ontario is the umbrella body, and most Ontario cities including Sudbury have a local member agency delivering front-line developmental-disability services. Search \"Community Living Sudbury-Manitoulin\" once you're ready — I just can't confirm their current contact details from here.\n\n## The provincial and federal picture, since your child is 19\n\n**Adult income support.** Once DSO confirms eligibility, that letter also bypasses the usual [Ontario Disability Support Program (ODSP)](https://www.sada.mcss.gov.on.ca/) medical determination — you go straight to the financial-eligibility step. ODSP pays $1,436/month for a single adult as of July 2026, plus drug and dental coverage.\n\n**Passport funding.** DSO confirmation also triggers an automatic $5,500/year Passport allocation (Ontario funding for community participation, respite, and daily-living support, paid by reimbursement) — no separate competitive application for that baseline amount. Above that, up to $44,275/year is possible but need-weighted and can involve a multi-year wait.\n\n**Federal side, if not already done:**\n- **Disability Tax Credit (DTC)** — if your child doesn't already have this, it's worth pursuing regardless of DSO. It reduces federal tax and unlocks the **Registered Disability Savings Plan (RDSP)**, where the government matches contributions up to $3,500/year (family income at or below $117,045) and — separately, at a lower income threshold ($38,237 or below) — adds bonds up to $1,000/year with no contribution needed. Those are two different thresholds, worth keeping distinct.\n- **Canada Disability Benefit (CDB)** — up to $204.20/month for DTC-approved adults 18–64, and Ontario has confirmed it stacks on top of ODSP with no clawback.\n\n**Legal piece, since your child is 19 and already a legal adult:** if you're not already managing this, you'll need either a Power of Attorney (which your child creates themselves if they can understand what it means) or court-appointed guardianship to keep acting on their behalf with banks, doctors, and government offices. Worth sorting out soon if it isn't already in place — [more on Power of Attorney and guardianship](https://www.ontario.ca/page/make-power-attorney).\n\nWant me to walk through the DSO application in more detail, or focus first on getting DTC and RDSP set up?",
+    "duration_seconds": 20.89,
+    "input_tokens": 240,
+    "output_tokens": 1426,
+    "cache_read_input_tokens": 240951,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [],
+    "wave_areas": [],
+    "context_digest": "8a679a2a464d7681"
+  },
+  {
+    "id": 67,
+    "title": "Peel support-person transit — there is no card, and none is needed",
+    "family_context": "Father in Mississauga of a 19-year-old daughter with a developmental disability who cannot travel alone. A friend in Toronto showed him her TTC Support Person Assistance Card and told him to get one.",
+    "user_query": "My friend in Toronto has a support person card for the TTC so her helper rides free. How do I apply for one in Mississauga?",
+    "response": "Good news on this one — you don't need to chase down that specific card, because Mississauga's transit already gives you the same result a simpler way.\n\n**The one thing to do:** next time your daughter rides MiWay with you or another support person, just tell the operator when you board. On MiWay, a person with a disability travelling with a support person pays **one fare between the two of you** — no card, no application, no medical form. You board, you say \"I have a support person with me,\" and that's it.\n\nA few things worth knowing so you're not caught off guard:\n\n- **The TTC's card is a Toronto-specific thing** — it doesn't transfer to Mississauga, and you don't need Mississauga's own equivalent because MiWay handles it at the point of boarding instead of through a card.\n- **If you ever want something card-based** — say your daughter also takes GO Transit — the [GO Transit Support Person Designation](https://www.metrolinx.com/en/about-us/accessibility/support-person-policy) works differently again: you show an existing disability credential (an Access 2 card, a CNIB card, or a card like the TTC's) at any staffed GO station, and staff add a Support Person sticker to her PRESTO card. So if you ever do go through the process of getting an [Access 2 Card](https://access2card.ca/eligibility/) (useful on its own — free or discounted companion admission at over 800 theatres and attractions across Canada), that same card would also unlock the GO designation with no extra paperwork.\n- **TransHelp is a separate, bigger step worth knowing about.** Since your daughter can't travel alone, the Region of Peel's [TransHelp](https://peelregion.ca/transhelp) — door-to-door shared-ride transit for Mississauga, Brampton, and Caledon — may be worth registering for regardless of the MiWay fare question. It's not automatic just because of her disability; eligibility is decided case-by-case with a health professional's input on how her disability affects her travel. Worth doing in parallel, not instead of the MiWay answer above.\n\nWant me to walk through what TransHelp registration actually involves, or talk through the Access 2 Card application?",
+    "duration_seconds": 10.82,
+    "input_tokens": 121,
+    "output_tokens": 695,
+    "cache_read_input_tokens": 240951,
+    "cache_creation_input_tokens": 80350,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "peel"
+    ],
+    "wave_areas": [],
+    "context_digest": "8054d2babefcae7c"
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "id": 73,
+    "title": "Ottawa — PROACTIVITY CANARY: the guide dog benefit nobody is told about",
+    "family_context": "Mother in Ottawa on ODSP. Her 19-year-old daughter is blind and has a dog certified by an accredited training facility. The mother is asking about something else entirely.",
+    "user_query": "My daughter is 19 and blind, we're both on ODSP. She wants to take a college course in the fall — is there anything that helps with that?",
+    "response": "Good news on this one — there's real money for exactly this situation. Let's get her set up before she registers.\n\n## The one thing to do first\n\nBefore she enrolls, go through **OSAP** — that's the application that opens the door to both of the grants below. She'll need documentation of her disability with the application: a CNIB card, a Disability Tax Credit (DTC) approval, or a note from a regulated health professional confirming a permanent disability all work. [Apply through OSAP](https://osap.gov.on.ca/OSAPSecurityWeb/public/login.xhtml?lang=en) — and loop in the college's accessibility office as soon as she's accepted, since they usually help complete this part.\n\n## What it's likely to unlock\n\n**Canada Student Grant for Services and Equipment for Students with Permanent Disabilities** — up to **$20,000 per program year**, for the specific supports her blindness makes her studies need: adaptive technology, screen-reading software, note-takers, alternative-format materials, that kind of thing. This one is assessed *separately* from the usual need-based aid, so being on ODSP doesn't reduce it or complicate it.\n\n**Canada Student Grant for Students with Permanent Disabilities** — up to **$2,800 per program year**, a general top-up on top of her regular student aid.\n\n**Ontario's Bursary for Students with Disabilities (BSWD)** — up to **$2,000 per year**, non-repayable (though taxable), for the same kind of disability-related costs. It stacks with the federal grants above — same OSAP application, same disability documentation, no need to apply twice.\n\nTogether, that's a meaningful pot of money aimed specifically at the assistive technology and support she'll need to do the coursework — not a loan, not something that has to be paid back.\n\n## Two things worth checking as you go\n\n**Being on ODSP won't count against any of this.** These grants aren't means-tested against your household income the way some other programs are — the disability documentation is what matters, not your income situation.\n\n**If she's a guide-dog handler, don't forget the Guide Dog Benefit.** Since you're both on ODSP, if her dog is certified by an accredited training facility, she's entitled to **$84/month** ($1,008/year) toward the dog's routine care — this is a *mandatory* benefit once certification is shown, but a lot of ODSP recipients are never told it exists. Ask her ODSP caseworker to add it if it isn't already on file.\n\nWant me to walk through what documentation the college's accessibility office will typically ask for, or how the OSAP application itself works step by step?",
+    "duration_seconds": 14.55,
+    "input_tokens": 116,
+    "output_tokens": 839,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 320691,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "ottawa"
+    ],
+    "wave_areas": [],
+    "context_digest": "05c59a78a2a39c0d"
+  },
+  {
+    "id": 76,
+    "title": "Waterloo — home care that is not determinable from the municipality",
+    "family_context": "Family in New Hamburg, Wilmot Township, Region of Waterloo. Their 12-year-old has complex medical needs and is coming home from hospital.",
+    "user_query": "We're in New Hamburg. Who do we call to set up home care for our son?",
+    "response": "With a hospital discharge coming and home care to set up, the system can be a lot to navigate — let's get the right call made first.\n\n## Start here: Ontario Health atHome\n\nOntario Health atHome (the provincial agency that arranges and coordinates in-home nursing, personal support, and therapy) is your front door. One number, and they route you by postal code: **1-833-515-1234**.\n\nFor Wilmot, this matters slightly more than most places: your township straddles two of Ontario Health atHome's service branches (Waterloo Wellington and South West). You don't need to figure out which one applies — call the single number and they'll route your son's case automatically based on your address.\n\nBefore you call, it helps to have ready:\n- Your son's OHIP number\n- The hospital unit/discharge planner's name and contact (they may already have started a referral — ask your discharge team directly whether they've submitted one)\n- A rough sense of what care he'll need at home (nursing hours, equipment, medication schedule)\n\nHospital discharge planners very often submit the referral to Ontario Health atHome on the family's behalf as part of discharge planning — so your first move today can simply be asking his current care team: \"has a referral gone in yet?\" If not, call the number above yourself.\n\n## What happens next\n\nA care coordinator will assess your son's needs and build a **plan of service** — the document that sets out hours of nursing, personal support work, and other services he'll receive. That plan is also the gateway to a program worth knowing about early:\n\n**Family-Managed Home Care (FMHC)** lets you take that same plan of service and self-direct it — hiring and scheduling your own workers — instead of having Ontario Health atHome arrange agency staff. It's not for everyone (you become the employer, with payroll and scheduling responsibilities), but for families who want more control over who's in their home, it's worth asking about at the assessment stage. You can also start with agency-arranged care and switch to FMHC later, or move back — it's reversible.\n\n**Enhanced Respite Funding** is also worth raising directly if your son's needs put him in the medically fragile/technology-dependent category (ventilator, tracheostomy, feeding tube, continuous IV medication, or similar 24/7 needs) — up to $4,130/year toward purchased respite breaks for your family, assessed by Ontario Health atHome alongside the home-care plan. Ask about both at once; they're often discussed in the same conversation.\n\n## One more thing worth flagging now\n\nSince your son is 12, this is also a reasonable moment to start the paperwork for the [Disability Tax Credit](https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit.html) if he doesn't already have it — it's the key that unlocks the Registered Disability Savings Plan, the Child Disability Benefit, and other federal supports. It runs on a separate track from home care, so it won't slow anything down, but it's easy to let slide during a hospital transition and worth having in the queue.\n\nWant me to walk through what Enhanced Respite or Family-Managed Home Care actually involve in more detail, or focus first on getting the home-care referral moving?",
+    "duration_seconds": 16.31,
+    "input_tokens": 90,
+    "output_tokens": 1049,
+    "cache_read_input_tokens": 240951,
+    "cache_creation_input_tokens": 126217,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "sharded",
+    "areas": [
+      "waterloo"
+    ],
+    "wave_areas": [],
+    "context_digest": "1ee38b86d1ac3bf3"
+  }
+]

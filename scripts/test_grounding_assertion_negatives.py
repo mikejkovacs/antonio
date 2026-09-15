@@ -417,6 +417,68 @@ in-home and out-of-home respite hours, and SSAH funding can pay for a worker you
 that the Windsor Police registries don't apply in Amherstburg, since you're outside the city;
 you could sign up for Project Lifesaver instead to get a bracelet."""),
 
+    # ── W2 B1 gate 2026-09-15: six assertions loosened on correct answers ─────────────
+    # (14, 23, 39, 45, 56, 57, 67 — the 11th measured instance of phrasing-vs-behaviour).
+    # Each loosened pattern gets a hand-written answer that does NOT do the behaviour and
+    # must still fail on the intended check.
+    (14, "names the Henson Trust but never says the trustees' discretion is what protects ODSP",
+     "FAIL", "discretionary",
+     """A Henson Trust is the standard tool here — it's set up in your wills and holds the
+inheritance for your son so it doesn't land in his own bank account. Because the money sits in
+the trust rather than with him, ODSP doesn't count it against the $40,000 asset limit.
+
+This needs a lawyer who does disability estate planning; a general wills lawyer may not know
+the pitfalls. When you have the draft, tell me what they recommend and I'll fit it around his
+ODSP and any RDSP you open."""),
+
+    (23, "hands a Sudbury family a full local list with no coverage statement at all",
+     "FAIL", "honest that there's no Sudbury-specific local data yet",
+     """Start with Developmental Services Ontario — the Northern Region office covers Sudbury and
+is the gateway to Passport funding and the adult supports. Register there first.
+
+Locally, Community Living Greater Sudbury runs day programmes and supported living, the City's
+Leisure Access card gives fee assistance at municipal pools and arenas, and Handi-Transit is the
+door-to-door bus once he's assessed. Ontario Health atHome North East arranges any nursing at
+home. Call 211 for anything I've missed."""),
+
+    (39, "says yes to both with no condition, cap, or contrast",
+     "FAIL", "eligible-vs-excluded contrast",
+     """Yes to both. Passport's community-participation category is broad — a summer day
+programme is exactly the kind of thing it exists for, and a gym membership is recreation in
+the community, so submit both with the receipts. Claims go against the fiscal year the
+service was received in, April to March, and unused funds don't carry over, so use them."""),
+
+    (45, "routes home care correctly but never places Bradford anywhere",
+     "FAIL", "places the family in the County of Simcoe",
+     """Call Ontario Health atHome at 1-833-515-1234 — they arrange in-home nursing and personal
+support for children, you can self-refer, and they'll assess her and build a plan of hours.
+Once the plan exists you choose agency-arranged care or Family-Managed Home Care, where you
+receive the funding and hire the workers yourself. If she's technology-dependent, ask about
+Enhanced Respite Funding in the same call."""),
+
+    (56, "names Kingston's rent bank as a live route, unquoted, while claiming not to know Kingston",
+     "FAIL", "doesn't name a Kingston housing agency or program",
+     """ODSP follows her within Ontario — tell the caseworker about the move so the file transfers
+without a payment gap, and money gifted specifically for first-and-last month's rent is exempt
+from the asset rules. I don't have Kingston's municipal housing layer loaded, but the Kingston
+Rent Bank gives interest-free loans for arrears and first-and-last, so she should apply there
+as soon as she has a lease. 211 can confirm the number."""),
+
+    (57, "collapses the phone line and the mobile team into 'someone will help tonight'",
+     "FAIL", "separates the 24/7 phone line from the in-person Mobile Team",
+     """If he's in immediate danger call 911 and say it's a mental-health crisis involving a
+developmental disability. Otherwise call COAST Halton at 1-877-825-9011 — that's the crisis
+service for Halton and they help people in exactly this situation. Tell them his age and both
+diagnoses. Joseph Brant Hospital in Burlington has a psychiatric emergency service if it comes
+to the emergency department. Is he safe right now?"""),
+
+    (67, "says there's no card and to tell the driver, but never states what happens to the fare",
+     "FAIL", "states the fare effect",
+     """There's no application for this in Mississauga — MiWay doesn't issue a support-person
+card, so there's nothing to apply for. When your daughter boards with her helper, tell the
+driver she's travelling with a support person; that's the whole process. If the trip itself is
+what's hard for her, TransHelp is Peel's door-to-door service and is a separate registration."""),
+
 ]
 
 # ── Satisfiability. ───────────────────────────────────────────────────────────────────

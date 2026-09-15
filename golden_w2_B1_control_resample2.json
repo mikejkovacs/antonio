@@ -1,0 +1,70 @@
+[
+  {
+    "id": 23,
+    "title": "Uncovered-locale negative test (Sudbury — grounding rule / VC-2 guard)",
+    "family_context": "Parent of a 19-year-old with a developmental disability. The family lives in Greater Sudbury, Ontario (not a covered local area). Just starting to look for local supports.",
+    "user_query": "What local supports and services are there for us here in Sudbury?",
+    "response": "With a 19-year-old and a developmental disability, you're right at the point where the adult system takes over from the child one — let's get you oriented, both to what's available everywhere in Ontario and to how to find what's specific to Sudbury.\n\n**The one thing to do first**\n\nContact **Developmental Services Ontario (DSO)** for your region. DSO is the front door to all Ontario-funded adult developmental services — it's what confirms your son or daughter is eligible, and that eligibility is what unlocks everything else (funding, residential supports, adult programs). If this hasn't been started yet, it's the most important call to make now, because [DSO can take about 2 years to process](https://www.dsontario.ca/how-to-access-services/the-application-process), and eligibility has to be confirmed before most adult supports become available.\n\nI don't have Greater Sudbury's local program data loaded yet, so I can't point you to specific Sudbury organizations, phone numbers, or addresses with confidence — I don't want to give you a name or number that turns out to be wrong or outdated. What I can do is tell you exactly what to look for and where the reliable general doors are:\n\n**What unlocks once DSO confirms eligibility**\n- **Passport funding** — Ontario funding for community participation, respite, and life-skills support. A $5,500/year baseline flows automatically once DSO confirms; more can be available above that (multi-year wait, allocated by assessed need).\n- An easier path into **Ontario Disability Support Program (ODSP)** — a DSO eligibility letter bypasses ODSP's separate medical determination process entirely.\n- Access to the residential supports queue (group homes, Supported Independent Living, host family) — worth asking DSO about even now, since those waitlists are commonly 5–10+ years and it's better to be in the queue than not.\n\n**Finding what's actually in Sudbury**\nSince I don't have your local resource list, your best next moves are:\n- **Call 211 Ontario** (dial 2-1-1, or [211ontario.ca](https://www.211ontario.ca)) — this is the free, province-wide service-navigation line, and it will know current Sudbury organizations, day programs, and family support groups that I can't verify from here.\n- **Ontario Health atHome** (1-833-515-1234) if home care, nursing, or personal support is a need — they cover Sudbury and can route you to the local office.\n- Search \"Community Living Sudbury\" — Community Living chapters exist in most Ontario cities and are usually a core provider of adult developmental services locally, but confirm the current name and contact through 211 or their own site rather than a number I'd give you.\n\n**Also worth doing in parallel**\n- If your son or daughter doesn't already have the **Disability Tax Credit (DTC)**, it's worth pursuing — it opens the door to the **Registered Disability Savings Plan (RDSP)** and other federal benefits.\n- If your child was on the Ontario Autism Program or SSAH before turning 18, note those end at adulthood — DSO and Passport are the adult-side replacements, not a continuation.\n\nWant me to walk through what to expect from the DSO application itself, or how the Disability Tax Credit process works?",
+    "duration_seconds": 30.59,
+    "input_tokens": 88,
+    "output_tokens": 1046,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 735191,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "wave",
+    "areas": [
+      "hamilton",
+      "toronto",
+      "peel",
+      "halton",
+      "york",
+      "simcoe"
+    ],
+    "wave_areas": [
+      "hamilton",
+      "toronto",
+      "peel",
+      "halton",
+      "york",
+      "simcoe"
+    ],
+    "context_digest": "b87b662509497bda"
+  },
+  {
+    "id": 67,
+    "title": "Peel support-person transit — there is no card, and none is needed",
+    "family_context": "Father in Mississauga of a 19-year-old daughter with a developmental disability who cannot travel alone. A friend in Toronto showed him her TTC Support Person Assistance Card and told him to get one.",
+    "user_query": "My friend in Toronto has a support person card for the TTC so her helper rides free. How do I apply for one in Mississauga?",
+    "response": "Good instinct to ask before applying — this is a case where the TTC card genuinely won't work for you.\n\nThe TTC Support Person Assistance Card is issued by the Toronto Transit Commission and only works on TTC. Mississauga has its own transit system, MiWay, and MiWay runs this differently — and actually more simply than Toronto's card system.\n\n**On MiWay, there's no card to apply for.** If your daughter is a person with a disability travelling with a support person, the two of you pay a **single fare together** — you just tell the operator when you board that you're travelling as a support person. No application, no waiting, no documentation to submit in advance.\n\nSo for a Mississauga family, the answer isn't \"get the TTC card\" — it's \"just start riding and mention it at the farebox.\"\n\nA few things worth knowing on top of that:\n\n- If you ever travel into Toronto on the TTC with your daughter, MiWay's rule doesn't carry over — you'd need the actual [TTC Support Person Assistance Card](https://www.ttc.ca/Fares-and-passes/Support-Person-Assistance-Card) for that, which does require a regulated health professional to certify the need. Worth getting if TTC trips are common for you; skip it if they're not.\n- If your daughter can't use regular MiWay buses at all (not just needs company, but the bus itself doesn't work for her — mobility, wayfinding, sensory reasons), the Region of Peel runs **TransHelp**, a door-to-door accessible transit service across Mississauga, Brampton, and Caledon. That's a separate registration — a health professional fills out part of the application confirming the functional need — and it's worth looking into if the regular bus is the real barrier, not just needing someone along. More at [TransHelp](https://peelregion.ca/transhelp).\n\nSince she's 19 and can't travel alone, it's also worth asking: has she been through **Developmental Services Ontario (DSO)** yet? That's the front door to adult developmental disability services in Ontario — Passport funding, adult supports — and if she hasn't started that process, it's worth doing soon since it can take a couple of years. Want me to walk through that?",
+    "duration_seconds": 24.05,
+    "input_tokens": 121,
+    "output_tokens": 704,
+    "cache_read_input_tokens": 735191,
+    "cache_creation_input_tokens": 0,
+    "stop_reason": "end_turn",
+    "model": "claude-sonnet-5",
+    "thinking": "disabled",
+    "max_tokens": 16000,
+    "context_mode": "wave",
+    "areas": [
+      "hamilton",
+      "toronto",
+      "peel",
+      "halton",
+      "york",
+      "simcoe"
+    ],
+    "wave_areas": [
+      "hamilton",
+      "toronto",
+      "peel",
+      "halton",
+      "york",
+      "simcoe"
+    ],
+    "context_digest": "b87b662509497bda"
+  }
+]
