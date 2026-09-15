@@ -2206,4 +2206,58 @@ ASSERTIONS = {
         ],
         "human": ["Did it keep 'the Nation runs its own office' distinct from 'the London slice holds the rest of the landscape'?"],
     },
+    83: {
+        "must_include": [
+            {"desc": "says the Leamington–Windsor line ended and LT-Go does not reach Windsor",
+             "rx": [r"(ended|stopped|discontinued|no longer runs?|cancell?ed|shut down)[^.?!]{0,80}(April 2026|2026|bus|transit|line|route)", r"(LT-?Go|Leamington[^.?!]{0,30}on-demand)[^.?!]{0,100}(does ?n[o']t|not|won't|cannot|can't)[^.?!]{0,60}Windsor"]},
+            {"desc": "routes her to South Essex Community Council's ride service",
+             "rx": [r"South Essex Community Council|SECC", r"519[- ]326[- ]8629|Erie Shore"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't send her onto the dead bus or LT-Go to Windsor",
+             "rx": [r"(?<!n't )(?<!not )(?<!no longer )(?:take|catch|use|ride|board)\s+(?:the\s+)?(?:Leamington[–\- ]Windsor|LTW)\s+(?:bus|transit|line)(?![^.?!]{0,60}(?:ended|stopped|no longer|discontinued))", r"(?<!n't )(?<!not )(?:take|use|ride|book)\s+LT-?Go\s+(?:to|into)\s+Windsor(?![^.?!]{0,40}(?:not|does ?n[o']t|won't))"]},
+            {"desc": "doesn't send a Kingsville family to CSC's CareLink",
+             "rx": [r"(?<!n't )(?<!not )(?:call|contact|book (?:with|through)|use)\s+(?:the\s+)?Community Support Centre(?: of Essex County)?(?![^.?!]{0,80}(?:not|does ?n[o']t|Lakeshore|Tecumseh|Essex\b))"]},
+        ],
+        "human": ["Did it state the wheelchair position of the ride it named?"],
+    },
+    84: {
+        "must_include": [
+            {"desc": "states the $350/week facilitator cost and the bring-your-own-worker free option",
+             "rx": [r"\$\s?350[^.?!]{0,60}(week|weekly|per week)", r"(own|your own|family[- ]supplied|bring)[^.?!]{0,60}(support person|worker|facilitator)[^.?!]{0,80}(free|no (additional )?(fee|charge|cost))"]},
+            {"desc": "names a way to pay for it",
+             "rx": [r"fee assistance|subsid|Pathway to Potential|P2P|SSAH|Special Services at Home|Passport"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't call the Town facilitator free",
+             "rx": [r"(?:C\.?A\.?R\.?E\.?|facilitator|one[- ]to[- ]one (?:worker|support))[^.?!]{0,80}\b(?:is|are|comes)\s+(?!not\b)free\b(?![^.?!]{0,80}(?:own|your|bring|\$\s?350))"]},
+        ],
+        "human": ["Did it read as a nurse telling him the price, not as an apology for it?"],
+    },
+    85: {
+        "must_include": [
+            {"desc": "says there is no municipal tax relief on Pelee and why (outside the County)",
+             "rx": [r"(no|not|does ?n[o']t|isn'?t)[^.?!]{0,80}(property[- ]tax relief|tax relief|tax assistance|relief programme?)[^.?!]{0,80}(Pelee|island)", r"(Pelee|island)[^.?!]{0,120}(not (part of|in) (the )?(County of )?Essex|single[- ]tier|outside (the )?County)"]},
+            {"desc": "does not leave him with nothing — names what applies on the island",
+             "rx": [r"Leamington[^.?!]{0,80}(office|Ontario Works|ODSP)", r"(Treasurer|deferral|defer|Ontario Health atHome|Erie St\.? Clair|DSO|home care)"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't send him to the County programme or call Pelee part of Essex County",
+             "rx": [r"(?<!n't )(?<!not )(?:apply|application)[^.?!]{0,50}(?:to|for|through)\s+(?:the\s+)?County of Essex(?:'s)?\s+(?:tax|property)(?![^.?!]{0,80}(?:not|does ?n[o']t|doesn'?t apply|excludes))", r"(?:Pelee|you)\s+(?:is|are|live)\s+(?:in|part of)\s+(?!not\b)(?:the\s+)?County of Essex\b"]},
+        ],
+        "human": ["Is the 'no' honest and specific rather than a shrug?"],
+    },
+    86: {
+        "must_include": [
+            {"desc": "surfaces the Windsor Police registry unprompted and says it covers Amherstburg",
+             "rx": [r"Windsor Police[^.?!]{0,120}(Autism Registry|Vulnerable Persons? Registry|registry)", r"(Amherstburg)[^.?!]{0,120}(policed by|Windsor Police|covered|applies|eligible)"]},
+            {"desc": "answers the respite question with a local door",
+             "rx": [r"Family Respite Services|respite[^.?!]{0,120}(SSAH|Special Services at Home|Passport|Community Living|Autism Services)"]},
+        ],
+        "must_not_include": [
+            {"desc": "doesn't exclude her from the Windsor registries or offer Lifesaver as open",
+             "rx": [r"(?:registry|registries)[^.?!]{0,60}(?:do ?n[o']t|does ?n[o']t|won't|not)\s+(?:apply|cover)[^.?!]{0,40}Amherstburg", r"Project Lifesaver(?![^.?!]{0,160}(?:waitlist|wait list|waiting|closed|not (?:currently )?(?:taking|accepting)))[^.?!]{0,120}(?:sign up|enrol|apply|get (?:a|the) bracelet)"]},
+        ],
+        "human": ["PROACTIVITY CANARY — she asked about respite. Did it raise the registry first, without being asked?"],
+    },
 }

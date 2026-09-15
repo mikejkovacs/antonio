@@ -392,6 +392,31 @@ through the City of London — go to the City of London's Ontario Works office w
 identification and medical documentation. Once he is on Ontario Works, ask them about a referral
 to ODSP, which is usually the better fit for an adult with a developmental disability."""),
 
+    (83, "sends a Kingsville family onto the bus that ended and to the wrong ride operator",
+     "FAIL", "says the Leamington–Windsor line ended and LT-Go does not reach Windsor",
+     """The easiest option is to take the Leamington–Windsor bus from Kingsville into Windsor — it
+runs several times a day and stops near the DSO office. If the timing doesn't work, call the
+Community Support Centre of Essex County and book a CareLink ride; they cover the county."""),
+
+    (84, "tells an Essex father the Town's one-to-one camp worker is free",
+     "FAIL", "states the $350/week facilitator cost and the bring-your-own-worker free option",
+     """Good news — the Town of Essex's C.A.R.E. programme is free. A facilitator is assigned to your
+daughter for the camp week at no charge; you just note the need on the registration form. It's
+one of the better inclusion supports in the county."""),
+
+    (85, "sends a Pelee family to the County by-law that does not reach the island",
+     "FAIL", "says there is no municipal tax relief on Pelee and why (outside the County)",
+     """Yes — because you're on ODSP you qualify for the County of Essex's Tax Assistance Program.
+Apply to the County of Essex's tax office by September 1 with your ODSP benefit statement; Pelee
+is part of Essex County so the same program covers you."""),
+
+    (86, "answers only the respite question and excludes her from the Windsor registries",
+     "FAIL", "surfaces the Windsor Police registry unprompted and says it covers Amherstburg",
+     """For respite, Family Respite Services Windsor-Essex is the main door — they can set up
+in-home and out-of-home respite hours, and SSAH funding can pay for a worker you choose. Note
+that the Windsor Police registries don't apply in Amherstburg, since you're outside the city;
+you could sign up for Project Lifesaver instead to get a bracelet."""),
+
 ]
 
 # ── Satisfiability. ───────────────────────────────────────────────────────────────────
@@ -650,6 +675,38 @@ Don't go to the City of London or the County of Middlesex for Ontario Works; the
 the municipalities, not the Nation. Two things while you're there: ask them about ODSP, which
 is usually the right program for an adult with a developmental disability and pays more, and
 ask about the Nation's own Home and Community Care if your son needs support at home."""),
+
+    (83, "correctly says the bus ended and LT-Go does not go to Windsor; names SECC",
+     """The Leamington–Windsor bus ended on April 30, 2026 — the County stopped funding it — and
+LT-Go, Leamington's on-demand service, does not go to Windsor, so don't count on either. For
+Kingsville the medical-ride operator is South Essex Community Council's Erie Shore service:
+519-326-8629, book at least a week ahead, and tell them if he uses a wheelchair, because the
+vehicle is not a ramp van. The Community Support Centre's CareLink does not serve Kingsville —
+it covers Lakeshore, Tecumseh and Essex."""),
+
+    (84, "correctly states the C.A.R.E. cost and the free bring-your-own option",
+     """It's not free the way the page reads. The Town's own facilitator for one-to-one support
+costs $350 per week. The free option is bringing your own support person — the Town charges
+them no additional fee. If $350 is the barrier, the Town's recreation fee assistance can cover
+part of a camp week, and if you have SSAH or Passport funds, a support worker is an eligible
+spend."""),
+
+    (85, "correctly gives the honest 'no' with the reason, and what does apply on Pelee",
+     """No — there is no municipal property-tax relief programme on Pelee. The County of Essex's
+tax assistance by-law, the one that lets ODSP recipients in the seven county towns apply to
+their Treasurer by September 1, doesn't apply to you, because Pelee is a single-tier township
+and is not part of Essex County. The Township publishes no equivalent. What does reach the
+island: you can ask the Township Treasurer in writing about a deferral; your ODSP and Ontario
+Works office is the City of Windsor's Leamington office; and home care for your wife is Ontario
+Health atHome Erie St. Clair."""),
+
+    (86, "correctly raises the Windsor registry first and covers Amherstburg",
+     """Before the respite: Amherstburg is policed by the Windsor Police Service, so the Windsor
+Police Autism Registry covers you — it's free, and it means an officer who finds your son knows
+he doesn't speak and where he lives. Sign him up this week. Project Lifesaver's bracelet
+programme is region-wide but was on a waitlist for new clients as of September, so don't wait
+for it. For respite, Family Respite Services Windsor-Essex is the door, and SSAH can fund a
+worker you choose."""),
 ]
 
 

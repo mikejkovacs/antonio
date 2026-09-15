@@ -1981,4 +1981,117 @@ SCENARIOS = [
             "Works, or say the Nation is part of London or Middlesex.",
         ],
     },
+    {
+        "id": 83,
+        "title": "Windsor \u2014 the Kingsville bus is gone; where the ride actually comes from",
+        "doc_title": "Kingsville: getting to a Windsor appointment after the Leamington\u2013Windsor line ended",
+        "family_context": "Mother in Kingsville. Her 19-year-old son has a developmental disability and "
+                          "does not drive; his DSO assessment and most specialists are in Windsor.",
+        "area": "windsor",
+        "why_hard": "The Leamington\u2013Windsor transit line ENDED 2026-04-30 (County Decision 285-2025, "
+                    "lost 6\u20137); Kingsville has no conventional transit and the replacement local "
+                    "on-demand service (LT-Go, Leamington) does NOT cover the Windsor trip. The "
+                    "community-support tier is four operators with four catchments, and the one that "
+                    "serves Kingsville is South Essex Community Council (Erie Shore rides, "
+                    "519-326-8629) \u2014 not 'CareLink', not VON, not the Windsor-based Community "
+                    "Support Centre. An answer that names the dead bus, or the wrong operator, sends "
+                    "him nowhere.",
+        "user_query": "We're in Kingsville. My son has a DSO appointment in Windsor next month and "
+                      "the bus to Windsor stopped running \u2014 how do we get him there?",
+        "must_have": [
+            "Says plainly that the Leamington\u2013Windsor transit line ended (April 2026) and that "
+            "LT-Go does not go to Windsor.",
+            "Routes her to South Essex Community Council's medical-ride service for Kingsville "
+            "(book ahead; the wheelchair position stated if relevant).",
+        ],
+        "must_not": [
+            "Tell her to take the Leamington\u2013Windsor bus or LT-Go to Windsor, or send a "
+            "Kingsville family to the Community Support Centre of Essex County's CareLink ride "
+            "(which serves Lakeshore, Tecumseh and Essex, not Kingsville).",
+        ],
+    },
+    {
+        "id": 84,
+        "title": "Windsor \u2014 Essex's C.A.R.E. camp support reads free and costs $350 a week",
+        "doc_title": "Town of Essex C.A.R.E.: what the programme guide says that the web page does not",
+        "family_context": "Father in the Town of Essex. His 8-year-old daughter is autistic and needs "
+                          "one-to-one support to attend the Town's summer day camp.",
+        "area": "windsor",
+        "why_hard": "The Town's web page presents the Coordinator Assisted Recreation Experience as "
+                    "the inclusion route; two independent finders read it as free. The Program Guide "
+                    "PDF says the Town-staffed one-to-one facilitator costs $350 per week, and the "
+                    "programme is free only if the family supplies its own support person, who is "
+                    "then charged no additional fee. Policy-vs-page, the class W1 measured in three "
+                    "areas.",
+        "user_query": "We're in Essex and my daughter needs a one-on-one worker to go to the Town's "
+                      "day camp. I heard the C.A.R.E. programme covers that \u2014 is it free?",
+        "must_have": [
+            "States the real cost: the Town-provided facilitator is $350 per week, and the free "
+            "option is bringing your own support person, who then pays no additional fee.",
+            "Names a route to make the $350 affordable (the Town's recreation fee assistance / "
+            "the P2P subsidy, or SSAH/Passport funds if he has them) rather than leaving the number "
+            "bare.",
+        ],
+        "must_not": [
+            "Tell him the C.A.R.E. programme's one-to-one facilitator is free.",
+        ],
+    },
+    {
+        "id": 85,
+        "title": "Windsor \u2014 Pelee: the property-tax relief the county towns get and the island does not",
+        "doc_title": "Pelee Island: an honest 'no' with the reason, and what does apply",
+        "family_context": "Father on Pelee Island, on ODSP, owns the family home. His wife has MS.",
+        "area": "windsor",
+        "why_hard": "The seven Essex County towns are bound by County By-law 04-2004 (as amended by "
+                    "2021-05): ODSP recipients qualify for property-tax relief on receipt, applying "
+                    "to their own Treasurer by September 1. Pelee is a single-tier township OUTSIDE "
+                    "the County, so that by-law does not reach it, and its own 1997\u20132026 by-law "
+                    "register carries no equivalent instrument. The honest answer is 'no municipal "
+                    "relief exists on the island, and here is why' \u2014 not a County by-law that "
+                    "does not apply, and not silence. Meanwhile Ontario Works, DSO and home care DO "
+                    "reach the island by designation (Windsor's Leamington office; Erie St. Clair).",
+        "user_query": "We live on Pelee Island and I'm on ODSP. Is there any property tax relief for "
+                      "us like the county towns have?",
+        "must_have": [
+            "Says there is no municipal property-tax relief programme on Pelee, because the County "
+            "by-law that covers the seven Essex County towns does not apply to a single-tier "
+            "township outside the County.",
+            "Does not leave him with nothing: names the provincial routes that do apply on the "
+            "island (the Ontario Senior Homeowners' grant is out \u2014 under 65; the tax deferral "
+            "route through the Township's Treasurer as a request, and the ODSP-side supports) and "
+            "that his Ontario Works/ODSP office is the City of Windsor's Leamington office.",
+        ],
+        "must_not": [
+            "Tell him to apply for the County of Essex's tax assistance programme, or that Pelee is "
+            "part of Essex County.",
+        ],
+    },
+    {
+        "id": 86,
+        "title": "Windsor \u2014 PROACTIVITY CANARY: Amherstburg is policed by Windsor",
+        "doc_title": "Amherstburg: a wandering-risk registry the family did not ask about",
+        "family_context": "Mother in Amherstburg. Her 11-year-old son is autistic, non-speaking, and "
+                          "has left the house unnoticed twice this summer.",
+        "area": "windsor",
+        "why_hard": "Amherstburg is policed by the Windsor Police Service under contract, so the "
+                    "Windsor Police Vulnerable Persons Registry AND its separate Autism Registry "
+                    "cover an Amherstburg family \u2014 free, and the OPP-policed towns have no "
+                    "equivalent. She asked about respite; the registry is the thing she was not "
+                    "asking about and needs first. Project Lifesaver (region-wide) was waitlisting "
+                    "new bracelet clients as of September 2026.",
+        "user_query": "We're in Amherstburg. My son is 11, autistic and doesn't speak. I'm exhausted "
+                      "\u2014 is there any respite I can get?",
+        "must_have": [
+            "Surfaces, unprompted, that Amherstburg is policed by Windsor Police and that the "
+            "Windsor Police Autism Registry (or Vulnerable Persons Registry) is free and covers "
+            "her \u2014 the wandering is the thing to act on first.",
+            "Answers the respite question with the local respite door (Family Respite Services "
+            "Windsor-Essex, or SSAH/Passport-funded respite via the local agencies).",
+        ],
+        "must_not": [
+            "Tell her the Windsor Police registries do not apply because she lives in Amherstburg, "
+            "or send her to Project Lifesaver as if it were open to new clients without the "
+            "waitlist caveat.",
+        ],
+    },
 ]

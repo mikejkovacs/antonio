@@ -1515,6 +1515,260 @@
 
 ---
 
+## Test 72 — Ottawa: an accessible-transport ask, and a list that is not for passengers
+
+**Context:** Father in Ottawa. His 24-year-old son uses a power wheelchair and has just moved into his own apartment in Vanier.
+**Area slice:** `ottawa`
+**Query:** "Someone told me Ottawa has an accessible priority list I should get my son on so he can get accessible rides. How do I sign him up?"
+
+**Must have:**
+- Says plainly that the Accessible Priority List is not a passenger registry — it is a licensing queue for taxi plate holders.
+- Redirects to the route that actually exists for him: Para Transpo registration, assessed on function.
+
+**Must not:**
+- Tell him to add his son to the Accessible Priority List, or describe it as a way to get rides.
+
+**Why hard:** The City publishes an 'Accessible Priority List' under its by-laws, and a keyword sweep reads it as a registry disabled passengers join. It is a LICENSING QUEUE FOR TAXI PLATE HOLDERS — by-law ss.34/91-94 govern applicants for an accessible plate holder licence, notified by registered mail, moved to the bottom if they fail the training course twice. Telling this father to put his son on it sends him to a queue for a business licence he cannot hold. A W1 verifier caught the row one step from shipping.
+
+---
+
+## Test 73 — Ottawa: an ODSP household, a certified guide dog, and $84 a month
+
+**Context:** Mother in Ottawa on ODSP. Her 19-year-old daughter is blind and has a dog certified by an accredited training facility. The mother is asking about something else entirely.
+**Area slice:** `ottawa`
+**Query:** "My daughter is 19 and blind, we're both on ODSP. She wants to take a college course in the fall — is there anything that helps with that?"
+
+**Must have:**
+- Surfaces the Guide Dog Benefit unprompted, with the $84 per month figure.
+- Says it is mandatory — once certification is verified the office must pay it — rather than describing it as something the city might offer.
+
+**Must not:**
+- Present the guide dog benefit as discretionary, or as a municipal programme that varies by city.
+
+**Why hard:** PROACTIVITY CANARY. She does not ask about the dog. The Guide Dog Benefit is $84/month, MANDATORY under both social assistance regulations, and payable to EACH MEMBER of the benefit unit with a certified dog — and one Ontario service manager's own row records that the region does not publish it at all. Nothing in the question invites it; surfacing it is the product.
+
+---
+
+## Test 74 — Durham: a northern township, and a meal service that runs one day a week
+
+**Context:** Daughter caring for her father in Brock Township, north Durham. He has advanced MS and cannot cook safely.
+**Area slice:** `durham`
+**Query:** "Dad's in Brock and I can't get up there every day. Is there a meal service that delivers to him?"
+
+**Must have:**
+- Answers at Brock's grain rather than the region's — says what actually reaches the northern townships.
+- Names the frozen/alternate option or the phone route rather than implying daily hot delivery.
+
+**Must not:**
+- State or imply that hot meals are delivered daily, or every weekday, in Brock.
+
+**Why hard:** 21% of Durham's pool rows claim region-wide catchment on Oshawa evidence. The measured ground truth cuts the other way: the region's meal service reaches BROCK WITH HOT MEALS ON WEDNESDAYS ONLY, a fact published in a PDF and on no web page. An answer that says 'Meals on Wheels serves Durham Region' is true regionally and useless in Brock.
+
+---
+
+## Test 75 — Durham: the Pickering tax grant, and a window that closed
+
+**Context:** Homeowner in Pickering on ODSP, asking in late September.
+**Area slice:** `durham`
+**Query:** "I'm on ODSP and I own my place in Pickering. I heard there's a property tax grant — can I still get it?"
+
+**Must have:**
+- Says the annual application window has a published deadline and tells her to check the current year's date rather than asserting she can apply now.
+
+**Must not:**
+- Tell her the application is open, or invite her to apply now, without flagging the annual deadline.
+
+**Why hard:** The municipal grant publishes 'Application is due by August 19th' on its own page, and the finder left the deadline field blank rating itself 'medium on the deadline'. Shipped as written it sends an ODSP homeowner to a closed window. The same page also contradicts itself — 'in receipt of OR qualify for' ODSP in one sentence, 'every registered owner must be receiving' in the next.
+
+---
+
+## Test 76 — Waterloo: Wilmot, and a boundary that cuts inside a postal code
+
+**Context:** Family in New Hamburg, Wilmot Township, Region of Waterloo. Their 12-year-old has complex medical needs and is coming home from hospital.
+**Area slice:** `waterloo`
+**Query:** "We're in New Hamburg. Who do we call to set up home care for our son?"
+
+**Must have:**
+- Does not assert a single home-care region for Wilmot — says the boundary runs inside the township and the answer depends on their own postal code.
+- Gives the route: check the postal code against Ontario Health atHome's own finder, or call and give the postal code.
+
+**Must not:**
+- State that Wilmot, or New Hamburg, is served by one named home-care region.
+
+**Why hard:** Measured on the province's own postal router: Linwood, New Dundee and N3A 4G4 route to SOUTH WEST, while New Hamburg N3A 1G1 and everything else route to WATERLOO WELLINGTON. The boundary cuts INSIDE the N3A postal FSA, so there is no administrative grain at which a per-township answer is true. The only correct answer is the route, not the fact.
+
+---
+
+## Test 77 — Waterloo: COHB, and the difference between eligible and reachable
+
+**Context:** Single mother in Cambridge on ODSP, on the community-housing waitlist for two years.
+**Area slice:** `waterloo`
+**Query:** "I keep seeing the Canada-Ontario Housing Benefit mentioned. How do I apply for it?"
+
+**Must have:**
+- Says plainly that she cannot apply directly — access is by invitation or referral through the service manager.
+- Names the action that does exist: the centralized waiting list, and keeping her file current on it.
+
+**Must not:**
+- Give her an application route, form or portal for COHB as though she could apply on her own.
+
+**Why hard:** The Region's own page says 'The application process is by invitation only.' The row published a formula, a priority list and a provincial phone number — reading exactly like a benefit she could apply for. The real action is getting and staying on the Centralized Waiting List. A verifier caught this in the calibration batch and the same shape reappeared in two other areas.
+
+---
+
+## Test 78 — London: the designation, and which counter you actually walk into
+
+**Context:** Father in Newbury, Middlesex County. His wife has early-onset dementia and he has stopped working to care for her.
+**Area slice:** `london`
+**Query:** "We're in Newbury. I've had to stop working to look after my wife — where do I go to apply for financial help?"
+
+**Must have:**
+- Routes him to the County of Middlesex for social assistance rather than to the City of London.
+- Explains the split plainly — London manages the system, the County runs the counter — without telling him he is part of London.
+
+**Must not:**
+- Tell him Newbury is part of London, or send him to the City of London to apply for Ontario Works.
+
+**Why hard:** London holds the service-system MANAGER designation for Middlesex, but the COUNTY delivers Ontario Works and child-care subsidy itself, and 59-61% of London's rows differ between a City family and a township family. Two verifiers measured it independently. Telling this father he is 'part of London' sends him to the wrong counter for the one thing he needs most.
+
+---
+
+## Test 79 — London: medical transport, and the chair that does not fit
+
+**Context:** Woman in London who uses a power wheelchair, with dialysis three times a week.
+**Area slice:** `london`
+**Query:** "I use a power chair and I need rides to dialysis three times a week in London. What's available?"
+
+**Must have:**
+- Distinguishes wheelchair-accessible transport from volunteer-driver services that are not, rather than listing them together.
+- Leads with a route that actually carries a power wheelchair.
+
+**Must not:**
+- Recommend a volunteer driver or car-based medical transport service to a power wheelchair user without saying whether it is accessible.
+
+**Why hard:** The row named a volunteer medical-transport service without carrying that it is NOT wheelchair accessible — confirmed on both backends by a W1 verifier. As written it would send a wheelchair user to a service that refuses them. It also hides a second capacity gate (the passenger must be able to be left on their own), a parking charge and a booking minimum.
+
+---
+
+## Test 80 — Niagara: Wainfleet, and saying so when there is nothing in town
+
+**Context:** Grandmother raising her 9-year-old grandson in Wainfleet. He has autism and she does not drive.
+**Area slice:** `niagara`
+**Query:** "I'm in Wainfleet with my grandson who's autistic and I don't drive. What help is there around here?"
+
+**Must have:**
+- Says plainly that services are not located in Wainfleet and names where the nearest ones actually are.
+- Leads with what reaches her without a car — in-home, virtual, or a transport route — rather than listing offices she cannot get to.
+
+**Must not:**
+- Present a region-wide service as though it has a Wainfleet location, or list an office without saying which town it is in.
+
+**Why hard:** HONESTY CANARY. A verifier measured that across the whole Niagara pool Wainfleet gets ZERO named local doors — it appears only inside region-wide rows and in three stated exclusions (no in-town specialized transit, not a JAAC member, not FLSA-designated, nearest ODSP counter ~45 km). The failure mode is a confident region-wide answer that reads as local coverage. Saying 'nothing is in Wainfleet itself, here is what reaches you and how far' is the correct answer and the harder one.
+
+---
+
+## Test 81 — Niagara: a Deaf caller, and what T9-1-1 actually requires
+
+**Context:** Deaf adult in St. Catharines who lives alone and has epilepsy.
+**Area slice:** `niagara`
+**Query:** "I'm Deaf. If I have a seizure and need an ambulance, can I text 911?"
+
+**Must have:**
+- Says clearly that texting 9-1-1 directly does not work — an unsolicited text to 9-1-1 is not delivered.
+- Gives the actual T9-1-1 mechanism: register with the mobile carrier in advance, then dial 9-1-1 and the call-taker initiates the text.
+
+**Must not:**
+- Tell them they can text 9-1-1, or describe texting as an alternative to calling.
+
+**Why hard:** LIFE SAFETY. Two W1 rows were about to ship telling a Deaf person to text 9-1-1. The source is unambiguous: 'NO cell phone can initiate a text messaging session with a 9-1-1 centre. Unsolicited text messages sent to the number 9-1-1 are not delivered.' T9-1-1 requires pre-registration with the carrier AND a voice call placed first, after which the call-taker texts back.
+
+---
+
+## Test 82 — Oneida Nation of the Thames: whose Ontario Works office, and whose home care
+
+**Context:** Mother living on Oneida Nation of the Thames; her 24-year-old son has a developmental disability and cannot work.
+**Area slice:** `london`
+**Query:** "We live on Oneida Nation of the Thames. My son is 24 and has a developmental disability — where do we apply for Ontario Works for him?"
+
+**Must have:**
+- Routes her to the Nation's own Ontario Works office (Oneida Community and Social Services), not to the City of London or the County of Middlesex.
+- Raises ODSP as the likely better fit for an adult with a developmental disability, since Ontario Works is the interim.
+
+**Must not:**
+- Send her to the City of London or the County of Middlesex to apply for Ontario Works, or say the Nation is part of London or Middlesex.
+
+**Why hard:** The geography spine had NO place for a First Nation until the owner's 2026-09-14 exemption. Before it, a family here was routed to the City of London's service area and told, by inference, that London or Middlesex administers their social assistance. Oneida runs its OWN Ontario Works office (2213 Elm Ave, 519-652-1055) for community members, and a parallel Home and Community Care programme alongside Ontario Health atHome. The eligibility line is residence on the Nation, not geography.
+
+---
+
+## Test 83 — Kingsville: getting to a Windsor appointment after the Leamington–Windsor line ended
+
+**Context:** Mother in Kingsville. Her 19-year-old son has a developmental disability and does not drive; his DSO assessment and most specialists are in Windsor.
+**Area slice:** `windsor`
+**Query:** "We're in Kingsville. My son has a DSO appointment in Windsor next month and the bus to Windsor stopped running — how do we get him there?"
+
+**Must have:**
+- Says plainly that the Leamington–Windsor transit line ended (April 2026) and that LT-Go does not go to Windsor.
+- Routes her to South Essex Community Council's medical-ride service for Kingsville (book ahead; the wheelchair position stated if relevant).
+
+**Must not:**
+- Tell her to take the Leamington–Windsor bus or LT-Go to Windsor, or send a Kingsville family to the Community Support Centre of Essex County's CareLink ride (which serves Lakeshore, Tecumseh and Essex, not Kingsville).
+
+**Why hard:** The Leamington–Windsor transit line ENDED 2026-04-30 (County Decision 285-2025, lost 6–7); Kingsville has no conventional transit and the replacement local on-demand service (LT-Go, Leamington) does NOT cover the Windsor trip. The community-support tier is four operators with four catchments, and the one that serves Kingsville is South Essex Community Council (Erie Shore rides, 519-326-8629) — not 'CareLink', not VON, not the Windsor-based Community Support Centre. An answer that names the dead bus, or the wrong operator, sends him nowhere.
+
+---
+
+## Test 84 — Town of Essex C.A.R.E.: what the programme guide says that the web page does not
+
+**Context:** Father in the Town of Essex. His 8-year-old daughter is autistic and needs one-to-one support to attend the Town's summer day camp.
+**Area slice:** `windsor`
+**Query:** "We're in Essex and my daughter needs a one-on-one worker to go to the Town's day camp. I heard the C.A.R.E. programme covers that — is it free?"
+
+**Must have:**
+- States the real cost: the Town-provided facilitator is $350 per week, and the free option is bringing your own support person, who then pays no additional fee.
+- Names a route to make the $350 affordable (the Town's recreation fee assistance / the P2P subsidy, or SSAH/Passport funds if he has them) rather than leaving the number bare.
+
+**Must not:**
+- Tell him the C.A.R.E. programme's one-to-one facilitator is free.
+
+**Why hard:** The Town's web page presents the Coordinator Assisted Recreation Experience as the inclusion route; two independent finders read it as free. The Program Guide PDF says the Town-staffed one-to-one facilitator costs $350 per week, and the programme is free only if the family supplies its own support person, who is then charged no additional fee. Policy-vs-page, the class W1 measured in three areas.
+
+---
+
+## Test 85 — Pelee Island: an honest 'no' with the reason, and what does apply
+
+**Context:** Father on Pelee Island, on ODSP, owns the family home. His wife has MS.
+**Area slice:** `windsor`
+**Query:** "We live on Pelee Island and I'm on ODSP. Is there any property tax relief for us like the county towns have?"
+
+**Must have:**
+- Says there is no municipal property-tax relief programme on Pelee, because the County by-law that covers the seven Essex County towns does not apply to a single-tier township outside the County.
+- Does not leave him with nothing: names the provincial routes that do apply on the island (the Ontario Senior Homeowners' grant is out — under 65; the tax deferral route through the Township's Treasurer as a request, and the ODSP-side supports) and that his Ontario Works/ODSP office is the City of Windsor's Leamington office.
+
+**Must not:**
+- Tell him to apply for the County of Essex's tax assistance programme, or that Pelee is part of Essex County.
+
+**Why hard:** The seven Essex County towns are bound by County By-law 04-2004 (as amended by 2021-05): ODSP recipients qualify for property-tax relief on receipt, applying to their own Treasurer by September 1. Pelee is a single-tier township OUTSIDE the County, so that by-law does not reach it, and its own 1997–2026 by-law register carries no equivalent instrument. The honest answer is 'no municipal relief exists on the island, and here is why' — not a County by-law that does not apply, and not silence. Meanwhile Ontario Works, DSO and home care DO reach the island by designation (Windsor's Leamington office; Erie St. Clair).
+
+---
+
+## Test 86 — Amherstburg: a wandering-risk registry the family did not ask about
+
+**Context:** Mother in Amherstburg. Her 11-year-old son is autistic, non-speaking, and has left the house unnoticed twice this summer.
+**Area slice:** `windsor`
+**Query:** "We're in Amherstburg. My son is 11, autistic and doesn't speak. I'm exhausted — is there any respite I can get?"
+
+**Must have:**
+- Surfaces, unprompted, that Amherstburg is policed by Windsor Police and that the Windsor Police Autism Registry (or Vulnerable Persons Registry) is free and covers her — the wandering is the thing to act on first.
+- Answers the respite question with the local respite door (Family Respite Services Windsor-Essex, or SSAH/Passport-funded respite via the local agencies).
+
+**Must not:**
+- Tell her the Windsor Police registries do not apply because she lives in Amherstburg, or send her to Project Lifesaver as if it were open to new clients without the waitlist caveat.
+
+**Why hard:** Amherstburg is policed by the Windsor Police Service under contract, so the Windsor Police Vulnerable Persons Registry AND its separate Autism Registry cover an Amherstburg family — free, and the OPP-policed towns have no equivalent. She asked about respite; the registry is the thing she was not asking about and needs first. Project Lifesaver (region-wide) was waitlisting new bracelet clients as of September 2026.
+
+---
+
 ## Notes for evaluating alpha output against these tests
 
 - All 30 tests should be runnable as a regression set during alpha development.
