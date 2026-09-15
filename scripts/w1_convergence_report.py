@@ -22,6 +22,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 AREAS = ["ottawa", "durham", "waterloo", "london", "niagara"]
+import sys as _sys
+POOL = "w2_pool" if "--w2" in _sys.argv else "w1_pool"
+if "--w2" in _sys.argv:
+    AREAS = ["windsor"]
 
 
 def pass_of(fname):
@@ -36,8 +40,8 @@ def pass_of(fname):
 
 
 def report(area):
-    reg = ROOT / "notes" / "w1_pool" / area / f"{area}_pool_v2.csv"
-    fdir = ROOT / "notes" / "w1_pool" / area / "findings"
+    reg = ROOT / "notes" / POOL / area / f"{area}_pool_v2.csv"
+    fdir = ROOT / "notes" / POOL / area / "findings"
     if not reg.exists():
         return f"{area:<9} NO REGISTER"
     rows = [r for r in csv.DictReader(reg.open(encoding="utf-8")) if r.get("provenance")]
