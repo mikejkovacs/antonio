@@ -9,6 +9,12 @@ Township of Pelee (island), and the seven lower-tier municipalities of the Count
 (Amherstburg, Essex, Kingsville, LaSalle, Lakeshore, Leamington, Tecumseh). Names, designations
 and tiers are FIXED from the MMAH snapshot and are not re-derived here.
 
+> **⚠ AMENDED 2026-09-14 (after pass 1 and the critic).** Two lines below are superseded: **DSO South
+> West DOES have a Windsor office** — Unit 309, 3200 Deziel Drive, Windsor, 519-945-3797 (cscn.ca/contact;
+> register W039, triple-corroborated), so "No DSO office in Windsor-Essex" and "No Windsor office of CSCN
+> is listed" are wrong as written. And the healthline's `alphaListing.aspx` takes `filter=`, not `letter=`.
+> Everything else stands. Structural rules for verifiers and authors: `notes/w2_structural_addenda.md`.
+
 ## Delivery structure
 
 **Single-tier-shaped social services inside a mixed-tier area.** Two single-tier

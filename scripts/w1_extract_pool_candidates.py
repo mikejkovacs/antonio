@@ -73,9 +73,27 @@ def ascii_lower(s):
 
 
 def tokens(s):
-    """Distinctive words in a name — the ones that make it identifiable."""
-    return [w for w in re.findall(r"[a-z0-9']{3,}", ascii_lower(s))
-            if w not in STOP and w not in AREA_STOP]
+    """Distinctive words in a name — the ones that make it identifiable.
+
+    ⚠ THIRTEENTH INGEST DEFECT (the Windsor critic, 2026-09-14). `MS Canada — Windsor office`
+    reduced to `['canada']` — the two-letter "MS" fell under the length floor — and plain
+    containment then found "canada" in "March of Dimes Canada", so a finished, evidenced find
+    was suppressed and the dry-run printed a well-formed zero. An UPPERCASE two-letter token in
+    the original name is an acronym (MS, CP, DS, OW) and is frequently the entire identifying
+    content, so it is kept; everything else keeps the floor of 3.
+    """
+    low = ascii_lower(s)
+    out = [w for w in re.findall(r"[a-z0-9']{3,}", low) if w not in STOP and w not in AREA_STOP]
+    acr = [w.lower() for w in re.findall(r"\b[A-Z]{2}\b", s)]
+    return acr + out
+
+
+# Words that identify NOTHING on their own inside an Ontario register: a name whose only
+# surviving tokens are these must be matched as a PHRASE, never by containment.
+GENERIC = {"canada", "ontario", "windsor", "essex", "county", "region", "regional", "city",
+           "town", "township", "services", "service", "community", "centre", "center",
+           "association", "society", "program", "programme", "programs", "foundation",
+           "office", "windsor-essex", "council", "network", "group", "support", "supports"}
 
 
 AREA_STOP = set()   # the area's own name — set per run; see set_area_stop()
@@ -127,10 +145,20 @@ def already_present(name, row_texts):
     # single word [service] and was masked by "Ontario Renovates". Acronyms and short words —
     # `dog`, `ads`, `cll`, `fee` — are frequently the ENTIRE distinguishing content of a name,
     # and a length floor is one more proxy that throws away what identifies the thing.
-    t = [w for w in tokens(name) if len(w) >= 3]
+    t = [w for w in tokens(name) if len(w) >= 2]
     if not t:
         return True
-    return any(all(w in rt for w in t) for rt in row_texts)
+    if all(w in GENERIC for w in t):
+        # Bug 13: no token identifies anything — only the whole name can.
+        phrase = ascii_lower(re.sub(r"\s+", " ", name)).strip()
+        return any(phrase in rt for rt in row_texts)
+
+    def has(w, rt):
+        # A short token is matched as a WORD: "ms" is a substring of "programs" and "cp" of
+        # "cpp", and substring containment re-suppressed MS Canada the moment the acronym was
+        # kept. Longer tokens keep substring containment (plurals, possessives).
+        return re.search(r"\b" + re.escape(w) + r"\b", rt) is not None if len(w) <= 3 else w in rt
+    return any(all(has(w, rt) for w in t) for rt in row_texts)
 
 
 CONF_ENUM = ("medium-high", "medium-low", "high", "medium", "low")
@@ -201,7 +229,11 @@ def clean_name(head):
     head = re.sub(r'\*+', '', head).strip()
 
     head = head.lstrip('—–- ').strip()   # the separator left behind by an id prefix
-    parts = re.split(r'\s+[—–]\s+|\s+-\s+(?=[a-z])', head)
+    # Bug 14 (Windsor critic): seven names were cut at an em-dash INSIDE a parenthesis —
+    # "(Windsor–Essex — main site)" — so mask parenthesised spans before splitting.
+    masked = re.sub(r'\([^)]*\)', lambda m: m.group(0).replace('—', '\x00').replace('–', '\x01'), head)
+    parts = [p.replace('\x00', '—').replace('\x01', '–')
+             for p in re.split(r'\s+[—–]\s+|\s+-\s+(?=[a-z])', masked)]
     lead = parts[0].strip().rstrip(':,;—–-').strip()
     # Bug 3: if the pre-dash half carries no distinctive word, it cannot identify anything —
     # keep the next segment too rather than suppressing a real find against a generic name.
@@ -315,16 +347,20 @@ FIXTURE_ROWS = [
     "medicalert connect protect ottawa police service",
     "ottawa rotary home parent relief children's respite adult respite",
     "essential health and social supports ehss discretionary benefits",
+    "march of dimes canada windsor after stroke group",            # bug 13: a generic token
+    "kidney foundation of canada windsor & district chapter",     #   ('canada') masks "MS Canada"
 ]
 # grep-confirmed ABSENT from that fixture — each was suppressed by one of the four bugs.
 SELFTEST_MISSING = ["AccessMHA (Regional Coordinated Access)",   # bug 3: flat-blob co-occurrence
                     "City of Ottawa Tenant Support Registry",    # bug 4: rare-token shortcut
                     "Roberts/Smart Centre", "Parents' Lifeline of Eastern Ontario (PLEO)",
-                    "Ottawa-Carleton Lifeskills Inc. (OCL)"]
+                    "Ottawa-Carleton Lifeskills Inc. (OCL)",
+                    "MS Canada — Windsor office"]                # bug 13: only generic tokens survive
 # present in that fixture — bug 1 re-reported all of these as missing.
 SELFTEST_PRESENT = ["City of Ottawa Inclusive Recreation", "Ontario Renovates — Homeowner Program",
                     "MedicAlert Connect Protect", "Ottawa Rotary Home",
-                    "Social Housing Registry of Ottawa"]
+                    "Social Housing Registry of Ottawa",
+                    "March of Dimes Canada — Windsor After Stroke"]
 
 
 def selftest():
@@ -335,6 +371,10 @@ def selftest():
     for n in SELFTEST_PRESENT:
         if not already_present(n, FIXTURE_ROWS):
             bad.append(f"RE-REPORTED a candidate present in the fixture: {n}")
+    # bug 14: a dash inside a parenthesis must not cut the name
+    probe = clean_name("Windsor Essex Community Health Centre (weCHC — Teen Health site) — programme list")
+    if probe != "Windsor Essex Community Health Centre (weCHC — Teen Health site)":
+        bad.append(f"TRUNCATED a name at a dash inside parentheses: {probe!r}")
     for line in bad:
         print("  selftest FAIL:", line, file=sys.stderr)
     if bad:

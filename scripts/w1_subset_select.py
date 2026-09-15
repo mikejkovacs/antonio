@@ -32,7 +32,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 SPINE_KINDS = {"correction", "amendment", "interaction", "absence"}
 LEAF_KINDS = {"resource", "program"}
-NEVER_SHIP_DISPOSITION = {"LEAD", "OUT-OF-SCOPE"}
+NEVER_SHIP_DISPOSITION = {"LEAD", "OUT-OF-SCOPE", "RECORD", "DUPLICATE-OF"}
 CONF_RANK = {"high": 0, "medium-high": 1, "medium": 2, "medium-low": 3}
 EVIDENCE = ["catchment", "disability_hook", "urls", "contact", "route", "cost", "ages",
             "currency_evidence"]
@@ -86,7 +86,7 @@ def main():
     def eligible(r):
         if r["confidence"] == "low":
             return False                      # `low` does not ship — standing rule
-        if r["proposed_disposition"].strip().upper() in NEVER_SHIP_DISPOSITION:
+        if r["proposed_disposition"].strip().upper().split()[0] in NEVER_SHIP_DISPOSITION if r["proposed_disposition"].strip() else False:
             return False
         return r["kind"] in SPINE_KINDS | LEAF_KINDS
 
