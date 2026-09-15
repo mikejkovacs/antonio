@@ -47,6 +47,21 @@ source actually supports.
 - **Already carried?** `grep -i "mental health connections" data/*.csv` → no hit. NEW. (Not to be
   confused with the separately-carried-candidate CMHA Windsor-Essex — a distinct organisation.)
 
+## W231 — South Essex Community Council (SECC)
+### from `17_axis_language.md` — Amendment note (not a new candidate) — SECC (already-carried candidate W231)
+South Essex Community Council is already a pool candidate (**W231**, meals/day-programme/rides
+for seniors and persons with disabilities in Leamington/Kingsville — a disability-hooked row).
+This axis adds ONE fact that belongs on that row, not a new row: SECC's own healthline listing
+gives its Executive Director's languages as **"English, French, Arabic, German, Portuguese,
+Spanish"** (quoted, from the Contact field already captured in W231's own row text) — i.e. SECC
+staff cover several of this axis's target languages at the point of intake for the ALREADY-HOOKED
+meals/day-programme service. SECC's own site (`secc.on.ca`) was checked for a distinct,
+disability-hooked language-access programme beyond the day-programme/meals row and found NONE —
+its "New to Canada" page (`https://secc.on.ca/get-help/new-to-canada/`, LOADED-OK,
+modified 2026-04-14) is a generic settlement offering (English classes, employment assistance,
+settlement support) with NO disability hook stated anywhere in its content — this is routing
+knowledge for this axis, not a row, and is already out of scope by the inclusion rule.
+
 ## W008 — County of Essex Tax Assistance Program (property tax relief, seven lower-tier towns)
 ### from `01_municipal.md` — Sub-agent 1 — verified absences and unresolved leads (not written as candidates)
 Carried forward into the hunt record verbatim (see `01_municipal_hunt.md`); summarized here for
