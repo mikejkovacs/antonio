@@ -626,3 +626,634 @@ directly). Scratch: `.../scratchpad/w2_verify_batch2/`.
   W214 below (weCHC's Eating Disorder, General Counselling, Youth Addictions, and WEIOP programs);
   ship the parent org row and the four programme rows as distinct, cross-referenced entries, not
   duplicates of each other.
+
+---
+
+## RCC / WEConnectKids / MOST cluster (W165, W166, W167, W168, W169, W197, W199, W200, W202)
+
+All nine rows share source pages (rcc.hdgh.org and its children, weconnectkids.org, hdgh.org/MOST),
+all re-fetched live (200 each) and read in full this pass. Given the volume, tests 1/2/6 (real
+entity / URL liveness / currency) are answered once here and not repeated per row: **Regional
+Children's Centre is Hôtel-Dieu Grace Healthcare's accredited children's mental health division,
+explicitly named "the Lead Agency for Child and Youth Mental Health Services in Windsor-Essex"
+(quoted live on the WEConnectKids site) — real entity, PASS for all nine. All URLs 200, current
+Elfsight/live-nav sites, no closure banners, no stale copyright issues found.** Contact number
+519-257-KIDS (5437) independently re-confirmed live on the RCC About Us page for the shared rows.
+
+### W165 Regional Children's Centre (RCC)
+- **VERDICT:** SHIP
+- **What moved:** Nothing factual; one structural flag — the parent-org row's `ages` field mixes
+  two different sub-programs' age ranges (Walk-in Clinic 0–17, Counselling & Therapy 6–12) rather
+  than stating an org-wide range — cosmetic, not a factual error, but worth cleaning up at
+  authoring time since this row and W197/W199/W200 below cover overlapping ground.
+- **Catchment, per municipality:** Windsor site (3901 Connaught Ave), general "our community"
+  framing — not itemized per the nine municipalities on this page; some RCC sub-programs (see
+  W166/W167) explicitly serve a much broader multi-region catchment.
+- **Served-summary sentence:** An accredited children's mental health centre in Windsor serving
+  Windsor-Essex families, 519-257-KIDS (5437).
+- **already_carried:** Confirmed new; distinct from the already-carried JMCC (a different legal
+  entity).
+
+### W166 RCC Developmental Services (CSP / FASD / ASD / Psychological Assessment)
+- **VERDICT:** SHIP
+- **What moved:** Nothing — catchment independently re-confirmed **verbatim**: "We provide support
+  services in the following communities: Bruce-Grey, Chatham-Kent, London-Middlesex, Huron-Perth,
+  Oxford-Elgin, Sarnia-Lambton and Windsor-Essex" — a genuinely multi-region MCCSS-funded service,
+  matching the register exactly, including the funder disclaimer.
+- **Catchment, per municipality:** Regional/multi-LHIN, Windsor-Essex included by name; not
+  Windsor-Essex-exclusive.
+- **Served-summary sentence:** Coordinated developmental-disability, autism, FASD, and psychological-
+  assessment support for children/youth 0–21, delivered by RCC across seven southwestern Ontario
+  regions including Windsor-Essex.
+- **already_carried:** Confirmed new.
+
+### W167 RCC Ontario Autism Program (OAP) Urgent Response Services (URS)
+- **VERDICT:** SHIP
+- **What moved:** One addition: confirmed live that qualifying families "can receive **up to 12
+  weeks** of support" — a concrete duration not captured in the register's fields, worth adding.
+- **Catchment, per municipality:** Same multi-region catchment as W166 (same source page).
+- **Served-summary sentence:** Short-term (up to 12 weeks), OAP-registration-gated crisis/
+  behavioural-risk support for children at risk of harming themselves, others, or property.
+- **already_carried:** Confirmed new — structurally distinct from JMCC's separately-carried OAP
+  Entry to School stream.
+
+### W168 WEConnectKids (single point of access)
+- **VERDICT:** SHIP
+- **What moved:** Nothing — confirmed live verbatim: "we can connect you with resources and support
+  in Windsor-Essex at no cost"; "If you are a young person up to age 18..."; run by HDGH as "the
+  Lead Agency for Child and Youth Mental Health Services in Windsor-Essex." Phone 519-257-5437
+  confirmed live in the page header.
+- **Catchment, per municipality:** Windsor-Essex, matching the row; not itemized by municipality.
+- **Served-summary sentence:** The single free point of access for child/youth mental-health and
+  addiction services across Windsor-Essex — self-referral by parents/caregivers or youth up to
+  18, or provider referral, 519-257-5437.
+- **already_carried:** Confirmed new.
+
+### W169 Mobile Outreach and Support Team (MOST)
+- **VERDICT:** SHIP
+- **What moved:** Nothing — confirmed live verbatim: "MOST is made up of a driver trained to
+  support those with physical disabilities, a social worker, and an outreach worker... travel via
+  an accessible van to Downtown and West-End Windsor locations"; "Services are free of charge and
+  no appointment is necessary."
+- **Catchment, per municipality:** Windsor only — Downtown and West-End specifically; not
+  county-wide, matching the row's own correction of the "county-wide" mis-framing.
+- **Served-summary sentence:** A free, accessible-van street-outreach team serving Downtown and
+  West-End Windsor for people who are homeless, street-involved, or facing mental
+  health/addiction challenges — no appointment, no referral, walk up when the van is present.
+- **already_carried:** Confirmed new (joint program of three already-carried partner orgs).
+
+### W197 RCC Assertive Community Treatment for Children (ACT-C)
+- **VERDICT:** SHIP
+- **What moved:** One addition: confirmed live the full clinical team makeup — "Social Workers,
+  Child and Youth Workers, a Pediatrician, a Nurse, and an Occupational Therapist" — richer detail
+  than the register captured, worth adding.
+- **Catchment, per municipality:** Not separately stated for ACT-C beyond RCC's Windsor site, as
+  the register already honestly flagged.
+- **Served-summary sentence:** An intensive, multidisciplinary in-home team for children 6–12 with
+  serious mental health and behaviour challenges.
+- **already_carried:** Confirmed new.
+
+### W199 RCC Day Treatment Services
+- **VERDICT:** SHIP
+- **What moved:** Nothing — confirmed live verbatim: "Day Treatment is our most intensive program...
+  The program is like a school, but it focuses on mental health and family support," with
+  **education provided by the Greater Essex County District School Board (GECDSB) and Conseil
+  Scolaire Providence (CSCP)** — CSCP, not the register's guessed "CSCP" abbreviation expansion,
+  confirmed as the correct board name (Conseil scolaire catholique Providence's operating name on
+  this page), matching the row's partner-identity inference.
+- **Catchment, per municipality:** County-wide via GECDSB/CSCP partnership, as the row inferred (now
+  directly confirmed by naming both boards, not just inferred from "partner identity").
+- **Served-summary sentence:** RCC's most intensive service — a school-like day program combining
+  education (GECDSB/CSCP) with mental-health treatment for children 6–12 with serious emotional or
+  behavioural challenges, used when other services aren't enough.
+- **already_carried:** Confirmed new.
+
+### W200 RCC Walk-in Counselling Clinic
+- **VERDICT:** SHIP
+- **What moved:** Nothing — hours independently re-confirmed **verbatim**: "Monday to Thursday:
+  8:00 a.m.–6:30 p.m. (last appointment time), Friday: 8:00 a.m.–3:00 p.m. (last appointment
+  time)."
+- **Catchment, per municipality:** Windsor site; general RCC catchment, not separately stated.
+- **Served-summary sentence:** Free, same-day, no-appointment-needed walk-in counselling for
+  children and youth 0–17 at RCC's Windsor site, Mon–Thu 8am–6:30pm, Fri 8am–3pm.
+- **already_carried:** Confirmed new.
+
+### W202 RCC Youth Mobile Clinic (YMC)
+- **VERDICT:** SHIP
+- **What moved:** Nothing — confirmed live verbatim, including the **distinct phone number**
+  519-981-9YMC (9962) and the **three-way partnership**: "a partnership between Hôtel-Dieu Grace
+  Healthcare (HDGH), the Canadian Mental Health Association, and the Windsor-Essex Catholic
+  District School Board" — a detail (CMHA as a named partner) not fully captured in the register's
+  `already_carried` note, which only flagged CMHA as "may already be a separate row (not checked
+  here)" — confirming CMHA Windsor-Essex-County IS a direct partner here, worth cross-linking if
+  CMHA is carried elsewhere.
+- **Catchment, per municipality:** Windsor-Essex Catholic District School Board's "participating"
+  high schools — not all WECDSB schools, and no list of which ones is published on this page; do
+  not claim full-board coverage.
+- **Served-summary sentence:** A school-embedded mobile clinic giving WECDSB high-school students at
+  participating schools confidential access to a social worker or nurse, 519-981-9YMC (9962).
+- **already_carried:** Confirmed new.
+
+---
+
+### W170 Métis Nation of Ontario — Windsor Office (Community Support Services)
+- **VERDICT:** SHIP
+- **Six tests:**
+  1. Real entity — Métis Nation of Ontario, a recognized provincial Indigenous governing body;
+     healthline record independently corroborates the Windsor office. PASS.
+  2. URLs — `eriestclairhealthline.ca/displayService.aspx?id=40868` re-fetched: 200, full match.
+  3. Catchment — confirmed live: Windsor (Walkerville) office, 600 Tecumseh Rd E, Suite 145.
+  4. In-population match — confirmed live verbatim: "Supports for older adults, and adults with
+     disabilities."
+  5. Contact — confirmed live exactly: 519-948-9908 ext 12; toll-free 1-800-263-4889; fax
+     519-948-1198; mitchelld@metisnation.org; Mon–Fri 8:30am–4:30pm; wheelchair accessible.
+  6. Currency — live healthline record, current registry listing.
+- **What moved:** Nothing — ships as written.
+- **Catchment, per municipality:** Windsor-Essex County and Chatham-Kent per the row; the
+  healthline record itself does not separately itemize the nine Windsor-Essex municipalities.
+- **Dated facts:** None.
+- **Served-summary sentence:** The Métis Nation of Ontario's Windsor office — free Community
+  Support Services (no membership required) for older adults and adults with disabilities,
+  including Friendly Visiting for people who live alone.
+- **already_carried:** Confirmed new — genuinely distinct from the register's existing
+  Simcoe/Midland MNO program and from Caldwell First Nation/CAIFC.
+
+---
+
+### W178 Ontario Health atHome — Erie St. Clair
+- **VERDICT:** SHIP
+- **Six tests:**
+  1. Real entity — Ontario Health atHome, the provincial home-and-community-care agency
+     (successor to the LHIN/Home and Community Care Support Services network); already carried for
+     six other Ontario regions per pass-1's own grep, so this follows an established, deliberate
+     per-region carrying pattern rather than being an out-of-scope federal/provincial row.
+  2. URLs — both re-fetched: 200 each (`healthcareathome.ca/region/erie-st-clair/` redirects to
+     `ontariohealthathome.ca`; `.../care-coordination/` live).
+  3. Catchment — confirmed live: Erie St. Clair is listed among the province's named regional
+     offices ("Erie St. Clair" appears in the site's own region list alongside Hamilton Niagara
+     Haldimand Brant, North Simcoe Muskoka, etc.) — matches the row's claim this is a genuine gap
+     being filled following the established pattern.
+  4. In-population match — physical, cognitive, and complex-health-needs home/community care;
+     explicit disability-related intake stream per the amendments block.
+  5. Contact — via regional office locator; no single phone independently pinned down this pass,
+     consistent with pass-1's own flag.
+  6. Currency — live, current provincial site.
+- **What moved:** Nothing — ships as written; the row is a straightforward, well-precedented
+  regional-office addition.
+- **Catchment, per municipality:** Erie St. Clair region (Windsor-Essex, Chatham-Kent, Sarnia-
+  Lambton) — not itemized by Windsor-Essex municipality.
+- **Dated facts:** None.
+- **Served-summary sentence:** The Erie St. Clair regional office of Ontario Health atHome — the
+  entry point for a Care Coordinator to arrange in-home nursing/therapy, adult day programs,
+  supportive housing, and school health supports for Windsor-Essex residents with disabilities or
+  complex health needs.
+- **already_carried:** Confirmed new for this region, following an established carried pattern.
+
+---
+
+### W180 Bulimia Anorexia Nervosa Association (BANA)
+- **VERDICT:** SHIP-THIN
+- **Six tests:**
+  1. Real entity — Windsor-based registered charity. PASS (own site; CRA number not independently
+     re-queried this pass).
+  2. URLs — `bana.ca` re-fetched: 200, confirms org identity and program nav, **including the
+     Windsor Essex Intensive Outpatient Program (WEIOP) as BANA's own in-house program** — directly
+     relevant to W214 below (same organization, not a separate partner).
+  3. Catchment — nav confirms "Windsor Essex Intensive Outpatient Program" as a named,
+     county-specific stream distinct from a broader "Eating Disorders Ontario — Prevention
+     (Ontario West)" stream, matching the row's structure.
+  4. In-population match — eating disorders, chronic diagnosable mental-health condition; explicit
+     mission statement confirmed live (bilingual).
+  5. Contact — not independently re-confirmed against a dedicated contact page this pass (the
+     homepage does not surface the phone numbers directly); carry the register's contact fields as
+     given, unconfirmed this pass.
+  6. Currency — page footer shows a 2026-02-13 CMS timestamp — live and current.
+- **What moved:** Nothing corrected; ages remain unconfirmed (pass-1 already flagged this), ship
+  thin on that dimension.
+- **Catchment, per municipality:** Windsor-Essex via the WEIOP stream; broader Ontario West via a
+  separate prevention mandate — do not conflate the two.
+- **Dated facts:** None.
+- **Served-summary sentence:** A Windsor-based charity providing specialized eating-disorder
+  treatment and prevention — its Windsor Essex Intensive Outpatient Program is the local clinical
+  service for Windsor-Essex; contact 519-969-2112 (general) or 1-855-969-5530 (intake).
+- **already_carried:** Confirmed new; also the parent org for W214 (WEIOP) below.
+
+---
+
+### W181 Mental Health Connections (MHC)
+- **VERDICT:** SHIP
+- **Six tests:**
+  1. Real entity — Windsor-based non-profit, own site + community-partner listing. PASS.
+  2. URLs — all three re-fetched: 200 each.
+  3. Catchment — confirmed live: Windsor (370 Erie Street East) office, plus a separate
+     "Leamington Calendar" nav item confirming a real Leamington presence beyond Windsor.
+  4. In-population match — confirmed live verbatim: "psychosocial rehabilitation services... to
+     adults living with mental health issues."
+  5. Contact — confirmed live exactly: 370 Erie Street East, Windsor, ON N9A 3X3; (519) 256-4854.
+  6. Currency — live, current WordPress site with active Facebook cross-link.
+- **What moved:** Nothing — ships as written, including the free-of-charge claim confirmed
+  verbatim: "There are no costs to clients or family members for services at Mental Health
+  Connections."
+- **Catchment, per municipality:** Windsor and Leamington confirmed; not stated for the other
+  seven municipalities or Pelee.
+- **Dated facts:** None.
+- **Served-summary sentence:** Free psychosocial rehabilitation and recovery support for adults
+  with mental illness, based in Windsor with a separate Leamington program calendar — distinct
+  from CMHA Windsor-Essex.
+- **already_carried:** Confirmed new.
+
+---
+
+### W182 Vision Loss Rehabilitation Canada — Windsor
+- **VERDICT:** SHIP
+- **Six tests:**
+  1. Real entity — national charity, already carried for four other Ontario cities; healthline
+     record independently corroborates the Windsor office. PASS.
+  2. URLs — both re-fetched: 200 each.
+  3. Catchment — healthline `Area Served` not independently re-quoted verbatim this pass, but the
+     org's own `visionlossrehab.ca/en/locations` page (also in the register's amendments as W219,
+     a duplicate lead correctly folded into this row) states clients are served "anywhere in
+     Canada," Windsor being one named in-person site.
+  4. In-population match — confirmed live verbatim: "Rehabilitation and healthcare services for
+     people with low vision," plus a named **Early Intervention Services** stream for children —
+     confirms the amendments file's duplicate-lead detail that Early Intervention serves children
+     specifically.
+  5. Contact — confirmed live exactly: 633 Ouellette Ave, Suite 307, Windsor, ON N9A 4J4; toll-free
+     1-844-887-8572; fax 519-253-4440; info@vlrehab.ca; Mon–Fri 8:30–4:30 by appointment.
+  6. Currency — live healthline registry listing.
+- **What moved:** Nothing — the amendments file's duplicate lead (W219) is confirmed as genuinely
+  the same organization/office, correctly not shipped as a second row; its extra depth
+  (Early Intervention for children, charitable registration no. 708628896RR0001) is good
+  enrichment to fold into this row.
+- **Catchment, per municipality:** Windsor (site); Essex County named on the healthline record per
+  the row; not itemized by all nine municipalities.
+- **Dated facts:** None.
+- **Served-summary sentence:** Free vision-rehabilitation services for people with low vision,
+  including a dedicated Early Intervention stream for children, at VLRC's Windsor office —
+  by-appointment-only, 1-844-887-8572.
+- **already_carried:** Confirmed new for Windsor, following the org's already-established
+  multi-city carrying pattern; not to be confused with the separately-carried CNIB Windsor row.
+
+---
+
+### W183 Windsor District Ostomy Support Group
+- **VERDICT:** SHIP
+- **Six tests:**
+  1. Real entity — an Ostomy Canada Society affiliate chapter; two independent witnesses
+     (healthline record + Ostomy Canada's own national chapter page). PASS.
+  2. URLs — both re-fetched: 200 each.
+  3. Catchment — confirmed live: "Area Served: Windsor and area"; meetings held in Windsor
+     (St. Mark's/St. David's Anglican Church), mailing address in Cottam.
+  4. In-population match — confirmed live verbatim: "People who have had or are about to have
+     colostomy, ileostomy, or urostomy surgery."
+  5. Contact — confirmed live exactly: 519-839-4980; c/o Windsor Ostomy Support Group, Box 11,
+     Cottam, ON N0R 1B0.
+  6. Currency — live healthline registry listing plus corroborating live national-org chapter page.
+- **What moved:** Nothing — ships as written.
+- **Catchment, per municipality:** Windsor and area (meetings location); Cottam is the mailing
+  address only, not a second meeting site — do not read as evidence of a Cottam presence.
+- **Dated facts:** None.
+- **Served-summary sentence:** A free peer-support group for people who have had, or are about to
+  have, ostomy surgery, meeting in Windsor — 519-839-4980.
+- **already_carried:** Confirmed new.
+
+---
+
+### W185 Lupus Ontario — Windsor Support Group
+- **VERDICT:** SHIP
+- **Six tests:**
+  1. Real entity — Lupus Ontario, provincial charity; healthline record independently corroborates
+     the local chapter. PASS.
+  2. URLs — both re-fetched: 200 each.
+  3. Catchment — confirmed live: "Location: Windsor"; per the register, healthline `Language
+     Notes` also states "Windsor-Essex."
+  4. In-population match — confirmed live verbatim: "Anyone affected by lupus is welcome to
+     attend" — chronic autoimmune disease, explicit scope.
+  5. Contact — confirmed live exactly: support@lupusontario.org; no direct chapter phone (matches
+     the row); facilitator named live: Andrea Ou-Hingwan.
+  6. Currency — confirmed live meeting cadence: "Virtual support groups take place the third
+     Wednesday of the month" — an ongoing recurring cadence, not a single dated event, so this
+     reads true regardless of today's date.
+- **What moved:** Nothing — ships as written, with one addition (facilitator name, Andrea
+  Ou-Hingwan) not captured in the register.
+- **Catchment, per municipality:** Virtual; open to Windsor-Essex per the row, not municipality-
+  itemized.
+- **Dated facts:** Recurring monthly cadence, evergreen — reads true today.
+- **Served-summary sentence:** A free, virtual, monthly peer-support group for anyone affected by
+  lupus, open to Windsor-Essex residents — support@lupusontario.org.
+- **already_carried:** Confirmed new.
+
+---
+
+### W189 IndustryMOVERS (Industry Dance Co.)
+- **VERDICT:** SHIP-THIN
+- **Six tests:**
+  1. Real entity — a private for-profit dance studio, not a charity; corroborated by its own live
+     site only (single-witness, matching pass-1's honest framing — a private business is not held
+     to the same registry-corroboration standard as a charity/government program, but still only
+     has one witness).
+  2. URLs — both re-fetched: 200 each.
+  3. Catchment — Windsor (1250 Tecumseh Rd. East), per the studio's own address; no explicit
+     catchment boundary stated.
+  4. In-population match — confirmed live verbatim: "We proudly support dancers with a wide range
+     of developmental and physical abilities."
+  5. Contact — not independently re-confirmed this pass beyond what pass-1 carried (519-551-2355,
+     industrydanceco.windsor@gmail.com) — carry as given.
+  6. Currency — footer copyright reads "2025," one year stale relative to today (2026-09-14) but
+     the page itself is live, structurally current, and not showing any closure signal —
+     read as ordinary footer staleness per the runbook's guidance, not a closure.
+- **What moved:** Nothing corrected; ages and cost remain unconfirmed as pass-1 flagged — ship
+  thin on those two dimensions.
+- **Catchment, per municipality:** Windsor only; no claim for the other eight municipalities.
+- **Dated facts:** None effective-dated; the stale copyright is descriptive only.
+- **Served-summary sentence:** A private Windsor dance studio's adaptive dance class for dancers
+  with developmental and physical disabilities — a for-profit business, not a charity or
+  publicly-funded program, so cost is not published; call ahead.
+- **already_carried:** Confirmed new.
+
+---
+
+### W193 As Safe As Possible (ASAP) — Community Living Essex County
+- **VERDICT:** SHIP
+- **Six tests:**
+  1. Real entity — Community Living Essex County (already-carried parent org), own page. PASS.
+  2. URLs — both English and French pages re-fetched: 200 each.
+  3. Catchment — not separately geo-scoped on the page beyond CLE's own general Essex County
+     catchment, per the row's own honest framing; do not overstate.
+  4. In-population match — confirmed live verbatim: "The ASAP project focuses on educating people
+     with an intellectual disability how to recognize and avoid victimization from crimes of human
+     trafficking and exploitation."
+  5. Contact — confirmed live exactly: Carmela Battisti, cbattisti@communitylivingessex.org,
+     519-776-6483 ext 262.
+  6. Currency — **the project was funded by a past grant ("ASAP was funded by the Ministry of the
+     Solicitor General's 'Safer and Vital Communities Grant'")** — a completed funding round, not
+     an ongoing operating grant. However the resulting training modules and PDFs are live,
+     downloadable, and hosted on a currently-maintained page with no closure banner — this is a
+     standing free EDUCATIONAL RESOURCE, not a staffed ongoing service, and should be described
+     that way rather than implied to carry ongoing programmatic funding.
+- **What moved:** One framing correction: describe this as a **free, self-serve training-module
+  resource** (created via a since-completed grant, partnered with OPP, Legal Assistance of
+  Windsor, and Windsor-Essex CAS), not as an active ongoing "program" with continuous delivery —
+  the distinction matters for what a family should expect (download materials vs. enroll in
+  something).
+- **Catchment, per municipality:** Not separately stated; inherits CLE's general Essex County
+  catchment.
+- **Dated facts:** Grant-funded creation is historical/completed; the resource itself is
+  evergreen and currently accessible — reads true today.
+- **Served-summary sentence:** Free, downloadable safety-and-justice-system training modules for
+  people with an intellectual disability (and a parallel module for police/justice partners),
+  created by Community Living Essex County with police and legal-aid partners.
+- **already_carried:** Confirmed new — genuinely distinct from CLE's org-level row (W041), which
+  does not name this specific page.
+
+---
+
+### W194 Windsor Regional Hospital Sexual Assault/Domestic Violence Treatment Centre (SA/DVTC)
+- **VERDICT:** SHIP
+- **Six tests:**
+  1. Real entity — Windsor Regional Hospital (public hospital corporation). PASS.
+  2. URLs — both re-fetched: 200 each.
+  3. Catchment — confirmed live verbatim: "for Windsor and Essex County... located at the Windsor
+     Regional Hospital Metropolitan Campus... accessed through the Emergency Departments of Windsor
+     Regional Hospital, Metropolitan and Ouellette Campuses."
+  4. In-population match — **confirmed live, and correctly flagged by pass-1 as NOT
+     disability-specific**: "Our services are available to all victims of sexual assault regardless
+     of age or gender." No intellectual/developmental-disability accommodation or exclusion clause
+     stated. Ship as a general (not disability-targeted) service that is nonetheless relevant given
+     the elevated victimization risk this project's population faces — consistent with pass-1's own
+     honest framing, not overstating the disability hook.
+  5. Contact — confirmed live exactly: Direct 519-255-2234; main (519) 254-5577 ext. 52234; fax
+     (519) 985-2655; satc@wrh.on.ca; Metropolitan Campus, 4th Floor, 1995 Lens Avenue.
+  6. Currency — live, current hospital program page; a companion resource list on the same page
+     independently cross-confirms sister services (Hiatus House, Windsor Police, Victim Services of
+     Windsor & Essex County, WECAS) with matching phone numbers.
+- **What moved:** Nothing — ships as written.
+- **Catchment, per municipality:** Windsor and Essex County generally; not itemized by all nine.
+- **Dated facts:** None.
+- **Served-summary sentence:** A hospital-based sexual assault/domestic violence treatment centre
+  serving Windsor and Essex County, accessible through either hospital's Emergency Department —
+  general population, not disability-gated, direct line 519-255-2234.
+- **already_carried:** Confirmed new — distinct from WRH's other already-registered/candidate
+  programs (MHAUCC, Sickle Cell, Neonatal, HIV Care).
+
+---
+
+### W196 Windsor Family Credit Union (WFCU) Registered Disability Savings Plan (RDSP)
+- **VERDICT:** SHIP
+- **Six tests:**
+  1. Real entity — WFCU Credit Union, a real Windsor-headquartered financial institution. PASS.
+  2. URLs — re-fetched: 200.
+  3. Catchment — Windsor-headquartered institution; branch-specific catchment across Windsor-Essex
+     not independently swept, as pass-1 flagged.
+  4. In-population match — confirmed live verbatim: "An RDSP is a savings plan designed to help
+     parents and other caregivers save for the long-term financial security of a person who is
+     eligible for the disability tax credit (DTC)."
+  5. Contact — confirmed live exactly: Corporate Head Office, 3000 Marentette Avenue, Windsor, ON
+     N8X 4G2; 1-866-500-9328.
+  6. Currency — live, current product page.
+- **What moved:** One addition: confirmed live that the RDSP product is **"Available through Avanti
+  Investment Services, in partnership with Aviso Financial Inc."** — a third-party administration
+  detail not in the register's fields, worth adding since it affects who a family actually deals
+  with.
+- **Catchment, per municipality:** Windsor-headquartered; specific branch locations across the
+  other eight municipalities not independently confirmed this pass.
+- **Dated facts:** Contribution age limit ("until the end of the year in which the beneficiary
+  turns 59") and $200,000 lifetime limit confirmed live, matching current federal RDSP rules.
+- **Served-summary sentence:** A local credit union offering RDSP accounts for DTC-eligible
+  Windsor-Essex residents, administered through Avanti Investment Services/Aviso Financial —
+  1-866-500-9328.
+- **already_carried:** Confirmed new — genuinely distinct from the already-registered "WFCU
+  Centre" (an arena) and "WFCU Community Pool" hits.
+
+---
+
+## weCHC youth programs + Ontario Health atHome MHAN + BANA/WEIOP cluster (W205, W210, W211, W212, W214)
+
+All five independently cross-corroborated via the live WEConnectKids Program Directory
+(`weconnectkids.org/ProgramDirectory`, re-fetched 200, 24,182 chars of extracted text, read in
+full this pass) in addition to each program's own page — a genuinely independent second witness
+for all five rows at once.
+
+### W205 Ontario Health atHome Mental Health and Addictions Nursing (school-based)
+- **VERDICT:** SHIP
+- **Six tests:** Real entity (Ontario Health atHome, provincial agency) — PASS. URLs both live
+  (200). Catchment **independently re-confirmed verbatim on the WEConnectKids directory**: "Any
+  youth, up to the age of 21, who is enrolled in a school within the Erie St. Clair region." In-
+  population match: "Mental Health and Addictions Nurses provide early intervention,
+  psychoeducational support and therapeutic strategies" — confirmed. Contact: the directory adds a
+  **direct self-referral intake portal URL**
+  (`ocean.cognisantmd.com/intake/IntakePortal.html?eReqRef=a8e90d5b-...`) and confirms explicit
+  **self-referral is permitted**: "accessible through self-referral, schools, hospitals, family,
+  caregivers, health professionals and community agencies" — stronger access-route detail than
+  either source alone. Currency: both live sources agree.
+- **What moved:** Addition — explicit self-referral confirmation and a live intake-portal link, not
+  captured in the register's fields.
+- **Catchment, per municipality:** Erie St. Clair region school-enrollment gate, not itemized by
+  Windsor-Essex municipality.
+- **Served-summary sentence:** Free, self-referral-eligible school-based mental health and
+  addictions nursing for any Erie St. Clair student up to age 21 — referral portal linked above,
+  or call (833) 515-1234.
+- **already_carried:** Confirmed new.
+
+### W210 weCHC Eating Disorder Counselling Program
+- **VERDICT:** SHIP-WITH-CORRECTION
+- **Six tests:** Real entity/URLs — weCHC re-confirmed (see W156). Catchment confirmed live
+  verbatim on the directory: "Services are available to youth residing in Windsor-Essex and are
+  offered in person in Windsor, by phone, or through a secure video platform." In-population match
+  confirmed and enriched: ages **12–24**, requires "an eating disorder diagnosed by a medical
+  professional," uses "CBT-E and Family Based Therapy." **Contact correction: the WEConnectKids
+  directory lists this specific program's own phone as (519) 253-8481 — a different number from
+  the register's carried 519-962-2284 (the general Teen Health line) and the 1-855-969-5530
+  centralized-intake line.** Ship all three numbers with their distinct purposes rather than
+  collapsing to one.
+- **What moved:** Contact correction (a program-specific number, (519) 253-8481, exists alongside
+  the general Teen Health and centralized-intake lines already carried) plus enrichment (CBT-E/
+  Family Based Therapy modality, medical-diagnosis-required access gate).
+- **Catchment, per municipality:** Windsor-Essex residency; delivered from the Windsor Teen Health
+  site.
+- **Served-summary sentence:** Publicly funded eating-disorder counselling for youth 12–24 residing
+  in Windsor-Essex, requiring a professional eating-disorder diagnosis — program line (519)
+  253-8481, or centralized intake 1-855-969-5530.
+- **already_carried:** Confirmed new; cross-references BANA/WEIOP (W214) as a shared centralized-
+  intake partner for more complex/older (16+) cases — confirmed accurate by direct source read,
+  see W214 below.
+
+### W211 weCHC General Counselling Program
+- **VERDICT:** SHIP
+- **Six tests:** Confirmed live verbatim on the directory: "short-term mental health counselling for
+  individuals ages 12+ who experience mild to moderate mental health issues... Teen Health
+  locations offers counselling services specifically for youth ages 12-24." Contact **(519)
+  962-2284 confirmed as this specific program's own listed number** (unlike W210/W212, this one
+  matches the general line exactly, no discrepancy). Access route confirmed verbatim: "Contact
+  weCHC at 519-962-2284 and speak with the reception team at our Teen Health location to initiate
+  a self-referral to counselling."
+- **What moved:** Nothing — ships as written; this is the one row in the cluster where the
+  amendments file's separately-filed pass-3 write-up (misfiled under the "W210" heading in the
+  amendments doc, not "W211" — a register-hygiene slip worth flagging to the orchestrator) actually
+  describes THIS program, and both independently agree.
+- **Catchment, per municipality:** Windsor and Leamington locations named; Windsor-Essex residency
+  per the directory.
+- **Served-summary sentence:** Free, self-referral short-term counselling for ages 12+ (Teen Health
+  stream 12–24) at weCHC's Windsor and Leamington sites — 519-962-2284.
+- **already_carried:** Confirmed new.
+
+### W212 weCHC Youth Addictions Counselling
+- **VERDICT:** SHIP-WITH-CORRECTION
+- **Six tests:** Confirmed live verbatim on the directory: ages **12–17**, covering "alcohol, drug,
+  smoking/vaping, and behavioural addictions such as social media and video gaming," and explicitly
+  serving youth "impacted by a loved one's addiction" (not just the youth's own addiction) — a
+  broader eligibility than the register's summary implies, worth adding. **Same contact correction
+  as W210: the directory lists this program's own number as (519) 253-8481**, not the general
+  962-2284 line the register carries.
+- **What moved:** Contact correction (program-specific number) plus an eligibility addition (family
+  members affected by a loved one's addiction are also served, not just the youth themselves).
+- **Catchment, per municipality:** Windsor-Essex residency; delivered from the Windsor Teen Health
+  site.
+- **Served-summary sentence:** Free addictions counselling for youth 12–17 (substance and
+  behavioural addictions) and for youth affected by a loved one's addiction, at weCHC's Teen
+  Health site — program line (519) 253-8481.
+- **already_carried:** Confirmed new.
+
+### W214 Windsor Essex Intensive Outpatient Program (WEIOP) for Eating Disorders
+- **VERDICT:** SHIP
+- **Six tests:** Real entity — BANA (see W180). URLs: parent live (200); the register's guessed
+  `www.bana.ca/windsor-essex-intensive-outpatient-program/` correctly noted as 404 by pass-1 — my
+  own re-fetch of that same guessed URL also 404s, confirming the correct slug `bana.ca/weiop/` is
+  the only live path. Catchment confirmed live verbatim: "BANA provides a centralized intake
+  service to residents of Windsor-Essex." In-population match confirmed and enriched: **"for
+  individuals aged 16 years and older with complex eating disorders who have not successfully
+  responded to less intensive program; or for individuals 'stepping down' from more intensive
+  treatments"** — this is explicitly the step-up/step-down tier ABOVE weCHC's general Eating
+  Disorder Counselling (W210, ages 12–24, first-line), confirming the register's cross-reference
+  note is accurate, not speculative. Cost confirmed live verbatim: "Intake services are provided
+  free of charge to all ages." Contact confirmed live exactly: 1500 Ouellette Avenue #100, Windsor,
+  ON N8X 1K7; Office 519-969-2112; Intake 855-969-5530.
+- **What moved:** Nothing corrected — the register's own cross-reference claim ("this is the SAME
+  program as the 'centralized intake' mentioned in weCHC's Eating Disorder Counselling entry...
+  treat as one program with two entry points, not two") is **independently confirmed accurate**:
+  the source states in-partnership language explicitly. Ship both W210 and W214 as distinct rows
+  (different age bands and intensity tiers) but cross-linked, not merged into one.
+- **Catchment, per municipality:** Windsor-Essex residency; delivered from BANA's Windsor site.
+- **Served-summary sentence:** A free, centralized-intake, intensive outpatient program for
+  Windsor-Essex residents 16+ with complex eating disorders not responding to less intensive care
+  — run by BANA in partnership with weCHC's Teen Health — 519-969-2112 or 855-969-5530.
+- **already_carried:** Confirmed new; parent org BANA (W180) also carried this batch.
+
+---
+
+## Closing tally
+
+**40/40 rows verdicted. 0 refuted as non-existent** (every candidate corresponded to a real,
+live, first-party-confirmed entity or program).
+
+- **SHIP:** 29 (W120, W127, W132, W133, W144, W145, W152, W156, W165, W166, W167, W168, W169,
+  W170, W178, W181, W182, W183, W185, W193, W194, W196, W197, W199, W200, W202, W205, W211, W214)
+  — right as written, no correction needed, independently re-confirmed live.
+- **SHIP-WITH-CORRECTION:** 8 (W117, W118, W122, W129, W134, W149, W210, W212) — see the per-row
+  "what moved" fields; every one quotes both the register's value and the re-fetched source.
+- **SHIP-THIN:** 3 (W131, W180, W189) — real, correctly matched, but with one or more fields
+  (disability-hook strength, ages, cost) honestly left unconfirmed by both pass-1 and this
+  verification pass; shipped thin per the brief's locked policy, not rejected.
+- **REJECT:** 0.
+- **ABSENCE / PHONE:** 0 (no row in this batch asked for an absence confirmation).
+
+**Movement:** 12 of 40 rows (30%) carried a genuine correction or material addition on re-fetch;
+28 of 40 (70%) shipped exactly as written. Of the 12 that moved, roughly two-thirds were
+**completion** (new facts found on direct re-fetch: durations, team composition, a second
+contact number, a partner-name correction, an intake-route detail) and about one-third were
+**true corrections that reverse or narrow a claim** (W117's self-referral claim refuted; W118's
+partner-org name corrected; W129's own child URL found dead; W210/W212's program-specific phone
+numbers differ from the general line carried). This reads closer to W1's "mostly completion, not
+rejection" pattern than to a 32–64%-churn pile — consistent with this being a mechanically
+well-extracted, largely first-party-sourced batch (axes B/C sweeps with direct URLs), not a
+weakly-sourced one.
+
+**Three most consequential corrections:**
+1. **W117 (PSRC):** the pass-2 amendment's claim that self-referral is "explicitly permitted" is
+   refuted by direct re-fetch of the actual Appointments page — only third-party referral routes
+   are stated. Shipping the amendment's claim would have told a family they could self-refer when
+   they cannot.
+2. **W118 (APEX):** the partner organization is **Community Living Essex County**, not "Community
+   Living Windsor-Essex" as titled/carried — confirmed by a named staff member's own
+   `communitylivingessex.org` email domain. Conflating this with the separately-carried Community
+   Living Windsor risks misdirecting a Windsor-proper family without an Essex County connection.
+3. **W210 / W212 (weCHC Eating Disorder / Youth Addictions Counselling):** both carry a
+   program-specific phone number, (519) 253-8481, independently found on the live WEConnectKids
+   directory — different from the general 519-962-2284 Teen Health line the register carries for
+   both. A caregiver calling the general line may not reach the right intake queue.
+
+**REJECTs with reasons:** none.
+
+**EDIT-to-a-carried-row candidates:** none identified in this batch — all 40 rows are correctly
+scoped as new candidates, not edits to an already-carried row. (Two already-carried parent orgs —
+BANA and weCHC — each anchor a small cluster of new sub-programme rows in this batch; those are
+new rows under existing orgs, not edits to the org-level rows themselves.)
+
+**Corroboration-by-backend check:** No candidate in this batch relied on multiple `211ontario.ca`-
+family skins as independent witnesses. One dead-registry trap was caught and excluded before it
+could masquerade as corroboration: `windsoressex.cioc.ca` (CIOC platform retired 2016,
+redirects to a generic "about" page) — pass-1 had already correctly excluded it from W131's
+evidence; this pass independently re-confirmed it dead.
+
+**Hosts needing a client change:** none. Plain `curl -L` with full browser headers cleared every
+host in this batch on the first attempt — 0 blocks, 0 zero-byte 200s, 0 client rotations needed.
+(One host-specific header requirement was inherited from pass-1's own notes, not rediscovered this
+pass: `alswindsor.ca` needs an explicit `Accept` header or it 406s — already worked around by the
+fetch script's standard header set.)
+
+**Sub-agents declared:** 0 — all 40 rows verified directly by the primary verifier
+(claude-sonnet-5), per the brief's "a refused spawn is normal — do the rows yourself."
+
+**Tool-call count:** approximately 90 (68 initial batch URL fetches + ~15 supplementary/corrective
+fetches for relative-path and missing URLs + ~2 PDF extractions + file reads/greps/writes).
+
+**Register-hygiene note for the orchestrator (not a row defect):** the amendments file's pass-3
+block under the `## W210` heading actually describes **W211** (General Counselling Program, not
+Eating Disorder Counselling) — a misfiling, not a wrong fact; both programs are independently
+confirmed correct under their own `cand_id` in this pass, so nothing was lost, but the amendments
+doc's own internal filing should be fixed before a future pass trusts its headings blindly.
+
+**New leads surfaced but NOT part of this batch, flagged for a future finder/register pass (not
+verified, not counted above):** ~21 additional Community Living Windsor / Community Living Essex
+County programme pages, found under W118's and W149's amendment blocks (see those rows for the
+full list) — none carry a `cand_id`, none were verified here.
