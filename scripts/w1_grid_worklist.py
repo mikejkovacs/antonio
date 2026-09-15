@@ -25,6 +25,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 AREAS = ["ottawa", "durham", "waterloo", "london", "niagara"]
+import sys as _sys
+POOL = "w2_pool" if "--w2" in _sys.argv else "w1_pool"
+if "--w2" in _sys.argv:
+    AREAS = ["windsor"]
 SHIP = {"SHIP", "SHIP-WITH-CORRECTION", "SHIP-THIN"}
 
 
@@ -37,14 +41,14 @@ def main():
     # conclusions, not raw candidates, and forcing them through the register would launder a
     # verdict back into an unverified row. Recorded here and read by the worklist.
     res = {}
-    rp = ROOT / "notes" / "w1_grid_resolutions.csv"
+    rp = ROOT / "notes" / ("w2_grid_resolutions.csv" if POOL == "w2_pool" else "w1_grid_resolutions.csv")
     if rp.exists():
         for r in csv.DictReader(rp.open(encoding="utf-8")):
             res[(r["area"], r["cell"])] = r
     out, gaps = [], collections.defaultdict(list)
     for area in AREAS:
         rows = list(csv.DictReader(
-            (ROOT / "notes" / "w1_pool" / area / f"{area}_pool_v2.csv").open(encoding="utf-8")))
+            (ROOT / "notes" / POOL / area / f"{area}_pool_v2.csv").open(encoding="utf-8")))
         ship = [r for r in rows if (r.get("verdict") or "") in SHIP]
         # Absences are ANSWERS, not gaps — a confirmed "this does not exist here" fills a cell.
         absent = [r for r in rows if (r.get("verdict") or "") == "ABSENCE"]
@@ -91,7 +95,7 @@ def main():
                         "pool_rows": ";".join(hit[:6]), "absence_rows": ";".join(abs_hit[:3]),
                         "other_rows": note})
 
-    p = ROOT / "notes" / "w1_grid_worklist.csv"
+    p = ROOT / "notes" / ("w2_grid_worklist.csv" if POOL == "w2_pool" else "w1_grid_worklist.csv")
     with p.open("w", encoding="utf-8", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=["area", "cell", "group", "proposed_disposition",
                                            "pool_rows", "absence_rows", "other_rows"], lineterminator="\n")

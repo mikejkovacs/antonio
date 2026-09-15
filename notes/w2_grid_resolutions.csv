@@ -1,0 +1,4 @@
+area,cell,outcome,source,note
+windsor,residential_care_subsidy,row,notes/w2_pool/windsor/findings/03_cmsm.md,"W036 County of Essex Residential Services Homes Program (per-diem $65/day from 2026-04-01; verified batch 3) — the worklist's name heuristic missed it."
+windsor,rgi_additional_bedroom,row,notes/w2_pool/windsor/findings/18_grid_gaps.md,"CHR-WEC RGI Verification Guidelines 2020 V2.0 §3(a)-(c): spouse's separate room / equipment storage / live-in support worker, on request with verification; the 2026-07-28 application asks about modified units. Authored as a programme row."
+windsor,homemaking_support,verified-absence,notes/w2_pool/windsor/findings/18_grid_gaps.md,"No municipal Homemakers and Nurses Services programme on the City's 2,496-URL sitemap; routes to Ontario Health atHome Erie St. Clair (home care) and ALSO Low Acuity Services. Absence at municipal-programme grain only."
