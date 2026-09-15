@@ -2236,7 +2236,7 @@ LOCAL MULTI-PROGRAM INTERACTION RULES
 LOCAL RESOURCES
 ==============================================================================
 
-# local_resources (76 rows)
+# local_resources (77 rows)
 
 --- loc_london_accessibility (City of London — Accessibility (Accessibility Specialist))
   resource_id: loc_london_accessibility
@@ -2430,7 +2430,7 @@ LOCAL RESOURCES
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
-  serves_municipalities: London|Adelaide-Metcalfe|Lucan Biddulph|Middlesex Centre|Newbury|North Middlesex|Southwest Middlesex|Strathroy-Caradoc|Thames Centre
+  serves_municipalities: London|Adelaide-Metcalfe|Lucan Biddulph|Middlesex Centre|Newbury|North Middlesex|Southwest Middlesex|Strathroy-Caradoc|Thames Centre|Windsor|Amherstburg|Essex|Kingsville|LaSalle|Lakeshore|Leamington|Tecumseh|Pelee
   administers_programs: prog_rsa_enhanced_specialized_services
   parent_org: Woodstock Hospital
   address: 333 Athlone Ave, Unit 201, Woodstock ON N4V 0B8
@@ -2444,18 +2444,18 @@ LOCAL RESOURCES
   resource_id: loc_cscn
   name: Community Services Coordination Network (CSCN) — DSO South West Region, Passport agency and Children's Services
   short_name: CSCN
-  plain_language_summary: CSCN is the single non-profit that holds three MCCSS mandates for this area: it IS Developmental Services Ontario South West Region, it is the Passport agency, and it runs Children's Services. One office at 171 Queens Avenue, Suite 750, London serves everyone — a Strathroy-Caradoc, Newbury or Parkhill family deals with the same London office as a London family, with no county satellite and no county-tier alternative. For a Newbury family 70 km away with no transit, that is a real burden and worth saying out loud. Adult developmental services, including Passport, go through DSO South West on 1-855-437-6797. Children's Services runs six programmes families rarely hear about, and two of them are exactly what a caregiver of a disabled teenager is looking for: Complex Special Needs Funding, and Future Ready, which supports youth with complex needs as they transition to adulthood. Call the London office and ask for a Children's Services Intake Worker. If you are in urgent need — your unpaid caregiver can no longer care for you, you are homeless, or your well-being is at risk — the urgent-support number is 1-877-480-2726. One practical limitation: CSCN's website uses a dropdown rather than a message box to protect privacy, so you cannot send a free-text enquiry through the site. Phone.
+  plain_language_summary: CSCN is the single non-profit that holds three MCCSS mandates for this area: it IS Developmental Services Ontario South West Region, it is the Passport agency, and it runs Children's Services. For Windsor and Essex County there IS a local DSO office — Unit 309, 3200 Deziel Drive, Windsor, 519-945-3797 — so a Windsor-Essex family does not deal with London for DSO eligibility, though Passport money is still held by CSCN. For London and Middlesex, one office at 171 Queens Avenue, Suite 750, London serves everyone — a Strathroy-Caradoc, Newbury or Parkhill family deals with the same London office as a London family, with no county satellite and no county-tier alternative. For a Newbury family 70 km away with no transit, that is a real burden and worth saying out loud. Adult developmental services, including Passport, go through DSO South West on 1-855-437-6797. Children's Services runs six programmes families rarely hear about, and two of them are exactly what a caregiver of a disabled teenager is looking for: Complex Special Needs Funding, and Future Ready, which supports youth with complex needs as they transition to adulthood. Call the London office and ask for a Children's Services Intake Worker. If you are in urgent need — your unpaid caregiver can no longer care for you, you are homeless, or your well-being is at risk — the urgent-support number is 1-877-480-2726. One practical limitation: CSCN's website uses a dropdown rather than a message box to protect privacy, so you cannot send a free-text enquiry through the site. Phone.
   resource_type: intake_routing
   jurisdiction: local_on
   geography_type: dso_region
-  serves_municipalities: London|Adelaide-Metcalfe|Lucan Biddulph|Middlesex Centre|Newbury|North Middlesex|Southwest Middlesex|Strathroy-Caradoc|Thames Centre|Chippewas of the Thames First Nation|Munsee-Delaware Nation|Oneida Nation of the Thames
+  serves_municipalities: London|Adelaide-Metcalfe|Lucan Biddulph|Middlesex Centre|Newbury|North Middlesex|Southwest Middlesex|Strathroy-Caradoc|Thames Centre|Chippewas of the Thames First Nation|Munsee-Delaware Nation|Oneida Nation of the Thames|Windsor|Amherstburg|Essex|Kingsville|LaSalle|Lakeshore|Leamington|Tecumseh|Pelee
   administers_programs: prog_dso|prog_passport_baseline|prog_passport_full
-  address: 171 Queens Avenue, Suite 750, London ON
-  phone: 1-855-437-6797
+  address: 171 Queens Avenue, Suite 750, London ON (DSO South West main office); Windsor office: Unit 309, 3200 Deziel Drive, Windsor ON N8W 5K8
+  phone: 1-855-437-6797 (DSO South West toll-free); Windsor office 519-945-3797
   overview_url: https://www.cscn.ca/
   intake_url: https://www.cscn.ca/developmental-services-ontario-1
   contact_url: https://www.cscn.ca/contact
-  last_verified_date: 2026-08-22
+  last_verified_date: 2026-09-14
   confidence: medium
 
 --- loc_salvation_army_london_village (The Salvation Army London Village)
@@ -2595,16 +2595,16 @@ LOCAL RESOURCES
   resource_id: loc_epilepsy_swo
   name: Epilepsy Southwestern Ontario (ESWO)
   short_name: Epilepsy SWO
-  plain_language_summary: The epilepsy organisation for London and Middlesex — free education, support groups, a student support programme, a youth programme, a peer-to-peer network and Project UPLIFT, a free eight-week skill-building programme for adults 18 and over with epilepsy OR their support persons. There is a caregiver stream: the UPLIFT intake offers Caregiver UPLIFT alongside Adult UPLIFT, and the session types include a "parent of someone with epilepsy" group. Refer yourself — 519-433-4073 or info@epilepsyswo.ca; the LHSC clinics can also refer in through a Clinic To Community Referral Form. Two things to plan around. UPLIFT is virtual: groups of five to eight people meet weekly for an hour over Zoom, you must confirm you have a reliable internet connection, and you must commit to attending each session. And THE OFFICE IS NOT IN LONDON and is not a walk-in: the mailing address is 98 Centre St., St. Thomas, and "our office is only open by appointment only". You are served by phone and by virtual programmes, not by a counter. Named regional educators: Sandra Pidduck for paediatrics and Lynda DeBuck for adults, both on 519-433-4073. Enquiries get a reply in 24-48 business hours.
+  plain_language_summary: The epilepsy organisation for London, Middlesex and, since 2011, Windsor-Essex — free education, support groups, a student support programme, a youth programme, a peer-to-peer network and Project UPLIFT, a free eight-week skill-building programme for adults 18 and over with epilepsy OR their support persons. There is a caregiver stream: the UPLIFT intake offers Caregiver UPLIFT alongside Adult UPLIFT, and the session types include a "parent of someone with epilepsy" group. Refer yourself — 519-433-4073 or info@epilepsyswo.ca; the LHSC clinics can also refer in through a Clinic To Community Referral Form. Two things to plan around. UPLIFT is virtual: groups of five to eight people meet weekly for an hour over Zoom, you must confirm you have a reliable internet connection, and you must commit to attending each session. And THE OFFICE IS NOT IN LONDON and is not a walk-in: the mailing address is 98 Centre St., St. Thomas, and "our office is only open by appointment only". You are served by phone and by virtual programmes, not by a counter. There is no Windsor office either; Windsor-Essex is served by phone and online, and by the annual Seize the Day Windsor event. Named regional educators: Sandra Pidduck for paediatrics and Lynda DeBuck for adults, both on 519-433-4073. Enquiries get a reply in 24-48 business hours.
   resource_type: service_provider
   jurisdiction: local_on
   geography_type: custom
-  serves_municipalities: London|Adelaide-Metcalfe|Lucan Biddulph|Middlesex Centre|Newbury|North Middlesex|Southwest Middlesex|Strathroy-Caradoc|Thames Centre
+  serves_municipalities: London|Adelaide-Metcalfe|Lucan Biddulph|Middlesex Centre|Newbury|North Middlesex|Southwest Middlesex|Strathroy-Caradoc|Thames Centre|Windsor|Amherstburg|Essex|Kingsville|LaSalle|Lakeshore|Leamington|Tecumseh
   phone: 519-433-4073
   overview_url: https://epilepsyswo.ca/
   intake_url: https://epilepsyswo.ca/clinic-to-community-referral-form/
   contact_url: https://epilepsyswo.ca/contact/
-  last_verified_date: 2026-08-22
+  last_verified_date: 2026-09-14
   confidence: high
 
 --- loc_munsee_delaware_ow (Munsee-Delaware Nation — Ontario Works office and Transitional Support Fund)
@@ -3455,5 +3455,23 @@ LOCAL RESOURCES
   phone: 519-661-4520 (Life Stabilization); 1-833-932-2297 (toll-free); 1-888-999-1142 (provincial intake to apply; TTY 1-800-5559); 1-800-808-2268 (file status IVR)
   overview_url, contact_url: https://london.ca/living-london/community-services/ontario-works
   intake_url: https://london.ca/living-london/community-services/ontario-works-application-support-drop
+  last_verified_date: 2026-09-14
+  confidence: high
+
+--- loc_oh_athome_erie_st_clair (Ontario Health atHome — Erie St. Clair (the region serving Windsor-Essex))
+  resource_id: loc_oh_athome_erie_st_clair
+  name: Ontario Health atHome — Erie St. Clair (the region serving Windsor-Essex)
+  short_name: OH atHome Erie St. Clair
+  plain_language_summary: Government-funded home and community care for all nine municipalities, Pelee included: a Care Coordinator assesses need and arranges nursing, personal support and therapy at home, school health supports, mental health and addictions nurses in schools, adult day programs, supportive housing, equipment and supplies, and help getting a long-term-care placement. All ages, no fee for care coordination or the services it assesses you for. Anyone can make the call — you, a family member, or any health provider — on 1-833-515-1234, seven days a week, or the Erie St. Clair line 1-888-447-4468; TTY 711. The Windsor office is at 5415 Tecumseh Road East, with sister offices in Chatham and Sarnia; you never need to pick one, the line routes you. One gap to know about: the online 'find my office' postal-code lookup is missing the N8L codes around Belle River — that is a data gap, not a boundary, so Lakeshore families should just phone. Ask for a Care Coordinator and say plainly what your child or relative needs help with at home or at school.
+  resource_type: intake_routing
+  jurisdiction: local_on
+  geography_type: oh_athome_region
+  serves_municipalities: Windsor|Amherstburg|Essex|Kingsville|LaSalle|Lakeshore|Leamington|Tecumseh|Pelee|Newbury
+  administers_programs: prog_oh_athome_esc_school_health|prog_oh_athome_esc_adult_day_programs|prog_oh_athome_esc_supportive_housing
+  parent_org: Ontario Health atHome
+  address: Windsor Office: 5415 Tecumseh Road East, Windsor, ON N8T 1C5 (fax 519-258-6288) · Chatham: 180 Riverview Drive, Chatham N7M 5Z8 · Sarnia: 1150 Pontiac Drive, Sarnia N7S 3A7
+  phone: 1-833-515-1234
+  overview_url, contact_url: https://ontariohealthathome.ca/region/erie-st-clair/
+  intake_url: https://ontariohealthathome.ca/care-coordination/
   last_verified_date: 2026-09-14
   confidence: high

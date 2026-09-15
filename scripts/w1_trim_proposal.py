@@ -30,7 +30,13 @@ EVIDENCE = ["plain_language_summary", "overview_url", "contact_url", "intake_url
 
 
 def main():
-    cap = V.SIZE_FAIL_SLICE_TOKENS
+    import os
+    # W2: the PREFIX line binds (core + slice must fit 400K); propose to the tighter of the two.
+    core_tok = b.real_tokens(b.build_core(), "core", "core")
+    cap = min(V.SIZE_FAIL_SLICE_TOKENS, V.SIZE_FAIL_PREFIX_TOKENS - core_tok)
+    if os.environ.get("TRIM_CAP"):
+        cap = int(os.environ["TRIM_CAP"])
+    print(f"  cap used: {cap:,} (slice line {V.SIZE_FAIL_SLICE_TOKENS:,}; prefix line leaves {V.SIZE_FAIL_PREFIX_TOKENS - core_tok:,})")
     progs = list(csv.DictReader((ROOT / "data" / "programs.csv").open(encoding="utf-8")))
     locs = list(csv.DictReader((ROOT / "data" / "local_resources.csv").open(encoding="utf-8")))
     cls = shard_classify.classify_all()
@@ -41,7 +47,7 @@ def main():
 
     total = 0
     for slug in shard_classify.area_slugs():
-        tok = b.real_tokens(b.build_slice(slug), "slice")
+        tok = b.real_tokens(b.build_slice(slug), "slice", slug)
         if tok <= cap:
             continue
         over = tok - cap

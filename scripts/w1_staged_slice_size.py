@@ -22,8 +22,9 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import build_alpha_context as b  # noqa: E402
 import validate_data as V  # noqa: E402
 
-STAGE = ROOT / "notes" / "w1_pool" / "authoring"
-AREAS = ["ottawa", "durham", "waterloo", "london", "niagara"]
+import os as _os
+STAGE = ROOT / _os.environ.get("W_STAGE", "notes/w1_pool/authoring")
+AREAS = _os.environ.get("W_AREAS", "ottawa,durham,waterloo,london,niagara").split(",")
 TRUNC = {"programs": b.COMPACT_TRUNCATE, "local_resources": b.COMPACT_TRUNCATE_LOCAL}
 
 

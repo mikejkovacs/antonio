@@ -1,16 +1,16 @@
 {
- "_measured": "2026-09-14",
+ "_measured": "2026-09-15",
  "_source": "claude-sonnet-5 count_tokens via scripts/measure_context_tokens.py --write-calibration; read by build_alpha_context.real_tokens",
  "factors": {
   "core": {
-   "tok_per_char": 0.37357,
-   "chars": 643761,
-   "tokens": 240488
+   "tok_per_char": 0.37362,
+   "chars": 644638,
+   "tokens": 240848
   },
   "hamilton": {
-   "tok_per_char": 0.39343,
-   "chars": 277684,
-   "tokens": 109249
+   "tok_per_char": 0.39349,
+   "chars": 279931,
+   "tokens": 110151
   },
   "toronto": {
    "tok_per_char": 0.3847,
@@ -28,9 +28,9 @@
    "tokens": 80355
   },
   "halton": {
-   "tok_per_char": 0.38518,
-   "chars": 124931,
-   "tokens": 48121
+   "tok_per_char": 0.38551,
+   "chars": 125482,
+   "tokens": 48375
   },
   "york": {
    "tok_per_char": 0.37755,
@@ -43,14 +43,19 @@
    "tokens": 113489
   },
   "london": {
-   "tok_per_char": 0.37504,
-   "chars": 378731,
-   "tokens": 142041
+   "tok_per_char": 0.37572,
+   "chars": 384570,
+   "tokens": 144490
   },
   "durham": {
    "tok_per_char": 0.38066,
    "chars": 312848,
    "tokens": 119090
+  },
+  "windsor": {
+   "tok_per_char": 0.37571,
+   "chars": 409226,
+   "tokens": 153749
   },
   "waterloo": {
    "tok_per_char": 0.38299,
@@ -63,9 +68,9 @@
    "tokens": 139135
   },
   "compact": {
-   "tok_per_char": 0.38358,
-   "chars": 3427252,
-   "tokens": 1314612
+   "tok_per_char": 0.3828,
+   "chars": 3832609,
+   "tokens": 1467124
   }
  }
 }

@@ -1855,15 +1855,15 @@ LOCAL RESOURCES
   last_verified_date: 2026-08-17
   confidence: high
 
---- loc_one_stop_talk (One Stop Talk (Halton delivery: ROCK and Woodview))
+--- loc_one_stop_talk (One Stop Talk (Halton delivery: ROCK and Woodview; Windsor-Essex delivery: WEConnectKids / Hôtel-Dieu Grace Healthcare — Regional Children's Centre))
   resource_id: loc_one_stop_talk
-  name: One Stop Talk (Halton delivery: ROCK and Woodview)
+  name: One Stop Talk (Halton delivery: ROCK and Woodview; Windsor-Essex delivery: WEConnectKids / Hôtel-Dieu Grace Healthcare — Regional Children's Centre)
   short_name: One Stop Talk
-  plain_language_summary: Free same-day therapy for anyone under 18 — no referral, no appointment, no waitlist. Phone, video or chat, Monday to Friday 12:00-20:00 and Saturday 12:00-16:00. In Halton it is delivered and promoted by ROCK and Woodview. When a child is struggling and every other door has a months-long wait, this is the one that opens today.
+  plain_language_summary: Free same-day therapy for anyone under 18 — no referral, no appointment, no waitlist. Phone, video or chat, Monday to Friday 12:00-20:00 and Saturday 12:00-16:00. In Halton it is delivered and promoted by ROCK and Woodview. In Windsor-Essex the local access route is WEConnectKids, the single point of access for child and youth mental health run through Hôtel-Dieu Grace Healthcare's Regional Children's Centre — same service, same number, 1-855-416-8255, Monday to Friday 12 to 8 and Saturday 12 to 4. When a child is struggling and every other door has a months-long wait, this is the one that opens today.
   resource_type: intake_routing
   jurisdiction: local_on
-  geography_type: region
-  serves_municipalities: Oakville|Burlington|Milton|Halton Hills
+  geography_type: custom
+  serves_municipalities: Oakville|Burlington|Milton|Halton Hills|Windsor|Amherstburg|Essex|Kingsville|LaSalle|Lakeshore|Leamington|Tecumseh
   phone: 1-855-416-8255
   overview_url, contact_url: https://woodview.ca/about-us/lead-agency/one-stop-talk/
   intake_url: https://onestoptalk.ca/

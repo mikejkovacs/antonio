@@ -26,7 +26,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-STAGE = ROOT / "notes" / "w1_pool" / "authoring"
+import os as _os
+STAGE = ROOT / _os.environ.get("W_STAGE", "notes/w1_pool/authoring")
 IDCOL = {"programs": "program_id", "local_resources": "resource_id"}
 
 
