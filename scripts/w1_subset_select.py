@@ -41,6 +41,7 @@ EVIDENCE = ["catchment", "disability_hook", "urls", "contact", "route", "cost", 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--area", required=True)
+    ap.add_argument("--pool-dir", default="notes/w1_pool")
     ap.add_argument("--rate", type=int, default=763,
                     help="real tokens per shipped row (measured across the six live areas)")
     ap.add_argument("--rejection", type=float, default=0.11,
@@ -58,7 +59,7 @@ def main():
     print(f"→ ships {cap_rows} rows at {a.rate} tok/row; verify {verify_rows} "
           f"to allow {a.rejection:.0%} rejection\n")
 
-    reg = ROOT / "notes" / "w1_pool" / a.area / f"{a.area}_pool_v2.csv"
+    reg = ROOT / a.pool_dir / a.area / f"{a.area}_pool_v2.csv"
     rows = list(csv.DictReader(reg.open(encoding="utf-8")))
 
     # The other four areas were bootstrapped by the extractor, which stamps every row
@@ -124,7 +125,7 @@ def main():
         dconf = collections.Counter(r["confidence"] for r in deferred)
         print(f"  deferred by confidence:      {dict(dconf)}")
 
-    d = ROOT / "notes" / "w1_pool" / a.area
+    d = ROOT / a.pool_dir / a.area
     for name, sel in (("verify_selected", chosen), ("verify_deferred", deferred)):
         p = d / f"{a.area}_{name}.csv"
         with p.open("w", encoding="utf-8", newline="") as fh:
