@@ -85,10 +85,11 @@ def blocks(path):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--area", required=True)
+    ap.add_argument("--pool-dir", default="notes/w1_pool")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
 
-    d = ROOT / "notes" / "w1_pool" / a.area / "verify_batches"
+    d = ROOT / a.pool_dir / a.area / "verify_batches"
     verdicts, detail, source = {}, {}, {}
     for p in sorted(d.glob("*_verdicts.md")):
         for cid, v in parse_verdicts(p):
@@ -96,7 +97,7 @@ def main():
         for cid, f in blocks(p):
             detail[cid] = f
 
-    reg = ROOT / "notes" / "w1_pool" / a.area / f"{a.area}_pool_v2.csv"
+    reg = ROOT / a.pool_dir / a.area / f"{a.area}_pool_v2.csv"
     rows = list(csv.DictReader(reg.open(encoding="utf-8")))
     cols = [c for c in rows[0].keys()] + [c for c in NEW_COLS if c not in rows[0]]
 
