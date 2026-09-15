@@ -30,7 +30,8 @@ sys.path.insert(0, str(ROOT / "scripts"))
 # The areas this wave onboards. They are included unconditionally: a new area's slice must be
 # in the control even if some scenario set happens not to attach it, because the point of the
 # control is to hold the whole wave's content in one undivided block.
-WAVE_UNDER_TEST = ["ottawa", "durham", "waterloo", "london", "niagara"]
+import os as _os
+WAVE_UNDER_TEST = _os.environ.get("WAVE_UNDER_TEST", "ottawa,durham,waterloo,london,niagara").split(",")
 
 
 def main():
