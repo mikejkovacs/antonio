@@ -29,7 +29,7 @@ the 12 areas, taking coverage to 76.1% of Ontario. Method: `landscape_onboarding
 | D/D2 — authoring; merge | ✅ merged `79f5193`: 170 rows served; 34 held out of population (owner 2026-09-15); 23 carried rows edited. Windsor 153,750 / prefix 394,599. |
 | scenarios + fixtures | ✅ 83–86 with probes; 10 fixtures. |
 | symmetry · regenerate · measure | ✅ no Windsor X2/X3; artifacts regenerated; calibration written. Prefix headroom 5.4K. |
-| GATE (stop point) — THREE gates at measured sizes: A = windsor (core + slice); B1 = the six W0 areas (control 733,602, 73%); B2 = the five W1 areas (control 846,721, 85%). All eleven covered in one control = 1,339,835, past the window. B2 is also the gate for the ungated cap lift and the W1 close-out rows. | — |
+| GATE — ⏳ RUNNING 2026-09-15 (owner go-ahead; est. $41–58). Script/log: scratchpad `run_gates_w2.sh` → `gates_w2.log`; arm files `golden_w2_{A,B1,B2}_{control,treatment}.json` in the repo root. **Gate A DONE: ship bar met, 4/4 served, canary 86 raised the registry first.** B1 control done; B1 treatment → B2 control → B2 treatment pending. On resume: `diff_golden_arms.py --a golden_w2_B1_control.json --b golden_w2_B1_treatment.json`, then B2; re-sample disputed scenarios in both arms (`--resample`/`--b-resample`); read the item then the answer; canaries 3/7/28 and 73/86 by hand. THREE gates at measured sizes: A = windsor (core + slice); B1 = the six W0 areas (control 733,602, 73%); B2 = the five W1 areas (control 846,721, 85%). All eleven covered in one control = 1,339,835, past the window. B2 is also the gate for the ungated cap lift and the W1 close-out rows. | — |
 | SHIP (stop point) → wire check → close-out → E2 go-ahead written into the plan | — |
 
 ## Things this wave must not lose
