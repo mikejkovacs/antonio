@@ -1,6 +1,6 @@
 # Landscape Onboarding Runbook
 
-**Version:** 1.16 (2026-10-01 — W2 close-out: Windsor/Essex/Pelee, the twelfth and final area in scope; 12 instrument-and-method findings folded in. **The onboarding arc is complete at 76.5% of Ontario's municipal population; what follows is refresh (E2), not onboarding.** Full history in the changelog below.)
+**Version:** 1.16 (2026-10-01 — W2 close-out: Windsor/Essex/Pelee, the twelfth and final area in scope; 12 instrument-and-method findings folded in. **The onboarding arc is complete at 76.1% of Ontario's population (10,818,649 people; = 76.5% against the municipal-only denominator); what follows is refresh (E2), not onboarding.** Full history in the changelog below.)
 
 > **THE SPRINT'S QUALITY CONSTANT — measured, not asserted.** Session E0c deleted Halton from a
 > history-less copy of the repo and re-ran this method against it blind. **Row recovery: 25/25 = 100%**

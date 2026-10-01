@@ -8,11 +8,16 @@ Canonical execution plan for the arc briefed in `notes/spec_ontario_expansion_pr
 **End state:** (1) the cross-area architecture change SHIPPED *(done)*, (2) **a province-wide municipality
 spine** so the system can always tell where a family is, or ask, (3) **12 service areas built to the six-test
 bar** — the six covered today plus Ottawa, Durham, Waterloo, London, Niagara and Windsor, **76.1% of
-Ontario's municipal population**, (4) the **refresh method DEFINED** in runbook §8.
+Ontario's population** *(measured and confirmed at W2 close-out 2026-10-01: 10,818,649 of 14,211,681;
+= 76.5% against the municipal-only denominator)*,
+(4) the **refresh method DEFINED** in runbook §8.
 
-**Session sequence:** **E0 → E0b → E0c → E0d → S1 *(all done, shipped + live)* → W0 (retro the six
-covered) → W1 (Ottawa · Durham · Waterloo · London · Niagara) → W2 (Windsor) → E2 (refresh
-method).**
+**Session sequence:** **E0 → E0b → E0c → E0d → S1 → W0 (retro the six covered) → W1 (Ottawa ·
+Durham · Waterloo · London · Niagara) → W2 (Windsor) *(ALL DONE, SHIPPED + LIVE + WIRE-VERIFIED)*
+→ E2 (refresh method) — ✅ cleared to run, the last session in the arc.**
+
+**STATUS 2026-10-01: the ONBOARDING ARC IS COMPLETE.** Twelve of twelve areas are live at 76.1% of
+Ontario, measured. Only E2 remains, and it is docs-only. Goals (1)–(3) are met; (4) is E2's.
 
 **The 41-area sprint is retired.** `notes/ontario_wave_manifest.md` keeps the full 47-area partition as
 reference — the ordering work is sound and the areas beyond scope may be picked up later on measured demand
@@ -183,8 +188,17 @@ the retired wave template no longer carry retro passes.
 | **M-E0c** protocol validated | Blind Halton run scored: **≥95% row recovery AND 100% template cells dispositioned** → GO for W1. Below either bar → protocol fixed, re-validated on Peel before any wave |
 | **M-S1** the spine | Every Ontario municipality in the crosswalk with a `covered` flag; former-municipality names only (subdivisions pruned); **core + all slices byte-identical apart from the deliberate pruning**; exclusion diff read and every newly-ambiguous token dispositioned, with **`york` resolved rather than dropped**; served-beats-unserved implemented; the no-match and ambiguous signals plumbed into `locale.ts` and the three ask cases live; fuzzy matching handles a speech-to-text mangling of a municipality name |
 | **M-W0** the covered six at the bar | Halton's ~105 finds verified to the six-test bar and shipped; the other five swept on the six E0d-measured modalities; **critic-yield acceptance ≤2 shippable finds per area AND the critic names any category axis with zero finder coverage — such an axis is swept before the area counts done** (amended 2026-08-19: Toronto converged under the ≤2 bar with four axes never swept); grid 100% dispositioned; **the symmetry audit fixed to check `data/` rather than the disposition note**, then green across all six; gate clean; measured retro cost per area recorded. **TERMINAL (2026-08-20): met, with three declared exceptions the record carries rather than hides — (1) the ≤2 bar was met as written only in Toronto and Hamilton; Peel and Simcoe closed by coordinator ruling with residue declared, York is labeled swept-not-converged; (2) the audit ends at 1 honest phone-pending (Halton HARP) + 1 cell deliberately open until R1 (peel/oh_athome_branch); (3) retro cost is a RANGE, 29–79%, not a number** |
-| **M-W1 · M-W2** coverage | Per area: grid 100% dispositioned (row or verified absence — never fetch-only), convergence recorded (2 consecutive dry passes), **critic-yield acceptance ≤2 shippable finds + the category-coverage check (see M-W0, amended 2026-08-19)**, gate clean under the attribution protocol, core + deepest slice + served prefix re-measured against the `validate_data.py` fail constants (120K slice / 400K prefix as of R1's declared, gated raise), dossiers committed, tracker row filled. **The arc ends at 12/12 areas = 76.1% of Ontario**, measured and recorded — not asserted. W1 additionally settles the finder-model question on its Ottawa gate |
-| **M-E2** refresh defined | Runbook §8 filled: prioritization rule · per-field cadence · fetchability register · gate consequence per refresh type · **capacity model built from measured wave dossier timings** |
+| **M-W1 · M-W2** coverage | Per area: grid 100% dispositioned (row or verified absence — never fetch-only), convergence recorded (2 consecutive dry passes), **critic-yield acceptance ≤2 shippable finds + the category-coverage check (see M-W0, amended 2026-08-19)**, gate clean under the attribution protocol, core + deepest slice + served prefix re-measured against the `validate_data.py` fail constants (120K slice / 400K prefix as of R1's declared, gated raise), dossiers committed, tracker row filled. **The arc ends at 12/12 areas = 76.1% of Ontario** → **✅ MEASURED 2026-10-01 at W2 close-out and
+the figure HOLDS: 12/12 areas = 10,818,649 people = 76.1% of all Ontarians** (14,211,681 = the 444
+municipalities' 14,134,681 plus the ~77,000 in unorganized territory, every one of them in an
+uncovered northern district). Against the municipal-only denominator the same coverage is **76.5%**
+— both are correct and the denominator is the entire difference, so **say which one you mean**;
+76.1% is the honest headline because the unorganized-territory residents are Ontarians. 35 areas and
+3,316,032 people remain. Recomputable from `scripts/fixtures/projected_ontario_crosswalk.csv`. *(This
+plan's 10,820,587 and the measurement differ by 1,938 people — under 0.02%, a boundary or vintage
+difference in one municipality, not a coverage change.)* Dossiers: committed
+for the six W0 areas and for Windsor; **W1's five were never written — see M-E2's warning.** W1 additionally settles the finder-model question on its Ottawa gate |
+| **M-E2** refresh defined | Runbook §8 filled: prioritization rule · per-field cadence · fetchability register · gate consequence per refresh type · **capacity model built from measured wave dossier timings**. **⚠ AMENDED 2026-10-01: the timings do not all exist.** W1 wrote no dossiers and neither W1 nor W2 tracked per-activity hours, so the model has measured timings for the **six W0 areas only**, plus W2's wall-clock, agent count and spend (`notes/dossiers/windsor.md` §12). E2 either builds from those six and says so, or marks the model as extrapolated. **It must not read as measured where it isn't** |
 
 ## ⚠ SPEND — CORRECTED 2026-08-12 (the original forecast counted the wrong thing)
 
@@ -1971,7 +1985,44 @@ a self-consistent base.
 
 ---
 
-## SESSION W2 — Windsor (the final onboarding wave)
+## SESSION W2 — Windsor ✅ DONE (2026-09-15 built · 2026-10-01 SHIPPED + LIVE + WIRE-VERIFIED)
+
+**The onboarding arc is complete. 12 of 12 areas · 10,818,649 people · 76.1% of Ontario, measured.**
+
+| | |
+|---|---|
+| **Shipped** | 170 verified rows (81 programmes + 93 local bodies as rendered, incl. cross-area duplicates); 23 carried rows edited; grid 30/30; no X2/X3 asymmetries; scenarios 83–86 + 10 locale fixtures |
+| **Verification** | 202 verdicts across 6 batches — **72% moved, completion:rejection 15.1:1, ZERO refuted as non-existent.** Fourth independent confirmation of *verification is editing* |
+| **Convergence** | by ORGANISATION 148 → 44 → 4 (passes 2 and 3 ran **search-free**) |
+| **Gate** | **THREE** gates, all SHIP BAR MET, 0 sustained regressions — **$59.46 measured** against a $41–58 estimate. One control could not hold eleven areas (1,339,835), so it split windsor / six W0 / five W1. **This gate was also the gate for W1's ungated cap lift and close-out rows**, as planned |
+| **Sizes** | core **240,953** · windsor slice **153,749** (deepest of twelve; 1,251 under the fail line) · served prefix **394,719** (5.3K under 400,000) |
+| **Wire** | live Kingsville turn wrote **394,695** against 394,702 predicted — **7 tokens.** Deploy `antonio-apik7o9l3`, commits `646deb8` → `29ad36a` |
+| **Records** | `notes/dossiers/windsor.md` · `notes/w2_gate_record.md` · `notes/w2_session_state.md` · `notes/w2_runbook_items.md` (→ runbook **v1.16**) · `notes/w2_structural_addenda.md` |
+
+**The owner decision this wave turned on.** The merge landed the prefix at 417,366 against a 400,000
+line. Owner ruling: **hold the out-of-population rows, keep the disability-relevant ones** — 34 held
+(16 programmes, 18 local), banked in `notes/w2_pool/authoring/windsor_HELD_relevance_*.csv`. My first
+list of 44 was wrong and the owner caught it by asking how many were disability-specific; reading the
+row text, 1 was. **The method consequence is in runbook v1.16: the population-scope check belongs in
+verification, per row, not in a budget conversation at merge time.**
+
+**The three findings a future session should not have to rediscover** (full set: `notes/w2_runbook_items.md`):
+1. **The WebSearch ceiling is SESSION-WIDE, not per-agent** — nine finders shared 200 calls and burned
+   them in 15 minutes; everything after pass 1 ran search-free and still converged.
+2. **A critic aimed at the LOOP found more than a critic aimed at the rows** — 177 correction blocks
+   across 72 rows had never reached the register, so verifiers read pre-correction text.
+3. **Onboarding an area invalidates every probe that used it as uncovered** — scenario 23 still tested
+   London as uncovered three weeks after London shipped, passing both arms while testing nothing.
+
+**Two items flagged and deliberately NOT applied** (they are E2's, not W2's): the
+`prog_soahac_windsor_jordans_principle` sibling row (a `local_on` programme must resolve to one slice,
+so the two-municipality version was reverted to a note); `prog_rsa_enhanced_specialized_services`
+carried London-only. Also open: the `loc_tvcc` × Windsor-Essex phone-ledger line, and the
+`loc_jmcc` "Matchett/Matchette" spelling.
+
+---
+
+## SESSION W2 — the block as pasted (superseded by the ✅ record above)
 
 *Paste from here. Nothing to edit.*
 
@@ -2120,7 +2171,80 @@ benefits landscape — comprehensiveness is proven by receipts, not asserted.**
 
 ---
 
-## SESSION E2 — The refresh method, DEFINED (docs-only; runs after W2 — the last session in the arc)
+## WAVE-SIZE RECOMMENDATION — written at W2 close-out (2026-10-01), as the manifest asked
+
+The manifest's partition says **"wave size 5, then 6, then 7s — re-partition to 10–12 only with owner
+sign-off after W1–W2 prove out."** They have now proved out, and the measurement points the opposite
+way from the caution. **Recommendation: if the owner ever re-enters the remaining 35 areas, run waves
+of 7 or larger — 10–12 is defensible — and the binding limit is close-out capacity, not architecture.**
+
+**The measured reason: the gate is a per-WAVE cost that scales with TOTAL coverage, not with wave size.**
+
+| | areas added | gate spend | **per area** |
+|---|---:|---:|---:|
+| W1 | 5 | $49.00 | **$9.80** |
+| W2 | 1 | $59.46 | **$59.46** |
+
+W2 onboarded one fifth of W1's areas and paid **21% more**, because the control arms must cover every
+area already carried — eleven of them would not fit one context window, so the gate split three ways.
+That cost is incurred per wave whatever the wave contains. Running one area at a time is the most
+expensive possible schedule.
+
+**What does NOT constrain wave size — measured, because I guessed wrong first:**
+- **Core growth per area is ~135 tokens** (coverage-index bullet ~43 + prompt prose ~90). All 35
+  remaining areas would add ~4,700 tokens to a 240,953-token core. The architecture is not near a wall
+  on area COUNT.
+- **The served prefix is per-family** (core + *one* slice), so it is set by the deepest single area,
+  not by how many exist. Windsor at 394,719 is 5.3K under the line because Windsor is deep, not
+  because twelve areas are covered. **The budget risk in any future wave is a deep AREA, not a big
+  WAVE** — and the mitigation is the per-row population-scope check now in runbook v1.16, not a
+  smaller wave.
+- **Research cost is linear in areas** (~71M effective tokens each), so it is wave-size neutral.
+
+**What DOES constrain it — and what to fix before a large wave:**
+1. **Close-out discipline is where a big wave actually broke.** W1 ran five areas and wrote **zero
+   dossiers**; the timings E2 needs are permanently gone. A wave of 7+ must treat the per-area dossier
+   as a deliverable that blocks close-out (now a DoD line in v1.16), with timings recorded as it runs.
+2. **The gate's arm count has to be derived, not planned.** At 12 covered areas it is three arms; past
+   ~20 it will be five or six. Budget the gate as `(areas ÷ ~6 per control) × ~$20`, re-derived at
+   measured sizes after authoring.
+3. **The session-wide search ceiling caps parallel finders, not areas.** Nine finders exhausted 200
+   calls in 15 minutes. A 7-area wave needs either staggered search allowances or the search-free
+   enumeration shape W2 validated.
+
+**Not a recommendation to re-enter.** Scope was cut to 12 areas on 2026-08-14 and that stands; this
+section exists so the size decision is made on measurement if the question is ever reopened.
+
+---
+
+## SESSION E2 — The refresh method ✅ GO-AHEAD GIVEN (2026-10-01) — docs-only; the last session in the arc
+
+**✅ EVERY PREREQ IS MET. This block is cleared to run and needs no further owner decision** — it is
+documentation only: no data rows, no served bytes, no paid runs, no stop points. S1, W0, W1 and W2 are
+all shipped, live and wire-verified; the onboarding arc is complete at 12/12 areas and **76.1%** of
+Ontario's population, measured (10,818,649 people).
+
+**Four amendments W1 and W2 made to this block — read these before the block below:**
+
+1. **⚠ The capacity model's inputs are INCOMPLETE and cannot be reconstructed.** W1 wrote no dossiers
+   and neither W1 nor W2 tracked per-activity hours. You have dossier timings for the **six W0 areas
+   only**, plus W2's wall-clock, agent count, rows-per-batch and spend (`notes/dossiers/windsor.md`
+   §12). Build from those and **label the model extrapolated where it is** — the one thing this
+   session must not do is make a guess read as a measurement.
+2. **The refresh population is 12 areas and ~1,695 programmes + local organisations** (1,005
+   programmes, 690 local resources, 417 crosswalk rows as of 2026-10-01).
+3. **Two standing refresh items the waves generated, already recorded:**
+   - **The W0 and W1 areas were never screened for population scope.** W2's ruling held 34
+     out-of-population rows in Windsor; the earlier eleven areas may carry equivalents
+     (`notes/dossiers/windsor.md` §10). This is a refresh pass, and it is also a budget lever.
+   - **Flagged-not-applied carry-overs:** `prog_soahac_windsor_jordans_principle` (sibling row;
+     a `local_on` programme must resolve to one slice) · `prog_rsa_enhanced_specialized_services`
+     (London-only) · `loc_jmcc` "Matchett/Matchette" · the `loc_tvcc` × Windsor-Essex phone-ledger
+     line · an NCCE routing sentence for area prose.
+4. **Fetchability notes you are seeded with, and one correction:** the healthline family's
+   `alphaListing.aspx` takes **`filter=`, not `letter=`** (a wrong parameter returns a page that looks
+   like a valid empty result); the 211 family remains disallowed for automated enumeration; eSCRIBE,
+   the three provincial registers and the by-law/forms leg are all documented in runbook §5.
 
 *Paste from here.* **Prereq: S1, W0, W1 and W2 shipped** (was "≥3 waves"; the arc is now four build sessions) — the capacity model must be built from measured dossier
 timings, not guesses; that is why this session runs mid-sprint, not first or last.
@@ -2179,6 +2303,6 @@ file tracks only session status:
 | **W0 — retro the six covered areas** | ⏸ **PART 1 DONE + SHIPPED 2026-08-17.** Halton 25 → **83 rows**; grid 9 unbacked cells → 1 `phone-pending`. Two gates, 0 sustained regressions, ~$19–20 (corrected 2026-08-18; was misrecorded ~$26). Symmetry audit fixed; E0d's pool recovered; funder register built; runbook v1.12. **Slice budget 45K/50K → 60K/80K on the first measurement of a completed area.** **Locked decision 4 REVERSED** — 180 everyday names re-admitted, fuzzy attach now gap-based, risky bare names cue-gated not dropped. **PART 2 COMPLETE (2026-08-20): all six areas retro'd and LIVE across three wire-verified deploys** — Toronto corrections ($3.34) · Toronto row build 37→84 local rows + 2 core rows (w0p2b ≈$14–16) · four-area tier-1 178 rows + 7 interactions + ~79 edits + the CDCP core fix (w0p2c ≈$15.1). Convergence labels honest and non-uniform: Hamilton converged · Peel/Simcoe accepted by ruling · York swept-not-converged. Retro cost a RANGE, 29–79%; breaker never tripped. Verification movement 32–64% (×4). **Structural trigger → owner fork A: ~193 verified items shelved as tier-2 → RETRIEVAL BEFORE W1. W0 total ≈$52–54** |
 | **R1 — retrieval measured (not built) + the shelf shipped** | ✅ **DONE 2026-08-20 — SHIPPED + LIVE + WIRE-VERIFIED.** Retrieval measured at 27% of served bytes and cost-NEGATIVE → not built; budgets raised as the declared change instead; **218 tier-2 rows + 5 sibling-analogue rows shipped** (Layer 1 337→508 programs). Gate PASS, 0 sustained regressions, proactivity intact vs the 737K full arm (**the last runnable one**). Probe wire-verified to 7 tokens. ≈$36. Symmetry audit → 1 honest phone-pending. ~~NEXT — block written, paste-ready (2026-08-20).~~ Stable-cached-core constraint · full-vs-retrieval golden diff (proactivity is the bar; carries the #52 watch) · tier-2 shelves as first cargo · budgets stay until the diff is green · Barrie/Orillia flag decision carried. W1 unblocks when the diff is green |
 | W1 — Ottawa · Durham · Waterloo · London · Niagara | ✅ **DONE 2026-09-14 — SHIPPED + LIVE + WIRE-VERIFIED.** 769 verified rows (895 verdicts, 98.5% moved, 0 refuted); two gates split by area, ship bar met, $49 sticker; deploy `1c79140`; London prefix 382,554 real on the wire. Three owner decisions on ship day: slice line 120K→155K rather than hold 52 rows back · First Nations spine exemption (3 London-area Nations) · truncation caps lifted UNGATED (293 rows had been cut mid-sentence) — **W2's gate is that change's gate.** Runbook v1.15 folds in 139 method items. Records: `notes/w1_session_state.md`, `notes/w1_runbook_items.md`, `notes/w1_decision_*.md` |
-| **W2 — Windsor** | READY — block written and **updated 2026-09-14 with "What W2 inherits from W1"** (211 stop, budgets, verification-as-editing, First Nations check for Caldwell/Walpole Island, the ungated cap lift). Final onboarding wave; completes the 12 areas at 76.1% of Ontario |
+| **W2 — Windsor** | ✅ **DONE 2026-10-01 — SHIPPED + LIVE + WIRE-VERIFIED.** 170 verified rows (202 verdicts, 72% moved, 15.1:1, 0 refuted); 34 held out of population by owner ruling; grid 30/30; no X2/X3. **THREE** gates (eleven areas in one control = 1,339,835, past the window), all ship bar met, 0 sustained regressions, **$59.46** against a $41–58 estimate — **and this gate was also the gate for W1's ungated cap lift and close-out rows.** Core 240,953 · windsor slice 153,749 (deepest) · prefix 394,719, **wire-verified to 7 tokens** on a live Kingsville turn. Deploy `antonio-apik7o9l3` (`646deb8`→`29ad36a`). Runbook **v1.16** (12 items). **Completes the 12 areas at 76.1% of Ontario, measured.** Records: `notes/dossiers/windsor.md`, `notes/w2_gate_record.md`, `notes/w2_runbook_items.md` |
 | ~~W3 … W7~~ | ⚠ **OUT OF SCOPE 2026-08-14.** Partition kept in `notes/ontario_wave_manifest.md` for reference only. Re-entering them is a new owner decision |
-| E2 — refresh method | PENDING — runs after W2 (was "after wave 3"; the arc is now four sessions long) |
+| E2 — refresh method | ✅ **GO-AHEAD GIVEN 2026-10-01** — every prereq met; docs-only, no stop points, cleared to run. Four amendments written into its block (incomplete capacity-model inputs · the 12-area refresh population · two standing refresh items · the healthline `filter=` correction). **The last session in the arc** |

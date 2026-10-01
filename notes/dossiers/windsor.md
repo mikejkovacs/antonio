@@ -208,12 +208,16 @@ From `scripts/measure_context_tokens.py` (the calibrated measurement, not the va
 
 | | |
 |---|---:|
-| Covered municipal population (2021) | **10,818,649** |
-| Ontario municipal population (444 municipalities) | 14,134,681 |
-| **Share** | **76.5%** |
+| Covered population (2021) | **10,818,649** |
+| **Share of ALL Ontarians** (14,211,681 = 444 municipalities + ~77,000 unorganized) | **76.1%** |
+| Share of the municipal-only denominator (14,134,681) | 76.5% |
 | Areas remaining | 35 (3,316,032 people) |
 
-Denominator caveat: the ten DSSAB districts also serve unorganized territory, which carries no
-municipal row (~+77,000 across all ten). All of it sits in uncovered areas, so the real share of
-Ontario's *total* population is marginally below 76.5%. **The previously quoted 76.1% was an
-estimate; 76.5% is the measurement** (`scripts/fixtures/projected_ontario_crosswalk.csv`).
+**Both numbers are right and the denominator is the whole difference** — state which one you mean.
+**76.1% of all Ontarians** is the headline the plan has always carried, and it is the honest one: the
+~77,000 people in unorganized territory are Ontarians, they all live in uncovered northern districts,
+and they carry no municipal row. 76.5% is the same coverage measured against the 444 municipalities
+alone. Recomputable from `scripts/fixtures/projected_ontario_crosswalk.csv`.
+
+*(The plan's long-standing 10,820,587 and this measurement differ by 1,938 people — under 0.02%, a
+boundary or vintage difference in one municipality, not a coverage change.)*
