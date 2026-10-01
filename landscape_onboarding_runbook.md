@@ -1,6 +1,6 @@
 # Landscape Onboarding Runbook
 
-**Version:** 1.15 (2026-09-14 — W1 close-out: the 139 measured method findings from onboarding Ottawa · Durham · Waterloo · London · Niagara folded in as one versioned edit; see the changelog. Full history in the changelog below.)
+**Version:** 1.16 (2026-10-01 — W2 close-out: Windsor/Essex/Pelee, the twelfth and final area in scope; 12 instrument-and-method findings folded in. **The onboarding arc is complete at 76.5% of Ontario's municipal population; what follows is refresh (E2), not onboarding.** Full history in the changelog below.)
 
 > **THE SPRINT'S QUALITY CONSTANT — measured, not asserted.** Session E0c deleted Halton from a
 > history-less copy of the repo and re-ran this method against it blind. **Row recovery: 25/25 = 100%**
@@ -19,6 +19,41 @@
 **Purpose:** The repeatable, jurisdiction-neutral method for bringing a new slice of the benefits landscape to full depth — so adding a municipality (and later a province, or running a refresh) is *execution against a checklist*, not re-derivation. This document is the gate for M2 (populate Toronto / Peel / Halton).
 
 **Changelog**
+- **v1.16 (2026-10-01)** — **W2's measured findings — Windsor/Essex/Pelee, the twelfth and last area,
+  170 verified rows shipped and live — one versioned edit** (full record with every measurement in
+  `notes/w2_runbook_items.md`, 12 items; dossier `notes/dossiers/windsor.md`). Three of them are
+  INSTRUMENT findings that would each cost a future wave a day:
+  **(a) The WebSearch call ceiling is SESSION-WIDE, not per-agent** (item 1). Nine parallel finders
+  shared one 200-call budget and exhausted it in 15 minutes; every agent after pass 1 — passes 2 and 3,
+  the critic, all six verifier batches — ran **search-free and still converged** (organisations
+  148 → 44 → 4). Budget it as a shared resource like the concurrency cap: search to FIND an index,
+  then enumerate the index without it.
+  **(b) Point a critic at the LOOP, not only the rows** (item 3). The critic met the ≤2 bar on
+  organisation count, but its larger find was procedural: 177 `CORRECTION to Wnnn` blocks across 72
+  rows had been suppressed by the extractor as duplicates, so **verifiers were reading
+  pre-correction text.** The critic brief now carries an explicit pipeline audit — count blocks in,
+  count blocks out, state the numbers. Fourteenth instance of `ingest-shape-blindness`.
+  **(c) Onboarding an area INVALIDATES every probe that used it as uncovered** (item 4). Scenario 23
+  still read "London … (not a covered local area)" three weeks after London shipped — passing both
+  arms while testing nothing. Phase F now greps the scenario file, the assertion file and
+  `locale_fixtures.json` for the new area and every municipality in it. **A stale negative probe is
+  worse than a missing one: it reports green.**
+  Also: **the wire check is a CONTENT check** — diff every figure, number and programme name in the
+  live answer against the rows it used; W2 caught a transposed form name that way, invisible to the
+  token assertion (item 5). **`regenerate_artifacts.sh` must cover every generated file including
+  docs** — a CI freshness check and its regeneration step are one change, not two (item 6). **The
+  number of gate arms is DERIVED** — eleven areas could not fit one control, so W2 ran three; and the
+  big control is again the arm that misses proactivity, now measured twice (item 7). **Seven
+  assertions fired on correct answers in one gate** — the eleventh phrasing-vs-behaviour instance and
+  the largest batch; two new shapes, a `must_not` matching the answer's own refusal and a lookahead
+  that excluded the right sentence. Treat a gate read with zero assertion fixes as evidence the read
+  was shallow (item 8). **A multi-value crosswalk field needs a served READING rule, not just the
+  values** — `oh_athome_region: A|B` made both arms confidently pin one branch (item 9). **The
+  population-scope check belongs in VERIFICATION**, not in the budget conversation at merge time
+  (item 10). Plus agent hygiene (an orphaned shell loop outlived its agent by 12 hours, item 11) and
+  an honest gap: **W1 wrote no dossiers and neither wave tracked per-activity hours**, so E2's
+  capacity model has timings for the six W0 areas only — the dossier is now a DoD deliverable the
+  close-out fails without (item 12).
 - **v1.15 (2026-09-14)** — **W1's measured method findings — Ottawa, Durham, Waterloo, London and
   Niagara, five areas onboarded in one wave, 769 verified rows shipped and live — one versioned edit**
   (full record, every item with its measurement, in `notes/w1_runbook_items.md`, 139 items; that file's
@@ -599,7 +634,10 @@ about risk, never a structural guarantee**. Record it as one, and get owner sign
 
 A wave's control is core + every area the treatment attaches (Phase G). Once the standing suite attaches
 six covered areas and a wave adds five, that block is **past the 1M window** (W1: 1,065,260). The owner's
-ruling (2026-08-21): **two gates split by area, every scenario in exactly one, nothing dropped** — a
+ruling (2026-08-21): **gates split by area, every scenario in exactly one, nothing dropped**
+— **and the NUMBER of gates is derived from measured sizes, not fixed at two (v1.16).** W2 needed
+**three**: eleven covered areas in one control came to 1,339,835, so it split into windsor alone
+(core + slice) · the six W0 areas (control 733,602) · the five W1 areas (control 846,721) — a
 subset gate is a judgement about risk, never a structural guarantee, and it needs sign-off each time.
 Derive each gate's area list mechanically (`scripts/w1_derive_wave_areas.py --ids …`), and **re-derive it
 at MEASURED sizes after authoring**: W1's five new areas were projected at 310K and came in at 594K, so
@@ -778,7 +816,7 @@ The modalities, each a genuinely different way of finding the same landscape —
 | CMSM/DSSAB programme pages | the service system manager's own site, including the A–Z index, not just disability-framed pages |
 | Municipal sites | **every lower-tier municipality**, separately — recreation and transit live here and differ town by town. **First step (v1.13): find the municipality's own accessibility / "services for people with disabilities" index** — Toronto's most productive page hangs off the corporate AODA section, not the social-services or recreation tree, so a benefits-shaped crawl never reaches it. It is a curated list a human already built. **But never use the municipality's own disability TAG as a scope filter** — Toronto's benefits picker enumerates 41 programs and its "People with a Disability" filter returns 6, excluding Fair Pass, the Hardship Fund and the Welcome Policy. And **the title-vs-eligibility trap applies to the URL PATH too**: three in-scope 18+ Toronto programs sit under `/seniors-services/` URLs. Read eligibility, never the label, the tag, or the path |
 | ⛔ ~~211 Ontario~~ **— NOT A DISCOVERY INSTRUMENT (owner 2026-08-21, v1.15)** | The 211 family (`211ontario.ca` and its regional skins, `ementalhealth.ca`/`esantementale.ca`) disallows this crawler: **no automated enumeration, ever, and no hunting for an unprotected endpoint behind their gates** (`notes/w1_robots_compliance.md`; memory `source-compliance-211`). A candidate already surfaced stays, confirmed first-party on the org's own site — the directory record was never the stored citation. **State the cost per area rather than absorb it**: this was discovery BY NEED, and 37–76% of an index's disability-hooked records carry no disability keyword. The rows below are the replacements; each has its own gaps. **Establish an index's FAMILY before applying this decision to it** — `familyinfo.ca` is healthline-family and permitted. |
-| **Healthline family** (`<region>healthline.ca`, `familyinfo.ca`; v1.15) | A genuinely separate platform from 211 (5–6 digit ids vs 211's 8), open to plain curl, with a finer disability taxonomy. **Enumerate its REGION parameter first** — `hnhbhealthline.ca` serves Niagara as two values and Grimsby, Lincoln and West Lincoln appear ONLY in the second. Its listing pages hold two repeaters, `rptRegionalServices` and `rptOtherServices` — split on the repeater id, never by eye. `alphaListing.aspx` is an uncapped full enumeration (1,914 names, 52 fetches). Its own catchment field can be wrong in the narrowing direction (a region-wide transit record scoped to Pelham): search per community AND region-wide, and diff. |
+| **Healthline family** (`<region>healthline.ca`, `familyinfo.ca`; v1.15) | A genuinely separate platform from 211 (5–6 digit ids vs 211's 8), open to plain curl, with a finer disability taxonomy. **Enumerate its REGION parameter first** — `hnhbhealthline.ca` serves Niagara as two values and Grimsby, Lincoln and West Lincoln appear ONLY in the second. Its listing pages hold two repeaters, `rptRegionalServices` and `rptOtherServices` — split on the repeater id, never by eye. `alphaListing.aspx` is an uncapped full enumeration (1,914 names, 52 fetches) — **its parameter is `filter=`, NOT `letter=` (v1.16); `letter=` returns a page that looks like a valid EMPTY result.** Its own catchment field can be wrong in the narrowing direction (a region-wide transit record scoped to Pelham): search per community AND region-wide, and diff. |
 | **Three provincial registers** (v1.15) | **`dsontario.ca/funded-services`** — MCCSS-funded agencies BY COUNTY, the grain a wave needs. **Public Accounts "Detailed Schedule of Payments"** (data.ontario.ca; every dataset literally named "transfer payment" returns zero resources) — recipient + dollar amount; STRONG for existence at a past date, **never currency**. **ADP vendor CSVs** by device class (and the authorizer register exists for exactly one class, `communication_aids`). Each is a seed set, not a census; no absence may be asserted from any alone; run all three per area. |
 | **Council business — eSCRIBE** (v1.15) | `pub-<name>.escribemeetings.com`: `GetSearchData.asmx` + `PastMeetings` enumerates meetings and agenda items for any Ontario municipality at zero search cost. **Enumerate → download → grep; never search** — GET search returns a convincing `iTotalRecords:0`, multi-word search OR-matches the whole corpus. This is the modality that sees what is new, ending or just changed, and W1's best finds came from it (a transit contract extension; a re-certification deadline that removes a family's transit, on no transit surface). |
 | **By-laws, policies and application forms** (v1.15) | A required leg for every fee-assistance, subsidy, deferral or housing programme, not a modality of last resort: the by-law states the rule, the form states the price and conditions, the page is a summary a communications team wrote. Where they disagree the family read the page. Municipal by-law registers, `/media/<N>/download` (Drupal) and `/sites/default/files/` enumerations, and the fees-and-charges schedule are where a small municipality's help lives as a SENTENCE rather than a programme. |
@@ -809,6 +847,19 @@ relying on inheritance (a sub-agent may inherit the *session* model rather than 
 on a cheaper tier can silently spawn helpers on the expensive one). Declaration costs nothing and loses
 nothing; it is what makes the next wave able to decide the cap on evidence. **Whether to cap, and at what
 depth, is open — session E0d carries it.**
+
+**⚠ THE SEARCH-CALL CEILING IS SESSION-WIDE, NOT PER-AGENT (v1.16; item 1).** Nine parallel finder
+agents shared **one 200-call WebSearch budget** and exhausted it in ~15 minutes. Everything launched
+afterwards — passes 2 and 3, the Fable critic, all six verifier batches — ran **search-free and the wave
+still converged** (organisations 148 → 44 → 4). So: **budget search as a shared resource the way the
+concurrency cap already is**, give each search-using agent an explicit allowance, and plan the shape
+W2 arrived at by accident — **search to FIND an index, then enumerate the index with fetch, sitemap and
+snowball, which need no search at all.**
+
+**⚠ AN AGENT'S SHELL LOOP CAN OUTLIVE THE AGENT (v1.16; item 11).** A verifier batch's bulk-fetch loop
+(`while read … done < urls.txt`) was still running **12 hours** after its agent had reported and every
+fetch had completed — found by the owner, not by me. When an agent finishes, check for orphaned
+processes it started: a loop whose consumer is gone is invisible and free-running.
 
 **⚠ MULTI-AGENT HYGIENE, as W1 measured it (v1.15; items 23, 25, 59, 97, 113, 118, 135).** Four violations in
 one wave, none by the agent that suffered them, each caught only because the victim noticed:
@@ -1149,6 +1200,13 @@ because at 41 areas an optional step is an omitted one.
 3. Require it to **document where it hunted** — sources, angles, queries. *An empty report after a genuine
    hunt is itself evidence that the area is converged; a lazy one is not, and the only way to tell them apart
    is the hunt record.*
+   - **⚠ ASK IT TO AUDIT THE LOOP, NOT ONLY THE ROWS (v1.16) — this found more than the row hunt.**
+     Give it one explicit task: does every artefact a pass produced actually REACH the consumer that
+     needs it? Count blocks in, count blocks out, state the numbers. W2's critic met the ≤2 bar on
+     organisation count and then found that **177 `CORRECTION to Wnnn` blocks across 72 rows had never
+     reached the register** — the extractor suppressed them as duplicates of the rows they corrected,
+     so **every verifier had been reading pre-correction text.** No row-level hunt would have surfaced
+     that. (Fourteenth instance of `ingest-shape-blindness`: the instrument, not the data.)
    - **Ask it for STRUCTURAL criticisms as well as rows.** In E0c the critic's rows were useful and its
      structural findings were worth more: that one municipality sits on the *neighbouring* region's side of
      every health boundary (so a "Halton" sweep is systematically thin for it), that the flagship agencies
@@ -1186,6 +1244,16 @@ because at 41 areas an optional step is an omitted one.
 
 ### Phase C — Classification & quality gate
 **Goal:** every candidate is correctly typed and clears the trust bar before any depth work.
+
+**⚠ THE POPULATION-SCOPE CHECK BELONGS HERE, PER ROW (v1.16).** Test 4 of the six-test bar
+("in-population service match") must be answered **while the verifier is reading the row anyway**, and
+recorded as its own field — not inferred later from row names. W2 skipped it and paid: the merge landed
+the served prefix at 417,366 against a 400,000 line, which turned a scope question into a budget
+emergency. My first list of rows to hold was wrong, and the owner caught it by asking the right
+question — *"of these, how many meet the in-scope requirement of disability specific?"* Reading the row
+TEXT: 1 was disability-specific, ~5 disability-relevant, 29 carried no disability wording at all. Final
+ruling held 34. **A row's population fit is cheap to judge from its own text and expensive to judge
+from its name.**
 
 **⚠ CANDIDATE-HANDLING RULES (v1.14; full record `notes/w0p2b_runbook_items.md`).**
 - **A CORRECTION MUST QUOTE BOTH SIDES — the source's claim AND the carried row's current value.**
@@ -1437,6 +1505,12 @@ the X3 asymmetry list names only what the wave has explained.
    tracker row — that is the binding number (v1.15). `scripts/measure_context_tokens.py` for the exact API
    count; the validator's estimate ran ~3.5% high on W1 content, and after a deploy `web/scripts/wire_check.mjs`
    reads the real prefix off the Neon row (update its `CORE_TOKENS` label after any served-bytes change).
+   **⚠ THE WIRE CHECK IS A CONTENT CHECK TOO, not only a size assertion (v1.16).** Once the size
+   matches (W2: 394,695 on the wire against 394,702 predicted — 7 tokens), **diff every specific in
+   the live answer against the rows it drew on** — figures, phone numbers, programme and form names.
+   Anything the answer states *better* than the row is a defect in the row: W2's live turn emitted the
+   correct "Application for Developmental Services and Supports (ADSS)" while the served row carried
+   the words transposed, an error invisible from the answer alone and invisible to the token count.
    **Also confirm nothing was truncated**: with the caps set above every live maximum (Phase D2) a field
    that exceeds one is a finding about the field, not a rendering to accept.
 5. **Decide the per-area routing narrative.** The *derived* lead-in — service-manager, municipality list, and
@@ -1471,6 +1545,14 @@ the X3 asymmetry list names only what the wave has explained.
      implementations — the real `web/lib/locale.ts` compiled with the repo's own tsc, and the harness mirror
      `scripts/locale_match.py` — and fails on any divergence. Add at minimum: one bare municipality name, one
      former-municipality alias, and one token you deliberately excluded in Phase F.
+   - **⚠ ONBOARDING AN AREA INVALIDATES EVERY PROBE THAT USED IT AS UNCOVERED (v1.16).** Grep
+     `scripts/golden_scenarios.py`, `scripts/golden_assertions.py` AND `scripts/locale_fixtures.json`
+     for the new area's name and **every municipality in it**, and retarget anything that used it as
+     the *unserved* case. W2 found scenario 23 still reading "The family lives in London, Ontario (not
+     a covered local area)" three weeks after London shipped — **passing both gate arms while testing
+     nothing**, because a London family now gets the London slice. Retarget to a still-uncovered area
+     (W2 used Greater Sudbury; Petrolia replaced Amherstburg as the unserved fixture). **A stale
+     negative probe is worse than a missing one: it reports green.**
    - **⚠ THE CONTROL ARM IS NOW `--context-mode wave` (v1.7).** The old control was `full` — the whole
      compact artifact — and it does not survive to 47 areas (`notes/spec_ontario_expansion_prereqs.md` §4.2,
      risk R5). A wave's control is **core plus the areas under test**, in one undivided block:
@@ -1562,6 +1644,10 @@ An area is "done" when **every shipped entity** clears the bars below. These are
 - [ ] **Adversarial critic** run (fresh agent, frontier model), its hunt record kept and every finding dispositioned.
 - [ ] **Coverage grid 100% dispositioned** — row, or verified absence with source and date; `audit_coverage_symmetry.py --strict` clean across this area and the incumbents.
 - [ ] **Evidence dossier committed** at `notes/dossiers/<slug>.md`, including the timings E2 needs.
+      **⚠ v1.16 — THIS LINE FAILED SILENTLY AND THE DATA IS UNRECOVERABLE.** W1 onboarded five areas
+      and wrote **no dossiers**; neither W1 nor W2 tracked per-activity hours, so E2's capacity model
+      has measured timings for the six W0 areas only. Record them **as the wave runs** — there is no
+      way back — and treat a close-out without a dossier per area as incomplete, not as tidy-up.
 - [ ] **The CANDIDATE POOL is committed, not just the scorecard** — every candidate the run
       produced, with its disposition, as a file in `notes/`. *(Added W0, 2026-08-17, after E0d's
       pool was nearly lost: it committed the headline "102 adjudicated-shippable finds" and the
