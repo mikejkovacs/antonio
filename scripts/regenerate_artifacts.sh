@@ -57,6 +57,12 @@ python3 scripts/test_shard_reconstruction_negatives.py
 # load-bearing real negative. Also proves each canary is SATISFIABLE by a correct answer.
 python3 scripts/test_grounding_assertion_negatives.py
 
+# golden_test_scenarios.md is GENERATED from golden_scenarios.py, and CI (golden-doc-in-sync)
+# fails on drift. It was NOT in this script until 2026-10-01, so editing a scenario — W2's
+# London→Sudbury retarget — shipped a red build even though every data check here passed.
+# The final-step script has to cover every generated artifact, or it isn't the final step.
+python3 scripts/gen_scenarios_doc.py >/dev/null
+
 # And one layer sideways: the CROSS-SURFACE joins (W1 step 0). R1's Burlington/HNHB defect
 # lived because two structured surfaces inside one system disagreed and nothing joined them.
 # The join now runs in validate_data.py, so these probes prove it BITES rather than merely
@@ -92,4 +98,4 @@ python3 scripts/check_coverage_sync.py
 # ships. Needs web/node_modules; it fails rather than skipping if that is missing.
 python3 scripts/check_locale_parity.py
 
-echo "Regenerated: views/*.csv, alpha_context_{compact,full,core}.txt, alpha_context_slice_*.txt, web/prompt/ (core + slices + locale_matcher.json + prompt_version.txt)"
+echo "Regenerated: views/*.csv, alpha_context_{compact,full,core}.txt, alpha_context_slice_*.txt, golden_test_scenarios.md, web/prompt/ (core + slices + locale_matcher.json + prompt_version.txt)"
