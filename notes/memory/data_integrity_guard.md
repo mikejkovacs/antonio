@@ -1,6 +1,6 @@
 ---
 name: data-integrity-guard
-description: "Layer 1 data is protected by an enforced guard — validate_data.py (pre-commit hook + CI) + an artifacts-in-sync CI check. Run scripts/regenerate_artifacts.sh as the FINAL step before commit, after editing ANY source the generator reads — data/*.csv OR the embedded alpha_system_prompt.md / decline_language_map.md / schema.md."
+description: "Layer 1 data is protected by an enforced guard — validate_data.py (pre-commit hook + CI) + an artifacts-in-sync CI check. Run scripts/regenerate_artifacts.sh as the FINAL step before commit, after editing ANY source the generator reads — data/*.csv OR the embedded alpha_system_prompt.md / decline_language_map.md / schema.md. **⚠ CORRECTED 2026-10-01: "run the regenerate script" only works if the script is COMPLETE — `golden_test_scenarios.md` had its own CI job (`golden-doc-in-sync`) but was NOT in `regenerate_artifacts.sh`, so it went red on six pushes across Aug–Oct, each time cleared by accident. When you add a generated artefact with a CI freshness check, add it to the regenerate script in the SAME commit.** CI is three jobs, not two."
 metadata: 
   node_type: memory
   type: feedback
@@ -26,6 +26,16 @@ As of 2026-06-16 the Layer 1 data work is protected by an enforced integrity gua
 **The working-process rule (codified 2026-06-18, owner-directed):** `scripts/regenerate_artifacts.sh` must be the **FINAL step before commit, run after ALL edits are done** — not just after a CSV edit. Any edit to a source the generator reads (`data/*.csv` **or** the embedded `alpha_system_prompt.md` / `decline_language_map.md` / `schema.md`) means you regenerate *last* and commit the result. **Detection is fully automatic + enforced** — you never have to remember to *check* (CI goes red if structure breaks OR artifacts go stale); only the *regeneration* is the manual step. Owner explicitly decided NOT to auto-regenerate inside the hook (keeps commits non-mutating); the CI failure is the enforcement instead.
 
 **The failure mode that codified this (2026-06-18):** regenerated *before* a later edit to `alpha_system_prompt.md` (a program-count bump 94→95) and never re-ran it, so the committed artifacts kept the stale prose and the `artifacts-in-sync` CI check failed. The fix was a one-line regenerate-and-commit. Lesson: the trap is regenerating mid-stream and then editing again — **regenerate is a *closing* step, sequenced after the last source edit of the change.**
+
+**⚠ THE SECOND FAILURE MODE, measured 2026-10-01 (W2): the closing-step rule is only as good as the
+script's COVERAGE.** `golden_test_scenarios.md` is generated from `scripts/golden_scenarios.py` and has
+its own CI job — **`golden-doc-in-sync`, a third job this memory did not mention** — but the generator
+was never a step in `regenerate_artifacts.sh`. So editing a golden scenario (W2's London→Sudbury
+retarget) pushed a red build while every local check passed, and the same job had already been red on
+five earlier pushes (2026-08-20 and three on 2026-09-14), each cleared by accident when a later commit
+happened to touch the file. **Fixed by folding `gen_scenarios_doc.py` into the script.** The rule
+generalises: **a CI freshness check and the regeneration that satisfies it are ONE change** — adding
+the check without adding the step builds a tripwire nobody can clear deliberately.
 
 **Why:** a stale `web/prompt/alpha_context_compact.txt` would make the live product answer from old data while looking updated — the exact silent failure this prevents. The validator already earned its keep on the first run: it caught **6 pre-existing born-corrupted rows** (unquoted-comma column shifts that passed every naive check and the old "validation passing" claim) — prog_ssah/acsd/oap_core/oap_foundational + req_legal_authority_to_represent/req_practitioner_credentials, all fixed.
 

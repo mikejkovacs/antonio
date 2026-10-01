@@ -1,12 +1,31 @@
 ---
 name: ontario-expansion-prereqs
-description: "SCOPE IS 12 AREAS = 76.1% of Ontario. W0 COMPLETE. **W1 (Ottawa · Durham · Waterloo · London · Niagara) SHIPPED + LIVE 2026-09-14** — 769 verified rows, two gates (A: 5 new areas, B: 6 covered; $49 sticker) ship bar met after the read, one batched deploy 1c79140, wire-verified on 5 real turns (London prefix 382,554 real tokens, cascade correct). Three owner decisions that day: slice line raised 120K→145K→155K rather than hold rows back; First Nations spine exemption (3 London-area Nations); renderer truncation caps lifted (293 local rows were cut mid-sentence) WITHOUT a second gate — the next golden run is that change's gate. Remaining: runbook v1.15 close-out (method items 120-139), Hamilton CMSM row, TVCC/CSCN catchment verdicts for the Nations, canary 28 (assumes instead of asks) → F8. Next wave: W2. Anchors: notes/w1_session_state.md, notes/w1_runbook_items.md."
+description: "SCOPE WAS 12 AREAS AND **THE ONBOARDING ARC IS COMPLETE — 12/12 LIVE 2026-10-01 at 76.1% of Ontario (10,818,649 people; = 76.5% against the municipal-only denominator). Only E2, the docs-only refresh-method session, remains.** W0 ✅ · W1 ✅ 2026-09-14 (Ottawa · Durham · Waterloo · London · Niagara; 769 rows, two gates $49, deploy 1c79140, London 382,554 on the wire) · **W2 ✅ Windsor/Essex/Pelee SHIPPED + LIVE + WIRE-VERIFIED 2026-10-01** — 170 rows (202 verdicts, 72% moved, 15.1:1, 0 refuted), THREE gates all ship-bar-met ($59.46; eleven areas would not fit one control), core 240,953 / windsor slice 153,749 / prefix 394,719, live Kingsville turn 394,695 vs 394,702 predicted = 7 tokens. W2 was also the gate for W1's ungated cap lift. Owner ruling: 34 out-of-population rows HELD rather than breach the 400K prefix (my first list of 44 was wrong; 1 was disability-specific). Runbook v1.16. **Per-area core cost is only ~135 tokens, so the architecture is NOT near a wall on area count — the gate is, and it scales with TOTAL coverage: W1 $9.80/area vs W2 $59.46/area, which is why any re-entry should run waves of 7+.** Anchors: notes/dossiers/windsor.md, notes/w2_gate_record.md, notes/w2_runbook_items.md, ontario_expansion_plan.md (E2 go-ahead + wave-size recommendation)."
 metadata: 
   node_type: memory
   type: project
   originSessionId: 8d91929e-400b-4587-b88f-6d21a5a59441
-  modified: 2026-08-20T12:00:00.363Z
+  modified: 2026-10-01T19:00:00.000Z
 ---
+
+## ✅ TERMINAL STATE (2026-10-01) — read this first
+
+**The arc is done.** Twelve areas live: toronto · hamilton · peel · halton · york · simcoe (W0) ·
+ottawa · durham · waterloo · london · niagara (W1) · windsor (W2). **10,818,649 people = 76.1% of all
+Ontarians** (76.5% against the 444-municipality denominator — say which you mean; the ~77,000 in
+unorganized territory are Ontarians and all live in uncovered northern districts). 35 areas remain,
+3,316,032 people, **out of scope since 2026-08-14; re-entry is a new owner decision.**
+
+Three measurements that should govern any re-entry decision:
+1. **Per-area core cost is ~135 tokens** (coverage bullet ~43 + prompt prose ~90). All 35 remaining
+   areas would add ~4,700 tokens to a 240,953 core. **Area count is not the constraint.**
+2. **The served prefix is per-family** (core + ONE slice), so it is set by the deepest single area,
+   not by how many exist. Windsor sits 5.3K under the 400K line because Windsor is deep.
+3. **The gate is the cost, and it scales with TOTAL coverage, not wave size** — W1 $49 for five areas
+   ($9.80/area), W2 $59.46 for one ($59.46/area), because the control arms must cover everything
+   already carried. **One area at a time is the most expensive possible schedule.** Recommendation
+   written into the plan: waves of 7+, with the per-area dossier as a blocking deliverable (W1 wrote
+   none, so E2's capacity model has timings for the six W0 areas only — unrecoverable).
 
 **Design target (owner, 2026-08-11): every resident of Ontario.** Federal + provincial-ON apply to every user
 and stay in core; local content is sliced per service area. **Multi-province is a future plan with NO design

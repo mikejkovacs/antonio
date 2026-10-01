@@ -1,10 +1,45 @@
 ---
 name: landscape-onboarding-runbook-plan
-description: "`landscape_onboarding_runbook.md` = the repeatable add method. **✅ v1.15 (2026-09-14): W1's 139 method items folded in** — verification-is-editing as the second quality constant, the served-shape/truncation rule, the 211 stop with its replacements, client-fingerprint rotation, the grain rule for absences, First Nations spine exemption, two-gate split, paired probes. v1.9 measured 100% row recovery on a blind Halton re-run; §4A holds the gate-scope rule."
+description: "`landscape_onboarding_runbook.md` = the repeatable add method. **✅ v1.16 (2026-10-01, W2 close-out — the ONBOARDING ARC IS COMPLETE at 12/12 areas, so v1.16 is the method's terminal onboarding version; what follows is refresh, §8, which E2 fills.** W2 added 12 items, three of them instrument findings: the **WebSearch call ceiling is SESSION-WIDE not per-agent** (nine finders burned 200 calls in 15 min; everything after pass 1 ran search-free and still converged) · **point the critic at the LOOP, not only the rows** (it found 177 correction blocks that never reached the register, so verifiers read pre-correction text) · **onboarding an area invalidates every probe that used it as uncovered** (scenario 23 tested London as uncovered for 3 weeks after London shipped, green and testing nothing). Also: the wire check is a CONTENT check; the regenerate script must cover every generated file incl. docs; the gate's ARM COUNT is derived; the population-scope check belongs in verification; a multi-value crosswalk field needs a served READING rule. v1.15 = W1's 139 items; v1.9 measured 100% row recovery blind; §4A holds the gate-scope rule."
 metadata: 
   node_type: memory
   type: project
   originSessionId: d967130a-3f98-4133-b714-01603322c637
+---
+
+## ✅ v1.16 (2026-10-01) — W2, and the arc's terminal onboarding version
+
+Windsor/Essex/Pelee shipped; 12 of 12 areas live. Full record with every measurement:
+`notes/w2_runbook_items.md` (12 items); dossier `notes/dossiers/windsor.md`.
+
+**The three that would each cost a future wave a day:**
+1. **The WebSearch 200-call ceiling is SESSION-WIDE across every subagent.** Nine parallel finders
+   shared it and exhausted it in ~15 minutes. Passes 2 and 3, the Fable critic and all six verifier
+   batches then ran **search-free and the wave still converged** (organisations 148 → 44 → 4).
+   Budget search like the concurrency cap: **search to FIND an index, then enumerate it with fetch,
+   sitemap and snowball.**
+2. **Aim a critic at the LOOP as well as the rows.** W2's critic met the ≤2 bar on organisation count,
+   then found that 177 `CORRECTION to Wnnn` blocks across 72 rows had been suppressed by the extractor
+   as duplicates — **every verifier had been reading pre-correction text.** Fourteenth instance of
+   `ingest-shape-blindness`. The brief now carries an explicit pipeline audit: count blocks in, count
+   blocks out, state the numbers.
+3. **Onboarding an area invalidates every probe that used it as uncovered.** Scenario 23 still read
+   "London … (not a covered local area)" three weeks after London shipped — passing both gate arms
+   while testing nothing. Phase F/G now greps scenarios, assertions AND `locale_fixtures.json` for the
+   new area and every municipality in it. **A stale negative probe is worse than a missing one: it
+   reports green.**
+
+Also folded in: the **wire check is a content check** (diff the live answer's figures and names against
+the rows it used — it caught a transposed form name the token assertion could not see) · the
+**regenerate script must cover every generated file including docs** (a CI freshness check and its
+regeneration step are one change) · the **gate's arm count is DERIVED** (eleven areas needed three) ·
+**seven assertions fired on correct answers in one gate**, the 11th phrasing-vs-behaviour instance, two
+new shapes — a `must_not` matching the answer's own refusal, and a lookahead that excluded the right
+sentence · the **population-scope check belongs in verification**, per row · a **multi-value crosswalk
+field needs a served reading rule**, not just the values · agent hygiene (a shell loop outlived its
+agent by 12 hours) · and the honest gap: **W1 wrote no dossiers**, so the dossier is now a DoD line the
+close-out fails without.
+
 ---
 
 ## Runbook **v1.9** (2026-08-12, session E0c) — the method is now MEASURED

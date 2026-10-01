@@ -30,7 +30,7 @@ the 12 areas, taking coverage to 76.1% of Ontario. Method: `landscape_onboarding
 | scenarios + fixtures | ✅ 83–86 with probes; 10 fixtures. |
 | symmetry · regenerate · measure | ✅ no Windsor X2/X3; artifacts regenerated; calibration written. Prefix headroom 5.4K. |
 | GATE — ✅ DONE 2026-09-15. Three gates, all SHIP BAR MET after the read + re-samples; **measured $59.46** (est. $41–58). Record: `notes/w2_gate_record.md`. Seven assertions fixed on correct answers (11th phrasing-vs-behaviour instance), scenario 23 retargeted London→Sudbury (stale since W1), Wilmot "|" split rule added to the crosswalk lead-in (76 failed both arms). NEXT: stop point 2 — production push. | — |
-| SHIP (stop point) → wire check → close-out → E2 go-ahead written into the plan | — |
+| SHIP → wire check → close-out → E2 go-ahead | ✅ **ALL DONE 2026-10-01.** Pushed `646deb8`; Vercel `antonio-apik7o9l3` Ready; wire check on a live Kingsville turn — windsor slice attached, **394,695 vs 394,702 predicted (7 tokens)**; it also caught a transposed form name in the CLEC row (fixed, `29ad36a`). CI `golden-doc-in-sync` went red on the stale scenarios doc → regenerated and folded `gen_scenarios_doc.py` into `regenerate_artifacts.sh` (`393e502`); all three jobs green. Close-out: dossier `notes/dossiers/windsor.md` · wave tracker filled (W1 and W2) · coverage **measured at 76.1% of Ontario** · runbook **v1.16** · plan W2 DONE record + **E2 GO-AHEAD** + wave-size recommendation · memories and MEMORY.md updated. |
 
 ## Things this wave must not lose
 - The extractor runs with `--pool-dir notes/w2_pool`; every finder runs it on its own output.
