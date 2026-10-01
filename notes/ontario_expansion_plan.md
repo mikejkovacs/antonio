@@ -10,14 +10,17 @@ spine** so the system can always tell where a family is, or ask, (3) **12 servic
 bar** — the six covered today plus Ottawa, Durham, Waterloo, London, Niagara and Windsor, **76.1% of
 Ontario's population** *(measured and confirmed at W2 close-out 2026-10-01: 10,818,649 of 14,211,681;
 = 76.5% against the municipal-only denominator)*,
-(4) the **refresh method DEFINED** in runbook §8.
+(4) the **refresh method DEFINED** in runbook §8 — **✅ all four met as of 2026-10-01.**
 
 **Session sequence:** **E0 → E0b → E0c → E0d → S1 → W0 (retro the six covered) → W1 (Ottawa ·
 Durham · Waterloo · London · Niagara) → W2 (Windsor) *(ALL DONE, SHIPPED + LIVE + WIRE-VERIFIED)*
-→ E2 (refresh method) — ✅ cleared to run, the last session in the arc.**
+→ E2 (refresh method) — ✅ **DONE 2026-10-01; §8 filled. EVERY SESSION IN THE ARC IS COMPLETE.**
 
-**STATUS 2026-10-01: the ONBOARDING ARC IS COMPLETE.** Twelve of twelve areas are live at 76.1% of
-Ontario, measured. Only E2 remains, and it is docs-only. Goals (1)–(3) are met; (4) is E2's.
+**STATUS 2026-10-01: THE WHOLE ARC IS COMPLETE — all four goals met.** Twelve of twelve areas live at
+76.1% of Ontario, measured and wire-verified (goals 1–3), and **runbook §8, the refresh method, is
+filled (goal 4, v1.17).** Every session in the sequence is done. **There is no next session in this
+plan** — what follows is the refresh cycle §8.8 schedules, and any re-entry into the 35 uncovered
+areas is a new owner decision informed by the wave-size recommendation below.
 
 **The 41-area sprint is retired.** `notes/ontario_wave_manifest.md` keeps the full 47-area partition as
 reference — the ordering work is sound and the areas beyond scope may be picked up later on measured demand
@@ -198,7 +201,7 @@ uncovered northern district). Against the municipal-only denominator the same co
 plan's 10,820,587 and the measurement differ by 1,938 people — under 0.02%, a boundary or vintage
 difference in one municipality, not a coverage change.)* Dossiers: committed
 for the six W0 areas and for Windsor; **W1's five were never written — see M-E2's warning.** W1 additionally settles the finder-model question on its Ottawa gate |
-| **M-E2** refresh defined | Runbook §8 filled: prioritization rule · per-field cadence · fetchability register · gate consequence per refresh type · **capacity model built from measured wave dossier timings**. **⚠ AMENDED 2026-10-01: the timings do not all exist.** W1 wrote no dossiers and neither W1 nor W2 tracked per-activity hours, so the model has measured timings for the **six W0 areas only**, plus W2's wall-clock, agent count and spend (`notes/dossiers/windsor.md` §12). E2 either builds from those six and says so, or marks the model as extrapolated. **It must not read as measured where it isn't** |
+| **M-E2** refresh defined | ✅ **MET 2026-10-01 — runbook §8, v1.17.** Prioritization rule (core-first, measured) · per-field cadence (from the 2.8% measured break rate over 2,283 URLs; link vs legal currency as independent axes) · fetchability register (host-level triage rules; never repoint on an automated failure alone) · gate consequence per refresh type (pointer to §4A, which owns the rule) · **capacity model built from the timings that EXIST** — W0's six dossiers plus W2's wall-clock and spend, **with every extrapolated figure labelled**, because W1 wrote no dossiers and no wave tracked per-activity hours. The model's own conclusion is stated plainly: exhaustive quarterly agent re-verification of 1,695 rows does not scale, so the commitment splits into a cheap automated universal check plus targeted passes. Cycle 1 scheduled (§8.8); demand review wired with pre-fixed thresholds and its first reading recorded (§8.7) |
 
 ## ⚠ SPEND — CORRECTED 2026-08-12 (the original forecast counted the wrong thing)
 
@@ -2217,7 +2220,44 @@ section exists so the size decision is made on measurement if the question is ev
 
 ---
 
-## SESSION E2 — The refresh method ✅ GO-AHEAD GIVEN (2026-10-01) — docs-only; the last session in the arc
+## SESSION E2 — The refresh method ✅ DONE (2026-10-01) — §8 FILLED; the arc is closed
+
+**Runbook §8 is written: v1.17.** Docs-only as specified — no data rows, no served bytes, no paid
+runs. Deliverables: §8 filled in ten subsections · `layer1-refresh` skill pointed at it · memories
+(`layer-one-freshness-commitment`, `landscape-onboarding-runbook-plan`) updated · this plan updated.
+Commit `d45a9fe`.
+
+**What §8 says that intent would not have produced:**
+
+1. **Refresh the CORE before any area.** Measured: the core's median `last_verified_date` is
+   **2026-06-15** with an oldest cohort of 34 rows tied at **127 days** (the census spine — DTC, DSO,
+   Passport, CDB, ADP, CDCP); every slice's median is August or September. **The core is both the
+   oldest data in the system and the only data every family reads on every turn.** The instinct after
+   an onboarding sprint is to refresh the areas just built — the freshest thing in the repo.
+2. **The quarterly commitment cannot be met exhaustively by hand, and §8.5 says so.** ~420 rows a
+   quarter forever at ~7,600 agent tokens a row. **Resolution: split it** — a cheap automated
+   universal check that says *where* to look (bot-block-aware URL liveness over 2,283 URLs, PDF
+   year-stamp drift, a rate-field date watch) plus agent passes aimed only there. Until that exists
+   the commitment is met **on the overdue tail only — 140 rows, 8%** — stated rather than implied.
+3. **Cycle 1 is scheduled**, six passes, starting with **the 15 Ottawa rows that carry no
+   `last_verified_date` at all** and are therefore invisible to every oldest-first sort — a W1 defect
+   this session found, with a five-line validator rule as the permanent fix.
+4. **The demand review is wired with thresholds fixed in advance** and its first reading recorded:
+   153 turns → **wellington 2 threads · kingston 1 · no dropped names · toronto/peel 1 local-gap
+   each.** Demand and the manifest's population order agree, which is evidence the ordering work
+   holds. Wellington is below the 5-thread bar; **do not propose it yet.**
+5. **§8.10 leaves one conflict visible rather than resolved** — W0 measured the WebSearch ceiling as
+   per agent-tree, W2 as session-wide. Resolving it needs a deliberate experiment no refresh pass
+   should spend its budget on, so the conservative rule is adopted and **v1.16's claim is amended**.
+
+**The one piece of E2's own spec it could not deliver as written:** the capacity model was to be built
+from measured dossier timings. W1 wrote none and no wave tracked per-activity hours, so the model is
+built on W0's six dossiers plus W2's wall-clock and spend, and **every extrapolated figure is labelled
+as such.** The model is honest rather than complete; the fix is recording timings in cycle 1.
+
+---
+
+## SESSION E2 — the block as pasted (superseded by the ✅ record above)
 
 **✅ EVERY PREREQ IS MET. This block is cleared to run and needs no further owner decision** — it is
 documentation only: no data rows, no served bytes, no paid runs, no stop points. S1, W0, W1 and W2 are
@@ -2305,4 +2345,4 @@ file tracks only session status:
 | W1 — Ottawa · Durham · Waterloo · London · Niagara | ✅ **DONE 2026-09-14 — SHIPPED + LIVE + WIRE-VERIFIED.** 769 verified rows (895 verdicts, 98.5% moved, 0 refuted); two gates split by area, ship bar met, $49 sticker; deploy `1c79140`; London prefix 382,554 real on the wire. Three owner decisions on ship day: slice line 120K→155K rather than hold 52 rows back · First Nations spine exemption (3 London-area Nations) · truncation caps lifted UNGATED (293 rows had been cut mid-sentence) — **W2's gate is that change's gate.** Runbook v1.15 folds in 139 method items. Records: `notes/w1_session_state.md`, `notes/w1_runbook_items.md`, `notes/w1_decision_*.md` |
 | **W2 — Windsor** | ✅ **DONE 2026-10-01 — SHIPPED + LIVE + WIRE-VERIFIED.** 170 verified rows (202 verdicts, 72% moved, 15.1:1, 0 refuted); 34 held out of population by owner ruling; grid 30/30; no X2/X3. **THREE** gates (eleven areas in one control = 1,339,835, past the window), all ship bar met, 0 sustained regressions, **$59.46** against a $41–58 estimate — **and this gate was also the gate for W1's ungated cap lift and close-out rows.** Core 240,953 · windsor slice 153,749 (deepest) · prefix 394,719, **wire-verified to 7 tokens** on a live Kingsville turn. Deploy `antonio-apik7o9l3` (`646deb8`→`29ad36a`). Runbook **v1.16** (12 items). **Completes the 12 areas at 76.1% of Ontario, measured.** Records: `notes/dossiers/windsor.md`, `notes/w2_gate_record.md`, `notes/w2_runbook_items.md` |
 | ~~W3 … W7~~ | ⚠ **OUT OF SCOPE 2026-08-14.** Partition kept in `notes/ontario_wave_manifest.md` for reference only. Re-entering them is a new owner decision |
-| E2 — refresh method | ✅ **GO-AHEAD GIVEN 2026-10-01** — every prereq met; docs-only, no stop points, cleared to run. Four amendments written into its block (incomplete capacity-model inputs · the 12-area refresh population · two standing refresh items · the healthline `filter=` correction). **The last session in the arc** |
+| E2 — refresh method | ✅ **DONE 2026-10-01 — runbook §8 FILLED (v1.17).** Prioritization is **core-first** (core median `last_verified_date` 2026-06-15 vs every slice's Aug/Sep — oldest data × universal exposure) · cadence from the measured 2.8% break rate over 2,283 URLs · event-trigger register (York TAP sunset 2026-12-31, March Break early Dec) · **capacity model states exhaustive quarterly agent passes do NOT scale** and names the automation that fixes it · demand review wired, first reading wellington 2 / kingston 1 / no dropped names in 153 turns · cycle 1 scheduled, starting with the 15 Ottawa rows that have no verification date at all. Extrapolations labelled (W1 wrote no dossiers). `layer1-refresh` pointed at it. Commit `d45a9fe`. **THE ARC IS CLOSED** |

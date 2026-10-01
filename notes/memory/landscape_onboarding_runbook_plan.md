@@ -1,10 +1,41 @@
 ---
 name: landscape-onboarding-runbook-plan
-description: "`landscape_onboarding_runbook.md` = the repeatable add method. **✅ v1.16 (2026-10-01, W2 close-out — the ONBOARDING ARC IS COMPLETE at 12/12 areas, so v1.16 is the method's terminal onboarding version; what follows is refresh, §8, which E2 fills.** W2 added 12 items, three of them instrument findings: the **WebSearch call ceiling is SESSION-WIDE not per-agent** (nine finders burned 200 calls in 15 min; everything after pass 1 ran search-free and still converged) · **point the critic at the LOOP, not only the rows** (it found 177 correction blocks that never reached the register, so verifiers read pre-correction text) · **onboarding an area invalidates every probe that used it as uncovered** (scenario 23 tested London as uncovered for 3 weeks after London shipped, green and testing nothing). Also: the wire check is a CONTENT check; the regenerate script must cover every generated file incl. docs; the gate's ARM COUNT is derived; the population-scope check belongs in verification; a multi-value crosswalk field needs a served READING rule. v1.15 = W1's 139 items; v1.9 measured 100% row recovery blind; §4A holds the gate-scope rule."
+description: "`landscape_onboarding_runbook.md` = the repeatable method, and **as of v1.17 (2026-10-01, session E2) BOTH halves are written: §4 adds a new area, §8 keeps 1,695 rows true.** §8 had been a shape-only stub since v1.0. Its load-bearing findings: **refresh the CORE before any area** (core median last_verified_date 2026-06-15 vs every slice's Aug/Sep — the oldest data is also the only data every family reads; the instinct to refresh what you just built is backwards) · **exhaustive quarterly agent passes over 1,695 rows do NOT scale** (~420/quarter at ~7,600 tokens each), so split the commitment into a cheap automated check that says WHERE to look plus targeted passes · **triggers outrank age** · a **blank last_verified_date is invisible to an oldest-first sort** (15 Ottawa rows). Cycle 1 is scheduled in §8.8; demand-review thresholds are fixed in §8.7. **v1.16 (W2) is the arc's terminal ONBOARDING version** — 12 items incl. the session-wide search ceiling (contested, see §8.10), aim the critic at the LOOP, and onboarding an area invalidates every probe that used it as uncovered. v1.15 = W1's 139 items; §4A holds the gate-scope rule."
 metadata: 
   node_type: memory
   type: project
   originSessionId: d967130a-3f98-4133-b714-01603322c637
+---
+
+## ✅ v1.17 (2026-10-01, session E2) — §8 filled; the method is now complete on both paths
+
+The runbook's purpose was always both halves. §8 (refresh) had been a stub deferred to roadmap F3;
+E2 filled it from measured history. **Onboarding is finished at 12/12 Ontario areas, so §8 is the
+path the runbook is now walked for.**
+
+1. **Prioritization: the CORE first, before any area — and it is not the intuitive answer.** The
+   core's 176 dated rows have a median `last_verified_date` of **2026-06-15** and an oldest cohort of
+   34 rows tied at **127 days**; every slice's median is August or September. Staleness cost is
+   **age × exposure** and the core maximises both.
+2. **The capacity model says the quarterly commitment cannot be met exhaustively by hand** — ~420
+   rows a quarter forever. **Split it**: a cheap automated universal check (bot-block-aware URL
+   liveness over 2,283 URLs, PDF year-stamp drift, a rate-field date watch) that says *where* to
+   look, plus agent re-verification aimed only there. Until that exists, §8.5 says plainly that the
+   commitment is met on the overdue tail only (140 rows, 8%).
+3. **Triggers outrank age**, and §8.3 is the register: 8 modelled `re_verification_trigger` rows (two
+   falling due next — York's TAP sunset **2026-12-31**, the March Break window in **early December**),
+   the calendar the data does not model (July indexation, budget days, council fee cycles via
+   eSCRIBE), and reported reality — **one credible user report outranks a quarter of age.**
+4. **Cadence from measured rot**: the 2026-07 sweep found **11 genuine breaks in 399 URLs (2.8%)**
+   with most raw failures being bot-block false negatives. `action_url` rots fastest; parent landing
+   pages die in bulk site migrations, so sweep the host not the row. **Link currency and legal
+   currency are independent axes** — a live page on a repealed Act is worse than a dead link.
+5. **Demand review wired with thresholds fixed in advance** (§8.7): propose an uncovered area at 5
+   threads in a quarter; re-admit a pruned place name at 3. First reading, 153 turns: **wellington 2,
+   kingston 1, no dropped names** — demand and population order agree.
+6. **§8.10 leaves one conflict VISIBLE rather than resolved** — W0 measured the WebSearch ceiling as
+   per-agent-tree, W2 as session-wide; the conservative rule is adopted and v1.16's claim amended.
+
 ---
 
 ## ✅ v1.16 (2026-10-01) — W2, and the arc's terminal onboarding version
