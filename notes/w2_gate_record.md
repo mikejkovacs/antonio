@@ -60,3 +60,29 @@ DTC/RDSP/ODSP core rows dropping in and out of answers both directions — the v
 ## Files
 `golden_w2_{A,B1,B2}_{control,treatment}.json`, `golden_w2_B1_{control,treatment}_resample.json`,
 `golden_w2_B1_{control,treatment}_resample2.json` (23, 67), `golden_w2_B2_{control,treatment}_resample.json` (73, 76).
+
+## Wire check — 2026-10-01 (post-deploy, Kingsville turn)
+
+Owner sent a Kingsville turn through the live app. `wire_check.mjs 8`:
+
+```
+2026-10-01 18:50:13 | 16c12b11#0 | claude-sonnet-5 | voice v0.9.4 / Layer1 v0.13
+  areas=windsor | in=394,744 | cr=0 | cw=394,695 | out=1,396 | thinking-OFF | cold write
+```
+
+- **Windsor slice attached on the wire**, cold (first turn after the deploy, so the cache was
+  empty — correct, not an alarm).
+- **Predicted prefix 394,702 vs measured 394,695 on the wire — 7 tokens apart.** The
+  per-artifact calibration is sound; 5.3K of headroom under the 400,000 line stands.
+- Content check against the served slice: CLEC 519-776-6483, Shelbey Pillon ext. 276, DSO South
+  West 1-855-437-6797, FSWE/Avenues 519-966-5010, Passport $5,500/$44,275, ODSP $1,436, CDB
+  $2,450 — every figure and number is in the served context; nothing from model memory. The
+  answer led with "your local agency is CLEC — not a Windsor office", which is the county-grain
+  rule the Windsor onboarding was built to get right.
+- **One data defect the wire check caught:** the CLEC row's served summary had the form name
+  transposed — "Application for Developmental **Supports and Services**" — where the real name
+  is "Application for Developmental **Services and Supports** (ADSS)". The model silently output
+  the correct official name, so a reader would never have seen it; only comparing the answer to
+  the row did. Fixed, with the acronyms added (ADSS, SIS-A), prefix 394,719. **Method item: the
+  wire check is a CONTENT check too, not just a size assertion — diff the answer against the
+  rows it used.**
