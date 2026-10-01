@@ -14,6 +14,12 @@ its items are *instrument* findings that would have cost any future wave a day e
 exhausted it in ~15 minutes. Every subsequent agent — passes 2 and 3, the Fable critic, all six
 verifier batches — ran **search-free**.
 
+**⚠ W0 MEASURED THE OPPOSITE and that record stands too.** `notes/dossiers/toronto.md` §7 concluded
+the ceiling is **per agent-tree, not session-wide** — four finders reported exhaustion, then the
+orchestrator searched successfully and a freshly-launched agent had a full budget. Halton recorded a
+third shape (six of thirteen agents capped). Resolving it needs a deliberate experiment no wave should
+spend its budget on, so runbook §8.10 keeps the conflict visible and adopts the conservative rule.
+
 **What it means for the method:** a wave cannot plan "n agents × their own searches". Either
 (a) stagger search-using agents and give each an explicit call allowance, or (b) do what W2 did by
 accident and found works: **run pass 1 with search, then run everything after it on fetch, sitemap

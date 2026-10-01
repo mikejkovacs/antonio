@@ -1,6 +1,6 @@
 # Landscape Onboarding Runbook
 
-**Version:** 1.16 (2026-10-01 — W2 close-out: Windsor/Essex/Pelee, the twelfth and final area in scope; 12 instrument-and-method findings folded in. **The onboarding arc is complete at 76.1% of Ontario's population (10,818,649 people; = 76.5% against the municipal-only denominator); what follows is refresh (E2), not onboarding.** Full history in the changelog below.)
+**Version:** 1.17 (2026-10-01 — **session E2: §8, the refresh path, is FILLED** — prioritization (core first, measured), per-field cadence from the rot history, the event-trigger register, gate consequence, a capacity model with its extrapolations labelled, what must be automated, the demand review with measured numbers, and cycle 1 scheduled. **The runbook now covers both halves of its purpose: §4 adds a new area, §8 keeps 1,695 rows true.** Previously v1.16 — W2 close-out: Windsor/Essex/Pelee, the twelfth and final area in scope; 12 instrument-and-method findings folded in. **The onboarding arc is complete at 76.1% of Ontario's population (10,818,649 people; = 76.5% against the municipal-only denominator); what follows is refresh (E2), not onboarding.** Full history in the changelog below.)
 
 > **THE SPRINT'S QUALITY CONSTANT — measured, not asserted.** Session E0c deleted Halton from a
 > history-less copy of the repo and re-ran this method against it blind. **Row recovery: 25/25 = 100%**
@@ -19,6 +19,39 @@
 **Purpose:** The repeatable, jurisdiction-neutral method for bringing a new slice of the benefits landscape to full depth — so adding a municipality (and later a province, or running a refresh) is *execution against a checklist*, not re-derivation. This document is the gate for M2 (populate Toronto / Peel / Halton).
 
 **Changelog**
+- **v1.17 (2026-10-01, session E2)** — **§8 Refresh path filled; the stub is gone.** The runbook's stated
+  purpose was always both halves — add a new area (§4) *and* refresh an existing one (§8) — and §8 had been
+  a shape-only stub since v1.0, deferred to roadmap item F3. E2 filled it from measured history, not intent.
+  The load-bearing findings:
+  **(a) The CORE is refreshed first, before any area — and that is not the intuitive answer.** Measured
+  2026-10-01: the core's 176 dated rows have a median `last_verified_date` of **2026-06-15** and an oldest of
+  **2026-05-26**, while every slice's median is August or September. **The core is simultaneously the oldest
+  data in the system and the only data every family reads on every turn.** Staleness cost is age × exposure
+  and the core maximises both; the instinct after an onboarding sprint is to refresh what you just built,
+  which is the freshest thing you have.
+  **(b) A strict quarterly re-verification of all 1,695 rows by agent passes is NOT sustainable — and the
+  arithmetic says so.** ~420 rows a quarter forever, at ~7,600 agent tokens a row. The resolution is to split
+  the commitment: **a cheap automated universal check that says WHERE to look** (URL liveness with
+  bot-block-aware triage, PDF year-stamp drift, a rate-field date watch) **plus expensive agent
+  re-verification aimed only where it, a trigger, or a family's own turn points.** Until that automation
+  exists the quarterly commitment is being met on the overdue tail only — **§8.5 says so plainly rather than
+  implying full coverage.**
+  **(c) Triggers outrank age.** A row three weeks old whose rate changed last Tuesday is wrong now. §8.3 is
+  the register: the 8 modelled `re_verification_trigger` rows (two with hard dates falling due next — York's
+  TAP sunset 2026-12-31 and the March Break window in early December), the calendar the data does not model
+  (July indexation, budget days, council fee cycles via eSCRIBE), and reported reality, where **one credible
+  user report outranks a whole quarter of age** — the 2026-07 pass began as exactly one.
+  **(d) A blank `last_verified_date` is invisible to an oldest-first sort.** 15 Ottawa rows shipped without
+  one; they are named in §8.1 and a validator rule is cycle 1's first job.
+  Also: per-field cadence derived from the **measured 2.8% genuine break rate** (11 of 399 in the 2026-07
+  sweep) over today's **2,283 distinct URLs**, with the two-axis rule — **link currency and legal currency are
+  independent, and a live page under a repealed Act is more dangerous than a dead link because a dead link
+  announces itself** · the demand review's thresholds fixed in advance (propose an uncovered area at 5 threads
+  in a quarter; re-admit a pruned name at 3) with the first reading recorded — **wellington 2, kingston 1,
+  no dropped names in 153 turns** · cycle 1 scheduled in six passes · the standing items the waves generated
+  (the 321-line phone ledger, the population-scope screen owed on the first eleven areas) · and **§8.10, which
+  leaves one conflict in the record VISIBLE rather than resolved**: W0 and W2 measured the WebSearch ceiling
+  differently and the safe rule is the conservative one.
 - **v1.16 (2026-10-01)** — **W2's measured findings — Windsor/Essex/Pelee, the twelfth and last area,
   170 verified rows shipped and live — one versioned edit** (full record with every measurement in
   `notes/w2_runbook_items.md`, 12 items; dossier `notes/dossiers/windsor.md`). Three of them are
@@ -491,9 +524,13 @@ Three triggers. **This version fully specifies the first; the other two are stub
 |---|---|---|
 | **New local area** (a municipality/region added to the `local` tier) | **Fully specified** (§2–§6) | A new geography entry + that area's local programs and providers. The federal/provincial tiers are untouched. |
 | **New province** | **Stub** (§7) | The whole provincial tier changes, plus the federal tier's province-specific interactions. Larger; not yet exercised. |
-| **Refresh** (periodic re-verification of existing records) | **Stub** (§8) | No new entities; re-verify existing ones against source and update `last_verified_date`. Tied to the freshness commitment. |
+| **Refresh** (periodic re-verification of existing records) | **Fully specified** (§8) — *filled 2026-10-01, session E2* | No new entities; re-verify existing rows against source and update `last_verified_date`. Carries the prioritization rule (**core first**), per-field cadence, the event-trigger register, gate consequence, the capacity model, and the scheduled cycle. Tied to the freshness commitment. |
 
-The new-local-area path is the one M2 needs, and it is the one we have actually executed (Hamilton). The other two paths inherit §2 (principles), §5 (Definition of Done), and Appendix A unchanged; only their *step sequence* differs, and that is what the stubs will capture.
+**As of 2026-10-01 the onboarding arc is finished — 12 of 12 Ontario areas live — so §8 is now the
+path this runbook is actually walked for.** §4 remains fully specified and is what any re-entry into
+the 35 uncovered areas would use. §7 (new province) is still a stub and is not scheduled. All three
+paths inherit §2 (principles), §5 (Definition of Done) and Appendix A unchanged; only their *step
+sequence* differs.
 
 ---
 
@@ -848,8 +885,11 @@ on a cheaper tier can silently spawn helpers on the expensive one). Declaration 
 nothing; it is what makes the next wave able to decide the cap on evidence. **Whether to cap, and at what
 depth, is open — session E0d carries it.**
 
-**⚠ THE SEARCH-CALL CEILING IS SESSION-WIDE, NOT PER-AGENT (v1.16; item 1).** Nine parallel finder
-agents shared **one 200-call WebSearch budget** and exhausted it in ~15 minutes. Everything launched
+**⚠ TREAT THE SEARCH-CALL CEILING AS SHARED, AND PLAN NOT TO NEED IT (v1.16; item 1).** Nine parallel
+finder agents shared **one 200-call WebSearch budget** and exhausted it in ~15 minutes — W2 measured it
+as session-wide. **W0 (Toronto) measured the opposite**, concluding it was per agent-tree; both records
+stand and §8.10 keeps the conflict visible rather than picking a side. The conservative reading is the
+operational one. Everything launched
 afterwards — passes 2 and 3, the Fable critic, all six verifier batches — ran **search-free and the wave
 still converged** (organisations 148 → 44 → 4). So: **budget search as a shared resource the way the
 concurrency cap already is**, give each search-using agent an explicit allowance, and plan the shape
@@ -1896,25 +1936,352 @@ in W2 (Windsor/Essex).
   model is a prerequisite of the second province, not a detail of it**, and the whole provincial tier is core
   by definition, so the work is a full-gate change (§4A).
 
-## 8. Refresh path — STUB
+## 8. Refresh path — the repeatable freshness operation
 
-*Tied to the freshness commitment (quarterly + event-triggered).* Inherits §2 and §5. Expected shape:
-- No new entities; iterate existing records due for review (oldest `last_verified_date` first, plus any hit by an event trigger — a budget change, a program rename, a dead URL report).
-- Re-verify each against source; update `last_verified_date`; downgrade confidence or flag if the source no longer corroborates.
-- Likely **does not** audit everything every quarter — the scoped/locale-filtered structure means refresh can be scoped to the slice in question. Define the prioritization rule here when first run.
-- **⚠ SHARDING — this is the one path whose gate can genuinely narrow. Scope it with §4A** (field edits vs row
-  adds/retirements vs fed/prov vs a reclassifying edit — the rule is written there, once). Two consequences to
-  build the prioritization rule around: **"re-verify Hamilton" and "re-verify Hamilton and drop the two dead
-  programs" are different-cost jobs**, so split them when you scope a pass; and a refresh that touches
-  `serves_municipalities` or `jurisdiction` is **never routine**. Confirm which case you are in with §4A's core
-  diff, not by intent.
-- Honor the WAF/JS access caveats recorded in each area's parameter block.
-- **Re-check `amount_url` gaps:** for any program with a blank `amount_url` (expected — see the Phase G note), confirm on each refresh whether a dedicated amount page has since been published, and populate **only if a real one exists** (never fake-populate). The same logic applies to other intentionally-blank typed URLs.
-- **Pick up the modelled event-triggers:** rows of `kind = re_verification_trigger` in `program_interactions.csv` carry known scheduled changes (e.g. `int_odsp_july_2026_rate_increase` — the ODSP +1.9% on 2026-07-01). The refresh path should action these on/after their trigger date.
-- **Phase-2 action-source fields are in scope (added 2026-06-19/22).** The refresh sweep covers the new `programs` columns — `action_url`, `appeal_window`, `retroactive_window`, `alt_action_urls`, `funding_period_rules` — and the `fund_spend_catalog` table, alongside the long-standing fields. They ride each program row's `last_verified_date` (the catalog rows carry their own). **Action-source URLs rot faster than explainer pages** (year-stamped form PDFs like Toronto property-tax / Milton transit; CDN-hosted PDFs; Salesforce/JS portals), so prioritise re-checking `action_url`/`alt_action_urls` resolve. Honor the fetchability flags recorded in `notes/phase2_action_url_verification.md` (Chrome-needed for AccessOAP + the Peel Salesforce portal; `curl`+`pypdf` for the Passport/FMHC guideline PDFs — NOT Chrome-MCP, which is canada.ca-only at the tool level). The two Passport program rows are at `last_verified_date 2026-05-27` (core facts) with Phase-2 fields added later — both due for a full-row re-verify on the next pass.
-- **Time-relative `funding_period_rules` need date-aware review:** the Passport claim-deadline rule embeds dated transitions (the Apr-1-2026 cutover; the Mar-31-2027 transition deadline). Re-verify the rule against `passportfunding.ca/filing-claims` and refresh the worded examples so they don't go stale.
+**Filled 2026-10-01 (session E2), the last session in the Ontario arc.** Onboarding is finished at
+12 of 12 areas; **from here the method's job is keeping 1,695 rows true, not adding more.** Everything
+below is derived from measured history — the six W0 dossiers, W1's and W2's verification numbers, the
+2026-07 URL sweep, and the live `last_verified_date` distribution as of 2026-10-01. Where a number is
+extrapolated rather than measured, it says so.
 
-> **Build-out is a roadmap item (under [[future-roadmap-doc]] F3).** Intent: the *same* `landscape_onboarding_runbook.md` covers **both** onboarding a *new* part of the landscape (§4) **and** refreshing an *existing* part — or the whole landscape (this §8). Build the prioritization rule, the per-field cadence, and the event-trigger sweep here when F3 is picked up.
+This section serves the freshness commitment (memory `layer-one-freshness-commitment`: **minimum
+quarterly review of every program row, plus event-driven re-verification**). The `layer1-refresh`
+skill is the thin entry point; this is the method.
+
+> **⚠ THE STATE OF THE DATA ON THE DAY THIS WAS WRITTEN — measured, and it sets the first cycle.**
+> 1,680 of 1,695 rows carry a `last_verified_date`. **140 rows (8%) are already past the quarterly
+> line; 55 are past 120 days; none has passed the 6-month staleness line.** The oldest cohort is
+> **34 rows tied at 2026-05-27 — 127 days** — and it is the original census core: `prog_dtc`,
+> `prog_dso`, `prog_passport_baseline`, `prog_passport_full`, `prog_cdb`, `prog_cdb_child`, `prog_adp`,
+> `prog_cdcp`, `prog_cpp_d`, `prog_trillium_drug` and the rest of the federal/provincial spine.
+> **61 of the 140 overdue rows are core rows**, which every family in the province reads on every turn
+> — and the single most-cited rows in the whole system are in that tied-oldest cohort.
+
+### 8.1 The prioritization rule — core first, and it is not the intuitive answer
+
+**Rule, in order:**
+
+1. **Anything hit by an event trigger, on or after its date** (§8.3). Triggers outrank age: a row that
+   is three weeks old and whose rate changed last Tuesday is wrong *now*.
+2. **The CORE, oldest first.** Not an area. The core.
+3. **Slices, oldest `last_verified_date` first**, one area per pass.
+4. **Anything a family's own turn flagged** — the demand review's LOCAL GAP signal (§8.7).
+
+**Why core outranks every area, measured.** The core's 176 dated rows have a **median
+`last_verified_date` of 2026-06-15 and an oldest of 2026-05-26** — 83 of them are from May. Every
+slice's median is August or September. So the core is simultaneously **the oldest data in the system
+and the only data every single family reads.** Staleness cost is `age × exposure`, and the core
+maximises both. The instinct after an onboarding sprint is to refresh the areas you just built;
+the measurement says they are the freshest thing you have.
+
+```bash
+# the worklist, oldest-first, with age in days — run this first, always
+python3 - <<'PY'
+import csv, datetime
+TODAY = datetime.date.today()
+rows = [(r.get('last_verified_date',''), r.get('program_id') or r.get('resource_id'),
+         r.get('jurisdiction',''), r.get('name','')[:60])
+        for f in ('programs','local_resources')
+        for r in csv.DictReader(open(f'data/{f}.csv'))]
+dated = sorted((d,i,j,n) for d,i,j,n in rows if d.strip())
+for d,i,j,n in dated[:40]:
+    age = (TODAY - datetime.date.fromisoformat(d)).days
+    print(f"{age:4d}d  {d}  {j:14s} {i:46s} {n}")
+print(f"\nNO last_verified_date: {[i for d,i,_,_ in rows if not d.strip()]}")
+PY
+```
+
+**⚠ A blank `last_verified_date` is invisible to an oldest-first sort — it sorts as nothing at all.**
+15 Ottawa programme rows carry no date (W1 shipped them that way): `prog_octranspo_access_pass`,
+`prog_ottawa_hand_in_hand`, `prog_octranspo_travel_training`, `prog_ottawa_ehss`,
+`prog_ottawa_rural_css_transportation`, `prog_ottawa_ontario_renovates_homeowner`,
+`prog_ottawa_accessible_parking_privileges`, `prog_ottawa_tax_relief_sickness_poverty`,
+`prog_ottawa_rotary_home_childrens_respite`, `prog_ottawa_home_support_services`,
+`prog_first_words_ottawa_renfrew`, `prog_ottawa_anchor`, `prog_special_olympics_ottawa`,
+`prog_mfs_ncr_sensory_lending_library`, `prog_horizons_life_ottawa`. **Treat a blank as infinitely
+old and put it at the head of the queue.** The worklist above prints them separately so they cannot
+hide. *(Making the field required in `validate_data.py` is the permanent fix — §8.6.)*
+
+**Scope a pass as ONE of these, and say which:**
+- **A field-level freshness pass** over a named set (the core's federal rows; one area's slice).
+- **A single-row deep re-verification** — escalate to `layer1-program-deepdive`, which re-runs the
+  full rubric rather than checking fields.
+- **A row add/retirement pass** — a programme ended, an agency amalgamated. **Different job, different
+  cost, different gate** (§8.4). Never bundle it into a freshness pass silently: "re-verify Hamilton"
+  and "re-verify Hamilton and drop the two dead programmes" are different-cost jobs.
+
+### 8.2 Per-field cadence — derived from the measured rot history
+
+**Source currency has two independent axes and passing one says nothing about the other** (memory
+`legal-currency-vs-link-currency`):
+- **link currency** — does the URL resolve?
+- **legal currency** — is the content still in force? Measured in W1: `london.ca` serves an official
+  MMAH *Guide to Rent-Geared-to-Income Assistance* built on the **repealed** Social Housing Reform
+  Act, 2000, with **421 citations to the repealed O. Reg. 298/01**. A live page under a repealed Act
+  is **more dangerous than a dead link, because a dead link announces itself.**
+
+**The measured base rate.** The 2026-07 sweep covered **399 URLs and found 11 genuine breaks (2.8%)**;
+the majority of raw automated failures were **bot-block false negatives**, not dead links. `data/` now
+carries **2,283 distinct URLs** (3.9% PDFs, 3.1% with a `202x` year string in the path), so a full
+sweep should expect **~60 genuine breaks and several times that many false alarms.** The triage, not
+the sweep, is the cost.
+
+| Field class | Cadence | Why — the measured failure mode |
+|---|---|---|
+| **Dated rate / amount fields** (`typical_annual_value*`, ODSP/Passport/transit fares) | **On the trigger date, every time** — never on age alone | Indexation is scheduled, not random. ODSP indexes every July; YRT fares changed July 2026. A quarterly sweep can be 89 days late to a known date. |
+| **`action_url`, `alt_action_urls`** — the form, the portal, the actual door | **Quarterly, and first within the pass** | Fastest-rotting class, measured: year-stamped form PDFs (Toronto property tax, Milton transit), CDN-hosted PDFs, Salesforce/JS portals. A dead `action_url` is the one break that stops a family mid-application. |
+| **`apply_url`, `eligibility_url`, `amount_url`, `contact_url`** (child pages) | **Quarterly** | Child/deep pages are what move, 404 and WAF-block; a live parent never certifies a live child. |
+| **`overview_url`** (parent landing pages) | **Semi-annually** | Slowest-rotting. Dies in bulk site migrations, not individually — so when one municipality's parent URL breaks, **sweep that whole host**, don't fix one row (Halton Hills' dedicated page died in a town site migration and took its content with it). |
+| **Policy documents cited as authority** (guideline PDFs, directives, by-laws, RGI guides) | **Semi-annually AND on any legislative change** | The legal-currency axis. Identify the Act and regulation the document is built on and confirm those are in force. A superseded guide points the wrong way. |
+| **`funding_period_rules` and any prose with a dated transition** | **Annually, and on the embedded date** | Passport's claim-deadline rule embeds the Apr-1-2026 cutover and the Mar-31-2027 deadline; the worded examples go stale on their own schedule. |
+| **Catchment / boundary fields** (`serves_municipalities`, `jurisdiction`, `service_area`) | **Only on a reported change** — never on cadence | They almost never move, and touching them is **never routine**: the row relocates between artifacts and the gate goes full (§8.4). |
+| **Contact phone / address** | **Semi-annually**, and the `tel:` href read as well as the printed number | Both drift, and they drift apart from each other. |
+| **Store-only prose** (`notes`, internal rationale) | **Opportunistically** | Never served; it cannot mislead a family directly. |
+
+**⚠ Never repoint a URL on an automated failure alone** (memory
+`url-freshness-bot-block-false-negatives`). Datacenter-IP `curl`/WebFetch requests draw refusals and
+404s from WAF-protected hosts that are perfectly live in a real browser — AccessOAP and the King CAP
+form were both near-misses in the 2026-07 pass and would have been "fixed" into worse links. **Triage
+into hard-broken vs suspicious:** a clean `404` with browser headers from an `ontario.ca`/municipal
+host is usually real; `000`/refused/`403` from `canada.ca`, AccessOAP, Salesforce/Civikit portals
+(`forms.*`, `enrichking.ca`) and the Halton/YSSN hosts is usually bot-blocking. Confirm a suspicious
+one in real Chrome before touching it, and when you keep a URL that fails automated checks, **leave a
+store-only `notes` flag saying so** — otherwise the next pass re-litigates it.
+
+### 8.3 The event-trigger register
+
+**Triggers outrank age.** Three sources, all of which must be swept at the start of a cycle:
+
+**1. The modelled triggers in the data — 8 rows, `program_interactions.kind = re_verification_trigger`.**
+
+```bash
+python3 -c "
+import csv
+for r in csv.DictReader(open('data/program_interactions.csv')):
+    if r['kind']=='re_verification_trigger': print(r['interaction_id'],'|',r['source_url'][:60])"
+```
+
+Two carry hard dates that fall due next and **must be actioned on schedule, not on sweep**:
+- **`int_york_tap_program_sunset_dec_2026`** — York's Transit Assistance Program is authorised only
+  **through 2026-12-31.** On/after that date, re-verify whether it was renewed. If it lapsed and the
+  row still describes it as live, every York family asking about transit gets a wrong answer.
+- **`int_march_break_window_annual`** — the March Break Reimbursement Fund opens **mid-December** and
+  closes mid-to-late January. Its window is wrong for most of the year by construction; re-verify in
+  early December so the row is right when families need it.
+
+The rest are structural rather than dated (`int_dtc_re_verification_at_18`,
+`int_age_18_transition_density`, `int_marriage_of_adult_cr_program_effects`,
+`int_rdsp_dtc_loss_plan_stays_open`) or already applied (`int_odsp_july_2026_rate_increase`,
+`int_york_yrt_fare_increase_july_2026` — both July 2026, both landed).
+
+**2. The calendar, which the data does not model:**
+
+| When | What to re-verify |
+|---|---|
+| **Each July** | ODSP basic-needs and shelter maxima (annual indexation); transit fare schedules, which cluster on the same date |
+| **Each July** | CDB / federal benefit-year rollover — the amount, the working-income exemptions, and the year label in any prose quoting them |
+| **Federal and provincial budget days** | Any row whose amount or threshold the budget names |
+| **Each early December** | The March Break fund window; any seasonal intake |
+| **Municipal council cycles** | Fee schedules and by-law amendments — the **eSCRIBE** modality in §5 is what sees these, and it is the one that found W1's best finds (a transit contract extension; a re-certification deadline that silently removes a family's transit) |
+
+**3. Reported reality** — a beta user says a figure is wrong; a worker says a programme ended; a
+comment on an artifact. **A single credible report outranks a whole quarter of age.** It is also the
+cheapest signal the project gets, and the 2026-07 pass began as exactly one of these (a forum thread
+about Henson Trusts) and found real gaps.
+
+### 8.4 Gate consequence per refresh type
+
+**The rule lives in §4A and only there — read it, don't re-derive it.** What matters here is that
+**refresh is the one path whose gate genuinely narrows**, and the four cases are:
+
+| Refresh action | Gate |
+|---|---|
+| Field edit on an existing LOCAL row (URL, prose, a corrected amount, `last_verified_date`) | **Narrows structurally to that area's scenarios** — core stays byte-identical, so no other family can see a changed byte |
+| Add/remove a LOCAL row in a covered area | **Narrows to that area's scenarios** — same structural guarantee |
+| Any federal or provincial row, any change | **Full gate.** This is the core, by definition — and it is also where §8.1 sends you first, so **budget a full gate for the core pass** |
+| A reclassifying edit (`serves_municipalities`, `jurisdiction`) | **Full gate.** The row moves between artifacts; a "routine refresh" that touches these two fields is not routine |
+
+**Confirm which case you are in mechanically, not by intent:**
+
+```bash
+sh scripts/regenerate_artifacts.sh && git diff --stat -- alpha_context_core.txt web/prompt/alpha_context_core.txt
+```
+
+A byte-identical core *is* the narrow gate's guarantee. A changed core means full, whatever the change
+felt like.
+
+**Two standing precedents the owner has set on refresh gating:**
+- **Factual/URL freshness with no behavioural risk has shipped UNGATED once, deliberately** (2026-07-15,
+  11 URL fixes + two content corrections). That was a one-off owner call, not a standing rule; the
+  `gated-opus-run-approval` default still governs anything touching voice, over-claiming or new
+  reasoning.
+- **An ungated change makes the NEXT golden run its gate.** W1 lifted the truncation caps ungated and
+  W2's gate covered it. If a refresh ships ungated, **write down which future run is its gate** —
+  `notes/w1_decision_local_summary_cap.md` is the worked example.
+
+### 8.5 The capacity model for the 12 areas in scope
+
+**⚠ READ THIS CAVEAT FIRST — the inputs are incomplete and cannot be reconstructed.** W1 onboarded
+five areas and **wrote no dossiers**; neither W1 nor W2 tracked per-activity hours. The measured
+timings below come from the **six W0 dossiers** plus W2's wall-clock and spend. **Everything labelled
+*(extrapolated)* is arithmetic on those, not an observation.** Do not let this model read as measured
+where it isn't; record real timings in the next pass and replace the extrapolations.
+
+**What is measured:**
+
+| Measurement | Value | Source |
+|---|---|---|
+| Verification cost per row | **~7,600 agent tokens** | W1, 895 verdicts |
+| Verification movement rate | **72% (W2) – 98.5% (W1)** of rows change under verification | W1, W2 |
+| Rows refuted as non-existent | **0 of 1,097** | W1 + W2 |
+| Genuine URL break rate | **2.8%** (11 of 399) | 2026-07 sweep |
+| Retro of an already-built area (discovery + verification) | **29–79% of a fresh onboarding** — a range, not a number | W0 Part 2, six areas |
+| Area retro wall-clock | **~2h15m** (Toronto, ~800 tool calls) | `notes/dossiers/toronto.md` |
+| Discovery wall-clock, parallel | **~75 min / 13 agents** (Halton) | `notes/dossiers/halton.md` |
+| **The binding constraint** | **synthesis, not discovery** — one executor reading 13 reports and reconciling contradictions (~35 min on Halton, longer than any single finder) | `notes/dossiers/halton.md` |
+
+**⚠ A refresh is NOT a retro, so the 29–79% range is the wrong anchor.** A retro re-runs discovery
+(finders, passes, a critic) against an area to find what was missed. **A refresh runs verification
+only** — no finders, no critic, no convergence requirement, no new entities. The right anchor is the
+verification phase alone, which is why the model below is built on rows-per-pass rather than on
+area-equivalents.
+
+**The model (extrapolated from the rows above):**
+
+| Pass | Rows | Agent tokens *(extrapolated at 7,600/row)* | Gate | Notes |
+|---|---:|---:|---|---|
+| **Quarterly: the overdue tail** | ~140 today, steady-state ~420/quarter if all 1,680 rows are on a quarterly cycle | ~1.1M → ~3.2M | full if core is in it | The honest shape: a strict quarterly commitment over 1,695 rows means **~420 rows a quarter, every quarter, forever** |
+| **Core-only pass** | 176 | ~1.3M | **full** | Highest value per row — oldest data × universal exposure |
+| **One area's slice** | ~90–200 | ~0.7M–1.5M | **narrows to that area** | Twelve of these is the whole local tier |
+| **URL liveness sweep** (all 2,283) | — | small (fetch, not reasoning) | none until something is edited | Must be automated — §8.6 |
+
+**The conclusion the arithmetic forces, stated plainly: a strict quarterly re-verification of all
+1,695 rows by agent passes is not sustainable as hand-run work, and pretending otherwise is how a
+freshness commitment quietly becomes a lie.** ~420 rows a quarter is roughly two W2-sized verification
+efforts every three months, indefinitely, for data that mostly has not changed. **The resolution is
+not to weaken the commitment — it is to split it in two:**
+
+1. **A cheap, automated, universal check** that runs often and tells you *where* to look — URL
+   liveness, PDF year-stamp drift, a rate-field date watch (§8.6). This covers all 2,283 URLs and
+   1,695 rows at near-zero reasoning cost.
+2. **Expensive agent re-verification aimed only where (1) or a trigger or a family's turn points.**
+
+That inverts the cost: the quarterly obligation is met by the sweep, and the agent passes become
+targeted rather than exhaustive. **Until the automation in §8.6 exists, the quarterly commitment is
+being met by hand on the overdue tail only — say so rather than implying full coverage.**
+
+### 8.6 What must be automated for this to be sustainable
+
+Named here, as the deliverable; none of it is built yet. **The URL health check is the one that
+unblocks the capacity model**, and it has been an open follow-up since 2026-07 (memory
+`layer1-url-freshness-pass-2026-07`, item 2) without being written down as a roadmap item.
+
+1. **Bot-block-aware URL liveness sweep** (highest value; a one-session build). Walk every typed URL
+   in `data/` (2,283 today), with browser-like headers, and classify into **live / hard-broken /
+   suspicious** using the host rules in §8.2 rather than the status code alone. Output a worklist, not
+   a diff — **it must never edit data**, because the false-negative rate is the whole problem. Ship it
+   as a script plus a periodic run; CI is the wrong home, since a bot-block would redden an unrelated
+   build.
+2. **A `last_verified_date` completeness check in `validate_data.py`.** 15 rows shipped with the field
+   blank and an oldest-first sort cannot see them. This is a five-line validator rule and it closes the
+   hole permanently.
+3. **PDF year-stamp detection.** 88 PDFs and 71 URLs carrying a `202x` string in the path. A path whose
+   year is older than the current benefit year is a near-certain stale document, detectable by regex.
+4. **A rate-field date watch.** Any row whose prose or value is indexed annually gets its own expected
+   next-change date; the check reports rows whose change date has passed without the row being touched.
+   This is what makes "triggers outrank age" operable rather than aspirational.
+5. **The decline-by-area / local-gap review** — already built as `npm run gaps:areas` (§8.7). Run it
+   each cycle; it is free.
+
+### 8.7 The demand review — every cycle reads what families actually asked
+
+**This replaces the retired W3 scope checkpoint.** Re-entering the 35 uncovered areas is always an
+owner decision; this exists so the decision is made on measured demand rather than anecdote.
+
+```bash
+cd web && npm run gaps:areas              # add --since / --show-turns to read the turns
+```
+
+Three signals, all otherwise invisible in the logs:
+- **DEMAND** — a family named an uncovered Ontario municipality. The turn looks fine; nothing errors;
+  the only trace is the place name in their own words.
+- **DROPPED NAME** — a family wrote one of the 187 names S1 pruned (Bramalea, Keswick, Malton…). **This
+  is the relief valve's only evidence base**: a dropped name is re-admitted on measured frequency,
+  never on argument.
+- **LOCAL GAP (advisory)** — a slice *was* attached and the answer still reached for gap language. A
+  heuristic phrase match, so **read the turns, don't count them** — a legitimate scope decline
+  (clinical, legal, non-Ontario, 65+) trips it. What it is good for is ranking which covered area to
+  send a pass at.
+
+**Measured 2026-10-01 (153 turns logged, all time):**
+
+| Signal | Reading |
+|---|---|
+| DEMAND | **wellington** 2 threads · **kingston** 1 thread |
+| DROPPED NAMES | **none** — the S1 prune has drawn no measured complaint in 153 turns |
+| LOCAL GAP | toronto 1 · peel 1 |
+
+**The thresholds, set here so a future cycle applies them rather than re-arguing them:**
+- **Propose an uncovered area to the owner** when it reaches **5 distinct threads in a quarter**, or
+  **3 threads two quarters running**. Report it with its numbers, its population and its manifest rank
+  — and with the wave-size finding from the plan, since onboarding one area alone is the most
+  expensive possible schedule.
+- **Propose re-admitting a dropped name** at **3 distinct threads**, since the fix is a one-line
+  crosswalk alias and the cost of being wrong is near zero.
+- **Send a refresh pass at a covered area** when its LOCAL GAP count leads the table **and** reading
+  the turns confirms the gap language was about missing local data rather than a correct decline.
+
+**Wellington is the one to watch.** It is first on both demand and the manifest's population order for
+uncovered areas (241,026), which means demand and population agree — the ordering work holds.
+Two threads is below the threshold; do not propose it yet. Record the number each cycle.
+
+### 8.8 The first cycle — scheduled
+
+**Cycle 1, to run 2026-10 → 2026-12.** In this order, because the order is the rule in §8.1:
+
+| # | Pass | Scope | Gate | Why now |
+|---|---|---|---|---|
+| 1 | **Fill the 15 blank `last_verified_date` rows** (Ottawa) + add the validator rule (§8.6 item 2) | 15 rows | store-only if dates only; narrow if a fact moves | They are invisible to every future sort until this is done |
+| 2 | **The core's overdue tail** | the **61** core rows past 90 days, starting with the **34-row cohort tied at 2026-05-27 (127d)** — `prog_dtc`, `prog_dso`, `prog_passport_baseline`/`_full`, `prog_cdb`, `prog_cdb_child`, `prog_adp`, `prog_cdcp`, `prog_cpp_d`, `prog_trillium_drug` … | **full** | Oldest data × every family reads it, and the DTC/DSO/Passport rows are the most-cited in the system. The highest-value pass available |
+| 3 | **Build the URL liveness sweep** (§8.6 item 1) and run it over all 2,283 URLs | tooling | none | Converts the quarterly obligation from exhaustive to targeted |
+| 4 | **The W0 six's slices**, oldest first: **halton · peel · toronto** (June 2–3), then **york** (Jun 15), **simcoe** (Jun 26), **hamilton** | ~79 local rows past 90 days, plus whatever the sweep flags | **narrows per area** | They are the oldest slices; W1's and W2's are August–September and are not due |
+| 5 | **The December triggers**, on schedule | `int_york_tap_program_sunset_dec_2026` (on/after **2026-12-31**) · `int_march_break_window_annual` (**early December**) | narrow (york) / full (provincial) | Dated, known, and wrong the moment they pass |
+| 6 | **The demand review** | `npm run gaps:areas`; record the numbers; apply §8.7's thresholds | none | Free, and it is the only evidence for the relief valve |
+
+**Not in cycle 1, and deliberately:** W1's and W2's eleven slices (August–September dates, not due
+until roughly **2026-11 → 2026-12**); the 34 held out-of-population Windsor rows (a scope pass, not a
+freshness pass — §8.9); and `fund_spend_catalog`'s 82 rows, all dated 2026-06 and store-only, which
+ride the Passport rows' pass.
+
+### 8.9 Standing refresh items the waves generated
+
+Carried here so they are not lost. None is a freshness failure; each is a known, dated piece of work.
+
+| Item | Detail |
+|---|---|
+| **Population-scope screen on the first eleven areas** | W2's owner ruling held **34 out-of-population rows** out of Windsor. The W0 and W1 areas were **never screened this way** and may carry equivalents. This is a scope pass, and it is also a **budget lever** — every row removed is prefix headroom. `notes/dossiers/windsor.md` §10 |
+| **The phone ledger** | **321 lines** of facts published nowhere, each needing a phone call. Includes `loc_tvcc` × Windsor-Essex (is 519-967-9214 a TVCC line?) and `loc_tvcc` × Munsee-Delaware (which school?). A standing, owner-or-human task; agents cannot close these |
+| **Flagged-not-applied carry-overs** | `prog_soahac_windsor_jordans_principle` (sibling row; a `local_on` programme must resolve to one slice) · `prog_rsa_enhanced_specialized_services` (London-only) · `loc_jmcc` "Matchett/Matchette" · an NCCE routing sentence for area prose |
+| **Halton Hills recreation assistance** | URL repointed in 2026-07 but the **content was never re-confirmed** — the 50%-off / $300-per-activity / 3-week-camp figures. `last_verified_date` deliberately left at 2026-06-03. Small job; it is in cycle 1 pass 4 |
+| **Lumenus GCSN → LCSN rename** | URL fixed; the served `name`/`short_name` still say "Griffin/GCSN". Served-field edit, so narrow-gated |
+| **`amount_url` and other intentionally-blank typed URLs** | 504 of 1,005 programmes have an `amount_url`; the blanks are expected. Each cycle, check whether a real dedicated page has since been published — **populate only if one exists, never fake-populate** |
+
+### 8.10 One conflict in the record, left visible
+
+**The WebSearch call ceiling: two waves measured it differently and neither was sloppy.**
+
+- **W0 (Toronto, 2026-08-19)** concluded it is **per agent-tree, not session-wide** — four finders
+  reported exhaustion, then the orchestrator searched successfully and a freshly-launched agent had a
+  full budget. `notes/dossiers/toronto.md` §7.
+- **W2 (2026-09-14)** measured it as **session-wide** — nine finders launched together shared one
+  200-call budget and exhausted it in ~15 minutes, after which every agent in the session was dry.
+- **W0 (Halton)** recorded a third shape: six of thirteen agents hit the cap.
+
+**The operationally safe rule is the conservative one: treat the budget as SHARED and plan not to need
+it** — search to find an index, then enumerate the index with fetch, sitemap and snowball, which W2
+proved converges. A refresh needs far less search than an onboarding did, so this binds less here than
+it did in a wave. **It is recorded rather than resolved because resolving it would need a deliberate
+experiment, and no refresh pass should spend its budget running one.**
 
 ---
 

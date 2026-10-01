@@ -16,10 +16,30 @@ Keep what we already carry true. No new entities — re-verify existing rows aga
 `last_verified_date`. This is a **thin entry point over `landscape_onboarding_runbook.md` §8** (the refresh
 path) and the freshness commitment ([[layer-one-freshness-commitment]]); follow those, don't duplicate them.
 
+> **⚠ §8 IS NOW FULLY WRITTEN (runbook v1.17, 2026-10-01) — READ IT, don't improvise a pass.** It holds
+> the prioritization rule (**§8.1**), per-field cadence (**§8.2**), the event-trigger register
+> (**§8.3**), gate consequence (**§8.4**), the capacity model and its labelled extrapolations
+> (**§8.5**), what still has to be automated (**§8.6**), the demand review and its thresholds
+> (**§8.7**), **the scheduled cycle (§8.8)**, the standing carry-over items (**§8.9**), and one
+> conflict left deliberately visible (**§8.10**). Onboarding is finished at 12/12 Ontario areas, so
+> this is the path the runbook is now walked for.
+>
+> **The three things most likely to be got wrong without reading it:**
+> 1. **Refresh the CORE before any area.** Measured 2026-10-01: core median `last_verified_date`
+>    **2026-06-15**, every slice's median August or September. The core is both the oldest data and
+>    the only data every family reads. The instinct to refresh what was just built is backwards.
+> 2. **Triggers outrank age** — and a **blank** `last_verified_date` is invisible to an oldest-first
+>    sort (15 Ottawa rows ship without one; §8.1 names them).
+> 3. **The quarterly commitment is currently met on the overdue tail only** (140 rows, 8%, past 90
+>    days). Don't claim or imply full coverage; §8.5 explains why exhaustive agent passes don't scale
+>    and what has to be automated first.
+
 ## Run it
 1. **Scope the pass** — pick the slice (a program, a category, a locale, or "due for review"). The locale-filtered
-   structure means refresh can be scoped, not all-at-once.
-2. **Prioritise:** oldest `last_verified_date` first, **plus** anything hit by a trigger —
+   structure means refresh can be scoped, not all-at-once. **Say which KIND of pass it is** (§8.1):
+   field-level freshness · a single-row deep re-verification (escalate to `layer1-program-deepdive`) ·
+   or a row add/retirement pass. They cost differently and gate differently; never bundle them silently.
+2. **Prioritise per §8.1 — core first, then slices oldest-first**, **plus** anything hit by a trigger —
    - `program_interactions` rows of `kind = re_verification_trigger` (e.g. `int_odsp_july_2026_rate_increase`,
      the ODSP +1.9% on 2026-07-01) — action on/after their date;
    - event triggers: provincial budget, benefit-year rollover, a program rename/URL death, an agency
@@ -52,3 +72,13 @@ path) and the freshness commitment ([[layer-one-freshness-commitment]]); follow 
   `git diff --stat -- alpha_context_core.txt web/prompt/alpha_context_core.txt` (byte-identical core = the
   narrow gate applies). The served bytes are the **core + slices**; the compact artifact is no longer served.
 - Read any gate result per [[golden-suite-variance-floor]] — re-sample before attributing a regression.
+- **Never repoint a URL on an automated failure alone** ([[url-freshness-bot-block-false-negatives]]) — the
+  2026-07 sweep measured **11 genuine breaks in 399 URLs (2.8%)** with most raw failures being bot-block
+  false negatives. Triage hard-broken vs suspicious by host (§8.2) and confirm a suspicious one in real
+  Chrome first.
+- **Check legal currency, not just link currency** ([[legal-currency-vs-link-currency]]) — a live
+  first-party page can sit on a repealed Act, and that is worse than a dead link because a dead link
+  announces itself.
+- **Each cycle, run the demand review** — `cd web && npm run gaps:areas` — and record the numbers against
+  §8.7's thresholds. It is free, and it is the only evidence base for re-admitting a pruned place name or
+  proposing an uncovered area.
